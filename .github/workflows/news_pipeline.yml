@@ -1,0 +1,73 @@
+name: Voice of Justice Pipeline
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max drafts to send in this run"
+        required: false
+        default: "4"
+      ignore_quiet_hours:
+        description: "Bypass Asia/Colombo quiet hours? (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sri-lanka-media-bot-state
+  cancel-in-progress: false
+
+jobs:
+  run-voj-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Install Playwright Chromium
+        run: playwright install --with-deps chromium
+
+      - name: Run Voice of Justice pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          VOJ_CHAT_ID: ${{ secrets.VOJ_CHAT_ID }}
+          ATHTHA_CHAT_ID: ${{ secrets.ATHTHA_CHAT_ID }}
+          MINI_APP_URL: ${{ secrets.MINI_APP_URL }}
+          CORS_PROXY_URL: ${{ secrets.CORS_PROXY_URL }}
+        run: |
+          LIMIT="${{ github.event.inputs.limit || '4' }}"
+          EXTRA_FLAGS=""
+          if [ "${{ github.event.inputs.ignore_quiet_hours }}" = "true" ]; then
+            EXTRA_FLAGS="--ignore-quiet-hours"
+          fi
+          python -m src.main --limit "$LIMIT" $EXTRA_FLAGS
+
+      - name: Commit & push updated state files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(state): update seen articles & pending drafts [skip ci]"
+            git pull --rebase origin main || true
+            git push
+          else
+            echo "No state changes to commit."
+          fi
