@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Voice of Justice — Card Editor</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    @font-face {
+      font-family: '4u-Samantha';
+      src: url('./assets/fonts/4u-Samantha.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'MontserratBold';
+      src: url('./assets/fonts/Montserrat-Bold.ttf') format('truetype');
+      font-weight: 700;
+    }
+
+    :root {
+      --bg: #0c111d;
+      --panel: #151c2c;
+      --border: #263147;
+      --text: #f3f6fc;
+      --muted: #93a3bf;
+      --accent: #ffd400;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 12px;
+      padding-bottom: 36px;
+    }
+
+    .app {
+      max-width: 520px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .header h1 { font-size: 16px; font-weight: 700; letter-spacing: 0.3px; }
+    .status { font-size: 12px; color: var(--muted); }
+
+    .canvas-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: #070b14;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      touch-action: none;
+      cursor: grab;
+    }
+    .canvas-wrap:active { cursor: grabbing; }
+    canvas { width: 100%; height: 100%; display: block; }
+
+    .hint {
+      position: absolute;
+      bottom: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0, 0, 0, 0.55);
+      color: #fff;
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .photo-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+    .thumb, .upload-btn {
+      width: 68px;
+      height: 68px;
+      border-radius: 8px;
+      flex: 0 0 auto;
+      border: 2px solid var(--border);
+      overflow: hidden;
+      background: #0e1524;
+      cursor: pointer;
+    }
+    .thumb.active { border-color: var(--accent); }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .upload-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      gap: 2px;
+    }
+
+    textarea, select {
+      width: 100%;
+      background: #0c1220;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    textarea { min-height: 76px; resize: vertical; }
+
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+    }
+
+    .swatches {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .swatch {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+    .swatch.active { border-color: #fff; transform: scale(1.1); }
+
+    .btn-primary {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #0b111e;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .btn-primary:active { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1>🎨 Voice of Justice Editor</h1>
+      <span id="status" class="status">Ready</span>
+    </div>
+
+    <div class="canvas-wrap" id="canvasWrap">
+      <canvas id="cardCanvas" width="1080" height="1350"></canvas>
+      <div class="hint">Drag photo to reposition</div>
+    </div>
+
+    <div class="panel">
+      <div>
+        <div class="label"><span>Photo (Tap candidate or upload)</span></div>
+        <div class="photo-strip" id="photoStrip">
+          <label class="upload-btn">
+            <span>＋</span>
+            <span>Upload</span>
+            <input type="file" id="fileInput" accept="image/*" hidden />
+          </label>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <div class="label"><span>Zoom</span><span id="zoomVal">100%</span></div>
+          <input type="range" id="zoomRange" min="100" max="220" value="100" />
+        </div>
+        <div>
+          <div class="label"><span>Font Size</span><span id="fontVal">82px</span></div>
+          <input type="range" id="fontRange" min="52" max="106" value="82" />
+        </div>
+      </div>
+
+      <div>
+        <div class="label">
+          <span>Headline (use **word** for highlight)</span>
+        </div>
+        <textarea id="headlineInput" placeholder="ශ්‍රී ලංකාවේ **නව ආර්ථික** තීරණය..."></textarea>
+      </div>
+
+      <div class="row">
+        <div>
+          <div class="label"><span>Category Tag</span></div>
+          <select id="categorySelect">
+            <option value="local_news">Local News</option>
+            <option value="breaking">Breaking</option>
+            <option value="world_news">World News</option>
+            <option value="business">Business</option>
+            <option value="politics">Politics</option>
+            <option value="cricket">Cricket</option>
+            <option value="tech">Tech</option>
+          </select>
+        </div>
+        <div>
+          <div class="label"><span>Highlight Color</span></div>
+          <div class="swatches" id="swatches">
+            <button type="button" class="swatch active" data-color="#FFD400" style="background:#FFD400" title="Yellow"></button>
+            <button type="button" class="swatch" data-color="#FFFFFF" style="background:#FFFFFF" title="White"></button>
+            <button type="button" class="swatch" data-color="#FF3B30" style="background:#FF3B30" title="Red"></button>
+            <button type="button" class="swatch" data-color="#00D26A" style="background:#00D26A" title="Green"></button>
+            <button type="button" class="swatch" data-color="#00D4FF" style="background:#00D4FF" title="Cyan"></button>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-primary" id="downloadBtn">⬇️ Download 1080×1350 PNG</button>
+    </div>
+  </div>
+
+  <script src="./fm_converter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
