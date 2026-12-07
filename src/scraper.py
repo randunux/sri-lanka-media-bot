@@ -7,6 +7,7 @@ import re
 import tempfile
 import uuid
 from dataclasses import dataclass
+from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 from urllib.parse import urlparse, urlunparse
@@ -80,13 +81,30 @@ def _headline_tokens(text: str) -> set[str]:
 
 
 def headline_similarity(title_a: str, title_b: str) -> float:
+    if not title_a or not title_b:
+        return 0.0
+
+    # Fast exact match after basic normalization
+    clean_a = re.sub(r"[^a-z0-9\u0D80-\u0DFF]+", " ", title_a.lower()).strip()
+    clean_b = re.sub(r"[^a-z0-9\u0D80-\u0DFF]+", " ", title_b.lower()).strip()
+    if clean_a == clean_b:
+        return 1.0
+
     tokens_a = _headline_tokens(title_a)
     tokens_b = _headline_tokens(title_b)
     if not tokens_a or not tokens_b:
         return 0.0
+
     intersection = len(tokens_a & tokens_b)
     union = len(tokens_a | tokens_b)
-    return intersection / float(union)
+    min_len = min(len(tokens_a), len(tokens_b))
+
+    jaccard = intersection / float(union)
+    overlap = intersection / float(min_len) if min_len >= 3 else 0.0
+    fuzzy = SequenceMatcher(None, clean_a, clean_b).ratio()
+
+    # Catch reworded headlines from different outlets covering the exact same event
+    return max(jaccard, overlap * 0.85, fuzzy)
 
 
 def _clean_html(raw_html: str) -> str:

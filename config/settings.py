@@ -42,7 +42,7 @@ GEMINI_FALLBACK_MODELS = [
 MAX_ARTICLES_PER_RUN = 4          # Max Voice of Justice drafts sent per scheduled run
 MAX_CANDIDATES_TO_SCORE = 12      # Max scraped RSS items evaluated by Gemini per run
 DAILY_API_CALL_CAP = 40           # Hard daily safety cap on Gemini calls
-SIMILARITY_THRESHOLD = 0.62       # Headline word-overlap deduplication threshold
+SIMILARITY_THRESHOLD = 0.45       # Headline word-overlap deduplication threshold
 
 # --- Image Waterfall & APIs ---
 UNSPLASH_ACCESS_KEY = os.getenv("UNSPLASH_ACCESS_KEY", "").strip()
