@@ -1,0 +1,16 @@
+# Python & Virtual Environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Local Secrets (NEVER commit .env)
+.env
+
+# Local Preview Outputs
+output/preview/*.png
+output/preview/*.jpg
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/

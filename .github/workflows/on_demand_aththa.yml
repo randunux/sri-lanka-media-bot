@@ -1,0 +1,60 @@
+name: On-Demand Aththa Katha Generator
+
+on:
+  repository_dispatch:
+    types: [generate_aththa]
+  workflow_dispatch:
+    inputs:
+      draft_id:
+        description: "8-char draft_id from data/pending_drafts.json"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sri-lanka-media-bot-state
+  cancel-in-progress: false
+
+jobs:
+  generate-aththa-katha:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate Aththa Katha post & clean impact photo
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ATHTHA_CHAT_ID: ${{ secrets.ATHTHA_CHAT_ID }}
+          DRAFT_ID: ${{ github.event.client_payload.draft_id || github.event.inputs.draft_id }}
+        run: |
+          if [ -z "$DRAFT_ID" ]; then
+            echo "Error: draft_id is empty."
+            exit 1
+          fi
+          python -m src.aththa_katha --draft-id "$DRAFT_ID"
+
+      - name: Commit & push API usage state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(state): update api usage after aththa katha [skip ci]"
+            git pull --rebase origin main || true
+            git push
+          fi

@@ -1,0 +1,60 @@
+{
+  "rss_feeds": [
+    {
+      "name": "Ada Derana (Local)",
+      "category": "local_news",
+      "url": "https://www.adaderana.lk/rss.php",
+      "enabled": true
+    },
+    {
+      "name": "Daily Mirror (Local)",
+      "category": "local_news",
+      "url": "https://www.dailymirror.lk/RSS_Feeds/breaking-news/108",
+      "enabled": true
+    },
+    {
+      "name": "EconomyNext (Business)",
+      "category": "business",
+      "url": "https://economynext.com/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Google News - Sri Lanka",
+      "category": "local_news",
+      "url": "https://news.google.com/rss/headlines/section/geo/Sri%20Lanka?hl=en-LK&gl=LK&ceid=LK:en",
+      "enabled": true
+    },
+    {
+      "name": "BBC World News",
+      "category": "world_news",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "enabled": true
+    },
+    {
+      "name": "Al Jazeera World",
+      "category": "world_news",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "enabled": true
+    },
+    {
+      "name": "ESPNcricinfo - Sri Lanka Cricket",
+      "category": "cricket",
+      "url": "https://www.espncricinfo.com/rss/content/story/feeds/8.xml",
+      "enabled": true
+    }
+  ],
+  "viral_radar_feeds": [
+    {
+      "name": "Google Trends - Sri Lanka",
+      "category": "local_news",
+      "url": "https://trends.google.com/trending/rss?geo=LK",
+      "enabled": false
+    },
+    {
+      "name": "Reddit r/srilanka (Hot)",
+      "category": "local_news",
+      "url": "https://www.reddit.com/r/srilanka/hot/.rss",
+      "enabled": false
+    }
+  ]
+}

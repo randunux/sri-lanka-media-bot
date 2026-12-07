@@ -1,0 +1,85 @@
+{
+  "canvas": {
+    "width": 1080,
+    "height": 1350,
+    "device_scale_factor": 2
+  },
+  "photo": {
+    "default_object_position_x": 50,
+    "default_object_position_y": 20,
+    "min_width": 600,
+    "min_height": 400
+  },
+  "logo": {
+    "file": "assets/overlays/logo.png",
+    "x": 54,
+    "y": 48,
+    "width": 120,
+    "height": 120
+  },
+  "tag": {
+    "default_file": "assets/tags/local_news.png",
+    "right": 54,
+    "top": 54,
+    "height": 74,
+    "max_width": 380
+  },
+  "gradient": {
+    "file": "assets/overlays/gradient.png",
+    "height": 700,
+    "default_opacity": 1.0,
+    "fallback_css": "linear-gradient(to bottom, rgba(10, 18, 34, 0) 0%, rgba(10, 18, 34, 0.55) 48%, rgba(8, 15, 28, 0.92) 85%, rgba(6, 12, 24, 0.96) 100%)"
+  },
+  "headline": {
+    "margin_x": 75,
+    "margin_bottom": 80,
+    "max_width": 930,
+    "max_height": 340,
+    "align": "center",
+    "base_font_size": 58,
+    "min_font_size": 36,
+    "line_height": 1.25,
+    "text_shadow": "0 4px 14px rgba(0, 0, 0, 0.65)",
+    "fonts": {
+      "sinhala": {
+        "family": "4u-Samantha",
+        "file": "assets/fonts/4u-Samantha.ttf",
+        "size_scale": 1.0,
+        "baseline_offset_px": 0
+      },
+      "english": {
+        "family": "MontserratBold",
+        "file": "assets/fonts/Montserrat-Bold.ttf",
+        "size_scale": 0.92,
+        "baseline_offset_px": -2
+      }
+    }
+  },
+  "color_presets": {
+    "default": {
+      "label": "Yellow / White (Default)",
+      "base": "#FFFFFF",
+      "highlight": "#FFD400"
+    },
+    "breaking": {
+      "label": "Red / White (Breaking)",
+      "base": "#FFFFFF",
+      "highlight": "#FF3B30"
+    },
+    "positive": {
+      "label": "Green / White (Positive / Cricket)",
+      "base": "#FFFFFF",
+      "highlight": "#34D399"
+    },
+    "business": {
+      "label": "Gold / White (Business)",
+      "base": "#FFFFFF",
+      "highlight": "#F59E0B"
+    },
+    "tech": {
+      "label": "Cyan / White (Tech)",
+      "base": "#FFFFFF",
+      "highlight": "#38BDF8"
+    }
+  }
+}
