@@ -94,7 +94,7 @@ def run_automated_pipeline(
             output_path=card_path,
             photo_source=render_source,
             category=draft.category,
-            color_preset=draft.color_preset,
+            color_preset="default",
         )
 
         # Source name ONLY (no URL link)

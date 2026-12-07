@@ -85,13 +85,13 @@ VALID_CATEGORIES = {
 DEFAULT_CATEGORY = "local_news"
 
 CATEGORY_DEFAULT_PRESET = {
-    "breaking": "breaking",
+    "breaking": "default",
     "local_news": "default",
     "world_news": "default",
-    "business": "business",
+    "business": "default",
     "politics": "default",
-    "cricket": "positive",
-    "tech": "tech",
+    "cricket": "default",
+    "tech": "default",
 }
 
 

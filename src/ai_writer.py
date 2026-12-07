@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import tempfile
 import time
 from pathlib import Path
@@ -225,6 +226,22 @@ def _generate_with_retry(
     raise RuntimeError("No available Gemini models: all configured models are marked exhausted.")
 
 
+# Allow ONLY: Sinhala Unicode + ZWJ, basic ASCII/English, common punctuation, and safe symbols/emojis
+_FOREIGN_SCRIPT_RE = re.compile(
+    r"[^\u0D80-\u0DFF\u200D\x20-\x7E\n\r\t‘’“”–—•…💡📰🔥✍️🎨]"
+)
+
+
+def sanitize_sinhala_english(text: str) -> str:
+    """Remove accidental foreign-script characters (Hindi, Tamil, Cyrillic, CJK, etc.) and fix spacing."""
+    if not text:
+        return ""
+    cleaned = _FOREIGN_SCRIPT_RE.sub("", text)
+    # Collapse multiple spaces on the same line while preserving paragraph breaks
+    cleaned = re.sub(r"[ \t]{2,}", " ", cleaned)
+    return cleaned.strip()
+
+
 def format_voj_caption(draft: VoiceOfJusticeDraft, source_name: str = "") -> str:
     """Assemble the final Sinhala post text + optional Auto-Glossary + source name (no link)."""
     parts = [draft.facebook_post.strip()]
@@ -265,6 +282,7 @@ STRICT EDITORIAL RULES:
 3. NATURAL MIXED-LANGUAGE RULE (CRITICAL):
    - Keep English words that look or sound unnatural when transliterated into Sinhala in pure English—such as global personal names, company/brand names, foreign organizations, technical/financial terms, and acronyms (e.g., "Berkshire Hathaway", "Warren Buffett", "IMF", "iPhone", "Repo Rate", "CBSL", "Tariff").
    - Apply this naturally in BOTH card_headline and facebook_post.
+   - STRICT SCRIPT RULE: Use ONLY Sri Lankan Sinhala Unicode and standard English (A–Z, 0–9). NEVER output Hindi, Tamil, Malayalam, Arabic, Russian, Chinese, or unknown/garbled words. If you are unsure of a Sinhala spelling, use a simpler common Sinhala word or the standard English word.
 4. FACT-CHECK GUARDRAIL:
    - NEVER invent numbers, dates, percentages, names, or quotes not explicitly stated in the provided source text.
 5. CARD HEADLINE & HIGHLIGHTING:
@@ -307,9 +325,17 @@ def evaluate_and_draft_voj(
     )
     _check_and_increment_api_usage()
 
-    if response.parsed is not None:
-        return response.parsed
-    return VoiceOfJusticeDraft.model_validate_json(response.text)
+    draft = (
+        response.parsed
+        if response.parsed is not None
+        else VoiceOfJusticeDraft.model_validate_json(response.text)
+    )
+    draft.card_headline = sanitize_sinhala_english(draft.card_headline)
+    draft.facebook_post = sanitize_sinhala_english(draft.facebook_post)
+    for item in draft.glossary:
+        item.term = sanitize_sinhala_english(item.term)
+        item.simple_explanation = sanitize_sinhala_english(item.simple_explanation)
+    return draft
 
 
 # =====================================================================

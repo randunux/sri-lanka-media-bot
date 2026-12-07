@@ -14,6 +14,7 @@ from src.ai_writer import (
     _generate_with_retry,
     _get_client,
     load_style_samples,
+    sanitize_sinhala_english,
 )
 from src.photo_waterfall import collect_photo_candidates, prepare_impact_photo
 from src.scraper import get_pending_draft
@@ -89,9 +90,13 @@ def generate_aththa_commentary(
     )
     _check_and_increment_api_usage()
 
-    if response.parsed is not None:
-        return response.parsed
-    return AththaKathaDraft.model_validate_json(response.text)
+    draft = (
+        response.parsed
+        if response.parsed is not None
+        else AththaKathaDraft.model_validate_json(response.text)
+    )
+    draft.facebook_post = sanitize_sinhala_english(draft.facebook_post)
+    return draft
 
 
 def _select_clean_photo(draft_record: dict, fallback_query: str) -> Path:
