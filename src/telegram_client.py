@@ -141,16 +141,27 @@ def send_voj_draft(
 
 
 def send_aththa_draft(
-    image_path: Path,
+    image_path: Optional[Path],
     caption: str,
     chat_id: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """Send a clean 1080x1350 impact photo + Aththa Katha commentary to the Aththa Telegram chat."""
+    """Send a clean 1080x1350 impact photo + Aththa Katha commentary (or text-only fallback)."""
     target_chat = chat_id or settings.ATHTHA_CHAT_ID
     if not target_chat:
         raise ValueError("ATHTHA_CHAT_ID is missing in .env or environment variables.")
 
     full_text = caption.strip()
+
+    if not image_path or not image_path.exists():
+        return _post_with_retry(
+            "sendMessage",
+            data={
+                "chat_id": target_chat,
+                "text": full_text[:4096],
+                "disable_web_page_preview": "true",
+            },
+        )
+
     mime = "image/png" if image_path.suffix.lower() == ".png" else "image/jpeg"
 
     if len(full_text) <= _MAX_PHOTO_CAPTION:

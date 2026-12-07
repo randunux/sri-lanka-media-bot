@@ -99,10 +99,11 @@ def generate_aththa_commentary(
     return draft
 
 
-def _select_clean_photo(draft_record: dict, fallback_query: str) -> Path:
+def _select_clean_photo(draft_record: dict, fallback_query: str) -> Optional[Path]:
     """
     Build a crisp 1080x1350 clean impact photo (NO text, NO logo, NO badge).
-    Tries the saved photo candidates first, then falls back to the 4-layer waterfall.
+    Tries saved candidates -> story waterfall -> broad Sri Lanka fallback.
+    Returns None instead of crashing if all remote downloads fail.
     """
     candidates = list(draft_record.get("photo_candidates") or [])
     out_path = settings.PREVIEW_DIR / f"aththa_{draft_record.get('draft_id', 'draft')}.jpg"
@@ -110,10 +111,10 @@ def _select_clean_photo(draft_record: dict, fallback_query: str) -> Path:
     for source in candidates:
         try:
             return prepare_impact_photo(source, out_path)
-        except Exception:
-            continue
+        except Exception as exc:
+            print(f"[aththa] Saved photo skipped ({exc})")
 
-    # Saved candidates expired or empty -> run fresh 4-layer waterfall
+    # Pass 2: fresh 4-layer waterfall for this story
     res = collect_photo_candidates(
         person_query=draft_record.get("person_query", ""),
         topic_query=draft_record.get("topic_query", ""),
@@ -123,10 +124,23 @@ def _select_clean_photo(draft_record: dict, fallback_query: str) -> Path:
     for source in res.get("candidates", []):  # type: ignore[union-attr]
         try:
             return prepare_impact_photo(source, out_path)
+        except Exception as exc:
+            print(f"[aththa] Waterfall photo skipped ({exc})")
+
+    # Pass 3: guaranteed broad Sri Lanka fallback (Wikimedia/Unsplash)
+    broad = collect_photo_candidates(
+        topic_query="Colombo",
+        unsplash_query="Sri Lanka",
+        max_candidates=2,
+    )
+    for source in broad.get("candidates", []):  # type: ignore[union-attr]
+        try:
+            return prepare_impact_photo(source, out_path)
         except Exception:
             continue
 
-    raise RuntimeError("Could not download or prepare a valid impact photo for Aththa Katha.")
+    print("[aththa] Warning: no impact photo could be downloaded; sending text-only draft.")
+    return None
 
 
 def run_aththa_for_draft(draft_id: str, dry_run: bool = False) -> None:
@@ -152,7 +166,7 @@ def run_aththa_for_draft(draft_id: str, dry_run: bool = False) -> None:
         return
 
     send_aththa_draft(image_path=photo_path, caption=caption)
-    print(f"[aththa] Sent clean photo + ඇත්ත කතා draft to Telegram! (draft_id={draft_id})")
+    print(f"[aththa] Sent ඇත්ත කතා draft to Telegram! (draft_id={draft_id})")
 
 
 def main() -> None:
