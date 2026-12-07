@@ -142,6 +142,27 @@
       "aththa_katha_reason": "",
       "draft_id": "4908309a",
       "created_at": "2026-12-07T22:41:24.638702+05:30"
+    },
+    "3ca5d4b5": {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "source_name": "BBC World News",
+      "category": "tech",
+      "color_preset": "tech",
+      "card_headline": "AI තාක්ෂණය නිසා **දත්ත ආරක්ෂාවට තර්ජන** මතුවන බව **OpenAI සභාපති** කියයි",
+      "facebook_post": "ලොව ප්‍රමුඛතම කෘත්‍රිම බුද්ධි සමාගමක් වන OpenAI හි ප්‍රධාන විධායක නිලධාරී Sam Altman ප්‍රකාශ කර ඇත්තේ, AI තාක්ෂණය මගින් දත්ත ආරක්ෂණ පද්ධතිවල පවතින දුර්වලතා හඳුනා ගැනීමේ අවදානමක් මතුව ඇති බවයි. මේ හේතුවෙන් ඇමෙරිකානු රජය සහ AI සමාගම් අතර Cryptography ක්ෂේත්‍රයේ වඩාත් සමීප නියාමනයක් සහ පාලනයක් ඇති කර ගැනීමට පියවර ගනිමින් සිටින බව ඔහු සඳහන් කරයි.\n\nමෑතකදී OpenAI සහ Anthropic යන සමාගම් විසින් සිදු කරන ලද පර්යේෂණවලදී අනාවරණය වී ඇත්තේ, ඔවුන්ගේ අලුතින් නිකුත් කිරීමට නියමිත AI මාදිලි මගින් සංවේදී දත්ත ආරක්ෂා කරන පද්ධතිවල පවතින සූක්ෂ්ම දුර්වලතාවයන් හඳුනා ගැනීමට හැකි වී ඇති බවයි. මෙම සොයාගැනීමත් සමග ඇමෙරිකාවේ ජාතික ආරක්ෂක ඒජන්සිය (NSA) සහ ප්‍රමුඛ තාක්ෂණික සමාගම් විසින් වහාම ක්‍රියාත්මක වන පරිදි සිය දත්ත ආරක්ෂක පද්ධති යාවත්කාලීන කරන ලෙස ආයතන වෙත අනතුරු අඟවා තිබේ.\n\nබැංකු ගිණුම්, අන්තර්ජාල ගෙවීම් සහ පෞද්ගලික පණිවිඩ සයිබර් ප්‍රහාරකයන්ගෙන් ආරක්ෂා කර ගැනීමට භාවිත කරන Encryption තාක්ෂණයේ පවතින දුර්වලතා, අනාගතයේදී AI මගින් ඉතා පහසුවෙන් සොයා ගැනීමට හැකි වනු ඇතැයි භීතියක් මතුව ඇත. මේ වන විටත් ඇමෙරිකානු NSA ආයතනය විසින් AI සමාගම්වල Cryptography පර්යේෂණ සඳහා රජයේ විශේෂ Security Clearances අනිවාර්ය කිරීමටද අවධානය යොමු කරමින් සිටී.\n\nකෙසේ වෙතත්, මේ මොහොතේ ගෝලීය වශයෙන් ක්ෂණික දැවැන්ත තර්ජනයක් නොමැති වුවද, ඉදිරියේදී ගණිතමය ගැටලු විසඳීමට අධික හැකියාවක් සහිත AI මාදිලි නිර්මාණය වීමත් සමග වත්මන් දත්ත ආරක්ෂණ පද්ධති වඩාත් ශක්තිමත් සංකේත ක්‍රමවේද වෙත යොමු කිරීම විශාල අභියෝගයක් වනු ඇති බව Sam Altman වැඩිදුරටත් පවසා ඇත.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg/1280px-Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/a/aa/Wade_Foster%2C_Jack_Altman%2C_%26_Sam_Altman_%2852530311472%29_%284x5_cropped_on_Jack%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "Sam Altman",
+      "topic_query": "OpenAI NSA AI security",
+      "unsplash_query": "cybersecurity artificial intelligence",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "3ca5d4b5",
+      "created_at": "2026-12-07T22:46:07.555738+05:30"
     }
   }
 }
