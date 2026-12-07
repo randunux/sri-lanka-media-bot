@@ -17,46 +17,75 @@
     "ඔ": "T", "ඕ": "TA", "ඖ": "T!",
   };
 
+  // Only keep full consonant+vowel ligatures here so bare clusters (ක්ෂ, ප්‍ර, ශ්‍ර, etc.)
+  // fall through to the consonant handler and properly attach following vowel signs (ා, ි, ේ, etc.)
   const SPECIAL_COMBINATIONS = {
-    "ක්‍ෂ": "laI", "ක්ෂ": "laI",
     "රැ": "/", "රෑ": "?", "රු": "re", "රූ": "rE",
     "ලු": ",=", "ලූ": ",+",
-    "ද්‍ර": "ø", "ත්‍ර": ";%‍", "ප්‍ර": "m%", "ක්‍ර": "l%", "ග්‍ර": ".%",
-    "බ්‍ර": "n%", "ශ්‍ර": "Y%", "ස්‍ර": "i%", "ව්‍ර": "j%", "ම්‍ර": "u%",
-    "ක්‍ය": "lH", "ත්‍ය": ";H", "ද්‍ය": "oH", "න්‍ය": "kH", "ප්‍ය": "mH",
-    "බ්‍ය": "nH", "ම්‍ය": "uH", "ස්‍ය": "iH", "ව්‍ය": "jH", "ල්‍ය": ",H",
   };
 
   const AL_LAKUNA = "\u0DCA";
   const ZWJ = "\u200D";
   const KOMBUVA_SIGNS = new Set(["\u0DD9", "\u0DDA", "\u0DDB", "\u0DDC", "\u0DDD", "\u0DDE"]);
+  const FLAG_CONS = new Set([
+    "ක", "ග", "ත", "න", "ප", "බ", "ම", "ය", "ල", "ව",
+    "ස", "හ", "ච", "ජ", "ඩ", "ට", "ද", "ධ", "භ", "ශ", "ෂ",
+  ]);
 
   function isSinhalaChar(ch) {
     const code = ch.charCodeAt(0);
     return (code >= 0x0d80 && code <= 0x0dff) || code === 0x200d;
   }
 
+  function applyVowelSign(base, suffixJoin, sign, ch) {
+    if (sign === AL_LAKUNA && !suffixJoin) {
+      return base + (FLAG_CONS.has(ch) ? "a" : "A");
+    }
+    if (sign === "\u0DD9") return "f" + base + suffixJoin;       // ෙ
+    if (sign === "\u0DDA") return "f" + base + suffixJoin + "a"; // ේ
+    if (sign === "\u0DDB") return "ff" + base + suffixJoin;      // ෛ
+    if (sign === "\u0DDC") return "f" + base + suffixJoin + "d"; // ො
+    if (sign === "\u0DDD") return "f" + base + suffixJoin + "da";// ෝ
+    if (sign === "\u0DDE") return "f" + base + suffixJoin + "!"; // ෞ
+    if (sign === "\u0DCF") return base + suffixJoin + "d";       // ා
+    if (sign === "\u0DD0") return base + suffixJoin + "e";       // ැ
+    if (sign === "\u0DD1") return base + suffixJoin + "E";       // ෑ
+    if (sign === "\u0DD2") return base + suffixJoin + "s";       // ි
+    if (sign === "\u0DD3") return base + suffixJoin + "S";       // ී
+    if (sign === "\u0DD4") return base + suffixJoin + "q";       // ු
+    if (sign === "\u0DD6") return base + suffixJoin + "Q";       // ූ
+    if (sign === "\u0DD8") return base + suffixJoin + "D";       // ෘ
+    return null;
+  }
+
   function convertSinhalaToFM(text) {
     if (!text) return "";
     let s = text;
 
-    // Pre-handle common repaya & yansaya/rakaransaya clusters
+    // Pre-handle repaya
     s = s.replace(/ර්\u200D([\u0D9A-\u0DC6])/g, "$1`");
 
     let out = "";
     let i = 0;
     while (i < s.length) {
-      // Check 3-char and 2-char special combos first
-      const tri = s.slice(i, i + 3);
-      if (SPECIAL_COMBINATIONS[tri]) {
-        out += SPECIAL_COMBINATIONS[tri];
-        i += 3;
-        continue;
-      }
       const bi = s.slice(i, i + 2);
       if (SPECIAL_COMBINATIONS[bi]) {
         out += SPECIAL_COMBINATIONS[bi];
         i += 2;
+        continue;
+      }
+
+      // Special ligature ද්‍ර (with full vowel sign support)
+      if (s.slice(i, i + 4) === "ද\u0DCA\u200Dර") {
+        const sign = s[i + 4] || "";
+        const applied = applyVowelSign("ø", "", sign, "ද");
+        if (applied !== null) {
+          out += applied;
+          i += 5;
+        } else {
+          out += "ø";
+          i += 4;
+        }
         continue;
       }
 
@@ -68,11 +97,11 @@
       }
 
       if (CONSONANTS[ch]) {
-        let base = CONSONANTS[ch];
+        const base = CONSONANTS[ch];
         let nextIdx = i + 1;
-
-        // Check for rakaransaya (් + ZWJ + ර) or yansaya (් + ZWJ + ය)
         let suffixJoin = "";
+
+        // Handle rakaransaya (් + ZWJ + ර) or yansaya (් + ZWJ + ය)
         if (s[nextIdx] === AL_LAKUNA && s[nextIdx + 1] === ZWJ) {
           if (s[nextIdx + 2] === "ර") {
             suffixJoin = "%";
@@ -84,28 +113,11 @@
         }
 
         const sign = s[nextIdx] || "";
-        if (sign === AL_LAKUNA && !suffixJoin) {
-          // Al-lakuna (virama)
-          const flagCons = new Set(["ක", "ග", "ත", "න", "ප", "බ", "ම", "ය", "ල", "ව", "ස", "හ", "ච", "ජ", "ඩ", "ට", "ද", "ධ", "භ", "ශ", "ෂ"]);
-          out += base + (flagCons.has(ch) ? "a" : "A");
+        const applied = applyVowelSign(base, suffixJoin, sign, ch);
+        if (applied !== null) {
+          out += applied;
           i = nextIdx + 1;
-        } else if (KOMBUVA_SIGNS.has(sign)) {
-          if (sign === "\u0DD9") out += "f" + base + suffixJoin; // ෙ
-          else if (sign === "\u0DDA") out += "f" + base + suffixJoin + "a"; // ේ
-          else if (sign === "\u0DDB") out += "ff" + base + suffixJoin; // ෛ
-          else if (sign === "\u0DDC") out += "f" + base + suffixJoin + "d"; // ො
-          else if (sign === "\u0DDD") out += "f" + base + suffixJoin + "da"; // ෝ
-          else if (sign === "\u0DDE") out += "f" + base + suffixJoin + "!"; // ෞ
-          i = nextIdx + 1;
-        } else if (sign === "\u0DCF") { out += base + suffixJoin + "d"; i = nextIdx + 1; } // ා
-        else if (sign === "\u0DD0") { out += base + suffixJoin + "e"; i = nextIdx + 1; } // ැ
-        else if (sign === "\u0DD1") { out += base + suffixJoin + "E"; i = nextIdx + 1; } // ෑ
-        else if (sign === "\u0DD2") { out += base + suffixJoin + "s"; i = nextIdx + 1; } // ි
-        else if (sign === "\u0DD3") { out += base + suffixJoin + "S"; i = nextIdx + 1; } // ී
-        else if (sign === "\u0DD4") { out += base + suffixJoin + "q"; i = nextIdx + 1; } // ු
-        else if (sign === "\u0DD6") { out += base + suffixJoin + "Q"; i = nextIdx + 1; } // ූ
-        else if (sign === "\u0DD8") { out += base + suffixJoin + "D"; i = nextIdx + 1; } // ෘ
-        else {
+        } else {
           out += base + suffixJoin;
           i = nextIdx;
         }
@@ -132,7 +144,6 @@
       const isHighlight = part.startsWith("**") && part.endsWith("**") && part.length > 4;
       const clean = isHighlight ? part.slice(2, -2) : part;
 
-      // Split into words while keeping spaces
       const words = clean.split(/(\s+)/);
       for (const word of words) {
         if (!word) continue;
@@ -141,7 +152,6 @@
           continue;
         }
 
-        // Split mixed word into Sinhala vs English runs
         let run = "";
         let runIsSi = null;
         for (const ch of word) {
