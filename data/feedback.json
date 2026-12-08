@@ -1,4 +1,12 @@
 {
   "golden": [],
-  "rejected": []
+  "rejected": [
+    {
+      "draft_id": "d281fdf6",
+      "category": "business",
+      "source_name": "NewsWire (Local)",
+      "title": "Cabinet approves leasing of excess fibre optic capacity to generate revenue",
+      "saved_at": "2026-12-08T14:59:10.055Z"
+    }
+  ]
 }
