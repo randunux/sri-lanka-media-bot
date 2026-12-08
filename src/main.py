@@ -36,7 +36,7 @@ def run_automated_pipeline(
         f"{settings.now_sl().strftime('%Y-%m-%d %H:%M %Z')} | Dry-Run: {dry_run} | Quiet Hours: {quiet}"
     )
 
-    articles = fetch_fresh_articles(max_items=max(settings.MAX_CANDIDATES_TO_SCORE, limit * 3))
+    articles = fetch_fresh_articles(max_items=min(settings.MAX_CANDIDATES_TO_SCORE, limit * 3))
     print(f"[main] Scraped {len(articles)} fresh candidate articles.")
 
     delivered = 0

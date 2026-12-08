@@ -143,6 +143,9 @@ def validate_photo(
 # LAYER 1: Real Article og:image / twitter:image
 # =====================================================================
 def fetch_og_images(article_url: str) -> List[str]:
+    if not article_url or "news.google.com" in urlparse(article_url).netloc:
+        return []
+
     resolved = resolve_article_url(article_url)
     if not resolved or "news.google.com" in urlparse(resolved).netloc:
         return []

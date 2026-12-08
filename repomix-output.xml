@@ -1,0 +1,4083 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.github/
+  workflows/
+    news_pipeline.yml
+    on_demand_aththa.yml
+assets/
+  fonts/
+    Montserrat-Bold.ttf
+  overlays/
+    gradient.png
+    logo.png
+  style_samples/
+    aththa_katha_samples.txt
+    voice_of_justice_samples.txt
+  tags/
+    breaking.png
+    business.png
+    Cricket.png
+    law.png
+    Local_News.png
+    politics.png
+    science.png
+    tech.png
+    weather.png
+    world_news.png
+cloudflare_worker/
+  worker.js
+config/
+  feeds.json
+  layout_config.json
+  settings.py
+data/
+  api_usage.json
+  pending_drafts.json
+  seen_articles.json
+manual_input/
+  submit.json
+mini_app/
+  assets/
+    branding/
+      tags/
+        breaking.png
+        business.png
+        cricket.png
+        law.png
+        local_news.png
+        politics.png
+        science.png
+        tech.png
+        weather.png
+        world_news.png
+      gradient.png
+      logo.png
+    fonts/
+      Montserrat-Bold.ttf
+  app.js
+  index.html
+src/
+  __init__.py
+  ai_writer.py
+  aththa_katha.py
+  card_renderer.py
+  facebook_publisher.py
+  main.py
+  photo_waterfall.py
+  scraper.py
+  telegram_client.py
+.env.example
+.gitignore
+requirements.txt
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="assets/style_samples/aththa_katha_samples.txt">
+
+</file>
+
+<file path="assets/style_samples/voice_of_justice_samples.txt">
+
+</file>
+
+<file path="config/feeds.json">
+{
+  "rss_feeds": [
+    {
+      "name": "Sri Lanka Breaking (Ada Derana, Newsfirst, Daily Mirror)",
+      "category": "local_news",
+      "url": "https://news.google.com/rss/search?q=(site:adaderana.lk+OR+site:newsfirst.lk+OR+site:dailymirror.lk)+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
+      "enabled": true
+    },
+    {
+      "name": "NewsWire (Local)",
+      "category": "local_news",
+      "url": "https://www.newswire.lk/feed/",
+      "enabled": true
+    },
+    {
+      "name": "The Island (Local)",
+      "category": "local_news",
+      "url": "https://island.lk/feed/",
+      "enabled": true
+    },
+    {
+      "name": "EconomyNext (Business)",
+      "category": "business",
+      "url": "https://economynext.com/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Lanka Business Online (Business)",
+      "category": "business",
+      "url": "https://www.lankabusinessonline.com/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Daily FT (Business & Policy)",
+      "category": "business",
+      "url": "https://news.google.com/rss/search?q=site:ft.lk+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
+      "enabled": true
+    },
+    {
+      "name": "Daily News (Local)",
+      "category": "local_news",
+      "url": "https://www.dailynews.lk/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Google News - Sri Lanka",
+      "category": "local_news",
+      "url": "https://news.google.com/rss/search?q=%22Sri+Lanka%22+-cricket+-IPL+-ICC+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
+      "enabled": true
+    },
+    {
+      "name": "ESPNcricinfo - Sri Lanka Cricket",
+      "category": "cricket",
+      "url": "https://www.espncricinfo.com/rss/content/story/feeds/8.xml",
+      "enabled": true
+    },
+    {
+      "name": "BBC World News",
+      "category": "world_news",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "enabled": true
+    },
+    {
+      "name": "Al Jazeera World",
+      "category": "world_news",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "enabled": false
+    }
+  ],
+  "viral_radar_feeds": [
+    {
+      "name": "Google Trends - Sri Lanka",
+      "category": "local_news",
+      "url": "https://trends.google.com/trending/rss?geo=LK",
+      "enabled": false
+    },
+    {
+      "name": "Reddit r/srilanka (Hot)",
+      "category": "local_news",
+      "url": "https://www.reddit.com/r/srilanka/hot/.rss",
+      "enabled": false
+    }
+  ]
+}
+</file>
+
+<file path="manual_input/submit.json">
+{
+  "page": "voj",
+  "headline": "",
+  "post_text": "ඔබේ පුවත හෝ අදහස මෙතනට දමන්න...",
+  "category": "",
+  "photo_override": "",
+  "source_url": ""
+}
+</file>
+
+<file path="src/__init__.py">
+
+</file>
+
+<file path="src/facebook_publisher.py">
+
+</file>
+
+<file path="src/photo_waterfall.py">
+from __future__ import annotations
+
+import io
+import re
+from pathlib import Path
+from typing import Dict, List, Optional, Tuple
+from urllib.parse import urljoin, urlparse
+
+import requests
+from bs4 import BeautifulSoup
+from PIL import Image, ImageFilter
+
+from config import settings
+
+# URL fragments that usually indicate site logos, placeholders, or tracking pixels
+_BAD_IMAGE_PATTERNS = (
+    "logo",
+    "favicon",
+    "placeholder",
+    "default-image",
+    "default_img",
+    "no-image",
+    "avatar",
+    "icon",
+    "lh3.googleusercontent.com",
+    "news.google.com",
+    "gstatic.com",
+)
+
+_IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
+
+_WIKIMEDIA_USER_AGENT = "SriLankaMediaBot/1.0 (https://github.com/sri-lanka-media-bot)"
+
+
+def _http_session(wikimedia: bool = False) -> requests.Session:
+    s = requests.Session()
+    if wikimedia:
+        s.headers.update({"User-Agent": _WIKIMEDIA_USER_AGENT})
+    else:
+        s.headers.update(
+            {
+                "User-Agent": settings.USER_AGENT,
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+                "Accept-Language": "en-US,en;q=0.9",
+            }
+        )
+    return s
+
+
+def _looks_like_bad_url(url: str) -> bool:
+    lower = url.lower()
+    if lower.endswith((".svg", ".gif", ".ico")):
+        return True
+    return any(bad in lower for bad in _BAD_IMAGE_PATTERNS)
+
+
+def resolve_article_url(url: str) -> str:
+    """Follow redirects (including Google News RSS links) to reach the real publisher URL."""
+    if not url:
+        return ""
+    try:
+        session = _http_session()
+        resp = session.get(url, timeout=settings.HTTP_TIMEOUT_SECONDS, allow_redirects=True)
+        final_url = resp.url or url
+        # Some Google News wrappers include a canonical/meta refresh link in HTML
+        if "news.google.com" in urlparse(final_url).netloc:
+            soup = BeautifulSoup(resp.text, "html.parser")
+            for a in soup.find_all("a", href=True):
+                href = a["href"]
+                if href.startswith("http") and "google.com" not in href:
+                    return href
+        return final_url
+    except Exception:
+        return url
+
+
+def _load_image_from_source(source: Optional[str]) -> Optional[Image.Image]:
+    """Load a PIL Image from either a local path or an HTTP(S) URL."""
+    if not source:
+        return None
+
+    p = Path(source)
+    if p.exists() and p.is_file():
+        try:
+            img = Image.open(p)
+            img.load()
+            return img
+        except Exception:
+            return None
+
+    parsed = urlparse(source)
+    if parsed.scheme not in ("http", "https"):
+        return None
+
+    try:
+        is_wiki = "wikimedia.org" in parsed.netloc or "wikipedia.org" in parsed.netloc
+        session = _http_session(wikimedia=is_wiki)
+        resp = session.get(source, timeout=settings.HTTP_TIMEOUT_SECONDS)
+        if resp.status_code != 200:
+            return None
+        content_type = resp.headers.get("Content-Type", "").lower()
+        if "image" not in content_type and not source.lower().endswith(tuple(_IMAGE_EXTS)):
+            return None
+        img = Image.open(io.BytesIO(resp.content))
+        img.load()
+        return img
+    except Exception:
+        return None
+
+
+def validate_photo(
+    source: str,
+    min_width: Optional[int] = None,
+    min_height: Optional[int] = None,
+) -> Tuple[bool, Tuple[int, int]]:
+    """
+    Verify that an image loads cleanly, meets minimum pixel dimensions,
+    and is not a tiny icon or ultra-wide banner.
+    """
+    cfg = settings.load_layout_config()["photo"]
+    min_w = min_width or cfg["min_width"]
+    min_h = min_height or cfg["min_height"]
+
+    if source.startswith(("http://", "https://")) and _looks_like_bad_url(source):
+        return False, (0, 0)
+
+    img = _load_image_from_source(source)
+    if img is None:
+        return False, (0, 0)
+
+    w, h = img.size
+    if w < min_w or h < min_h:
+        return False, (w, h)
+
+    aspect = w / float(h)
+    if aspect > 3.2 or aspect < 0.35:
+        return False, (w, h)
+
+    return True, (w, h)
+
+
+# =====================================================================
+# LAYER 1: Real Article og:image / twitter:image
+# =====================================================================
+def fetch_og_images(article_url: str) -> List[str]:
+    resolved = resolve_article_url(article_url)
+    if not resolved or "news.google.com" in urlparse(resolved).netloc:
+        return []
+
+    found: List[str] = []
+    try:
+        session = _http_session()
+        resp = session.get(resolved, timeout=settings.HTTP_TIMEOUT_SECONDS)
+        if resp.status_code != 200:
+            return []
+
+        soup = BeautifulSoup(resp.text, "html.parser")
+        meta_keys = [
+            ("property", "og:image"),
+            ("property", "og:image:secure_url"),
+            ("name", "twitter:image"),
+            ("name", "twitter:image:src"),
+        ]
+        for attr, val in meta_keys:
+            for tag in soup.find_all("meta", attrs={attr: val}):
+                content = (tag.get("content") or "").strip()
+                if content:
+                    abs_url = urljoin(resolved, content)
+                    if abs_url not in found and not _looks_like_bad_url(abs_url):
+                        found.append(abs_url)
+    except Exception:
+        return []
+
+    return found
+
+
+# =====================================================================
+# LAYER 2: Local High-Res Curated Library (assets/people & assets/topics)
+# =====================================================================
+def _tokenize(text: str) -> set[str]:
+    return {t for t in re.split(r"[^a-z0-9]+", text.lower()) if len(t) >= 2}
+
+
+def find_local_assets(person_query: str = "", topic_query: str = "") -> List[str]:
+    matches: List[Tuple[int, str]] = []
+    search_dirs = [
+        (settings.ASSETS_DIR / "people", _tokenize(person_query), 2),
+        (settings.ASSETS_DIR / "topics", _tokenize(topic_query), 1),
+    ]
+
+    for folder, tokens, weight in search_dirs:
+        if not folder.exists() or not tokens:
+            continue
+        for file in folder.iterdir():
+            if file.is_file() and file.suffix.lower() in _IMAGE_EXTS:
+                file_tokens = _tokenize(file.stem)
+                overlap = len(tokens & file_tokens)
+                if overlap > 0:
+                    matches.append((overlap * weight, str(file)))
+
+    matches.sort(key=lambda item: item[0], reverse=True)
+    return [path for _, path in matches]
+
+
+# =====================================================================
+# LAYER 3: Wikipedia Main Portrait + Wikimedia Commons (Free, No Key)
+# =====================================================================
+def fetch_wikimedia_images(query: str, limit: int = 2) -> List[str]:
+    if not query or not query.strip():
+        return []
+
+    urls: List[str] = []
+    session = _http_session(wikimedia=True)
+
+    # 3A. Wikipedia main page portrait (best hit for public figures & cricketers)
+    try:
+        resp = session.get(
+            "https://en.wikipedia.org/w/api.php",
+            params={
+                "action": "query",
+                "format": "json",
+                "generator": "search",
+                "gsrsearch": query.strip(),
+                "gsrlimit": "3",
+                "prop": "pageimages",
+                "piprop": "thumbnail|original",
+                "pithumbsize": "1200",
+            },
+            timeout=settings.HTTP_TIMEOUT_SECONDS,
+        )
+        if resp.status_code == 200:
+            pages = resp.json().get("query", {}).get("pages", {})
+            for page in sorted(pages.values(), key=lambda x: x.get("index", 999)):
+                img_url = (
+                    page.get("thumbnail", {}).get("source")
+                    or page.get("original", {}).get("source")
+                )
+                if img_url and img_url not in urls and not _looks_like_bad_url(img_url):
+                    urls.append(img_url)
+    except Exception:
+        pass
+
+    # 3B. Wikimedia Commons bitmap search for extra candidates
+    if len(urls) < limit * 2:
+        try:
+            resp = session.get(
+                "https://commons.wikimedia.org/w/api.php",
+                params={
+                    "action": "query",
+                    "format": "json",
+                    "generator": "search",
+                    "gsrnamespace": "6",
+                    "gsrsearch": f"{query.strip()} filetype:bitmap",
+                    "gsrlimit": str(max(limit * 3, 6)),
+                    "prop": "imageinfo",
+                    "iiprop": "url|size|mime",
+                    "iiurlwidth": "1200",
+                },
+                timeout=settings.HTTP_TIMEOUT_SECONDS,
+            )
+            if resp.status_code == 200:
+                pages = resp.json().get("query", {}).get("pages", {})
+                for page in pages.values():
+                    infos = page.get("imageinfo", [])
+                    if not infos:
+                        continue
+                    info = infos[0]
+                    if info.get("mime", "") not in ("image/jpeg", "image/png", "image/webp"):
+                        continue
+                    img_url = info.get("thumburl") or info.get("url")
+                    if img_url and img_url not in urls and not _looks_like_bad_url(img_url):
+                        urls.append(img_url)
+                    if len(urls) >= limit * 2:
+                        break
+        except Exception:
+            pass
+
+    return urls
+
+
+# =====================================================================
+# LAYER 4: Unsplash API (Free Tier, Portrait Orientation)
+# =====================================================================
+def fetch_unsplash_images(query: str, limit: int = 2) -> List[str]:
+    if not settings.UNSPLASH_ACCESS_KEY or not query or not query.strip():
+        return []
+
+    urls: List[str] = []
+    try:
+        session = _http_session()
+        resp = session.get(
+            "https://api.unsplash.com/search/photos",
+            params={
+                "query": query.strip(),
+                "orientation": "portrait",
+                "per_page": max(limit * 2, 4),
+                "content_filter": "high",
+            },
+            headers={"Authorization": f"Client-ID {settings.UNSPLASH_ACCESS_KEY}"},
+            timeout=settings.HTTP_TIMEOUT_SECONDS,
+        )
+        if resp.status_code != 200:
+            return []
+        for item in resp.json().get("results", []):
+            raw_url = item.get("urls", {}).get("regular") or item.get("urls", {}).get("full")
+            if raw_url and raw_url not in urls:
+                urls.append(raw_url)
+            if len(urls) >= limit * 2:
+                break
+    except Exception:
+        return []
+
+    return urls
+
+
+# =====================================================================
+# MAIN 4-LAYER WATERFALL ORCHESTRATOR
+# =====================================================================
+def collect_photo_candidates(
+    article_url: str = "",
+    person_query: str = "",
+    topic_query: str = "",
+    unsplash_query: str = "",
+    max_candidates: int = 3,
+) -> Dict[str, object]:
+    """
+    Run the 4-layer photo waterfall and return up to `max_candidates`
+    verified, high-resolution photo sources.
+    """
+    verified: List[Dict[str, object]] = []
+    seen: set[str] = set()
+
+    def _try_add(source: str, layer: str) -> None:
+        if len(verified) >= max_candidates or source in seen:
+            return
+        seen.add(source)
+        ok, (w, h) = validate_photo(source)
+        if ok:
+            verified.append({"source": source, "layer": layer, "width": w, "height": h})
+
+    # Layer 1: Article og:image
+    if article_url:
+        for url in fetch_og_images(article_url):
+            _try_add(url, "og_image")
+
+    # Layer 2: Local curated library
+    for path in find_local_assets(person_query=person_query, topic_query=topic_query):
+        _try_add(path, "local_library")
+
+    # Layer 3: Wikimedia Commons (real people / cricketers / landmarks)
+    wiki_q = person_query or topic_query
+    if wiki_q and len(verified) < max_candidates:
+        for url in fetch_wikimedia_images(wiki_q, limit=max_candidates):
+            _try_add(url, "wikimedia")
+
+    # Layer 4: Unsplash Portrait Fallback
+    uns_q = unsplash_query or topic_query or "Sri Lanka Colombo"
+    if len(verified) < max_candidates:
+        for url in fetch_unsplash_images(uns_q, limit=max_candidates):
+            _try_add(url, "unsplash")
+
+    candidate_sources = [item["source"] for item in verified]
+    return {
+        "primary": candidate_sources[0] if candidate_sources else None,
+        "candidates": candidate_sources,
+        "details": verified,
+    }
+
+
+# =====================================================================
+# FACE-SAFE SMART CROP & SUBTLE SHARPENING (1080x1350 Clean Impact Photo)
+# =====================================================================
+def prepare_impact_photo(
+    photo_source: str,
+    output_path: Path,
+    width: int = 1080,
+    height: int = 1350,
+    focus_x: float = 0.50,
+    focus_y: float = 0.20,
+    sharpen: bool = True,
+) -> Path:
+    """
+    Crop any photo to exact 1080x1350 using upper-center face-safe framing (focus_y=0.20),
+    apply subtle sharpening, and save a crisp image with NO text or overlays.
+    Used for 'Aththa Katha' clean photos and optional card pre-processing.
+    """
+    img = _load_image_from_source(photo_source)
+    if img is None:
+        raise ValueError(f"Could not load photo from: {photo_source}")
+
+    img = img.convert("RGB")
+    src_w, src_h = img.size
+    target_ratio = width / float(height)
+    src_ratio = src_w / float(src_h)
+
+    if src_ratio > target_ratio:
+        # Image is wider than 4:5 -> crop horizontally around focus_x
+        new_w = int(round(src_h * target_ratio))
+        max_left = max(src_w - new_w, 0)
+        left = int(round(max_left * focus_x))
+        box = (left, 0, left + new_w, src_h)
+    else:
+        # Image is taller than 4:5 -> crop vertically around focus_y (0.20 keeps faces safe)
+        new_h = int(round(src_w / target_ratio))
+        max_top = max(src_h - new_h, 0)
+        top = int(round(max_top * focus_y))
+        box = (0, top, src_w, top + new_h)
+
+    cropped = img.crop(box).resize((width, height), Image.Resampling.LANCZOS)
+
+    if sharpen:
+        cropped = cropped.filter(ImageFilter.UnsharpMask(radius=1.2, percent=110, threshold=3))
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    if output_path.suffix.lower() == ".png":
+        cropped.save(output_path, format="PNG", optimize=True)
+    else:
+        cropped.save(output_path, format="JPEG", quality=94, optimize=True)
+
+    return output_path
+</file>
+
+<file path=".env.example">
+# === AI & IMAGE APIS ===
+GEMINI_API_KEY=your_gemini_api_key_here
+UNSPLASH_ACCESS_KEY=your_unsplash_access_key_here
+
+# === TELEGRAM ===
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+VOJ_CHAT_ID=your_voice_of_justice_chat_id_here
+ATHTHA_CHAT_ID=your_aththa_katha_chat_id_here
+TELEGRAM_WEBHOOK_SECRET=choose_a_long_random_secret_string
+
+# === MINI APP & WORKER (Filled in Phases 8 & 9) ===
+MINI_APP_URL=https://yourusername.github.io/sri-lanka-media-bot/
+CORS_PROXY_URL=https://your-worker.your-subdomain.workers.dev
+
+# === FUTURE FACEBOOK PUBLISHING (Phase 10) ===
+FB_VOJ_PAGE_ID=
+FB_VOJ_PAGE_ACCESS_TOKEN=
+FB_ATHTHA_PAGE_ID=
+FB_ATHTHA_PAGE_ACCESS_TOKEN=
+</file>
+
+<file path=".gitignore">
+# Python & Virtual Environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Local Secrets (NEVER commit .env)
+.env
+
+# Local Preview Outputs
+output/preview/*.png
+output/preview/*.jpg
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+</file>
+
+<file path="requirements.txt">
+google-genai>=1.0.0
+playwright>=1.49.0
+Pillow>=11.0.0
+feedparser>=6.0.11
+beautifulsoup4>=4.12.3
+requests>=2.32.3
+python-dotenv>=1.0.1
+pydantic>=2.10.0
+tzdata>=2024.2
+</file>
+
+<file path=".github/workflows/on_demand_aththa.yml">
+name: On-Demand Aththa Katha Generator
+
+on:
+  repository_dispatch:
+    types: [generate_aththa]
+  workflow_dispatch:
+    inputs:
+      draft_id:
+        description: "8-char draft_id from data/pending_drafts.json"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sri-lanka-media-bot-state
+  cancel-in-progress: false
+
+jobs:
+  generate-aththa-katha:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate Aththa Katha post & clean impact photo
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ATHTHA_CHAT_ID: ${{ secrets.ATHTHA_CHAT_ID }}
+          DRAFT_ID: ${{ github.event.client_payload.draft_id || github.event.inputs.draft_id }}
+        run: |
+          if [ -z "$DRAFT_ID" ]; then
+            echo "Error: draft_id is empty."
+            exit 1
+          fi
+          python -m src.aththa_katha --draft-id "$DRAFT_ID"
+
+      - name: Commit & push API usage state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(state): update api usage after aththa katha [skip ci]"
+            git pull --rebase origin main || true
+            git push
+          fi
+</file>
+
+<file path="config/layout_config.json">
+{
+  "canvas": {
+    "width": 1080,
+    "height": 1350,
+    "device_scale_factor": 2
+  },
+  "photo": {
+    "default_object_position_x": 50,
+    "default_object_position_y": 20,
+    "min_width": 600,
+    "min_height": 400
+  },
+  "logo": {
+    "file": "assets/overlays/logo.png",
+    "x": 54,
+    "y": 48,
+    "width": 120,
+    "height": 120
+  },
+  "tag": {
+    "default_file": "assets/tags/local_news.png",
+    "right": 54,
+    "top": 54,
+    "height": 74,
+    "max_width": 380
+  },
+  "gradient": {
+    "file": "assets/overlays/gradient.png",
+    "height": 700,
+    "default_opacity": 1.0,
+    "fallback_css": "linear-gradient(to bottom, rgba(10, 18, 34, 0) 0%, rgba(10, 18, 34, 0.55) 48%, rgba(8, 15, 28, 0.92) 85%, rgba(6, 12, 24, 0.96) 100%)"
+  },
+  "headline": {
+    "margin_x": 75,
+    "margin_bottom": 80,
+    "max_width": 930,
+    "max_height": 340,
+    "align": "center",
+    "base_font_size": 58,
+    "min_font_size": 36,
+    "line_height": 1.25,
+    "text_shadow": "0 4px 14px rgba(0, 0, 0, 0.65)",
+    "fonts": {
+      "english": {
+        "family": "MontserratBold",
+        "file": "assets/fonts/Montserrat-Bold.ttf",
+        "size_scale": 0.92,
+        "baseline_offset_px": -2
+      }
+    }
+  },
+  "color_presets": {
+    "default": {
+      "label": "Yellow / White (Default)",
+      "base": "#FFFFFF",
+      "highlight": "#FFD400"
+    },
+    "breaking": {
+      "label": "Red / White (Breaking)",
+      "base": "#FFFFFF",
+      "highlight": "#FF3B30"
+    },
+    "positive": {
+      "label": "Green / White (Positive / Cricket)",
+      "base": "#FFFFFF",
+      "highlight": "#34D399"
+    },
+    "business": {
+      "label": "Gold / White (Business)",
+      "base": "#FFFFFF",
+      "highlight": "#F59E0B"
+    },
+    "tech": {
+      "label": "Cyan / White (Tech)",
+      "base": "#FFFFFF",
+      "highlight": "#38BDF8"
+    }
+  }
+}
+</file>
+
+<file path="src/ai_writer.py">
+from __future__ import annotations
+
+import json
+import os
+import re
+import tempfile
+import time
+from pathlib import Path
+from typing import List, Literal, Optional
+
+from google import genai
+from google.genai import types
+from pydantic import BaseModel, Field
+
+from config import settings
+
+CategoryType = Literal[
+    "breaking",
+    "local_news",
+    "world_news",
+    "business",
+    "politics",
+    "cricket",
+    "tech",
+]
+ColorPresetType = Literal["default", "breaking", "positive", "business", "tech"]
+
+
+# =====================================================================
+# STRICT PYDANTIC OUTPUT SCHEMAS
+# =====================================================================
+class GlossaryItem(BaseModel):
+    term: str = Field(description="The technical, economic, legal, or unfamiliar term used in the story.")
+    simple_explanation: str = Field(
+        description="Ultra-simple 1-sentence everyday Sinhala explanation an ordinary Sri Lankan immediately understands."
+    )
+
+
+class VoiceOfJusticeDraft(BaseModel):
+    is_newsworthy: bool = Field(
+        description="False for PR fluff, corporate awards, clickbait, routine political speeches with zero concrete action, or non-Sri-Lanka cricket."
+    )
+    skip_reason: str = Field(
+        default="",
+        description="Short English reason if is_newsworthy is False; empty string if True.",
+    )
+    is_breaking: bool = Field(
+        default=False,
+        description="True ONLY for major urgent breaking news (e.g., sudden policy/fuel/rate change, disaster, major resignation/arrest).",
+    )
+    category: CategoryType = Field(
+        default="local_news",
+        description="Best matching category tag for the card.",
+    )
+    color_preset: ColorPresetType = Field(
+        default="default",
+        description="Headline highlight color mood: default (yellow/white), breaking (red/white), positive (green/white for good news/SL cricket wins), business (gold/white), tech (cyan/white).",
+    )
+    card_headline: str = Field(
+        default="",
+        description="Punchy 10-16 word Sinhala card headline with Natural Mixed English where appropriate, wrapping the 2-3 most impactful words in **...** markup.",
+    )
+    facebook_post: str = Field(
+        default="",
+        description="Detailed, comprehensive Sri Lankan Sinhala Facebook news report (4-6 clear paragraphs, 150-240 words) covering exact locations/cities, dates, figures, who is involved, what happened, and real-life public impact. Never write a 1-sentence headline summary. Do NOT include the glossary block here.",
+    )
+    glossary: List[GlossaryItem] = Field(
+        default_factory=list,
+        description="1-2 hard technical/economic/legal/medical terms explained simply in Sinhala. Return an empty list [] for simple everyday stories.",
+    )
+    person_query: str = Field(
+        default="",
+        description="Full English name of the main public figure or Sri Lankan cricketer in the story (for portrait lookup), or empty string if none.",
+    )
+    topic_query: str = Field(
+        default="",
+        description="2-3 word English topic phrase for local/Wikimedia visual lookup (e.g. 'Colombo Port', 'Central Bank Sri Lanka').",
+    )
+    unsplash_query: str = Field(
+        default="",
+        description="2-3 word clean English visual photography query for Unsplash portrait fallback (e.g. 'cargo ship port', 'Sri Lanka currency').",
+    )
+    aththa_katha_recommended: bool = Field(
+        default=False,
+        description="True if this story has strong public impact/emotion that would make a high-engagement 'ඇත්ත කතා' commentary post.",
+    )
+    aththa_katha_reason: str = Field(
+        default="",
+        description="If aththa_katha_recommended is True, a sharp 1-line Sinhala or English reason why it affects ordinary people; otherwise empty string.",
+    )
+
+
+class ManualCardMeta(BaseModel):
+    category: CategoryType = Field(default="local_news")
+    color_preset: ColorPresetType = Field(default="default")
+    card_headline: str = Field(
+        description="10-16 word card headline based strictly on the user's text, with 2-3 key words wrapped in **...**."
+    )
+    glossary: List[GlossaryItem] = Field(default_factory=list)
+    person_query: str = Field(default="")
+    topic_query: str = Field(default="")
+    unsplash_query: str = Field(default="")
+
+
+# =====================================================================
+# DAILY API CAP TRACKER (ATOMIC JSON WRITE)
+# =====================================================================
+_USAGE_FILE = settings.DATA_DIR / "api_usage.json"
+
+
+def _atomic_write_json(path: Path, data: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(dir=str(path.parent), suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as tmp:
+            json.dump(data, tmp, ensure_ascii=False, indent=2)
+        os.replace(tmp_name, path)
+    except Exception:
+        if os.path.exists(tmp_name):
+            os.remove(tmp_name)
+        raise
+
+
+def _check_and_increment_api_usage() -> int:
+    today = settings.now_sl().strftime("%Y-%m-%d")
+    state = {"date": today, "calls": 0}
+    if _USAGE_FILE.exists():
+        try:
+            loaded = json.loads(_USAGE_FILE.read_text(encoding="utf-8"))
+            if loaded.get("date") == today:
+                state = loaded
+        except Exception:
+            pass
+
+    if state["calls"] >= settings.DAILY_API_CALL_CAP:
+        raise RuntimeError(
+            f"Daily Gemini API call cap reached ({settings.DAILY_API_CALL_CAP} calls for {today})."
+        )
+
+    state["calls"] += 1
+    _atomic_write_json(_USAGE_FILE, state)
+    return state["calls"]
+
+
+# =====================================================================
+# HELPERS: STYLE SAMPLES & CLIENT
+# =====================================================================
+def load_style_samples(file_path: Path, max_chars: int = 3500) -> str:
+    if not file_path.exists():
+        return ""
+    text = file_path.read_text(encoding="utf-8").strip()
+    if not text:
+        return ""
+    return text[:max_chars]
+
+
+def _get_client() -> genai.Client:
+    if not settings.GEMINI_API_KEY:
+        raise ValueError("GEMINI_API_KEY is missing in .env or environment variables.")
+    return genai.Client(api_key=settings.GEMINI_API_KEY)
+
+
+_EXHAUSTED_MODELS: set[str] = set()
+
+
+def _generate_with_retry(
+    client: genai.Client,
+    model: str,
+    contents: str,
+    config: types.GenerateContentConfig,
+    max_retries_per_model: int = 1,
+):
+    """
+    Try the primary model first. On daily quota exhaustion (429 PerDay),
+    immediately skip that model for the rest of the run and fall back to
+    the next free-tier Gemini model. On 503 overload, retry once then fall back.
+    """
+    model_chain: List[str] = [model] + [
+        m for m in settings.GEMINI_FALLBACK_MODELS if m != model
+    ]
+    last_exc: Optional[Exception] = None
+
+    for active_model in model_chain:
+        if active_model in _EXHAUSTED_MODELS:
+            continue
+
+        for attempt in range(max_retries_per_model + 1):
+            try:
+                res = client.models.generate_content(
+                    model=active_model,
+                    contents=contents,
+                    config=config,
+                )
+                if active_model != model:
+                    print(f"  -> Used fallback model: {active_model}")
+                return res
+            except Exception as exc:
+                last_exc = exc
+                err_text = str(exc)
+                err_upper = err_text.upper()
+
+                # Daily quota hit -> don't retry, mark exhausted & jump straight to next model
+                if "429" in err_upper or "RESOURCE_EXHAUSTED" in err_upper:
+                    if "PERDAY" in err_upper or "PER_DAY" in err_upper or "DAILY" in err_upper:
+                        print(f"  -> {active_model} daily quota reached, switching to fallback...")
+                        _EXHAUSTED_MODELS.add(active_model)
+                        break
+                    # Per-minute limit (RPM) -> brief pause then fallback
+                    print(f"  -> {active_model} rate-limited (429), switching to fallback...")
+                    time.sleep(2)
+                    break
+
+                # Temporary server demand spike (503) -> 1 quick retry, then fallback
+                if any(code in err_upper for code in ("503", "UNAVAILABLE", "OVERLOADED")):
+                    if attempt < max_retries_per_model:
+                        print(f"  -> {active_model} busy (retrying in 3s)...")
+                        time.sleep(3)
+                        continue
+                    print(f"  -> {active_model} unavailable, switching to fallback...")
+                    break
+
+                raise
+
+    if last_exc is not None:
+        raise last_exc
+    raise RuntimeError("No available Gemini models: all configured models are marked exhausted.")
+
+
+# Allow ONLY: Sinhala Unicode + ZWJ, basic ASCII/English, common punctuation, and safe symbols/emojis
+_FOREIGN_SCRIPT_RE = re.compile(
+    r"[^\u0D80-\u0DFF\u200D\x20-\x7E\n\r\t‘’“”–—•…💡📰🔥✍️🎨]"
+)
+
+
+def sanitize_sinhala_english(text: str) -> str:
+    """Remove accidental foreign-script characters (Hindi, Tamil, Cyrillic, CJK, etc.) and fix spacing."""
+    if not text:
+        return ""
+    cleaned = _FOREIGN_SCRIPT_RE.sub("", text)
+    # Collapse multiple spaces on the same line while preserving paragraph breaks
+    cleaned = re.sub(r"[ \t]{2,}", " ", cleaned)
+    return cleaned.strip()
+
+
+def format_voj_caption(draft: VoiceOfJusticeDraft, source_name: str = "") -> str:
+    """Assemble the final Sinhala post text + optional Auto-Glossary + source name (no link)."""
+    parts = [draft.facebook_post.strip()]
+
+    if draft.glossary:
+        glossary_lines = ["💡 සරලවම කිව්වොත්:"]
+        for item in draft.glossary[:2]:
+            glossary_lines.append(f"• {item.term} — {item.simple_explanation.strip()}")
+        parts.append("\n".join(glossary_lines))
+
+    if source_name:
+        parts.append(f"📰 Source: {source_name.strip()}")
+
+    return "\n\n".join(p for p in parts if p)
+
+
+# =====================================================================
+# VOICE OF JUSTICE EDITORIAL EVALUATOR & WRITER
+# =====================================================================
+def _build_voj_system_prompt() -> str:
+    samples = load_style_samples(settings.VOJ_STYLE_FILE)
+    style_block = (
+        f"\n\nUSER'S OWN WRITING STYLE SAMPLES (mirror this rhythm, tone, and vocabulary):\n{samples}"
+        if samples
+        else ""
+    )
+
+    return f"""You are the Senior News Editor for "Voice of Justice // යුක්තියේ හඬ", a credible Sri Lankan digital news page.
+
+STRICT EDITORIAL RULES:
+1. QUALITY FILTER:
+   - Set is_newsworthy=False for PR fluff, corporate awards, brand promos, clickbait, celebrity gossip, routine political speeches with zero concrete action, or any cricket news that does NOT involve Sri Lanka.
+   - Set is_newsworthy=True for major Sri Lankan local news (economy, policy, law, society, public impact), major World news with global/SL relevance, and Sri Lanka cricket news.
+2. DETAILED, NATURAL SRI LANKAN SINHALA REPORT (NEVER A SHORT 1-LINE SUMMARY):
+   - Write a thorough, engaging 4–6 paragraph Facebook news report (around 150–240 words) in crisp, natural Sri Lankan Sinhala.
+   - Lead immediately with the main takeaway, then unpack ALL concrete details from the article: exact cities/locations, dates, numbers, official statements, background context, and what it means for ordinary Sri Lankans.
+   - Use short, mobile-friendly paragraphs separated by blank lines so it is easy to read on Facebook.
+3. NATURAL MIXED-LANGUAGE RULE (CRITICAL):
+   - Keep English words that look or sound unnatural when transliterated into Sinhala in pure English—such as global personal names, company/brand names, foreign organizations, technical/financial terms, and acronyms (e.g., "Berkshire Hathaway", "Warren Buffett", "IMF", "iPhone", "Repo Rate", "CBSL", "Tariff").
+   - Apply this naturally in BOTH card_headline and facebook_post.
+   - STRICT SCRIPT RULE: Use ONLY Sri Lankan Sinhala Unicode and standard English (A–Z, 0–9). NEVER output Hindi, Tamil, Malayalam, Arabic, Russian, Chinese, or unknown/garbled words. If you are unsure of a Sinhala spelling, use a simpler common Sinhala word or the standard English word.
+4. FACT-CHECK GUARDRAIL:
+   - NEVER invent numbers, dates, percentages, names, or quotes not explicitly stated in the provided source text.
+5. CARD HEADLINE & HIGHLIGHTING:
+   - card_headline must be 10–16 words, punchy, and easy to read on a 4:5 news card.
+   - Wrap ONLY the 2–3 most impactful words (person's name, key number, or main action) inside **...** (e.g., "... **Warren Buffett** ... **අභාවප්‍රාප්ත වේ**").
+6. AUTO-GLOSSARY RULE:
+   - If the story uses technical, economic, legal, medical, or unfamiliar terms (e.g., Repo Rate, Inflation, Writ, Tariff, IMF EFF), populate glossary with 1–2 ultra-simple everyday Sinhala explanations.
+   - If the story is simple everyday news, leave glossary as [].
+7. ATHTHA KATHA RECOMMENDATION ONLY:
+   - Check if this story strongly affects ordinary Sri Lankans and would make a great public commentary post on "Aththa Katha // ඇත්ත කතා".
+   - Set aththa_katha_recommended=True and write a 1-line aththa_katha_reason if YES; otherwise False and "".{style_block}"""
+
+
+def evaluate_and_draft_voj(
+    title: str,
+    summary: str,
+    source_name: str = "",
+    feed_category: str = "local_news",
+) -> VoiceOfJusticeDraft:
+    """Evaluate a scraped news item and produce a strictly validated VoiceOfJusticeDraft."""
+    client = _get_client()
+
+    user_prompt = (
+        f"Source: {source_name or 'Unknown'}\n"
+        f"Feed Hint Category: {feed_category}\n"
+        f"Article Title: {title}\n\n"
+        f"Article Content / Summary:\n{summary}\n"
+    )
+
+    response = _generate_with_retry(
+        client=client,
+        model=settings.VOJ_GEMINI_MODEL,
+        contents=user_prompt,
+        config=types.GenerateContentConfig(
+            system_instruction=_build_voj_system_prompt(),
+            response_mime_type="application/json",
+            response_schema=VoiceOfJusticeDraft,
+            temperature=0.35,
+        ),
+    )
+    _check_and_increment_api_usage()
+
+    draft = (
+        response.parsed
+        if response.parsed is not None
+        else VoiceOfJusticeDraft.model_validate_json(response.text)
+    )
+    draft.card_headline = sanitize_sinhala_english(draft.card_headline)
+    draft.facebook_post = sanitize_sinhala_english(draft.facebook_post)
+    for item in draft.glossary:
+        item.term = sanitize_sinhala_english(item.term)
+        item.simple_explanation = sanitize_sinhala_english(item.simple_explanation)
+    return draft
+
+
+# =====================================================================
+# MANUAL SUBMISSION HELPER (PRESERVES USER'S OWN WRITING)
+# =====================================================================
+def extract_manual_submission_meta(
+    user_text: str,
+    page_mode: Literal["voj", "aththa"] = "voj",
+    user_headline: str = "",
+) -> ManualCardMeta:
+    """
+    Takes news or commentary written directly by the user and extracts ONLY
+    the visual metadata (card_headline highlights, category, color preset, photo queries, optional glossary)
+    without rewriting the user's post.
+    """
+    client = _get_client()
+
+    prompt = (
+        f"Target Page: {'Voice of Justice (News Card)' if page_mode == 'voj' else 'Aththa Katha (Clean Photo Only)'}\n"
+        f"User Provided Headline (keep exact wording if non-empty, just add **...** around 2-3 key words): {user_headline or '(generate concise 10-15 word headline from user text)'}\n\n"
+        f"User's Written Post:\n{user_text}\n"
+    )
+
+    system = (
+        "You assist a Sri Lankan publisher who wrote their own Sinhala post. "
+        "Do NOT invent facts. Return clean category, color_preset, card_headline (with **...** on 2-3 key words, keeping unnatural English words in English), "
+        "optional glossary (1-2 hard terms only if present, else []), and English photo search queries (person_query, topic_query, unsplash_query)."
+    )
+
+    response = _generate_with_retry(
+        client=client,
+        model=settings.VOJ_GEMINI_MODEL,
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            system_instruction=system,
+            response_mime_type="application/json",
+            response_schema=ManualCardMeta,
+            temperature=0.2,
+        ),
+    )
+    _check_and_increment_api_usage()
+
+    if response.parsed is not None:
+        return response.parsed
+    return ManualCardMeta.model_validate_json(response.text)
+</file>
+
+<file path="src/telegram_client.py">
+from __future__ import annotations
+
+import json
+import time
+from pathlib import Path
+from typing import Any, Dict, List, Optional
+
+import requests
+
+from config import settings
+
+_API_BASE = "https://api.telegram.org/bot{token}/{method}"
+_MAX_PHOTO_CAPTION = 1024
+
+
+def _ensure_token() -> str:
+    if not settings.TELEGRAM_BOT_TOKEN:
+        raise ValueError("TELEGRAM_BOT_TOKEN is missing in .env or environment variables.")
+    return settings.TELEGRAM_BOT_TOKEN
+
+
+def _post_with_retry(
+    method: str,
+    data: Dict[str, Any],
+    files: Optional[Dict[str, Any]] = None,
+    max_retries: int = 3,
+) -> Dict[str, Any]:
+    """Call Telegram Bot API with automatic backoff on 429 rate limits and 5xx errors."""
+    url = _API_BASE.format(token=_ensure_token(), method=method)
+
+    for attempt in range(1, max_retries + 1):
+        try:
+            resp = requests.post(url, data=data, files=files, timeout=30)
+            if resp.status_code == 200:
+                payload = resp.json()
+                if payload.get("ok"):
+                    return payload
+                raise RuntimeError(f"Telegram API returned ok=False: {payload}")
+
+            if resp.status_code == 429:
+                retry_after = 5
+                try:
+                    retry_after = int(resp.json().get("parameters", {}).get("retry_after", 5))
+                except Exception:
+                    pass
+                time.sleep(min(retry_after + 1, 30))
+                continue
+
+            if resp.status_code >= 500 and attempt < max_retries:
+                time.sleep(2 * attempt)
+                continue
+
+            raise RuntimeError(f"Telegram HTTP {resp.status_code}: {resp.text}")
+        except requests.RequestException as exc:
+            if attempt >= max_retries:
+                raise RuntimeError(f"Telegram request failed after {max_retries} attempts: {exc}") from exc
+            time.sleep(2 * attempt)
+
+    raise RuntimeError(f"Telegram call '{method}' exhausted retries.")
+
+
+def _build_voj_keyboard(
+    draft_id: str,
+    aththa_recommended: bool = False,
+) -> Dict[str, Any]:
+    """
+    Build inline buttons respecting Telegram's 64-byte callback_data limit.
+    callback_data format: 'ak:<8-char-draft-id>' (11 bytes total).
+    """
+    ak_label = (
+        "🔥 Write ඇත්ත කතා (Recommended)"
+        if aththa_recommended
+        else "✍️ Write ඇත්ත කතා"
+    )
+    row: List[Dict[str, str]] = [
+        {"text": ak_label, "callback_data": f"ak:{draft_id}"}
+    ]
+
+    # Attach 'Edit Card' button once MINI_APP_URL is configured to a real URL (Phase 9)
+    mini_url = settings.MINI_APP_URL
+    if mini_url and mini_url.startswith("https://") and "yourusername" not in mini_url:
+        sep = "&" if "?" in mini_url else "?"
+        row.append({"text": "🎨 Edit Card", "url": f"{mini_url}{sep}draft={draft_id}"})
+
+    return {"inline_keyboard": [row]}
+
+
+def send_voj_draft(
+    image_path: Path,
+    caption: str,
+    draft_id: str,
+    aththa_recommended: bool = False,
+    aththa_reason: str = "",
+    chat_id: Optional[str] = None,
+) -> Dict[str, Any]:
+    """
+    Send a Voice of Justice 1080x1350 card + Sinhala caption + inline buttons to Telegram.
+    Automatically splits into Photo + Text if the caption exceeds Telegram's 1024-char limit.
+    """
+    target_chat = chat_id or settings.VOJ_CHAT_ID
+    if not target_chat:
+        raise ValueError("VOJ_CHAT_ID is missing in .env or environment variables.")
+
+    full_text = caption.strip()
+
+    keyboard = _build_voj_keyboard(draft_id=draft_id, aththa_recommended=aththa_recommended)
+    reply_markup_json = json.dumps(keyboard, ensure_ascii=False)
+
+    if len(full_text) <= _MAX_PHOTO_CAPTION:
+        with open(image_path, "rb") as img_file:
+            return _post_with_retry(
+                "sendPhoto",
+                data={
+                    "chat_id": target_chat,
+                    "caption": full_text,
+                    "reply_markup": reply_markup_json,
+                },
+                files={"photo": (image_path.name, img_file, "image/png")},
+            )
+
+    # Overflow-safe fallback: send card image first, then full post text + buttons
+    with open(image_path, "rb") as img_file:
+        _post_with_retry(
+            "sendPhoto",
+            data={
+                "chat_id": target_chat,
+                "caption": "📰 Voice of Justice // යුක්තියේ හඬ (Draft)",
+            },
+            files={"photo": (image_path.name, img_file, "image/png")},
+        )
+
+    return _post_with_retry(
+        "sendMessage",
+        data={
+            "chat_id": target_chat,
+            "text": full_text[:4096],
+            "reply_markup": reply_markup_json,
+            "disable_web_page_preview": "true",
+        },
+    )
+
+
+def send_aththa_draft(
+    image_path: Optional[Path],
+    caption: str,
+    chat_id: Optional[str] = None,
+) -> Dict[str, Any]:
+    """Send a clean 1080x1350 impact photo + Aththa Katha commentary (or text-only fallback)."""
+    target_chat = chat_id or settings.ATHTHA_CHAT_ID
+    if not target_chat:
+        raise ValueError("ATHTHA_CHAT_ID is missing in .env or environment variables.")
+
+    full_text = caption.strip()
+
+    if not image_path or not image_path.exists():
+        return _post_with_retry(
+            "sendMessage",
+            data={
+                "chat_id": target_chat,
+                "text": full_text[:4096],
+                "disable_web_page_preview": "true",
+            },
+        )
+
+    mime = "image/png" if image_path.suffix.lower() == ".png" else "image/jpeg"
+
+    if len(full_text) <= _MAX_PHOTO_CAPTION:
+        with open(image_path, "rb") as img_file:
+            return _post_with_retry(
+                "sendPhoto",
+                data={"chat_id": target_chat, "caption": full_text},
+                files={"photo": (image_path.name, img_file, mime)},
+            )
+
+    with open(image_path, "rb") as img_file:
+        _post_with_retry(
+            "sendPhoto",
+            data={"chat_id": target_chat, "caption": "🗣️ ඇත්ත කතා (Clean Impact Photo)"},
+            files={"photo": (image_path.name, img_file, mime)},
+        )
+
+    return _post_with_retry(
+        "sendMessage",
+        data={
+            "chat_id": target_chat,
+            "text": full_text[:4096],
+            "disable_web_page_preview": "true",
+        },
+    )
+</file>
+
+<file path="cloudflare_worker/worker.js">
+const CORS_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type",
+};
+
+function jsonResponse(data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "Content-Type": "application/json", ...CORS_HEADERS },
+  });
+}
+
+function isBlockedHost(hostname) {
+  const h = hostname.toLowerCase();
+  return (
+    h === "localhost" ||
+    h.endsWith(".local") ||
+    h.startsWith("127.") ||
+    h.startsWith("10.") ||
+    h.startsWith("192.168.") ||
+    h.startsWith("169.254.") ||
+    h === "::1"
+  );
+}
+
+async function answerTelegramCallback(token, callbackQueryId, text, showAlert = false) {
+  await fetch(`https://api.telegram.org/bot${token}/answerCallbackQuery`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      callback_query_id: callbackQueryId,
+      text,
+      show_alert: showAlert,
+    }),
+  });
+}
+
+async function triggerAththaWorkflow(env, draftId) {
+  const url = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/dispatches`;
+  return fetch(url, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      Accept: "application/vnd.github+json",
+      "User-Agent": "SriLankaMediaBot-Worker/1.0",
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      event_type: "generate_aththa",
+      client_payload: { draft_id: draftId },
+    }),
+  });
+}
+
+async function handleTelegramWebhook(request, env) {
+  const secretHeader = request.headers.get("X-Telegram-Bot-Api-Secret-Token") || "";
+  if (!env.TELEGRAM_WEBHOOK_SECRET || secretHeader !== env.TELEGRAM_WEBHOOK_SECRET) {
+    return new Response("Unauthorized", { status: 401 });
+  }
+
+  let update;
+  try {
+    update = await request.json();
+  } catch {
+    return new Response("Bad Request", { status: 400 });
+  }
+
+  const cb = update.callback_query;
+  if (!cb || !cb.data) {
+    return jsonResponse({ ok: true, ignored: true });
+  }
+
+  const data = String(cb.data);
+  if (!data.startsWith("ak:")) {
+    await answerTelegramCallback(env.TELEGRAM_BOT_TOKEN, cb.id, "Unknown action.");
+    return jsonResponse({ ok: true });
+  }
+
+  const draftId = data.slice(3).trim();
+  if (!/^[a-f0-9]{6,16}$/i.test(draftId)) {
+    await answerTelegramCallback(env.TELEGRAM_BOT_TOKEN, cb.id, "Invalid draft ID.", true);
+    return jsonResponse({ ok: false, error: "invalid_draft_id" });
+  }
+
+  const ghResp = await triggerAththaWorkflow(env, draftId);
+  if (ghResp.ok) {
+    await answerTelegramCallback(
+      env.TELEGRAM_BOT_TOKEN,
+      cb.id,
+      "✍️ Generating ඇත්ත කතා... Check your Aththa chat in ~30s!"
+    );
+    return jsonResponse({ ok: true, triggered: draftId });
+  }
+
+  const errText = await ghResp.text();
+  console.error("GitHub dispatch failed:", ghResp.status, errText);
+  await answerTelegramCallback(
+    env.TELEGRAM_BOT_TOKEN,
+    cb.id,
+    `⚠️ Failed to trigger workflow (HTTP ${ghResp.status}).`,
+    true
+  );
+  return jsonResponse({ ok: false, status: ghResp.status });
+}
+
+async function handleImageProxy(urlObj) {
+  const target = urlObj.searchParams.get("url") || "";
+  let parsed;
+  try {
+    parsed = new URL(target);
+  } catch {
+    return new Response("Invalid URL", { status: 400, headers: CORS_HEADERS });
+  }
+
+  if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+    return new Response("Unsupported protocol", { status: 400, headers: CORS_HEADERS });
+  }
+  if (isBlockedHost(parsed.hostname)) {
+    return new Response("Blocked host", { status: 403, headers: CORS_HEADERS });
+  }
+
+  const isWiki =
+    parsed.hostname.includes("wikimedia.org") || parsed.hostname.includes("wikipedia.org");
+  const ua = isWiki
+    ? "SriLankaMediaBot/1.0 (https://github.com/sri-lanka-media-bot)"
+    : "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36";
+
+  const upstream = await fetch(parsed.toString(), {
+    headers: { "User-Agent": ua },
+    redirect: "follow",
+  });
+
+  if (!upstream.ok) {
+    return new Response("Upstream image fetch failed", {
+      status: upstream.status,
+      headers: CORS_HEADERS,
+    });
+  }
+
+  const contentType = upstream.headers.get("Content-Type") || "image/jpeg";
+  if (!contentType.toLowerCase().startsWith("image/")) {
+    return new Response("Not an image", { status: 415, headers: CORS_HEADERS });
+  }
+
+  return new Response(upstream.body, {
+    status: 200,
+    headers: {
+      "Content-Type": contentType,
+      "Cache-Control": "public, max-age=3600",
+      ...CORS_HEADERS,
+    },
+  });
+}
+
+async function handleGetDraft(urlObj, env) {
+  const draftId = (urlObj.searchParams.get("id") || "").trim();
+  if (!/^[a-f0-9]{6,16}$/i.test(draftId)) {
+    return jsonResponse({ error: "Invalid draft id" }, 400);
+  }
+
+  const rawUrl = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/data/pending_drafts.json?ref=main`;
+  const ghResp = await fetch(rawUrl, {
+    headers: {
+      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      Accept: "application/vnd.github.raw+json",
+      "User-Agent": "SriLankaMediaBot-Worker/1.0",
+      "Cache-Control": "no-cache",
+    },
+    cf: { cacheTtl: 0, cacheEverything: false },
+  });
+
+  if (!ghResp.ok) {
+    return new Response(JSON.stringify({ error: "Could not load drafts from GitHub" }), {
+      status: ghResp.status,
+      headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
+    });
+  }
+
+  const store = await ghResp.json();
+  const draft = store?.drafts?.[draftId];
+  if (!draft) {
+    return new Response(JSON.stringify({ error: "Draft not found" }), {
+      status: 404,
+      headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
+    });
+  }
+
+  return new Response(
+    JSON.stringify({
+      draft_id: draft.draft_id || draftId,
+      card_headline: draft.card_headline || "",
+      category: draft.category || "local_news",
+      color_preset: draft.color_preset || "default",
+      photo_candidates: draft.photo_candidates || [],
+      source_name: draft.source_name || "",
+    }),
+    {
+      status: 200,
+      headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
+    }
+  );
+}
+
+export default {
+  async fetch(request, env) {
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: CORS_HEADERS });
+    }
+
+    const urlObj = new URL(request.url);
+
+    if (request.method === "POST" && (urlObj.pathname === "/webhook" || urlObj.pathname === "/")) {
+      return handleTelegramWebhook(request, env);
+    }
+
+    if (request.method === "GET" && urlObj.pathname === "/proxy") {
+      return handleImageProxy(urlObj);
+    }
+
+    if (request.method === "GET" && urlObj.pathname === "/draft") {
+      return handleGetDraft(urlObj, env);
+    }
+
+    return jsonResponse({ ok: true, service: "sri-lanka-media-bot-worker" });
+  },
+};
+</file>
+
+<file path="src/aththa_katha.py">
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+from typing import Literal, Optional
+
+from google.genai import types
+from pydantic import BaseModel, Field
+
+from config import settings
+from src.ai_writer import (
+    _check_and_increment_api_usage,
+    _generate_with_retry,
+    _get_client,
+    load_style_samples,
+    sanitize_sinhala_english,
+)
+from src.photo_waterfall import collect_photo_candidates, prepare_impact_photo
+from src.scraper import get_pending_draft
+from src.telegram_client import send_aththa_draft
+
+
+class AththaKathaDraft(BaseModel):
+    public_impact_analysis: str = Field(
+        description="Brief internal analysis (2-3 sentences) of how this event actually impacts ordinary Sri Lankans in real life."
+    )
+    tone_verdict: Literal["positive", "critical", "balanced"] = Field(
+        description="positive if genuinely good news for citizens; critical if harmful/unfair/mismanaged; balanced if mixed."
+    )
+    facebook_post: str = Field(
+        description="Sharp, natural spoken Sri Lankan Sinhala commentary post (4-6 punchy paragraphs) for 'Aththa Katha // ඇත්ත කතා'. Keep unnatural-in-Sinhala English terms/names in English. End with a natural engagement question for readers."
+    )
+    fallback_photo_query: str = Field(
+        default="",
+        description="2-3 word English visual query in case saved photos are unavailable.",
+    )
+
+
+def _build_aththa_system_prompt() -> str:
+    samples = load_style_samples(settings.ATHTHA_STYLE_FILE)
+    style_block = (
+        f"\n\nUSER'S OWN 'ATHTHA KATHA' STYLE SAMPLES (mirror this spoken rhythm and voice):\n{samples}"
+        if samples
+        else ""
+    )
+
+    return f"""You are the voice behind "Aththa Katha // ඇත්ත කතා", a sharp, honest, grounded Sri Lankan public commentary Facebook page.
+
+STRICT EDITORIAL RULES:
+1. RESEARCH-FIRST IMPACT ANALYSIS:
+   - Before writing, evaluate how this event genuinely affects ordinary Sri Lankans (cost of living, jobs, rights, public services, safety, future).
+2. DYNAMIC, HONEST TONE (NO LAZY CLICHÉS):
+   - If the news is genuinely GOOD for ordinary people -> write with an encouraging, positive, grounded vibe (give credit where it's genuinely due).
+   - If the news is BAD, unfair, or hurts the public -> call it out directly, honestly, and fearlessly based on real facts and public impact.
+   - NEVER use repetitive lazy clichés, partisan propaganda, or unverified personal defamation. Stick strictly to verified facts in the provided story.
+3. NATURAL SPOKEN SRI LANKAN SINHALA:
+   - Write in conversational, sharp spoken Sinhala—the way a smart, observant Sri Lankan actually talks, NOT stiff newsreader or Google-Translate Sinhala.
+   - Keep English words that look or sound unnatural in Sinhala in pure English (e.g., IMF, Repo Rate, CBSL, Tax, Tariff, global names, brands).
+4. STRUCTURE & ENGAGEMENT:
+   - Open with a strong 1–2 line hook that stops people scrolling.
+   - Unpack the real-life impact in 3–5 short, mobile-friendly paragraphs.
+   - Close with a genuine, thought-provoking question that invites Sri Lankans to share their view in the comments.{style_block}"""
+
+
+def generate_aththa_commentary(
+    title: str,
+    summary: str,
+    source_name: str = "",
+) -> AththaKathaDraft:
+    """Generate a research-first Aththa Katha commentary post for a specific story."""
+    client = _get_client()
+
+    user_prompt = (
+        f"News Source: {source_name or 'Unknown'}\n"
+        f"Story Headline: {title}\n\n"
+        f"Verified Story Details:\n{summary}\n"
+    )
+
+    response = _generate_with_retry(
+        client=client,
+        model=settings.ATHTHA_GEMINI_MODEL,
+        contents=user_prompt,
+        config=types.GenerateContentConfig(
+            system_instruction=_build_aththa_system_prompt(),
+            response_mime_type="application/json",
+            response_schema=AththaKathaDraft,
+            temperature=0.55,
+        ),
+    )
+    _check_and_increment_api_usage()
+
+    draft = (
+        response.parsed
+        if response.parsed is not None
+        else AththaKathaDraft.model_validate_json(response.text)
+    )
+    draft.facebook_post = sanitize_sinhala_english(draft.facebook_post)
+    return draft
+
+
+def _select_clean_photo(draft_record: dict, fallback_query: str) -> Optional[Path]:
+    """
+    Build a crisp 1080x1350 clean impact photo (NO text, NO logo, NO badge).
+    Tries saved candidates -> story waterfall -> broad Sri Lanka fallback.
+    Returns None instead of crashing if all remote downloads fail.
+    """
+    candidates = list(draft_record.get("photo_candidates") or [])
+    out_path = settings.PREVIEW_DIR / f"aththa_{draft_record.get('draft_id', 'draft')}.jpg"
+
+    for source in candidates:
+        try:
+            return prepare_impact_photo(source, out_path)
+        except Exception as exc:
+            print(f"[aththa] Saved photo skipped ({exc})")
+
+    # Pass 2: fresh 4-layer waterfall for this story
+    res = collect_photo_candidates(
+        person_query=draft_record.get("person_query", ""),
+        topic_query=draft_record.get("topic_query", ""),
+        unsplash_query=fallback_query or draft_record.get("unsplash_query", "") or "Sri Lanka Colombo",
+        max_candidates=3,
+    )
+    for source in res.get("candidates", []):  # type: ignore[union-attr]
+        try:
+            return prepare_impact_photo(source, out_path)
+        except Exception as exc:
+            print(f"[aththa] Waterfall photo skipped ({exc})")
+
+    # Pass 3: guaranteed broad Sri Lanka fallback (Wikimedia/Unsplash)
+    broad = collect_photo_candidates(
+        topic_query="Colombo",
+        unsplash_query="Sri Lanka",
+        max_candidates=2,
+    )
+    for source in broad.get("candidates", []):  # type: ignore[union-attr]
+        try:
+            return prepare_impact_photo(source, out_path)
+        except Exception:
+            continue
+
+    print("[aththa] Warning: no impact photo could be downloaded; sending text-only draft.")
+    return None
+
+
+def run_aththa_for_draft(draft_id: str, dry_run: bool = False) -> None:
+    record = get_pending_draft(draft_id)
+    if not record:
+        raise ValueError(f"Draft ID '{draft_id}' not found in data/pending_drafts.json.")
+
+    print(f"[aththa] Generating ඇත්ත කතා for draft_id={draft_id}: {record.get('title')}")
+    commentary = generate_aththa_commentary(
+        title=record.get("title", ""),
+        summary=record.get("summary") or record.get("facebook_post", ""),
+        source_name=record.get("source_name", ""),
+    )
+
+    photo_path = _select_clean_photo(record, commentary.fallback_photo_query)
+    caption = commentary.facebook_post.strip()
+
+    if dry_run:
+        print(f"[DRY-RUN Aththa] Tone: {commentary.tone_verdict}")
+        print(f"[DRY-RUN Aththa] Impact: {commentary.public_impact_analysis}")
+        print(f"[DRY-RUN Aththa] Clean Photo Saved: {photo_path}")
+        print(f"\n--- ඇත්ත කතා POST ---\n{caption}\n")
+        return
+
+    send_aththa_draft(image_path=photo_path, caption=caption)
+    print(f"[aththa] Sent ඇත්ත කතා draft to Telegram! (draft_id={draft_id})")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Human-triggered Aththa Katha generator")
+    parser.add_argument("--draft-id", required=True, help="8-char draft ID from pending_drafts.json")
+    parser.add_argument("--dry-run", action="store_true", help="Preview locally without sending to Telegram.")
+    args = parser.parse_args()
+
+    run_aththa_for_draft(draft_id=args.draft_id.strip(), dry_run=args.dry_run)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyboardInterrupt:
+        sys.exit(0)
+</file>
+
+<file path="src/card_renderer.py">
+from __future__ import annotations
+
+import base64
+from contextlib import ExitStack
+import html
+import io
+import mimetypes
+import re
+from pathlib import Path
+from typing import Optional, Tuple
+from urllib.parse import urlparse
+
+from PIL import Image
+from playwright.sync_api import Browser, sync_playwright
+
+from config import settings
+
+
+HIGHLIGHT_RE = re.compile(r"\*\*(.*?)\*\*")
+SINHALA_RE = re.compile(r"[\u0D80-\u0DFF]")
+
+
+def _render_unicode_segment(text: str, highlight: bool = False) -> str:
+    chunks = []
+    for word in re.split(r"(\s+)", text):
+        if not word:
+            continue
+        if word.isspace():
+            chunks.append(html.escape(word))
+        else:
+            css_class = "si" if SINHALA_RE.search(word) else "en"
+            chunks.append(
+                f'<span class="{css_class}">{html.escape(word)}</span>'
+            )
+
+    rendered = "".join(chunks)
+    return f'<span class="hl">{rendered}</span>' if highlight else rendered
+
+
+def build_unicode_headline_html(headline_markup: str) -> str:
+    result = []
+    last_idx = 0
+    for match in HIGHLIGHT_RE.finditer(headline_markup):
+        if match.start() > last_idx:
+            result.append(
+                _render_unicode_segment(headline_markup[last_idx:match.start()])
+            )
+        result.append(_render_unicode_segment(match.group(1), True))
+        last_idx = match.end()
+    if last_idx < len(headline_markup):
+        result.append(_render_unicode_segment(headline_markup[last_idx:]))
+    return "".join(result)
+
+
+def _file_to_data_uri(path: Path) -> Optional[str]:
+    if not path.exists() or not path.is_file():
+        return None
+    mime, _ = mimetypes.guess_type(str(path))
+    if not mime:
+        mime = "application/octet-stream"
+    encoded = base64.b64encode(path.read_bytes()).decode("ascii")
+    return f"data:{mime};base64,{encoded}"
+
+
+def _trimmed_png_data_uri(path: Path) -> Optional[str]:
+    """
+    Auto-trim empty transparent padding around logo.png and tag PNGs
+    so they always render at their exact intended visual size.
+    """
+    if not path.exists() or not path.is_file():
+        return None
+    try:
+        img = Image.open(path).convert("RGBA")
+        bbox = img.getbbox()
+        if bbox:
+            img = img.crop(bbox)
+        buf = io.BytesIO()
+        img.save(buf, format="PNG")
+        encoded = base64.b64encode(buf.getvalue()).decode("ascii")
+        return f"data:image/png;base64,{encoded}"
+    except Exception:
+        return _file_to_data_uri(path)
+
+
+def _inspect_gradient(path: Path, default_height: int) -> Tuple[Optional[str], int]:
+    """
+    If gradient.png was exported as a full 4:5 canvas (e.g. 1080x1350),
+    render it at full 1350px height instead of squishing it into the bottom.
+    """
+    if not path.exists() or not path.is_file():
+        return None, max(default_height, 850)
+    try:
+        with Image.open(path) as img:
+            w, h = img.size
+        # Full-canvas portrait overlay -> span full 1350px height
+        if w > 0 and (h / float(w)) >= 1.05:
+            return _file_to_data_uri(path), 1350
+        # Bottom-strip gradient -> make sure it's tall enough to cover 4-line headlines
+        return _file_to_data_uri(path), max(default_height, 850)
+    except Exception:
+        return _file_to_data_uri(path), max(default_height, 850)
+
+
+def _sanitize_photo_source(photo_source: Optional[str]) -> str:
+    """Accept a safe http(s) URL or local file path and return a CSS-safe URI."""
+    if not photo_source:
+        return ""
+    candidate = photo_source.strip()
+    local_path = Path(candidate)
+    if local_path.exists() and local_path.is_file():
+        return _file_to_data_uri(local_path) or ""
+
+    parsed = urlparse(candidate)
+    if parsed.scheme in ("http", "https") and parsed.netloc:
+        return candidate.replace('"', "%22").replace("'", "%27").replace(")", "%29")
+    return ""
+
+
+def _resolve_colors(
+    cfg: dict,
+    category: str,
+    preset: Optional[str] = None,
+    base_color: Optional[str] = None,
+    highlight_color: Optional[str] = None,
+) -> tuple[str, str]:
+    presets = cfg["color_presets"]
+    chosen_key = preset or settings.CATEGORY_DEFAULT_PRESET.get(category, "default")
+    chosen = presets.get(chosen_key, presets["default"])
+    return (
+        base_color or chosen["base"],
+        highlight_color or chosen["highlight"],
+    )
+
+
+def render_news_card(
+    headline_markup: str,
+    output_path: Path,
+    photo_source: Optional[str] = None,
+    category: str = settings.DEFAULT_CATEGORY,
+    color_preset: Optional[str] = None,
+    base_color: Optional[str] = None,
+    highlight_color: Optional[str] = None,
+    object_pos_x: Optional[int] = None,
+    object_pos_y: Optional[int] = None,
+    browser: Optional[Browser] = None,
+) -> Path:
+    """
+    Render a Voice of Justice news card at 2x Retina supersampling and downsample
+    cleanly to an exact 1080x1350 PNG.
+    """
+    cfg = settings.load_layout_config()
+    canvas = cfg["canvas"]
+    photo_cfg = cfg["photo"]
+    logo_cfg = cfg["logo"]
+    tag_cfg = cfg["tag"]
+    grad_cfg = cfg["gradient"]
+    hl_cfg = cfg["headline"]
+
+    en_font_uri = _file_to_data_uri(settings.BASE_DIR / hl_cfg["fonts"]["english"]["file"])
+    if not en_font_uri:
+        raise FileNotFoundError(
+            "Missing required font in assets/fonts/ (Montserrat-Bold.ttf)."
+        )
+
+    logo_uri = _trimmed_png_data_uri(settings.BASE_DIR / logo_cfg["file"])
+    tag_uri = _trimmed_png_data_uri(settings.get_tag_path(category))
+    gradient_uri, gradient_height = _inspect_gradient(
+        settings.BASE_DIR / grad_cfg["file"], grad_cfg["height"]
+    )
+    photo_uri = _sanitize_photo_source(photo_source)
+
+    base_hex, hl_hex = _resolve_colors(cfg, category, color_preset, base_color, highlight_color)
+    pos_x = object_pos_x if object_pos_x is not None else photo_cfg["default_object_position_x"]
+    pos_y = object_pos_y if object_pos_y is not None else photo_cfg["default_object_position_y"]
+
+    headline_html = build_unicode_headline_html(headline_markup)
+
+    tag_label = html.escape(category.replace("_", " ").upper())
+    tag_block = (
+        f'<img class="tag-img" src="{tag_uri}" alt="{tag_label}" />'
+        if tag_uri
+        else f'<div class="tag-fallback">{tag_label}</div>'
+    )
+    logo_block = (
+        f'<img class="logo-img" src="{logo_uri}" alt="Logo" />'
+        if logo_uri
+        else ""
+    )
+    gradient_block = (
+        f'<img class="gradient-img" src="{gradient_uri}" alt="" />'
+        if gradient_uri
+        else '<div class="gradient-fallback"></div>'
+    )
+    photo_block = (
+        f'<img class="bg-photo" src="{photo_uri}" alt="" />'
+        if photo_uri
+        else '<div class="bg-fallback"></div>'
+    )
+
+    en_scale = hl_cfg["fonts"]["english"]["size_scale"]
+    en_offset = hl_cfg["fonts"]["english"]["baseline_offset_px"]
+
+    page_html = f"""<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  @font-face {{
+    font-family: 'MontserratBold';
+    src: url('{en_font_uri}') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+  }}
+
+  * {{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }}
+
+  html, body {{
+    width: {canvas['width']}px;
+    height: {canvas['height']}px;
+    overflow: hidden;
+    background: #0b1324;
+  }}
+
+  .card {{
+    position: relative;
+    width: {canvas['width']}px;
+    height: {canvas['height']}px;
+    overflow: hidden;
+    background: #0b1324;
+  }}
+
+  .bg-photo {{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: {pos_x}% {pos_y}%;
+    z-index: 1;
+  }}
+
+  .bg-fallback {{
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 30%, #263859 0%, #0b1324 80%);
+    z-index: 1;
+  }}
+
+  .gradient-img {{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: {gradient_height}px;
+    object-fit: fill;
+    opacity: {grad_cfg['default_opacity']};
+    z-index: 2;
+  }}
+
+  .gradient-fallback {{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: {gradient_height}px;
+    background: {grad_cfg['fallback_css']};
+    opacity: {grad_cfg['default_opacity']};
+    z-index: 2;
+  }}
+
+  .logo-img {{
+    position: absolute;
+    left: {logo_cfg['x']}px;
+    top: {logo_cfg['y']}px;
+    width: {logo_cfg['width']}px;
+    height: {logo_cfg['height']}px;
+    object-fit: contain;
+    z-index: 4;
+  }}
+
+  .tag-img {{
+    position: absolute;
+    right: {tag_cfg['right']}px;
+    top: {tag_cfg['top']}px;
+    height: {tag_cfg['height']}px;
+    max-width: {tag_cfg['max_width']}px;
+    object-fit: contain;
+    z-index: 4;
+  }}
+
+  .tag-fallback {{
+    position: absolute;
+    right: {tag_cfg['right']}px;
+    top: {tag_cfg['top']}px;
+    height: {tag_cfg['height']}px;
+    padding: 0 28px;
+    border-radius: 999px;
+    background: #0f2347;
+    color: #FFD400;
+    font-family: 'MontserratBold', sans-serif;
+    font-size: 30px;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 4;
+  }}
+
+  .headline-wrap {{
+    position: absolute;
+    left: {hl_cfg['margin_x']}px;
+    right: {hl_cfg['margin_x']}px;
+    bottom: {hl_cfg['margin_bottom']}px;
+    max-width: {hl_cfg['max_width']}px;
+    margin: 0 auto;
+    text-align: {hl_cfg['align']};
+    z-index: 5;
+  }}
+
+  #headline {{
+    font-size: {hl_cfg['base_font_size']}px;
+    line-height: {hl_cfg['line_height']};
+    color: {base_hex};
+    text-shadow: {hl_cfg['text_shadow']};
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }}
+
+  #headline .si {{
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-weight: 800;
+  }}
+
+  #headline .en {{
+    font-family: 'MontserratBold', sans-serif;
+    font-size: {en_scale}em;
+    position: relative;
+    top: {en_offset}px;
+  }}
+
+  #headline .hl {{
+    color: {hl_hex};
+  }}
+</style>
+</head>
+<body>
+  <div class="card">
+    {photo_block}
+    {gradient_block}
+    {logo_block}
+    {tag_block}
+    <div class="headline-wrap">
+      <div id="headline">{headline_html}</div>
+    </div>
+  </div>
+  <script>
+    (function fitHeadline() {{
+      const el = document.getElementById('headline');
+      const maxH = {hl_cfg['max_height']};
+      const minSize = {hl_cfg['min_font_size']};
+      let size = {hl_cfg['base_font_size']};
+      while (el.scrollHeight > maxH && size > minSize) {{
+        size -= 2;
+        el.style.fontSize = size + 'px';
+      }}
+    }})();
+  </script>
+</body>
+</html>
+"""
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
+    with ExitStack() as stack:
+        if browser is None:
+            p = stack.enter_context(sync_playwright())
+            browser = p.chromium.launch()
+            stack.callback(browser.close)
+
+        page = browser.new_page(
+            viewport={"width": canvas["width"], "height": canvas["height"]},
+            device_scale_factor=canvas["device_scale_factor"],
+        )
+        stack.callback(page.close)
+        page.set_content(page_html, wait_until="networkidle")
+        page.evaluate("document.fonts.ready")
+        raw_png = page.screenshot(type="png")
+
+    # Downsample 2x Retina render cleanly to exact 1080x1350 pixels
+    with Image.open(io.BytesIO(raw_png)) as img:
+        if img.size != (canvas["width"], canvas["height"]):
+            img = img.resize((canvas["width"], canvas["height"]), Image.Resampling.LANCZOS)
+        img.save(output_path, format="PNG", optimize=True)
+
+    return output_path
+</file>
+
+<file path="src/main.py">
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+from typing import Optional
+
+from playwright.sync_api import sync_playwright
+
+from config import settings
+from src.ai_writer import (
+    evaluate_and_draft_voj,
+    extract_manual_submission_meta,
+    format_voj_caption,
+)
+from src.card_renderer import render_news_card
+from src.photo_waterfall import collect_photo_candidates, prepare_impact_photo
+from src.scraper import (
+    fetch_article_body,
+    fetch_fresh_articles,
+    mark_article_seen,
+    save_pending_draft,
+)
+from src.telegram_client import send_aththa_draft, send_voj_draft
+
+
+def run_automated_pipeline(
+    dry_run: bool = False,
+    limit: int = settings.MAX_ARTICLES_PER_RUN,
+    ignore_quiet_hours: bool = False,
+) -> None:
+    quiet = settings.is_quiet_hours() and not ignore_quiet_hours
+    print(
+        f"[main] Starting Voice of Justice pipeline | SL Time: "
+        f"{settings.now_sl().strftime('%Y-%m-%d %H:%M %Z')} | Dry-Run: {dry_run} | Quiet Hours: {quiet}"
+    )
+
+    articles = fetch_fresh_articles(max_items=max(settings.MAX_CANDIDATES_TO_SCORE, limit * 3))
+    print(f"[main] Scraped {len(articles)} fresh candidate articles.")
+
+    delivered = 0
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        try:
+            for idx, article in enumerate(articles, start=1):
+                if delivered >= limit:
+                    break
+
+                print(f"\n[{idx}/{len(articles)}] Evaluating: {article.title} ({article.source_name})")
+                full_body = fetch_article_body(article.url, fallback_summary=article.summary)
+                try:
+                    draft = evaluate_and_draft_voj(
+                        title=article.title,
+                        summary=full_body,
+                        source_name=article.source_name,
+                        feed_category=article.feed_category,
+                    )
+                except Exception as exc:
+                    print(f"  -> AI evaluation failed: {exc}")
+                    continue
+
+                if not draft.is_newsworthy:
+                    print(f"  -> Skipped (not newsworthy): {draft.skip_reason}")
+                    if not dry_run:
+                        mark_article_seen(article.url, article.title, article.source_name)
+                    continue
+
+                if quiet and not draft.is_breaking:
+                    print("  -> Skipped during quiet hours (non-breaking).")
+                    continue
+
+                # 4-Layer Crisp Photo Waterfall
+                photo_res = collect_photo_candidates(
+                    article_url=article.url,
+                    person_query=draft.person_query,
+                    topic_query=draft.topic_query,
+                    unsplash_query=draft.unsplash_query,
+                    max_candidates=3,
+                )
+                primary_photo: Optional[str] = photo_res["primary"]  # type: ignore[assignment]
+                print(f"  -> Photo candidates found: {len(photo_res['candidates'])} (primary: {primary_photo})")
+
+                # Pre-crop & sharpen primary photo if found
+                render_source: Optional[str] = None
+                if primary_photo:
+                    cropped_path = settings.PREVIEW_DIR / f"crop_{idx}.jpg"
+                    try:
+                        prepare_impact_photo(primary_photo, cropped_path)
+                        render_source = str(cropped_path)
+                    except Exception as exc:
+                        print(f"  -> Crop warning (falling back to raw photo): {exc}")
+                        render_source = primary_photo
+
+                # Render 2x Retina 1080x1350 card
+                card_path = settings.PREVIEW_DIR / f"voj_card_{idx}.png"
+                render_news_card(
+                    headline_markup=draft.card_headline,
+                    output_path=card_path,
+                    photo_source=render_source,
+                    category=draft.category,
+                    color_preset="default",
+                    browser=browser,
+                )
+
+                # Source name ONLY (no URL link)
+                caption = format_voj_caption(draft, source_name=article.source_name)
+
+                if dry_run:
+                    print(f"  -> [DRY-RUN] Card saved: {card_path}")
+                    print(f"  -> [DRY-RUN] Category: {draft.category} | Preset: {draft.color_preset}")
+                    print(f"  -> [DRY-RUN] Aththa Recommended: {draft.aththa_katha_recommended} ({draft.aththa_katha_reason})")
+                    print(f"  -> [DRY-RUN] Caption:\n{caption}\n")
+                    delivered += 1
+                    continue
+
+                # Save short draft ID + top 3 candidates before sending buttons
+                draft_id = save_pending_draft(
+                    {
+                        "title": article.title,
+                        "summary": article.summary,
+                        "source_name": article.source_name,
+                        "category": draft.category,
+                        "color_preset": draft.color_preset,
+                        "card_headline": draft.card_headline,
+                        "facebook_post": draft.facebook_post,
+                        "photo_candidates": photo_res["candidates"],
+                        "person_query": draft.person_query,
+                        "topic_query": draft.topic_query,
+                        "unsplash_query": draft.unsplash_query,
+                        "aththa_katha_recommended": draft.aththa_katha_recommended,
+                        "aththa_katha_reason": draft.aththa_katha_reason,
+                    }
+                )
+
+                # Deliver to Telegram, and ONLY mark seen after confirmed delivery
+                try:
+                    send_voj_draft(
+                        image_path=card_path,
+                        caption=caption,
+                        draft_id=draft_id,
+                        aththa_recommended=draft.aththa_katha_recommended,
+                        aththa_reason=draft.aththa_katha_reason,
+                    )
+                    mark_article_seen(article.url, article.title, article.source_name)
+                    delivered += 1
+                    print(f"  -> Sent to Telegram! (draft_id={draft_id})")
+                except Exception as exc:
+                    print(f"  -> Telegram delivery failed (article NOT marked seen): {exc}")
+        finally:
+            browser.close()
+
+    print(f"\n[main] Pipeline finished. Delivered: {delivered}/{limit}")
+
+
+def run_manual_submission(dry_run: bool = False) -> None:
+    submit_file = settings.MANUAL_INPUT_DIR / "submit.json"
+    if not submit_file.exists():
+        raise FileNotFoundError(f"Manual submission file not found: {submit_file}")
+
+    payload = json.loads(submit_file.read_text(encoding="utf-8"))
+    page_mode = (payload.get("page") or "voj").strip().lower()
+    post_text = (payload.get("post_text") or "").strip()
+    user_headline = (payload.get("headline") or "").strip()
+    user_category = (payload.get("category") or "").strip()
+    photo_override = (payload.get("photo_override") or "").strip()
+    source_name = (payload.get("source_name") or "").strip()
+
+    if not post_text:
+        raise ValueError("manual_input/submit.json has empty 'post_text'.")
+
+    meta = extract_manual_submission_meta(
+        user_text=post_text,
+        page_mode="aththa" if page_mode == "aththa" else "voj",
+        user_headline=user_headline,
+    )
+    category = user_category or meta.category
+
+    if photo_override:
+        candidates = [photo_override]
+        primary_photo: Optional[str] = photo_override
+    else:
+        photo_res = collect_photo_candidates(
+            person_query=meta.person_query,
+            topic_query=meta.topic_query,
+            unsplash_query=meta.unsplash_query,
+            max_candidates=3,
+        )
+        candidates = photo_res["candidates"]  # type: ignore[assignment]
+        primary_photo = photo_res["primary"]  # type: ignore[assignment]
+
+    # Assemble caption with user's exact text + optional glossary + source name only
+    parts = [post_text]
+    if page_mode == "voj" and meta.glossary:
+        g_lines = ["💡 සරලවම කිව්වොත්:"]
+        for item in meta.glossary[:2]:
+            g_lines.append(f"• {item.term} — {item.simple_explanation.strip()}")
+        parts.append("\n".join(g_lines))
+    if source_name:
+        parts.append(f"📰 Source: {source_name}")
+    caption = "\n\n".join(parts)
+
+    if page_mode == "aththa":
+        if not primary_photo:
+            raise RuntimeError("No photo found for Aththa Katha manual submission. Set 'photo_override' in submit.json.")
+        out_img = settings.PREVIEW_DIR / "manual_aththa.jpg"
+        prepare_impact_photo(primary_photo, out_img)
+        if dry_run:
+            print(f"[DRY-RUN Manual Aththa] Saved clean photo: {out_img}\n\n{caption}")
+            return
+        send_aththa_draft(image_path=out_img, caption=caption)
+        print("[manual] Sent clean Aththa Katha draft to Telegram!")
+        return
+
+    # Voice of Justice manual card
+    render_source = None
+    if primary_photo:
+        crop_path = settings.PREVIEW_DIR / "manual_crop.jpg"
+        prepare_impact_photo(primary_photo, crop_path)
+        render_source = str(crop_path)
+
+    out_card = settings.PREVIEW_DIR / "manual_voj_card.png"
+    render_news_card(
+        headline_markup=meta.card_headline,
+        output_path=out_card,
+        photo_source=render_source,
+        category=category,
+        color_preset=meta.color_preset,
+    )
+
+    if dry_run:
+        print(f"[DRY-RUN Manual VOJ] Saved card: {out_card}\n\n{caption}")
+        return
+
+    draft_id = save_pending_draft(
+        {
+            "title": user_headline or meta.card_headline,
+            "summary": post_text,
+            "source_name": source_name or "Manual Submission",
+            "category": category,
+            "color_preset": meta.color_preset,
+            "card_headline": meta.card_headline,
+            "facebook_post": post_text,
+            "photo_candidates": candidates,
+            "person_query": meta.person_query,
+            "topic_query": meta.topic_query,
+            "unsplash_query": meta.unsplash_query,
+            "aththa_katha_recommended": False,
+            "aththa_katha_reason": "",
+        }
+    )
+    send_voj_draft(image_path=out_card, caption=caption, draft_id=draft_id)
+    print(f"[manual] Sent Voice of Justice manual draft to Telegram! (draft_id={draft_id})")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Sri Lanka Social Media Automation Pipeline")
+    parser.add_argument("--dry-run", action="store_true", help="Render locally to output/preview without sending to Telegram.")
+    parser.add_argument("--limit", type=int, default=settings.MAX_ARTICLES_PER_RUN, help="Max drafts to generate in this run.")
+    parser.add_argument("--manual", action="store_true", help="Process manual_input/submit.json instead of RSS feeds.")
+    parser.add_argument("--ignore-quiet-hours", action="store_true", help="Bypass Asia/Colombo quiet hours (useful for testing).")
+    args = parser.parse_args()
+
+    if args.manual:
+        run_manual_submission(dry_run=args.dry_run)
+    else:
+        run_automated_pipeline(
+            dry_run=args.dry_run,
+            limit=args.limit,
+            ignore_quiet_hours=args.ignore_quiet_hours,
+        )
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyboardInterrupt:
+        sys.exit(0)
+</file>
+
+<file path="src/scraper.py">
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+import tempfile
+import uuid
+from dataclasses import dataclass
+from difflib import SequenceMatcher
+from pathlib import Path
+from typing import Any, Dict, List, Optional
+from urllib.parse import urlparse, urlunparse
+
+import requests
+import feedparser
+from bs4 import BeautifulSoup
+
+from config import settings
+
+_STOP_WORDS = {
+    "the", "a", "an", "in", "on", "at", "to", "for", "of", "and", "or", "is",
+    "are", "was", "were", "be", "by", "with", "from", "as", "that", "this",
+    "it", "has", "have", "had", "will", "over", "after", "amid", "says", "said",
+    "new", "sri", "lanka", "lankan",
+}
+
+_MAX_SEEN_HISTORY = 1500
+_MAX_PENDING_DRAFTS = 250
+
+
+@dataclass
+class ScrapedArticle:
+    title: str
+    summary: str
+    url: str
+    source_name: str
+    feed_category: str
+    published: str = ""
+
+
+# =====================================================================
+# ATOMIC JSON STATE HELPERS
+# =====================================================================
+def atomic_write_json(path: Path, data: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(dir=str(path.parent), suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as tmp:
+            json.dump(data, tmp, ensure_ascii=False, indent=2)
+        os.replace(tmp_name, path)
+    except Exception:
+        if os.path.exists(tmp_name):
+            os.remove(tmp_name)
+        raise
+
+
+def load_json_file(path: Path, default: Any) -> Any:
+    if not path.exists():
+        return default
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+# =====================================================================
+# URL NORMALIZATION & HEADLINE SIMILARITY DEDUPLICATION
+# =====================================================================
+def normalize_url(url: str) -> str:
+    if not url:
+        return ""
+    parsed = urlparse(url.strip())
+    clean_path = parsed.path.rstrip("/")
+    return urlunparse((parsed.scheme.lower(), parsed.netloc.lower(), clean_path, "", "", ""))
+
+
+def _headline_tokens(text: str) -> set[str]:
+    words = re.findall(r"[a-z0-9\u0D80-\u0DFF]+", text.lower())
+    return {w for w in words if len(w) > 2 and w not in _STOP_WORDS}
+
+
+def headline_similarity(title_a: str, title_b: str) -> float:
+    if not title_a or not title_b:
+        return 0.0
+
+    # Fast exact match after basic normalization
+    clean_a = re.sub(r"[^a-z0-9\u0D80-\u0DFF]+", " ", title_a.lower()).strip()
+    clean_b = re.sub(r"[^a-z0-9\u0D80-\u0DFF]+", " ", title_b.lower()).strip()
+    if clean_a == clean_b:
+        return 1.0
+
+    tokens_a = _headline_tokens(title_a)
+    tokens_b = _headline_tokens(title_b)
+    if not tokens_a or not tokens_b:
+        return 0.0
+
+    intersection = len(tokens_a & tokens_b)
+    union = len(tokens_a | tokens_b)
+    min_len = min(len(tokens_a), len(tokens_b))
+
+    jaccard = intersection / float(union)
+    overlap = intersection / float(min_len) if min_len >= 3 else 0.0
+    fuzzy = SequenceMatcher(None, clean_a, clean_b).ratio()
+
+    # Catch reworded headlines from different outlets covering the exact same event
+    return max(jaccard, overlap * 0.85, fuzzy)
+
+
+def _clean_html(raw_html: str) -> str:
+    if not raw_html:
+        return ""
+    text = BeautifulSoup(raw_html, "html.parser").get_text(separator=" ", strip=True)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+# =====================================================================
+# SEEN ARTICLES STATE (MARKED ONLY AFTER CONFIRMED DELIVERY)
+# =====================================================================
+def load_seen_articles() -> List[Dict[str, str]]:
+    data = load_json_file(settings.SEEN_ARTICLES_FILE, {"articles": []})
+    return data.get("articles", [])
+
+
+def is_duplicate_article(url: str, title: str, seen_list: List[Dict[str, str]]) -> bool:
+    norm_url = normalize_url(url)
+    url_hash = hashlib.sha256(norm_url.encode("utf-8")).hexdigest()[:16] if norm_url else ""
+
+    for item in seen_list:
+        if url_hash and item.get("url_hash") == url_hash:
+            return True
+        prev_title = item.get("title", "")
+        if prev_title and headline_similarity(title, prev_title) >= settings.SIMILARITY_THRESHOLD:
+            return True
+    return False
+
+
+def mark_article_seen(url: str, title: str, source_name: str = "") -> None:
+    seen = load_seen_articles()
+    norm_url = normalize_url(url)
+    url_hash = hashlib.sha256(norm_url.encode("utf-8")).hexdigest()[:16] if norm_url else ""
+
+    seen.append(
+        {
+            "url_hash": url_hash,
+            "url": norm_url,
+            "title": title.strip(),
+            "source_name": source_name.strip(),
+            "seen_at": settings.now_sl().isoformat(),
+        }
+    )
+    # Keep state file compact over time
+    if len(seen) > _MAX_SEEN_HISTORY:
+        seen = seen[-_MAX_SEEN_HISTORY:]
+
+    atomic_write_json(settings.SEEN_ARTICLES_FILE, {"articles": seen})
+
+
+# =====================================================================
+# PENDING DRAFTS STORE (SHORT ID FOR 64-BYTE TELEGRAM CALLBACK LIMIT)
+# =====================================================================
+def save_pending_draft(record: Dict[str, Any]) -> str:
+    """
+    Save draft metadata + top 3 candidate photo URLs under a compact 8-char ID.
+    Used by 'Write ඇත්ත කතා' button handler (Phase 8) & Mini App editor (Phase 9).
+    """
+    store: Dict[str, Any] = load_json_file(settings.PENDING_DRAFTS_FILE, {"drafts": {}})
+    drafts: Dict[str, Any] = store.get("drafts", {})
+
+    draft_id = uuid.uuid4().hex[:8]
+    record_copy = dict(record)
+    record_copy["draft_id"] = draft_id
+    record_copy["created_at"] = settings.now_sl().isoformat()
+    drafts[draft_id] = record_copy
+
+    # Prune oldest drafts if over cap
+    if len(drafts) > _MAX_PENDING_DRAFTS:
+        keys = list(drafts.keys())[-_MAX_PENDING_DRAFTS:]
+        drafts = {k: drafts[k] for k in keys}
+
+    atomic_write_json(settings.PENDING_DRAFTS_FILE, {"drafts": drafts})
+    return draft_id
+
+
+def get_pending_draft(draft_id: str) -> Optional[Dict[str, Any]]:
+    store = load_json_file(settings.PENDING_DRAFTS_FILE, {"drafts": {}})
+    return store.get("drafts", {}).get(draft_id)
+
+
+# =====================================================================
+# RSS FEED SCRAPER
+# =====================================================================
+def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> List[ScrapedArticle]:
+    feeds_cfg = settings.load_feeds_config()
+    all_feeds = feeds_cfg.get("rss_feeds", []) + feeds_cfg.get("viral_radar_feeds", [])
+    enabled_feeds = [f for f in all_feeds if f.get("enabled")]
+
+    seen_history = load_seen_articles()
+    batch_items: List[ScrapedArticle] = []
+    batch_seen_proxy: List[Dict[str, str]] = list(seen_history)
+
+    for feed in enabled_feeds:
+        feed_url = feed.get("url", "").strip()
+        feed_name = feed.get("name", "Unknown").strip()
+        feed_cat = feed.get("category", settings.DEFAULT_CATEGORY).strip()
+        if not feed_url:
+            continue
+
+        try:
+            parsed = feedparser.parse(feed_url, request_headers={"User-Agent": settings.USER_AGENT})
+        except Exception as exc:
+            print(f"[scraper] Warning: failed to fetch {feed_name}: {exc}")
+            continue
+
+        # Take up to 4 newest entries per feed so one noisy feed doesn't crowd out others
+        for entry in parsed.entries[:4]:
+            title = _clean_html(entry.get("title", ""))
+            link = (entry.get("link") or "").strip()
+            summary = _clean_html(entry.get("summary") or entry.get("description") or "")
+            published = (entry.get("published") or entry.get("updated") or "").strip()
+
+            if not title or not link:
+                continue
+
+            # Clean Google News "Title - Publisher" suffix to extract real publisher name
+            source_name = feed_name
+            if "Google News" in feed_name and " - " in title:
+                title_part, pub_part = title.rsplit(" - ", 1)
+                if len(pub_part) <= 45:
+                    title = title_part.strip()
+                    source_name = pub_part.strip()
+
+            if is_duplicate_article(link, title, batch_seen_proxy):
+                continue
+
+            article = ScrapedArticle(
+                title=title,
+                summary=summary or title,
+                url=link,
+                source_name=source_name,
+                feed_category=feed_cat,
+                published=published,
+            )
+            batch_items.append(article)
+            batch_seen_proxy.append(
+                {
+                    "url_hash": hashlib.sha256(normalize_url(link).encode("utf-8")).hexdigest()[:16],
+                    "title": title,
+                }
+            )
+
+            if len(batch_items) >= max_items:
+                return batch_items
+
+    return batch_items
+
+
+# =====================================================================
+# FULL ARTICLE BODY EXTRACTOR (GIVES GEMINI REAL DETAILS, CITIES, FACTS)
+# =====================================================================
+def fetch_article_body(url: str, fallback_summary: str = "", max_chars: int = 3800) -> str:
+    """Fetch the full article paragraphs so Gemini can write a detailed news report."""
+    if not url:
+        return fallback_summary
+    try:
+        resp = requests.get(
+            url,
+            headers={"User-Agent": settings.USER_AGENT},
+            timeout=8,
+            allow_redirects=True,
+        )
+        if resp.status_code != 200 or "news.google.com" in urlparse(resp.url).netloc:
+            return fallback_summary
+
+        soup = BeautifulSoup(resp.text, "html.parser")
+        for tag in soup(["script", "style", "noscript", "header", "footer", "nav", "aside"]):
+            tag.decompose()
+
+        container = soup.find("article") or soup.find("main") or soup.body
+        if not container:
+            return fallback_summary
+
+        paragraphs: List[str] = []
+        for p in container.find_all("p"):
+            txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
+            if len(txt) >= 45 and not txt.lower().startswith(("copyright", "all rights reserved", "subscribe")):
+                paragraphs.append(txt)
+
+        full_text = "\n\n".join(paragraphs).strip()
+        if len(full_text) > len(fallback_summary):
+            return full_text[:max_chars]
+    except Exception:
+        pass
+    return fallback_summary
+</file>
+
+<file path=".github/workflows/news_pipeline.yml">
+name: Voice of Justice Pipeline
+
+on:
+  schedule:
+    # Daytime: 6:00 AM – 11:00 PM SLST (every 15 mins)
+    - cron: '30,45 0 * * *'
+    - cron: '*/15 1-16 * * *'
+    - cron: '0,15,30 17 * * *'
+    # Nighttime: 12:00 AM – 5:00 AM SLST (hourly — breaking news only)
+    - cron: '30 18-23 * * *'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max drafts to send in this run"
+        required: false
+        default: "4"
+      ignore_quiet_hours:
+        description: "Bypass Asia/Colombo quiet hours? (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sri-lanka-media-bot-state
+  cancel-in-progress: false
+
+jobs:
+  run-voj-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Install Playwright Chromium
+        run: playwright install --with-deps chromium
+
+      - name: Run Voice of Justice pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          VOJ_CHAT_ID: ${{ secrets.VOJ_CHAT_ID }}
+          ATHTHA_CHAT_ID: ${{ secrets.ATHTHA_CHAT_ID }}
+          MINI_APP_URL: ${{ secrets.MINI_APP_URL }}
+          CORS_PROXY_URL: ${{ secrets.CORS_PROXY_URL }}
+        run: |
+          LIMIT="${{ github.event.inputs.limit || '4' }}"
+          EXTRA_FLAGS=""
+          if [ "${{ github.event.inputs.ignore_quiet_hours }}" = "true" ]; then
+            EXTRA_FLAGS="--ignore-quiet-hours"
+          fi
+          python -m src.main --limit "$LIMIT" $EXTRA_FLAGS
+
+      - name: Commit & push updated state files
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(state): update seen articles & pending drafts [skip ci]"
+            git pull --rebase origin main || true
+            git push
+          else
+            echo "No state changes to commit."
+          fi
+</file>
+
+<file path="config/settings.py">
+from __future__ import annotations
+
+import json
+import os
+from datetime import datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from dotenv import load_dotenv
+
+# --- Base Paths ---
+BASE_DIR = Path(__file__).resolve().parent.parent
+CONFIG_DIR = BASE_DIR / "config"
+ASSETS_DIR = BASE_DIR / "assets"
+DATA_DIR = BASE_DIR / "data"
+OUTPUT_DIR = BASE_DIR / "output"
+PREVIEW_DIR = OUTPUT_DIR / "preview"
+MANUAL_INPUT_DIR = BASE_DIR / "manual_input"
+
+# Load local .env if present (GitHub Actions injects env vars directly)
+load_dotenv(BASE_DIR / ".env")
+
+# --- Timezone & Quiet Hours (Asia/Colombo, UTC+5:30) ---
+TIMEZONE_NAME = "Asia/Colombo"
+TZ = ZoneInfo(TIMEZONE_NAME)
+QUIET_HOURS_ENABLED = True
+QUIET_START_HOUR = 23  # 11:00 PM SL time
+QUIET_END_HOUR = 6     # 06:00 AM SL time (non-breaking drafts skipped in this window)
+
+# --- AI Model Routing (Swap to paid model in 1 line anytime) ---
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
+# Swap to "gemini-4-hydrogen" when you upgrade to a paid Gemini tier
+VOJ_GEMINI_MODEL = os.getenv("VOJ_GEMINI_MODEL", "gemini-3.6-flash")
+ATHTHA_GEMINI_MODEL = os.getenv("ATHTHA_GEMINI_MODEL", "gemini-3.6-flash")
+GEMINI_FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+
+# --- Rate Limits & Safety Caps ---
+MAX_ARTICLES_PER_RUN = 4          # Max Voice of Justice drafts sent per scheduled run
+MAX_CANDIDATES_TO_SCORE = 12      # Max scraped RSS items evaluated by Gemini per run
+DAILY_API_CALL_CAP = 40           # Hard daily safety cap on Gemini calls
+SIMILARITY_THRESHOLD = 0.45       # Headline word-overlap deduplication threshold
+
+# --- Image Waterfall & APIs ---
+UNSPLASH_ACCESS_KEY = os.getenv("UNSPLASH_ACCESS_KEY", "").strip()
+HTTP_TIMEOUT_SECONDS = 15
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+
+# --- Telegram & Hosting URLs ---
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+VOJ_CHAT_ID = os.getenv("VOJ_CHAT_ID", "").strip()
+ATHTHA_CHAT_ID = os.getenv("ATHTHA_CHAT_ID", "").strip()
+TELEGRAM_WEBHOOK_SECRET = os.getenv("TELEGRAM_WEBHOOK_SECRET", "").strip()
+MINI_APP_URL = os.getenv("MINI_APP_URL", "").strip()
+CORS_PROXY_URL = os.getenv("CORS_PROXY_URL", "").strip()
+
+# --- Future Facebook Graph API ---
+FB_VOJ_PAGE_ID = os.getenv("FB_VOJ_PAGE_ID", "").strip()
+FB_VOJ_PAGE_ACCESS_TOKEN = os.getenv("FB_VOJ_PAGE_ACCESS_TOKEN", "").strip()
+FB_ATHTHA_PAGE_ID = os.getenv("FB_ATHTHA_PAGE_ID", "").strip()
+FB_ATHTHA_PAGE_ACCESS_TOKEN = os.getenv("FB_ATHTHA_PAGE_ACCESS_TOKEN", "").strip()
+
+# --- State Files ---
+SEEN_ARTICLES_FILE = DATA_DIR / "seen_articles.json"
+PENDING_DRAFTS_FILE = DATA_DIR / "pending_drafts.json"
+VOJ_STYLE_FILE = ASSETS_DIR / "style_samples" / "voice_of_justice_samples.txt"
+ATHTHA_STYLE_FILE = ASSETS_DIR / "style_samples" / "aththa_katha_samples.txt"
+
+# --- Category Tags & Default Color Preset Mapping ---
+VALID_CATEGORIES = {
+    "breaking": "assets/tags/breaking.png",
+    "local_news": "assets/tags/local_news.png",
+    "world_news": "assets/tags/world_news.png",
+    "business": "assets/tags/business.png",
+    "politics": "assets/tags/politics.png",
+    "cricket": "assets/tags/cricket.png",
+    "tech": "assets/tags/tech.png",
+}
+DEFAULT_CATEGORY = "local_news"
+
+CATEGORY_DEFAULT_PRESET = {
+    "breaking": "default",
+    "local_news": "default",
+    "world_news": "default",
+    "business": "default",
+    "politics": "default",
+    "cricket": "default",
+    "tech": "default",
+}
+
+
+def load_layout_config() -> dict:
+    with open(CONFIG_DIR / "layout_config.json", "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def load_feeds_config() -> dict:
+    with open(CONFIG_DIR / "feeds.json", "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def get_tag_path(category: str) -> Path:
+    rel = VALID_CATEGORIES.get(category, VALID_CATEGORIES[DEFAULT_CATEGORY])
+    path = BASE_DIR / rel
+    if not path.exists():
+        return BASE_DIR / VALID_CATEGORIES[DEFAULT_CATEGORY]
+    return path
+
+
+def now_sl() -> datetime:
+    return datetime.now(TZ)
+
+
+def is_quiet_hours() -> bool:
+    if not QUIET_HOURS_ENABLED:
+        return False
+    hour = now_sl().hour
+    if QUIET_START_HOUR > QUIET_END_HOUR:
+        return hour >= QUIET_START_HOUR or hour < QUIET_END_HOUR
+    return QUIET_START_HOUR <= hour < QUIET_END_HOUR
+</file>
+
+<file path="mini_app/app.js">
+const WORKER_BASE = "https://sri-lanka-media-bot.randunuyasarathna123.workers.dev";
+const W = 1080;
+const H = 1350;
+
+const canvas = document.getElementById("cardCanvas");
+const ctx = canvas.getContext("2d");
+const statusEl = document.getElementById("status");
+const photoStrip = document.getElementById("photoStrip");
+const fileInput = document.getElementById("fileInput");
+const headlineInput = document.getElementById("headlineInput");
+const categorySelect = document.getElementById("categorySelect");
+const zoomRange = document.getElementById("zoomRange");
+const zoomVal = document.getElementById("zoomVal");
+const fontRange = document.getElementById("fontRange");
+const fontVal = document.getElementById("fontVal");
+const downloadBtn = document.getElementById("downloadBtn");
+const canvasWrap = document.getElementById("canvasWrap");
+
+const state = {
+  photoImg: null,
+  logoImg: null,
+  gradientImg: null,
+  tagImg: null,
+  zoom: 1.0,
+  offsetX: 0,
+  offsetY: 0,
+  headline: "ශ්‍රී ලංකාවේ **නව ආර්ථික** තීරණය අද ප්‍රකාශයට",
+  category: "local_news",
+  baseColor: "#FFFFFF",
+  highlightColor: "#FFD400",
+  fontSize: 82,
+  draftId: "custom",
+};
+
+function setStatus(msg) {
+  statusEl.textContent = msg;
+}
+
+function loadImage(src, useCors = true) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    if (useCors) img.crossOrigin = "anonymous";
+    img.onload = () => resolve(img);
+    img.onerror = (e) => reject(e);
+    img.src = src;
+  });
+}
+
+// Auto-trim transparent padding around logo & tag PNGs (mirrors Python renderer)
+function trimTransparentImage(img) {
+  const tmp = document.createElement("canvas");
+  tmp.width = img.width;
+  tmp.height = img.height;
+  const tctx = tmp.getContext("2d");
+  tctx.drawImage(img, 0, 0);
+  const { data, width, height } = tctx.getImageData(0, 0, tmp.width, tmp.height);
+
+  let minX = width, minY = height, maxX = 0, maxY = 0, found = false;
+  for (let y = 0; y < height; y++) {
+    for (let x = 0; x < width; x++) {
+      if (data[(y * width + x) * 4 + 3] > 5) {
+        if (x < minX) minX = x;
+        if (x > maxX) maxX = x;
+        if (y < minY) minY = y;
+        if (y > maxY) maxY = y;
+        found = true;
+      }
+    }
+  }
+  if (!found) return img;
+
+  const cw = maxX - minX + 1;
+  const ch = maxY - minY + 1;
+  const cropped = document.createElement("canvas");
+  cropped.width = cw;
+  cropped.height = ch;
+  cropped.getContext("2d").drawImage(tmp, minX, minY, cw, ch, 0, 0, cw, ch);
+  return cropped;
+}
+
+function proxiedUrl(url) {
+  if (!url || url.startsWith("data:") || url.startsWith("blob:") || url.startsWith("./")) {
+    return url;
+  }
+  return `${WORKER_BASE}/proxy?url=${encodeURIComponent(url)}`;
+}
+
+async function loadCategoryTag(category) {
+  try {
+    const img = await loadImage(`./assets/branding/tags/${category}.png`, false);
+    state.tagImg = trimTransparentImage(img);
+  } catch {
+    state.tagImg = null;
+  }
+  render();
+}
+
+async function setPhotoFromUrl(url) {
+  setStatus("Loading photo...");
+  try {
+    state.photoImg = await loadImage(proxiedUrl(url), true);
+    state.zoom = 1.0;
+    state.offsetX = 0;
+    state.offsetY = 0;
+    zoomRange.value = 100;
+    zoomVal.textContent = "100%";
+    setStatus("Ready");
+    render();
+  } catch {
+    setStatus("Photo blocked — try another or upload");
+  }
+}
+
+function addCandidateThumbs(urls) {
+  // Remove old thumbs (keep upload button)
+  photoStrip.querySelectorAll(".thumb").forEach((el) => el.remove());
+
+  urls.forEach((url, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "thumb" + (idx === 0 ? " active" : "");
+    const img = document.createElement("img");
+    img.src = proxiedUrl(url);
+    btn.appendChild(img);
+
+    btn.addEventListener("click", () => {
+      photoStrip.querySelectorAll(".thumb").forEach((t) => t.classList.remove("active"));
+      btn.classList.add("active");
+      setPhotoFromUrl(url);
+    });
+    photoStrip.insertBefore(btn, photoStrip.lastElementChild);
+  });
+}
+
+function drawCoverPhoto() {
+  const img = state.photoImg;
+  if (!img) {
+    const grad = ctx.createRadialGradient(W / 2, H * 0.3, 40, W / 2, H * 0.3, 900);
+    grad.addColorStop(0, "#263859");
+    grad.addColorStop(1, "#0b1324");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, W, H);
+    return;
+  }
+
+  const baseScale = Math.max(W / img.width, H / img.height);
+  const scale = baseScale * state.zoom;
+  const dw = img.width * scale;
+  const dh = img.height * scale;
+
+  // Clamp pan so no black edges show
+  const maxX = Math.max(0, (dw - W) / 2);
+  const maxY = Math.max(0, (dh - H) / 2);
+  state.offsetX = Math.max(-maxX, Math.min(maxX, state.offsetX));
+  state.offsetY = Math.max(-maxY, Math.min(maxY, state.offsetY));
+
+  const dx = (W - dw) / 2 + state.offsetX;
+  const dy = (H - dh) / 2 + state.offsetY;
+  ctx.drawImage(img, dx, dy, dw, dh);
+}
+
+function drawGradient() {
+  if (state.gradientImg) {
+    const gw = state.gradientImg.width;
+    const gh = state.gradientImg.height;
+    const drawH = gw > 0 && gh / gw >= 1.05 ? H : 850;
+    ctx.drawImage(state.gradientImg, 0, H - drawH, W, drawH);
+  } else {
+    const g = ctx.createLinearGradient(0, H - 850, 0, H);
+    g.addColorStop(0, "rgba(0,0,0,0)");
+    g.addColorStop(0.5, "rgba(0,0,0,0.68)");
+    g.addColorStop(1, "rgba(0,0,0,0.96)");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, H - 850, W, 850);
+  }
+}
+
+function drawLogoAndTag() {
+  if (state.logoImg) {
+    const maxW = 140;
+    const maxH = 140;
+    const ratio = Math.min(maxW / state.logoImg.width, maxH / state.logoImg.height);
+    ctx.drawImage(state.logoImg, 48, 44, state.logoImg.width * ratio, state.logoImg.height * ratio);
+  }
+
+  if (state.tagImg) {
+    const targetH = 74;
+    const ratio = Math.min(340 / state.tagImg.width, targetH / state.tagImg.height);
+    const tw = state.tagImg.width * ratio;
+    const th = state.tagImg.height * ratio;
+    ctx.drawImage(state.tagImg, W - 48 - tw, 52, tw, th);
+  }
+}
+
+function isSinhalaText(str) {
+  return /[\u0D80-\u0DFF]/.test(str);
+}
+
+function tokenizeHeadline(markup) {
+  const tokens = [];
+  const parts = String(markup || "").split(/(\*\*.*?\*\*)/g);
+
+  for (const part of parts) {
+    if (!part) continue;
+    const isHighlight = part.startsWith("**") && part.endsWith("**") && part.length > 4;
+    const clean = isHighlight ? part.slice(2, -2) : part;
+
+    const words = clean.split(/(\s+)/);
+    for (const word of words) {
+      if (!word) continue;
+      if (/^\s+$/.test(word)) {
+        tokens.push({ text: " ", script: "en", highlight: isHighlight, isSpace: true });
+        continue;
+      }
+      tokens.push({
+        text: word,
+        script: isSinhalaText(word) ? "si" : "en",
+        highlight: isHighlight,
+        isSpace: false,
+      });
+    }
+  }
+  return tokens;
+}
+
+function setTokenFont(tok, baseSize) {
+  if (tok.script === "si") {
+    ctx.font = `800 ${Math.round(baseSize * 0.88)}px "Noto Sans Sinhala", sans-serif`;
+  } else {
+    ctx.font = `700 ${Math.round(baseSize * 0.84)}px "MontserratBold", sans-serif`;
+  }
+}
+
+function drawHeadline() {
+  const tokens = tokenizeHeadline(state.headline);
+  const maxWidth = W - 128;
+  const baseSize = state.fontSize;
+  const lineHeight = baseSize * 1.28;
+
+  const lines = [];
+  let currentLine = [];
+  let currentWidth = 0;
+
+  for (const tok of tokens) {
+    setTokenFont(tok, baseSize);
+    const w = ctx.measureText(tok.text).width;
+
+    if (currentWidth + w > maxWidth && currentLine.length > 0 && !tok.isSpace) {
+      lines.push(currentLine);
+      currentLine = [tok];
+      currentWidth = w;
+    } else {
+      if (currentLine.length === 0 && tok.isSpace) continue;
+      currentLine.push(tok);
+      currentWidth += w;
+    }
+  }
+  if (currentLine.length > 0) lines.push(currentLine);
+
+  const bottomMargin = 72;
+  const totalHeight = lines.length * lineHeight;
+  let y = H - bottomMargin - totalHeight + baseSize * 0.9;
+
+  ctx.save();
+  ctx.shadowColor = "rgba(0, 0, 0, 0.72)";
+  ctx.shadowBlur = 18;
+  ctx.shadowOffsetY = 4;
+  ctx.textBaseline = "alphabetic";
+
+  for (const line of lines) {
+    let lineW = 0;
+    for (const tok of line) {
+      setTokenFont(tok, baseSize);
+      lineW += ctx.measureText(tok.text).width;
+    }
+
+    let x = (W - lineW) / 2;
+    for (const tok of line) {
+      setTokenFont(tok, baseSize);
+      ctx.fillStyle = tok.highlight ? state.highlightColor : state.baseColor;
+      ctx.fillText(tok.text, x, y);
+      x += ctx.measureText(tok.text).width;
+    }
+    y += lineHeight;
+  }
+  ctx.restore();
+}
+
+function render() {
+  ctx.clearRect(0, 0, W, H);
+  drawCoverPhoto();
+  drawGradient();
+  drawLogoAndTag();
+  drawHeadline();
+}
+
+// Drag-to-pan on canvas (touch + mouse)
+let dragging = false;
+let lastX = 0;
+let lastY = 0;
+
+canvasWrap.addEventListener("pointerdown", (e) => {
+  dragging = true;
+  lastX = e.clientX;
+  lastY = e.clientY;
+  canvasWrap.setPointerCapture(e.pointerId);
+});
+
+canvasWrap.addEventListener("pointermove", (e) => {
+  if (!dragging || !state.photoImg) return;
+  const rect = canvasWrap.getBoundingClientRect();
+  const scaleFactor = W / rect.width;
+  state.offsetX += (e.clientX - lastX) * scaleFactor;
+  state.offsetY += (e.clientY - lastY) * scaleFactor;
+  lastX = e.clientX;
+  lastY = e.clientY;
+  render();
+});
+
+canvasWrap.addEventListener("pointerup", () => { dragging = false; });
+canvasWrap.addEventListener("pointercancel", () => { dragging = false; });
+
+// UI Control Listeners
+zoomRange.addEventListener("input", () => {
+  state.zoom = Number(zoomRange.value) / 100;
+  zoomVal.textContent = `${zoomRange.value}%`;
+  render();
+});
+
+fontRange.addEventListener("input", () => {
+  state.fontSize = Number(fontRange.value);
+  fontVal.textContent = `${state.fontSize}px`;
+  render();
+});
+
+headlineInput.addEventListener("input", () => {
+  state.headline = headlineInput.value;
+  render();
+});
+
+categorySelect.addEventListener("change", () => {
+  state.category = categorySelect.value;
+  loadCategoryTag(state.category);
+});
+
+document.querySelectorAll(".swatch").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".swatch").forEach((s) => s.classList.remove("active"));
+    btn.classList.add("active");
+    state.highlightColor = btn.dataset.color;
+    render();
+  });
+});
+
+fileInput.addEventListener("change", (e) => {
+  const file = e.target.files?.[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => setPhotoFromUrl(reader.result);
+  reader.readAsDataURL(file);
+});
+
+downloadBtn.addEventListener("click", () => {
+  const link = document.createElement("a");
+  link.download = `voj_card_${state.draftId}.png`;
+  link.href = canvas.toDataURL("image/png");
+  link.click();
+});
+
+// Bootstrap app
+async function init() {
+  if (window.Telegram?.WebApp) {
+    window.Telegram.WebApp.ready();
+    window.Telegram.WebApp.expand();
+  }
+
+  await document.fonts.ready;
+
+  // Load static branding
+  try { state.logoImg = trimTransparentImage(await loadImage("./assets/branding/logo.png", false)); } catch {}
+  try { state.gradientImg = await loadImage("./assets/branding/gradient.png", false); } catch {}
+
+  const params = new URLSearchParams(window.location.search);
+  const draftId = params.get("draft");
+
+  if (draftId) {
+    state.draftId = draftId;
+    setStatus(`Loading draft ${draftId}...`);
+    try {
+      const resp = await fetch(`${WORKER_BASE}/draft?id=${encodeURIComponent(draftId)}`);
+      if (resp.ok) {
+        const draft = await resp.json();
+        state.headline = draft.card_headline || state.headline;
+        state.category = draft.category || "local_news";
+        headlineInput.value = state.headline;
+        categorySelect.value = state.category;
+        await loadCategoryTag(state.category);
+
+        const candidates = draft.photo_candidates || [];
+        addCandidateThumbs(candidates);
+        if (candidates.length > 0) {
+          await setPhotoFromUrl(candidates[0]);
+        } else {
+          setStatus("No auto-photo — upload one");
+          render();
+        }
+        return;
+      }
+    } catch {}
+    setStatus("Draft not found — using editor");
+  }
+
+  headlineInput.value = state.headline;
+  await loadCategoryTag(state.category);
+  render();
+}
+
+init();
+</file>
+
+<file path="mini_app/index.html">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Voice of Justice — Card Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@700;800&display=swap" rel="stylesheet" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    @font-face {
+      font-family: 'MontserratBold';
+      src: url('./assets/fonts/Montserrat-Bold.ttf') format('truetype');
+      font-weight: 700;
+    }
+
+    :root {
+      --bg: #0c111d;
+      --panel: #151c2c;
+      --border: #263147;
+      --text: #f3f6fc;
+      --muted: #93a3bf;
+      --accent: #ffd400;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 12px;
+      padding-bottom: 36px;
+    }
+
+    .app {
+      max-width: 520px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .header h1 { font-size: 16px; font-weight: 700; letter-spacing: 0.3px; }
+    .status { font-size: 12px; color: var(--muted); }
+
+    .canvas-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: #070b14;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      touch-action: none;
+      cursor: grab;
+    }
+    .canvas-wrap:active { cursor: grabbing; }
+    canvas { width: 100%; height: 100%; display: block; }
+
+    .hint {
+      position: absolute;
+      bottom: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0, 0, 0, 0.55);
+      color: #fff;
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .photo-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+    .thumb, .upload-btn {
+      width: 68px;
+      height: 68px;
+      border-radius: 8px;
+      flex: 0 0 auto;
+      border: 2px solid var(--border);
+      overflow: hidden;
+      background: #0e1524;
+      cursor: pointer;
+    }
+    .thumb.active { border-color: var(--accent); }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .upload-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      gap: 2px;
+    }
+
+    textarea, select {
+      width: 100%;
+      background: #0c1220;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    textarea { min-height: 76px; resize: vertical; }
+
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+    }
+
+    .swatches {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .swatch {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+    .swatch.active { border-color: #fff; transform: scale(1.1); }
+
+    .btn-primary {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #0b111e;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .btn-primary:active { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1>🎨 Voice of Justice Editor</h1>
+      <span id="status" class="status">Ready</span>
+    </div>
+
+    <div class="canvas-wrap" id="canvasWrap">
+      <canvas id="cardCanvas" width="1080" height="1350"></canvas>
+      <div class="hint">Drag photo to reposition</div>
+    </div>
+
+    <div class="panel">
+      <div>
+        <div class="label"><span>Photo (Tap candidate or upload)</span></div>
+        <div class="photo-strip" id="photoStrip">
+          <label class="upload-btn">
+            <span>＋</span>
+            <span>Upload</span>
+            <input type="file" id="fileInput" accept="image/*" hidden />
+          </label>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <div class="label"><span>Zoom</span><span id="zoomVal">100%</span></div>
+          <input type="range" id="zoomRange" min="100" max="220" value="100" />
+        </div>
+        <div>
+          <div class="label"><span>Font Size</span><span id="fontVal">82px</span></div>
+          <input type="range" id="fontRange" min="52" max="106" value="82" />
+        </div>
+      </div>
+
+      <div>
+        <div class="label">
+          <span>Headline (use **word** for highlight)</span>
+        </div>
+        <textarea id="headlineInput" placeholder="ශ්‍රී ලංකාවේ **නව ආර්ථික** තීරණය..."></textarea>
+      </div>
+
+      <div class="row">
+        <div>
+          <div class="label"><span>Category Tag</span></div>
+          <select id="categorySelect">
+            <option value="local_news">Local News</option>
+            <option value="breaking">Breaking</option>
+            <option value="world_news">World News</option>
+            <option value="business">Business</option>
+            <option value="politics">Politics</option>
+            <option value="cricket">Cricket</option>
+            <option value="tech">Tech</option>
+          </select>
+        </div>
+        <div>
+          <div class="label"><span>Highlight Color</span></div>
+          <div class="swatches" id="swatches">
+            <button type="button" class="swatch active" data-color="#FFD400" style="background:#FFD400" title="Yellow"></button>
+            <button type="button" class="swatch" data-color="#FFFFFF" style="background:#FFFFFF" title="White"></button>
+            <button type="button" class="swatch" data-color="#FF3B30" style="background:#FF3B30" title="Red"></button>
+            <button type="button" class="swatch" data-color="#00D26A" style="background:#00D26A" title="Green"></button>
+            <button type="button" class="swatch" data-color="#00D4FF" style="background:#00D4FF" title="Cyan"></button>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-primary" id="downloadBtn">⬇️ Download 1080×1350 PNG</button>
+    </div>
+  </div>
+
+  <script src="./app.js?v=5"></script>
+</body>
+</html>
+</file>
+
+<file path="data/pending_drafts.json">
+{
+  "drafts": {
+    "5fccb448": {
+      "title": "Spill gates of 27 major reservoirs opened amid heavy rains across Sri Lanka",
+      "summary": "Spill gates of 27 major reservoirs opened amid heavy rains across Sri Lanka",
+      "source_name": "Ada Derana (Local)",
+      "category": "breaking",
+      "color_preset": "breaking",
+      "card_headline": "දිවයින පුරා පවතින අධික වර්ෂාව හේතුවෙන් ප්‍රධාන ජලාශ **27ක වාන් දොරටු** විවෘත කෙරේ",
+      "facebook_post": "දිවයින පුරා පවතින අධික වර්ෂාපතනයත් සමඟ ප්‍රධාන ජලාශ 27ක වාන් දොරටු මේ වන විට විවෘත කර ඇති බව වාර්තා වේ. අඛණ්ඩව ඇද හැලෙන වැසි හේතුවෙන් ජලාශවල ජල ධාරිතාව ඉහළ යාම මීට හේතුවයි. මේ තත්ත්වය හමුවේ එම ජලාශ ආශ්‍රිත පහත් බිම්වල සහ ගංගා දෙපස ජීවත් වන ජනතාව මෙන්ම මාර්ගවල ගමන් ගන්නා රියදුරන්ද දැඩි විමසිල්ලෙන් පසුවිය යුතුය.",
+      "photo_candidates": [
+        "https://media.adaderanaenglish.lk/articles/252877/MediaFile_20261207_112330_406.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/KandalamaReservoir-June2008-2.jpg/1280px-KandalamaReservoir-June2008-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/b/b8/Electricity_sector_in_Sri_Lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka reservoir",
+      "unsplash_query": "dam water spillway",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "5fccb448",
+      "created_at": "2026-12-07T17:09:15.686356+05:30"
+    },
+    "5fe17b66": {
+      "title": "Prosecution concludes arguments against Keheliya and 11 others in substandard drug case",
+      "summary": "Prosecution concludes arguments against Keheliya and 11 others in substandard drug case",
+      "source_name": "Ada Derana (Local)",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "බාල Human Immunoglobulin ඖෂධ නඩුවේ **කෙහෙළිය රඹුක්වැල්ල** ඇතුළු 12 දෙනාට එරෙහි පැමිණිල්ලේ දේශන අවසන්",
+      "facebook_post": "බාල ඖෂධ රජයේ රෝහල්වලට සැපයීමේ සිද්ධිය සම්බන්ධයෙන් හිටපු සෞඛ්‍ය අමාත්‍ය Keheliya Rambukwella ඇතුළු විත්තිකරුවන් 12 දෙනාට එරෙහිව පවරා ඇති නඩුවේ පැමිණිල්ලේ අවසන් දේශන ඉදිරිපත් කිරීම අද (07) අවසන් විය.\n\nColombo Permanent Trial-at-Bar හමුවේ මෙම නඩුව කැඳවූ අතර, නියෝජ්‍ය සොලිසිටර් ජෙනරාල් Lakmini Girihagama අධිකරණයට දැනුම් දුන්නේ විත්තිකරුවන් 12 දෙනාටම එරෙහිව එල්ල කර ඇති චෝදනා සාධාරණ සැකයකින් තොරව ඔප්පු කිරීමට පැමිණිල්ල සමත්ව ඇති බවයි.\n\nරටේ දැඩි ආර්ථික අර්බුදයක් පැවැති 2022 වසරේදී Human Immunoglobulin සහ Rituximab නමැති ඖෂධ නාමයන් යටතේ ප්‍රමිතියෙන් තොර ඖෂධ රජයේ රෝහල් පද්ධතියට සැපයීම මගින් රුපියල් මිලියන 144.4 ක රජයේ මුදල් අවභාවිත කිරීම සහ ඊට කුමන්ත්‍රණය කිරීම සම්බන්ධයෙන් විත්තිකරුවන්ට එරෙහිව නඩු පවරා තිබේ.\n\n2023 අගෝස්තු මාසයේදී කොළඹ ජාතික රෝහලේ නියුරෝලොජි ඒකකයේ ප්‍රතිකාර ලැබූ රෝගියෙකුට මෙම ඖෂධය ලබාදීමෙන් පසු සංකූලතා ඇති වූ බවත්, අදාළ නිලධාරීන් ඒ පිළිබඳ දැනුවත් කළද කිසිදු පියවරක් ගෙන නොතිබූ බවත් පැමිණිල්ල විසින් අධිකරණය හමුවේ වැඩිදුරටත් අනාවරණය කළාය.\n\nපැමිණිල්ලේ දේශන අවසන් වීමෙන් අනතුරුව විත්තියේ නීතිඥවරුන් සිය අවසන් දේශන ආරම්භ කළ අතර, සෙසු විත්තිකරුවන් වෙනුවෙන් විත්තියේ දේශන හෙට (08) දින දක්වා කල් තබන ලදී.",
+      "photo_candidates": [],
+      "person_query": "Keheliya Rambukwella",
+      "topic_query": "Sri Lanka High Court",
+      "unsplash_query": "courtroom judge scale",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "රජයේ රෝහල් පද්ධතියට බාල ඖෂධ සැපයීම නිසා අහිංසක රෝගීන්ගේ ජීවිත අනතුරේ වැටීම පිළිබඳව ජනතාව දැඩි ලෙස සංවේදී වන බැවිනි.",
+      "draft_id": "5fe17b66",
+      "created_at": "2026-12-07T21:25:12.285742+05:30"
+    },
+    "1d25cb4e": {
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "default",
+      "card_headline": "ඊශ්‍රායල අගමැති **Benjamin Netanyahu** බලයෙන් පහකිරීමේ සූදානමක්: **Gadi Eisenkot** නව ආණ්ඩුවක් පිහිටුවීමට සැරසෙයි",
+      "facebook_post": "ඊශ්‍රායලයේ වසර ගණනාවක් පැවැති Benjamin Netanyahu ගේ පාලනය අවසන් කරමින් නව \"හදිසි\" සුළුතර ආණ්ඩුවක් පිහිටුවීමට විපක්ෂ නායක Gadi Eisenkot සූදානම් වෙයි. Yashar පක්ෂයේ නායකයා වන Eisenkot, පාර්ලිමේන්තුවේ විශ්වාසය දිනාගැනීම සඳහා සන්ධානය තවදුරටත් පුළුල් කරගැනීමේ සාකච්ඡා දැඩි කර තිබේ.  ඊශ්‍රායල නීතියට අනුව නව ආණ්ඩුවක් පිහිටුවූ බව කථානායකවරයා පාර්ලිමේන්තුවට දැනුම් දී දින 7ක් ඇතුළත එනම් දෙසැම්බර් 14 වැනිදාට පෙර විශ්වාසභංග ඡන්ද විමසීම පැවැත්විය යුතුය. නව අගමැතිවරයා ලෙස පත්වීමට නම් Gadi Eisenkot හට ඊශ්‍රායලයේ අරාබි පක්ෂවල හෝ මීට පෙර Netanyahu හට සහාය දුන් අතිරේක පක්ෂවල සහාය හිමිවිය යුතුව ඇත.  මේ වන විට Eisenkot නායකත්වය දෙන Change Bloc කණ්ඩායම සතුව පවතින්නේ ඊශ්‍රායල පාර්ලිමේන්තුවේ ආසන 120න් ආසන 47ක් පමණි. ඒ අනුව ආසන 19ක් හිමි අරාබි ලැයිස්තු පක්ෂවල සහාය ලබාගැනීමට සිදුවී ඇති අතර, එයට ඔහුගේ ඇතැම් සුළු පාර්ශ්වීය සන්ධානගත පක්ෂවලින් අභියෝග එල්ල වී තිබේ.  මේ අතර Benjamin Netanyahu ගේ Likud පක්ෂය ප්‍රකාශ කර ඇත්තේ Eisenkotගේ මෙම සුළුතර ආණ්ඩුව පරාජය කිරීමට තමන් උපරිම උත්සාහ ගන්නා බවයි. ඊශ්‍රායල ජනාධිපති Isaac Herzog සියලු දේශපාලන පක්ෂවලින් ඉල්ලා සිටින්නේ රටේ ස්ථාවරත්වය උදෙසා එකමුතුව කටයුතු කරන ලෙසයි.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg/1280px-2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Gadi Eisenkot",
+      "topic_query": "Israel Parliament Knesset",
+      "unsplash_query": "Israel parliament building",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "1d25cb4e",
+      "created_at": "2026-12-07T21:40:52.495995+05:30"
+    },
+    "489c8e37": {
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "default",
+      "card_headline": "ඉශ්‍රායලයේ Benjamin Netanyahu බලයෙන් පහ කිරීමට **Gadi Eisenkot** සුළුතර ආණ්ඩුවක් පිහිටුවීමේ අවදානම් තීරණයක",
+      "facebook_post": "ඉශ්‍රායලයේ දීර්ඝතම කාලයක් අගමැති ධුරය හෙබවූ Benjamin Netanyahu බලයෙන් පහ කිරීම සඳහා එරට විපක්ෂ නායක Gadi Eisenkot විසින් සුළුතර \"හදිසි ආණ්ඩුවක්\" (emergency government) පිහිටුවීමට සූදානම් වන බව ජනාධිපතිවරයා වෙත දැනුම් දී තිබේ. මධ්‍යම රාත්‍රී කාලසීමාව අවසන් වීමට පැය කිහිපයකට පෙර ඔහු මෙම තීරණය ගෙන ඇත්තේ ඉදිරි දින 7 ඇතුළත පාර්ලිමේන්තුවේ විශ්වාසය දිනා ගැනීමේ දැඩි දේශපාලන අවදානමක් ද සහිතවය.\n\nGadi Eisenkot ගේ මෙම නව සන්ධානය සඳහා ඔහුගේ Yashar පක්ෂයට අමතරව Avigdor Lieberman ගේ Yisrael Beiteinu, Yair Golan ගේ Democrats සහ Yair Lapid ගේ Yesh Atid යන පක්ෂ එක්ව සිටී. ඉශ්‍රායල පාර්ලිමේන්තුව වන Knesset හි සමස්ත ආසන 120 න් මෙම සන්ධානය සතුව ඇත්තේ ආසන 47 ක් පමණි.\n\nආණ්ඩුව පිහිටුවීමට සහ බලය පවත්වා ගැනීමට අවශ්‍ය බහුතරය ලබා ගැනීම සඳහා Eisenkot ට ඉශ්‍රායලයේ අරාබි දේශපාලන පක්ෂවල බාහිර සහයෝගය ලබා ගැනීමට සිදුවනු ඇත. කෙසේ වෙතත්, Benjamin Netanyahu විසින් මෙය ජාතික ආරක්ෂාවට තර්ජනයක් ලෙස හඳුන්වමින් දැඩි ලෙස විවේචනය කරමින් සිටී.\n\nමීට අමතරව ultra-Orthodox යූදෙව් පක්ෂ සමඟ පැවැත්වෙන සාකච්ඡා ද තවමත් විසඳී නොමැත. හමුදා සේවයෙන් ultra-Orthodox කණ්ඩායම් නිදහස් කිරීම සම්බන්ධයෙන් පවතින ගැටලු හේතුවෙන් United Torah Judaism කණ්ඩායම මෙම සුළුතර ආණ්ඩුවට එරෙහිව ඡන්දය දීමට ඉඩ ඇති බවට ද වාර්තා වේ.\n\nඉදිරි දින කිහිපය ඇතුළත පැවැත්වෙන විශ්වාසභංග ඡන්ද විමසීමේදී මෙම නව ආණ්ඩුවේ අනාගතය තීරණය වන අතර, Benjamin Netanyahu ගේ ආධාරකරුවන් Eisenkot ගේ මෙම ප්‍රයත්නය පරාජය කිරීමට දැඩි උත්සාහයක නිරත වෙමින් සිටිති.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg/1280px-2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Gadi Eisenkot",
+      "topic_query": "Israel Parliament Knesset",
+      "unsplash_query": "Israel politics parliament",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "489c8e37",
+      "created_at": "2026-12-07T21:41:39.388105+05:30"
+    },
+    "8a47eed9": {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "breaking",
+      "card_headline": "Strait of Hormuz හිදී US F-16 ප්‍රහාරක යානයක් **મિત්‍ර පාර්ශ්වික වෙඩි තැබීමකින්** බිම වැටෙයි",
+      "facebook_post": "හෝමුස් සමුද්‍ර සන්ධිය ආසන්නයේදී පසුගිය සිකුරාදා සිදුවූ F-16 ප්‍රහාරක යානයක් කඩා වැටීමේ සිදුවීමක් සම්බන්ධයෙන් ඇමරිකානු හමුදාව විසින් නව අනාවරණයක් සිදු කර තිබේ. Central Command හෙවත් Centcom නිවේදනය කළේ, මෙම යානය වෙනත් ඇමරිකානු ගුවන් යානයක වැරදි ඉලක්කගත කිරීමක් හේතුවෙන් ඉලක්ක වී ඇති බවයි. මෙම හදිසි අනතුරින් පසු නියමුවා හදිසි පිටතට පැනීමක් සිදු කර ඇති අතර, ட்ரோන් බෝට්ටුවක් මඟින් ඔහු ජලයෙන් ගොඩට ගෙන ආරක්ෂා කර ගැනීමට සමත් විය. Centcom තහවුරු කළේ නියමුවාගේ සෞඛ්‍ය තත්ත්වය මේ වන විට යහපත් මට්ටப்பில் පවතින බවයි.  මෙම සිදුවීමත් සමඟ ඇමරිකානු ආරක්ෂක දෙපාර්තමේන්තුව තීරණය කර ඇත්තේ සාම්ප්‍රදායිකව භාවිතා කරන ලද friendly fire හෙවත් මිත්‍ර පාර්ශ්වික වෙඩි තැබීම යන වචනය තවදුරටත් භාවිත නොකිරීමටයි. ප්‍රකාශක Sean Parnell පැහැදිලි කළේ ජනාධිපති Donald Trump සමඟ සාකච්ඡා කිරීමෙන් පසු, එවැනි සිදුවීම් හැඳින්වීම සඳහා ఇక මත ඉදිරියට Incorrect Targeting හෙවත් වැරදි ඉලක්කගත කිරීම යන යෙදුම භාවිතා කරන බවයි. යුධ වාතාවරණයක පවතින අවිනිශ්චිත භාවය හේතුවෙන් නිවැරදි වචන මාලාවක් භාවිතා කළ යුතු බව ඔහු අවධාරණය කළේය.  මෙම කලාපය තුළ මෑතකදී ඉරානය විසින් වාණිජ යාත්‍රා සහ ඇමරිකානු බලකායන් ඉලක්ක කර ගනිමින් ட்ரோන් සහ මිසයිල ප්‍රහාර එල්ල කිරීම් රැසක් සිදු කර තිබුණි. මේ අතර ඉරාන විදේශ අමාත්‍යාංශයේ ප්‍රකාශක Esmail Baghaei මෙම සිදුවීම සම්බන්ධයෙන් උපහාසාත්මක අදහස් දක්වමින් කියා සිටියේ, ඇමරිකානු යානය බිම වැටීම ඔවුන්ගේම දස්කමක් බවත් එහි ගෞරවය තමන් භාර නොගන්නා බවත්ය. කෙසේ වෙතත්, මෙම නවතම සිදුවීම ඇමරිකානු සහ ඉරාන අතර පවතින උණුසුම් යුධ වාතාවරණය තවදුරටත් තීව්‍ර කිරීමට හේතු වී තිබේ.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Donald_Trump%2C_Jr._%2855021618832%29_%28cropped_2%29.jpg/1280px-Donald_Trump%2C_Jr._%2855021618832%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Donald Trump",
+      "topic_query": "Strait of Hormuz US military",
+      "unsplash_query": "fighter jet military ocean",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "8a47eed9",
+      "created_at": "2026-12-07T21:42:10.015787+05:30"
+    },
+    "671b2033": {
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "default",
+      "card_headline": "ඊශ්‍රායලයේ **Benjamin Netanyahu** බලයෙන් පහ කිරීමට **Gadi Eisenkot** නව සන්ධානයක් හදයි",
+      "facebook_post": "ඊශ්‍රායලයේ දීර්ඝ කාලීන අගමැති Benjamin Netanyahu බලයෙන් පහ කරමින් නව හදිසි සුළුතර ආණ්ඩුවක් පිහිටුවීමට එරට විපක්ෂ නායක Gadi Eisenkot සූදානම් වන බව වාර්තා වේ. දෙසැම්බර් 14 වනදාට පෙර ඊශ්‍රායල පාර්ලිමේන්තුව හෙවත් Knesset හි පැවැත්වීමට නියමිත විශ්වාසය පළකිරීමේ ඡන්ද විමසීමට පෙර සිය සන්ධානය තවදුරටත් පුළුල් කරගැනීමට ඔහු මේ වන විට දැඩි උත්සාහයක නිරත වෙමින් සිටියි.\n\nGadi Eisenkot ගේ Yashar පක්ෂය ප්‍රමුඛ Change Bloc සන්ධානයට 120 ක් වන ඊශ්‍රායල පාර්ලිමේන්තුවේ හිමිව ඇත්තේ ආසන 47 ක් පමණි. ඒ අනුව අගමැති ධුරයට පත්වීම සඳහා ඔහුට එරට අරාබි පක්ෂවල හෝ මීට පෙර Netanyahu හට සහාය දුන් අති-ඕතඩොක්ස් (ultra-Orthodox) පක්ෂවල සහාය ලබා ගැනීමට සිදුවී තිබේ. ආසන 19 ක් හිමි අරාබි පක්ෂ සන්ධානය Netanyahu බලයෙන් පහකිරීම සඳහා Eisenkot ට සහාය දීමට කැමැත්ත පළකර ඇත.\n\nකෙසේවෙතත්, Netanyahu ගේ Likud පක්ෂය පාර්ලිමේන්තු මන්ත්‍රීවරුන්ගෙන් ඉල්ලා සිටින්නේ මෙම නව අමාත්‍ය මණ්ඩලය අනුමත නොකරන ලෙසයි. Eisenkot ගේ මෙම පියවර හරහා සුළුතර ආණ්ඩුවක් නිර්මාණය වන බවට Likud පක්ෂය චෝදනා කරන අතර, එම ආණ්ඩුව කෙටි කලකින් බිඳ දැමීමට කටයුතු කරන බවට ද අනතුරු අඟවා ඇත.\n\nමේ අතර, ඊශ්‍රායල ජනාධිපති Isaac Herzog රටේ නායකයින්ගෙන් ඉල්ලා සිටින්නේ දේශපාලන බෙදීම්වලින් ඔබ්බට ගොස් ස්ථාවර සහ පුළුල් ආණ්ඩුවක් ගොඩනැගීමට එක්වන ලෙසයි. ඉදිරි දින කිහිපය තුළ පැවැත්වෙන පාර්ලිමේන්තු ඡන්ද විමසීමත් සමඟ ඊශ්‍රායල දේශපාලනයේ බල පෙරළිය තීරණය වීමට නියමිතය.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg/1280px-2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Gadi Eisenkot",
+      "topic_query": "Israel Knesset parliament",
+      "unsplash_query": "Israel parliament Knesset",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "671b2033",
+      "created_at": "2026-12-07T22:40:52.791694+05:30"
+    },
+    "4908309a": {
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "default",
+      "card_headline": "ඊශ්‍රායල අගමැති **Benjamin Netanyahu** බලයෙන් පහකිරීම සඳහා **Gadi Eisenkot** හදිසි සුළුතර රජයක් පිහිටුවීමට සැරසෙයි",
+      "facebook_post": "ඊශ්‍රායලයේ දීර්ඝ කාලීන අගමැති Benjamin Netanyahu බලයෙන් පහකිරීමේ අරමුණින් හදිසි සුළුතර රජයක් (emergency government) පිහිටුවීමට විපක්ෂ නායක Gadi Eisenkot තීරණය කර තිබේ. නියමිත කාලසීමාව අවසන් වීමට ආසන්නව තිබියදී ඊශ්‍රායල ජනාධිපතිවරයා හමුවූ Eisenkot, ඉදිරි දින 7 ඇතුළත පාර්ලිමේන්තුවේ විශ්වාසය දිනාගැනීමේ අභියෝගාත්මක ඡන්ද විමසීමට මුහුණදීමට සූදානම් බව ප්‍රකාශ කළේය.\n\nEisenkot ගොඩනගා ඇති මෙම සන්ධානයට ඊශ්‍රායල පාර්ලිමේන්තුව වන Knesset හි ආසන 120 න් හිමිව ඇත්තේ ආසන 47 ක් පමණි. Avigdor Lieberman ගේ Yisrael Beiteinu, Yair Golan ගේ Democrats, Yair Lapid ගේ Yesh Atid සහ Eisenkot ගේ Yashar යන පක්ෂ මෙම සන්ධානයට ඇතුළත් වේ.\n\nපැහැදිලි බහුතර බලයක් නොමැති බැවින් මෙම රජය ස්ථාවරව පවත්වාගෙන යාමට ඊශ්‍රායලයේ අරාබි පක්ෂවල බාහිර සහාය ලබාගැනීමට Eisenkot ට සිදුවනු ඇත. කෙසේ වෙතත්, අරාබි පක්ෂවල සහාය ලබාගැනීම ජාතික ආරක්ෂාවට තර්ජනයක් බව පවසමින් Benjamin Netanyahu සහ ඔහුගේ Likud පක්ෂය ප්‍රමුඛ සන්ධානය දැඩි ලෙස චෝදනා එල්ල කරයි.\n\nමෙම දේශපාලන තීරණයත් සමඟ සන්ධානය තුළද අභ්‍යන්තර මතභේද හටගෙන ඇති අතර, හිටපු අගමැති Naftali Bennett පසුගිය සතියේ සන්ධානයෙන් ඉවත් විය. මීට අමතරව, අති-ඕතඩොක්ස් (ultra-Orthodox) පූජක පක්ෂවල ඉල්ලීම් සහ හමුදා සේවයෙන් නිදහස් කිරීමේ කොන්දේසි හේතුවෙන් ඉදිරි ඡන්ද විමසීම ජයග්‍රහණය කිරීම Eisenkot ට විශාල අභියෝගයක් වී තිබේ.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg/1280px-2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Gadi Eisenkot",
+      "topic_query": "Israel Knesset",
+      "unsplash_query": "Israel parliament",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "4908309a",
+      "created_at": "2026-12-07T22:41:24.638702+05:30"
+    },
+    "3ca5d4b5": {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "source_name": "BBC World News",
+      "category": "tech",
+      "color_preset": "tech",
+      "card_headline": "AI තාක්ෂණය නිසා **දත්ත ආරක්ෂාවට තර්ජන** මතුවන බව **OpenAI සභාපති** කියයි",
+      "facebook_post": "ලොව ප්‍රමුඛතම කෘත්‍රිම බුද්ධි සමාගමක් වන OpenAI හි ප්‍රධාන විධායක නිලධාරී Sam Altman ප්‍රකාශ කර ඇත්තේ, AI තාක්ෂණය මගින් දත්ත ආරක්ෂණ පද්ධතිවල පවතින දුර්වලතා හඳුනා ගැනීමේ අවදානමක් මතුව ඇති බවයි. මේ හේතුවෙන් ඇමෙරිකානු රජය සහ AI සමාගම් අතර Cryptography ක්ෂේත්‍රයේ වඩාත් සමීප නියාමනයක් සහ පාලනයක් ඇති කර ගැනීමට පියවර ගනිමින් සිටින බව ඔහු සඳහන් කරයි.\n\nමෑතකදී OpenAI සහ Anthropic යන සමාගම් විසින් සිදු කරන ලද පර්යේෂණවලදී අනාවරණය වී ඇත්තේ, ඔවුන්ගේ අලුතින් නිකුත් කිරීමට නියමිත AI මාදිලි මගින් සංවේදී දත්ත ආරක්ෂා කරන පද්ධතිවල පවතින සූක්ෂ්ම දුර්වලතාවයන් හඳුනා ගැනීමට හැකි වී ඇති බවයි. මෙම සොයාගැනීමත් සමග ඇමෙරිකාවේ ජාතික ආරක්ෂක ඒජන්සිය (NSA) සහ ප්‍රමුඛ තාක්ෂණික සමාගම් විසින් වහාම ක්‍රියාත්මක වන පරිදි සිය දත්ත ආරක්ෂක පද්ධති යාවත්කාලීන කරන ලෙස ආයතන වෙත අනතුරු අඟවා තිබේ.\n\nබැංකු ගිණුම්, අන්තර්ජාල ගෙවීම් සහ පෞද්ගලික පණිවිඩ සයිබර් ප්‍රහාරකයන්ගෙන් ආරක්ෂා කර ගැනීමට භාවිත කරන Encryption තාක්ෂණයේ පවතින දුර්වලතා, අනාගතයේදී AI මගින් ඉතා පහසුවෙන් සොයා ගැනීමට හැකි වනු ඇතැයි භීතියක් මතුව ඇත. මේ වන විටත් ඇමෙරිකානු NSA ආයතනය විසින් AI සමාගම්වල Cryptography පර්යේෂණ සඳහා රජයේ විශේෂ Security Clearances අනිවාර්ය කිරීමටද අවධානය යොමු කරමින් සිටී.\n\nකෙසේ වෙතත්, මේ මොහොතේ ගෝලීය වශයෙන් ක්ෂණික දැවැන්ත තර්ජනයක් නොමැති වුවද, ඉදිරියේදී ගණිතමය ගැටලු විසඳීමට අධික හැකියාවක් සහිත AI මාදිලි නිර්මාණය වීමත් සමග වත්මන් දත්ත ආරක්ෂණ පද්ධති වඩාත් ශක්තිමත් සංකේත ක්‍රමවේද වෙත යොමු කිරීම විශාල අභියෝගයක් වනු ඇති බව Sam Altman වැඩිදුරටත් පවසා ඇත.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg/1280px-Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/a/aa/Wade_Foster%2C_Jack_Altman%2C_%26_Sam_Altman_%2852530311472%29_%284x5_cropped_on_Jack%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "Sam Altman",
+      "topic_query": "OpenAI NSA AI security",
+      "unsplash_query": "cybersecurity artificial intelligence",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "3ca5d4b5",
+      "created_at": "2026-12-07T22:46:07.555738+05:30"
+    },
+    "4ea3bd06": {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+      "source_name": "BBC World News",
+      "category": "business",
+      "color_preset": "business",
+      "card_headline": "Nvidia සමාගමේ **Jensen Huang** ගේ අර්බුදය හමුවේ කොටස් වෙළඳපොළ අගයන් **ශීඝ්‍රයෙන් පහළට**",
+      "facebook_post": "Nvidia සමාගමේ ප්‍රධාන විධායක නිලධාරී (CEO) Jensen Huang සම්බන්ධයෙන් මතුව ඇති මූල්‍ය හා පෞද්ගලික ආන්දෝලනාත්මක පුවත් හේතුවෙන් එම සමාගමේ කොටස් වෙළඳපොළ අගයන් දැඩි ලෙස පහත බැස තිබේ. පසුගිය සිකුරාදා 8% කින් පමණ පහත වැටුණු Nvidia කොටස්, සඳුදා දිනයේදී තවත් 7% කින් පමණ පහළ ගොස් ඇති බව වාර්තා වේ. SEC වෙත ඉදිරිපත් කිරීමට නියමිත ත්‍රෛමාසික 10-Q මූල්‍ය වාර්තාව ප්‍රමාද වන බව Nvidia සමාගම නිල වශයෙන් දැනුම් දීම මෙයට ප්‍රධානතම හේතුවයි. සමාගමේ අභ්‍යන්තර පාලන පද්ධතියේ පවතින දුර්වලතා සහ Jensen Huang ගේ ආචාරධර්ම විරෝධී පෞද්ගලික සබඳතා පිළිබඳ චෝදනා මේ සඳහා බලපා ඇත. Jensen Huang විසින් Megaspeed හි හිටපු විධායක නිලධාරිනියක වන Alice Huang මෙන්ම Nvidia හි ජ්‍යෙෂ්ඨ සාමාජිකාවක සමඟද පවත්වා ඇති සබඳතා ස්වයං-වාර්තා කිරීමට අපොහොසත් වී තිබේ. චීන බුද්ධි අංශ සමඟ සබඳතා පවතින බවට සැකකෙරෙන Alice Huang හට Nvidia චිප්ස් නීතිවිරෝධී ලෙස චීනයට ජාවාරම් කිරීමට සහාය වූයේද යන්න පිළිබඳවද US සෙනෙට් කමිටුව හමුවේ ප්‍රශ්න කෙරිණි. මීට අමතරව Taiwan හරහා සිදුකළ ඇතැම් තාක්ෂණික නිෂ්පාදන හුවමාරුවලදී US නීති උල්ලංඝනය වී ඇත්දැයි Nvidia සමාගම නැවත පරීක්ෂා කරමින් සිටියි. Jensen Huang ඉදිරි බ්‍රහස්පතින්දා දිනයේදීද Capitol Hill හි පැවැත්වෙන සංවෘත සාකච්ඡාවකට මුහුණ දීමට නියමිත අතර, මෙම තත්ත්වය ලෝක තාක්ෂණික වෙළඳපොළට දැඩි බලපෑමක් එල්ල කරමින් පවතී.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/6/66/Jensen_Huang_testifying_before_the_COMMITTEE_ON_BANKING%2C_HOUSING%2C_AND_URBAN_AFFAIRS_%283_December_2026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "Jensen Huang",
+      "topic_query": "Nvidia Corporation",
+      "unsplash_query": "tech company microchip",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "4ea3bd06",
+      "created_at": "2026-12-07T22:58:13.514728+05:30"
+    },
+    "cad6ba3d": {
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "default",
+      "card_headline": "බෙල්ජියමේ **ඝාතන වරදකාරියක්** දියණියගේ ඇඳුම් ඇඳ බන්ධනාගාරයෙන් පැන යයි",
+      "facebook_post": "තමන්ගේ 15 හැවිරිදි දියණිය සමඟ ඇඳුම් මාරු කර ගනිමින් බන්ධනාගාරයෙන් පැනගිය 44 හැවිරිදි ඝාතන වරදකාරියක් සෙවීම සඳහා Belgium පොලිසිය පුළුල් මෙහෙයුමක් ආරම්භ කර තිබේ. Brussels අගනුවර ආසන්නයේ පිහිටි අධි තාක්ෂණික Haren බන්ධනාගාරයේදී මෙම අපූරු පැන යාම සිදුව ඇත.\n\nමෙලෙස පැනගොස් ඇත්තේ 2019 වසරේදී සිය හිටපු සැමියා පිහියෙන් ඇන ඝාතනය කිරීමේ වරදට වසර 30ක සිරදඬුවමක් විඳිමින් සිටි Jessica Lancini නමැති හිටපු මානසික වෛද්‍යවරියයි. ඇය ඉදිරිපත් කළ අභියාචනය ද ඉකුත් සතියේදී අධිකරණය විසින් ප්රතික්ෂේප කර තිබුණි.\n\nපසුගිය ඉරිදා ඇයව හමුවීමට පැමිණි සහකරු සහ දියණියන් දෙදෙනා සමඟ රැඳවුම් මැදිරිය තුළදී රහසිගතව ඇඳුම් මාරුකරගෙන ඇති Lancini, දියණිය සිරමැදිරියේ තබා පවුලේ අනෙක් අය සමඟ බන්ධනාගාරයෙන් පිටව ගොස් ඇත. පසුව සිදුකළ පරීක්ෂාවලදී සිරමැදිරිය තුළ සිට ඇත්තේ 15 හැවිරිදි දියණිය බව තහවුරු වී තිබේ.\n\nමෙම පැන යාම ඉතා සැලසුම්සහගතව සිදුව ඇති අතර Lancini සහ ඇගේ දියණිය එක හා සමාන පෙනුමකින් යුක්ත වීම මෙයට පහසුවක් වී ඇති බව වාර්තා වේ. සිද්ධිය සම්බන්ධයෙන් Belgium යුක්ති අමාත්‍යාංශය විශේෂ පරීක්ෂණයක් ආරම්භ කර ඇති අතර, නැවත අත්අඩංගුවට පත්වුවහොත් ඇයට තවත් වසර 3ක සිරදඬුවමක් එක්වනු ඇත.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2528/live/f7916510-f25c-11f1-a094-5fdc692f3e33.png",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2021_State_of_Origin_Game_1_Queensland_Country_Bank_Stadium_National_Anthem.jpg/1280px-2021_State_of_Origin_Game_1_Queensland_Country_Bank_Stadium_National_Anthem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/1719922876366_20240702_KRAH_Maximilian_DE_015.jpg/1280px-1719922876366_20240702_KRAH_Maximilian_DE_015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Jessica Lancini",
+      "topic_query": "Haren Prison Belgium",
+      "unsplash_query": "prison Belgium Brussels",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "cad6ba3d",
+      "created_at": "2026-12-07T22:59:17.114437+05:30"
+    },
+    "36056990": {
+      "title": "27-year-old woman hacked to death in Ambalangoda",
+      "summary": "27-year-old woman hacked to death in Ambalangoda",
+      "source_name": "Ada Derana (Local)",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "අම්බලන්ගොඩ ඉඩිගහවත්ත ප්‍රදේශයේදී 27 හැවිරිදි තරුණියක් **කපා කොටා ඝාතනය** කෙරේ",
+      "facebook_post": "අම්බලන්ගොඩ පොලිස් වසමට අයත් ඉඩිගහවත්ත ප්‍රදේශයේදී 27 හැවිරිදි කාන්තාවක තියුණු ආයුධයකින් කපා කොටා අමානුෂික ලෙස ඝාතනය කර ඇති බව පොලිසිය වාර්තා කරයි.\n\nඊයේ (07) රාත්‍රී කාලයේදී අම්බලන්ගොඩ පොලිස් ස්ථානයට ලැබුණු තොරතුරකට අනුව, කැපුම් තුවාල සහිතව මියගොස් සිටි තරුණියගේ සිරුර සොයාගැනීමෙන් පසුව මේ පිළිබඳ පරීක්ෂණ ආරම්භ කර තිබේ.\n\nපොලිස් විමර්ශනවලදී අනාවරණය වී ඇත්තේ අදාළ කාන්තාව සිය දරුවා සමඟ නිවසේ රැඳී සිටින අවස්ථාවේ නොඳුනන පුද්ගලයින් දෙදෙනෙකු නිවසට පැමිණ ඇති බවයි. එම අවස්ථාවේදී ඇය නිවසින් එළියට දිවගොස් ඇති අතර, ලුහුබැඳ ආ සැකකරුවන් දෙදෙනා ඇයට තියුණු ආයුධයකින් පහරදී මෙලෙස ඝාතනය කර ඇත.\n\nමෙම ඝාතනයට හේතුව මෙතෙක් අනාවරණය වී නොමැති අතර, ඝාතනය සිදුකර පළාගිය අඳුනන නොමැති සැකකරුවන් දෙදෙනා අත්අඩංගුවට ගැනීම සඳහා අම්බලන්ගොඩ පොලිසිය වැඩිදුර විමර්ශන පවත්වයි.",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/en/d/d1/Location_of_Elpitiya.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "",
+      "topic_query": "Ambalangoda Police",
+      "unsplash_query": "police crime scene",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "නිවස තුළ සිටි මවක අමානුෂික ලෙස ඝාතනය කිරීම සමාජයේ ආරක්ෂාව පිළිබඳ දැඩි කතාබහක් නිර්මාණය කරයි.",
+      "draft_id": "36056990",
+      "created_at": "2026-12-08T10:20:13.992520+05:30"
+    },
+    "b4f5865f": {
+      "title": "15 Indian fishermen arrested for illegal poaching in Sri Lankan waters",
+      "summary": "15 Indian fishermen arrested for illegal poaching in Sri Lankan waters",
+      "source_name": "Ada Derana (Local)",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "යාපනය Delft Island ආසන්නයේදී නීතිවිරෝධී ලෙස ධීවර කටයුතුවල නිරත වූ **ඉන්දීය ධීවරයින් 15 දෙනෙකු** නාවික හමුදා භාරයට",
+      "facebook_post": "ශ්‍රී ලංකා මුහුදු සීමාව උල්ලංඝනය කරමින් නීතිවිරෝධී ලෙස ධීවර කටයුතුවල නිරත වූ ඉන්දීය ධීවරයින් 15 දෙනෙකු ශ්‍රී ලංකා නාවික හමුදාව විසින් අත්අඩංගුවට ගෙන තිබේ.\n\nඊයේ (07) රාත්‍රී කාලයේදී යාපනය Delft Island (නෙඩුන්තීවු) ආසන්න මුහුදු තීරයේ සිදුකළ විශේෂ සෙවුම් මෙහෙයුමකදී මෙම පිරිස නාවික හමුදා භාරයට ගෙන ඇත.\n\nඔවුන් ධීවර කටයුතු සඳහා භාවිත කළ යාත්‍රාව සහ ඊට අදාළ ධීවර උපකරණ රැසක්ද මෙලෙස නාවික හමුදාව භාරයට ගෙන තිබේ.\n\nඅත්අඩංගුවට ගත් ඉන්දීය ධීවරයින් පිරිස සහ ඔවුන්ගේ යාත්‍රාව ඉදිරි නීතිමය කටයුතු සඳහා යාපනය ධීවර හා ජලජ සම්පත් දෙපාර්තමේන්තු කාර්යාලය වෙත භාරදීමට නාවික හමුදාව පියවර ගෙන ඇත.\n\nදේශීය ධීවරයින්ගේ ජීවනෝපාය සහ උතුරු මුහුදේ මත්ස්‍ය සම්පත ආරක්ෂා කරගැනීම වෙනුවෙන් නාවික හමුදාව මෙවැනි මුර සංචාර සහ සෙවුම් මෙහෙයුම් නිරන්තරයෙන් සිදුකරයි.",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Naval_Ensign_of_Sri_Lanka.svg/1280px-Naval_Ensign_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Emblem_of_Sri_Lanka.svg/1280px-Emblem_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/SriLankaNavy-ColomboHarbour.jpg/1280px-SriLankaNavy-ColomboHarbour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Navy",
+      "unsplash_query": "navy ship ocean",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "උතුරු මුහුදේ ඉන්දීය ධීවරයින්ගේ නීතිවිරෝධී ආක්‍රමණය දේශීය ධීවර ප්‍රජාවේ ජීවනෝපායට දැඩි තර්ජනයක් වී තිබේ.",
+      "draft_id": "b4f5865f",
+      "created_at": "2026-12-08T10:20:35.833079+05:30"
+    },
+    "422f2ad4": {
+      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "summary": "The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.",
+      "source_name": "Al Jazeera World",
+      "category": "world_news",
+      "color_preset": "breaking",
+      "card_headline": "ඇෆ්ගනිස්ථානයට පාකිස්ථානයෙන් එල්ල වූ **ගුවන් ප්‍රහාරයකින්** සෙබළුන් තිදෙනෙකු **ජීවිතක්ෂයට**",
+      "facebook_post": "ඇෆ්ගනිස්ථානයේ නිරිතදිග Nimroz පළාතේ පිහිටි බුද්ධි සේවා ගොඩනැගිල්ලකට පාකිස්ථාන ප්‍රහාරක ජෙට් යානා මගින් එල්ල කරන ලද හදිසි ගුවන් ප්‍රහාරයකින් ඇෆ්ගන් හමුදා සෙබළුන් තිදෙනෙකු ජීවිතක්ෂයට පත්ව තිබේ.\n\nඅඟහරුවාදා අලුයම සිදුවූ මෙම ප්‍රහාරයෙන් තවත් සෙබළුන් සිව්දෙනෙකු බරපතල ලෙස තුවාල ලබා ඇති බව ඇෆ්ගනිස්ථාන රජයේ උසස් නිලධාරියෙකු Al Jazeera පුවත් සේවයට තහවුරු කර ඇත. ප්‍රහාරය එල්ල වූ Nimroz පළාත ඉරානය සහ පාකිස්ථානය යන රටවල් දෙකටම මායිම්ව පිහිටි උපායමාර්ගික ප්‍රදේශයකි.\n\nමෙම සිදුවීම සම්බන්ධයෙන් පාකිස්ථාන රජය මෙතෙක් නිල වශයෙන් කිසිදු අදහස් දැක්වීමක් සිදුකර නොමැත. කෙසේ වෙතත්, මෙම ප්‍රහාරයත් සමග පාකිස්ථානය සහ ඇෆ්ගනිස්ථානය අතර පවතින දේශසීමා ආතතිය නැවතත් දැඩි ලෙස උග්‍ර වී තිබේ.\n\nපසුගිය පෙබරවාරි මාසයේදී දෙරට අතර ඇති වූ මාරාන්තික හමුදාමය ගැටුම් සහ සැප්තැම්බර් මාසයේ එල්ල වූ ගුවන් ප්‍රහාරවලින් පසුව දෙරටේ සබඳතා පලුදු වී තිබුණි. ඇෆ්ගන් භූමිය භාවිත කරමින් ත්‍රස්ත කණ්ඩායම් පාකිස්ථානයට ප්‍රහාර එල්ල කරන බවට ඉස්ලාමාබාද් පාලනය චෝදනා කරන අතර, තාලිබාන් පාලනය එම චෝදනා සම්පූර්ණයෙන්ම ප්‍රතික්ෂේප කරයි.",
+      "photo_candidates": [
+        "https://www.aljazeera.com/wp-content/uploads/2026/09/AFP__20260921__C8V667M__v1__HighRes__AfghanistanPakistanConflict-1789976925.jpg?resize=1920%2C1440",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Afghanistan-Pakistan_border.png/1280px-Afghanistan-Pakistan_border.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pakistan_Afghanistan_locator.svg/1280px-Pakistan_Afghanistan_locator.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Afghanistan Pakistan border",
+      "unsplash_query": "fighter jet strike",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "422f2ad4",
+      "created_at": "2026-12-08T10:42:16.854750+05:30"
+    }
+  }
+}
+</file>
+
+<file path="data/seen_articles.json">
+{
+  "articles": [
+    {
+      "url_hash": "8ec48b5f6b557267",
+      "url": "https://adaderana.lk/news/252878",
+      "title": "China's Communist Party vows tighter discipline before leadership reshuffle",
+      "source_name": "Ada Derana (Local)",
+      "seen_at": "2026-12-07T17:05:51.810916+05:30"
+    },
+    {
+      "url_hash": "5c03c1c1f8e819e5",
+      "url": "https://adaderana.lk/news/252877",
+      "title": "Spill gates of 27 major reservoirs opened amid heavy rains across Sri Lanka",
+      "source_name": "Ada Derana (Local)",
+      "seen_at": "2026-12-07T17:09:20.286866+05:30"
+    },
+    {
+      "url_hash": "19f1cc397341a463",
+      "url": "https://adaderana.lk/news/252900",
+      "title": "Prosecution concludes arguments against Keheliya and 11 others in substandard drug case",
+      "source_name": "Ada Derana (Local)",
+      "seen_at": "2026-12-07T21:25:16.380566+05:30"
+    },
+    {
+      "url_hash": "80a9623b2c82785c",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-07T21:42:18.037882+05:30"
+    },
+    {
+      "url_hash": "03603e64b60bd241",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-07T22:40:56.633504+05:30"
+    },
+    {
+      "url_hash": "44bda0991b3678c4",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-07T22:41:27.042829+05:30"
+    },
+    {
+      "url_hash": "aaec881538f3cc09",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-07T22:46:10.579638+05:30"
+    },
+    {
+      "url_hash": "8ac23c2eccc076c4",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-07T22:58:16.797989+05:30"
+    },
+    {
+      "url_hash": "320337480c510de7",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-07T22:59:19.518751+05:30"
+    },
+    {
+      "url_hash": "179028a935f279e6",
+      "url": "https://adaderana.lk/news/252921",
+      "title": "27-year-old woman hacked to death in Ambalangoda",
+      "source_name": "Ada Derana (Local)",
+      "seen_at": "2026-12-08T10:20:17.273154+05:30"
+    },
+    {
+      "url_hash": "adbbda7cab5aab63",
+      "url": "https://adaderana.lk/news/252917",
+      "title": "15 Indian fishermen arrested for illegal poaching in Sri Lankan waters",
+      "source_name": "Ada Derana (Local)",
+      "seen_at": "2026-12-08T10:20:37.674569+05:30"
+    },
+    {
+      "url_hash": "364967536350a679",
+      "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "source_name": "Al Jazeera World",
+      "seen_at": "2026-12-08T10:42:19.969542+05:30"
+    }
+  ]
+}
+</file>
+
+<file path="data/api_usage.json">
+{
+  "date": "2026-12-08",
+  "calls": 4
+}
+</file>
+
+</files>

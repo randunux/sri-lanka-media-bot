@@ -224,7 +224,7 @@ def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> L
 
             # Clean Google News "Title - Publisher" suffix to extract real publisher name
             source_name = feed_name
-            if "Google News" in feed_name and " - " in title:
+            if "news.google.com" in feed_url and " - " in title:
                 title_part, pub_part = title.rsplit(" - ", 1)
                 if len(pub_part) <= 45:
                     title = title_part.strip()
