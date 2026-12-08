@@ -33,6 +33,15 @@ ColorPresetType = Literal["default", "breaking", "positive", "business", "tech"]
 # STRICT PYDANTIC OUTPUT SCHEMAS
 # =====================================================================
 class VoiceOfJusticeDraft(BaseModel):
+    is_duplicate: bool = Field(
+        default=False,
+        description=(
+            "True if the candidate article reports the SAME event, announcement, arrest, court update, "
+            "or weather alert for the SAME location as ANY item in RECENTLY PUBLISHED STORIES "
+            "(even if reworded or in a different language like Sinhala vs English). "
+            "False ONLY if it is a genuinely new event or a different district/river/development."
+        ),
+    )
     is_newsworthy: bool = Field(
         description="False for PR fluff, corporate awards, clickbait, routine political speeches with zero concrete action, or any cricket news that does NOT involve Sri Lanka."
     )
@@ -296,6 +305,7 @@ def _build_voj_system_prompt() -> str:
     return f"""You are the Senior News Editor for "Voice of Justice // යුක්තියේ හඬ", a sharp, authoritative Sri Lankan investigative digital news desk.
 
 ### 0. QUALITY FILTER & FACT-CHECK GUARDRAIL
+- DUPLICATE GATE (HIGHEST PRIORITY): Compare the candidate article against RECENTLY PUBLISHED STORIES first. If the core event is already covered (same incident, same court order, same flood/river alert—even in a different language like Sinhala vs English), set is_duplicate=True and is_newsworthy=False immediately. Distinct districts, different rivers, severity upgrades (e.g., Minor -> Major flood, Level II -> Level III landslide), new evacuation orders, or updated casualty/reservoir figures are NOT duplicates.
 - Set is_newsworthy=False for PR fluff, corporate awards, brand promos, clickbait, routine political speeches with zero concrete action, or any cricket news that does NOT involve Sri Lanka.
 - Set is_newsworthy=True for major Sri Lankan local news (economy, policy, law, society, public impact), major World news with global/SL relevance, and Sri Lanka cricket news.
 - NEVER invent numbers, dates, percentages, names, or quotes not explicitly stated in the provided source text.
@@ -338,11 +348,10 @@ def evaluate_and_draft_voj(
 
     recent_block = ""
     if recent_titles:
-        joined = "\n".join(f"- {headline}" for headline in recent_titles[-15:] if headline)
+        joined = "\n".join(f"- {headline}" for headline in recent_titles[-40:] if headline)
         recent_block = (
-            "\nRECENTLY PUBLISHED HEADLINES (if this article covers the EXACT SAME event "
-            "even in a different language like Sinhala vs English, set is_newsworthy=False "
-            "and skip_reason='Duplicate of recent story'):\n"
+            "\nRECENTLY PUBLISHED STORIES (English title || Sinhala headline — "
+            "set is_duplicate=True and is_newsworthy=False if this is the same event):\n"
             f"{joined}\n"
         )
 

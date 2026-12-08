@@ -194,6 +194,21 @@ def get_pending_draft(draft_id: str) -> Optional[Dict[str, Any]]:
     return store.get("drafts", {}).get(draft_id)
 
 
+def load_recent_published(limit: int = 40) -> List[str]:
+    """Return the last `limit` actually published drafts (original title + Sinhala headline)."""
+    store = load_json_file(settings.PENDING_DRAFTS_FILE, {"drafts": {}})
+    drafts = list(store.get("drafts", {}).values())
+    recent: List[str] = []
+    for draft in drafts[-limit:]:
+        orig = (draft.get("title") or "").strip()
+        si = (draft.get("card_headline") or "").replace("**", "").strip()
+        if orig and si:
+            recent.append(f"{orig}  ||  {si}")
+        elif orig or si:
+            recent.append(orig or si)
+    return recent
+
+
 # =====================================================================
 # RSS FEED SCRAPER
 # =====================================================================

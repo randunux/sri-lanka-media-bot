@@ -19,7 +19,7 @@ from src.photo_waterfall import collect_photo_candidates, prepare_impact_photo
 from src.scraper import (
     fetch_article_body,
     fetch_fresh_articles,
-    load_seen_articles,
+    load_recent_published,
     mark_article_seen,
     save_pending_draft,
 )
@@ -43,7 +43,7 @@ def run_automated_pipeline(
         print("[main] No new stories. Exiting early.")
         return
 
-    recent_titles = [a.get("title", "") for a in load_seen_articles()[-15:]]
+    recent_titles = load_recent_published(limit=40)
     delivered = 0
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -64,6 +64,12 @@ def run_automated_pipeline(
                     )
                 except Exception as exc:
                     print(f"  -> AI evaluation failed: {exc}")
+                    continue
+
+                if draft.is_duplicate:
+                    print(f"  -> Skipped (duplicate of published story): {draft.skip_reason}")
+                    if not dry_run:
+                        mark_article_seen(article.url, article.title, article.source_name)
                     continue
 
                 if not draft.is_newsworthy:
@@ -149,7 +155,9 @@ def run_automated_pipeline(
                         aththa_reason=draft.aththa_katha_reason,
                     )
                     mark_article_seen(article.url, article.title, article.source_name)
-                    recent_titles.append(article.title)
+                    recent_titles.append(
+                        f"{article.title}  ||  {draft.card_headline.replace('**', '').strip()}"
+                    )
                     delivered += 1
                     print(f"  -> Sent to Telegram! (draft_id={draft_id})")
                 except Exception as exc:
