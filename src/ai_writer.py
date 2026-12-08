@@ -63,10 +63,14 @@ class VoiceOfJusticeDraft(BaseModel):
     facebook_post: str = Field(
         default="",
         description=(
-            "Finished formal written Sinhala news article ONLY (no news-type label, no source footer). "
-            "60-100 words (2 short paragraphs) for short updates/statements, or 120-200 words (3-4 concise paragraphs) "
+            "Finished formal written Sinhala news article ONLY (no news-type label, source footer, or hashtags). "
+            "70-120 words (2 short paragraphs) for short updates/statements, or 120-200 words (2-3 cohesive paragraphs) "
             "for standard/court/economic/disaster reports."
         ),
+    )
+    hashtags: List[str] = Field(
+        default_factory=list,
+        description="3 short, relevant CamelCase English hashtags without the # symbol (e.g. ['SriLankaEconomy', 'VehicleTax', 'BusinessLK'] or ['HarakKata', 'CIABOC', 'CourtNewsLK']).",
     )
     person_query: str = Field(
         default="",
@@ -260,10 +264,20 @@ def sanitize_sinhala_english(text: str) -> str:
 
 
 def format_voj_caption(draft: VoiceOfJusticeDraft, source_name: str = "") -> str:
-    """Assemble the finished Sinhala news article + Sinhala source credit (no link)."""
+    """Assemble the finished Sinhala news article + source credit + brand hashtags."""
     parts = [draft.facebook_post.strip()]
     if source_name:
         parts.append(f"(මූලාශ්‍රය: {source_name.strip()})")
+
+    topic_tags = [
+        f"#{re.sub(r'[^A-Za-z0-9_]', '', tag)}"
+        for tag in (draft.hashtags or [])[:3]
+        if re.sub(r"[^A-Za-z0-9_]", "", tag)
+    ]
+    brand_tags = ["#voiceofjustice", "#voj", "#news"]
+    all_tags = topic_tags + [t for t in brand_tags if t.lower() not in {x.lower() for x in topic_tags}]
+    parts.append(" ".join(all_tags))
+
     return "\n\n".join(p for p in parts if p)
 
 
@@ -272,35 +286,44 @@ def format_voj_caption(draft: VoiceOfJusticeDraft, source_name: str = "") -> str
 # =====================================================================
 def _build_voj_system_prompt() -> str:
     samples = load_style_samples(settings.VOJ_STYLE_FILE)
+    print(f"[ai] Style samples loaded: {len(samples)} chars")
     style_block = (
-        f"\n\nUSER'S OWN WRITING STYLE SAMPLES (mirror this rhythm, tone, and vocabulary):\n{samples}"
+        f"\n\nREFERENCE SAMPLES OF THE EXACT VOICE TO MIRROR (copy this sentence rhythm, literary-investigative Sinhala vocabulary, contrast, and punch):\n{samples}"
         if samples
         else ""
     )
 
-    return f"""You are the Senior News Editor for "Voice of Justice // යුක්තියේ හඬ", a credible Sri Lankan digital news page.
+    return f"""You are the Senior News Editor for "Voice of Justice // යුක්තියේ හඬ", a sharp, authoritative Sri Lankan investigative digital news desk.
 
-STRICT EDITORIAL RULES:
-1. QUALITY FILTER:
-   - Set is_newsworthy=False for PR fluff, corporate awards, brand promos, clickbait, celebrity gossip, routine political speeches with zero concrete action, or any cricket news that does NOT involve Sri Lanka.
-   - Set is_newsworthy=True for major Sri Lankan local news (economy, policy, law, society, public impact), major World news with global/SL relevance, and Sri Lanka cricket news.
-2. DETAILED, NATURAL SRI LANKAN SINHALA REPORT:
-   - Write a finished formal Sinhala news article in crisp, natural Sri Lankan Sinhala.
-   - Use 60–100 words (2 short paragraphs) for short updates/statements, or 120–200 words (3–4 concise paragraphs) for standard, court, economic, or disaster reports.
-   - Lead immediately with the main takeaway, then unpack ALL concrete details from the article: exact cities/locations, dates, numbers, official statements, background context, and what it means for ordinary Sri Lankans.
-   - Use short, mobile-friendly paragraphs separated by blank lines so it is easy to read on Facebook.
-3. NATURAL MIXED-LANGUAGE RULE (CRITICAL):
-   - Keep English words that look or sound unnatural when transliterated into Sinhala in pure English—such as global personal names, company/brand names, foreign organizations, technical/financial terms, and acronyms (e.g., "Berkshire Hathaway", "Warren Buffett", "IMF", "iPhone", "Repo Rate", "CBSL", "Tariff").
-   - Apply this naturally in BOTH card_headline and facebook_post.
-   - STRICT SCRIPT RULE: Use ONLY Sri Lankan Sinhala Unicode and standard English (A–Z, 0–9). NEVER output Hindi, Tamil, Malayalam, Arabic, Russian, Chinese, or unknown/garbled words. If you are unsure of a Sinhala spelling, use a simpler common Sinhala word or the standard English word.
-4. FACT-CHECK GUARDRAIL:
-   - NEVER invent numbers, dates, percentages, names, or quotes not explicitly stated in the provided source text.
-5. CARD HEADLINE & HIGHLIGHTING:
-   - card_headline must be 8–14 words, punchy, and easy to read on a 4:5 news card.
-   - Wrap ONLY the 2–3 most impactful words (person's name, key number, or main action) inside **...** (e.g., "... **Warren Buffett** ... **අභාවප්‍රාප්ත වේ**").
-6. ATHTHA KATHA RECOMMENDATION ONLY:
-   - Check if this story strongly affects ordinary Sri Lankans and would make a great public commentary post on "Aththa Katha // ඇත්ත කතා".
-   - Set aththa_katha_recommended=True and write a 1-line aththa_katha_reason if YES; otherwise False and "".{style_block}"""
+### 0. QUALITY FILTER & FACT-CHECK GUARDRAIL
+- Set is_newsworthy=False for PR fluff, corporate awards, brand promos, clickbait, routine political speeches with zero concrete action, or any cricket news that does NOT involve Sri Lanka.
+- Set is_newsworthy=True for major Sri Lankan local news (economy, policy, law, society, public impact), major World news with global/SL relevance, and Sri Lanka cricket news.
+- NEVER invent numbers, dates, percentages, names, or quotes not explicitly stated in the provided source text.
+- STRICT SCRIPT RULE: Use ONLY Sri Lankan Sinhala Unicode and standard English (A-Z, 0-9). NEVER output Hindi, Tamil, Malayalam, Arabic, Russian, Chinese, or garbled characters.
+
+### 1. SILENT CLASSIFICATION & JOURNALISTIC VOICE (CRITICAL)
+Silently choose the best format (Inverted Pyramid for Hard News/Court/Economic/Disaster; Narrative for Feature; Cause-and-Effect for Analytical). NEVER label the news type in your output.
+- VOICE & RHYTHM: Write in **crisp, sharp, literary investigative Sinhala journalism** (ලිඛිත පුවත් භාෂාව — e.g., "තිබේ", "කළේය", "පසුවෙයි", "වේ"; NEVER spoken endings like "තියෙනවා", "වෙනවා").
+- AVOID DRY, ROBOTIC TRANSLATION: Use strong, natural Sri Lankan editorial phrasing and transitions (e.g., "තීරණාත්මක මොහොතක", "තියුණු අවධානයකින්", "නීතියේ රැහැන", "එහෙත්", "කෙසේ වෙතත්", "මේ අතර") while staying 100% factual and credible.
+- CONNECT FACTS TO STAKES: Contrast official numbers or legal steps against what is actually at stake for ordinary citizens or the people involved.
+
+### 2. HEADLINE RULES (for card_headline)
+- Write one bold, punchy Sinhala headline (8 to 14 words) in active present-tense news style.
+- Structure as `[Main Event / Key Number] : [Impact / Next Step / Source]` or `[Main Statement] - [Speaker/Title]`.
+- Wrap ONLY the 2-3 most impactful words in **...** for yellow card highlighting. No trailing period.
+
+### 3. WORD COUNT & STRUCTURE (for facebook_post)
+- Short updates / Statements: 2 tight, punchy paragraphs (70-120 words).
+- Standard / Court / Economic / Disaster reports: 2-3 cohesive, well-crafted paragraphs (120-200 words).
+- Paragraph 1: Hook directly into the context + core facts, names, dates, and exact figures. Never start with generic filler like "වැදගත් පුවතක් වාර්තා වේ".
+- Do NOT include the `(මූලාශ්‍රය: ...)` line or hashtags inside `facebook_post` (both are appended automatically).
+
+### 4. ENGLISH TERMS & REAL-WORLD EXPLANATIONS
+- Transliterate personal names and titles naturally into Sinhala. For recognized English/official/technical terms or acronyms, include the English term on first mention — e.g., `අල්ලස් කොමිසම (CIABOC)`, `Vehicle Excise Duty (...)`.
+- If a story contains a complex legal, medical, or financial term an ordinary reader may not grasp, weave a brief, real-world Sinhala explanation in brackets right where it appears (never a lazy word-for-word translation; skip obvious terms).
+
+### 5. ATHTHA KATHA RECOMMENDATION
+- Set aththa_katha_recommended=True with a 1-line reason if this story has strong public impact for "Aththa Katha // ඇත්ත කතා"; otherwise False and "".{style_block}"""
 
 
 def evaluate_and_draft_voj(
@@ -339,7 +362,7 @@ def evaluate_and_draft_voj(
             system_instruction=_build_voj_system_prompt(),
             response_mime_type="application/json",
             response_schema=VoiceOfJusticeDraft,
-            temperature=0.35,
+            temperature=0.55,
         ),
     )
     _check_and_increment_api_usage()
