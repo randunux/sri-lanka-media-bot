@@ -245,6 +245,27 @@
       "aththa_katha_reason": "උතුරු මුහුදේ ඉන්දීය ධීවරයින්ගේ නීතිවිරෝධී ආක්‍රමණය දේශීය ධීවර ප්‍රජාවේ ජීවනෝපායට දැඩි තර්ජනයක් වී තිබේ.",
       "draft_id": "b4f5865f",
       "created_at": "2026-12-08T10:20:35.833079+05:30"
+    },
+    "422f2ad4": {
+      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "summary": "The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.",
+      "source_name": "Al Jazeera World",
+      "category": "world_news",
+      "color_preset": "breaking",
+      "card_headline": "ඇෆ්ගනිස්ථානයට පාකිස්ථානයෙන් එල්ල වූ **ගුවන් ප්‍රහාරයකින්** සෙබළුන් තිදෙනෙකු **ජීවිතක්ෂයට**",
+      "facebook_post": "ඇෆ්ගනිස්ථානයේ නිරිතදිග Nimroz පළාතේ පිහිටි බුද්ධි සේවා ගොඩනැගිල්ලකට පාකිස්ථාන ප්‍රහාරක ජෙට් යානා මගින් එල්ල කරන ලද හදිසි ගුවන් ප්‍රහාරයකින් ඇෆ්ගන් හමුදා සෙබළුන් තිදෙනෙකු ජීවිතක්ෂයට පත්ව තිබේ.\n\nඅඟහරුවාදා අලුයම සිදුවූ මෙම ප්‍රහාරයෙන් තවත් සෙබළුන් සිව්දෙනෙකු බරපතල ලෙස තුවාල ලබා ඇති බව ඇෆ්ගනිස්ථාන රජයේ උසස් නිලධාරියෙකු Al Jazeera පුවත් සේවයට තහවුරු කර ඇත. ප්‍රහාරය එල්ල වූ Nimroz පළාත ඉරානය සහ පාකිස්ථානය යන රටවල් දෙකටම මායිම්ව පිහිටි උපායමාර්ගික ප්‍රදේශයකි.\n\nමෙම සිදුවීම සම්බන්ධයෙන් පාකිස්ථාන රජය මෙතෙක් නිල වශයෙන් කිසිදු අදහස් දැක්වීමක් සිදුකර නොමැත. කෙසේ වෙතත්, මෙම ප්‍රහාරයත් සමග පාකිස්ථානය සහ ඇෆ්ගනිස්ථානය අතර පවතින දේශසීමා ආතතිය නැවතත් දැඩි ලෙස උග්‍ර වී තිබේ.\n\nපසුගිය පෙබරවාරි මාසයේදී දෙරට අතර ඇති වූ මාරාන්තික හමුදාමය ගැටුම් සහ සැප්තැම්බර් මාසයේ එල්ල වූ ගුවන් ප්‍රහාරවලින් පසුව දෙරටේ සබඳතා පලුදු වී තිබුණි. ඇෆ්ගන් භූමිය භාවිත කරමින් ත්‍රස්ත කණ්ඩායම් පාකිස්ථානයට ප්‍රහාර එල්ල කරන බවට ඉස්ලාමාබාද් පාලනය චෝදනා කරන අතර, තාලිබාන් පාලනය එම චෝදනා සම්පූර්ණයෙන්ම ප්‍රතික්ෂේප කරයි.",
+      "photo_candidates": [
+        "https://www.aljazeera.com/wp-content/uploads/2026/09/AFP__20260921__C8V667M__v1__HighRes__AfghanistanPakistanConflict-1789976925.jpg?resize=1920%2C1440",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Afghanistan-Pakistan_border.png/1280px-Afghanistan-Pakistan_border.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pakistan_Afghanistan_locator.svg/1280px-Pakistan_Afghanistan_locator.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Afghanistan Pakistan border",
+      "unsplash_query": "fighter jet strike",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "422f2ad4",
+      "created_at": "2026-12-08T10:42:16.854750+05:30"
     }
   }
 }
