@@ -36,13 +36,13 @@ GEMINI_FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
 
 # --- Rate Limits & Safety Caps ---
 MAX_ARTICLES_PER_RUN = 4          # Max Voice of Justice drafts sent per scheduled run
-MAX_CANDIDATES_TO_SCORE = 12      # Max scraped RSS items evaluated by Gemini per run
-DAILY_API_CALL_CAP = 40           # Hard daily safety cap on Gemini calls
+MAX_CANDIDATES_TO_SCORE = 6       # Max scraped RSS items evaluated by Gemini per run
+DAILY_API_CALL_CAP = 150          # Hard daily safety cap on Gemini calls
 SIMILARITY_THRESHOLD = 0.45       # Headline word-overlap deduplication threshold
 
 # --- Image Waterfall & APIs ---
 UNSPLASH_ACCESS_KEY = os.getenv("UNSPLASH_ACCESS_KEY", "").strip()
-HTTP_TIMEOUT_SECONDS = 15
+HTTP_TIMEOUT_SECONDS = 7
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -77,6 +77,9 @@ VALID_CATEGORIES = {
     "politics": "assets/tags/politics.png",
     "cricket": "assets/tags/cricket.png",
     "tech": "assets/tags/tech.png",
+    "law": "assets/tags/law.png",
+    "science": "assets/tags/science.png",
+    "weather": "assets/tags/weather.png",
 }
 DEFAULT_CATEGORY = "local_news"
 
@@ -88,6 +91,9 @@ CATEGORY_DEFAULT_PRESET = {
     "politics": "default",
     "cricket": "default",
     "tech": "default",
+    "law": "default",
+    "science": "default",
+    "weather": "default",
 }
 
 

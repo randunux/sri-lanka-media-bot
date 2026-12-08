@@ -22,6 +22,9 @@ CategoryType = Literal[
     "politics",
     "cricket",
     "tech",
+    "law",
+    "science",
+    "weather",
 ]
 ColorPresetType = Literal["default", "breaking", "positive", "business", "tech"]
 
