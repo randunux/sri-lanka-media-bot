@@ -204,11 +204,7 @@ def run_manual_submission(dry_run: bool = False) -> None:
         candidates = photo_res["candidates"]  # type: ignore[assignment]
         primary_photo = photo_res["primary"]  # type: ignore[assignment]
 
-    # Assemble caption with user's exact text + Sinhala source credit only
-    parts = [post_text]
-    if source_name:
-        parts.append(f"(මූලාශ්‍රය: {source_name})")
-    caption = "\n\n".join(parts)
+    caption = post_text
 
     if page_mode == "aththa":
         if not primary_photo:

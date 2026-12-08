@@ -26,6 +26,16 @@ CategoryType = Literal[
     "science",
     "weather",
 ]
+WritingType = Literal[
+    "hard_news",
+    "explanatory_analytical",
+    "broadcast_digital",
+    "feature",
+    "investigative",
+    "opinion_editorial",
+    "profile",
+    "review",
+]
 ColorPresetType = Literal["default", "breaking", "positive", "business", "tech"]
 
 
@@ -56,6 +66,10 @@ class VoiceOfJusticeDraft(BaseModel):
     category: CategoryType = Field(
         default="local_news",
         description="Best matching category tag for the card.",
+    )
+    writing_type: WritingType = Field(
+        default="hard_news",
+        description="Silent journalistic format chosen from the 8 writing types (hard_news, explanatory_analytical, broadcast_digital, feature, investigative, opinion_editorial, profile, review). Never print this label inside facebook_post.",
     )
     color_preset: ColorPresetType = Field(
         default="default",
@@ -163,14 +177,39 @@ def _check_and_increment_api_usage() -> int:
 # =====================================================================
 # HELPERS: STYLE SAMPLES & CLIENT
 # =====================================================================
-def load_style_samples(file_path: Path, max_chars: int = 8000) -> str:
-    chunks: List[str] = []
+_CATEGORY_LINE_RE = re.compile(r"(?im)^\s*CATEGORY\s*:\s*([a-z_]+)")
+
+
+def _split_categorized_samples(raw_text: str) -> List[tuple[str, str]]:
+    """Split a sample file into (category, block_text) tuples."""
+    # Split on horizontal separator lines (---, -----, etc.) or before CATEGORY: headers
+    blocks = re.split(r"\n\s*-{3,}\s*\n", raw_text)
+    parsed: List[tuple[str, str]] = []
+    for block in blocks:
+        # Handle files where articles are separated only by CATEGORY: without ---
+        sub_blocks = re.split(r"(?im)(?=^\s*(?:#\d+\s*\n)?CATEGORY\s*:)", block)
+        for sub in sub_blocks:
+            clean = sub.strip()
+            if len(clean) < 40:
+                continue
+            m = _CATEGORY_LINE_RE.search(clean)
+            cat = m.group(1).strip().lower() if m else ""
+            parsed.append((cat, clean))
+    return parsed
+
+
+def load_style_samples(
+    file_path: Path,
+    max_chars: int = 8000,
+    feed_category: Optional[str] = None,
+    max_samples: int = 3,
+) -> str:
+    raw_chunks: List[str] = []
     if file_path.exists():
         text = file_path.read_text(encoding="utf-8").strip()
         if text:
-            chunks.append(text)
+            raw_chunks.append(text)
 
-    # Also auto-load any extra .txt/.md template files placed in assets/style_samples/
     folder = file_path.parent
     if folder.exists():
         is_aththa = "aththa" in file_path.name.lower()
@@ -179,17 +218,37 @@ def load_style_samples(file_path: Path, max_chars: int = 8000) -> str:
                 continue
             if extra.suffix.lower() not in (".txt", ".md"):
                 continue
-            if extra.name.lower() == "corrections.txt":
+            lower_name = extra.name.lower()
+            if lower_name == "corrections.txt" or "index" in lower_name:
                 continue
-            extra_is_aththa = "aththa" in extra.name.lower()
+            extra_is_aththa = "aththa" in lower_name
             if extra_is_aththa != is_aththa:
                 continue
             content = extra.read_text(encoding="utf-8").strip()
             if content:
-                chunks.append(f"--- TEMPLATE: {extra.name} ---\n{content}")
+                raw_chunks.append(content)
 
-    combined = "\n\n".join(chunks).strip()
-    return combined[:max_chars]
+    combined = "\n\n---\n\n".join(raw_chunks).strip()
+    if not combined:
+        return ""
+
+    # Aththa Katha or non-categorized call -> return full text up to max_chars
+    if not feed_category:
+        return combined[:max_chars]
+
+    # Voice of Justice -> pick up to `max_samples` (3) blocks matching this category
+    all_blocks = _split_categorized_samples(combined)
+    if not all_blocks:
+        return combined[:max_chars]
+
+    target_cat = feed_category.strip().lower()
+    matched = [txt for cat, txt in all_blocks if cat == target_cat]
+    if len(matched) < max_samples:
+        fallback = [txt for cat, txt in all_blocks if cat != target_cat]
+        matched.extend(fallback[: max_samples - len(matched)])
+
+    selected = "\n\n---\n\n".join(matched[:max_samples])
+    return selected[:max_chars]
 
 
 def load_corrections_rules(max_chars: int = 2000) -> str:
@@ -324,14 +383,12 @@ def sanitize_sinhala_english(text: str) -> str:
 
 
 def format_voj_caption(draft: VoiceOfJusticeDraft, source_name: str = "") -> str:
-    """Assemble the finished Sinhala news article + source credit + brand hashtags."""
+    """Assemble the finished Sinhala news article + hashtags (no source footer)."""
     parts = [draft.facebook_post.strip()]
-    if source_name:
-        parts.append(f"(මූලාශ්‍රය: {source_name.strip()})")
 
     topic_tags = [
         f"#{re.sub(r'[^A-Za-z0-9_]', '', tag)}"
-        for tag in (draft.hashtags or [])[:3]
+        for tag in (draft.hashtags or [])[:4]
         if re.sub(r"[^A-Za-z0-9_]", "", tag)
     ]
     brand_tags = ["#voiceofjustice", "#voj", "#news"]
@@ -345,7 +402,7 @@ def format_voj_caption(draft: VoiceOfJusticeDraft, source_name: str = "") -> str
 # VOICE OF JUSTICE EDITORIAL EVALUATOR & WRITER
 # =====================================================================
 def _build_voj_system_prompt(feed_category: str = "local_news") -> str:
-    samples = load_style_samples(settings.VOJ_STYLE_FILE)
+    samples = load_style_samples(settings.VOJ_STYLE_FILE, feed_category=feed_category)
     corrections = load_corrections_rules()
     golden_text, rejected_text = load_feedback_memory(feed_category)
     print(
@@ -386,7 +443,7 @@ def _build_voj_system_prompt(feed_category: str = "local_news") -> str:
 - STRICT SCRIPT RULE: Use ONLY Sri Lankan Sinhala Unicode and standard English (A-Z, 0-9). NEVER output Hindi, Tamil, Malayalam, Arabic, Russian, Chinese, or garbled characters.
 
 ### 1. SILENT CLASSIFICATION & JOURNALISTIC VOICE (CRITICAL)
-Silently choose the best format (Inverted Pyramid for Hard News/Court/Economic/Disaster; Narrative for Feature; Cause-and-Effect for Analytical). NEVER label the news type in your output.
+Silently classify the story into one of the 8 `writing_type` formats (`hard_news`, `explanatory_analytical`, `broadcast_digital`, `feature`, `investigative`, `opinion_editorial`, `profile`, `review`) matching the `TYPE:` labels in the reference samples. NEVER print `CATEGORY:` or `TYPE:` inside `facebook_post`.
 - VOICE & RHYTHM: Write in **crisp, sharp, literary investigative Sinhala journalism** (ලිඛිත පුවත් භාෂාව — e.g., "තිබේ", "කළේය", "පසුවෙයි", "වේ"; NEVER spoken endings like "තියෙනවා", "වෙනවා").
 - AVOID DRY, ROBOTIC TRANSLATION: Use strong, natural Sri Lankan editorial phrasing and transitions (e.g., "තීරණාත්මක මොහොතක", "තියුණු අවධානයකින්", "නීතියේ රැහැන", "එහෙත්", "කෙසේ වෙතත්", "මේ අතර") while staying 100% factual and credible.
 - CONNECT FACTS TO STAKES: Contrast official numbers or legal steps against what is actually at stake for ordinary citizens or the people involved.
@@ -400,7 +457,7 @@ Silently choose the best format (Inverted Pyramid for Hard News/Court/Economic/D
 - Short updates / Statements: 2 tight, punchy paragraphs (70-120 words).
 - Standard / Court / Economic / Disaster reports: 2-3 cohesive, well-crafted paragraphs (120-200 words).
 - Paragraph 1: Hook directly into the context + core facts, names, dates, and exact figures. Never start with generic filler like "වැදගත් පුවතක් වාර්තා වේ".
-- Do NOT include the `(මූලාශ්‍රය: ...)` line or hashtags inside `facebook_post` (both are appended automatically).
+- NEVER add a `(මූලාශ්‍රය: ...)` or `Source:` footer line at the bottom of `facebook_post`. If a source outlet is worth crediting, weave it naturally into a sentence (e.g., `Daily FT වාර්තා කරන පරිදි`). Do NOT include hashtags inside `facebook_post` (they are appended automatically).
 
 ### 4. ENGLISH TERMS & REAL-WORLD EXPLANATIONS
 - Transliterate personal names and titles naturally into Sinhala. For recognized English/official/technical terms or acronyms, include the English term on first mention — e.g., `අල්ලස් කොමිසම (CIABOC)`, `Vehicle Excise Duty (...)`.
