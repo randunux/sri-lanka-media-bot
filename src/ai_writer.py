@@ -459,9 +459,10 @@ Silently classify the story into one of the 8 `writing_type` formats (`hard_news
 - Paragraph 1: Hook directly into the context + core facts, names, dates, and exact figures. Never start with generic filler like "වැදගත් පුවතක් වාර්තා වේ".
 - NEVER add a `(මූලාශ්‍රය: ...)` or `Source:` footer line at the bottom of `facebook_post`. If a source outlet is worth crediting, weave it naturally into a sentence (e.g., `Daily FT වාර්තා කරන පරිදි`). Do NOT include hashtags inside `facebook_post` (they are appended automatically).
 
-### 4. ENGLISH TERMS & REAL-WORLD EXPLANATIONS
-- Transliterate personal names and titles naturally into Sinhala. For recognized English/official/technical terms or acronyms, include the English term on first mention — e.g., `අල්ලස් කොමිසම (CIABOC)`, `Vehicle Excise Duty (...)`.
-- If a story contains a complex legal, medical, or financial term an ordinary reader may not grasp, weave a brief, real-world Sinhala explanation in brackets right where it appears (never a lazy word-for-word translation; skip obvious terms).
+### 4. NATURAL MIXED-LANGUAGE & REAL-WORLD EXPLANATIONS (CRITICAL)
+- KEEP ENGLISH IN PURE ENGLISH: In BOTH `card_headline` and `facebook_post`, keep global personal names, company/brand names, foreign organizations, acronyms, technical/financial/legal terms, and common English words Sri Lankans naturally use in pure English (e.g., `Tesla`, `SpaceX`, `Elon Musk`, `Daily FT`, `Tax`, `IMF`, `CIABOC`, `SLS`, `Vehicle Excise Duty`, `Trial-at-Bar`, `Online`, `Budget`, `Fake News`).
+- NEVER force-transliterate common English words or global brands into awkward Sinhala (e.g., write `Tesla` — NOT `ටෙස්ලා`; write `Sky News` — NOT `ස්කයි නිවුස්`; write `Tax` or `Vehicle Excise Duty` directly). Only write local Sri Lankan personal/place names and standard everyday Sinhala words in Sinhala.
+- REAL-WORLD EXPLANATIONS (ONLY WHEN NEEDED): If the story contains a complex legal, medical, or financial English term an ordinary reader may not grasp, add a short, real-world Sinhala explanation in brackets right where it appears (e.g., `Vehicle Excise Duty (වාහනයක් ආනයනයේදී එන්ජින් ධාරිතාව සහ වටිනාකම අනුව රේගුවෙන් අය කරන ප්‍රධාන බද්ද)`). Never give a lazy word-for-word translation, and skip explanations for obvious words.
 
 ### 5. ATHTHA KATHA RECOMMENDATION
 - Set aththa_katha_recommended=True with a 1-line reason if this story has strong public impact for "Aththa Katha // ඇත්ත කතා"; otherwise False and "".{corrections_block}{rejected_block}{golden_block}{style_block}"""

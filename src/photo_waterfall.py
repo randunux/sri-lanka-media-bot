@@ -25,6 +25,7 @@ _BAD_IMAGE_PATTERNS = (
     "lh3.googleusercontent.com",
     "news.google.com",
     "gstatic.com",
+    "hirunews",
 )
 
 _IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
@@ -142,14 +143,22 @@ def validate_photo(
 # =====================================================================
 # LAYER 1: Real Article og:image / twitter:image
 # =====================================================================
+_SKIP_OG_IMAGE_DOMAINS = (
+    "news.google.com",
+    "t.me",
+    "telegram.me",
+    "hirunews.lk",
+)
+
+
 def fetch_og_images(article_url: str) -> List[str]:
     host = urlparse(article_url).netloc.lower() if article_url else ""
-    if not article_url or "news.google.com" in host or host in ("t.me", "telegram.me"):
+    if not article_url or any(d in host for d in _SKIP_OG_IMAGE_DOMAINS):
         return []
 
     resolved = resolve_article_url(article_url)
     resolved_host = urlparse(resolved).netloc.lower() if resolved else ""
-    if not resolved or "news.google.com" in resolved_host or resolved_host in ("t.me", "telegram.me"):
+    if not resolved or any(d in resolved_host for d in _SKIP_OG_IMAGE_DOMAINS):
         return []
 
     found: List[str] = []
@@ -297,7 +306,6 @@ def fetch_unsplash_images(query: str, limit: int = 2) -> List[str]:
             "https://api.unsplash.com/search/photos",
             params={
                 "query": query.strip(),
-                "orientation": "portrait",
                 "per_page": max(limit * 2, 4),
                 "content_filter": "high",
             },
