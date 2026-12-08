@@ -287,6 +287,27 @@
       "aththa_katha_reason": "ඕස්ට්‍රේලියාවේ වසන විශාල ශ්‍රී ලාංකිකයින් ප්‍රමාණයකට සහ එරට අධ්‍යාපනය ලබන සිසුන්ට මෙම ආර්ථික පසුබැසීම සෘජුවම බලපෑ හැක.",
       "draft_id": "d7ca4bb5",
       "created_at": "2026-12-08T11:11:19.382962+05:30"
+    },
+    "b594702a": {
+      "title": "Minor flood warning issued for low-lying areas of Kala Oya Basin - Ada Derana",
+      "summary": "Minor flood warning issued for low-lying areas of Kala Oya Basin Ada Derana",
+      "source_name": "Sri Lanka Breaking (Ada Derana, Newsfirst, Daily Mirror)",
+      "category": "weather",
+      "color_preset": "breaking",
+      "card_headline": "කලා ඔය **ජල මට්ටම ඉහළට**: පහත් බිම්වලට **ගංවතුර අනතුරු ඇඟවීමක්** නිකුත් කරයි",
+      "facebook_post": "කලා ඔය ද්‍රෝණියේ පහත් බිම් ප්‍රදේශවල ජීවත් වන ජනතාව දැඩි අවධානයෙන් පසුවන ලෙස ආපදා කළමනාකරණ අංශ සහ කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විසින් හදිසි ගංවතුර අනතුරු ඇඟවීමක් නිකුත් කර තිබේ.\n\nපසුගිය දිනවල පැවති වැසි සහිත කාලගුණ තත්ත්වය හේතුවෙන් කලා ඔය ජල මට්ටම ක්‍රමයෙන් ඉහළ යමින් පවතින බව වාර්තා වේ. මේ නිසා ළඟ එන අවදානමෙන් ආරක්ෂා වීම සඳහා අදාළ ප්‍රදේශවල ජනතාව වහාම සූදානම් වන ලෙස බලධාරීන් ඉල්ලා සිටී.\n\nමෙම තත්ත්වය හමුවේ පහත්බිම්වල මාර්ග යටවීමේ අවදානමක් පවතින බැවින්, ගමනාගමනයේ යෙදෙන රියැදුරන් සහ මගීන් දැඩි සැලකිලිමත් වන ලෙස දන්වා ඇත. හදිසි ආපදා තත්ත්වයකදී ළඟම ඇති පොලිස් ස්ථානය හෝ ආපදා කළමනාකරණ මධ්‍යස්ථානය අමතන ලෙස ද දැනුම් දී තිබේ.\n\nසාමාන්‍ය ජනජීවිතයට සහ දේපළවලට සිදුවිය හැකි හානි අවම කර ගැනීම සඳහා ආරක්ෂිත ස්ථාන වෙත යාමට අවශ්‍ය කටයුතු සූදානම් කර ගන්නා ලෙසත්, ඉදිරි පැය කිහිපය තුළ කාලගුණ නිවේදන පිළිබඳව නිරන්තරයෙන් විමසිලිමත් වන ලෙසත් සියලු දෙනාගෙන් ඉල්ලා සිටී.",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/6/65/Flood-inundation-maps-for-the-Mundeni-Aru-River-Basin.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Flooding_in_Sri_Lanka_%28MODIS_2025-12-09%29.jpg/1280px-Flooding_in_Sri_Lanka_%28MODIS_2025-12-09%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka flood weather",
+      "unsplash_query": "flooded river basin",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "කලා ඔය අවට ජනතාවගේ ජීවිත සහ දේපළ ආරක්ෂා කර ගැනීම සඳහා කඩිනමින් දැනුවත් කිරීම අත්‍යවශ්‍ය වේ.",
+      "draft_id": "b594702a",
+      "created_at": "2026-12-08T11:28:35.836208+05:30"
     }
   }
 }
