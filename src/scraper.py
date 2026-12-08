@@ -205,7 +205,7 @@ def _fetch_single_feed(feed: Dict[str, Any]) -> Tuple[Dict[str, Any], List[Any]]
         if resp.status_code != 200:
             return feed, []
         parsed = feedparser.parse(resp.content)
-        return feed, list(parsed.entries[:4])
+        return feed, list(parsed.entries[:2])
     except Exception as exc:
         print(f"[scraper] Warning: failed to fetch {feed_name}: {exc}")
         return feed, []

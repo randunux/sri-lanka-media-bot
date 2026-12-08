@@ -189,6 +189,23 @@ function drawLogoAndTag() {
     const tw = state.tagImg.width * ratio;
     const th = state.tagImg.height * ratio;
     ctx.drawImage(state.tagImg, W - 48 - tw, 52, tw, th);
+  } else {
+    const label = state.category.replace(/_/g, " ").toUpperCase();
+    ctx.save();
+    ctx.font = '700 28px "MontserratBold", sans-serif';
+    const textW = ctx.measureText(label).width;
+    const pillW = textW + 56;
+    const pillH = 68;
+    const px = W - 48 - pillW;
+    const py = 54;
+    ctx.fillStyle = "#0f2347";
+    ctx.beginPath();
+    ctx.roundRect(px, py, pillW, pillH, 999);
+    ctx.fill();
+    ctx.fillStyle = "#FFD400";
+    ctx.textBaseline = "middle";
+    ctx.fillText(label, px + 28, py + pillH / 2 + 2);
+    ctx.restore();
   }
 }
 
