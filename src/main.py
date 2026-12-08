@@ -19,6 +19,7 @@ from src.photo_waterfall import collect_photo_candidates, prepare_impact_photo
 from src.scraper import (
     fetch_article_body,
     fetch_fresh_articles,
+    load_seen_articles,
     mark_article_seen,
     save_pending_draft,
 )
@@ -38,7 +39,11 @@ def run_automated_pipeline(
 
     articles = fetch_fresh_articles(max_items=settings.MAX_CANDIDATES_TO_SCORE)
     print(f"[main] Scraped {len(articles)} fresh candidate articles.")
+    if not articles:
+        print("[main] No new stories. Exiting early.")
+        return
 
+    recent_titles = [a.get("title", "") for a in load_seen_articles()[-15:]]
     delivered = 0
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -55,6 +60,7 @@ def run_automated_pipeline(
                         summary=full_body,
                         source_name=article.source_name,
                         feed_category=article.feed_category,
+                        recent_titles=recent_titles,
                     )
                 except Exception as exc:
                     print(f"  -> AI evaluation failed: {exc}")
@@ -143,6 +149,7 @@ def run_automated_pipeline(
                         aththa_reason=draft.aththa_katha_reason,
                     )
                     mark_article_seen(article.url, article.title, article.source_name)
+                    recent_titles.append(article.title)
                     delivered += 1
                     print(f"  -> Sent to Telegram! (draft_id={draft_id})")
                 except Exception as exc:

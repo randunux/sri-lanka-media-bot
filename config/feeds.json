@@ -1,9 +1,9 @@
 {
   "rss_feeds": [
     {
-      "name": "Sri Lanka Breaking (Ada Derana, Newsfirst, Daily Mirror)",
+      "name": "Sri Lanka Breaking (Ada Derana, Newsfirst, Daily Mirror, Hiru News)",
       "category": "local_news",
-      "url": "https://news.google.com/rss/search?q=(site:adaderana.lk+OR+site:newsfirst.lk+OR+site:dailymirror.lk)+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
+      "url": "https://news.google.com/rss/search?q=(site:adaderana.lk+OR+site:newsfirst.lk+OR+site:dailymirror.lk+OR+site:hirunews.lk)+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
       "enabled": true
     },
     {
@@ -79,6 +79,14 @@
       "category": "local_news",
       "url": "https://www.reddit.com/r/srilanka/hot/.rss",
       "enabled": false
+    }
+  ],
+  "telegram_channels": [
+    {
+      "name": "Hiru News",
+      "category": "local_news",
+      "username": "hirunewsofficial",
+      "enabled": true
     }
   ]
 }

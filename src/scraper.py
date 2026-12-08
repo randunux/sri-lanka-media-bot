@@ -197,6 +197,91 @@ def get_pending_draft(draft_id: str) -> Optional[Dict[str, Any]]:
 # =====================================================================
 # RSS FEED SCRAPER
 # =====================================================================
+_SKIP_TG_LINK_HOSTS = (
+    "t.me",
+    "telegram.me",
+    "youtube.com",
+    "youtu.be",
+    "facebook.com",
+    "fb.watch",
+    "instagram.com",
+    "whatsapp.com",
+)
+
+
+def _extract_article_link_from_tg(msg_div: Any, fallback_url: str) -> str:
+    """Extract the external news article URL inside a Telegram post."""
+    for a in msg_div.find_all("a", href=True):
+        href = (a["href"] or "").strip()
+        if not href.startswith(("http://", "https://")):
+            continue
+        host = urlparse(href).netloc.lower()
+        if any(skip in host for skip in _SKIP_TG_LINK_HOSTS):
+            continue
+        return href
+    return fallback_url
+
+
+def _fetch_single_telegram_channel(channel: Dict[str, Any]) -> List[ScrapedArticle]:
+    username = channel.get("username", "").strip().lstrip("@")
+    name = channel.get("name", username).strip()
+    category = channel.get("category", settings.DEFAULT_CATEGORY).strip()
+    if not username:
+        return []
+
+    preview_url = f"https://t.me/s/{username}"
+    articles: List[ScrapedArticle] = []
+    try:
+        resp = requests.get(
+            preview_url,
+            headers={"User-Agent": settings.USER_AGENT},
+            timeout=settings.HTTP_TIMEOUT_SECONDS,
+        )
+        if resp.status_code != 200:
+            return []
+
+        soup = BeautifulSoup(resp.text, "html.parser")
+        wraps = soup.select(".tgme_widget_message_wrap")
+        # Newest posts are at the bottom of t.me/s/<channel>; reverse to check newest first
+        for wrap in reversed(wraps[-8:]):
+            text_div = wrap.select_one(".tgme_widget_message_text")
+            if not text_div:
+                continue
+
+            date_link = wrap.select_one("a.tgme_widget_message_date")
+            tg_permalink = (date_link.get("href") or "").strip() if date_link else preview_url
+            article_url = _extract_article_link_from_tg(text_div, fallback_url=tg_permalink)
+
+            raw_text = text_div.get_text(separator="\n", strip=True)
+            # Strip raw URLs from the text so the title/summary stays clean
+            clean_lines = [
+                re.sub(r"https?://\S+", "", line).strip()
+                for line in raw_text.splitlines()
+            ]
+            clean_lines = [line for line in clean_lines if len(line) >= 6]
+            if not clean_lines:
+                continue
+
+            title = clean_lines[0][:180]
+            summary = " ".join(clean_lines)
+            time_el = wrap.select_one("time")
+            published = (time_el.get("datetime") or "").strip() if time_el else ""
+
+            articles.append(
+                ScrapedArticle(
+                    title=title,
+                    summary=summary,
+                    url=article_url,
+                    source_name=name,
+                    feed_category=category,
+                    published=published,
+                )
+            )
+    except Exception as exc:
+        print(f"[scraper] Warning: failed to fetch Telegram @{username}: {exc}")
+    return articles
+
+
 def _fetch_single_feed(feed: Dict[str, Any]) -> Tuple[Dict[str, Any], List[Any]]:
     feed_url = feed.get("url", "").strip()
     feed_name = feed.get("name", "Unknown").strip()
@@ -221,15 +306,20 @@ def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> L
     feeds_cfg = settings.load_feeds_config()
     all_feeds = feeds_cfg.get("rss_feeds", []) + feeds_cfg.get("viral_radar_feeds", [])
     enabled_feeds = [f for f in all_feeds if f.get("enabled")]
+    enabled_tg = [channel for channel in feeds_cfg.get("telegram_channels", []) if channel.get("enabled")]
 
     seen_history = load_seen_articles()
     batch_items: List[ScrapedArticle] = []
     batch_seen_proxy: List[Dict[str, str]] = list(seen_history)
 
-    # Fetch all feeds concurrently while preserving exact Sri Lanka-first order
-    with ThreadPoolExecutor(max_workers=min(8, max(1, len(enabled_feeds)))) as pool:
-        feed_results = list(pool.map(_fetch_single_feed, enabled_feeds))
+    # Fetch RSS feeds and Telegram channels concurrently for speed
+    with ThreadPoolExecutor(max_workers=min(10, max(1, len(enabled_feeds) + len(enabled_tg)))) as pool:
+        rss_future = [pool.submit(_fetch_single_feed, feed) for feed in enabled_feeds]
+        tg_future = [pool.submit(_fetch_single_telegram_channel, channel) for channel in enabled_tg]
+        feed_results = [future.result() for future in rss_future]
+        tg_results = [future.result() for future in tg_future]
 
+    # Process all RSS feeds first
     for feed, entries in feed_results:
         feed_url = feed.get("url", "").strip()
         feed_name = feed.get("name", "Unknown").strip()
@@ -269,6 +359,23 @@ def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> L
                 {
                     "url_hash": hashlib.sha256(normalize_url(link).encode("utf-8")).hexdigest()[:16],
                     "title": title,
+                }
+            )
+
+            if len(batch_items) >= max_items:
+                return batch_items
+
+    # Telegram fills only the remaining unseen slots
+    for tg_articles in tg_results:
+        for article in tg_articles:
+            if is_duplicate_article(article.url, article.title, batch_seen_proxy):
+                continue
+
+            batch_items.append(article)
+            batch_seen_proxy.append(
+                {
+                    "url_hash": hashlib.sha256(normalize_url(article.url).encode("utf-8")).hexdigest()[:16],
+                    "title": article.title,
                 }
             )
 

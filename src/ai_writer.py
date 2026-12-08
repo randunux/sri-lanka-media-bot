@@ -304,15 +304,27 @@ def evaluate_and_draft_voj(
     summary: str,
     source_name: str = "",
     feed_category: str = "local_news",
+    recent_titles: Optional[List[str]] = None,
 ) -> VoiceOfJusticeDraft:
     """Evaluate a scraped news item and produce a strictly validated VoiceOfJusticeDraft."""
     client = _get_client()
+
+    recent_block = ""
+    if recent_titles:
+        joined = "\n".join(f"- {headline}" for headline in recent_titles[-15:] if headline)
+        recent_block = (
+            "\nRECENTLY PUBLISHED HEADLINES (if this article covers the EXACT SAME event "
+            "even in a different language like Sinhala vs English, set is_newsworthy=False "
+            "and skip_reason='Duplicate of recent story'):\n"
+            f"{joined}\n"
+        )
 
     user_prompt = (
         f"Source: {source_name or 'Unknown'}\n"
         f"Feed Hint Category: {feed_category}\n"
         f"Article Title: {title}\n\n"
         f"Article Content / Summary:\n{summary}\n"
+        f"{recent_block}"
     )
 
     response = _generate_with_retry(
