@@ -196,15 +196,10 @@ def run_manual_submission(dry_run: bool = False) -> None:
         candidates = photo_res["candidates"]  # type: ignore[assignment]
         primary_photo = photo_res["primary"]  # type: ignore[assignment]
 
-    # Assemble caption with user's exact text + optional glossary + source name only
+    # Assemble caption with user's exact text + Sinhala source credit only
     parts = [post_text]
-    if page_mode == "voj" and meta.glossary:
-        g_lines = ["💡 සරලවම කිව්වොත්:"]
-        for item in meta.glossary[:2]:
-            g_lines.append(f"• {item.term} — {item.simple_explanation.strip()}")
-        parts.append("\n".join(g_lines))
     if source_name:
-        parts.append(f"📰 Source: {source_name}")
+        parts.append(f"(මූලාශ්‍රය: {source_name})")
     caption = "\n\n".join(parts)
 
     if page_mode == "aththa":

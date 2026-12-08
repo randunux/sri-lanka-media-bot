@@ -32,16 +32,9 @@ ColorPresetType = Literal["default", "breaking", "positive", "business", "tech"]
 # =====================================================================
 # STRICT PYDANTIC OUTPUT SCHEMAS
 # =====================================================================
-class GlossaryItem(BaseModel):
-    term: str = Field(description="The technical, economic, legal, or unfamiliar term used in the story.")
-    simple_explanation: str = Field(
-        description="Ultra-simple 1-sentence everyday Sinhala explanation an ordinary Sri Lankan immediately understands."
-    )
-
-
 class VoiceOfJusticeDraft(BaseModel):
     is_newsworthy: bool = Field(
-        description="False for PR fluff, corporate awards, clickbait, routine political speeches with zero concrete action, or non-Sri-Lanka cricket."
+        description="False for PR fluff, corporate awards, clickbait, routine political speeches with zero concrete action, or any cricket news that does NOT involve Sri Lanka."
     )
     skip_reason: str = Field(
         default="",
@@ -57,19 +50,23 @@ class VoiceOfJusticeDraft(BaseModel):
     )
     color_preset: ColorPresetType = Field(
         default="default",
-        description="Headline highlight color mood: default (yellow/white), breaking (red/white), positive (green/white for good news/SL cricket wins), business (gold/white), tech (cyan/white).",
+        description="Headline highlight color mood: default (yellow/white), breaking (red/white), positive (green/white), business (gold/white), tech (cyan/white).",
     )
     card_headline: str = Field(
         default="",
-        description="Punchy 10-16 word Sinhala card headline with Natural Mixed English where appropriate, wrapping the 2-3 most impactful words in **...** markup.",
+        description=(
+            "One bold, punchy Sinhala news headline (8-14 words) in active present-tense news style, "
+            "structured as '[Main Event / Key Number] : [Impact / Next Step / Source]' or '[Main Statement] - [Speaker/Title]'. "
+            "Wrap ONLY the 2-3 most impactful words in **...** for yellow card highlighting. No trailing period."
+        ),
     )
     facebook_post: str = Field(
         default="",
-        description="Detailed, comprehensive Sri Lankan Sinhala Facebook news report (4-6 clear paragraphs, 150-240 words) covering exact locations/cities, dates, figures, who is involved, what happened, and real-life public impact. Never write a 1-sentence headline summary. Do NOT include the glossary block here.",
-    )
-    glossary: List[GlossaryItem] = Field(
-        default_factory=list,
-        description="1-2 hard technical/economic/legal/medical terms explained simply in Sinhala. Return an empty list [] for simple everyday stories.",
+        description=(
+            "Finished formal written Sinhala news article ONLY (no news-type label, no source footer). "
+            "60-100 words (2 short paragraphs) for short updates/statements, or 120-200 words (3-4 concise paragraphs) "
+            "for standard/court/economic/disaster reports."
+        ),
     )
     person_query: str = Field(
         default="",
@@ -81,7 +78,7 @@ class VoiceOfJusticeDraft(BaseModel):
     )
     unsplash_query: str = Field(
         default="",
-        description="2-3 word clean English visual photography query for Unsplash portrait fallback (e.g. 'cargo ship port', 'Sri Lanka currency').",
+        description="2-3 word clean English visual photography query for Unsplash fallback (e.g. 'cargo ship port', 'Sri Lanka currency').",
     )
     aththa_katha_recommended: bool = Field(
         default=False,
@@ -97,9 +94,8 @@ class ManualCardMeta(BaseModel):
     category: CategoryType = Field(default="local_news")
     color_preset: ColorPresetType = Field(default="default")
     card_headline: str = Field(
-        description="10-16 word card headline based strictly on the user's text, with 2-3 key words wrapped in **...**."
+        description="8-14 word active present-tense Sinhala card headline based strictly on the user's text, with 2-3 key words wrapped in **...**."
     )
-    glossary: List[GlossaryItem] = Field(default_factory=list)
     person_query: str = Field(default="")
     topic_query: str = Field(default="")
     unsplash_query: str = Field(default="")
@@ -148,13 +144,31 @@ def _check_and_increment_api_usage() -> int:
 # =====================================================================
 # HELPERS: STYLE SAMPLES & CLIENT
 # =====================================================================
-def load_style_samples(file_path: Path, max_chars: int = 3500) -> str:
-    if not file_path.exists():
-        return ""
-    text = file_path.read_text(encoding="utf-8").strip()
-    if not text:
-        return ""
-    return text[:max_chars]
+def load_style_samples(file_path: Path, max_chars: int = 8000) -> str:
+    chunks: List[str] = []
+    if file_path.exists():
+        text = file_path.read_text(encoding="utf-8").strip()
+        if text:
+            chunks.append(text)
+
+    # Also auto-load any extra .txt/.md template files placed in assets/style_samples/
+    folder = file_path.parent
+    if folder.exists():
+        is_aththa = "aththa" in file_path.name.lower()
+        for extra in sorted(folder.iterdir()):
+            if not extra.is_file() or extra == file_path:
+                continue
+            if extra.suffix.lower() not in (".txt", ".md"):
+                continue
+            extra_is_aththa = "aththa" in extra.name.lower()
+            if extra_is_aththa != is_aththa:
+                continue
+            content = extra.read_text(encoding="utf-8").strip()
+            if content:
+                chunks.append(f"--- TEMPLATE: {extra.name} ---\n{content}")
+
+    combined = "\n\n".join(chunks).strip()
+    return combined[:max_chars]
 
 
 def _get_client() -> genai.Client:
@@ -246,18 +260,10 @@ def sanitize_sinhala_english(text: str) -> str:
 
 
 def format_voj_caption(draft: VoiceOfJusticeDraft, source_name: str = "") -> str:
-    """Assemble the final Sinhala post text + optional Auto-Glossary + source name (no link)."""
+    """Assemble the finished Sinhala news article + Sinhala source credit (no link)."""
     parts = [draft.facebook_post.strip()]
-
-    if draft.glossary:
-        glossary_lines = ["💡 සරලවම කිව්වොත්:"]
-        for item in draft.glossary[:2]:
-            glossary_lines.append(f"• {item.term} — {item.simple_explanation.strip()}")
-        parts.append("\n".join(glossary_lines))
-
     if source_name:
-        parts.append(f"📰 Source: {source_name.strip()}")
-
+        parts.append(f"(මූලාශ්‍රය: {source_name.strip()})")
     return "\n\n".join(p for p in parts if p)
 
 
@@ -278,8 +284,9 @@ STRICT EDITORIAL RULES:
 1. QUALITY FILTER:
    - Set is_newsworthy=False for PR fluff, corporate awards, brand promos, clickbait, celebrity gossip, routine political speeches with zero concrete action, or any cricket news that does NOT involve Sri Lanka.
    - Set is_newsworthy=True for major Sri Lankan local news (economy, policy, law, society, public impact), major World news with global/SL relevance, and Sri Lanka cricket news.
-2. DETAILED, NATURAL SRI LANKAN SINHALA REPORT (NEVER A SHORT 1-LINE SUMMARY):
-   - Write a thorough, engaging 4–6 paragraph Facebook news report (around 150–240 words) in crisp, natural Sri Lankan Sinhala.
+2. DETAILED, NATURAL SRI LANKAN SINHALA REPORT:
+   - Write a finished formal Sinhala news article in crisp, natural Sri Lankan Sinhala.
+   - Use 60–100 words (2 short paragraphs) for short updates/statements, or 120–200 words (3–4 concise paragraphs) for standard, court, economic, or disaster reports.
    - Lead immediately with the main takeaway, then unpack ALL concrete details from the article: exact cities/locations, dates, numbers, official statements, background context, and what it means for ordinary Sri Lankans.
    - Use short, mobile-friendly paragraphs separated by blank lines so it is easy to read on Facebook.
 3. NATURAL MIXED-LANGUAGE RULE (CRITICAL):
@@ -289,12 +296,9 @@ STRICT EDITORIAL RULES:
 4. FACT-CHECK GUARDRAIL:
    - NEVER invent numbers, dates, percentages, names, or quotes not explicitly stated in the provided source text.
 5. CARD HEADLINE & HIGHLIGHTING:
-   - card_headline must be 10–16 words, punchy, and easy to read on a 4:5 news card.
+   - card_headline must be 8–14 words, punchy, and easy to read on a 4:5 news card.
    - Wrap ONLY the 2–3 most impactful words (person's name, key number, or main action) inside **...** (e.g., "... **Warren Buffett** ... **අභාවප්‍රාප්ත වේ**").
-6. AUTO-GLOSSARY RULE:
-   - If the story uses technical, economic, legal, medical, or unfamiliar terms (e.g., Repo Rate, Inflation, Writ, Tariff, IMF EFF), populate glossary with 1–2 ultra-simple everyday Sinhala explanations.
-   - If the story is simple everyday news, leave glossary as [].
-7. ATHTHA KATHA RECOMMENDATION ONLY:
+6. ATHTHA KATHA RECOMMENDATION ONLY:
    - Check if this story strongly affects ordinary Sri Lankans and would make a great public commentary post on "Aththa Katha // ඇත්ත කතා".
    - Set aththa_katha_recommended=True and write a 1-line aththa_katha_reason if YES; otherwise False and "".{style_block}"""
 
@@ -347,9 +351,6 @@ def evaluate_and_draft_voj(
     )
     draft.card_headline = sanitize_sinhala_english(draft.card_headline)
     draft.facebook_post = sanitize_sinhala_english(draft.facebook_post)
-    for item in draft.glossary:
-        item.term = sanitize_sinhala_english(item.term)
-        item.simple_explanation = sanitize_sinhala_english(item.simple_explanation)
     return draft
 
 
@@ -363,21 +364,21 @@ def extract_manual_submission_meta(
 ) -> ManualCardMeta:
     """
     Takes news or commentary written directly by the user and extracts ONLY
-    the visual metadata (card_headline highlights, category, color preset, photo queries, optional glossary)
+    the visual metadata (card_headline highlights, category, color preset, and photo queries)
     without rewriting the user's post.
     """
     client = _get_client()
 
     prompt = (
         f"Target Page: {'Voice of Justice (News Card)' if page_mode == 'voj' else 'Aththa Katha (Clean Photo Only)'}\n"
-        f"User Provided Headline (keep exact wording if non-empty, just add **...** around 2-3 key words): {user_headline or '(generate concise 10-15 word headline from user text)'}\n\n"
+        f"User Provided Headline (keep exact wording if non-empty, just add **...** around 2-3 key words): {user_headline or '(generate concise 8-14 word headline from user text)'}\n\n"
         f"User's Written Post:\n{user_text}\n"
     )
 
     system = (
         "You assist a Sri Lankan publisher who wrote their own Sinhala post. "
         "Do NOT invent facts. Return clean category, color_preset, card_headline (with **...** on 2-3 key words, keeping unnatural English words in English), "
-        "optional glossary (1-2 hard terms only if present, else []), and English photo search queries (person_query, topic_query, unsplash_query)."
+        "English photo search queries (person_query, topic_query, unsplash_query)."
     )
 
     response = _generate_with_retry(
