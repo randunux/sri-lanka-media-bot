@@ -6,10 +6,11 @@ import os
 import re
 import tempfile
 import uuid
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import urlparse, urlunparse
 
 import requests
@@ -190,6 +191,26 @@ def get_pending_draft(draft_id: str) -> Optional[Dict[str, Any]]:
 # =====================================================================
 # RSS FEED SCRAPER
 # =====================================================================
+def _fetch_single_feed(feed: Dict[str, Any]) -> Tuple[Dict[str, Any], List[Any]]:
+    feed_url = feed.get("url", "").strip()
+    feed_name = feed.get("name", "Unknown").strip()
+    if not feed_url:
+        return feed, []
+    try:
+        resp = requests.get(
+            feed_url,
+            headers={"User-Agent": settings.USER_AGENT},
+            timeout=settings.HTTP_TIMEOUT_SECONDS,
+        )
+        if resp.status_code != 200:
+            return feed, []
+        parsed = feedparser.parse(resp.content)
+        return feed, list(parsed.entries[:4])
+    except Exception as exc:
+        print(f"[scraper] Warning: failed to fetch {feed_name}: {exc}")
+        return feed, []
+
+
 def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> List[ScrapedArticle]:
     feeds_cfg = settings.load_feeds_config()
     all_feeds = feeds_cfg.get("rss_feeds", []) + feeds_cfg.get("viral_radar_feeds", [])
@@ -199,21 +220,16 @@ def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> L
     batch_items: List[ScrapedArticle] = []
     batch_seen_proxy: List[Dict[str, str]] = list(seen_history)
 
-    for feed in enabled_feeds:
+    # Fetch all feeds concurrently while preserving exact Sri Lanka-first order
+    with ThreadPoolExecutor(max_workers=min(8, max(1, len(enabled_feeds)))) as pool:
+        feed_results = list(pool.map(_fetch_single_feed, enabled_feeds))
+
+    for feed, entries in feed_results:
         feed_url = feed.get("url", "").strip()
         feed_name = feed.get("name", "Unknown").strip()
         feed_cat = feed.get("category", settings.DEFAULT_CATEGORY).strip()
-        if not feed_url:
-            continue
 
-        try:
-            parsed = feedparser.parse(feed_url, request_headers={"User-Agent": settings.USER_AGENT})
-        except Exception as exc:
-            print(f"[scraper] Warning: failed to fetch {feed_name}: {exc}")
-            continue
-
-        # Take up to 4 newest entries per feed so one noisy feed doesn't crowd out others
-        for entry in parsed.entries[:4]:
+        for entry in entries:
             title = _clean_html(entry.get("title", ""))
             link = (entry.get("link") or "").strip()
             summary = _clean_html(entry.get("summary") or entry.get("description") or "")
@@ -233,15 +249,16 @@ def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> L
             if is_duplicate_article(link, title, batch_seen_proxy):
                 continue
 
-            article = ScrapedArticle(
-                title=title,
-                summary=summary or title,
-                url=link,
-                source_name=source_name,
-                feed_category=feed_cat,
-                published=published,
+            batch_items.append(
+                ScrapedArticle(
+                    title=title,
+                    summary=summary or title,
+                    url=link,
+                    source_name=source_name,
+                    feed_category=feed_cat,
+                    published=published,
+                )
             )
-            batch_items.append(article)
             batch_seen_proxy.append(
                 {
                     "url_hash": hashlib.sha256(normalize_url(link).encode("utf-8")).hexdigest()[:16],
