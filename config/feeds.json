@@ -1,15 +1,21 @@
 {
   "rss_feeds": [
     {
-      "name": "Ada Derana (Local)",
+      "name": "Sri Lanka Breaking (Ada Derana, Newsfirst, Daily Mirror)",
       "category": "local_news",
-      "url": "https://www.adaderana.lk/rss.php",
+      "url": "https://news.google.com/rss/search?q=(site:adaderana.lk+OR+site:newsfirst.lk+OR+site:dailymirror.lk)+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
       "enabled": true
     },
     {
-      "name": "Daily Mirror (Local)",
+      "name": "NewsWire (Local)",
       "category": "local_news",
-      "url": "https://www.dailymirror.lk/RSS_Feeds/breaking-news/108",
+      "url": "https://www.newswire.lk/feed/",
+      "enabled": true
+    },
+    {
+      "name": "The Island (Local)",
+      "category": "local_news",
+      "url": "https://island.lk/feed/",
       "enabled": true
     },
     {
@@ -19,9 +25,33 @@
       "enabled": true
     },
     {
+      "name": "Lanka Business Online (Business)",
+      "category": "business",
+      "url": "https://www.lankabusinessonline.com/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Daily FT (Business & Policy)",
+      "category": "business",
+      "url": "https://news.google.com/rss/search?q=site:ft.lk+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
+      "enabled": true
+    },
+    {
+      "name": "Daily News (Local)",
+      "category": "local_news",
+      "url": "https://www.dailynews.lk/feed/",
+      "enabled": true
+    },
+    {
       "name": "Google News - Sri Lanka",
       "category": "local_news",
-      "url": "https://news.google.com/rss/headlines/section/geo/Sri%20Lanka?hl=en-LK&gl=LK&ceid=LK:en",
+      "url": "https://news.google.com/rss/search?q=%22Sri+Lanka%22+-cricket+-IPL+-ICC+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
+      "enabled": true
+    },
+    {
+      "name": "ESPNcricinfo - Sri Lanka Cricket",
+      "category": "cricket",
+      "url": "https://www.espncricinfo.com/rss/content/story/feeds/8.xml",
       "enabled": true
     },
     {
@@ -34,13 +64,7 @@
       "name": "Al Jazeera World",
       "category": "world_news",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "enabled": true
-    },
-    {
-      "name": "ESPNcricinfo - Sri Lanka Cricket",
-      "category": "cricket",
-      "url": "https://www.espncricinfo.com/rss/content/story/feeds/8.xml",
-      "enabled": true
+      "enabled": false
     }
   ],
   "viral_radar_feeds": [
