@@ -159,33 +159,47 @@ async function handleGetDraft(urlObj, env) {
     return jsonResponse({ error: "Invalid draft id" }, 400);
   }
 
-  const rawUrl = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/data/pending_drafts.json`;
+  const rawUrl = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/data/pending_drafts.json?ref=main`;
   const ghResp = await fetch(rawUrl, {
     headers: {
       Authorization: `Bearer ${env.GITHUB_TOKEN}`,
       Accept: "application/vnd.github.raw+json",
       "User-Agent": "SriLankaMediaBot-Worker/1.0",
+      "Cache-Control": "no-cache",
     },
+    cf: { cacheTtl: 0, cacheEverything: false },
   });
 
   if (!ghResp.ok) {
-    return jsonResponse({ error: "Could not load drafts from GitHub" }, ghResp.status);
+    return new Response(JSON.stringify({ error: "Could not load drafts from GitHub" }), {
+      status: ghResp.status,
+      headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
+    });
   }
 
   const store = await ghResp.json();
   const draft = store?.drafts?.[draftId];
   if (!draft) {
-    return jsonResponse({ error: "Draft not found" }, 404);
+    return new Response(JSON.stringify({ error: "Draft not found" }), {
+      status: 404,
+      headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
+    });
   }
 
-  return jsonResponse({
-    draft_id: draft.draft_id || draftId,
-    card_headline: draft.card_headline || "",
-    category: draft.category || "local_news",
-    color_preset: draft.color_preset || "default",
-    photo_candidates: draft.photo_candidates || [],
-    source_name: draft.source_name || "",
-  });
+  return new Response(
+    JSON.stringify({
+      draft_id: draft.draft_id || draftId,
+      card_headline: draft.card_headline || "",
+      category: draft.category || "local_news",
+      color_preset: draft.color_preset || "default",
+      photo_candidates: draft.photo_candidates || [],
+      source_name: draft.source_name || "",
+    }),
+    {
+      status: 200,
+      headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
+    }
+  );
 }
 
 export default {
