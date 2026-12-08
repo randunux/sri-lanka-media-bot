@@ -308,6 +308,46 @@
       "aththa_katha_reason": "කලා ඔය අවට ජනතාවගේ ජීවිත සහ දේපළ ආරක්ෂා කර ගැනීම සඳහා කඩිනමින් දැනුවත් කිරීම අත්‍යවශ්‍ය වේ.",
       "draft_id": "b594702a",
       "created_at": "2026-12-08T11:28:35.836208+05:30"
+    },
+    "c7abb527": {
+      "title": "'Yal Devi' train to operate daily from today",
+      "summary": "'Yal Devi' train to operate daily from today Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "ප්‍රසිද්ධ දුම්රිය සේවාවක් වන **Yal Devi** දුම්රිය අද සිට දිනපතා **ධාවනය කිරීමට** පියවර ගනී",
+      "facebook_post": "දිවයිනේ ජනප්‍රිය දුම්රිය සේවාවක් වන **Yal Devi** (යාල් දේවී) දුම්රිය අද සිට ක්‍රියාත්මක වන පරිදි දිනපතා ධාවනය කිරීමට දුම්රිය දෙපාර්තමේන්තුව පියවර ගෙන තිබේ. උතුරු පළාතේ මගී ජනතාවට සහ දිනපතා ගමන් ගන්නා පිරිස් වෙත වඩාත් පහසු සහ කාර්යක්ෂම ප්‍රවාහන සේවයක් ලබා දීමේ අරමුණින් මෙම තීරණය ගෙන ඇත.\n\nමෙම දිනපතා දුම්රිය ධාවනයත් සමඟ කොළඹ කොටුව සහ උතුරු ප්‍රදේශ අතර ගමන් කරන මගීන්ට සිය ගමන් බිමන් වඩාත් පහසුවෙන් සැලසුම් කර ගැනීමට අවස්ථාව උදා වේ. විශේෂයෙන්ම ව්‍යාපාරික කටයුතුවල නිරත වන සහ රැකියා සෙවීමට මෙන්ම අධ්‍යාපන කටයුතු සඳහා කොළඹ පැමිණෙන උතුරු ප්‍රදේශයේ තරුණ තරුණියන්ට මෙමඟින් විශාල සහනයක් සැලසෙනු ඇත.\n\nදුම්රිය දෙපාර්තමේන්තුව සඳහන් කරන පරිදි මගී ඉල්ලුම ඉහළ යාම හේතුවෙන් මෙම සේවාව දිනපතා ක්‍රියාත්මක කිරීමට තීරණය කළ අතර, නියමිත කාලසටහනට අනුව දුම්රියන් ගමන් කිරීම සහ මගී සේවා තත්ත්වයන් අඛණ්ඩව නංවාලීමට කටයුතු කරමින් සිටී. මගී ජනතාවට තම ගමන් වාර පහසුවෙන් සිදු කර ගැනීමට හැකි වන පරිදි අවශ්‍ය පහසුකම් ද සපයා ඇත.\n\nඋතුරු දුම්රිය මාර්ගය හරහා ගමන් කරන මගීන්ට මෙම නව සංශෝධනයත් සමඟ කාලය ඉතිරි කර ගැනීමට මෙන්ම මගී තදබදය අවම කර ගැනීමටද හැකි වේ. ඉදිරියේදී දුම්රිය සේවාවන් තවදුරටත් පුළුල් කිරීමට සහ මගී ජනතාවට වඩාත් ගුණාත්මක සේවාවක් ලබා දීමට රජයේ අවධානය යොමුව තිබේ.",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sri_Lanka_Railroads_Map.svg/1280px-Sri_Lanka_Railroads_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/b/b7/Class_M10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Railways Yal Devi",
+      "unsplash_query": "train railway sri lanka",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "දුම්රිය සේවාවන් දිනපතා ක්‍රියාත්මක වීම දිනපතා ගමන් ගන්නා සාමාන්‍ය ජනතාවගේ කාලය සහ මුදල් ඉතිරි කර ගැනීමට විශාල රුකුලකි.",
+      "draft_id": "c7abb527",
+      "created_at": "2026-12-08T11:38:48.980321+05:30"
+    },
+    "3e827a04": {
+      "title": "Somawathiya–Sungavila road closed as water levels rise",
+      "summary": "Somawathiya–Sungavila road closed as water levels rise Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "weather",
+      "color_preset": "breaking",
+      "card_headline": "පවතින වැසි හේතුවෙන් **සෝමාවතිය-සුංගාවිල මාර්ගය** සම්පූර්ණයෙන්ම **වසා දමා** ඇති බව වාර්තා වේ",
+      "facebook_post": "දිවයිනට බලපා ඇති වැසි සහිත කාලගුණ තත්ත්වයත් සමඟ මහවැලි ගඟේ ජල මට්ටම ඉහළ යෑම හේතුවෙන් සෝමාවතිය සහ සුංගාවිල අතර ගමනාගමන කටයුතු සම්පූර්ණයෙන්ම ඇනහිට තිබේ. ඒ අනුව, ජල මට්ටම අනතුරුදායක ලෙස ඉහළ යෑම නිසා **සෝමාවතිය–සුංගාවිල මාර්ගය** අද දින සිට වසා දමා ඇති බව ආපදා කළමනාකරණ අංශ සහ පොලිසිය ප්‍රකාශ කරයි.\n\nමෙම තත්ත්වය හමුවේ සෝමාවතිය රජමහා විහාරය කරා යන බැතිමතුන්ට සහ ප්‍රදේශයේ ගම්මානවල ජනතාවට දැඩි දුෂ්කරතාවන්ට මුහුණ දීමට සිදුව තිබේ. ප්‍රදේශයේ පහත් බිම් වෙත ජලය ගලා ඒම හේතුවෙන් ගමනාගමන කටයුතු සම්පූර්ණයෙන්ම ඇදී ගොස් ඇති අතර, ආරක්ෂක අංශ විසින් මහජනතාවට දැඩි ලෙස අවවාද කර ඇත්තේ ජල මට්ටම පහත වැටෙන තෙක් එම මාර්ගය භාවිතයෙන් වළකින ලෙසයි.\n\nඅඛණ්ඩ වැසි තත්ත්වය තවදුරටත් පැවතියහොත් ජල මට්ටම තවත් ඉහළ යා හැකි බැවින්, පොලිසිය සහ ආපදා කළමනාකරණ මධ්‍යස්ථානය එක්ව ප්‍රදේශයේ ජනතාවට දැනුවත් කිරීම් සිදු කරමින් පවතී. විශේෂයෙන්ම ගංවතුර අවදානම් සහිත ප්‍රදේශවල ජීවත් වන ජනතාව දැඩි විමසිල්ලෙන් සිටින ලෙසත්, අනවශ්‍ය ගමන් බිමන්වලින් වැළකී සිටින ලෙසත් බලධාරීන් තරයේ ඉල්ා සිටී.\n\nඅපගේ 'යුක්තියේ හඬ' කණ්ඩායම මෙම කාලගුණික තත්ත්වයන් සහ මාර්ග සම්බන්ධයෙන් ඉදිරියටත් නවතම තොරතුරු ඔබ වෙත සමීප කිරීමට බලා සිටී. ප්‍රදේශවාසීන් සියලු දෙනා ආරක්ෂිත පියවර අනුගමනය කරමින් බලධාරීන්ගේ උපදෙස් අනුව කටයුතු කරන ලෙස කාරුණිකව ඉල්ලා සිටිමු.",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg/1280px-Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka flood road closed",
+      "unsplash_query": "flooded road sri lanka",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "අධික වැසි හේතුවෙන් සෝමාවතිය මාර්ගය වැසී යාම බැතිමතුන්ට සහ ප්‍රදේශවාසීන්ට දැඩි බලපෑමක් එල්ල කරන අතර, කාලගුණික අපහසුතා පිළිබඳ මහජන දැනුවත්භාවය අත්‍යවශ්‍ය වේ.",
+      "draft_id": "3e827a04",
+      "created_at": "2026-12-08T11:39:01.378374+05:30"
     }
   }
 }
