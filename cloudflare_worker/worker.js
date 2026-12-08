@@ -36,6 +36,131 @@ async function answerTelegramCallback(token, callbackQueryId, text, showAlert = 
   });
 }
 
+async function sendTelegramMessage(token, chatId, text) {
+  await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      chat_id: chatId,
+      text,
+      parse_mode: "HTML",
+      disable_web_page_preview: true,
+    }),
+  });
+}
+
+async function handleStatusCommand(chatId, env) {
+  // Optional lock: if ADMIN_CHAT_ID is set in Cloudflare, only respond to that chat
+  if (env.ADMIN_CHAT_ID && String(chatId) !== String(env.ADMIN_CHAT_ID)) {
+    return jsonResponse({ ok: true, ignored: "unauthorized_chat" });
+  }
+
+  const slNow = new Date(Date.now() + 330 * 60 * 1000);
+  const todayStr = slNow.toISOString().slice(0, 10);
+  const monthStart = `${todayStr.slice(0, 7)}-01`;
+
+  const ghHeaders = {
+    Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+    Accept: "application/vnd.github+json",
+    "User-Agent": "SriLankaMediaBot-Worker/1.0",
+    "Cache-Control": "no-cache",
+  };
+
+  // 1. Gemini daily calls from data/api_usage.json
+  const geminiTask = (async () => {
+    const url = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/data/api_usage.json?ref=main`;
+    const resp = await fetch(url, {
+      headers: { ...ghHeaders, Accept: "application/vnd.github.raw+json" },
+      cf: { cacheTtl: 0, cacheEverything: false },
+    });
+    if (!resp.ok) return "⚠️ Could not read data/api_usage.json";
+    const usage = await resp.json();
+    if (usage.date !== todayStr) {
+      return `0 / 150 calls today (${todayStr})`;
+    }
+    const calls = usage.calls || 0;
+    const byModel = usage.by_model || {};
+    const breakdown = Object.entries(byModel)
+      .map(([m, c]) => `  • ${m}: ${c}`)
+      .join("\n");
+    return `${calls} / 150 calls today${breakdown ? "\n" + breakdown : ""}`;
+  })();
+
+  // 2. GitHub Actions monthly minutes (from this month's workflow runs)
+  const actionsTask = (async () => {
+    const url =
+      `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}` +
+      `/actions/runs?created=>=${monthStart}&per_page=100`;
+    const resp = await fetch(url, { headers: ghHeaders });
+    if (!resp.ok) return `⚠️ GitHub API HTTP ${resp.status}`;
+    const data = await resp.json();
+    const totalRuns = data.total_count || 0;
+    const completed = (data.workflow_runs || []).filter(
+      (r) => r.status === "completed" && r.run_started_at && r.updated_at
+    );
+
+    let sampleMins = 0;
+    for (const run of completed) {
+      const ms = new Date(run.updated_at) - new Date(run.run_started_at);
+      // GitHub bills every job rounded up to a whole minute
+      sampleMins += Math.max(1, Math.ceil(Math.max(ms, 1000) / 60000));
+    }
+
+    let estMins = sampleMins;
+    let approx = "";
+    if (totalRuns > completed.length && completed.length > 0) {
+      estMins = Math.round((sampleMins / completed.length) * totalRuns);
+      approx = "~";
+    }
+    const remaining = Math.max(0, 2000 - estMins);
+    return `${approx}${estMins} / 2,000 min used (${approx}${remaining} min left)\n  • Runs this month: ${totalRuns}`;
+  })();
+
+  // 3. Unsplash hourly rate limit (live header check)
+  const unsplashTask = (async () => {
+    if (!env.UNSPLASH_ACCESS_KEY) return "Not configured in Worker";
+    const resp = await fetch("https://api.unsplash.com/topics?per_page=1", {
+      headers: { Authorization: `Client-ID ${env.UNSPLASH_ACCESS_KEY}` },
+    });
+    const limit = resp.headers.get("X-Ratelimit-Limit") || "50";
+    const remaining = resp.headers.get("X-Ratelimit-Remaining");
+    if (remaining !== null) {
+      return `${remaining} / ${limit} requests left this hour`;
+    }
+    return `HTTP ${resp.status}`;
+  })();
+
+  const [gRes, aRes, uRes] = await Promise.allSettled([
+    geminiTask,
+    actionsTask,
+    unsplashTask,
+  ]);
+
+  const geminiLine = gRes.status === "fulfilled" ? gRes.value : "⚠️ Error";
+  const actionsLine = aRes.status === "fulfilled" ? aRes.value : "⚠️ Error";
+  const unsplashLine = uRes.status === "fulfilled" ? uRes.value : "⚠️ Error";
+
+  const slTime = slNow.toISOString().replace("T", " ").slice(0, 16) + " SLST";
+  const report = [
+    `📊 <b>System Status & Credits</b>`,
+    `🕒 ${slTime}`,
+    ``,
+    `🤖 <b>Gemini API (Daily Cap)</b>`,
+    geminiLine,
+    ``,
+    `⚙️ <b>GitHub Actions (Monthly Free Tier)</b>`,
+    actionsLine,
+    ``,
+    `🖼 <b>Unsplash API (Hourly)</b>`,
+    unsplashLine,
+    ``,
+    `☁️ <b>Cloudflare Worker:</b> Active (100k req/day free)`,
+  ].join("\n");
+
+  await sendTelegramMessage(env.TELEGRAM_BOT_TOKEN, chatId, report);
+  return jsonResponse({ ok: true, command: "status" });
+}
+
 async function triggerAththaWorkflow(env, draftId) {
   const url = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/dispatches`;
   return fetch(url, {
@@ -64,6 +189,15 @@ async function handleTelegramWebhook(request, env) {
     update = await request.json();
   } catch {
     return new Response("Bad Request", { status: 400 });
+  }
+
+  // Handle /status or /credits commands (from direct bot DM or private channels)
+  const msg = update.message || update.channel_post;
+  if (msg && msg.text) {
+    const cmd = msg.text.trim().split(/\s+/)[0].toLowerCase();
+    if (cmd === "/status" || cmd === "/credits" || cmd.startsWith("/status@")) {
+      return handleStatusCommand(msg.chat.id, env);
+    }
   }
 
   const cb = update.callback_query;

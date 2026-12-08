@@ -118,6 +118,7 @@ class ManualCardMeta(BaseModel):
 # DAILY API CAP TRACKER (ATOMIC JSON WRITE)
 # =====================================================================
 _USAGE_FILE = settings.DATA_DIR / "api_usage.json"
+_LAST_USED_MODEL: str = ""
 
 
 def _atomic_write_json(path: Path, data: dict) -> None:
@@ -135,12 +136,13 @@ def _atomic_write_json(path: Path, data: dict) -> None:
 
 def _check_and_increment_api_usage() -> int:
     today = settings.now_sl().strftime("%Y-%m-%d")
-    state = {"date": today, "calls": 0}
+    state: dict = {"date": today, "calls": 0, "by_model": {}}
     if _USAGE_FILE.exists():
         try:
             loaded = json.loads(_USAGE_FILE.read_text(encoding="utf-8"))
             if loaded.get("date") == today:
                 state = loaded
+                state.setdefault("by_model", {})
         except Exception:
             pass
 
@@ -150,6 +152,10 @@ def _check_and_increment_api_usage() -> int:
         )
 
     state["calls"] += 1
+    if _LAST_USED_MODEL:
+        by_model = state["by_model"]
+        by_model[_LAST_USED_MODEL] = by_model.get(_LAST_USED_MODEL, 0) + 1
+
     _atomic_write_json(_USAGE_FILE, state)
     return state["calls"]
 
@@ -221,6 +227,8 @@ def _generate_with_retry(
                     contents=contents,
                     config=config,
                 )
+                global _LAST_USED_MODEL
+                _LAST_USED_MODEL = active_model
                 if active_model != model:
                     print(f"  -> Used fallback model: {active_model}")
                 return res
