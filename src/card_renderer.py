@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import base64
+from contextlib import ExitStack
 import html
 import io
 import mimetypes
@@ -10,7 +11,7 @@ from typing import Optional, Tuple
 from urllib.parse import urlparse
 
 from PIL import Image
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import Browser, sync_playwright
 
 from config import settings
 
@@ -141,6 +142,7 @@ def render_news_card(
     highlight_color: Optional[str] = None,
     object_pos_x: Optional[int] = None,
     object_pos_y: Optional[int] = None,
+    browser: Optional[Browser] = None,
 ) -> Path:
     """
     Render a Voice of Justice news card at 2x Retina supersampling and downsample
@@ -374,17 +376,20 @@ def render_news_card(
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch()
-        context = browser.new_context(
+    with ExitStack() as stack:
+        if browser is None:
+            p = stack.enter_context(sync_playwright())
+            browser = p.chromium.launch()
+            stack.callback(browser.close)
+
+        page = browser.new_page(
             viewport={"width": canvas["width"], "height": canvas["height"]},
             device_scale_factor=canvas["device_scale_factor"],
         )
-        page = context.new_page()
+        stack.callback(page.close)
         page.set_content(page_html, wait_until="networkidle")
         page.evaluate("document.fonts.ready")
         raw_png = page.screenshot(type="png")
-        browser.close()
 
     # Downsample 2x Retina render cleanly to exact 1080x1350 pixels
     with Image.open(io.BytesIO(raw_png)) as img:

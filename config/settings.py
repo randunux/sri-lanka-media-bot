@@ -29,14 +29,10 @@ QUIET_END_HOUR = 6     # 06:00 AM SL time (non-breaking drafts skipped in this w
 
 # --- AI Model Routing (Swap to paid model in 1 line anytime) ---
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
-VOJ_GEMINI_MODEL = "gemini-4-hydrogen"       # Primary (Free tier, 20 RPD)
-ATHTHA_GEMINI_MODEL = "gemini-4-hydrogen"    # Swap to "gemini-4-neon" later if desired
-GEMINI_FALLBACK_MODELS = [
-    "gemini-3.8-flash",
-    "gemini-3.6-flash",
-    "gemini-3.5-flash-lite",
-    "gemini-3.1-flash-lite",
-]
+# Swap to "gemini-4-hydrogen" when you upgrade to a paid Gemini tier
+VOJ_GEMINI_MODEL = os.getenv("VOJ_GEMINI_MODEL", "gemini-3.6-flash")
+ATHTHA_GEMINI_MODEL = os.getenv("ATHTHA_GEMINI_MODEL", "gemini-3.6-flash")
+GEMINI_FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
 
 # --- Rate Limits & Safety Caps ---
 MAX_ARTICLES_PER_RUN = 4          # Max Voice of Justice drafts sent per scheduled run

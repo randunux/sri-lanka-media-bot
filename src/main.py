@@ -6,6 +6,8 @@ import sys
 from pathlib import Path
 from typing import Optional
 
+from playwright.sync_api import sync_playwright
+
 from config import settings
 from src.ai_writer import (
     evaluate_and_draft_voj,
@@ -38,109 +40,115 @@ def run_automated_pipeline(
     print(f"[main] Scraped {len(articles)} fresh candidate articles.")
 
     delivered = 0
-    for idx, article in enumerate(articles, start=1):
-        if delivered >= limit:
-            break
-
-        print(f"\n[{idx}/{len(articles)}] Evaluating: {article.title} ({article.source_name})")
-        full_body = fetch_article_body(article.url, fallback_summary=article.summary)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
         try:
-            draft = evaluate_and_draft_voj(
-                title=article.title,
-                summary=full_body,
-                source_name=article.source_name,
-                feed_category=article.feed_category,
-            )
-        except Exception as exc:
-            print(f"  -> AI evaluation failed: {exc}")
-            continue
+            for idx, article in enumerate(articles, start=1):
+                if delivered >= limit:
+                    break
 
-        if not draft.is_newsworthy:
-            print(f"  -> Skipped (not newsworthy): {draft.skip_reason}")
-            if not dry_run:
-                mark_article_seen(article.url, article.title, article.source_name)
-            continue
+                print(f"\n[{idx}/{len(articles)}] Evaluating: {article.title} ({article.source_name})")
+                full_body = fetch_article_body(article.url, fallback_summary=article.summary)
+                try:
+                    draft = evaluate_and_draft_voj(
+                        title=article.title,
+                        summary=full_body,
+                        source_name=article.source_name,
+                        feed_category=article.feed_category,
+                    )
+                except Exception as exc:
+                    print(f"  -> AI evaluation failed: {exc}")
+                    continue
 
-        if quiet and not draft.is_breaking:
-            print("  -> Skipped during quiet hours (non-breaking).")
-            continue
+                if not draft.is_newsworthy:
+                    print(f"  -> Skipped (not newsworthy): {draft.skip_reason}")
+                    if not dry_run:
+                        mark_article_seen(article.url, article.title, article.source_name)
+                    continue
 
-        # 4-Layer Crisp Photo Waterfall
-        photo_res = collect_photo_candidates(
-            article_url=article.url,
-            person_query=draft.person_query,
-            topic_query=draft.topic_query,
-            unsplash_query=draft.unsplash_query,
-            max_candidates=3,
-        )
-        primary_photo: Optional[str] = photo_res["primary"]  # type: ignore[assignment]
-        print(f"  -> Photo candidates found: {len(photo_res['candidates'])} (primary: {primary_photo})")
+                if quiet and not draft.is_breaking:
+                    print("  -> Skipped during quiet hours (non-breaking).")
+                    continue
 
-        # Pre-crop & sharpen primary photo if found
-        render_source: Optional[str] = None
-        if primary_photo:
-            cropped_path = settings.PREVIEW_DIR / f"crop_{idx}.jpg"
-            try:
-                prepare_impact_photo(primary_photo, cropped_path)
-                render_source = str(cropped_path)
-            except Exception as exc:
-                print(f"  -> Crop warning (falling back to raw photo): {exc}")
-                render_source = primary_photo
+                # 4-Layer Crisp Photo Waterfall
+                photo_res = collect_photo_candidates(
+                    article_url=article.url,
+                    person_query=draft.person_query,
+                    topic_query=draft.topic_query,
+                    unsplash_query=draft.unsplash_query,
+                    max_candidates=3,
+                )
+                primary_photo: Optional[str] = photo_res["primary"]  # type: ignore[assignment]
+                print(f"  -> Photo candidates found: {len(photo_res['candidates'])} (primary: {primary_photo})")
 
-        # Render 2x Retina 1080x1350 card
-        card_path = settings.PREVIEW_DIR / f"voj_card_{idx}.png"
-        render_news_card(
-            headline_markup=draft.card_headline,
-            output_path=card_path,
-            photo_source=render_source,
-            category=draft.category,
-            color_preset="default",
-        )
+                # Pre-crop & sharpen primary photo if found
+                render_source: Optional[str] = None
+                if primary_photo:
+                    cropped_path = settings.PREVIEW_DIR / f"crop_{idx}.jpg"
+                    try:
+                        prepare_impact_photo(primary_photo, cropped_path)
+                        render_source = str(cropped_path)
+                    except Exception as exc:
+                        print(f"  -> Crop warning (falling back to raw photo): {exc}")
+                        render_source = primary_photo
 
-        # Source name ONLY (no URL link)
-        caption = format_voj_caption(draft, source_name=article.source_name)
+                # Render 2x Retina 1080x1350 card
+                card_path = settings.PREVIEW_DIR / f"voj_card_{idx}.png"
+                render_news_card(
+                    headline_markup=draft.card_headline,
+                    output_path=card_path,
+                    photo_source=render_source,
+                    category=draft.category,
+                    color_preset="default",
+                    browser=browser,
+                )
 
-        if dry_run:
-            print(f"  -> [DRY-RUN] Card saved: {card_path}")
-            print(f"  -> [DRY-RUN] Category: {draft.category} | Preset: {draft.color_preset}")
-            print(f"  -> [DRY-RUN] Aththa Recommended: {draft.aththa_katha_recommended} ({draft.aththa_katha_reason})")
-            print(f"  -> [DRY-RUN] Caption:\n{caption}\n")
-            delivered += 1
-            continue
+                # Source name ONLY (no URL link)
+                caption = format_voj_caption(draft, source_name=article.source_name)
 
-        # Save short draft ID + top 3 candidates before sending buttons
-        draft_id = save_pending_draft(
-            {
-                "title": article.title,
-                "summary": article.summary,
-                "source_name": article.source_name,
-                "category": draft.category,
-                "color_preset": draft.color_preset,
-                "card_headline": draft.card_headline,
-                "facebook_post": draft.facebook_post,
-                "photo_candidates": photo_res["candidates"],
-                "person_query": draft.person_query,
-                "topic_query": draft.topic_query,
-                "unsplash_query": draft.unsplash_query,
-                "aththa_katha_recommended": draft.aththa_katha_recommended,
-                "aththa_katha_reason": draft.aththa_katha_reason,
-            }
-        )
+                if dry_run:
+                    print(f"  -> [DRY-RUN] Card saved: {card_path}")
+                    print(f"  -> [DRY-RUN] Category: {draft.category} | Preset: {draft.color_preset}")
+                    print(f"  -> [DRY-RUN] Aththa Recommended: {draft.aththa_katha_recommended} ({draft.aththa_katha_reason})")
+                    print(f"  -> [DRY-RUN] Caption:\n{caption}\n")
+                    delivered += 1
+                    continue
 
-        # Deliver to Telegram, and ONLY mark seen after confirmed delivery
-        try:
-            send_voj_draft(
-                image_path=card_path,
-                caption=caption,
-                draft_id=draft_id,
-                aththa_recommended=draft.aththa_katha_recommended,
-                aththa_reason=draft.aththa_katha_reason,
-            )
-            mark_article_seen(article.url, article.title, article.source_name)
-            delivered += 1
-            print(f"  -> Sent to Telegram! (draft_id={draft_id})")
-        except Exception as exc:
-            print(f"  -> Telegram delivery failed (article NOT marked seen): {exc}")
+                # Save short draft ID + top 3 candidates before sending buttons
+                draft_id = save_pending_draft(
+                    {
+                        "title": article.title,
+                        "summary": article.summary,
+                        "source_name": article.source_name,
+                        "category": draft.category,
+                        "color_preset": draft.color_preset,
+                        "card_headline": draft.card_headline,
+                        "facebook_post": draft.facebook_post,
+                        "photo_candidates": photo_res["candidates"],
+                        "person_query": draft.person_query,
+                        "topic_query": draft.topic_query,
+                        "unsplash_query": draft.unsplash_query,
+                        "aththa_katha_recommended": draft.aththa_katha_recommended,
+                        "aththa_katha_reason": draft.aththa_katha_reason,
+                    }
+                )
+
+                # Deliver to Telegram, and ONLY mark seen after confirmed delivery
+                try:
+                    send_voj_draft(
+                        image_path=card_path,
+                        caption=caption,
+                        draft_id=draft_id,
+                        aththa_recommended=draft.aththa_katha_recommended,
+                        aththa_reason=draft.aththa_katha_reason,
+                    )
+                    mark_article_seen(article.url, article.title, article.source_name)
+                    delivered += 1
+                    print(f"  -> Sent to Telegram! (draft_id={draft_id})")
+                except Exception as exc:
+                    print(f"  -> Telegram delivery failed (article NOT marked seen): {exc}")
+        finally:
+            browser.close()
 
     print(f"\n[main] Pipeline finished. Delivered: {delivered}/{limit}")
 

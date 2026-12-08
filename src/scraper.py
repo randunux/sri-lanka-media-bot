@@ -266,7 +266,7 @@ def fetch_article_body(url: str, fallback_summary: str = "", max_chars: int = 38
         resp = requests.get(
             url,
             headers={"User-Agent": settings.USER_AGENT},
-            timeout=settings.HTTP_TIMEOUT_SECONDS,
+            timeout=8,
             allow_redirects=True,
         )
         if resp.status_code != 200 or "news.google.com" in urlparse(resp.url).netloc:
