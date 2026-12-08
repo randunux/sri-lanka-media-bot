@@ -179,6 +179,8 @@ def load_style_samples(file_path: Path, max_chars: int = 8000) -> str:
                 continue
             if extra.suffix.lower() not in (".txt", ".md"):
                 continue
+            if extra.name.lower() == "corrections.txt":
+                continue
             extra_is_aththa = "aththa" in extra.name.lower()
             if extra_is_aththa != is_aththa:
                 continue
@@ -188,6 +190,47 @@ def load_style_samples(file_path: Path, max_chars: int = 8000) -> str:
 
     combined = "\n\n".join(chunks).strip()
     return combined[:max_chars]
+
+
+def load_corrections_rules(max_chars: int = 2000) -> str:
+    if not settings.CORRECTIONS_FILE.exists():
+        return ""
+    return settings.CORRECTIONS_FILE.read_text(encoding="utf-8").strip()[:max_chars]
+
+
+def load_feedback_memory(feed_category: str = "local_news") -> tuple[str, str]:
+    """Return (category-matched golden examples text, recent rejected patterns text)."""
+    if not settings.FEEDBACK_FILE.exists():
+        return "", ""
+    try:
+        data = json.loads(settings.FEEDBACK_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return "", ""
+
+    golden = data.get("golden") or []
+    rejected = data.get("rejected") or []
+
+    # Pick up to 2 golden examples matching this beat (or fall back to 2 most recent)
+    matched = [g for g in golden if g.get("category") == feed_category][-2:]
+    if len(matched) < 2:
+        others = [g for g in golden if g not in matched][-(2 - len(matched)):]
+        matched = others + matched
+
+    golden_chunks: List[str] = []
+    for g in matched:
+        hl = (g.get("card_headline") or "").strip()
+        post = (g.get("facebook_post") or "").strip()
+        if hl and post:
+            golden_chunks.append(f"HEADLINE: {hl}\nPOST:\n{post}")
+    golden_block = "\n\n---\n\n".join(golden_chunks)
+
+    rej_lines = [
+        f"- {r.get('title', '').strip()} ({r.get('source_name', 'Unknown')})"
+        for r in rejected[-15:]
+        if r.get("title")
+    ]
+    rejected_block = "\n".join(rej_lines)
+    return golden_block, rejected_block
 
 
 def _get_client() -> genai.Client:
@@ -301,9 +344,32 @@ def format_voj_caption(draft: VoiceOfJusticeDraft, source_name: str = "") -> str
 # =====================================================================
 # VOICE OF JUSTICE EDITORIAL EVALUATOR & WRITER
 # =====================================================================
-def _build_voj_system_prompt() -> str:
+def _build_voj_system_prompt(feed_category: str = "local_news") -> str:
     samples = load_style_samples(settings.VOJ_STYLE_FILE)
-    print(f"[ai] Style samples loaded: {len(samples)} chars")
+    corrections = load_corrections_rules()
+    golden_text, rejected_text = load_feedback_memory(feed_category)
+    print(
+        f"[ai] Style samples: {len(samples)} chars | "
+        f"Corrections: {len(corrections)} chars | "
+        f"Golden({feed_category}): {len(golden_text)} chars"
+    )
+
+    corrections_block = (
+        f"\n\n### LIVING EDITORIAL CORRECTIONS (HIGHEST PRIORITY — NEVER VIOLATE):\n{corrections}"
+        if corrections
+        else ""
+    )
+    rejected_block = (
+        "\n\n### STORIES THE EDITOR REJECTED (Set is_newsworthy=False for similar fluff, PR, or weak angles):\n"
+        f"{rejected_text}"
+        if rejected_text
+        else ""
+    )
+    golden_block = (
+        f"\n\n### EDITOR-APPROVED GOLDEN EXAMPLES FOR '{feed_category.upper()}' (Mirror this exact quality):\n{golden_text}"
+        if golden_text
+        else ""
+    )
     style_block = (
         f"\n\nREFERENCE SAMPLES OF THE EXACT VOICE TO MIRROR (copy this sentence rhythm, literary-investigative Sinhala vocabulary, contrast, and punch):\n{samples}"
         if samples
@@ -341,7 +407,7 @@ Silently choose the best format (Inverted Pyramid for Hard News/Court/Economic/D
 - If a story contains a complex legal, medical, or financial term an ordinary reader may not grasp, weave a brief, real-world Sinhala explanation in brackets right where it appears (never a lazy word-for-word translation; skip obvious terms).
 
 ### 5. ATHTHA KATHA RECOMMENDATION
-- Set aththa_katha_recommended=True with a 1-line reason if this story has strong public impact for "Aththa Katha // ඇත්ත කතා"; otherwise False and "".{style_block}"""
+- Set aththa_katha_recommended=True with a 1-line reason if this story has strong public impact for "Aththa Katha // ඇත්ත කතා"; otherwise False and "".{corrections_block}{rejected_block}{golden_block}{style_block}"""
 
 
 def evaluate_and_draft_voj(
@@ -376,7 +442,7 @@ def evaluate_and_draft_voj(
         model=settings.VOJ_GEMINI_MODEL,
         contents=user_prompt,
         config=types.GenerateContentConfig(
-            system_instruction=_build_voj_system_prompt(),
+            system_instruction=_build_voj_system_prompt(feed_category=feed_category),
             response_mime_type="application/json",
             response_schema=VoiceOfJusticeDraft,
             temperature=0.55,

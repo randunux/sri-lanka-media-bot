@@ -178,6 +178,168 @@ async function triggerAththaWorkflow(env, draftId) {
   });
 }
 
+function utf8ToBase64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let binary = "";
+  for (let i = 0; i < bytes.length; i++) {
+    binary += String.fromCharCode(bytes[i]);
+  }
+  return btoa(binary);
+}
+
+function base64ToUtf8(b64) {
+  const binary = atob(b64.replace(/\s+/g, ""));
+  const bytes = new Uint8Array(binary.length);
+  for (let i = 0; i < binary.length; i++) {
+    bytes[i] = binary.charCodeAt(i);
+  }
+  return new TextDecoder().decode(bytes);
+}
+
+async function ghReadFile(env, path) {
+  const url = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/${path}?ref=main`;
+  const resp = await fetch(url, {
+    headers: {
+      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      Accept: "application/vnd.github+json",
+      "User-Agent": "SriLankaMediaBot-Worker/1.0",
+      "Cache-Control": "no-cache",
+    },
+    cf: { cacheTtl: 0, cacheEverything: false },
+  });
+  if (resp.status === 404) return { exists: false, sha: null, text: "" };
+  if (!resp.ok) throw new Error(`GitHub read ${path} failed: HTTP ${resp.status}`);
+  const data = await resp.json();
+  return {
+    exists: true,
+    sha: data.sha,
+    text: data.content ? base64ToUtf8(data.content) : "",
+  };
+}
+
+async function ghWriteFile(env, path, text, message, sha = null) {
+  const url = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/${path}`;
+  const body = {
+    message,
+    content: utf8ToBase64(text),
+    branch: "main",
+  };
+  if (sha) body.sha = sha;
+
+  const resp = await fetch(url, {
+    method: "PUT",
+    headers: {
+      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      Accept: "application/vnd.github+json",
+      "User-Agent": "SriLankaMediaBot-Worker/1.0",
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(body),
+  });
+  if (!resp.ok) {
+    throw new Error(`GitHub write ${path} failed: HTTP ${resp.status}`);
+  }
+}
+
+async function handleFeedbackCallback(kind, draftId, cbId, env) {
+  try {
+    const draftsFile = await ghReadFile(env, "data/pending_drafts.json");
+    const store = draftsFile.exists ? JSON.parse(draftsFile.text) : { drafts: {} };
+    const draft = store?.drafts?.[draftId];
+    if (!draft) {
+      await answerTelegramCallback(env.TELEGRAM_BOT_TOKEN, cbId, "Draft not found in history.", true);
+      return jsonResponse({ ok: false, error: "draft_not_found" });
+    }
+
+    const fbFile = await ghReadFile(env, "data/feedback.json");
+    const fb = fbFile.exists ? JSON.parse(fbFile.text) : { golden: [], rejected: [] };
+    fb.golden = Array.isArray(fb.golden) ? fb.golden : [];
+    fb.rejected = Array.isArray(fb.rejected) ? fb.rejected : [];
+
+    const now = new Date().toISOString();
+    if (kind === "good") {
+      fb.golden = fb.golden.filter((x) => x.draft_id !== draftId);
+      fb.golden.push({
+        draft_id: draftId,
+        category: draft.category || "local_news",
+        source_name: draft.source_name || "",
+        title: draft.title || "",
+        card_headline: draft.card_headline || "",
+        facebook_post: draft.facebook_post || "",
+        saved_at: now,
+      });
+      fb.golden = fb.golden.slice(-60);
+    } else {
+      fb.rejected = fb.rejected.filter((x) => x.draft_id !== draftId);
+      fb.rejected.push({
+        draft_id: draftId,
+        category: draft.category || "local_news",
+        source_name: draft.source_name || "",
+        title: draft.title || "",
+        saved_at: now,
+      });
+      fb.rejected = fb.rejected.slice(-60);
+    }
+
+    await ghWriteFile(
+      env,
+      "data/feedback.json",
+      JSON.stringify(fb, null, 2) + "\n",
+      `chore(feedback): log ${kind} draft ${draftId} [skip ci]`,
+      fbFile.sha
+    );
+
+    const toast =
+      kind === "good"
+        ? "⭐ Saved as Golden Example! Bot will mirror this style."
+        : "👎 Logged! Bot will avoid similar stories.";
+    await answerTelegramCallback(env.TELEGRAM_BOT_TOKEN, cbId, toast);
+    return jsonResponse({ ok: true, feedback: kind, draft_id: draftId });
+  } catch (err) {
+    console.error("Feedback save failed:", err);
+    await answerTelegramCallback(env.TELEGRAM_BOT_TOKEN, cbId, "⚠️ Could not save feedback.", true);
+    return jsonResponse({ ok: false, error: String(err) }, 500);
+  }
+}
+
+async function handleRuleCommand(chatId, rawText, env) {
+  if (env.ADMIN_CHAT_ID && String(chatId) !== String(env.ADMIN_CHAT_ID)) {
+    return jsonResponse({ ok: true, ignored: "unauthorized_chat" });
+  }
+
+  const ruleText = rawText.replace(/^\/rule(?:@\S+)?\s*/i, "").trim();
+  if (!ruleText) {
+    await sendTelegramMessage(
+      env.TELEGRAM_BOT_TOKEN,
+      chatId,
+      "Usage: <code>/rule Keep IMF and CBSL in English</code>"
+    );
+    return jsonResponse({ ok: true });
+  }
+
+  try {
+    const file = await ghReadFile(env, "assets/style_samples/corrections.txt");
+    const base = file.text.trim();
+    const updated = (base ? `${base}\n- ${ruleText}\n` : `- ${ruleText}\n`);
+    await ghWriteFile(
+      env,
+      "assets/style_samples/corrections.txt",
+      updated,
+      "chore(rules): add editorial correction via Telegram [skip ci]",
+      file.sha
+    );
+    await sendTelegramMessage(
+      env.TELEGRAM_BOT_TOKEN,
+      chatId,
+      `✅ <b>Rule saved to corrections.txt:</b>\n• ${ruleText}`
+    );
+    return jsonResponse({ ok: true, command: "rule" });
+  } catch (err) {
+    await sendTelegramMessage(env.TELEGRAM_BOT_TOKEN, chatId, `⚠️ Failed to save rule: ${err}`);
+    return jsonResponse({ ok: false, error: String(err) }, 500);
+  }
+}
+
 async function handleTelegramWebhook(request, env) {
   const secretHeader = request.headers.get("X-Telegram-Bot-Api-Secret-Token") || "";
   if (!env.TELEGRAM_WEBHOOK_SECRET || secretHeader !== env.TELEGRAM_WEBHOOK_SECRET) {
@@ -198,6 +360,9 @@ async function handleTelegramWebhook(request, env) {
     if (cmd === "/status" || cmd === "/credits" || cmd.startsWith("/status@")) {
       return handleStatusCommand(msg.chat.id, env);
     }
+    if (cmd === "/rule" || cmd.startsWith("/rule@")) {
+      return handleRuleCommand(msg.chat.id, msg.text, env);
+    }
   }
 
   const cb = update.callback_query;
@@ -206,6 +371,16 @@ async function handleTelegramWebhook(request, env) {
   }
 
   const data = String(cb.data);
+  if (data.startsWith("good:") || data.startsWith("bad:")) {
+    const [kind, idPart] = data.split(":");
+    const cleanId = (idPart || "").trim();
+    if (!/^[a-f0-9]{6,16}$/i.test(cleanId)) {
+      await answerTelegramCallback(env.TELEGRAM_BOT_TOKEN, cb.id, "Invalid draft ID.", true);
+      return jsonResponse({ ok: false, error: "invalid_draft_id" });
+    }
+    return handleFeedbackCallback(kind, cleanId, cb.id, env);
+  }
+
   if (!data.startsWith("ak:")) {
     await answerTelegramCallback(env.TELEGRAM_BOT_TOKEN, cb.id, "Unknown action.");
     return jsonResponse({ ok: true });

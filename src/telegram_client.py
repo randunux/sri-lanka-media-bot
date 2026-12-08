@@ -65,24 +65,27 @@ def _build_voj_keyboard(
 ) -> Dict[str, Any]:
     """
     Build inline buttons respecting Telegram's 64-byte callback_data limit.
-    callback_data format: 'ak:<8-char-draft-id>' (11 bytes total).
     """
     ak_label = (
         "🔥 Write ඇත්ත කතා (Recommended)"
         if aththa_recommended
         else "✍️ Write ඇත්ත කතා"
     )
-    row: List[Dict[str, str]] = [
+    row1: List[Dict[str, str]] = [
         {"text": ak_label, "callback_data": f"ak:{draft_id}"}
     ]
 
-    # Attach 'Edit Card' button once MINI_APP_URL is configured to a real URL (Phase 9)
     mini_url = settings.MINI_APP_URL
     if mini_url and mini_url.startswith("https://") and "yourusername" not in mini_url:
         sep = "&" if "?" in mini_url else "?"
-        row.append({"text": "🎨 Edit Card", "url": f"{mini_url}{sep}draft={draft_id}"})
+        row1.append({"text": "🎨 Edit Card", "url": f"{mini_url}{sep}draft={draft_id}"})
 
-    return {"inline_keyboard": [row]}
+    row2: List[Dict[str, str]] = [
+        {"text": "⭐ Good", "callback_data": f"good:{draft_id}"},
+        {"text": "👎 Skip Pattern", "callback_data": f"bad:{draft_id}"},
+    ]
+
+    return {"inline_keyboard": [row1, row2]}
 
 
 def send_voj_draft(

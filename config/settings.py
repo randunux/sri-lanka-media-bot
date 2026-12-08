@@ -67,6 +67,8 @@ SEEN_ARTICLES_FILE = DATA_DIR / "seen_articles.json"
 PENDING_DRAFTS_FILE = DATA_DIR / "pending_drafts.json"
 VOJ_STYLE_FILE = ASSETS_DIR / "style_samples" / "voice_of_justice_samples.txt"
 ATHTHA_STYLE_FILE = ASSETS_DIR / "style_samples" / "aththa_katha_samples.txt"
+CORRECTIONS_FILE = ASSETS_DIR / "style_samples" / "corrections.txt"
+FEEDBACK_FILE = DATA_DIR / "feedback.json"
 
 # --- Category Tags & Default Color Preset Mapping ---
 VALID_CATEGORIES = {

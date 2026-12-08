@@ -1,0 +1,2 @@
+- Keep global personal names, company/brand names, acronyms, and common English terms in pure English (e.g., Tesla, SpaceX, IMF, CIABOC, Repo Rate, Daily FT).
+- Never start a post with generic filler like "වැදගත් පුවතක් වාර්තා වේ".
