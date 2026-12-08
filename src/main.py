@@ -10,6 +10,7 @@ from playwright.sync_api import sync_playwright
 
 from config import settings
 from src.ai_writer import (
+    batch_filter_articles,
     evaluate_and_draft_voj,
     extract_manual_submission_meta,
     format_voj_caption,
@@ -38,21 +39,76 @@ def run_automated_pipeline(
     )
 
     articles = fetch_fresh_articles(max_items=settings.MAX_CANDIDATES_TO_SCORE)
-    print(f"[main] Scraped {len(articles)} fresh candidate articles.")
+    print(f"[main] Scraped {len(articles)} fresh Round-Robin candidates.")
     if not articles:
         print("[main] No new stories. Exiting early.")
         return
 
     recent_titles = load_recent_published(limit=40)
+
+    # --- STEP 1: Single 1-Call Batch Filter (Ranks, Dedupes, Flags Breaking) ---
+    cand_payload = [
+        {
+            "title": a.title,
+            "summary": a.summary,
+            "source_name": a.source_name,
+            "feed_category": a.feed_category,
+        }
+        for a in articles
+    ]
+    try:
+        approved_items = batch_filter_articles(cand_payload, recent_titles=recent_titles)
+    except Exception as exc:
+        print(f"[main] Batch filter failed ({exc}) — exiting without marking articles seen.")
+        return
+
+    approved_id_set = {item.id for item in approved_items}
+    rejected_count = 0
+    for idx, art in enumerate(articles, start=1):
+        if idx not in approved_id_set:
+            rejected_count += 1
+            if not dry_run:
+                mark_article_seen(art.url, art.title, art.source_name)
+
+    print(
+        f"[main] Batch Filter result: {len(approved_items)} approved | "
+        f"{rejected_count} rejected (marked seen)."
+    )
+    if not approved_items:
+        print("[main] No worthy stories passed the batch filter. Exiting early.")
+        return
+
+    # --- STEP 2: Draft Ranked Winners (with Breaking Fast-Pass & Overflow Rollover) ---
+    hard_cap = limit + settings.BREAKING_FAST_PASS_EXTRA
     delivered = 0
+    rolled_over = 0
+
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         try:
-            for idx, article in enumerate(articles, start=1):
-                if delivered >= limit:
-                    break
+            for rank, item in enumerate(approved_items, start=1):
+                article = articles[item.id - 1]
 
-                print(f"\n[{idx}/{len(articles)}] Evaluating: {article.title} ({article.source_name})")
+                # Quiet hours: draft ONLY breaking alerts; leave non-breaking unmarked to roll over
+                if quiet and not item.is_breaking:
+                    rolled_over += 1
+                    print(f"  -> [Rollover - Quiet Hours] {article.title}")
+                    continue
+
+                # Cap check: normal stories stop at `limit`; is_breaking gets Fast-Pass up to `hard_cap`
+                if delivered >= hard_cap:
+                    rolled_over += 1
+                    continue
+                if delivered >= limit and not item.is_breaking:
+                    rolled_over += 1
+                    continue
+
+                fast_tag = " [BREAKING FAST-PASS]" if (delivered >= limit and item.is_breaking) else ""
+                print(
+                    f"\n[{rank}/{len(approved_items)}]{fast_tag} Drafting: "
+                    f"{article.title} ({article.source_name}) | Filter: {item.reason}"
+                )
+
                 full_body = fetch_article_body(article.url, fallback_summary=article.summary)
                 try:
                     draft = evaluate_and_draft_voj(
@@ -63,23 +119,24 @@ def run_automated_pipeline(
                         recent_titles=recent_titles,
                     )
                 except Exception as exc:
-                    print(f"  -> AI evaluation failed: {exc}")
+                    print(f"  -> AI drafting failed: {exc}")
                     continue
 
                 if draft.is_duplicate:
-                    print(f"  -> Skipped (duplicate of published story): {draft.skip_reason}")
+                    print(f"  -> Skipped after full-body check (duplicate): {draft.skip_reason}")
                     if not dry_run:
                         mark_article_seen(article.url, article.title, article.source_name)
                     continue
 
                 if not draft.is_newsworthy:
-                    print(f"  -> Skipped (not newsworthy): {draft.skip_reason}")
+                    print(f"  -> Skipped after full-body check (not newsworthy): {draft.skip_reason}")
                     if not dry_run:
                         mark_article_seen(article.url, article.title, article.source_name)
                     continue
 
-                if quiet and not draft.is_breaking:
-                    print("  -> Skipped during quiet hours (non-breaking).")
+                if quiet and not (draft.is_breaking or item.is_breaking):
+                    rolled_over += 1
+                    print("  -> Skipped during quiet hours (non-breaking after full check).")
                     continue
 
                 # 4-Layer Crisp Photo Waterfall
@@ -93,10 +150,9 @@ def run_automated_pipeline(
                 primary_photo: Optional[str] = photo_res["primary"]  # type: ignore[assignment]
                 print(f"  -> Photo candidates found: {len(photo_res['candidates'])} (primary: {primary_photo})")
 
-                # Pre-crop & sharpen primary photo if found
                 render_source: Optional[str] = None
                 if primary_photo:
-                    cropped_path = settings.PREVIEW_DIR / f"crop_{idx}.jpg"
+                    cropped_path = settings.PREVIEW_DIR / f"crop_{rank}.jpg"
                     try:
                         prepare_impact_photo(primary_photo, cropped_path)
                         render_source = str(cropped_path)
@@ -104,8 +160,7 @@ def run_automated_pipeline(
                         print(f"  -> Crop warning (falling back to raw photo): {exc}")
                         render_source = primary_photo
 
-                # Render 2x Retina 1080x1350 card
-                card_path = settings.PREVIEW_DIR / f"voj_card_{idx}.png"
+                card_path = settings.PREVIEW_DIR / f"voj_card_{rank}.png"
                 render_news_card(
                     headline_markup=draft.card_headline,
                     output_path=card_path,
@@ -115,18 +170,16 @@ def run_automated_pipeline(
                     browser=browser,
                 )
 
-                # Source name ONLY (no URL link)
                 caption = format_voj_caption(draft, source_name=article.source_name)
 
                 if dry_run:
                     print(f"  -> [DRY-RUN] Card saved: {card_path}")
-                    print(f"  -> [DRY-RUN] Category: {draft.category} | Preset: {draft.color_preset}")
-                    print(f"  -> [DRY-RUN] Aththa Recommended: {draft.aththa_katha_recommended} ({draft.aththa_katha_reason})")
+                    print(f"  -> [DRY-RUN] Category: {draft.category} | Type: {draft.writing_type}")
+                    print(f"  -> [DRY-RUN] Headline: {draft.card_headline}")
                     print(f"  -> [DRY-RUN] Caption:\n{caption}\n")
                     delivered += 1
                     continue
 
-                # Save short draft ID + top 3 candidates before sending buttons
                 draft_id = save_pending_draft(
                     {
                         "title": article.title,
@@ -141,11 +194,10 @@ def run_automated_pipeline(
                         "topic_query": draft.topic_query,
                         "unsplash_query": draft.unsplash_query,
                         "aththa_katha_recommended": draft.aththa_katha_recommended,
-                        "aththa_katha_reason": draft.aththa_katha_reason,
+                        "aththa_reason": draft.aththa_katha_reason,
                     }
                 )
 
-                # Deliver to Telegram, and ONLY mark seen after confirmed delivery
                 try:
                     send_voj_draft(
                         image_path=card_path,
@@ -165,7 +217,10 @@ def run_automated_pipeline(
         finally:
             browser.close()
 
-    print(f"\n[main] Pipeline finished. Delivered: {delivered}/{limit}")
+    print(
+        f"\n[main] Pipeline finished. Delivered: {delivered}/{limit} "
+        f"(Fast-Pass cap: {hard_cap}) | Rolled over for next run: {rolled_over}"
+    )
 
 
 def run_manual_submission(dry_run: bool = False) -> None:

@@ -13,9 +13,57 @@
       "enabled": true
     },
     {
+      "name": "Ada.lk (Sinhala Breaking)",
+      "category": "local_news",
+      "url": "https://news.google.com/rss/search?q=site:ada.lk+when:1d&hl=si&gl=LK&ceid=LK:si",
+      "enabled": true
+    },
+    {
+      "name": "ITN News (Sinhala Local)",
+      "category": "local_news",
+      "url": "https://www.itnnews.lk/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Ceylon Today (Local)",
+      "category": "local_news",
+      "url": "https://ceylontoday.lk/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Sri Lanka Mirror (Local)",
+      "category": "local_news",
+      "url": "https://srilankamirror.com/feed/",
+      "enabled": true
+    },
+    {
       "name": "The Island (Local)",
       "category": "local_news",
       "url": "https://island.lk/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Daily News (Local)",
+      "category": "local_news",
+      "url": "https://www.dailynews.lk/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Dinamina (Sinhala Local)",
+      "category": "local_news",
+      "url": "https://www.dinamina.lk/feed/",
+      "enabled": true
+    },
+    {
+      "name": "The Sunday Times (Local & Investigative)",
+      "category": "local_news",
+      "url": "https://news.google.com/rss/search?q=site:sundaytimes.lk+when:2d&hl=en-LK&gl=LK&ceid=LK:en",
+      "enabled": true
+    },
+    {
+      "name": "Sunday Observer (Local)",
+      "category": "local_news",
+      "url": "https://www.sundayobserver.lk/feed/",
       "enabled": true
     },
     {
@@ -37,12 +85,6 @@
       "enabled": true
     },
     {
-      "name": "Daily News (Local)",
-      "category": "local_news",
-      "url": "https://www.dailynews.lk/feed/",
-      "enabled": true
-    },
-    {
       "name": "Google News - Sri Lanka",
       "category": "local_news",
       "url": "https://news.google.com/rss/search?q=%22Sri+Lanka%22+-cricket+-IPL+-ICC+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
@@ -52,6 +94,12 @@
       "name": "ESPNcricinfo - Sri Lanka Cricket",
       "category": "cricket",
       "url": "https://www.espncricinfo.com/rss/content/story/feeds/8.xml",
+      "enabled": true
+    },
+    {
+      "name": "Sri Lanka Cricket (Official)",
+      "category": "cricket",
+      "url": "https://srilankacricket.lk/feed/",
       "enabled": true
     },
     {

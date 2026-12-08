@@ -78,9 +78,15 @@ class VoiceOfJusticeDraft(BaseModel):
     card_headline: str = Field(
         default="",
         description=(
-            "One bold, punchy Sinhala news headline (8-14 words) in active present-tense news style, "
-            "structured as '[Main Event / Key Number] : [Impact / Next Step / Source]' or '[Main Statement] - [Speaker/Title]'. "
-            "Wrap ONLY the 2-3 most impactful words in **...** for yellow card highlighting. No trailing period."
+            "8–12 word headline in natural Sri Lankan news Sinhala for a 1080x1350 card "
+            "(no literal English translations or archaic words). Front-load the hook in the first 3–5 words, "
+            "focus on one core human-impact idea, use digits over spelled numbers, ban vague adjectives, "
+            "attribute all allegations/claims, and match tone to the beat. Choose structure by story: "
+            "single flowing statement (default), direct question (?) for explainers/reviews/opinions, "
+            "two-beat colon (:) sparingly for two high-impact beats, or short quote-led (\"...\") for punchy "
+            "official/court/human quotes. Keep common English terms/brands in English. "
+            "Wrap ONLY one 2–4 word focal phrase in **double asterisks** for yellow highlight. "
+            "No clickbait, no trailing period."
         ),
     )
     facebook_post: str = Field(
@@ -126,6 +132,33 @@ class ManualCardMeta(BaseModel):
     person_query: str = Field(default="")
     topic_query: str = Field(default="")
     unsplash_query: str = Field(default="")
+
+
+class BatchFilterItem(BaseModel):
+    id: int = Field(
+        description="1-based candidate ID from CANDIDATE ARTICLES."
+    )
+    is_breaking: bool = Field(
+        default=False,
+        description=(
+            "True ONLY for urgent breaking news (disasters, flood/landslide red alerts, sudden road/train/power/fuel "
+            "emergencies, major arrests, verdicts, or urgent national announcements) that must publish immediately."
+        ),
+    )
+    reason: str = Field(
+        default="",
+        description="Short 4-8 word English reason why this story was selected.",
+    )
+
+
+class BatchFilterResult(BaseModel):
+    approved: List[BatchFilterItem] = Field(
+        default_factory=list,
+        description=(
+            "Approved candidate IDs ranked strictly from MOST URGENT / HIGHEST IMPACT first to lowest. "
+            "Exclude all duplicates (across candidates and against RECENTLY PUBLISHED STORIES) and all PR fluff/weak stories."
+        ),
+    )
 
 
 # =====================================================================
@@ -401,6 +434,29 @@ def format_voj_caption(draft: VoiceOfJusticeDraft, source_name: str = "") -> str
 # =====================================================================
 # VOICE OF JUSTICE EDITORIAL EVALUATOR & WRITER
 # =====================================================================
+_BEAT_KEYWORDS: dict[str, tuple[str, ...]] = {
+    "weather": ("flood", "rain", "cyclone", "landslide", "spill gate", "reservoir", "met department", "gale", "storm", "river", "oya"),
+    "law": ("court", "arrest", "bail", "ciaboc", "bribery", "police", "murder", "fraud", "indictment", "magistrate", "trial", "prison", "scam"),
+    "politics": ("parliament", "minister", "cabinet", "president", "election", "opposition", "mp ", "pradeshiya sabha", "budget", "bill"),
+    "cricket": ("cricket", "slc", "t20", "odi", "test match", "icc", "asia cup", "wicket", "batsman", "bowler"),
+    "business": ("rupee", "cbsl", "imf", "tax", "duty", "economy", "inflation", "oil", "fuel", "stock", "bank", "loan", "adb", "export"),
+    "tech": ("ai ", "openai", "cyber", "app ", "smartphone", "tesla", "spacex", "5g", "telecom", "dialog", "software", "chip"),
+    "science": ("nasa", "space", "telescope", "climate", "coral", "marine", "research", "species", "earthquake"),
+    "breaking": ("road closed", "power outage", "pile-up", "explosion", "red warning", "evacuation"),
+}
+
+
+def detect_best_category(title: str, summary: str, feed_category: str) -> str:
+    """Refine generic 'local_news' feeds into the exact beat so matching samples load."""
+    if feed_category != "local_news":
+        return feed_category
+    haystack = f"{title} {summary[:250]}".lower()
+    for cat, keywords in _BEAT_KEYWORDS.items():
+        if any(kw in haystack for kw in keywords):
+            return cat
+    return feed_category
+
+
 def _build_voj_system_prompt(feed_category: str = "local_news") -> str:
     samples = load_style_samples(settings.VOJ_STYLE_FILE, feed_category=feed_category)
     corrections = load_corrections_rules()
@@ -448,10 +504,39 @@ Silently classify the story into one of the 8 `writing_type` formats (`hard_news
 - AVOID DRY, ROBOTIC TRANSLATION: Use strong, natural Sri Lankan editorial phrasing and transitions (e.g., "තීරණාත්මක මොහොතක", "තියුණු අවධානයකින්", "නීතියේ රැහැන", "එහෙත්", "කෙසේ වෙතත්", "මේ අතර") while staying 100% factual and credible.
 - CONNECT FACTS TO STAKES: Contrast official numbers or legal steps against what is actually at stake for ordinary citizens or the people involved.
 
-### 2. HEADLINE RULES (for card_headline)
-- Write one bold, punchy Sinhala headline (8 to 14 words) in active present-tense news style.
-- Structure as `[Main Event / Key Number] : [Impact / Next Step / Source]` or `[Main Statement] - [Speaker/Title]`.
-- Wrap ONLY the 2-3 most impactful words in **...** for yellow card highlighting. No trailing period.
+### 2. CARD HEADLINE (`card_headline`)
+Write a world-class, modern Sri Lankan Sinhala news headline strictly between **8 to 12 words** so it fits cleanly on 2–3 lines of a 1080x1350 graphic card. Follow these international newsroom standards:
+
+#### A. Language & Clarity
+- Use clear, natural Sri Lankan TV/web news Sinhala that any ordinary reader understands in 1 second. NEVER translate English idioms literally, and NEVER use archaic, poetic, or invented Sinhala words.
+- Keep global brands, acronyms, and everyday Sri Lankan English terms in pure English (e.g., Tesla, SpaceX, IMF, CIABOC, SLS, Tax, O/L, AI, 5G, Budget, Red Alert, Cyclone).
+- Wrap ONLY ONE focal phrase of **2 to 4 consecutive words** (the biggest number, name, or core impact) in `**...**` so it renders in yellow highlight.
+- Do NOT end with a period (question marks `?` are allowed for Structure 2).
+
+#### B. 4-Structure Decision Matrix (Pick ONE strictly based on the story)
+1. **Single Flowing Statement (Default — use for most Hard News, Breaking, Sports, Raids, Profiles, Features, and Investigations):** One smooth, continuous line with natural Sinhala connectors (`නිසා`, `හේතුවෙන්`, `සමඟ`, `ගැන`) and crisp news endings (`වටලයි`, `වසා දැමේ`, `පහළට`, `හෙළිවෙයි`, `පත් කෙරේ`). Do NOT force a colon.
+2. **Direct Question (`?`) (Use ONLY for Explainers/Analytical, Reviews, and Opinion/Debate):** Open an ethical curiosity gap—state the real topic and ask the core "why", "how", or verdict question so readers want to read the caption.
+3. **Two-Beat Colon Split (`:`) (Use SPARINGLY — ONLY when a Hard News or Breaking story has two distinct high-impact beats):** Beat 1 gives the dramatic status/event; Beat 2 drops a crucial twist, secondary number, or urgent instruction. NEVER use a colon as a lazy label.
+4. **Short Quote-Led (`"..."`) (Use ONLY when a public figure, court, or eyewitness delivers a punchy 3–5 word quote):** Lead with the exact short quote in quotation marks followed by `—` and the context/attribution.
+
+#### C. Global Newsroom Engineering Rules
+- **Front-Load the Hook:** Put the most recognizable name, biggest number, or main shock in the **first 3 to 5 words**.
+- **One Core Idea:** Pick the single strongest angle; never cram two separate sub-stories into one card.
+- **Human Impact ("So What?"):** Frame bureaucratic, economic, or weather news around real-world stakes (wallets, safety, travel, health).
+- **Strict Legal Attribution:** Never state unproven allegations, court claims, or political promises as absolute fact. Always attach a 1–2 word attribution (`ඇමති කියයි`, `පැමිණිල්ල කියයි`, `පොලිසිය කියයි`, `විමර්ශනයකින් හෙළිවෙයි`).
+- **Digits & Concrete Specificity:** Always write numbers as digits (`9`, `12%`, `83,000`, `40%`, `3,000m`). Ban vague filler adjectives (`විශාල`, `දැවැන්ත`, `බොහෝ`, `කිහිපයක්`) whenever exact numbers or facts exist.
+- **Ethical Curiosity Gap (No Clickbait):** Give the real news upfront; ban cheap clickbait filler (`මෙන්න බලන්න`, `විශේෂ පුවතක්`, `ඔබ පුදුම වෙයි`).
+- **Match Tone to Beat:**
+  - *Breaking / Weather / Law:* Urgent, crisp, factual, zero fluff.
+  - *Business / Tech:* Sharp, analytical, focused on money/impact.
+  - *Sports / Entertainment:* Energetic, vivid action verbs (`පෙරමුණ ගනියි`, `සටනට`, `කඩා වැටෙයි`).
+  - *Features / Profiles:* Warm, human-centered, story-driven.
+
+Anchor Examples (match structure & tone to story type):
+- [Flowing Statement — Hard News]: ව්‍යාජ SLS ගැසූ ගම්පොළ ජල කර්මාන්තශාලාවකින් **පානීය ජල බෝතල් 83,000ක්** භාරයට
+- [Direct Question — Explainer/Review/Opinion]: ලෝක බොරතෙල් මිල අඩු වුණත් **ලංකාවේ ඉන්ධන මිල** ඉක්මනින් පහළ නොබසින්නේ ඇයි?
+- [Two-Beat Colon — Two High-Impact Beats]: පාස්කු ප්‍රහාරයේ විමර්ශන **අවසන් අදියරේ**: මහමොළකරු සොයන බව ඇමති පාර්ලිමේන්තුවේදී කියයි
+- [Quote-Led — Court/Official/Human Voice]: "චෝදනා සැකයෙන් ඔබ්බට ඔප්පු කළා" — කෙහෙළිය **බාල ඖෂධ නඩුවේ** පැමිණිල්ල අවසන්
 
 ### 3. WORD COUNT & STRUCTURE (for facebook_post)
 - Short updates / Statements: 2 tight, punchy paragraphs (70-120 words).
@@ -466,6 +551,87 @@ Silently classify the story into one of the 8 `writing_type` formats (`hard_news
 
 ### 5. ATHTHA KATHA RECOMMENDATION
 - Set aththa_katha_recommended=True with a 1-line reason if this story has strong public impact for "Aththa Katha // ඇත්ත කතා"; otherwise False and "".{corrections_block}{rejected_block}{golden_block}{style_block}"""
+
+
+def batch_filter_articles(
+    candidates: List[dict],
+    recent_titles: Optional[List[str]] = None,
+) -> List[BatchFilterItem]:
+    """
+    Evaluate all scraped candidates in ONE single Gemini call:
+    - Deduplicates across outlets (even Sinhala vs English) and against recent_titles.
+    - Drops PR fluff, corporate awards, routine speeches, and non-SL cricket.
+    - Ranks approved IDs from MOST URGENT / HIGHEST IMPACT first, flagging is_breaking.
+    """
+    if not candidates:
+        return []
+
+    client = _get_client()
+    corrections = load_corrections_rules(max_chars=1200)
+    _, rejected_text = load_feedback_memory()
+
+    cand_lines = []
+    for idx, c in enumerate(candidates, start=1):
+        snippet = re.sub(r"\s+", " ", (c.get("summary") or "")).strip()[:180]
+        cand_lines.append(
+            f"[{idx}] ({c.get('feed_category', 'local_news')} | {c.get('source_name', 'Unknown')}) "
+            f"{c.get('title', '').strip()} — {snippet}"
+        )
+
+    recent_block = ""
+    if recent_titles:
+        joined = "\n".join(f"- {h}" for h in recent_titles[-40:] if h)
+        recent_block = f"\nRECENTLY PUBLISHED STORIES (Do NOT approve duplicates of these):\n{joined}\n"
+
+    rules_block = f"\nEDITORIAL RULES:\n{corrections}\n" if corrections else ""
+    rej_block = f"\nEDITOR-REJECTED PATTERNS (Avoid similar fluff/PR):\n{rejected_text}\n" if rejected_text else ""
+
+    system_prompt = (
+        "You are the Assignment Desk Editor for 'Voice of Justice // යුක්තියේ හඬ', a Sri Lankan newsroom. "
+        "Review CANDIDATE ARTICLES in one pass and return ONLY the genuinely newsworthy, non-duplicate IDs, "
+        "ranked strictly from MOST URGENT / HIGHEST PUBLIC IMPACT first to lowest.\n\n"
+        "STRICT RULES:\n"
+        "1. CROSS-OUTLET DEDUPLICATION: If multiple candidates report the SAME event (even in different languages like Sinhala vs English), approve ONLY the single clearest/most detailed candidate ID.\n"
+        "2. HISTORY DEDUPLICATION: Reject any candidate covering the same event/location already in RECENTLY PUBLISHED STORIES. Distinct districts, different rivers, severity upgrades (e.g., Minor -> Major flood), or major new developments ARE allowed.\n"
+        "3. QUALITY GATE: Reject PR fluff, corporate awards, bank promos, brand partnerships, routine political speeches with zero action, and any cricket news NOT involving Sri Lanka.\n"
+        "4. BREAKING FAST-PASS: Set is_breaking=True ONLY for urgent breaking alerts (disasters, flood/landslide red alerts, road/train closures, power outages, sudden fuel/policy changes, major arrests/verdicts).\n"
+        f"{rules_block}{rej_block}"
+    )
+
+    user_prompt = (
+        "CANDIDATE ARTICLES:\n"
+        + "\n".join(cand_lines)
+        + f"\n{recent_block}"
+    )
+
+    response = _generate_with_retry(
+        client=client,
+        model=settings.BATCH_FILTER_GEMINI_MODEL,
+        contents=user_prompt,
+        config=types.GenerateContentConfig(
+            system_instruction=system_prompt,
+            response_mime_type="application/json",
+            response_schema=BatchFilterResult,
+            temperature=0.2,
+        ),
+    )
+    _check_and_increment_api_usage()
+
+    parsed = (
+        response.parsed
+        if response.parsed is not None
+        else BatchFilterResult.model_validate_json(response.text)
+    )
+
+    # Validate IDs and preserve ranked order without duplicates
+    valid_items: List[BatchFilterItem] = []
+    seen_ids: set[int] = set()
+    max_id = len(candidates)
+    for item in parsed.approved:
+        if 1 <= item.id <= max_id and item.id not in seen_ids:
+            seen_ids.add(item.id)
+            valid_items.append(item)
+    return valid_items
 
 
 def evaluate_and_draft_voj(
@@ -495,12 +661,14 @@ def evaluate_and_draft_voj(
         f"{recent_block}"
     )
 
+    matched_category = detect_best_category(title, summary, feed_category)
+
     response = _generate_with_retry(
         client=client,
         model=settings.VOJ_GEMINI_MODEL,
         contents=user_prompt,
         config=types.GenerateContentConfig(
-            system_instruction=_build_voj_system_prompt(feed_category=feed_category),
+            system_instruction=_build_voj_system_prompt(feed_category=matched_category),
             response_mime_type="application/json",
             response_schema=VoiceOfJusticeDraft,
             temperature=0.55,

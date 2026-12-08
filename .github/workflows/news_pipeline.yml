@@ -6,7 +6,7 @@ on:
       limit:
         description: "Max drafts to send in this run"
         required: false
-        default: "6"
+        default: "10"
       ignore_quiet_hours:
         description: "Bypass Asia/Colombo quiet hours? (true/false)"
         required: false
@@ -62,7 +62,7 @@ jobs:
           MINI_APP_URL: ${{ secrets.MINI_APP_URL }}
           CORS_PROXY_URL: ${{ secrets.CORS_PROXY_URL }}
         run: |
-          LIMIT="${{ github.event.inputs.limit || '4' }}"
+          LIMIT="${{ github.event.inputs.limit || '10' }}"
           EXTRA_FLAGS=""
           if [ "${{ github.event.inputs.ignore_quiet_hours }}" = "true" ]; then
             EXTRA_FLAGS="--ignore-quiet-hours"

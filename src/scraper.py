@@ -258,7 +258,7 @@ def _fetch_single_telegram_channel(channel: Dict[str, Any]) -> List[ScrapedArtic
         soup = BeautifulSoup(resp.text, "html.parser")
         wraps = soup.select(".tgme_widget_message_wrap")
         # Newest posts are at the bottom of t.me/s/<channel>; reverse to check newest first
-        for wrap in reversed(wraps[-8:]):
+        for wrap in reversed(wraps[-12:]):
             text_div = wrap.select_one(".tgme_widget_message_text")
             if not text_div:
                 continue
@@ -297,6 +297,30 @@ def _fetch_single_telegram_channel(channel: Dict[str, Any]) -> List[ScrapedArtic
     return articles
 
 
+_JUNK_TITLE_PATTERNS = (
+    "horoscope",
+    "zodiac",
+    "obituary",
+    "obituaries",
+    "crossword",
+    "sudoku",
+    "lottery results",
+    "mahajana sampatha",
+    "govisetha",
+    "ada kotipathi",
+    "shanida wasana",
+    "e-paper",
+    "epaper",
+    "ලග්න පලාපල",
+    "දිනුම් ඇදීම",
+)
+
+
+def _looks_like_junk_title(title: str) -> bool:
+    lower = title.lower()
+    return any(pat in lower for pat in _JUNK_TITLE_PATTERNS)
+
+
 def _fetch_single_feed(feed: Dict[str, Any]) -> Tuple[Dict[str, Any], List[Any]]:
     feed_url = feed.get("url", "").strip()
     feed_name = feed.get("name", "Unknown").strip()
@@ -311,7 +335,7 @@ def _fetch_single_feed(feed: Dict[str, Any]) -> Tuple[Dict[str, Any], List[Any]]
         if resp.status_code != 200:
             return feed, []
         parsed = feedparser.parse(resp.content)
-        return feed, list(parsed.entries[:5])
+        return feed, list(parsed.entries[: settings.PER_FEED_FETCH_DEPTH])
     except Exception as exc:
         print(f"[scraper] Warning: failed to fetch {feed_name}: {exc}")
         return feed, []
@@ -327,18 +351,22 @@ def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> L
     batch_items: List[ScrapedArticle] = []
     batch_seen_proxy: List[Dict[str, str]] = list(seen_history)
 
-    # Fetch RSS feeds and Telegram channels concurrently for speed
-    with ThreadPoolExecutor(max_workers=min(10, max(1, len(enabled_feeds) + len(enabled_tg)))) as pool:
-        rss_future = [pool.submit(_fetch_single_feed, feed) for feed in enabled_feeds]
-        tg_future = [pool.submit(_fetch_single_telegram_channel, channel) for channel in enabled_tg]
-        feed_results = [future.result() for future in rss_future]
-        tg_results = [future.result() for future in tg_future]
+    # Fetch all RSS feeds and Telegram channels concurrently
+    total_sources = len(enabled_feeds) + len(enabled_tg)
+    with ThreadPoolExecutor(max_workers=min(16, max(1, total_sources))) as pool:
+        rss_futures = [pool.submit(_fetch_single_feed, feed) for feed in enabled_feeds]
+        tg_futures = [pool.submit(_fetch_single_telegram_channel, channel) for channel in enabled_tg]
+        feed_results = [future.result() for future in rss_futures]
+        tg_results = [future.result() for future in tg_futures]
 
-    # Process all RSS feeds first
+    # Build one cleaned mini-queue per source
+    source_queues: List[List[ScrapedArticle]] = []
+
     for feed, entries in feed_results:
         feed_url = feed.get("url", "").strip()
         feed_name = feed.get("name", "Unknown").strip()
         feed_cat = feed.get("category", settings.DEFAULT_CATEGORY).strip()
+        queue: List[ScrapedArticle] = []
 
         for entry in entries:
             title = _clean_html(entry.get("title", ""))
@@ -346,7 +374,7 @@ def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> L
             summary = _clean_html(entry.get("summary") or entry.get("description") or "")
             published = (entry.get("published") or entry.get("updated") or "").strip()
 
-            if not title or not link:
+            if not title or not link or _looks_like_junk_title(title):
                 continue
 
             # Clean Google News "Title - Publisher" suffix to extract real publisher name
@@ -357,10 +385,10 @@ def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> L
                     title = title_part.strip()
                     source_name = pub_part.strip()
 
-            if is_duplicate_article(link, title, batch_seen_proxy):
+            if is_duplicate_article(link, title, seen_history):
                 continue
 
-            batch_items.append(
+            queue.append(
                 ScrapedArticle(
                     title=title,
                     summary=summary or title,
@@ -370,32 +398,43 @@ def fetch_fresh_articles(max_items: int = settings.MAX_CANDIDATES_TO_SCORE) -> L
                     published=published,
                 )
             )
-            batch_seen_proxy.append(
-                {
-                    "url_hash": hashlib.sha256(normalize_url(link).encode("utf-8")).hexdigest()[:16],
-                    "title": title,
-                }
-            )
+        if queue:
+            source_queues.append(queue)
 
-            if len(batch_items) >= max_items:
-                return batch_items
-
-    # Telegram fills only the remaining unseen slots
     for tg_articles in tg_results:
-        for article in tg_articles:
-            if is_duplicate_article(article.url, article.title, batch_seen_proxy):
-                continue
+        tg_queue = [
+            art
+            for art in tg_articles
+            if art.title
+            and not _looks_like_junk_title(art.title)
+            and not is_duplicate_article(art.url, art.title, seen_history)
+        ]
+        if tg_queue:
+            source_queues.append(tg_queue)
 
-            batch_items.append(article)
+    # Round-Robin interleaving: take #1 from every source first, then #2, etc.
+    round_idx = 0
+    while len(batch_items) < max_items:
+        added_this_round = False
+        for queue in source_queues:
+            if round_idx >= len(queue):
+                continue
+            added_this_round = True
+            art = queue[round_idx]
+            if is_duplicate_article(art.url, art.title, batch_seen_proxy):
+                continue
+            batch_items.append(art)
             batch_seen_proxy.append(
                 {
-                    "url_hash": hashlib.sha256(normalize_url(article.url).encode("utf-8")).hexdigest()[:16],
-                    "title": article.title,
+                    "url_hash": hashlib.sha256(normalize_url(art.url).encode("utf-8")).hexdigest()[:16],
+                    "title": art.title,
                 }
             )
-
             if len(batch_items) >= max_items:
                 return batch_items
+        if not added_this_round:
+            break
+        round_idx += 1
 
     return batch_items
 

@@ -32,11 +32,14 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 # Swap to "gemini-4-hydrogen" when you upgrade to a paid Gemini tier
 VOJ_GEMINI_MODEL = os.getenv("VOJ_GEMINI_MODEL", "gemini-3.6-flash")
 ATHTHA_GEMINI_MODEL = os.getenv("ATHTHA_GEMINI_MODEL", "gemini-3.6-flash")
+BATCH_FILTER_GEMINI_MODEL = os.getenv("BATCH_FILTER_GEMINI_MODEL", VOJ_GEMINI_MODEL)
 GEMINI_FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
 
 # --- Rate Limits & Safety Caps ---
-MAX_ARTICLES_PER_RUN = 6          # Handles bursts of weather/breaking alerts
-MAX_CANDIDATES_TO_SCORE = 18      # Evaluates more fresh items across all SL feeds
+MAX_ARTICLES_PER_RUN = 10         # Normal per-run cap
+BREAKING_FAST_PASS_EXTRA = 3      # Extra urgent slots for is_breaking=True stories
+MAX_CANDIDATES_TO_SCORE = 30      # Round-Robin pool sent to 1-call Batch Filter
+PER_FEED_FETCH_DEPTH = 14         # Entries scanned per RSS feed
 DAILY_API_CALL_CAP = 150          # Safe headroom for 15-min daytime schedule + Aththa taps
 SIMILARITY_THRESHOLD = 0.58       # Blocks true duplicates without blocking separate districts/rivers
 
