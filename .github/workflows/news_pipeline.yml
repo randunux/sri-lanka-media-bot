@@ -1,19 +1,12 @@
 name: Voice of Justice Pipeline
 
 on:
-  schedule:
-    # Daytime: 6:00 AM – 11:00 PM SLST (every 15 mins)
-    - cron: '30,45 0 * * *'
-    - cron: '*/15 1-16 * * *'
-    - cron: '0,15,30 17 * * *'
-    # Nighttime: 12:00 AM – 5:00 AM SLST (hourly — breaking news only)
-    - cron: '30 18-23 * * *'
   workflow_dispatch:
     inputs:
       limit:
         description: "Max drafts to send in this run"
         required: false
-        default: "4"
+        default: "6"
       ignore_quiet_hours:
         description: "Bypass Asia/Colombo quiet hours? (true/false)"
         required: false

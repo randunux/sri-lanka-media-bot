@@ -8,7 +8,6 @@ import tempfile
 import uuid
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
-from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import urlparse, urlunparse
@@ -24,6 +23,11 @@ _STOP_WORDS = {
     "are", "was", "were", "be", "by", "with", "from", "as", "that", "this",
     "it", "has", "have", "had", "will", "over", "after", "amid", "says", "said",
     "new", "sri", "lanka", "lankan",
+    # Generic alert/template words so distinct districts/rivers aren't treated as duplicates
+    "warning", "warnings", "alert", "alerts", "issued", "issue", "minor", "major",
+    "flood", "floods", "rain", "rains", "heavy", "showers", "weather", "landslide",
+    "areas", "area", "low", "lying", "district", "districts", "road", "closed",
+    "update", "breaking", "police", "ministry", "department",
 }
 
 _MAX_SEEN_HISTORY = 1500
@@ -85,7 +89,6 @@ def headline_similarity(title_a: str, title_b: str) -> float:
     if not title_a or not title_b:
         return 0.0
 
-    # Fast exact match after basic normalization
     clean_a = re.sub(r"[^a-z0-9\u0D80-\u0DFF]+", " ", title_a.lower()).strip()
     clean_b = re.sub(r"[^a-z0-9\u0D80-\u0DFF]+", " ", title_b.lower()).strip()
     if clean_a == clean_b:
@@ -96,16 +99,19 @@ def headline_similarity(title_a: str, title_b: str) -> float:
     if not tokens_a or not tokens_b:
         return 0.0
 
+    # If both headlines have numbers and share none, treat them as distinct updates unless token overlap is very high.
+    nums_a = set(re.findall(r"\d+", title_a))
+    nums_b = set(re.findall(r"\d+", title_b))
+    number_penalty = 0.85 if (nums_a and nums_b and not (nums_a & nums_b)) else 1.0
+
     intersection = len(tokens_a & tokens_b)
     union = len(tokens_a | tokens_b)
     min_len = min(len(tokens_a), len(tokens_b))
 
     jaccard = intersection / float(union)
     overlap = intersection / float(min_len) if min_len >= 3 else 0.0
-    fuzzy = SequenceMatcher(None, clean_a, clean_b).ratio()
 
-    # Catch reworded headlines from different outlets covering the exact same event
-    return max(jaccard, overlap * 0.85, fuzzy)
+    return max(jaccard, overlap * 0.80) * number_penalty
 
 
 def _clean_html(raw_html: str) -> str:
@@ -205,7 +211,7 @@ def _fetch_single_feed(feed: Dict[str, Any]) -> Tuple[Dict[str, Any], List[Any]]
         if resp.status_code != 200:
             return feed, []
         parsed = feedparser.parse(resp.content)
-        return feed, list(parsed.entries[:2])
+        return feed, list(parsed.entries[:5])
     except Exception as exc:
         print(f"[scraper] Warning: failed to fetch {feed_name}: {exc}")
         return feed, []

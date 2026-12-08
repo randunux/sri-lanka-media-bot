@@ -35,10 +35,10 @@ ATHTHA_GEMINI_MODEL = os.getenv("ATHTHA_GEMINI_MODEL", "gemini-3.6-flash")
 GEMINI_FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
 
 # --- Rate Limits & Safety Caps ---
-MAX_ARTICLES_PER_RUN = 4          # Max Voice of Justice drafts sent per scheduled run
-MAX_CANDIDATES_TO_SCORE = 12      # Keep each 15-min run fast
+MAX_ARTICLES_PER_RUN = 6          # Handles bursts of weather/breaking alerts
+MAX_CANDIDATES_TO_SCORE = 18      # Evaluates more fresh items across all SL feeds
 DAILY_API_CALL_CAP = 150          # Safe headroom for 15-min daytime schedule + Aththa taps
-SIMILARITY_THRESHOLD = 0.45       # Headline word-overlap deduplication threshold
+SIMILARITY_THRESHOLD = 0.58       # Blocks true duplicates without blocking separate districts/rivers
 
 # --- Image Waterfall & APIs ---
 UNSPLASH_ACCESS_KEY = os.getenv("UNSPLASH_ACCESS_KEY", "").strip()
