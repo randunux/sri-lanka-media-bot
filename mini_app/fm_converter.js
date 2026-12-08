@@ -1,143 +1,114 @@
-// Unicode Sinhala -> FM (4u-Samantha) converter + dual-font tokenizer
+// Complete Unicode Sinhala -> FM (4u-Samantha) converter (100% 4u-Samantha, no sans-serif fallback)
 (function (global) {
-  const CONSONANTS = {
-    "ක": "l", "ඛ": "L", "ග": ".", "ඝ": ">", "ඞ": "Ù", "ඟ": "Õ",
-    "ච": "p", "ඡ": "P", "ජ": "c", "ඣ": "C", "ඤ": "[", "ඥ": "{", "ඦ": "Ì",
-    "ට": "g", "ඨ": "G", "ඩ": "v", "ඪ": "V", "ණ": "K", "ඬ": "ඬ",
-    "ත": ";", "ථ": ":", "ද": "o", "ධ": "O", "න": "k", "ඳ": "Ë",
-    "ප": "m", "ඵ": "M", "බ": "n", "භ": "N", "ම": "u", "ඹ": "U",
-    "ය": "h", "ර": "r", "ල": ",", "ව": "j",
-    "ශ": "Y", "ෂ": "I", "ස": "i", "හ": "y", "ළ": "<", "ෆ": "*",
-  };
-
-  const VOWELS = {
-    "අ": "w", "ආ": "wd", "ඇ": "we", "ඈ": "wE",
-    "ඉ": "b", "ඊ": "B", "උ": "W", "ඌ": "W!",
-    "ඍ": "R", "ඎ": "RR", "එ": "t", "ඒ": "ta", "ඓ": "ft",
-    "ඔ": "T", "ඕ": "TA", "ඖ": "T!",
-  };
-
-  // Only keep full consonant+vowel ligatures here so bare clusters (ක්ෂ, ප්‍ර, ශ්‍ර, etc.)
-  // fall through to the consonant handler and properly attach following vowel signs (ා, ි, ේ, etc.)
-  const SPECIAL_COMBINATIONS = {
-    "රැ": "/", "රෑ": "?", "රු": "re", "රූ": "rE",
-    "ලු": ",=", "ලූ": ",+",
-  };
-
-  const AL_LAKUNA = "\u0DCA";
-  const ZWJ = "\u200D";
-  const KOMBUVA_SIGNS = new Set(["\u0DD9", "\u0DDA", "\u0DDB", "\u0DDC", "\u0DDD", "\u0DDE"]);
-  const FLAG_CONS = new Set([
-    "ක", "ග", "ත", "න", "ප", "බ", "ම", "ය", "ල", "ව",
-    "ස", "හ", "ච", "ජ", "ඩ", "ට", "ද", "ධ", "භ", "ශ", "ෂ",
-  ]);
+  const DOTTED_CIRCLE = "\u25CC";
 
   function isSinhalaChar(ch) {
     const code = ch.charCodeAt(0);
     return (code >= 0x0d80 && code <= 0x0dff) || code === 0x200d;
   }
 
-  function applyVowelSign(base, suffixJoin, sign, ch) {
-    if (sign === AL_LAKUNA && !suffixJoin) {
-      return base + (FLAG_CONS.has(ch) ? "a" : "A");
-    }
-    if (sign === "\u0DD9") return "f" + base + suffixJoin;       // ෙ
-    if (sign === "\u0DDA") return "f" + base + suffixJoin + "a"; // ේ
-    if (sign === "\u0DDB") return "ff" + base + suffixJoin;      // ෛ
-    if (sign === "\u0DDC") return "f" + base + suffixJoin + "d"; // ො
-    if (sign === "\u0DDD") return "f" + base + suffixJoin + "da";// ෝ
-    if (sign === "\u0DDE") return "f" + base + suffixJoin + "!"; // ෞ
-    if (sign === "\u0DCF") return base + suffixJoin + "d";       // ා
-    if (sign === "\u0DD0") return base + suffixJoin + "e";       // ැ
-    if (sign === "\u0DD1") return base + suffixJoin + "E";       // ෑ
-    if (sign === "\u0DD2") return base + suffixJoin + "s";       // ි
-    if (sign === "\u0DD3") return base + suffixJoin + "S";       // ී
-    if (sign === "\u0DD4") return base + suffixJoin + "q";       // ු
-    if (sign === "\u0DD6") return base + suffixJoin + "Q";       // ූ
-    if (sign === "\u0DD8") return base + suffixJoin + "D";       // ෘ
-    return null;
-  }
-
   function convertSinhalaToFM(text) {
     if (!text) return "";
-    let s = text;
+    let t = String(text).replaceAll(DOTTED_CIRCLE, "");
 
-    // Pre-handle repaya
-    s = s.replace(/ර්\u200D([\u0D9A-\u0DC6])/g, "$1`");
+    // 1. Repaya (ර් + ZWJ + consonant + optional vowel sign) -> move ` after consonant cluster
+    t = t.replace(/ර්\u200D([\u0D9A-\u0DC6][\u0DCA-\u0DDF]?)/g, "$1`");
 
-    let out = "";
-    let i = 0;
-    while (i < s.length) {
-      const bi = s.slice(i, i + 2);
-      if (SPECIAL_COMBINATIONS[bi]) {
-        out += SPECIAL_COMBINATIONS[bi];
-        i += 2;
-        continue;
-      }
+    // 2. Special ligatures with kombuva / vowel signs
+    t = t.replace(/ද්\u200Dරෙ/g, "fø");
+    t = t.replace(/ද්\u200Dරේ/g, "føa");
+    t = t.replace(/ද්\u200Dරො/g, "fød");
+    t = t.replace(/ද්\u200Dරෝ/g, "føda");
+    t = t.replace(/ද්\u200Dර/g, "ø");
 
-      // Special ligature ද්‍ර (with full vowel sign support)
-      if (s.slice(i, i + 4) === "ද\u0DCA\u200Dර") {
-        const sign = s[i + 4] || "";
-        const applied = applyVowelSign("ø", "", sign, "ද");
-        if (applied !== null) {
-          out += applied;
-          i += 5;
-        } else {
-          out += "ø";
-          i += 4;
-        }
-        continue;
-      }
+    t = t.replace(/ක්\u200Dෂෙ/g, "flI");
+    t = t.replace(/ක්\u200Dෂේ/g, "flIa");
+    t = t.replace(/ක්\u200Dෂො/g, "flId");
+    t = t.replace(/ක්\u200Dෂෝ/g, "flIda");
+    t = t.replace(/ක්\u200Dෂ/g, "laI");
 
-      const ch = s[i];
-      if (VOWELS[ch]) {
-        out += VOWELS[ch];
-        i++;
-        continue;
-      }
+    // 3. Kombuva + consonant + rakaransaya (් + ZWJ + ර) or yansaya (් + ZWJ + ය)
+    const KOMBUVA_RULES = [
+      ["\u0DDD", "f", "da"], // ෝ
+      ["\u0DDC", "f", "d"],  // ො
+      ["\u0DDA", "f", "a"],  // ේ
+      ["\u0DDB", "ff", ""],  // ෛ
+      ["\u0DDE", "f", "!"],  // ෞ
+      ["\u0DD9", "f", ""],   // ෙ
+    ];
 
-      if (CONSONANTS[ch]) {
-        const base = CONSONANTS[ch];
-        let nextIdx = i + 1;
-        let suffixJoin = "";
-
-        // Handle rakaransaya (් + ZWJ + ර) or yansaya (් + ZWJ + ය)
-        if (s[nextIdx] === AL_LAKUNA && s[nextIdx + 1] === ZWJ) {
-          if (s[nextIdx + 2] === "ර") {
-            suffixJoin = "%";
-            nextIdx += 3;
-          } else if (s[nextIdx + 2] === "ය") {
-            suffixJoin = "H";
-            nextIdx += 3;
-          }
-        }
-
-        const sign = s[nextIdx] || "";
-        const applied = applyVowelSign(base, suffixJoin, sign, ch);
-        if (applied !== null) {
-          out += applied;
-          i = nextIdx + 1;
-        } else {
-          out += base + suffixJoin;
-          i = nextIdx;
-        }
-        continue;
-      }
-
-      if (ch === "\u0D82") { out += "x"; i++; continue; } // ං
-      if (ch === "\u0D83") { out += "H"; i++; continue; } // ඃ
-      if (ch === ZWJ) { i++; continue; }
-
-      out += ch;
-      i++;
+    for (const [sign, pre, post] of KOMBUVA_RULES) {
+      // With rakaransaya
+      t = t.replace(new RegExp(`([\u0D9A-\u0DC6])\u0DCA\u200Dර${sign}`, "g"), `${pre}$1%${post}`);
+      // With yansaya
+      t = t.replace(new RegExp(`([\u0D9A-\u0DC6])\u0DCA\u200Dය${sign}`, "g"), `${pre}$1H${post}`);
+      // Plain consonant + kombuva sign
+      t = t.replace(new RegExp(`([\u0D9A-\u0DC6])${sign}`, "g"), `${pre}$1${post}`);
     }
-    return out;
+
+    // 4. Bare rakaransaya & yansaya (without kombuva)
+    t = t.replace(/([\u0D9A-\u0DC6])\u0DCA\u200Dර/g, "$1%");
+    t = t.replace(/([\u0D9A-\u0DC6])\u0DCA\u200Dය/g, "$1H");
+
+    // 5. Special consonant + vowel forms
+    t = t.replace(/රැ/g, "/");
+    t = t.replace(/රෑ/g, "?");
+    t = t.replace(/රු/g, "re");
+    t = t.replace(/රූ/g, "rE");
+    t = t.replace(/ලු/g, ",=");
+    t = t.replace(/ලූ/g, ",+");
+
+    // 6. Al-lakuna (virama) — split between hook ('A') and flag ('a') consonants
+    t = t.replace(/([ඛඝචඡජටඩඨඪණථබඵමවළ])\u0DCA/g, "$1A");
+    t = t.replace(/([\u0D9A-\u0DC6])\u0DCA/g, "$1a");
+
+    // 7. Remaining vowel signs
+    t = t.replace(/\u0DCF/g, "d"); // ා
+    t = t.replace(/\u0DD0/g, "e"); // ැ
+    t = t.replace(/\u0DD1/g, "E"); // ෑ
+    t = t.replace(/\u0DD2/g, "s"); // ි
+    t = t.replace(/\u0DD3/g, "S"); // ී
+    t = t.replace(/\u0DD4/g, "q"); // ු
+    t = t.replace(/\u0DD6/g, "Q"); // ූ
+    t = t.replace(/\u0DD8/g, "D"); // ෘ
+    t = t.replace(/\u0D82/g, "x"); // ං
+    t = t.replace(/\u0D83/g, "H"); // ඃ
+
+    // 8. Independent vowels
+    const VOWELS = {
+      "අ": "w", "ආ": "wd", "ඇ": "we", "ඈ": "wE",
+      "ඉ": "b", "ඊ": "B", "උ": "W", "ඌ": "W!",
+      "ඍ": "R", "ඎ": "RR", "එ": "t", "ඒ": "ta", "ඓ": "ft",
+      "ඔ": "T", "ඕ": "TA", "ඖ": "T!",
+    };
+    for (const [u, fm] of Object.entries(VOWELS)) {
+      t = t.replaceAll(u, fm);
+    }
+
+    // 9. Base consonants
+    const CONSONANTS = {
+      "ක": "l", "ඛ": "L", "ග": ".", "ඝ": ">", "ඞ": "Ù", "ඟ": "Õ",
+      "ච": "p", "ඡ": "P", "ජ": "c", "ඣ": "C", "ඤ": "[", "ඥ": "{", "ඦ": "Ì",
+      "ට": "g", "ඨ": "G", "ඩ": "v", "ඪ": "V", "ණ": "K", "ඬ": "ඬ",
+      "ත": ";", "ථ": ":", "ද": "o", "ධ": "O", "න": "k", "ඳ": "Ë",
+      "ප": "m", "ඵ": "M", "බ": "n", "භ": "N", "ම": "u", "ඹ": "U",
+      "ය": "h", "ර": "r", "ල": ",", "ව": "j",
+      "ශ": "Y", "ෂ": "I", "ස": "i", "හ": "y", "ළ": "<", "ෆ": "*",
+    };
+    for (const [u, fm] of Object.entries(CONSONANTS)) {
+      t = t.replaceAll(u, fm);
+    }
+
+    // 10. Clean up any remaining ZWJ
+    t = t.replaceAll("\u200D", "");
+    return t;
   }
 
-  // Parse "**highlight** normal" into word tokens with { text, script: 'si'|'en', highlight: bool }
+  // Parse "**highlight** normal" into tokens with script: 'fm' | 'en'
   function tokenizeHeadline(markup) {
     const tokens = [];
-    const parts = String(markup || "").split(/(\*\*.*?\*\*)/g);
+    const cleaned = String(markup || "").replaceAll(DOTTED_CIRCLE, "");
+    const parts = cleaned.split(/(\*\*.*?\*\*)/g);
 
     for (const part of parts) {
       if (!part) continue;
@@ -164,7 +135,7 @@
           } else {
             tokens.push({
               text: runIsSi ? convertSinhalaToFM(run) : run,
-              script: runIsSi ? "si" : "en",
+              script: runIsSi ? "fm" : "en",
               highlight: isHighlight,
               isSpace: false,
             });
@@ -175,7 +146,7 @@
         if (run) {
           tokens.push({
             text: runIsSi ? convertSinhalaToFM(run) : run,
-            script: runIsSi ? "si" : "en",
+            script: runIsSi ? "fm" : "en",
             highlight: isHighlight,
             isSpace: false,
           });

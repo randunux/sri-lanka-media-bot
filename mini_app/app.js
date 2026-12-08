@@ -193,7 +193,7 @@ function drawLogoAndTag() {
 }
 
 function setTokenFont(tok, baseSize) {
-  if (tok.script === "si") {
+  if (tok.script === "fm") {
     ctx.font = `${Math.round(baseSize * 1.0)}px "4u-Samantha", sans-serif`;
   } else {
     ctx.font = `700 ${Math.round(baseSize * 0.84)}px "MontserratBold", sans-serif`;
