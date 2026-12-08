@@ -202,6 +202,73 @@ async function handleGetDraft(urlObj, env) {
   );
 }
 
+async function handleImageSearch(urlObj, env) {
+  const q = (urlObj.searchParams.get("q") || "").trim();
+  if (!q || q.length < 2) {
+    return jsonResponse({ results: [], error: "Query too short" }, 400);
+  }
+
+  const results = [];
+
+  // 1. Unsplash Search (high-res stock photos — key stays secret in Worker)
+  const unsplashTask = (async () => {
+    if (!env.UNSPLASH_ACCESS_KEY) return [];
+    const uUrl =
+      `https://api.unsplash.com/search/photos?query=${encodeURIComponent(q)}` +
+      `&per_page=8&content_filter=high`;
+    const resp = await fetch(uUrl, {
+      headers: { Authorization: `Client-ID ${env.UNSPLASH_ACCESS_KEY}` },
+    });
+    if (!resp.ok) return [];
+    const data = await resp.json();
+    return (data.results || [])
+      .map((item) => ({
+        thumb: item.urls?.small || item.urls?.thumb,
+        full: item.urls?.regular || item.urls?.full,
+        source: "unsplash",
+      }))
+      .filter((x) => x.thumb && x.full);
+  })();
+
+  // 2. Wikimedia Commons Search (real public figures, Sri Lankan places, events)
+  const wikiTask = (async () => {
+    const wUrl =
+      `https://commons.wikimedia.org/w/api.php?action=query&format=json` +
+      `&generator=search&gsrnamespace=6` +
+      `&gsrsearch=${encodeURIComponent(q + " filetype:bitmap")}` +
+      `&gsrlimit=10&prop=imageinfo&iiprop=url|mime&iiurlwidth=1200`;
+    const resp = await fetch(wUrl, {
+      headers: {
+        "User-Agent": "SriLankaMediaBot/1.0 (https://github.com/sri-lanka-media-bot)",
+        "Api-User-Agent": "SriLankaMediaBot/1.0",
+      },
+    });
+    if (!resp.ok) return [];
+    const data = await resp.json();
+    const pages = Object.values(data?.query?.pages || {});
+    const items = [];
+    for (const page of pages) {
+      const info = page?.imageinfo?.[0];
+      if (!info) continue;
+      if (!["image/jpeg", "image/png", "image/webp"].includes(info.mime)) continue;
+      const full = info.thumburl || info.url;
+      if (!full) continue;
+      items.push({
+        thumb: full,
+        full,
+        source: "wikimedia",
+      });
+    }
+    return items.slice(0, 8);
+  })();
+
+  const [unsRes, wikiRes] = await Promise.allSettled([unsplashTask, wikiTask]);
+  if (unsRes.status === "fulfilled") results.push(...unsRes.value);
+  if (wikiRes.status === "fulfilled") results.push(...wikiRes.value);
+
+  return jsonResponse({ results: results.slice(0, 14) });
+}
+
 export default {
   async fetch(request, env) {
     if (request.method === "OPTIONS") {
@@ -220,6 +287,10 @@ export default {
 
     if (request.method === "GET" && urlObj.pathname === "/draft") {
       return handleGetDraft(urlObj, env);
+    }
+
+    if (request.method === "GET" && urlObj.pathname === "/search") {
+      return handleImageSearch(urlObj, env);
     }
 
     return jsonResponse({ ok: true, service: "sri-lanka-media-bot-worker" });

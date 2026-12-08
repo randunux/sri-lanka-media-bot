@@ -15,6 +15,9 @@ const fontRange = document.getElementById("fontRange");
 const fontVal = document.getElementById("fontVal");
 const downloadBtn = document.getElementById("downloadBtn");
 const canvasWrap = document.getElementById("canvasWrap");
+const searchInput = document.getElementById("searchInput");
+const searchBtn = document.getElementById("searchBtn");
+const searchStrip = document.getElementById("searchStrip");
 
 const state = {
   photoImg: null,
@@ -130,6 +133,55 @@ function addCandidateThumbs(urls) {
     });
     photoStrip.insertBefore(btn, photoStrip.lastElementChild);
   });
+}
+
+async function runPhotoSearch() {
+  const q = (searchInput.value || "").trim();
+  if (q.length < 2) return;
+
+  searchBtn.disabled = true;
+  searchBtn.textContent = "...";
+  setStatus(`Searching "${q}"...`);
+
+  try {
+    const resp = await fetch(`${WORKER_BASE}/search?q=${encodeURIComponent(q)}`);
+    if (!resp.ok) throw new Error("Search failed");
+    const data = await resp.json();
+    const items = data.results || [];
+
+    searchStrip.innerHTML = "";
+    if (items.length === 0) {
+      searchStrip.classList.remove("visible");
+      setStatus("No photos found — try simpler English keywords");
+      return;
+    }
+
+    items.forEach((item) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "thumb";
+      btn.title = item.source;
+      const img = document.createElement("img");
+      img.src = proxiedUrl(item.thumb);
+      img.loading = "lazy";
+      btn.appendChild(img);
+
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".thumb").forEach((t) => t.classList.remove("active"));
+        btn.classList.add("active");
+        setPhotoFromUrl(item.full);
+      });
+      searchStrip.appendChild(btn);
+    });
+
+    searchStrip.classList.add("visible");
+    setStatus(`Found ${items.length} photos — tap one`);
+  } catch {
+    setStatus("Search error — check Worker deployment");
+  } finally {
+    searchBtn.disabled = false;
+    searchBtn.textContent = "Search";
+  }
 }
 
 function drawCoverPhoto() {
@@ -375,6 +427,14 @@ fileInput.addEventListener("change", (e) => {
   const reader = new FileReader();
   reader.onload = () => setPhotoFromUrl(reader.result);
   reader.readAsDataURL(file);
+});
+
+searchBtn.addEventListener("click", runPhotoSearch);
+searchInput.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") {
+    e.preventDefault();
+    runPhotoSearch();
+  }
 });
 
 downloadBtn.addEventListener("click", () => {

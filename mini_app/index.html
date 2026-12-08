@@ -124,6 +124,43 @@
       gap: 2px;
     }
 
+    .search-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .search-row input {
+      flex: 1;
+      background: #0c1220;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      font-size: 13px;
+      font-family: inherit;
+    }
+    .search-row button {
+      background: #23304a;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .search-row button:disabled { opacity: 0.5; }
+    .search-strip {
+      display: none;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-top: 8px;
+      border-top: 1px solid var(--border);
+      padding-top: 8px;
+    }
+    .search-strip.visible { display: flex; }
+
     textarea, select {
       width: 100%;
       background: #0c1220;
@@ -189,7 +226,15 @@
 
     <div class="panel">
       <div>
-        <div class="label"><span>Photo (Tap candidate or upload)</span></div>
+        <div class="label"><span>Photo (Tap candidate, search, or upload)</span></div>
+        <div class="search-row">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search photos (e.g. Colombo, Parliament, Flood)..."
+          />
+          <button type="button" id="searchBtn">Search</button>
+        </div>
         <div class="photo-strip" id="photoStrip">
           <label class="upload-btn">
             <span>＋</span>
@@ -197,6 +242,7 @@
             <input type="file" id="fileInput" accept="image/*" hidden />
           </label>
         </div>
+        <div class="search-strip" id="searchStrip"></div>
       </div>
 
       <div class="row">
@@ -249,6 +295,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=5"></script>
+  <script src="./app.js?v=7"></script>
 </body>
 </html>
