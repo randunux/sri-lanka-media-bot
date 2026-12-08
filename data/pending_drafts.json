@@ -266,6 +266,27 @@
       "aththa_katha_reason": "",
       "draft_id": "422f2ad4",
       "created_at": "2026-12-08T10:42:16.854750+05:30"
+    },
+    "d7ca4bb5": {
+      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+      "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
+      "source_name": "Al Jazeera World",
+      "category": "business",
+      "color_preset": "business",
+      "card_headline": "ආර්ථික පසුබැසීමේ **Recession** අවදානම හමුවේ **Australia** හි ව්‍යාපාරික ක්ෂේත්‍රය වසර ගණනාවකින් පසුව දැඩි ලෙස කඩා වැටෙයි",
+      "facebook_post": "පැවති Global Financial Crisis (GFC) මූල්‍ය අර්බුදයෙන් පසුව, කොවිඩ්-19 වසංගත සමය හැරුණු විට Australia හි ව්‍යාපාරික තත්ත්වය වාර්තාගත ලෙස පහත වැටී ඇති බව National Australia Bank (NAB) ආයතනයේ නවතම මාසික සමීක්ෂණයකින් හෙළි වේ. මේ සමගම ඕස්ට්‍රේලියාව දැඩි ආර්ථික පසුබැසීමකට (Recession) ගොදුරු වීමේ බිය නැවතත් ඉහළ ගොස් තිබේ. NAB සමීක්ෂණ වාර්තාවට අනුව, පසුගිය ඔක්තෝබර් මාසයේ -2ක් ලෙස පැවති ව්‍යාපාරික තත්ත්ව දර්ශකය (Business Conditions) නොවැම්බර් මාසයේදී ප්‍රබල ලෙස කඩා වැටෙමින් -11ක් දක්වා පහත බැස ඇත. එසේම ව්‍යාපාරික විශ්වාසය (Business Confidence) ද -19 දක්වා තවදුරටත් පහත වැටී ඇති අතර, මෙය ව්‍යාපාරවල ලාභදායීතාවයට දැඩි ලෙස බලපා තිබේ. පවතින උද්ධමනය පාලනය කිරීම සඳහා Australia හි Reserve Bank of Australia (RBA) මගින් පොලී අනුපාත කිහිප වතාවක්ම ඉහළ නැංවීම මෙම පසුබැසීමට ප්‍රධාන හේතුවයි. මෑතකදී RBA හි ප්‍රධාන පොලී අනුපාතිකය වසර 18කින් ඉහළම අගය වන 4.85% දක්වා වැඩි කළ අතර, එමගින් ජනතාවගේ සහ ව්‍යාපාරවල වියදම් කිරීමේ හැකියාව සීමා විය. එරට දළ දේශීය නිෂ්පාදිතයේ (GDP) වර්ධනය ජූලි සිට සැප්තැම්බර් දක්වා කාලය තුළ 0.3% දක්වා මන්දගාමී වී ඇත. HSBC සහ Macquarie Bank වැනි ප්‍රධාන මූල්‍ය ආයතනවල ආර්ථික විද්‍යාඥයින් පෙන්වා දෙන්නේ ඉදිරි වසර තුළ ඕස්ට්‍රේලියාව Recession එකකට මුහුණ දීමේ 50%ක ප්‍රබල සම්භාවිතාවක් පවතින බවයි. ජීවන වියදම ඉහළ යාම, නිසැක වැටුප් වර්ධනයක් නොමැතිකම සහ රැකියා විරහිතභාවය ඉහළ යාම හේතුවෙන් ඕස්ට්‍රේලියානු වැසියන්ට දැනටමත් ආර්ථික අර්බුදයක සෙවනැලි දැනෙමින් පවතින බව විශේෂඥයෝ වැඩිදුරටත් පවසති.",
+      "photo_candidates": [
+        "https://www.aljazeera.com/wp-content/uploads/2026/12/AP21292052843908-1796693738.jpg?resize=1920%2C1440",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sydney_CBD_skyline_during_the_Multi-National_VBSS_Training_during_Talisman_Sabre_25_%289199823%29.jpg/1280px-Sydney_CBD_skyline_during_the_Multi-National_VBSS_Training_during_Talisman_Sabre_25_%289199823%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/The_site_of_secondary_mining_of_Phosphate_rock_in_Nauru%2C_2007._Photo-_Lorrie_Graham_%2810729889683%29.jpg/1280px-The_site_of_secondary_mining_of_Phosphate_rock_in_Nauru%2C_2007._Photo-_Lorrie_Graham_%2810729889683%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Australia economy Bank",
+      "unsplash_query": "australia economy business",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "ඕස්ට්‍රේලියාවේ වසන විශාල ශ්‍රී ලාංකිකයින් ප්‍රමාණයකට සහ එරට අධ්‍යාපනය ලබන සිසුන්ට මෙම ආර්ථික පසුබැසීම සෘජුවම බලපෑ හැක.",
+      "draft_id": "d7ca4bb5",
+      "created_at": "2026-12-08T11:11:19.382962+05:30"
     }
   }
 }
