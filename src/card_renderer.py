@@ -4,6 +4,7 @@ import base64
 import html
 import io
 import mimetypes
+import re
 from pathlib import Path
 from typing import Optional, Tuple
 from urllib.parse import urlparse
@@ -12,7 +13,42 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 
 from config import settings
-from src.sinhala_fm_converter import build_headline_html
+
+
+HIGHLIGHT_RE = re.compile(r"\*\*(.*?)\*\*")
+SINHALA_RE = re.compile(r"[\u0D80-\u0DFF]")
+
+
+def _render_unicode_segment(text: str, highlight: bool = False) -> str:
+    chunks = []
+    for word in re.split(r"(\s+)", text):
+        if not word:
+            continue
+        if word.isspace():
+            chunks.append(html.escape(word))
+        else:
+            css_class = "si" if SINHALA_RE.search(word) else "en"
+            chunks.append(
+                f'<span class="{css_class}">{html.escape(word)}</span>'
+            )
+
+    rendered = "".join(chunks)
+    return f'<span class="hl">{rendered}</span>' if highlight else rendered
+
+
+def build_unicode_headline_html(headline_markup: str) -> str:
+    result = []
+    last_idx = 0
+    for match in HIGHLIGHT_RE.finditer(headline_markup):
+        if match.start() > last_idx:
+            result.append(
+                _render_unicode_segment(headline_markup[last_idx:match.start()])
+            )
+        result.append(_render_unicode_segment(match.group(1), True))
+        last_idx = match.end()
+    if last_idx < len(headline_markup):
+        result.append(_render_unicode_segment(headline_markup[last_idx:]))
+    return "".join(result)
 
 
 def _file_to_data_uri(path: Path) -> Optional[str]:
@@ -118,11 +154,10 @@ def render_news_card(
     grad_cfg = cfg["gradient"]
     hl_cfg = cfg["headline"]
 
-    si_font_uri = _file_to_data_uri(settings.BASE_DIR / hl_cfg["fonts"]["sinhala"]["file"])
     en_font_uri = _file_to_data_uri(settings.BASE_DIR / hl_cfg["fonts"]["english"]["file"])
-    if not si_font_uri or not en_font_uri:
+    if not en_font_uri:
         raise FileNotFoundError(
-            "Missing required fonts in assets/fonts/ (4u-Samantha.ttf and Montserrat-Bold.ttf)."
+            "Missing required font in assets/fonts/ (Montserrat-Bold.ttf)."
         )
 
     logo_uri = _trimmed_png_data_uri(settings.BASE_DIR / logo_cfg["file"])
@@ -136,7 +171,7 @@ def render_news_card(
     pos_x = object_pos_x if object_pos_x is not None else photo_cfg["default_object_position_x"]
     pos_y = object_pos_y if object_pos_y is not None else photo_cfg["default_object_position_y"]
 
-    headline_html = build_headline_html(headline_markup)
+    headline_html = build_unicode_headline_html(headline_markup)
 
     tag_label = html.escape(category.replace("_", " ").upper())
     tag_block = (
@@ -160,7 +195,6 @@ def render_news_card(
         else '<div class="bg-fallback"></div>'
     )
 
-    si_scale = hl_cfg["fonts"]["sinhala"]["size_scale"]
     en_scale = hl_cfg["fonts"]["english"]["size_scale"]
     en_offset = hl_cfg["fonts"]["english"]["baseline_offset_px"]
 
@@ -168,13 +202,8 @@ def render_news_card(
 <html lang="si">
 <head>
 <meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@700;800&display=swap" rel="stylesheet">
 <style>
-  @font-face {{
-    font-family: '4u-Samantha';
-    src: url('{si_font_uri}') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-  }}
   @font-face {{
     font-family: 'MontserratBold';
     src: url('{en_font_uri}') format('truetype');
@@ -301,8 +330,8 @@ def render_news_card(
   }}
 
   #headline .si {{
-    font-family: '4u-Samantha', sans-serif;
-    font-size: {si_scale}em;
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-weight: 800;
   }}
 
   #headline .en {{

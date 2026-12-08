@@ -192,21 +192,51 @@ function drawLogoAndTag() {
   }
 }
 
+function isSinhalaText(str) {
+  return /[\u0D80-\u0DFF]/.test(str);
+}
+
+function tokenizeHeadline(markup) {
+  const tokens = [];
+  const parts = String(markup || "").split(/(\*\*.*?\*\*)/g);
+
+  for (const part of parts) {
+    if (!part) continue;
+    const isHighlight = part.startsWith("**") && part.endsWith("**") && part.length > 4;
+    const clean = isHighlight ? part.slice(2, -2) : part;
+
+    const words = clean.split(/(\s+)/);
+    for (const word of words) {
+      if (!word) continue;
+      if (/^\s+$/.test(word)) {
+        tokens.push({ text: " ", script: "en", highlight: isHighlight, isSpace: true });
+        continue;
+      }
+      tokens.push({
+        text: word,
+        script: isSinhalaText(word) ? "si" : "en",
+        highlight: isHighlight,
+        isSpace: false,
+      });
+    }
+  }
+  return tokens;
+}
+
 function setTokenFont(tok, baseSize) {
-  if (tok.script === "fm") {
-    ctx.font = `${Math.round(baseSize * 1.0)}px "4u-Samantha", sans-serif`;
+  if (tok.script === "si") {
+    ctx.font = `800 ${Math.round(baseSize * 0.88)}px "Noto Sans Sinhala", sans-serif`;
   } else {
     ctx.font = `700 ${Math.round(baseSize * 0.84)}px "MontserratBold", sans-serif`;
   }
 }
 
 function drawHeadline() {
-  const tokens = window.FMConverter.tokenizeHeadline(state.headline);
-  const maxWidth = W - 128; // 64px margin each side
+  const tokens = tokenizeHeadline(state.headline);
+  const maxWidth = W - 128;
   const baseSize = state.fontSize;
-  const lineHeight = baseSize * 1.24;
+  const lineHeight = baseSize * 1.28;
 
-  // Word wrap into lines
   const lines = [];
   let currentLine = [];
   let currentWidth = 0;
@@ -238,7 +268,6 @@ function drawHeadline() {
   ctx.textBaseline = "alphabetic";
 
   for (const line of lines) {
-    // Measure exact line width to center-align
     let lineW = 0;
     for (const tok of line) {
       setTokenFont(tok, baseSize);
@@ -249,8 +278,7 @@ function drawHeadline() {
     for (const tok of line) {
       setTokenFont(tok, baseSize);
       ctx.fillStyle = tok.highlight ? state.highlightColor : state.baseColor;
-      const yOffset = tok.script === "en" ? -4 : 0;
-      ctx.fillText(tok.text, x, y + yOffset);
+      ctx.fillText(tok.text, x, y);
       x += ctx.measureText(tok.text).width;
     }
     y += lineHeight;
