@@ -257,8 +257,10 @@ async function handleFeedbackCallback(kind, draftId, cbId, env) {
     fb.rejected = Array.isArray(fb.rejected) ? fb.rejected : [];
 
     const now = new Date().toISOString();
+    fb.golden = fb.golden.filter((x) => x.draft_id !== draftId);
+    fb.rejected = fb.rejected.filter((x) => x.draft_id !== draftId);
+
     if (kind === "good") {
-      fb.golden = fb.golden.filter((x) => x.draft_id !== draftId);
       fb.golden.push({
         draft_id: draftId,
         category: draft.category || "local_news",
@@ -270,7 +272,6 @@ async function handleFeedbackCallback(kind, draftId, cbId, env) {
       });
       fb.golden = fb.golden.slice(-60);
     } else {
-      fb.rejected = fb.rejected.filter((x) => x.draft_id !== draftId);
       fb.rejected.push({
         draft_id: draftId,
         category: draft.category || "local_news",
@@ -340,6 +341,52 @@ async function handleRuleCommand(chatId, rawText, env) {
   }
 }
 
+async function handleRunCommand(chatId, rawText, env) {
+  if (env.ADMIN_CHAT_ID && String(chatId) !== String(env.ADMIN_CHAT_ID)) {
+    return jsonResponse({ ok: true, ignored: "unauthorized_chat" });
+  }
+
+  // Optional: allow "/run 5" to override the default limit of 10
+  const parts = rawText.trim().split(/\s+/);
+  const customLimit = parts[1] && /^\d+$/.test(parts[1]) ? parts[1] : "10";
+
+  const url = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/actions/workflows/news_pipeline.yml/dispatches`;
+  const resp = await fetch(url, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      Accept: "application/vnd.github+json",
+      "User-Agent": "SriLankaMediaBot-Worker/1.0",
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      ref: "main",
+      inputs: {
+        limit: customLimit,
+        ignore_quiet_hours: "true",
+      },
+    }),
+  });
+
+  if (resp.ok) {
+    await sendTelegramMessage(
+      env.TELEGRAM_BOT_TOKEN,
+      chatId,
+      `🚀 <b>Pipeline triggered!</b>\nLimit: ${customLimit} | Quiet hours bypassed.\nFresh drafts will arrive in ~1–2 mins.`
+    );
+    return jsonResponse({ ok: true, command: "run", limit: customLimit });
+  }
+
+  const errText = await resp.text();
+  console.error("Manual /run dispatch failed:", resp.status, errText);
+  await sendTelegramMessage(
+    env.TELEGRAM_BOT_TOKEN,
+    chatId,
+    `⚠️ Failed to trigger pipeline (HTTP ${resp.status}).`
+  );
+  return jsonResponse({ ok: false, status: resp.status });
+}
+
 async function handleTelegramWebhook(request, env) {
   const secretHeader = request.headers.get("X-Telegram-Bot-Api-Secret-Token") || "";
   if (!env.TELEGRAM_WEBHOOK_SECRET || secretHeader !== env.TELEGRAM_WEBHOOK_SECRET) {
@@ -362,6 +409,9 @@ async function handleTelegramWebhook(request, env) {
     }
     if (cmd === "/rule" || cmd.startsWith("/rule@")) {
       return handleRuleCommand(msg.chat.id, msg.text, env);
+    }
+    if (cmd === "/run" || cmd.startsWith("/run@")) {
+      return handleRunCommand(msg.chat.id, msg.text, env);
     }
   }
 
@@ -511,6 +561,30 @@ async function handleGetDraft(urlObj, env) {
   );
 }
 
+const BLOCKED_IMAGE_HOSTS = [
+  "hirunews.lk",
+  "shutterstock.com",
+  "gettyimages.com",
+  "istockphoto.com",
+  "alamy.com",
+  "123rf.com",
+  "dreamstime.com",
+  "depositphotos.com",
+  "vecteezy.com",
+  "tiktok.com",
+  "instagram.com",
+  "fbsbx.com",
+];
+
+function isCleanNewsImage(url) {
+  if (!url || !url.startsWith("http")) return false;
+  const lower = url.toLowerCase();
+  if (lower.endsWith(".svg") || lower.endsWith(".gif") || lower.endsWith(".ico")) {
+    return false;
+  }
+  return !BLOCKED_IMAGE_HOSTS.some((host) => lower.includes(host));
+}
+
 async function handleImageSearch(urlObj, env) {
   const q = (urlObj.searchParams.get("q") || "").trim();
   if (!q || q.length < 2) {
@@ -519,33 +593,41 @@ async function handleImageSearch(urlObj, env) {
 
   const results = [];
 
-  // 1. Unsplash Search (high-res stock photos — key stays secret in Worker)
-  const unsplashTask = (async () => {
-    if (!env.UNSPLASH_ACCESS_KEY) return [];
-    const uUrl =
-      `https://api.unsplash.com/search/photos?query=${encodeURIComponent(q)}` +
-      `&per_page=8&content_filter=high`;
-    const resp = await fetch(uUrl, {
-      headers: { Authorization: `Client-ID ${env.UNSPLASH_ACCESS_KEY}` },
+  // 1. Serper.dev Google Images (Sri Lanka localized: gl="lk")
+  const serperTask = (async () => {
+    if (!env.SERPER_API_KEY) return [];
+    const resp = await fetch("https://google.serper.dev/images", {
+      method: "POST",
+      headers: {
+        "X-API-KEY": env.SERPER_API_KEY,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        q,
+        gl: "lk",
+        hl: "en",
+        num: 12,
+      }),
     });
     if (!resp.ok) return [];
     const data = await resp.json();
-    return (data.results || [])
+    return (data.images || [])
+      .filter((item) => isCleanNewsImage(item.imageUrl))
       .map((item) => ({
-        thumb: item.urls?.small || item.urls?.thumb,
-        full: item.urls?.regular || item.urls?.full,
-        source: "unsplash",
+        thumb: item.thumbnailUrl || item.imageUrl,
+        full: item.imageUrl,
+        source: "google",
       }))
-      .filter((x) => x.thumb && x.full);
+      .slice(0, 10);
   })();
 
-  // 2. Wikimedia Commons Search (real public figures, Sri Lankan places, events)
+  // 2. Wikimedia Commons Search (free real portraits & landmarks backup)
   const wikiTask = (async () => {
     const wUrl =
       `https://commons.wikimedia.org/w/api.php?action=query&format=json` +
       `&generator=search&gsrnamespace=6` +
       `&gsrsearch=${encodeURIComponent(q + " filetype:bitmap")}` +
-      `&gsrlimit=10&prop=imageinfo&iiprop=url|mime&iiurlwidth=1200`;
+      `&gsrlimit=8&prop=imageinfo&iiprop=url|mime&iiurlwidth=1200`;
     const resp = await fetch(wUrl, {
       headers: {
         "User-Agent": "SriLankaMediaBot/1.0 (https://github.com/sri-lanka-media-bot)",
@@ -562,17 +644,13 @@ async function handleImageSearch(urlObj, env) {
       if (!["image/jpeg", "image/png", "image/webp"].includes(info.mime)) continue;
       const full = info.thumburl || info.url;
       if (!full) continue;
-      items.push({
-        thumb: full,
-        full,
-        source: "wikimedia",
-      });
+      items.push({ thumb: full, full, source: "wikimedia" });
     }
-    return items.slice(0, 8);
+    return items.slice(0, 6);
   })();
 
-  const [unsRes, wikiRes] = await Promise.allSettled([unsplashTask, wikiTask]);
-  if (unsRes.status === "fulfilled") results.push(...unsRes.value);
+  const [serperRes, wikiRes] = await Promise.allSettled([serperTask, wikiTask]);
+  if (serperRes.status === "fulfilled") results.push(...serperRes.value);
   if (wikiRes.status === "fulfilled") results.push(...wikiRes.value);
 
   return jsonResponse({ results: results.slice(0, 14) });

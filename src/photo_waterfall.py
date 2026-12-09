@@ -293,6 +293,78 @@ def fetch_wikimedia_images(query: str, limit: int = 2) -> List[str]:
 
 
 # =====================================================================
+# LAYER 4A: Pexels API (Free Tier: 200 req/hr, 20,000/mo, Portrait-First)
+# =====================================================================
+def fetch_pexels_images(query: str, limit: int = 2) -> List[str]:
+    api_key = getattr(settings, "PEXELS_API_KEY", "")
+    if not api_key or not query or not query.strip():
+        return []
+
+    urls: List[str] = []
+    try:
+        session = _http_session()
+        resp = session.get(
+            "https://api.pexels.com/v1/search",
+            params={
+                "query": query.strip(),
+                "per_page": max(limit * 2, 4),
+                "orientation": "portrait",
+            },
+            headers={"Authorization": api_key},
+            timeout=settings.HTTP_TIMEOUT_SECONDS,
+        )
+        if resp.status_code != 200:
+            return []
+        for item in resp.json().get("photos", []):
+            src = item.get("src", {})
+            raw_url = src.get("large2x") or src.get("large") or src.get("original")
+            if raw_url and raw_url not in urls:
+                urls.append(raw_url)
+            if len(urls) >= limit * 2:
+                break
+    except Exception:
+        return []
+
+    return urls
+
+
+# =====================================================================
+# LAYER 4A: Pixabay API (Free Tier: 100 req/min, Portrait-First)
+# =====================================================================
+def fetch_pixabay_images(query: str, limit: int = 2) -> List[str]:
+    if not settings.PIXABAY_API_KEY or not query or not query.strip():
+        return []
+
+    urls: List[str] = []
+    try:
+        session = _http_session()
+        resp = session.get(
+            "https://pixabay.com/api/",
+            params={
+                "key": settings.PIXABAY_API_KEY,
+                "q": query.strip()[:100],
+                "image_type": "photo",
+                "orientation": "vertical",
+                "safesearch": "true",
+                "per_page": max(limit * 2, 4),
+            },
+            timeout=settings.HTTP_TIMEOUT_SECONDS,
+        )
+        if resp.status_code != 200:
+            return []
+        for item in resp.json().get("hits", []):
+            raw_url = item.get("largeImageURL") or item.get("webformatURL")
+            if raw_url and raw_url not in urls:
+                urls.append(raw_url)
+            if len(urls) >= limit * 2:
+                break
+    except Exception:
+        return []
+
+    return urls
+
+
+# =====================================================================
 # LAYER 4: Unsplash API (Free Tier, Portrait Orientation)
 # =====================================================================
 def fetch_unsplash_images(query: str, limit: int = 2) -> List[str]:
@@ -366,10 +438,16 @@ def collect_photo_candidates(
         for url in fetch_wikimedia_images(wiki_q, limit=max_candidates):
             _try_add(url, "wikimedia")
 
-    # Layer 4: Unsplash Portrait Fallback
-    uns_q = unsplash_query or topic_query or "Sri Lanka Colombo"
+    # Layer 4: Pexels / Pixabay Portrait Fallback (Unsplash kept only as backup)
+    stock_q = unsplash_query or topic_query or "Sri Lanka Colombo"
     if len(verified) < max_candidates:
-        for url in fetch_unsplash_images(uns_q, limit=max_candidates):
+        for url in fetch_pexels_images(stock_q, limit=max_candidates):
+            _try_add(url, "pexels")
+    if len(verified) < max_candidates:
+        for url in fetch_pixabay_images(stock_q, limit=max_candidates):
+            _try_add(url, "pixabay")
+    if len(verified) < max_candidates:
+        for url in fetch_unsplash_images(stock_q, limit=max_candidates):
             _try_add(url, "unsplash")
 
     candidate_sources = [item["source"] for item in verified]

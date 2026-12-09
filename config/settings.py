@@ -32,8 +32,8 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 # Swap to "gemini-4-hydrogen" when you upgrade to a paid Gemini tier
 VOJ_GEMINI_MODEL = os.getenv("VOJ_GEMINI_MODEL", "gemini-3.6-flash")
 ATHTHA_GEMINI_MODEL = os.getenv("ATHTHA_GEMINI_MODEL", "gemini-3.6-flash")
-BATCH_FILTER_GEMINI_MODEL = os.getenv("BATCH_FILTER_GEMINI_MODEL", VOJ_GEMINI_MODEL)
-GEMINI_FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+BATCH_FILTER_GEMINI_MODEL = os.getenv("BATCH_FILTER_GEMINI_MODEL", "gemini-3.5-flash-lite")
+GEMINI_FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 
 # --- Rate Limits & Safety Caps ---
 MAX_ARTICLES_PER_RUN = 10         # Normal per-run cap
@@ -45,6 +45,7 @@ SIMILARITY_THRESHOLD = 0.58       # Blocks true duplicates without blocking sepa
 
 # --- Image Waterfall & APIs ---
 UNSPLASH_ACCESS_KEY = os.getenv("UNSPLASH_ACCESS_KEY", "").strip()
+PIXABAY_API_KEY = os.getenv("PIXABAY_API_KEY", "").strip()
 HTTP_TIMEOUT_SECONDS = 7
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
