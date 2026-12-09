@@ -2733,6 +2733,27 @@
       "aththa_reason": "නාගරික ප්‍රජාවගේ මානසික සෞඛ්‍ය ගැටලු සඳහා ප්‍රායෝගික සහන සේවා සමීපයට ගෙන ඒම අත්‍යවශ්‍ය සමාජීය පියවරකි.",
       "draft_id": "3e174dcf",
       "created_at": "2026-12-09T08:46:09.406084+05:30"
+    },
+    "cfebf1cd": {
+      "title": "Landslide Early Warnings issued to the districts of Badulla, Kandy, Kegalle, Kurunegala, Matale, Monaragala and Nuwara Eliya",
+      "summary": "The Landslide Early Warning Center of the National Building Research Institute (NBRI) has issued landslide early warnings to the districts of Badulla, Kandy, Kegalle, Kurunegala, Matale, Monaragala and Nuwara Eliya effective from 0230 hrs on 09th December 2026 to 0230 hrs on 10th December 2026. Accordingly, LEVEL III landslide early warnings have been issued to […]",
+      "source_name": "The Island (Local)",
+      "category": "weather",
+      "color_preset": "breaking",
+      "card_headline": "දිස්ත්‍රික්ක 7කට නායයෑම් පූර්ව අනතුරු ඇඟවීම්: **මට්ටම් තුනකින්** බලපෑම තීව්‍ර වෙයි",
+      "facebook_post": "අඛණ්ඩව ඇදහැලෙන වර්ෂාවත් සමඟ බදුල්ල, මහනුවර, කෑගල්ල, කුරුණෑගල, මාතලේ, මොනරාගල සහ නුවරඑළිය යන දිස්ත්‍රික්ක සඳහා ජාතික ගොඩනැඟිලි පර්යේෂණ සංවිධානය (NBRI) විසින් නායයෑම් පූර්ව අනතුරු ඇඟවීම් නිකුත් කරනු ලැබ ඇත. දෙසැම්බර් 09 වැනි දින අලුයම 2.30 සිට දෙසැම්බර් 10 වැනි දින අලුයම 2.30 දක්වා මෙම නිවේදනය බලපැවැත්වේ.\n\nමෙහිදී මහනුවර, මාතලේ සහ නුවරඑළිය දිස්ත්‍රික්කවල ඇතැම් ප්‍රාදේශීය ලේකම් කොට්ඨාස සඳහා III වන මට්ටමේ (අධි අවදානම්) නායයෑම් අනතුරු ඇඟවීම් නිකුත් කර තිබේ. ඊට අමතරව, තවත් දිස්ත්‍රික්ක කිහිපයක ප්‍රදේශ සඳහා II සහ I මට්ටමේ අනතුරු ඇඟවීම් ද ප්‍රකාශයට පත් කර ඇත.\n\nඅඛණ්ඩ වැසි තත්ත්වය හමුවේ පසෙහි තෙතමනය ඉහළ ගොස් ඇති බැවින්, අදාළ ප්‍රදේශවල අවදානම් සහගත කඳු ආශ්‍රිතව ජීවත්වන ජනතාව අතිශය විමසිලිමත් වන ලෙස ආපදා කළමනාකරණ අංශ දැඩිව ඉල්ලා සිටියි. හදිසි අවස්ථාවකදී ආරක්ෂිත ස්ථාන වෙත යොමුවීමට සූදානමින් සිටින ලෙසට ද බලධාරීන් මහජනතාවට දන්වා සිටී.",
+      "photo_candidates": [
+        "http://island.lk/wp-content/uploads/2026/09/NBRI-issues-landslide.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/CPA_Koslanda_IMG_5174_%2815716313365%29.jpg/1280px-CPA_Koslanda_IMG_5174_%2815716313365%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Landslide warning Sri Lanka",
+      "unsplash_query": "landslide disaster rain",
+      "aththa_katha_recommended": true,
+      "aththa_reason": "නායයෑම් අවදානම හේතුවෙන් කඳුකර ප්‍රදේශවල ජනතාවගේ ජීවිත සහ ආරක්ෂාව පිළිබඳ සෘජු බලපෑමක් එල්ල වී තිබීම.",
+      "draft_id": "cfebf1cd",
+      "created_at": "2026-12-09T09:15:59.904751+05:30"
     }
   }
 }
