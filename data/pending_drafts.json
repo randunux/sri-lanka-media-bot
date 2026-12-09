@@ -3426,6 +3426,27 @@
       "aththa_reason": "",
       "draft_id": "5fb70427",
       "created_at": "2026-12-09T16:04:10.581099+05:30"
+    },
+    "3f104216": {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "source_name": "BBC World News",
+      "category": "tech",
+      "color_preset": "tech",
+      "card_headline": "ඩිජිටල් ආරක්ෂණ පද්ධති බිඳහෙළීම වැළැක්වීමට Anthropic සමාගම **Claude AI සීමා කරයි**",
+      "facebook_post": "ගෝලීය ඩිජිටල් ආරක්ෂණ පද්ධතිවල පවතින දුර්වලතා හඳුනාගෙන ඒවා බිඳහෙළීම සඳහා තමන්ගේ ප්‍රමුඛතම AI මාදිලියක් වන Claude භාවිත කිරීම වැළැක්වීමට Anthropic සමාගම පියවර ගෙන තිබේ. AI තාක්ෂණයේ පැවැත්ම ආරක්ෂා කිරීම සඳහා වන භාවිත ප්‍රතිපත්තිය යාවත්කාලීන කර ඇති එම සමාගම, Claude Fable 5.2 සහ Claude Opus 5.5 ඇතුළු නවතම මාදිලි සඳහා විශේෂ ආරක්ෂක සීමාවන් පනවා ඇති බව නිවේදනය කළේය.\n\nවිශේෂයෙන්ම බැංකු පද්ධති සහ දත්ත ගබඩාවල ආරක්ෂාව තහවුරු කරන Cryptography (ඩිජිටල් දත්ත ආරක්ෂා කිරීමට භාවිත කරන සංකීර්ණ ගණිතමය සංකේත පද්ධති) නීතිවිරෝධී ලෙස බිඳහෙළීමට AI තාක්ෂණය යොදාගැනීමේ අවදානමක් පවතින බවට OpenAI සහ Anthropic සමාගම් එක්ව අනතුරු අඟවා තිබිණි. මේ සම්බන්ධයෙන් ඇමරිකානු ජාතික ආරක්ෂක ඒජන්සිය (NSA) ද දැඩි අවධානය යොමුකර ඇති අතර, ඉදිරි වසර කිහිපය තුළ සයිබර් ප්‍රහාර වළක්වා ගැනීමට තාක්ෂණික සමාගම් කඩිනමින් ක්‍රියාත්මක විය යුතු බව Microsoft සභාපති Brad Smith ද ප්‍රකාශ කර ඇත.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Brad_Smith_-_Microsoft_-_01.jpg/1280px-Brad_Smith_-_Microsoft_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Brad_D._Smith_at_Web_Summit_2014.jpg/1280px-Brad_D._Smith_at_Web_Summit_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Brad Smith",
+      "topic_query": "Artificial Intelligence Security",
+      "unsplash_query": "cyber security ai",
+      "aththa_katha_recommended": false,
+      "aththa_reason": "",
+      "draft_id": "3f104216",
+      "created_at": "2026-12-09T16:17:28.545037+05:30"
     }
   }
 }
