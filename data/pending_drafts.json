@@ -3531,6 +3531,27 @@
       "aththa_reason": "তরුණ ක්‍රීඩකයෙකුගේ හදිසි වියෝව පාසල් ක්‍රීඩා ක්ෂේත්‍රයේ ආරක්ෂාව හා සෞඛ්‍ය පරීක්ෂාවන් පිළිබඳ දැඩි කතාබහක් මතු කරයි.",
       "draft_id": "f72c7ff8",
       "created_at": "2026-12-09T17:02:34.175501+05:30"
+    },
+    "76025197": {
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "breaking",
+      "card_headline": "Amadeus පද්ධති බිඳවැටීමෙන් ජපානයේ **ගුවන් ගමන් 110ක්** අවලංගු වෙයි",
+      "facebook_post": "ගෝලීය ගුවන් සේවා තාක්ෂණික විසඳුම් සපයන Amadeus සමාගමේ පරිගණක පද්ධතිවල ඇති වූ කාර්මික දෝෂයක් හේතුවෙන් ජපානය පුරා ගුවන් තොටුපළ රැසක ගුවන් ගමන් 110කට වැඩි ප්‍රමාණයක් අවලංගු කිරීමට සිදුව තිබේ. ටෝකියෝ නුවර Haneda Airport ඇතුළු ගුවන් තොටුපළ 50කට වැඩි සංඛ්‍යාවක මගීන් 14,000කට ආසන්න පිරිසක් මේ නිසා දැඩි අසීරුතාවට පත්ව ඇති බව Japan Airlines වාර්තා කරයි.\n\nJapan Airlines සහ All Nippon Airways (ANA) යන ප්‍රධාන ගුවන් සමාගම් පෙන්වා දෙන්නේ පද්ධති දෝෂය පැය කිහිපයකට පසු යථා තත්ත්වයට පත් කළ ද, ගුවන් ගමන් ප්‍රමාදයන් තවදුරටත් පැවැතීමට ඉඩ ඇති බවයි. මෙම තාක්ෂණික බිඳවැටීම හේතුවෙන් හොංකොංහි Cathay Pacific ගුවන් සේවයේ කටයුතුවලට ද සුළු වශයෙන් බාධා එල්ල වී තිබේ.",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3bd6/live/7240fac0-f3b4-11f1-a20d-45780e565f8f.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Japan_Airlines_Airbus_A350-941_JA13XJ_%28SN_538%29_JAL517_Tokyo_Int%27l_-_Haneda_%28RJTT_HND%29_17.Dec.2023.jpg/1280px-Japan_Airlines_Airbus_A350-941_JA13XJ_%28SN_538%29_JAL517_Tokyo_Int%27l_-_Haneda_%28RJTT_HND%29_17.Dec.2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/4/41/Japan_Airlines_123_124_The_accident_aircraft_flying_over_Okutama.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "",
+      "topic_query": "Japan Airlines plane",
+      "unsplash_query": "airplane japan airport",
+      "aththa_katha_recommended": false,
+      "aththa_reason": "",
+      "draft_id": "76025197",
+      "created_at": "2026-12-09T17:16:41.196096+05:30"
     }
   }
 }
