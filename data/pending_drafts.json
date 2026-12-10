@@ -4434,6 +4434,27 @@
       "aththa_reason": "අනේචිත ලෙස මියගිය කාවන්තිස්ස ඇතාගේ සිද්ධිය සහ වනජීවී නීතිය ක්‍රියාත්මක වන ආකාරය පිළිබඳ ජනතාව තුළ දැඩි කතාබහක් නිර්මාණය කරයි.",
       "draft_id": "8dc2e72a",
       "created_at": "2026-12-10T11:31:14.301033+05:30"
+    },
+    "c341dd18": {
+      "title": "Climate change poses serious threat to Sri Lanka’s marine and coastal ecosystems, experts warn",
+      "summary": "Climate change poses serious threat to Sri Lanka’s marine and coastal ecosystems, experts warn Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "science",
+      "color_preset": "default",
+      "card_headline": "දේශගුණික විපර්යාස හේතුවෙන් **ශ්‍රී ලංකාවේ වෙරළබඩ** සහ සාගර පාරිසරික පද්ධතිවලට දැඩි තර්ජනයක්",
+      "facebook_post": "දේශගුණික විපර්යාස හේතුවෙන් ශ්‍රී ලංකාවේ සමුද්‍රීය හා වෙරළබඩ පාරිසරික පද්ධති වෙත බරපතල තර්ජනයක් එල්ල වී ඇති බව පරිසර විද්‍යාඥයෝ දැඩි ලෙස අනතුරු අඟවති. උෂ්ණත්වය ඉහළ යාම සහ අක්‍රමවත් කාලගුණික රටා නිසා මෙරට වෙරළ තීරයන් සහ කොරල්පර දැඩි පීඩනයකට ලක්ව තිබේ. මේ හරහා මත්ස්‍ය සම්පත අඩුවීම මෙන්ම වෙරළ ඛාදනය ඉහළ යාමේ අවදානමක්ද මතුව ඇත.\n\nමෙම තත්ත්වය පාලනය කිරීමට නම් විද්‍යාත්මක දත්ත පදනම් කරගත් දේශීය ක්‍රමවේද සහ කඩිනම් සංරක්ෂණ වැඩපිළිවෙළක් ක්‍රියාත්මක කළ යුතු බව විශේෂඥයෝ පෙන්වා දෙති. එසේ නොමැති වුවහොත්, දිවයිනේ ආර්ථිකයට සහ ධීවර කර්මාන්තයට දරන්නට බැරි තරම් බලපෑමක් එල්ල වනු ඇත.",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sri_Lanka_%28orthographic_projection%29.svg/1280px-Sri_Lanka_%28orthographic_projection%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sri_Lanka_Coast_Guard_Seal.svg/1280px-Sri_Lanka_Coast_Guard_Seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sri_lanka_coast_guard_b1.jpg/1280px-Sri_lanka_coast_guard_b1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka coast",
+      "unsplash_query": "sri lanka coast",
+      "aththa_katha_recommended": true,
+      "aththa_reason": "ශ්‍රී ලංකාවේ වෙරළබඩ පරිසරය සහ ධීවර කර්මාන්තය විනාශ වීම සාමාන්‍ය ජනතාවගේ ජීවනෝපායට සහ ආහාර සුරක්ෂිතතාවට සෘජුවම බලපායි.",
+      "draft_id": "c341dd18",
+      "created_at": "2026-12-10T11:45:56.991045+05:30"
     }
   }
 }
