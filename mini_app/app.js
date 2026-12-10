@@ -20,6 +20,8 @@ const searchBtn = document.getElementById("searchBtn");
 const searchStrip = document.getElementById("searchStrip");
 const captionInput = document.getElementById("captionInput");
 const saveBtn = document.getElementById("saveBtn");
+const copyCaptionBtn = document.getElementById("copyCaptionBtn");
+const pasteCaptionBtn = document.getElementById("pasteCaptionBtn");
 
 const state = {
   photoImg: null,
@@ -535,6 +537,40 @@ saveBtn.addEventListener("click", async () => {
     saveBtn.textContent = "💾 Save & Update Card in Telegram";
   } finally {
     saveBtn.disabled = false;
+  }
+});
+
+copyCaptionBtn.addEventListener("click", async () => {
+  const text = captionInput.value || "";
+  if (!text.trim()) {
+    setStatus("Nothing to copy");
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    // Fallback for restricted mobile WebViews
+    captionInput.select();
+    document.execCommand("copy");
+  }
+  copyCaptionBtn.textContent = "✅ Copied";
+  setStatus("Caption copied to clipboard");
+  setTimeout(() => { copyCaptionBtn.textContent = "📋 Copy"; }, 1800);
+});
+
+pasteCaptionBtn.addEventListener("click", async () => {
+  try {
+    const clipText = await navigator.clipboard.readText();
+    if (!clipText) {
+      setStatus("Clipboard is empty");
+      return;
+    }
+    captionInput.value = clipText;
+    pasteCaptionBtn.textContent = "✅ Pasted";
+    setStatus("Caption replaced from clipboard");
+    setTimeout(() => { pasteCaptionBtn.textContent = "📥 Paste"; }, 1800);
+  } catch {
+    setStatus("Clipboard blocked by browser — long-press inside the box to paste");
   }
 });
 

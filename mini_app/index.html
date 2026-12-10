@@ -198,6 +198,22 @@
     }
     .swatch.active { border-color: #fff; transform: scale(1.1); }
 
+    .mini-actions {
+      display: flex;
+      gap: 6px;
+    }
+    .mini-btn {
+      background: #23304a;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 9px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .mini-btn:active { opacity: 0.8; }
+
     .btn-primary {
       width: 100%;
       padding: 14px;
@@ -264,8 +280,12 @@
       </div>
 
       <div>
-        <div class="label">
-          <span>Facebook Caption (Sinhala Post + Hashtags)</span>
+        <div class="label" style="align-items:center">
+          <span>Facebook Caption</span>
+          <div class="mini-actions">
+            <button type="button" class="mini-btn" id="copyCaptionBtn">📋 Copy</button>
+            <button type="button" class="mini-btn" id="pasteCaptionBtn">📥 Paste</button>
+          </div>
         </div>
         <textarea id="captionInput" style="min-height:130px" placeholder="Full Sinhala Facebook caption..."></textarea>
       </div>
@@ -303,6 +323,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=8"></script>
+  <script src="./app.js?v=9"></script>
 </body>
 </html>
