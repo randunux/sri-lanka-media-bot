@@ -4518,6 +4518,27 @@
       "aththa_reason": "",
       "draft_id": "c5fdbed2",
       "created_at": "2026-12-10T12:32:19.541686+05:30"
+    },
+    "28eac1f3": {
+      "title": "Earth slip disrupts traffic on Bandarawela–Badulla main road",
+      "summary": "Earth slip disrupts traffic on Bandarawela–Badulla main road Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "weather",
+      "color_preset": "breaking",
+      "card_headline": "බණ්ඩාරවෙල බදුල්ල ප්‍රධාන මාර්ගයට පස් කන්දක් කඩා වැටීමෙන් **වාහන තදබදයක්**",
+      "facebook_post": "බණ්ඩාරවෙල සහ බදුල්ල ප්‍රධාන මාර්ගයේ හදිසියේ සිදුවූ පස් කන්දක් කඩා වැටීමක් හේතුවෙන් එම මාර්ගයේ ගමනාගමනයට දැඩි බාධා එල්ල වී තිබේ. අඛණ්ඩව පවතින අයහපත් කාලගුණ තත්ත්වයත් සමඟ මෙම පස් කන්ද මාර්ගය හරහා කඩා වැටී ඇති අතර, මේ වන විට රථවාහන ගමනාගමනය එක් මංතීරුවකට පමණක් සීමා කර ඇත.\n\nමාර්ගයේ අවහිරතා ඉවත් කර සාමාන්‍ය පරිදි වාහන ධාවනය යථා තත්ත්වයට පත් කිරීම සඳහා අදාළ අංශ විසින් මෙහෙයුම් ආරම්භ කර තිබේ. අනාරක්ෂිත කාලගුණ තත්ත්වයන් මධ්‍යයේ එම මාර්ගයේ ගමන් ගන්නා රියදුරන් දැඩි අවධානයකින් යුතුව රිය පැදවීම සිදු කරන ලෙස පොලිසිය ඉල්ලා සිටියි.",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/a/a8/Beragala_01_640.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://pixabay.com/get/g5ee7d8209843d48fbac60c457834c20e382bcaf81038dfd61841d2a7526494c85e9e618c173e3aead245ac4d22f43f2c7b7b1396bb1007706bc1bc4f21d3ae62_1280.jpg",
+        "https://pixabay.com/get/g8088abfb3536c246a5d960c17a978b97188f634e15375cdc3e608a82816f714bee479f8ad5a90f00121f178c94e6671cacd8d1dfb104112d8bfa0925ac5862bb_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "Bandarawela Badulla road landslide",
+      "unsplash_query": "landslide road blocked",
+      "aththa_katha_recommended": false,
+      "aththa_reason": "",
+      "draft_id": "28eac1f3",
+      "created_at": "2026-12-10T12:45:59.659860+05:30"
     }
   }
 }
