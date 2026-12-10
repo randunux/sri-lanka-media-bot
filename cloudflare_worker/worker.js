@@ -377,6 +377,32 @@ async function handlePublishToFacebook(draftId, cb, env) {
   }
 }
 
+function buildVojReplyMarkup(draftId, draft, env) {
+  const row1 = [
+    draft.fb_post_id
+      ? { text: "✅ Posted to FB", callback_data: `fb_done:${draftId}` }
+      : { text: "🚀 Post to Facebook", callback_data: `fb:${draftId}` },
+  ];
+  const miniUrl = (env.MINI_APP_URL || "").trim();
+  if (miniUrl.startsWith("https://")) {
+    const sep = miniUrl.includes("?") ? "&" : "?";
+    row1.push({ text: "🎨 Edit Card", url: `${miniUrl}${sep}draft=${draftId}` });
+  }
+  const akLabel = draft.aththa_katha_recommended
+    ? "🔥 Write ඇත්ත කතා (Recommended)"
+    : "✍️ Write ඇත්ත කතා";
+  return {
+    inline_keyboard: [
+      row1,
+      [{ text: akLabel, callback_data: `ak:${draftId}` }],
+      [
+        { text: "⭐ Good", callback_data: `good:${draftId}` },
+        { text: "👎 Skip Pattern", callback_data: `bad:${draftId}` },
+      ],
+    ],
+  };
+}
+
 async function handleUpdateCard(request, env) {
   try {
     const form = await request.formData();
@@ -416,6 +442,11 @@ async function handleUpdateCard(request, env) {
     tgForm.append("media", JSON.stringify(mediaObj));
     tgForm.append("newcard", imageFile, `card_${draftId}.jpg`);
 
+    const replyMarkup = buildVojReplyMarkup(draftId, draft, env);
+    if (!isSplit) {
+      tgForm.append("reply_markup", JSON.stringify(replyMarkup));
+    }
+
     const editResp = await fetch(
       `https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/editMessageMedia`,
       { method: "POST", body: tgForm }
@@ -438,6 +469,7 @@ async function handleUpdateCard(request, env) {
           chat_id: draft.chat_id,
           message_id: draft.text_message_id,
           text: finalCaption.slice(0, 4096),
+          reply_markup: replyMarkup,
           disable_web_page_preview: true,
         }),
       });
