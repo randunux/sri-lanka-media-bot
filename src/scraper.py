@@ -194,6 +194,16 @@ def get_pending_draft(draft_id: str) -> Optional[Dict[str, Any]]:
     return store.get("drafts", {}).get(draft_id)
 
 
+def update_pending_draft(draft_id: str, updates: Dict[str, Any]) -> None:
+    """Merge new fields (e.g. photo_message_id, telegram_file_id) into an existing draft."""
+    store: Dict[str, Any] = load_json_file(settings.PENDING_DRAFTS_FILE, {"drafts": {}})
+    drafts: Dict[str, Any] = store.get("drafts", {})
+    if draft_id not in drafts:
+        return
+    drafts[draft_id].update(updates)
+    atomic_write_json(settings.PENDING_DRAFTS_FILE, {"drafts": drafts})
+
+
 def load_recent_published(limit: int = 40) -> List[str]:
     """Return the last `limit` actually published drafts (original title + Sinhala headline)."""
     store = load_json_file(settings.PENDING_DRAFTS_FILE, {"drafts": {}})

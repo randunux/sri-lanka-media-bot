@@ -59,33 +59,52 @@ def _post_with_retry(
     raise RuntimeError(f"Telegram call '{method}' exhausted retries.")
 
 
+def _extract_photo_meta(resp: Dict[str, Any]) -> Dict[str, Any]:
+    msg = resp.get("result") or {}
+    photos = msg.get("photo") or []
+    file_id = photos[-1].get("file_id", "") if photos else ""
+    return {
+        "chat_id": str(msg.get("chat", {}).get("id", "")),
+        "photo_message_id": msg.get("message_id"),
+        "telegram_file_id": file_id,
+    }
+
+
 def _build_voj_keyboard(
     draft_id: str,
     aththa_recommended: bool = False,
 ) -> Dict[str, Any]:
-    """
-    Build inline buttons respecting Telegram's 64-byte callback_data limit.
-    """
-    ak_label = (
-        "🔥 Write ඇත්ත කතා (Recommended)"
-        if aththa_recommended
-        else "✍️ Write ඇත්ත කතා"
-    )
     row1: List[Dict[str, str]] = [
-        {"text": ak_label, "callback_data": f"ak:{draft_id}"}
+        {"text": "🚀 Post to Facebook", "callback_data": f"fb:{draft_id}"}
     ]
-
     mini_url = settings.MINI_APP_URL
     if mini_url and mini_url.startswith("https://") and "yourusername" not in mini_url:
         sep = "&" if "?" in mini_url else "?"
         row1.append({"text": "🎨 Edit Card", "url": f"{mini_url}{sep}draft={draft_id}"})
 
+    ak_label = (
+        "🔥 Write ඇත්ත කතා (Recommended)"
+        if aththa_recommended
+        else "✍️ Write ඇත්ත කතා"
+    )
     row2: List[Dict[str, str]] = [
+        {"text": ak_label, "callback_data": f"ak:{draft_id}"}
+    ]
+
+    row3: List[Dict[str, str]] = [
         {"text": "⭐ Good", "callback_data": f"good:{draft_id}"},
         {"text": "👎 Skip Pattern", "callback_data": f"bad:{draft_id}"},
     ]
 
-    return {"inline_keyboard": [row1, row2]}
+    return {"inline_keyboard": [row1, row2, row3]}
+
+
+def _build_aththa_keyboard(draft_id: str) -> Dict[str, Any]:
+    return {
+        "inline_keyboard": [
+            [{"text": "🚀 Post to Facebook", "callback_data": f"fb:{draft_id}"}]
+        ]
+    }
 
 
 def send_voj_draft(
@@ -96,22 +115,18 @@ def send_voj_draft(
     aththa_reason: str = "",
     chat_id: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """
-    Send a Voice of Justice 1080x1350 card + Sinhala caption + inline buttons to Telegram.
-    Automatically splits into Photo + Text if the caption exceeds Telegram's 1024-char limit.
-    """
+    """Send a Voice of Justice 1080x1350 card + caption + buttons and return Telegram media IDs."""
     target_chat = chat_id or settings.VOJ_CHAT_ID
     if not target_chat:
         raise ValueError("VOJ_CHAT_ID is missing in .env or environment variables.")
 
     full_text = caption.strip()
-
     keyboard = _build_voj_keyboard(draft_id=draft_id, aththa_recommended=aththa_recommended)
     reply_markup_json = json.dumps(keyboard, ensure_ascii=False)
 
     if len(full_text) <= _MAX_PHOTO_CAPTION:
         with open(image_path, "rb") as img_file:
-            return _post_with_retry(
+            resp = _post_with_retry(
                 "sendPhoto",
                 data={
                     "chat_id": target_chat,
@@ -120,10 +135,13 @@ def send_voj_draft(
                 },
                 files={"photo": (image_path.name, img_file, "image/png")},
             )
+        meta = _extract_photo_meta(resp)
+        meta["text_message_id"] = None
+        return meta
 
     # Overflow-safe fallback: send card image first, then full post text + buttons
     with open(image_path, "rb") as img_file:
-        _post_with_retry(
+        photo_resp = _post_with_retry(
             "sendPhoto",
             data={
                 "chat_id": target_chat,
@@ -132,7 +150,7 @@ def send_voj_draft(
             files={"photo": (image_path.name, img_file, "image/png")},
         )
 
-    return _post_with_retry(
+    text_resp = _post_with_retry(
         "sendMessage",
         data={
             "chat_id": target_chat,
@@ -141,52 +159,77 @@ def send_voj_draft(
             "disable_web_page_preview": "true",
         },
     )
+    meta = _extract_photo_meta(photo_resp)
+    meta["text_message_id"] = (text_resp.get("result") or {}).get("message_id")
+    return meta
 
 
 def send_aththa_draft(
     image_path: Optional[Path],
     caption: str,
+    draft_id: Optional[str] = None,
     chat_id: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """Send a clean 1080x1350 impact photo + Aththa Katha commentary (or text-only fallback)."""
+    """Send a clean 1080x1350 impact photo + Aththa Katha commentary + FB button."""
     target_chat = chat_id or settings.ATHTHA_CHAT_ID
     if not target_chat:
         raise ValueError("ATHTHA_CHAT_ID is missing in .env or environment variables.")
 
     full_text = caption.strip()
+    reply_markup_json = (
+        json.dumps(_build_aththa_keyboard(draft_id), ensure_ascii=False)
+        if draft_id
+        else None
+    )
 
     if not image_path or not image_path.exists():
-        return _post_with_retry(
-            "sendMessage",
-            data={
-                "chat_id": target_chat,
-                "text": full_text[:4096],
-                "disable_web_page_preview": "true",
-            },
-        )
+        data: Dict[str, Any] = {
+            "chat_id": target_chat,
+            "text": full_text[:4096],
+            "disable_web_page_preview": "true",
+        }
+        if reply_markup_json:
+            data["reply_markup"] = reply_markup_json
+        resp = _post_with_retry("sendMessage", data=data)
+        return {
+            "chat_id": str(target_chat),
+            "photo_message_id": None,
+            "telegram_file_id": "",
+            "text_message_id": (resp.get("result") or {}).get("message_id"),
+        }
 
     mime = "image/png" if image_path.suffix.lower() == ".png" else "image/jpeg"
 
     if len(full_text) <= _MAX_PHOTO_CAPTION:
+        data = {"chat_id": target_chat, "caption": full_text}
+        if reply_markup_json:
+            data["reply_markup"] = reply_markup_json
         with open(image_path, "rb") as img_file:
-            return _post_with_retry(
+            resp = _post_with_retry(
                 "sendPhoto",
-                data={"chat_id": target_chat, "caption": full_text},
+                data=data,
                 files={"photo": (image_path.name, img_file, mime)},
             )
+        meta = _extract_photo_meta(resp)
+        meta["text_message_id"] = None
+        return meta
 
     with open(image_path, "rb") as img_file:
-        _post_with_retry(
+        photo_resp = _post_with_retry(
             "sendPhoto",
             data={"chat_id": target_chat, "caption": "🗣️ ඇත්ත කතා (Clean Impact Photo)"},
             files={"photo": (image_path.name, img_file, mime)},
         )
 
-    return _post_with_retry(
-        "sendMessage",
-        data={
-            "chat_id": target_chat,
-            "text": full_text[:4096],
-            "disable_web_page_preview": "true",
-        },
-    )
+    text_data: Dict[str, Any] = {
+        "chat_id": target_chat,
+        "text": full_text[:4096],
+        "disable_web_page_preview": "true",
+    }
+    if reply_markup_json:
+        text_data["reply_markup"] = reply_markup_json
+    text_resp = _post_with_retry("sendMessage", data=text_data)
+
+    meta = _extract_photo_meta(photo_resp)
+    meta["text_message_id"] = (text_resp.get("result") or {}).get("message_id")
+    return meta

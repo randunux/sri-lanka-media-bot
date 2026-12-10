@@ -17,7 +17,7 @@ from src.ai_writer import (
     sanitize_sinhala_english,
 )
 from src.photo_waterfall import collect_photo_candidates, prepare_impact_photo
-from src.scraper import get_pending_draft
+from src.scraper import get_pending_draft, save_pending_draft, update_pending_draft
 from src.telegram_client import send_aththa_draft
 
 
@@ -165,8 +165,25 @@ def run_aththa_for_draft(draft_id: str, dry_run: bool = False) -> None:
         print(f"\n--- ඇත්ත කතා POST ---\n{caption}\n")
         return
 
-    send_aththa_draft(image_path=photo_path, caption=caption)
-    print(f"[aththa] Sent ඇත්ත කතා draft to Telegram! (draft_id={draft_id})")
+    aththa_draft_id = save_pending_draft(
+        {
+            "page": "aththa",
+            "source_draft_id": draft_id,
+            "title": record.get("title", ""),
+            "source_name": record.get("source_name", ""),
+            "category": record.get("category", "local_news"),
+            "facebook_post": caption,
+            "caption": caption,
+            "photo_candidates": record.get("photo_candidates", []),
+        }
+    )
+    tg_meta = send_aththa_draft(
+        image_path=photo_path,
+        caption=caption,
+        draft_id=aththa_draft_id,
+    )
+    update_pending_draft(aththa_draft_id, tg_meta)
+    print(f"[aththa] Sent ඇත්ත කතා draft to Telegram! (draft_id={aththa_draft_id})")
 
 
 def main() -> None:

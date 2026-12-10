@@ -18,6 +18,8 @@ const canvasWrap = document.getElementById("canvasWrap");
 const searchInput = document.getElementById("searchInput");
 const searchBtn = document.getElementById("searchBtn");
 const searchStrip = document.getElementById("searchStrip");
+const captionInput = document.getElementById("captionInput");
+const saveBtn = document.getElementById("saveBtn");
 
 const state = {
   photoImg: null,
@@ -471,6 +473,7 @@ async function init() {
         state.category = draft.category || "local_news";
         headlineInput.value = state.headline;
         categorySelect.value = state.category;
+        captionInput.value = draft.caption || draft.facebook_post || "";
         await loadCategoryTag(state.category);
 
         const candidates = draft.photo_candidates || [];
@@ -491,5 +494,48 @@ async function init() {
   await loadCategoryTag(state.category);
   render();
 }
+
+saveBtn.addEventListener("click", async () => {
+  if (!state.draftId || state.draftId === "custom") {
+    setStatus("Open this editor from a Telegram draft to update it.");
+    return;
+  }
+
+  saveBtn.disabled = true;
+  saveBtn.textContent = "⏳ Updating Telegram card...";
+  setStatus("Uploading updated card...");
+
+  try {
+    const blob = await new Promise((resolve) =>
+      canvas.toBlob(resolve, "image/jpeg", 0.92)
+    );
+    const form = new FormData();
+    form.append("draft_id", state.draftId);
+    form.append("card_headline", headlineInput.value.trim());
+    form.append("category", categorySelect.value);
+    form.append("caption", captionInput.value.trim());
+    form.append("image", blob, `voj_${state.draftId}.jpg`);
+
+    const resp = await fetch(`${WORKER_BASE}/update-card`, {
+      method: "POST",
+      body: form,
+    });
+    const result = await resp.json();
+    if (!resp.ok || !result.ok) {
+      throw new Error(result.error || `HTTP ${resp.status}`);
+    }
+
+    setStatus("✅ Updated in Telegram!");
+    saveBtn.textContent = "✅ Updated! Return to Telegram";
+    setTimeout(() => {
+      saveBtn.textContent = "💾 Save & Update Card in Telegram";
+    }, 3000);
+  } catch (err) {
+    setStatus(`⚠️ Update failed: ${err.message}`);
+    saveBtn.textContent = "💾 Save & Update Card in Telegram";
+  } finally {
+    saveBtn.disabled = false;
+  }
+});
 
 init();

@@ -23,6 +23,7 @@ from src.scraper import (
     load_recent_published,
     mark_article_seen,
     save_pending_draft,
+    update_pending_draft,
 )
 from src.telegram_client import send_aththa_draft, send_voj_draft
 
@@ -117,6 +118,7 @@ def run_automated_pipeline(
                         source_name=article.source_name,
                         feed_category=article.feed_category,
                         recent_titles=recent_titles,
+                        pre_approved=True,
                     )
                 except Exception as exc:
                     print(f"  -> AI drafting failed: {exc}")
@@ -182,6 +184,7 @@ def run_automated_pipeline(
 
                 draft_id = save_pending_draft(
                     {
+                        "page": "voj",
                         "title": article.title,
                         "summary": article.summary,
                         "source_name": article.source_name,
@@ -189,23 +192,25 @@ def run_automated_pipeline(
                         "color_preset": draft.color_preset,
                         "card_headline": draft.card_headline,
                         "facebook_post": draft.facebook_post,
+                        "caption": caption,
                         "photo_candidates": photo_res["candidates"],
                         "person_query": draft.person_query,
                         "topic_query": draft.topic_query,
                         "unsplash_query": draft.unsplash_query,
                         "aththa_katha_recommended": draft.aththa_katha_recommended,
-                        "aththa_reason": draft.aththa_katha_reason,
+                        "aththa_katha_reason": draft.aththa_katha_reason,
                     }
                 )
 
                 try:
-                    send_voj_draft(
+                    tg_meta = send_voj_draft(
                         image_path=card_path,
                         caption=caption,
                         draft_id=draft_id,
                         aththa_recommended=draft.aththa_katha_recommended,
                         aththa_reason=draft.aththa_katha_reason,
                     )
+                    update_pending_draft(draft_id, tg_meta)
                     mark_article_seen(article.url, article.title, article.source_name)
                     recent_titles.append(
                         f"{article.title}  ||  {draft.card_headline.replace('**', '').strip()}"
