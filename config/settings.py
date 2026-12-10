@@ -44,7 +44,6 @@ DAILY_API_CALL_CAP = 150          # Safe headroom for 15-min daytime schedule + 
 SIMILARITY_THRESHOLD = 0.58       # Blocks true duplicates without blocking separate districts/rivers
 
 # --- Image Waterfall & APIs ---
-UNSPLASH_ACCESS_KEY = os.getenv("UNSPLASH_ACCESS_KEY", "").strip()
 PIXABAY_API_KEY = os.getenv("PIXABAY_API_KEY", "").strip()
 HTTP_TIMEOUT_SECONDS = 7
 USER_AGENT = (

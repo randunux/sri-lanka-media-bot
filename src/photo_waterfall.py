@@ -365,40 +365,6 @@ def fetch_pixabay_images(query: str, limit: int = 2) -> List[str]:
 
 
 # =====================================================================
-# LAYER 4: Unsplash API (Free Tier, Portrait Orientation)
-# =====================================================================
-def fetch_unsplash_images(query: str, limit: int = 2) -> List[str]:
-    if not settings.UNSPLASH_ACCESS_KEY or not query or not query.strip():
-        return []
-
-    urls: List[str] = []
-    try:
-        session = _http_session()
-        resp = session.get(
-            "https://api.unsplash.com/search/photos",
-            params={
-                "query": query.strip(),
-                "per_page": max(limit * 2, 4),
-                "content_filter": "high",
-            },
-            headers={"Authorization": f"Client-ID {settings.UNSPLASH_ACCESS_KEY}"},
-            timeout=settings.HTTP_TIMEOUT_SECONDS,
-        )
-        if resp.status_code != 200:
-            return []
-        for item in resp.json().get("results", []):
-            raw_url = item.get("urls", {}).get("regular") or item.get("urls", {}).get("full")
-            if raw_url and raw_url not in urls:
-                urls.append(raw_url)
-            if len(urls) >= limit * 2:
-                break
-    except Exception:
-        return []
-
-    return urls
-
-
-# =====================================================================
 # MAIN 4-LAYER WATERFALL ORCHESTRATOR
 # =====================================================================
 def collect_photo_candidates(
@@ -438,17 +404,11 @@ def collect_photo_candidates(
         for url in fetch_wikimedia_images(wiki_q, limit=max_candidates):
             _try_add(url, "wikimedia")
 
-    # Layer 4: Pexels / Pixabay Portrait Fallback (Unsplash kept only as backup)
+    # Layer 4: Pixabay Portrait Fallback
     stock_q = unsplash_query or topic_query or "Sri Lanka Colombo"
-    if len(verified) < max_candidates:
-        for url in fetch_pexels_images(stock_q, limit=max_candidates):
-            _try_add(url, "pexels")
     if len(verified) < max_candidates:
         for url in fetch_pixabay_images(stock_q, limit=max_candidates):
             _try_add(url, "pixabay")
-    if len(verified) < max_candidates:
-        for url in fetch_unsplash_images(stock_q, limit=max_candidates):
-            _try_add(url, "unsplash")
 
     candidate_sources = [item["source"] for item in verified]
     return {

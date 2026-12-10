@@ -116,29 +116,34 @@ async function handleStatusCommand(chatId, env) {
     return `${approx}${estMins} / 2,000 min used (${approx}${remaining} min left)\n  • Runs this month: ${totalRuns}`;
   })();
 
-  // 3. Unsplash hourly rate limit (live header check)
-  const unsplashTask = (async () => {
-    if (!env.UNSPLASH_ACCESS_KEY) return "Not configured in Worker";
-    const resp = await fetch("https://api.unsplash.com/topics?per_page=1", {
-      headers: { Authorization: `Client-ID ${env.UNSPLASH_ACCESS_KEY}` },
-    });
-    const limit = resp.headers.get("X-Ratelimit-Limit") || "50";
-    const remaining = resp.headers.get("X-Ratelimit-Remaining");
+  // 3. Pixabay live rate limit headers (100 req/60s)
+  const pixabayTask = (async () => {
+    if (!env.PIXABAY_API_KEY) return "Not configured in Worker";
+    const resp = await fetch(
+      `https://pixabay.com/api/?key=${encodeURIComponent(env.PIXABAY_API_KEY)}&q=sri+lanka&per_page=3`
+    );
+    const limit = resp.headers.get("X-RateLimit-Limit") || "100";
+    const remaining = resp.headers.get("X-RateLimit-Remaining");
     if (remaining !== null) {
-      return `${remaining} / ${limit} requests left this hour`;
+      return `${remaining} / ${limit} requests left (60s window)`;
     }
     return `HTTP ${resp.status}`;
   })();
 
-  const [gRes, aRes, uRes] = await Promise.allSettled([
+  // 4. Serper.dev (Google Images) — zero-credit config check (no balance API)
+  const serperLine = env.SERPER_API_KEY
+    ? "Active (2,500 free queries — check serper.dev dashboard)"
+    : "Not configured in Worker";
+
+  const [gRes, aRes, pRes] = await Promise.allSettled([
     geminiTask,
     actionsTask,
-    unsplashTask,
+    pixabayTask,
   ]);
 
   const geminiLine = gRes.status === "fulfilled" ? gRes.value : "⚠️ Error";
   const actionsLine = aRes.status === "fulfilled" ? aRes.value : "⚠️ Error";
-  const unsplashLine = uRes.status === "fulfilled" ? uRes.value : "⚠️ Error";
+  const pixabayLine = pRes.status === "fulfilled" ? pRes.value : "⚠️ Error";
 
   const slTime = slNow.toISOString().replace("T", " ").slice(0, 16) + " SLST";
   const report = [
@@ -151,8 +156,11 @@ async function handleStatusCommand(chatId, env) {
     `⚙️ <b>GitHub Actions (Monthly Free Tier)</b>`,
     actionsLine,
     ``,
-    `🖼 <b>Unsplash API (Hourly)</b>`,
-    unsplashLine,
+    `🖼 <b>Pixabay API (Auto Fallback)</b>`,
+    pixabayLine,
+    ``,
+    `🔎 <b>Serper.dev (Mini App Google Images)</b>`,
+    serperLine,
     ``,
     `☁️ <b>Cloudflare Worker:</b> Active (100k req/day free)`,
   ].join("\n");
