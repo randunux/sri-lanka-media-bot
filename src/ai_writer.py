@@ -640,6 +640,7 @@ def evaluate_and_draft_voj(
     source_name: str = "",
     feed_category: str = "local_news",
     recent_titles: Optional[List[str]] = None,
+    pre_approved: bool = False,
 ) -> VoiceOfJusticeDraft:
     """Evaluate a scraped news item and produce a strictly validated VoiceOfJusticeDraft."""
     client = _get_client()
@@ -653,12 +654,21 @@ def evaluate_and_draft_voj(
             f"{joined}\n"
         )
 
+    approval_note = (
+        "\nNOTE: This article was ALREADY approved by the Assignment Desk batch filter. "
+        "Set is_newsworthy=True and write the full Sinhala card_headline and facebook_post "
+        "UNLESS the full body proves it is an exact duplicate of RECENTLY PUBLISHED STORIES.\n"
+        if pre_approved
+        else ""
+    )
+
     user_prompt = (
         f"Source: {source_name or 'Unknown'}\n"
         f"Feed Hint Category: {feed_category}\n"
         f"Article Title: {title}\n\n"
         f"Article Content / Summary:\n{summary}\n"
         f"{recent_block}"
+        f"{approval_note}"
     )
 
     matched_category = detect_best_category(title, summary, feed_category)
