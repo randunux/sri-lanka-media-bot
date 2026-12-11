@@ -1504,15 +1504,13 @@
       "text_message_id": 375
     },
     "7c3b6df3": {
+      "draft_id": "7c3b6df3",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122113927371558064",
       "title": "Sri Lanka signs agreement with Infosys for Digital ID Programme",
       "summary": "Sri Lanka signs agreement with Infosys for Digital ID Programme Daily FT",
       "source_name": "Daily FT",
       "category": "tech",
-      "color_preset": "tech",
-      "card_headline": "ශ්‍රී ලංකාවේ **Digital ID වැඩසටහන** ක්‍රියාත්මක කිරීමට ඉන්දීය Infosys සමඟ ගිවිසුමක්",
-      "facebook_post": "ශ්‍රී ලංකාවේ ජාතික ඩිජිටල් අනන්‍යතා වැඩසටහන (Digital ID Programme) ක්‍රියාත්මක කිරීම වෙනුවෙන් ඉන්දියාවේ ප්‍රමුඛතම තොරතුරු තාක්ෂණ සමාගමක් වන Infosys සමඟ රජය නිල වශයෙන් ගිවිසුමකට එළැඹ තිබේ. Daily FT වාර්තා කරන පරිදි, මෙරට සමස්ත රාජ්‍ය සේවය සහ මූල්‍ය පද්ධතිය ඩිජිටල්කරණය කිරීමේ තීරණාත්මක පියවරක් ලෙස මෙම ව්‍යාපෘතිය සැලකෙයි.\r\n\r\nමෙම නව Digital ID ව්‍යුහය හරහා පුරවැසියන්ගේ දත්ත ආරක්ෂාව තහවුරු කරමින් කාර්යක්ෂම රාජ්‍ය සේවාවක් සැපයීම මෙන්ම රාජ්‍ය පරිපාලනයේ විනිවිදභාවය ඉහළ නැංවීම මූලික ඉලක්කය වී තිබේ. කෙසේ වෙතත්, සාමාන්‍ය පුරවැසියන්ගේ සංවේදී පෞද්ගලික දත්තවල සුරක්ෂිතතාව සම්බන්ධයෙන් පවතින ජාත්‍යන්තර ප්‍රමිතීන් මෙහිදී නිසි පරිදි ක්‍රියාත්මක වන්නේද යන්න පිළිබඳව තාක්ෂණික ක්ෂේත්‍රයේ දැඩි අවධානයක් යොමුව ඇත.\r\n\r\n#DigitalIDLK #Infosys #TechNewsLK #voiceofjustice #voj #news",
-      "caption": "ශ්‍රී ලංකාවේ ජාතික ඩිජිටල් අනන්‍යතා වැඩසටහන (Digital ID Programme) ක්‍රියාත්මක කිරීම වෙනුවෙන් ඉන්දියාවේ ප්‍රමුඛතම තොරතුරු තාක්ෂණ සමාගමක් වන Infosys සමඟ රජය නිල වශයෙන් ගිවිසුමකට එළැඹ තිබේ. Daily FT වාර්තා කරන පරිදි, මෙරට සමස්ත රාජ්‍ය සේවය සහ මූල්‍ය පද්ධතිය ඩිජිටල්කරණය කිරීමේ තීරණාත්මක පියවරක් ලෙස මෙම ව්‍යාපෘතිය සැලකෙයි.\r\n\r\nමෙම නව Digital ID ව්‍යුහය හරහා පුරවැසියන්ගේ දත්ත ආරක්ෂාව තහවුරු කරමින් කාර්යක්ෂම රාජ්‍ය සේවාවක් සැපයීම මෙන්ම රාජ්‍ය පරිපාලනයේ විනිවිදභාවය ඉහළ නැංවීම මූලික ඉලක්කය වී තිබේ. කෙසේ වෙතත්, සාමාන්‍ය පුරවැසියන්ගේ සංවේදී පෞද්ගලික දත්තවල සුරක්ෂිතතාව සම්බන්ධයෙන් පවතින ජාත්‍යන්තර ප්‍රමිතීන් මෙහිදී නිසි පරිදි ක්‍රියාත්මක වන්නේද යන්න පිළිබඳව තාක්ෂණික ක්ෂේත්‍රයේ දැඩි අවධානයක් යොමුව ඇත.\r\n\r\n#DigitalIDLK #Infosys #TechNewsLK #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/IMG0050_Nitin_Paranjpe.jpg/1280px-IMG0050_Nitin_Paranjpe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://pixabay.com/get/g3e36e333d386d24a4054f266c1a2d3f05742dd045784471575e3c50efbcbd67fe6eb062968d9210dc45f4a3434a731c320121d0f8e4a4de7ef9688f0ed6d1a13_1280.jpg",
@@ -1520,15 +1518,7 @@
       ],
       "person_query": "",
       "topic_query": "Infosys Sri Lanka",
-      "unsplash_query": "digital technology biometric",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "සමස්ත පුරවැසියන්ගේ පෞද්ගලික දත්තවල ආරක්ෂාව හා සෘජුව බැඳී පවතින Digital ID ව්‍යාපෘතියක් විදෙස් සමාගමකට පැවරීම පිළිබඳ මහජන කතිකාව වැදගත් වීම.",
-      "draft_id": "7c3b6df3",
-      "created_at": "2026-12-11T17:16:23.196654+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 376,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAXhrG-f2ISb_Cy1BUJ0T59-zRuVMLQAC9hNrG1V_4FQFp_DVv_rVAAEBAAMCAAN3AAM9BA",
-      "text_message_id": 377
+      "unsplash_query": "digital technology biometric"
     },
     "e4d8371d": {
       "draft_id": "e4d8371d",
