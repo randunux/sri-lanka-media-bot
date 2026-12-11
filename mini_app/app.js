@@ -488,8 +488,11 @@ async function init() {
         }
         return;
       }
-    } catch {}
-    setStatus("Draft not found — using editor");
+      const errData = await resp.json().catch(() => ({}));
+      setStatus(errData.error || `Draft error (HTTP ${resp.status})`);
+    } catch (err) {
+      setStatus(`Network error: ${err.message}`);
+    }
   }
 
   headlineInput.value = state.headline;

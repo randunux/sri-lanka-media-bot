@@ -31,7 +31,7 @@ _STOP_WORDS = {
 }
 
 _MAX_SEEN_HISTORY = 1500
-_MAX_PENDING_DRAFTS = 250
+_MAX_PENDING_DRAFTS = 60
 
 
 @dataclass
@@ -142,21 +142,27 @@ def is_duplicate_article(url: str, title: str, seen_list: List[Dict[str, str]]) 
     return False
 
 
-def mark_article_seen(url: str, title: str, source_name: str = "") -> None:
+def mark_article_seen(
+    url: str,
+    title: str,
+    source_name: str = "",
+    card_headline: str = "",
+) -> None:
     seen = load_seen_articles()
     norm_url = normalize_url(url)
     url_hash = hashlib.sha256(norm_url.encode("utf-8")).hexdigest()[:16] if norm_url else ""
 
-    seen.append(
-        {
-            "url_hash": url_hash,
-            "url": norm_url,
-            "title": title.strip(),
-            "source_name": source_name.strip(),
-            "seen_at": settings.now_sl().isoformat(),
-        }
-    )
-    # Keep state file compact over time
+    entry = {
+        "url_hash": url_hash,
+        "url": norm_url,
+        "title": title.strip(),
+        "source_name": source_name.strip(),
+        "seen_at": settings.now_sl().isoformat(),
+    }
+    if card_headline:
+        entry["card_headline"] = card_headline.replace("**", "").strip()
+
+    seen.append(entry)
     if len(seen) > _MAX_SEEN_HISTORY:
         seen = seen[-_MAX_SEEN_HISTORY:]
 
@@ -205,13 +211,12 @@ def update_pending_draft(draft_id: str, updates: Dict[str, Any]) -> None:
 
 
 def load_recent_published(limit: int = 40) -> List[str]:
-    """Return the last `limit` actually published drafts (original title + Sinhala headline)."""
-    store = load_json_file(settings.PENDING_DRAFTS_FILE, {"drafts": {}})
-    drafts = list(store.get("drafts", {}).values())
+    """Return the last `limit` published stories from seen_articles.json."""
+    seen = load_seen_articles()
     recent: List[str] = []
-    for draft in drafts[-limit:]:
-        orig = (draft.get("title") or "").strip()
-        si = (draft.get("card_headline") or "").replace("**", "").strip()
+    for item in seen[-limit:]:
+        orig = (item.get("title") or "").strip()
+        si = (item.get("card_headline") or "").replace("**", "").strip()
         if orig and si:
             recent.append(f"{orig}  ||  {si}")
         elif orig or si:

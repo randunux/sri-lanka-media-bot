@@ -120,7 +120,7 @@ async function handleStatusCommand(chatId, env) {
 
     let sampleMins = 0;
     for (const run of completed) {
-      const ms = new Date(run.updated_at) - new Date(run.run_started_at);
+      const ms = new Date(run.updated_at).getTime() - new Date(run.run_started_at).getTime();
       sampleMins += Math.max(1, Math.ceil(Math.max(ms, 1000) / 60000));
     }
 
@@ -150,7 +150,10 @@ async function handleStatusCommand(chatId, env) {
     : "Not configured in Worker";
 
   const fbLine =
-    env.FB_VOJ_PAGE_ACCESS_TOKEN && env.FB_ATHTHA_PAGE_ACCESS_TOKEN
+    env.FB_VOJ_PAGE_ID &&
+    env.FB_VOJ_PAGE_ACCESS_TOKEN &&
+    env.FB_ATHTHA_PAGE_ID &&
+    env.FB_ATHTHA_PAGE_ACCESS_TOKEN
       ? "Connected (VOJ + Aththa Katha)"
       : "Partially configured";
 
@@ -217,23 +220,30 @@ function base64ToUtf8(b64) {
 
 async function ghReadFile(env, path) {
   const url = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/${path}?ref=main`;
+  const headers = {
+    Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+    Accept: "application/vnd.github+json",
+    "User-Agent": "SriLankaMediaBot-Worker/1.0",
+    "Cache-Control": "no-cache",
+  };
   const resp = await fetch(url, {
-    headers: {
-      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
-      Accept: "application/vnd.github+json",
-      "User-Agent": "SriLankaMediaBot-Worker/1.0",
-      "Cache-Control": "no-cache",
-    },
+    headers,
     cf: { cacheTtl: 0, cacheEverything: false },
   });
   if (resp.status === 404) return { exists: false, sha: null, text: "" };
   if (!resp.ok) throw new Error(`GitHub read ${path} failed: HTTP ${resp.status}`);
   const data = await resp.json();
-  return {
-    exists: true,
-    sha: data.sha,
-    text: data.content ? base64ToUtf8(data.content) : "",
-  };
+
+  let text = data.content ? base64ToUtf8(data.content) : "";
+  if (!text && data.download_url) {
+    const rawResp = await fetch(data.download_url, {
+      headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, "User-Agent": "SriLankaMediaBot-Worker/1.0" },
+      cf: { cacheTtl: 0, cacheEverything: false },
+    });
+    if (rawResp.ok) text = await rawResp.text();
+  }
+
+  return { exists: true, sha: data.sha, text };
 }
 
 async function ghWriteFile(env, path, text, message, sha = null) {
@@ -334,35 +344,45 @@ async function handlePublishToFacebook(draftId, cb, env) {
     }
 
     const fbPostId = fbData.post_id || fbData.id || "posted";
-    draft.fb_post_id = fbPostId;
-    draft.fb_posted_at = new Date().toISOString();
-    store.drafts[draftId] = draft;
 
-    await ghWriteFile(
-      env,
-      "data/pending_drafts.json",
-      JSON.stringify(store, null, 2) + "\n",
-      `chore(fb): mark draft ${draftId} published [skip ci]`,
-      draftsFile.sha
-    );
+    // Delete the posted draft from pending_drafts.json (with 1 retry on GitHub 409 conflict)
+    try {
+      delete store.drafts[draftId];
+      try {
+        await ghWriteFile(
+          env,
+          "data/pending_drafts.json",
+          JSON.stringify(store, null, 2) + "\n",
+          `chore(fb): delete published draft ${draftId} [skip ci]`,
+          draftsFile.sha
+        );
+      } catch {
+        const fresh = await ghReadFile(env, "data/pending_drafts.json");
+        const freshStore = fresh.exists && fresh.text ? JSON.parse(fresh.text) : { drafts: {} };
+        delete freshStore.drafts[draftId];
+        await ghWriteFile(
+          env,
+          "data/pending_drafts.json",
+          JSON.stringify(freshStore, null, 2) + "\n",
+          `chore(fb): delete published draft ${draftId} [skip ci]`,
+          fresh.sha
+        );
+      }
+    } catch (cleanupErr) {
+      console.error("Post succeeded on FB, but draft deletion failed:", cleanupErr);
+    }
 
-    // Swap "🚀 Post to Facebook" button -> "✅ Posted to FB"
-    const oldMarkup = cb.message?.reply_markup;
-    if (oldMarkup && Array.isArray(oldMarkup.inline_keyboard)) {
-      const newKeyboard = oldMarkup.inline_keyboard.map((row) =>
-        row.map((btn) =>
-          btn.callback_data === `fb:${draftId}`
-            ? { text: "✅ Posted to FB", callback_data: `fb_done:${draftId}` }
-            : btn
-        )
-      );
+    // Replace keyboard with a single clean "✅ Posted to FB" button
+    if (cb.message?.chat?.id && cb.message?.message_id) {
       await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/editMessageReplyMarkup`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           chat_id: cb.message.chat.id,
           message_id: cb.message.message_id,
-          reply_markup: { inline_keyboard: newKeyboard },
+          reply_markup: {
+            inline_keyboard: [[{ text: "✅ Posted to FB", callback_data: `fb_done:${draftId}` }]],
+          },
         }),
       });
     }
@@ -378,6 +398,7 @@ async function handlePublishToFacebook(draftId, cb, env) {
 }
 
 function buildVojReplyMarkup(draftId, draft, env) {
+  /** @type {Array<{text: string, callback_data?: string, url?: string}>} */
   const row1 = [
     draft.fb_post_id
       ? { text: "✅ Posted to FB", callback_data: `fb_done:${draftId}` }
@@ -763,49 +784,37 @@ async function handleGetDraft(urlObj, env) {
     return jsonResponse({ error: "Invalid draft id" }, 400);
   }
 
-  const rawUrl = `https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/data/pending_drafts.json?ref=main`;
-  const ghResp = await fetch(rawUrl, {
-    headers: {
-      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
-      Accept: "application/vnd.github.raw+json",
-      "User-Agent": "SriLankaMediaBot-Worker/1.0",
-      "Cache-Control": "no-cache",
-    },
-    cf: { cacheTtl: 0, cacheEverything: false },
-  });
-
-  if (!ghResp.ok) {
-    return new Response(JSON.stringify({ error: "Could not load drafts from GitHub" }), {
-      status: ghResp.status,
-      headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
-    });
-  }
-
-  const store = await ghResp.json();
-  const draft = store?.drafts?.[draftId];
-  if (!draft) {
-    return new Response(JSON.stringify({ error: "Draft not found" }), {
-      status: 404,
-      headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
-    });
-  }
-
-  return new Response(
-    JSON.stringify({
-      draft_id: draft.draft_id || draftId,
-      card_headline: draft.card_headline || "",
-      category: draft.category || "local_news",
-      color_preset: draft.color_preset || "default",
-      caption: draft.caption || draft.facebook_post || "",
-      facebook_post: draft.facebook_post || "",
-      photo_candidates: draft.photo_candidates || [],
-      source_name: draft.source_name || "",
-    }),
-    {
-      status: 200,
-      headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
+  try {
+    const draftsFile = await ghReadFile(env, "data/pending_drafts.json");
+    if (!draftsFile.exists || !draftsFile.text) {
+      return jsonResponse({ error: "Could not load drafts from GitHub" }, 502);
     }
-  );
+
+    const store = JSON.parse(draftsFile.text);
+    const draft = store?.drafts?.[draftId];
+    if (!draft) {
+      return jsonResponse({ error: "Draft not found" }, 404);
+    }
+
+    return new Response(
+      JSON.stringify({
+        draft_id: draft.draft_id || draftId,
+        card_headline: draft.card_headline || "",
+        category: draft.category || "local_news",
+        color_preset: draft.color_preset || "default",
+        caption: draft.caption || draft.facebook_post || "",
+        facebook_post: draft.facebook_post || "",
+        photo_candidates: draft.photo_candidates || [],
+        source_name: draft.source_name || "",
+      }),
+      {
+        status: 200,
+        headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS_HEADERS },
+      }
+    );
+  } catch (err) {
+    return jsonResponse({ error: `Draft load failed: ${String(err)}` }, 500);
+  }
 }
 
 async function handleImageSearch(urlObj, env) {

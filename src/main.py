@@ -211,7 +211,12 @@ def run_automated_pipeline(
                         aththa_reason=draft.aththa_katha_reason,
                     )
                     update_pending_draft(draft_id, tg_meta)
-                    mark_article_seen(article.url, article.title, article.source_name)
+                    mark_article_seen(
+                        article.url,
+                        article.title,
+                        article.source_name,
+                        card_headline=draft.card_headline,
+                    )
                     recent_titles.append(
                         f"{article.title}  ||  {draft.card_headline.replace('**', '').strip()}"
                     )
@@ -274,8 +279,20 @@ def run_manual_submission(dry_run: bool = False) -> None:
         if dry_run:
             print(f"[DRY-RUN Manual Aththa] Saved clean photo: {out_img}\n\n{caption}")
             return
-        send_aththa_draft(image_path=out_img, caption=caption)
-        print("[manual] Sent clean Aththa Katha draft to Telegram!")
+        aththa_draft_id = save_pending_draft(
+            {
+                "page": "aththa",
+                "title": user_headline or "Manual Aththa Katha",
+                "source_name": source_name or "Manual Submission",
+                "category": category,
+                "facebook_post": caption,
+                "caption": caption,
+                "photo_candidates": candidates,
+            }
+        )
+        tg_meta = send_aththa_draft(image_path=out_img, caption=caption, draft_id=aththa_draft_id)
+        update_pending_draft(aththa_draft_id, tg_meta)
+        print(f"[manual] Sent clean Aththa Katha draft to Telegram! (draft_id={aththa_draft_id})")
         return
 
     # Voice of Justice manual card
@@ -300,6 +317,7 @@ def run_manual_submission(dry_run: bool = False) -> None:
 
     draft_id = save_pending_draft(
         {
+            "page": "voj",
             "title": user_headline or meta.card_headline,
             "summary": post_text,
             "source_name": source_name or "Manual Submission",
@@ -307,6 +325,7 @@ def run_manual_submission(dry_run: bool = False) -> None:
             "color_preset": meta.color_preset,
             "card_headline": meta.card_headline,
             "facebook_post": post_text,
+            "caption": caption,
             "photo_candidates": candidates,
             "person_query": meta.person_query,
             "topic_query": meta.topic_query,
@@ -315,7 +334,8 @@ def run_manual_submission(dry_run: bool = False) -> None:
             "aththa_katha_reason": "",
         }
     )
-    send_voj_draft(image_path=out_card, caption=caption, draft_id=draft_id)
+    tg_meta = send_voj_draft(image_path=out_card, caption=caption, draft_id=draft_id)
+    update_pending_draft(draft_id, tg_meta)
     print(f"[manual] Sent Voice of Justice manual draft to Telegram! (draft_id={draft_id})")
 
 

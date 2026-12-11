@@ -115,7 +115,7 @@ def send_voj_draft(
     aththa_reason: str = "",
     chat_id: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """Send a Voice of Justice 1080x1350 card + caption + buttons and return Telegram media IDs."""
+    """Send Voice of Justice 1080x1350 card first, then full text (up to 4,096 chars) + buttons."""
     target_chat = chat_id or settings.VOJ_CHAT_ID
     if not target_chat:
         raise ValueError("VOJ_CHAT_ID is missing in .env or environment variables.")
@@ -124,28 +124,12 @@ def send_voj_draft(
     keyboard = _build_voj_keyboard(draft_id=draft_id, aththa_recommended=aththa_recommended)
     reply_markup_json = json.dumps(keyboard, ensure_ascii=False)
 
-    if len(full_text) <= _MAX_PHOTO_CAPTION:
-        with open(image_path, "rb") as img_file:
-            resp = _post_with_retry(
-                "sendPhoto",
-                data={
-                    "chat_id": target_chat,
-                    "caption": full_text,
-                    "reply_markup": reply_markup_json,
-                },
-                files={"photo": (image_path.name, img_file, "image/png")},
-            )
-        meta = _extract_photo_meta(resp)
-        meta["text_message_id"] = None
-        return meta
-
-    # Overflow-safe fallback: send card image first, then full post text + buttons
     with open(image_path, "rb") as img_file:
         photo_resp = _post_with_retry(
             "sendPhoto",
             data={
                 "chat_id": target_chat,
-                "caption": "📰 Voice of Justice // යුක්තියේ හඬ (Draft)",
+                "caption": "📰 Voice of Justice // යුක්තියේ හඬ",
             },
             files={"photo": (image_path.name, img_file, "image/png")},
         )
@@ -170,7 +154,7 @@ def send_aththa_draft(
     draft_id: Optional[str] = None,
     chat_id: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """Send a clean 1080x1350 impact photo + Aththa Katha commentary + FB button."""
+    """Send clean 1080x1350 impact photo first, then full Aththa Katha text + FB button."""
     target_chat = chat_id or settings.ATHTHA_CHAT_ID
     if not target_chat:
         raise ValueError("ATHTHA_CHAT_ID is missing in .env or environment variables.")
@@ -182,44 +166,21 @@ def send_aththa_draft(
         else None
     )
 
-    if not image_path or not image_path.exists():
-        data: Dict[str, Any] = {
-            "chat_id": target_chat,
-            "text": full_text[:4096],
-            "disable_web_page_preview": "true",
-        }
-        if reply_markup_json:
-            data["reply_markup"] = reply_markup_json
-        resp = _post_with_retry("sendMessage", data=data)
-        return {
-            "chat_id": str(target_chat),
-            "photo_message_id": None,
-            "telegram_file_id": "",
-            "text_message_id": (resp.get("result") or {}).get("message_id"),
-        }
+    meta: Dict[str, Any] = {
+        "chat_id": str(target_chat),
+        "photo_message_id": None,
+        "telegram_file_id": "",
+    }
 
-    mime = "image/png" if image_path.suffix.lower() == ".png" else "image/jpeg"
-
-    if len(full_text) <= _MAX_PHOTO_CAPTION:
-        data = {"chat_id": target_chat, "caption": full_text}
-        if reply_markup_json:
-            data["reply_markup"] = reply_markup_json
+    if image_path and image_path.exists():
+        mime = "image/png" if image_path.suffix.lower() == ".png" else "image/jpeg"
         with open(image_path, "rb") as img_file:
-            resp = _post_with_retry(
+            photo_resp = _post_with_retry(
                 "sendPhoto",
-                data=data,
+                data={"chat_id": target_chat, "caption": "🗣️ ඇත්ත කතා"},
                 files={"photo": (image_path.name, img_file, mime)},
             )
-        meta = _extract_photo_meta(resp)
-        meta["text_message_id"] = None
-        return meta
-
-    with open(image_path, "rb") as img_file:
-        photo_resp = _post_with_retry(
-            "sendPhoto",
-            data={"chat_id": target_chat, "caption": "🗣️ ඇත්ත කතා (Clean Impact Photo)"},
-            files={"photo": (image_path.name, img_file, mime)},
-        )
+        meta = _extract_photo_meta(photo_resp)
 
     text_data: Dict[str, Any] = {
         "chat_id": target_chat,
@@ -229,7 +190,5 @@ def send_aththa_draft(
     if reply_markup_json:
         text_data["reply_markup"] = reply_markup_json
     text_resp = _post_with_retry("sendMessage", data=text_data)
-
-    meta = _extract_photo_meta(photo_resp)
     meta["text_message_id"] = (text_resp.get("result") or {}).get("message_id")
     return meta
