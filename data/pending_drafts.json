@@ -1,34 +1,5 @@
 {
   "drafts": {
-    "48e0f252": {
-      "page": "voj",
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "source_name": "BBC World News",
-      "category": "world_news",
-      "color_preset": "default",
-      "card_headline": "චීනයට චිප්ස් ස් යාම වැළැක්වීමට **චිප් අලෙවි ආකෘතිය** සම්පූර්ණයෙන්ම වෙනස් කරන බව Jensen Huang කියයි",
-      "facebook_post": "කෘත්‍රිම බුද්ධි (AI) චිප්ස් අපනයනය කිරීමේ ක්‍රමවේදය සම්පූර්ණයෙන්ම වෙනස් කිරීමට සහ ඒවා භාවිත වන ආකාරය දැඩිව නිරීක්ෂණය කිරීමට පියවර ගන්නා බව Nvidia ප්‍රධාන විධායක නිලධාරී Jensen Huang අමෙරිකානු කොංග්‍රස් මණ්ඩලය හමුවේ ප්‍රකාශ කර තිබේ. ජාතික ආරක්ෂාව තහවුරු කිරීම සහ අවසරයකින් තොරව චීනය වෙත චිප්ස් ස් යාම වැළැක්වීම සඳහා මෙම තීරණාත්මක පියවර ගන්නා බව ඔහු සඳහන් කළේය.\n\nඅමෙරිකානු රජයේ තහංචි මධ්‍යයේ වුවද, අතරමැදි සමාගම් හරහා Nvidia චිප්ස් නීතිවිරෝධී ලෙස චීනයට ලැබී ඇති බව මීට පෙර හෙළි විය. ඒ සම්බන්ධයෙන් වොෂින්ටන් නගරයේ පැවති දැඩි ප්‍රශ්න කිරීම් හමුවේ අදහස් දැක්වූ Huang, මින් ඉදිරියට සම්පූර්ණ පරිගණක පද්ධති සපයන අතරම ඒවායේ මුල් අයිතිය දිගටම රඳවා ගැනීමට තම සමාගම කටයුතු කරන බව පෙන්වා දුන්නේය. එෙසම, අවසර නොලත් භාවිතයන් හඳුනා ගැනීම සඳහා අමෙරිකානු රජය සමඟ රහස් තොරතුරු හුවමාරු කර ගැනීමට ද Nvidia අපේක්ෂා කරයි.",
-      "caption": "කෘත්‍රිම බුද්ධි (AI) චිප්ස් අපනයනය කිරීමේ ක්‍රමවේදය සම්පූර්ණයෙන්ම වෙනස් කිරීමට සහ ඒවා භාවිත වන ආකාරය දැඩිව නිරීක්ෂණය කිරීමට පියවර ගන්නා බව Nvidia ප්‍රධාන විධායක නිලධාරී Jensen Huang අමෙරිකානු කොංග්‍රස් මණ්ඩලය හමුවේ ප්‍රකාශ කර තිබේ. ජාතික ආරක්ෂාව තහවුරු කිරීම සහ අවසරයකින් තොරව චීනය වෙත චිප්ස් ස් යාම වැළැක්වීම සඳහා මෙම තීරණාත්මක පියවර ගන්නා බව ඔහු සඳහන් කළේය.\n\nඅමෙරිකානු රජයේ තහංචි මධ්‍යයේ වුවද, අතරමැදි සමාගම් හරහා Nvidia චිප්ස් නීතිවිරෝධී ලෙස චීනයට ලැබී ඇති බව මීට පෙර හෙළි විය. ඒ සම්බන්ධයෙන් වොෂින්ටන් නගරයේ පැවති දැඩි ප්‍රශ්න කිරීම් හමුවේ අදහස් දැක්වූ Huang, මින් ඉදිරියට සම්පූර්ණ පරිගණක පද්ධති සපයන අතරම ඒවායේ මුල් අයිතිය දිගටම රඳවා ගැනීමට තම සමාගම කටයුතු කරන බව පෙන්වා දුන්නේය. එෙසම, අවසර නොලත් භාවිතයන් හඳුනා ගැනීම සඳහා අමෙරිකානු රජය සමඟ රහස් තොරතුරු හුවමාරු කර ගැනීමට ද Nvidia අපේක්ෂා කරයි.\n\n#Nvidia #JensenHuang #TechNews #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://upload.wikimedia.org/wikipedia/commons/6/66/Jensen_Huang_testifying_before_the_COMMITTEE_ON_BANKING%2C_HOUSING%2C_AND_URBAN_AFFAIRS_%283_December_2026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-      ],
-      "person_query": "Jensen Huang",
-      "topic_query": "Nvidia microchips AI",
-      "unsplash_query": "microchip technology abstract",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "48e0f252",
-      "created_at": "2026-12-11T12:01:45.587460+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 339,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAVNrG5jTZa8jFyggyDJiBEWaZIh1-wACGxNrG1V_4FTjAktPiYHgFQEAAwIAA3cAAz0E",
-      "text_message_id": null,
-      "fb_post_id": "1537866026068260_122113655151558064",
-      "fb_posted_at": "2026-12-11T06:32:47.437Z"
-    },
     "5cdd4042": {
       "page": "voj",
       "title": "Cubans' mental health at breaking point as US blockade bites",
@@ -1298,6 +1269,33 @@
       "photo_message_id": 458,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAcprHF2DO0LUSbfLblsklN7xCDl2ywACwhZrG9cQ4FSyBUi5RzGYEwEAAwIAA3cAAz0E",
       "text_message_id": 459
+    },
+    "e0f2bba7": {
+      "page": "voj",
+      "title": "MP Chamara Sampath released on bail with travel ban",
+      "summary": "The Colombo Magistrate’s Court yesterday ordered the release on bail of Member of Parliament Chamara Sampath Dassanayake, who had been remanded over an allegation of accepting a bribe.After considering submissions… The post MP Chamara Sampath released on bail with travel ban appeared first on DailyNews .",
+      "source_name": "Daily News (Local)",
+      "category": "law",
+      "color_preset": "default",
+      "card_headline": "අල්ලස් නඩුවේ සැකකාර **මන්ත්‍රී චාමර සම්පත්ට** ඇප: අධිකරණයෙන් විදේශ ගමන් තහනමක්",
+      "facebook_post": "අල්ලස් ලබාගැනීමේ චෝදනාවක් සම්බන්ධයෙන් රක්ෂිත බන්ධනාගාරගත කර සිටි පාර්ලිමේන්තු මන්ත්‍රී චාමර සම්පත් දසනායක මහතා ඇප මත මුදා හැරීමට කොළඹ මහේස්ත්‍රාත් අධිකරණය නියෝග කළේය. ඉදිරිපත් වූ කරුණු සලකා බැලීමෙන් අනතුරුව මහේස්ත්‍රාත්වරයා විසින් මෙම නියෝගය ලබා දී තිබේ.\n\nසැකකාර මන්ත්‍රීවරයාට ඇප හිමි වුවද, අධිකරණ අවසරයකින් තොරව විදේශගත වීම වළක්වමින් තහනම් නියෝගයක් ද පනවන ලදී. මෙම සිදුවීමට අදාළ විමර්ශන ඉදිරියටත් ක්‍රියාත්මක වන අතර, ඊට අදාළ ප්‍රගති වාර්තා ළඟම නඩු වාරයේදී අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිතය.",
+      "caption": "අල්ලස් ලබාගැනීමේ චෝදනාවක් සම්බන්ධයෙන් රක්ෂිත බන්ධනාගාරගත කර සිටි පාර්ලිමේන්තු මන්ත්‍රී චාමර සම්පත් දසනායක මහතා ඇප මත මුදා හැරීමට කොළඹ මහේස්ත්‍රාත් අධිකරණය නියෝග කළේය. ඉදිරිපත් වූ කරුණු සලකා බැලීමෙන් අනතුරුව මහේස්ත්‍රාත්වරයා විසින් මෙම නියෝගය ලබා දී තිබේ.\n\nසැකකාර මන්ත්‍රීවරයාට ඇප හිමි වුවද, අධිකරණ අවසරයකින් තොරව විදේශගත වීම වළක්වමින් තහනම් නියෝගයක් ද පනවන ලදී. මෙම සිදුවීමට අදාළ විමර්ශන ඉදිරියටත් ක්‍රියාත්මක වන අතර, ඊට අදාළ ප්‍රගති වාර්තා ළඟම නඩු වාරයේදී අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිතය.\n\n#ChamaraSampath #CourtNewsLK #SriLankaLaw #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://pixabay.com/get/g8c5783a74a28beb2441316fb38b69ce2ec4dfb000c5aad906c6d380ee06b49b83ab1ec03ce204fd7ff705fe6cc074bbb9d491aa223b0b5b5db4ec7fb6583bf0a_1280.jpg",
+        "https://pixabay.com/get/g5a351d5d46861a7280426d58cf5a8d0fbc17fb0c64198ce5562118d979c93292624902d0a1bda126729f208645687ec80849c639b2d6c96625efc5bad715c184_1280.jpg",
+        "https://pixabay.com/get/g8f8b6d20dc4b6b591df68c3bc96c7bb5b6af46c828bf27612b0e687aec99555ee586568b10ba7ea55f70a8c2f74db46ef79fe29a7baff5877d7813890a70e442_1280.jpg"
+      ],
+      "person_query": "Chamara Sampath Dassanayake",
+      "topic_query": "Colombo Magistrate Court",
+      "unsplash_query": "sri lanka court",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "e0f2bba7",
+      "created_at": "2026-12-12T03:01:18.900271+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 460,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAcxrHGurHS1zfIR2zHWZlNe7fheTBwACyRZrG9cQ4FQd9r9BYf6S2AEAAwIAA3cAAz0E",
+      "text_message_id": 461
     }
   }
 }
