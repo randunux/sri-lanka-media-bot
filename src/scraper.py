@@ -28,6 +28,10 @@ _STOP_WORDS = {
     "flood", "floods", "rain", "rains", "heavy", "showers", "weather", "landslide",
     "areas", "area", "low", "lying", "district", "districts", "road", "closed",
     "update", "breaking", "police", "ministry", "department",
+    "parliament", "parliamentary", "speaker", "minister", "ministers",
+    "mp", "mps", "opposition", "leader", "government", "govt",
+    "budget", "debate", "house", "statement", "remarks", "tells",
+    "පාර්ලිමේන්තුව", "පාර්ලිමේන්තුවේදී", "ඇමති", "මන්ත්‍රී",
 }
 
 _MAX_SEEN_HISTORY = 1500

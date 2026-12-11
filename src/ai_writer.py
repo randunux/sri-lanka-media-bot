@@ -53,7 +53,7 @@ class VoiceOfJusticeDraft(BaseModel):
         ),
     )
     is_newsworthy: bool = Field(
-        description="False for PR fluff, corporate awards, clickbait, routine political speeches with zero concrete action, or any cricket news that does NOT involve Sri Lanka."
+        description="False for PR fluff, corporate awards, clickbait, empty ceremonial/rally speeches with zero news value (Parliament debates, MP/Minister quotes, and committee disclosures ARE newsworthy), or any cricket news that does NOT involve Sri Lanka."
     )
     skip_reason: str = Field(
         default="",
@@ -493,8 +493,8 @@ def _build_voj_system_prompt(feed_category: str = "local_news") -> str:
 
 ### 0. QUALITY FILTER & FACT-CHECK GUARDRAIL
 - DUPLICATE GATE (HIGHEST PRIORITY): Compare the candidate article against RECENTLY PUBLISHED STORIES first. If the core event is already covered (same incident, same court order, same flood/river alert—even in a different language like Sinhala vs English), set is_duplicate=True and is_newsworthy=False immediately. Distinct districts, different rivers, severity upgrades (e.g., Minor -> Major flood, Level II -> Level III landslide), new evacuation orders, or updated casualty/reservoir figures are NOT duplicates.
-- Set is_newsworthy=False for PR fluff, corporate awards, brand promos, clickbait, routine political speeches with zero concrete action, or any cricket news that does NOT involve Sri Lanka.
-- Set is_newsworthy=True for major Sri Lankan local news (economy, policy, law, society, public impact), major World news with global/SL relevance, and Sri Lanka cricket news.
+- Set is_newsworthy=False for PR fluff, corporate awards, clickbait, empty ceremonial/rally speeches with zero news value, or any cricket news that does NOT involve Sri Lanka.
+- Set is_newsworthy=True for Sri Lanka Parliament proceedings, committee disclosures, ministerial replies, bills/votes, and notable quotes or allegations made by MPs/Ministers in the House (always attribute quotes clearly).
 - NEVER invent numbers, dates, percentages, names, or quotes not explicitly stated in the provided source text.
 - STRICT SCRIPT RULE: Use ONLY Sri Lankan Sinhala Unicode and standard English (A-Z, 0-9). NEVER output Hindi, Tamil, Malayalam, Arabic, Russian, Chinese, or garbled characters.
 
@@ -593,7 +593,7 @@ def batch_filter_articles(
         "STRICT RULES:\n"
         "1. CROSS-OUTLET DEDUPLICATION: If multiple candidates report the SAME event (even in different languages like Sinhala vs English), approve ONLY the single clearest/most detailed candidate ID.\n"
         "2. HISTORY DEDUPLICATION: Reject any candidate covering the same event/location already in RECENTLY PUBLISHED STORIES. Distinct districts, different rivers, severity upgrades (e.g., Minor -> Major flood), or major new developments ARE allowed.\n"
-        "3. QUALITY GATE: Reject PR fluff, corporate awards, bank promos, brand partnerships, routine political speeches with zero action, and any cricket news NOT involving Sri Lanka.\n"
+        "3. QUALITY GATE: Reject PR fluff, corporate awards, bank promos, brand partnerships, empty ceremonial/rally speeches with zero news value, and any cricket news NOT involving Sri Lanka. ALWAYS APPROVE substantive Sri Lanka Parliament news: ministerial disclosures, committee findings (COPE/COPA/Oversight), bills/votes, budget debates, and sharp or controversial quotes/allegations raised by Ministers, the Opposition Leader, or MPs inside Parliament.\n"
         "4. BREAKING FAST-PASS: Set is_breaking=True ONLY for urgent breaking alerts (disasters, flood/landslide red alerts, road/train closures, power outages, sudden fuel/policy changes, major arrests/verdicts).\n"
         f"{rules_block}{rej_block}"
     )

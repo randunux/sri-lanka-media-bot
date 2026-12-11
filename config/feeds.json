@@ -1,6 +1,18 @@
 {
   "rss_feeds": [
     {
+      "name": "Sri Lanka Parliament (EN)",
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=(%22Parliament%22+OR+%22MP%22+OR+%22Opposition+Leader%22+OR+%22COPE%22)+(site:adaderana.lk+OR+site:newswire.lk+OR+site:dailymirror.lk+OR+site:newsfirst.lk+OR+site:parliament.lk)+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
+      "enabled": true
+    },
+    {
+      "name": "Sri Lanka Parliament (SI)",
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=(%22පාර්ලිමේන්තුව%22+OR+%22පාර්ලිමේන්තුවේදී%22)+when:1d&hl=si&gl=LK&ceid=LK:si",
+      "enabled": true
+    },
+    {
       "name": "Sri Lanka Breaking (Ada Derana, Newsfirst, Daily Mirror)",
       "category": "local_news",
       "url": "https://news.google.com/rss/search?q=(site:adaderana.lk+OR+site:newsfirst.lk+OR+site:dailymirror.lk)+when:1d&hl=en-LK&gl=LK&ceid=LK:en",
