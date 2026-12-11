@@ -1342,15 +1342,13 @@
       "text_message_id": 429
     },
     "59f25292": {
+      "draft_id": "59f25292",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122113974051558064",
       "title": "‘Red’ landslide warnings lifted for Kandy and Nuwara Eliya districts",
       "summary": "‘Red’ landslide warnings lifted for Kandy and Nuwara Eliya districts Ada Derana",
       "source_name": "Ada Derana",
       "category": "weather",
-      "color_preset": "default",
-      "card_headline": "මහනුවර සහ නුවරඑළිය දිස්ත්‍රික්කවලට පැනවූ **Red Alert අනතුරු ඇඟවීම්** ඉවත් කෙරේ",
-      "facebook_post": "පසුගිය දිනවල පැවති අයහපත් කාලගුණ තත්ත්වය ක්‍රමයෙන් පහව යාමත් සමඟ, මහනුවර සහ නුවරඑළිය දිස්ත්‍රික්ක සඳහා පනවා තිබූ Level 3 හෙවත් Red Alert (ඉවත් වීමේ රතු අනතුරු ඇඟවීම්) නිවේදන ඉවත් කිරීමට ජාතික ගොඩනැගිලි පර්යේෂණ සංවිධානය (NBRO) පියවර ගෙන තිබේ. ඒ අනුව අදාළ ප්‍රදේශවල පැවති ක්ෂණික නායයෑම් අවදානම පහව ගොස් ඇති බව බලධාරීහු තහවුරු කරති.\n\nකෙසේ වෙතත්, බෑවුම් සහිත කඳුකර ප්‍රදේශවල ජීවත්වන ජනතාව අවට පරිසරය පිළිබඳව තවදුරටත් විමසිලිමත්ව පසුවිය යුතු බව ආපදා කළමනාකරණ අංශ අවධාරණය කරයි. පස බිඳී යාම්, හදිසි ජල උල්පත් මතුවීම් හෝ ගොඩනැගිලි ඉරිතැලීම් වැනි පූර්ව නායයෑම් ලක්ෂණ නිරීක්ෂණය වුවහොත් වහාම ආරක්ෂිත ස්ථාන කරා යොමුවන ලෙස ජනතාවගෙන් ඉල්ලා සිටියි.",
-      "caption": "පසුගිය දිනවල පැවති අයහපත් කාලගුණ තත්ත්වය ක්‍රමයෙන් පහව යාමත් සමඟ, මහනුවර සහ නුවරඑළිය දිස්ත්‍රික්ක සඳහා පනවා තිබූ Level 3 හෙවත් Red Alert (ඉවත් වීමේ රතු අනතුරු ඇඟවීම්) නිවේදන ඉවත් කිරීමට ජාතික ගොඩනැගිලි පර්යේෂණ සංවිධානය (NBRO) පියවර ගෙන තිබේ. ඒ අනුව අදාළ ප්‍රදේශවල පැවති ක්ෂණික නායයෑම් අවදානම පහව ගොස් ඇති බව බලධාරීහු තහවුරු කරති.\n\nකෙසේ වෙතත්, බෑවුම් සහිත කඳුකර ප්‍රදේශවල ජීවත්වන ජනතාව අවට පරිසරය පිළිබඳව තවදුරටත් විමසිලිමත්ව පසුවිය යුතු බව ආපදා කළමනාකරණ අංශ අවධාරණය කරයි. පස බිඳී යාම්, හදිසි ජල උල්පත් මතුවීම් හෝ ගොඩනැගිලි ඉරිතැලීම් වැනි පූර්ව නායයෑම් ලක්ෂණ නිරීක්ෂණය වුවහොත් වහාම ආරක්ෂිත ස්ථාන කරා යොමුවන ලෙස ජනතාවගෙන් ඉල්ලා සිටියි.\n\n#LandslideAlertLK #NBRO #SriLankaWeather #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/SL_Kandy_asv2020-01_img04_Queens_Hotel.jpg/1280px-SL_Kandy_asv2020-01_img04_Queens_Hotel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1358,15 +1356,7 @@
       ],
       "person_query": "",
       "topic_query": "Nuwara Eliya Landslide",
-      "unsplash_query": "misty mountain road",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "59f25292",
-      "created_at": "2026-12-11T19:51:16.419867+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 430,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAa5rHAbd31_ZHS8DrQAB_biNAAFoVVFeAAJpFmsb1xDgVODo2FlecIt0AQADAgADdwADPQQ",
-      "text_message_id": 431
+      "unsplash_query": "misty mountain road"
     },
     "6eb7e95f": {
       "page": "voj",
