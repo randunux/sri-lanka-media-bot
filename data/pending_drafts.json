@@ -1287,15 +1287,13 @@
       "unsplash_query": "solar battery storage"
     },
     "ed639c8e": {
+      "draft_id": "ed639c8e",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122114003175558064",
       "title": "Mandatory TIN registration rules revised through new gazette",
       "summary": "Mandatory TIN registration rules revised through new gazette Ada Derana",
       "source_name": "Ada Derana",
       "category": "politics",
-      "color_preset": "default",
-      "card_headline": "මගී සහ ව්‍යාපාරික කටයුතු සරල කරමින් **TIN ලියාපදිංචි කිරීමේ** රීති සංශෝධනය කරයි",
-      "facebook_post": "රටේ බදු පද්ධතිය සරල කිරීමේ හා විධිමත් කිරීමේ අරමුණින් අනිවාර්ය Tax Identification Number (TIN - බදු ගෙවන්නා හඳුනාගැනීමේ අංකය) ලියාපදිංචි කිරීමේ නීති රීති සංශෝධනය කරමින් නව ගැසට් පත්‍රයක් නිකුත් කර තිබේ. මෙම නව සංශෝධනයන් හරහා පුරවැසියන්ට සහ ව්‍යාපාරික ප්‍රජාවට පවතින පරිපාලනමය බාධක අවම කරමින් බදු පද්ධතියට සම්බන්ධ වීමේ ක්‍රියාවලිය වඩාත් විනිවිදභාවයකින් යුතුව ක්‍රියාත්මක කිරීමට අපේක්ෂිතය.\n\nමෙම නව ගැසට් නිවේදනය මඟින් බදු ගෙවන්නන් ලියාපදිංචි කිරීමේදී මීට පෙර පැවති යම් යම් සංකීර්ණතා ඉවත් කර ඇති අතර, එය ජාතික ආර්ථිකයට මෙන්ම බදු එකතු කිරීමේ යාන්ත්‍රණයටද නව පහසුවක් වනු ඇතැයි බලධාරීහු අපේක්ෂා කරති.",
-      "caption": "රටේ බදු පද්ධතිය සරල කිරීමේ හා විධිමත් කිරීමේ අරමුණින් අනිවාර්ය Tax Identification Number (TIN - බදු ගෙවන්නා හඳුනාගැනීමේ අංකය) ලියාපදිංචි කිරීමේ නීති රීති සංශෝධනය කරමින් නව ගැසට් පත්‍රයක් නිකුත් කර තිබේ. මෙම නව සංශෝධනයන් හරහා පුරවැසියන්ට සහ ව්‍යාපාරික ප්‍රජාවට පවතින පරිපාලනමය බාධක අවම කරමින් බදු පද්ධතියට සම්බන්ධ වීමේ ක්‍රියාවලිය වඩාත් විනිවිදභාවයකින් යුතුව ක්‍රියාත්මක කිරීමට අපේක්ෂිතය.\n\nමෙම නව ගැසට් නිවේදනය මඟින් බදු ගෙවන්නන් ලියාපදිංචි කිරීමේදී මීට පෙර පැවති යම් යම් සංකීර්ණතා ඉවත් කර ඇති අතර, එය ජාතික ආර්ථිකයට මෙන්ම බදු එකතු කිරීමේ යාන්ත්‍රණයටද නව පහසුවක් වනු ඇතැයි බලධාරීහු අපේක්ෂා කරති.\n\n#TIN #SriLankaEconomy #TaxRegistration #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sunset_and_the_Fisherman.jpg/1280px-Sunset_and_the_Fisherman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1303,15 +1301,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka Inland Revenue",
-      "unsplash_query": "tax document sri lanka",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "මෙම නව බදු ලියාපදිංචි කිරීමේ සංශෝධන සෘජුවම සාමාන්‍ය පුරවැසියන්ගේ දෛනික ආර්ථික කටයුතුවලට සහ ව්‍යාපාරවලට බලපායි.",
-      "draft_id": "ed639c8e",
-      "created_at": "2026-12-11T21:18:26.259619+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 452,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAcRrHBtNb6gjdUZUm4LnWx1KqQFdLgACjhZrG9cQ4FQ7htN5krm6vQEAAwIAA3cAAz0E",
-      "text_message_id": 453
+      "unsplash_query": "tax document sri lanka"
     }
   }
 }
