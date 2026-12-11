@@ -1590,15 +1590,13 @@
       "text_message_id": 371
     },
     "44c75d2b": {
+      "draft_id": "44c75d2b",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122113905237558064",
       "title": "Google launches Gemini-powered intelligent eyewear smart glasses in direct challenge to Meta ray-ban glasses",
       "summary": "Google launches Gemini-powered intelligent eyewear smart glasses in direct challenge to Meta ray-ban glasses Ada Derana",
       "source_name": "Ada Derana",
       "category": "tech",
-      "color_preset": "tech",
-      "card_headline": "Meta සමාගමට අභියෝග කරමින් **Gemini තාක්ෂණය සහිත** ස්මාර්ට් කණ්නාඩි එළිදක්වයි",
-      "facebook_post": "කෘත්‍රිම බුද්ධි තාක්ෂණ ක්ෂේත්‍රයේ නව පෙරළියක් සිදු කරමින් Google ආයතනය Gemini පහසුකම්වලින් සමන්විත නවතම ස්මාර්ට් කණ්නාඩි (Intelligent Eyewear) වෙළෙඳපොළට හඳුන්වා දී තිබේ. Meta සහ Ray-Ban සංයුක්තයෙන් මීට පෙර එළිදැක්වුණු ස්මාර්ට් කණ්නාඩි වෙත සෘජු අභියෝගයක් එල්ල කිරීමේ අරමුණින් මෙම නවෝත්පාදනය නිර්මාණය කර ඇති බව තාක්ෂණික ආරංචි මාර්ග පෙන්වා දෙයි.\n\nමෙම නව උපාංගය හරහා පරිශීලකයින්ට හඬ විධානයන් පමණක් භාවිත කරමින් දියුණු මට්ටමේ AI සේවාවන් සමඟ සම්බන්ධ වීමට සහ තත්‍ය කාලීන තොරතුරු ලබා ගැනීමට අවස්ථාව සැලසේ. තාක්ෂණික වෙළෙඳපොළ තුළ දැඩි තරගකාරීත්වයක් මාවමින් පවතින පසුබිමක, Google ආයතනයේ මෙම පියවර ස්මාර්ට් පැළඳිය හැකි උපාංග (Wearable Tech) ක්ෂේත්‍රයේ තවත් තීරණාත්මක හැරවුම් ලක්ෂයක් වනු ඇති බව විචාරකයෝ සඳහන් කරති.",
-      "caption": "කෘත්‍රිම බුද්ධි තාක්ෂණ ක්ෂේත්‍රයේ නව පෙරළියක් සිදු කරමින් Google ආයතනය Gemini පහසුකම්වලින් සමන්විත නවතම ස්මාර්ට් කණ්නාඩි (Intelligent Eyewear) වෙළෙඳපොළට හඳුන්වා දී තිබේ. Meta සහ Ray-Ban සංයුක්තයෙන් මීට පෙර එළිදැක්වුණු ස්මාර්ට් කණ්නාඩි වෙත සෘජු අභියෝගයක් එල්ල කිරීමේ අරමුණින් මෙම නවෝත්පාදනය නිර්මාණය කර ඇති බව තාක්ෂණික ආරංචි මාර්ග පෙන්වා දෙයි.\n\nමෙම නව උපාංගය හරහා පරිශීලකයින්ට හඬ විධානයන් පමණක් භාවිත කරමින් දියුණු මට්ටමේ AI සේවාවන් සමඟ සම්බන්ධ වීමට සහ තත්‍ය කාලීන තොරතුරු ලබා ගැනීමට අවස්ථාව සැලසේ. තාක්ෂණික වෙළෙඳපොළ තුළ දැඩි තරගකාරීත්වයක් මාවමින් පවතින පසුබිමක, Google ආයතනයේ මෙම පියවර ස්මාර්ට් පැළඳිය හැකි උපාංග (Wearable Tech) ක්ෂේත්‍රයේ තවත් තීරණාත්මක හැරවුම් ලක්ෂයක් වනු ඇති බව විචාරකයෝ සඳහන් කරති.\n\n#GoogleGemini #SmartGlasses #TechNews #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Google_Glass_photo.JPG/1280px-Google_Glass_photo.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://pixabay.com/get/g89ad92261ca55de61910d261d672b5da9af5411bced08e4f31a2ac544a253a2d22e0dac5e1e6e138f4f90405704cba742a0c9a1813d7ee677d6051d97b6824ad_1280.jpg",
@@ -1606,15 +1604,7 @@
       ],
       "person_query": "",
       "topic_query": "Google Gemini smart glasses",
-      "unsplash_query": "smart glasses tech",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "44c75d2b",
-      "created_at": "2026-12-11T16:31:46.755987+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 372,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAXRrG9gcyvBeG-bt7VuVu6qH9UMF7gACuxNrG1V_4FQna40-3-O56wEAAwIAA3cAAz0E",
-      "text_message_id": 373
+      "unsplash_query": "smart glasses tech"
     }
   }
 }
