@@ -345,44 +345,70 @@ async function handlePublishToFacebook(draftId, cb, env) {
 
     const fbPostId = fbData.post_id || fbData.id || "posted";
 
-    // Delete the posted draft from pending_drafts.json (with 1 retry on GitHub 409 conflict)
+    // Helper: delete Aththa draft completely, or shrink VOJ draft to a tiny stub for Aththa Katha
+    const applyCleanup = (targetStore) => {
+      if (isAththa) {
+        delete targetStore.drafts[draftId];
+      } else if (targetStore.drafts?.[draftId]) {
+        const d = targetStore.drafts[draftId];
+        targetStore.drafts[draftId] = {
+          draft_id: draftId,
+          page: "voj",
+          fb_post_id: fbPostId,
+          title: d.title || "",
+          summary: d.summary || "",
+          source_name: d.source_name || "",
+          category: d.category || "local_news",
+          photo_candidates: d.photo_candidates || [],
+          person_query: d.person_query || "",
+          topic_query: d.topic_query || "",
+          unsplash_query: d.unsplash_query || "",
+        };
+      }
+    };
+
     try {
-      delete store.drafts[draftId];
+      applyCleanup(store);
       try {
         await ghWriteFile(
           env,
           "data/pending_drafts.json",
           JSON.stringify(store, null, 2) + "\n",
-          `chore(fb): delete published draft ${draftId} [skip ci]`,
+          `chore(fb): clean up published draft ${draftId} [skip ci]`,
           draftsFile.sha
         );
       } catch {
         const fresh = await ghReadFile(env, "data/pending_drafts.json");
         const freshStore = fresh.exists && fresh.text ? JSON.parse(fresh.text) : { drafts: {} };
-        delete freshStore.drafts[draftId];
+        applyCleanup(freshStore);
         await ghWriteFile(
           env,
           "data/pending_drafts.json",
           JSON.stringify(freshStore, null, 2) + "\n",
-          `chore(fb): delete published draft ${draftId} [skip ci]`,
+          `chore(fb): clean up published draft ${draftId} [skip ci]`,
           fresh.sha
         );
       }
     } catch (cleanupErr) {
-      console.error("Post succeeded on FB, but draft deletion failed:", cleanupErr);
+      console.error("Post succeeded on FB, but draft cleanup failed:", cleanupErr);
     }
 
-    // Replace keyboard with a single clean "✅ Posted to FB" button
+    // VOJ -> keep ONLY the Aththa Katha button; Aththa -> show "✅ Posted to FB"
     if (cb.message?.chat?.id && cb.message?.message_id) {
+      const akLabel = draft.aththa_katha_recommended
+        ? "🔥 Write ඇත්ත කතා (Recommended)"
+        : "✍️ Write ඇත්ත කතා";
+      const postKeyboard = isAththa
+        ? [[{ text: "✅ Posted to FB", callback_data: `fb_done:${draftId}` }]]
+        : [[{ text: akLabel, callback_data: `ak:${draftId}` }]];
+
       await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/editMessageReplyMarkup`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           chat_id: cb.message.chat.id,
           message_id: cb.message.message_id,
-          reply_markup: {
-            inline_keyboard: [[{ text: "✅ Posted to FB", callback_data: `fb_done:${draftId}` }]],
-          },
+          reply_markup: { inline_keyboard: postKeyboard },
         }),
       });
     }
