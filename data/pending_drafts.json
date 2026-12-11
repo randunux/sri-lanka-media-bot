@@ -1,26 +1,5 @@
 {
   "drafts": {
-    "8a47eed9": {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "source_name": "BBC World News",
-      "category": "world_news",
-      "color_preset": "breaking",
-      "card_headline": "Strait of Hormuz හිදී US F-16 ප්‍රහාරක යානයක් **મિત්‍ර පාර්ශ්වික වෙඩි තැබීමකින්** බිම වැටෙයි",
-      "facebook_post": "හෝමුස් සමුද්‍ර සන්ධිය ආසන්නයේදී පසුගිය සිකුරාදා සිදුවූ F-16 ප්‍රහාරක යානයක් කඩා වැටීමේ සිදුවීමක් සම්බන්ධයෙන් ඇමරිකානු හමුදාව විසින් නව අනාවරණයක් සිදු කර තිබේ. Central Command හෙවත් Centcom නිවේදනය කළේ, මෙම යානය වෙනත් ඇමරිකානු ගුවන් යානයක වැරදි ඉලක්කගත කිරීමක් හේතුවෙන් ඉලක්ක වී ඇති බවයි. මෙම හදිසි අනතුරින් පසු නියමුවා හදිසි පිටතට පැනීමක් සිදු කර ඇති අතර, ட்ரோන් බෝට්ටුවක් මඟින් ඔහු ජලයෙන් ගොඩට ගෙන ආරක්ෂා කර ගැනීමට සමත් විය. Centcom තහවුරු කළේ නියමුවාගේ සෞඛ්‍ය තත්ත්වය මේ වන විට යහපත් මට්ටப்பில் පවතින බවයි.  මෙම සිදුවීමත් සමඟ ඇමරිකානු ආරක්ෂක දෙපාර්තමේන්තුව තීරණය කර ඇත්තේ සාම්ප්‍රදායිකව භාවිතා කරන ලද friendly fire හෙවත් මිත්‍ර පාර්ශ්වික වෙඩි තැබීම යන වචනය තවදුරටත් භාවිත නොකිරීමටයි. ප්‍රකාශක Sean Parnell පැහැදිලි කළේ ජනාධිපති Donald Trump සමඟ සාකච්ඡා කිරීමෙන් පසු, එවැනි සිදුවීම් හැඳින්වීම සඳහා ఇక මත ඉදිරියට Incorrect Targeting හෙවත් වැරදි ඉලක්කගත කිරීම යන යෙදුම භාවිතා කරන බවයි. යුධ වාතාවරණයක පවතින අවිනිශ්චිත භාවය හේතුවෙන් නිවැරදි වචන මාලාවක් භාවිතා කළ යුතු බව ඔහු අවධාරණය කළේය.  මෙම කලාපය තුළ මෑතකදී ඉරානය විසින් වාණිජ යාත්‍රා සහ ඇමරිකානු බලකායන් ඉලක්ක කර ගනිමින් ட்ரோන් සහ මිසයිල ප්‍රහාර එල්ල කිරීම් රැසක් සිදු කර තිබුණි. මේ අතර ඉරාන විදේශ අමාත්‍යාංශයේ ප්‍රකාශක Esmail Baghaei මෙම සිදුවීම සම්බන්ධයෙන් උපහාසාත්මක අදහස් දක්වමින් කියා සිටියේ, ඇමරිකානු යානය බිම වැටීම ඔවුන්ගේම දස්කමක් බවත් එහි ගෞරවය තමන් භාර නොගන්නා බවත්ය. කෙසේ වෙතත්, මෙම නවතම සිදුවීම ඇමරිකානු සහ ඉරාන අතර පවතින උණුසුම් යුධ වාතාවරණය තවදුරටත් තීව්‍ර කිරීමට හේතු වී තිබේ.",
-      "photo_candidates": [
-        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Donald_Trump%2C_Jr._%2855021618832%29_%28cropped_2%29.jpg/1280px-Donald_Trump%2C_Jr._%2855021618832%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "Donald Trump",
-      "topic_query": "Strait of Hormuz US military",
-      "unsplash_query": "fighter jet military ocean",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "8a47eed9",
-      "created_at": "2026-12-07T21:42:10.015787+05:30"
-    },
     "671b2033": {
       "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
       "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
@@ -5445,6 +5424,33 @@
       "text_message_id": null,
       "fb_post_id": "1537866026068260_122113638561558064",
       "fb_posted_at": "2026-12-11T05:23:11.415Z"
+    },
+    "0a4aef26": {
+      "page": "voj",
+      "title": "Colombo’s luxury residential boom brings road capacity into focus",
+      "summary": "As Sri Lanka’s commercial capital continues to expand its urban infrastructure, concerns are being raised over whether Colombo’s road network Continue Reading The post Colombo’s luxury residential boom brings road capacity into focus appeared first on Newswire .",
+      "source_name": "NewsWire (Local)",
+      "category": "local_news",
+      "color_preset": "business",
+      "card_headline": "කොළඹ **සුඛෝපභෝගී නිවාස ව්‍යාපෘති** නිසා අනාගතයේ මහා මාර්ග ජාලයට එන තදබදයේ අවදානම",
+      "facebook_post": "ශ්‍රී ලංකාවේ වාණිජ අගනුවර නාගරික යටිතල පහසුකම් වේගයෙන් පුළුල් වීමත් සමඟම, මහා පරිමාණ සුඛෝපභෝගී නිවාස ව්‍යාපෘති හේතුවෙන් අනාගතයේදී කොළඹ මාර්ග ජාලයට එල්ල විය හැකි දැඩි වාහන තදබදය පිළිබඳව තියුණු අවධානයක් යොමුව තිබේ. ශ්‍රී ලංකා මහ බැංකුවේ දත්තවලට අනුව, කොළඹ දිස්ත්‍රික්කයේ නව කොන්මීනියම් මිල දර්ශකය 2026 වසරේ පළමු කාර්තුවේදී සියයට 18.5කින් ඉහළ ගොස් ඇති අතර, එම කාලය තුළ සමස්ත කොන්මීනියම් අලෙවියෙන් සියයට 65ක්ම වාර්තා වී ඇත්තේ කොළඹිනි වීම විශේෂත්වයකි. නාගරික නිවාස සංවර්ධනය මෙලෙස ඉහළ යද්දී, ඒ හරහා මාර්ග පද්ධතියට එකතු වන අතිරේක වාහන තදබදය කළමනාකරණය කරගැනීම බරපතළ අභියෝගයක් බවට පත්ව තිබේ.\n\nමෙම තත්ත්වය හමුවේ ලෝටස් වටරවුම, පෝට් ඇක්සස් උසස් මාර්ගය සහ මරීන් ඩ්‍රයිව් සම්බන්ධක මාර්ගය ආශ්‍රිතව මතුවිය හැකි වාහන තදබදය අවම කිරීම සඳහා රුපියල් මිලියන 91.21ක ශක්‍යතා අධ්‍යයනයක් ක්‍රියාත්මක කිරීමට නියමිතය. කොළඹ වරාය නගරය සම්පූර්ණයෙන්ම ක්‍රියාත්මක වීමත් සමඟම ප්‍රධාන මංසන්ධිවල ඇතිවිය හැකි තදබදය පාලනය කිරීමට මෙම අධ්‍යයනය ඉමහත් දායකත්වයක් ලබා දෙනු ඇතැයි අපේක්ෂා කෙරේ. කෙසේ වෙතත්, ඉදිකරමින් පවතින ප්‍රවේශ මාර්ග සහ සම්බන්ධක මංසන්ධිවල සැබෑ ධාරිතාව මත රඳා පවතින්නේ නගරයට ඇතුළු වන සහ පිටවන වාහන ගමනාගමනයේ කාර්යක්ෂමතාවයි.\n\n#ColomboTraffic #UrbanDevelopment #CentralBankLK #SriLankaEconomy #voiceofjustice #voj #news",
+      "caption": "ශ්‍රී ලංකාවේ වාණිජ අගනුවර නාගරික යටිතල පහසුකම් වේගයෙන් පුළුල් වීමත් සමඟම, මහා පරිමාණ සුඛෝපභෝගී නිවාස ව්‍යාපෘති හේතුවෙන් අනාගතයේදී කොළඹ මාර්ග ජාලයට එල්ල විය හැකි දැඩි වාහන තදබදය පිළිබඳව තියුණු අවධානයක් යොමුව තිබේ. ශ්‍රී ලංකා මහ බැංකුවේ දත්තවලට අනුව, කොළඹ දිස්ත්‍රික්කයේ නව කොන්මීනියම් මිල දර්ශකය 2026 වසරේ පළමු කාර්තුවේදී සියයට 18.5කින් ඉහළ ගොස් ඇති අතර, එම කාලය තුළ සමස්ත කොන්මීනියම් අලෙවියෙන් සියයට 65ක්ම වාර්තා වී ඇත්තේ කොළඹිනි වීම විශේෂත්වයකි. නාගරික නිවාස සංවර්ධනය මෙලෙස ඉහළ යද්දී, ඒ හරහා මාර්ග පද්ධතියට එකතු වන අතිරේක වාහන තදබදය කළමනාකරණය කරගැනීම බරපතළ අභියෝගයක් බවට පත්ව තිබේ.\n\nමෙම තත්ත්වය හමුවේ ලෝටස් වටරවුම, පෝට් ඇක්සස් උසස් මාර්ගය සහ මරීන් ඩ්‍රයිව් සම්බන්ධක මාර්ගය ආශ්‍රිතව මතුවිය හැකි වාහන තදබදය අවම කිරීම සඳහා රුපියල් මිලියන 91.21ක ශක්‍යතා අධ්‍යයනයක් ක්‍රියාත්මක කිරීමට නියමිතය. කොළඹ වරාය නගරය සම්පූර්ණයෙන්ම ක්‍රියාත්මක වීමත් සමඟම ප්‍රධාන මංසන්ධිවල ඇතිවිය හැකි තදබදය පාලනය කිරීමට මෙම අධ්‍යයනය ඉමහත් දායකත්වයක් ලබා දෙනු ඇතැයි අපේක්ෂා කෙරේ. කෙසේ වෙතත්, ඉදිකරමින් පවතින ප්‍රවේශ මාර්ග සහ සම්බන්ධක මංසන්ධිවල සැබෑ ධාරිතාව මත රඳා පවතින්නේ නගරයට ඇතුළු වන සහ පිටවන වාහන ගමනාගමනයේ කාර්යක්ෂමතාවයි.\n\n#ColomboTraffic #UrbanDevelopment #CentralBankLK #SriLankaEconomy #voiceofjustice #voj #news\n\n#ColomboTraffic #UrbanDevelopment #SriLankaEconomy #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://www.newswire.lk/wp-content/uploads/2026/12/IMG-20261210-WA0095.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/An_ariel_view_of_the_Port_of_Colombo_from_the_Lotus_Tower.jpg/1280px-An_ariel_view_of_the_Port_of_Colombo_from_the_Lotus_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Asian_Digital_Finance_Forum_%26_Awards_2025_at_Port_City_Colombo.jpg/1280px-Asian_Digital_Finance_Forum_%26_Awards_2025_at_Port_City_Colombo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Colombo Port City",
+      "unsplash_query": "colombo traffic sri lanka",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "කොළඹ නගරයේ සිදුවන වේගවත් නාගරික සංවර්ධනය සහ සුඛෝපභෝගී නිවාස ව්‍යාපෘති නිසා අනාගතයේදී සාමාන්‍ය ජනතාව දෛනිකව මුහුණ දීමට නියමිත දැඩි මහා මාර්ග තදබදයේ යථාර්ථය හෙළි කරයි.",
+      "draft_id": "0a4aef26",
+      "created_at": "2026-12-11T11:01:08.353037+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 334,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAU5rG4qhU9zdcAon3j_mSfmOZ2dG4gAC_BJrG1V_4FS7FfgYYnqWYwEAAwIAA3cAAz0E",
+      "text_message_id": 335
     }
   }
 }
