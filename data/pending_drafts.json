@@ -1299,15 +1299,13 @@
       "unsplash_query": "cyber security digital data lock"
     },
     "88a81c86": {
+      "draft_id": "88a81c86",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122113998255558064",
       "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
       "summary": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11% pv magazine Global",
       "source_name": "pv magazine Global",
       "category": "business",
-      "color_preset": "business",
-      "card_headline": "විදුලි බලශක්ති සංචිතය ඉහළ නැංවීමට ශ්‍රී ලංකාවෙන් **බැටරි මෙගාවොට් 1,200ක** ව්‍යාපෘතියක්",
-      "facebook_post": "දිවයිනේ බලශක්ති සුරක්ෂිතතාව තහවුරු කිරීමේ අරමුණින් ඉදිරි ව්‍යාපෘති සඳහා බැටරි බලයෙන් ක්‍රියාත්මක වන බලශක්ති ගබඩා පද්ධති මෙගාවොට් 1,200ක ධාරිතාවකින් යුතුව ස්ථාපනය කිරීමට ශ්‍රී ලංකාව සැලසුම් කර තිබේ. පුනර්ජනනීය බලශක්ති නිෂ්පාදනය ඉහළ යද්දී ජාලයේ ස්ථාවරත්වය පවත්වා ගැනීම සඳහා මෙම ක්‍රමවේදය අත්‍යවශ්‍ය වන බව බලධාරීහු පෙන්වා දෙති.\n\npv magazine Global වාර්තා කරන පරිදි, ගබඩා කිරීමේ ලංසු මිල ගණන් 11%කින් පහළ යාම මෙම තීරණයට ප්‍රධාන වශයෙන් හේතු වී තිබේ. හරිත බලශක්ති ප්‍රවර්ධනයට රජය ලබා දී ඇති ප්‍රමුඛතාවයත් සමඟ, බලශක්ති අංශයේ ආයෝජන සඳහා නව අවස්ථා විවර වී ඇති බව ආර්ථික විශ්ෂකයෝ පෙන්වා දෙති.",
-      "caption": "දිවයිනේ බලශක්ති සුරක්ෂිතතාව තහවුරු කිරීමේ අරමුණින් ඉදිරි ව්‍යාපෘති සඳහා බැටරි බලයෙන් ක්‍රියාත්මක වන බලශක්ති ගබඩා පද්ධති මෙගාවොට් 1,200ක ධාරිතාවකින් යුතුව ස්ථාපනය කිරීමට ශ්‍රී ලංකාව සැලසුම් කර තිබේ. පුනර්ජනනීය බලශක්ති නිෂ්පාදනය ඉහළ යද්දී ජාලයේ ස්ථාවරත්වය පවත්වා ගැනීම සඳහා මෙම ක්‍රමවේදය අත්‍යවශ්‍ය වන බව බලධාරීහු පෙන්වා දෙති.\n\npv magazine Global වාර්තා කරන පරිදි, ගබඩා කිරීමේ ලංසු මිල ගණන් 11%කින් පහළ යාම මෙම තීරණයට ප්‍රධාන වශයෙන් හේතු වී තිබේ. හරිත බලශක්ති ප්‍රවර්ධනයට රජය ලබා දී ඇති ප්‍රමුඛතාවයත් සමඟ, බලශක්ති අංශයේ ආයෝජන සඳහා නව අවස්ථා විවර වී ඇති බව ආර්ථික විශ්ෂකයෝ පෙන්වා දෙති.\n\n#SriLankaEnergy #BatteryStorage #RenewableEnergyLK #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://upload.wikimedia.org/wikipedia/commons/b/b8/Electricity_sector_in_Sri_Lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg/1280px-Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1315,15 +1313,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka renewable energy",
-      "unsplash_query": "solar battery storage",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "88a81c86",
-      "created_at": "2026-12-11T21:00:58.888563+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 450,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAcJrHBc07lY8joX0Jw8aLqumMcBaWQAChxZrG9cQ4FSV178XjeSjhgEAAwIAA3cAAz0E",
-      "text_message_id": 451
+      "unsplash_query": "solar battery storage"
     }
   }
 }
