@@ -5514,7 +5514,9 @@
       "chat_id": "-1006032738807",
       "photo_message_id": 343,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAVdrG5_lHAvjloLXAyJohCe5UPr4wgACMxNrG1V_4FRa7tWzyuvhjwEAAwIAA3cAAz0E",
-      "text_message_id": null
+      "text_message_id": null,
+      "fb_post_id": "1537866026068260_122113663485558064",
+      "fb_posted_at": "2026-12-11T07:03:40.534Z"
     }
   }
 }
