@@ -1575,15 +1575,13 @@
       "unsplash_query": "peacekeeping troops Haiti"
     },
     "4598f471": {
+      "draft_id": "4598f471",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122113926549558064",
       "title": "US trains Sri Lankan forces in bomb disposal and drug trafficking investigations",
       "summary": "US trains Sri Lankan forces in bomb disposal and drug trafficking investigations Tamil Guardian",
       "source_name": "Tamil Guardian",
       "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "ශ්‍රී ලංකා ආරක්ෂක අංශ සඳහා **බෝම්බ නිෂ්ක්‍රීය කිරීමේ** පුහුණුවක් අමෙරිකාවෙන්",
-      "facebook_post": "අමෙරිකානු රජයේ සහයෝගය ඇතිව ශ්‍රී ලංකා ආරක්ෂක අංශ වෙත බෝම්බ නිෂ්ක්‍රීය කිරීම සහ මත්ද්‍රව්‍ය ජාවාරම් මර්දන විමර්ශන සම්බන්ධයෙන් විශේෂ පුහුණු වැඩසටහනක් ක්‍රියාත්මක කර තිබේ. ආරක්ෂක ක්ෂේත්‍රයේ වෘත්තීය නිපුණත්වය සහ මෙහෙයුම් ධාරිතාව ඉහළ නැංවීමේ අරමුණින් මෙම වැඩසටහන ක්‍රියාවට නංවා ඇති බව ආරක්ෂක අංශ සඳහන් කරයි.\n\nනවීන තාක්ෂණික ක්‍රමවේද සහ ජාත්‍යන්තර ප්‍රමිතීන්ට අනුව අපරාධ මැඩලීම සඳහා ආරක්ෂක අංශ නිලධාරීන් සවිබල ගැන්වීම මෙම පුහුණු සැසිවල මූලික අපේක්ෂාව වී තිබේ.",
-      "caption": "අමෙරිකානු රජයේ සහයෝගය ඇතිව ශ්‍රී ලංකා ආරක්ෂක අංශ වෙත බෝම්බ නිෂ්ක්‍රීය කිරීම සහ මත්ද්‍රව්‍ය ජාවාරම් මර්දන විමර්ශන සම්බන්ධයෙන් විශේෂ පුහුණු වැඩසටහනක් ක්‍රියාත්මක කර තිබේ. ආරක්ෂක ක්ෂේත්‍රයේ වෘත්තීය නිපුණත්වය සහ මෙහෙයුම් ධාරිතාව ඉහළ නැංවීමේ අරමුණින් මෙම වැඩසටහන ක්‍රියාවට නංවා ඇති බව ආරක්ෂක අංශ සඳහන් කරයි.\n\nනවීන තාක්ෂණික ක්‍රමවේද සහ ජාත්‍යන්තර ප්‍රමිතීන්ට අනුව අපරාධ මැඩලීම සඳහා ආරක්ෂක අංශ නිලධාරීන් සවිබල ගැන්වීම මෙම පුහුණු සැසිවල මූලික අපේක්ෂාව වී තිබේ.\n\n#SriLankaForces #USCollaboration #SecurityLK #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://upload.wikimedia.org/wikipedia/commons/a/a6/Flag_of_the_Sri_Lankan_Army.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Emblem_of_Sri_Lanka.svg/1280px-Emblem_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1591,15 +1589,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka military training",
-      "unsplash_query": "military training bomb disposal",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "4598f471",
-      "created_at": "2026-12-11T17:31:44.106770+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 382,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAX5rG-YpXBrK3pmJUKVJuIEPLfX8NwAC8xNrG1V_4FSNbYMsDPq5ogEAAwIAA3cAAz0E",
-      "text_message_id": 383
+      "unsplash_query": "military training bomb disposal"
     }
   }
 }
