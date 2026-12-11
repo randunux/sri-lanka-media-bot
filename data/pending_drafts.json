@@ -5409,7 +5409,9 @@
       "chat_id": "-1006032738807",
       "photo_message_id": 338,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAVJrG5jIT8fj5de4eZFpvnTsEMWJzAACGhNrG1V_4FSivF4pg5HRewEAAwIAA3cAAz0E",
-      "text_message_id": null
+      "text_message_id": null,
+      "fb_post_id": "1537866026068260_122113655841558064",
+      "fb_posted_at": "2026-12-11T06:34:27.246Z"
     },
     "48e0f252": {
       "page": "voj",
