@@ -1371,15 +1371,13 @@
       "unsplash_query": "parliament chamber assembly"
     },
     "e0f39d42": {
+      "draft_id": "e0f39d42",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122113977231558064",
       "title": "Central Bank warns against complacency as economic risks mount",
       "summary": "Central Bank warns against complacency as economic risks mount The Sunday Times, Sri Lanka",
       "source_name": "The Sunday Times, Sri Lanka",
       "category": "business",
-      "color_preset": "business",
-      "card_headline": "නැගී එන **ආර්ථික අවදානම් හමුවේ** නොසැලකිලිමත් නොවන්නැයි Central Bank එකෙන් අවවාදයක්",
-      "facebook_post": "මෙරට ආර්ථිකය යම් මට්ටමක ස්ථාවරත්වයක් කරා ළඟා වෙමින් පැවතුණද, නැගී එන අභ්‍යන්තර සහ ගෝලීය ආර්ථික අවදානම් හමුවේ නොසැලකිලිමත් ලෙස කටයුතු නොකරන ලෙස Central Bank එක දැඩි ලෙස අවධාරණය කරයි. පවතින සාර්ව ආර්ථික ස්ථාවරත්වය තිරසාර ලෙස පවත්වාගෙන යාම සඳහා ප්‍රතිසංස්කරණ ක්‍රියාවලිය අඛණ්ඩව ඉදිරියට ගෙනයෑමේ තීරණාත්මක අවශ්‍යතාව මූල්‍ය බලධාරීන් පෙන්වා දෙයි.\n\nවිශේෂයෙන්ම, කෙටි කාලීන ජයග්‍රහණ හමුවේ ආර්ථික ප්‍රතිපත්ති ලිහිල් කිරීම හෝ ප්‍රතිසංස්කරණවලින් පසුබැසීම ඉදිරි මූල්‍ය ස්ථාවරත්වයට දැඩි තර්ජනයක් විය හැකි බවට මහ බැංකුව හෙළි කරයි. පාරිභෝගික ජනතාවගේ දෛනික ජීවන බර සහ උද්ධමන පීඩනය පාලනය කරගනිමින්, දීර්ඝකාලීන ආර්ථික වර්ධනයක් අත්කර ගැනීමට නම් ඉදිරි මාස කිහිපය තුළ රාජ්‍ය මූල්‍ය කළමනාකරණය ඉතා තියුණු අවධානයකින් යුතුව සිදුකළ යුතු බව මෙම අනතුරු ඇඟවීමෙන් පැහැදිලි වෙයි.",
-      "caption": "මෙරට ආර්ථිකය යම් මට්ටමක ස්ථාවරත්වයක් කරා ළඟා වෙමින් පැවතුණද, නැගී එන අභ්‍යන්තර සහ ගෝලීය ආර්ථික අවදානම් හමුවේ නොසැලකිලිමත් ලෙස කටයුතු නොකරන ලෙස Central Bank එක දැඩි ලෙස අවධාරණය කරයි. පවතින සාර්ව ආර්ථික ස්ථාවරත්වය තිරසාර ලෙස පවත්වාගෙන යාම සඳහා ප්‍රතිසංස්කරණ ක්‍රියාවලිය අඛණ්ඩව ඉදිරියට ගෙනයෑමේ තීරණාත්මක අවශ්‍යතාව මූල්‍ය බලධාරීන් පෙන්වා දෙයි.\n\nවිශේෂයෙන්ම, කෙටි කාලීන ජයග්‍රහණ හමුවේ ආර්ථික ප්‍රතිපත්ති ලිහිල් කිරීම හෝ ප්‍රතිසංස්කරණවලින් පසුබැසීම ඉදිරි මූල්‍ය ස්ථාවරත්වයට දැඩි තර්ජනයක් විය හැකි බවට මහ බැංකුව හෙළි කරයි. පාරිභෝගික ජනතාවගේ දෛනික ජීවන බර සහ උද්ධමන පීඩනය පාලනය කරගනිමින්, දීර්ඝකාලීන ආර්ථික වර්ධනයක් අත්කර ගැනීමට නම් ඉදිරි මාස කිහිපය තුළ රාජ්‍ය මූල්‍ය කළමනාකරණය ඉතා තියුණු අවධානයකින් යුතුව සිදුකළ යුතු බව මෙම අනතුරු ඇඟවීමෙන් පැහැදිලි වෙයි.\n\n#CentralBankLK #SriLankaEconomy #BusinessLK #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://upload.wikimedia.org/wikipedia/commons/2/25/Sri_lanka2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg/1280px-20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1387,15 +1385,7 @@
       ],
       "person_query": "",
       "topic_query": "Central Bank Sri Lanka",
-      "unsplash_query": "central bank economy",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "ආර්ථිකය යථාවත් වන බව පැවසුවද අවදානම තවමත් හමාර නැති බව මහ බැංකුවම පිළිගැනීම සාමාන්‍ය ජනතාවගේ අනාගතයට සෘජුවම බලපායි.",
-      "draft_id": "e0f39d42",
-      "created_at": "2026-12-11T20:05:56.811560+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 438,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAbZrHApO5_pALmX2_TQ7quMiaOeRFAACchZrG9cQ4FRwhDWCF_aniAEAAwIAA3cAAz0E",
-      "text_message_id": 439
+      "unsplash_query": "central bank economy"
     }
   }
 }
