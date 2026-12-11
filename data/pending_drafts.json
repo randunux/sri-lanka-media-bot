@@ -1,26 +1,5 @@
 {
   "drafts": {
-    "a48f7c9c": {
-      "title": "Showers about 100 mm are likely in the North-central, Eastern, Central, Uva and Southern Provinces",
-      "summary": "WEATHER FORECAST FOR 08 December 2026 Issued at 05.30 a.m. on 08 December 2026. by the Department of Meteorology The depression over the Southwest Bay of Bengal was centred near 3.8°N and 82.5°E, about 300 km south of Hambantota, at 11.30 p.m. on 07 December 2026. This system is very likely to intensify further and […]",
-      "source_name": "The Island (Local)",
-      "category": "weather",
-      "color_preset": "breaking",
-      "card_headline": "දිවයිනට තද වැසි සහ සුළං: දිස්ත්‍රික්ක 6 කට **නායයෑම් අවදානම්** නිවේදන නිකුත් කෙරේ",
-      "facebook_post": "ශ්‍රී ලංකාවට දකුණින් මුහුදු ප්‍රදේශයේ පවතින පීඩන අවපාතය හේතුවෙන් දිවයිනේ ප්‍රදේශ රැසකට මිලිමීටර් 100 ඉක්මවූ තද වැසි සහ සුළං තත්ත්වයක් ඇති විය හැකි බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි. දෙසැම්බර් 08 වැනි දින නිකුත් කළ මෙම වාර්තාවට අනුව, මෙම පද්ධතිය ඉදිරි පැය 24 තුළ තවදුරටත් වර්ධනය වී දකුණු වෙරළ තීරයට සමීපයෙන් ගමන් කිරීමට නියමිතය.\n\nඋතුරු-මැද, නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වල ඇතැම් ස්ථානවලට මිලිමීටර් 100 ක පමණ තද වැසි ඇති විය හැකි අතර, බස්නාහිර සහ සබරගමුව පළාත්වල දහවල් 12 න් පසු වැසි හෝ ගිගුරුම් සහිත වැසි ඇති විය හැක. පැයට කිලෝමීටර් 40 ත් 50 ත් අතර ප්‍රබල සුළං ඇති විය හැකි බැවින් ජනතාව අවධානයෙන් සිටිය යුතුය.\n\nමෙම අයහපත් කාලගුණ තත්ත්වය සමඟ ජාතික ගොඩනැගිලි පර්යේෂණ සංවිධානය විසින් බදුල්ල, මහනුවර, කෑගල්ල, කුරුණෑගල, මාතලේ සහ නුවරඑළිය යන දිස්ත්‍රික්කවල ප්‍රාදේශීය ලේකම් කොට්ඨාස කිහිපයක් සඳහා නායයෑම් පූර්ව අනතුරු ඇඟවීම් නිකුත් කර ඇත.\n\nවිශේෂයෙන්ම මහනුවර, මාතලේ සහ නුවරඑළිය දිස්ත්‍රික්කවල ඇතැම් ප්‍රදේශ සඳහා තද වැසි හේතුවෙන් මට්ටම් III (ඉතා අවදානම්) නායයෑම් නිවේදන නිකුත් කර තිබේ. කඳුකර ප්‍රදේශවල ජීවත් වන සහ එම මාර්ගවල ගමන් කරන ජනතාව නායයෑම් සහ ගස් කඩා වැටීම්වලින් ආරක්ෂාවීමට වහාම පියවර ගන්නා ලෙස ඉල්ලා සිටියි.",
-      "photo_candidates": [
-        "http://island.lk/wp-content/uploads/2026/07/Weather-1.png",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tamil_Nadu_from_Space_%28Courtesy-_NASA%29.jpg/1280px-Tamil_Nadu_from_Space_%28Courtesy-_NASA%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka weather rain",
-      "unsplash_query": "heavy rain sri lanka",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "කාලගුණික විපර්යාස සහ නායයෑම් අවදානම කඳුකර හා පහත් බිම් ජනතාවගේ දෛනික ජීවිතයට සහ ආරක්ෂාවට දැඩි ලෙස බලපායි.",
-      "draft_id": "a48f7c9c",
-      "created_at": "2026-12-08T11:56:01.250510+05:30"
-    },
     "dc67c226": {
       "title": "Navy intel personnel who helped destroy LTTE arrested over ex-Tigers’ statements",
       "summary": "“Four persons who prevented lorry bomb attack in Colombo among those in custody: Suicide cadre freed” Former Navy Chief of Staff and ex-Public Security Minister Rear Admiral (retd.) Sarath Weerasekera yesterday (07) said that eight former Navy intelligence personnel, including two female officers, had been arrested in connection with an ongoing investigation. They had been […]",
@@ -5554,6 +5533,26 @@
       "text_message_id": 348,
       "fb_post_id": "1537866026068260_122113676967558064",
       "fb_posted_at": "2026-12-11T08:05:36.715Z"
+    },
+    "af79bb12": {
+      "page": "aththa",
+      "source_draft_id": "22bb4c7a",
+      "title": "New MP nominates former MP Archchuna as personal secretary and driver",
+      "source_name": "NewsWire (Local)",
+      "category": "politics",
+      "facebook_post": "හිටපු මන්ත්‍රී අර්චුනා දැන් අලුත් මන්ත්‍රීතුමියගේ පෞද්ගලික ලේකම් සහ ඩ්‍රයිවර්! මේක ඇත්තටම දේශපාලන නිහතමානීකමක්ද, නැත්නම් Social Media Views ගන්න කරපු තවත් Drama එකක්ද? යාපනය දිස්ත්‍රික් පාර්ලිමේන්තු මන්ත්‍රී කෞෂල්‍යා නරේන්ද්‍රන් මහත්මිය විසින් ඇගේ පෞද්ගලික ලේකම් සහ රියදුරු තනතුර සඳහා හිටපු පාර්ලිමේන්තු මන්ත්‍රී අර්චුනා රාමනාදන් මහතාව නම් කරලා තියෙනවා. පහුගිය කාලේ පාර්ලිමේන්තුව ඇතුළෙත් Social Media වලත් ලොකු කතාබහක් ඇති කරපු අර්චුනා, මෙවර පාර්ලිමේන්තු නොතේරුණත් වෙනස්ම විදියකට ආපහු කරළියට ඇවිත් තියෙනවා. පාර්ලිමේන්තු මන්ත්‍රීවරුන්ට හිමි වෙන පෞද්ගලික කාර්ය මණ්ඩල දීමනා සහ පහසුකම් කියන්නේ ජනතාවගේ බදු සල්ලි. හිටපු මන්ත්‍රීවරයෙක් අලුත් මන්ත්‍රීවරියගේ ඩ්‍රයිවර් හරි ලේකම් හරි වෙන එකේ පෞද්ගලික වරදක් නැති වුණාට, උතුරේ අසරණ ජනතාවගේ ඇත්ත ප්‍රශ්න විසඳන්න පාර්ලිමේන්තු ගිය මන්ත්‍රීවරුන්ගෙන් ජනතාව බලාපොරොත්තු වෙන්නේ මේ වගේ Media Shows ද කියන එක හරිම සාධාරණ ප්‍රශ්නයක්. දේශපාලනය කියන්නේ Social Media Views සහ Memes හදන තැනක් නෙවෙයි. ජනතාවගේ බදු සල්ලියෙන් පඩි ගෙවන තනතුරුවලට පත්වෙලා මේ කරන නාදකවලින් උතුරේ ජනතාවගේ ඇත්ත ප්‍රශ්නවලට ලැබෙන විසඳුම මොකක්ද? හිටපු මන්ත්‍රීවරයෙක් අලුත් මන්ත්‍රීවරියගේ ඩ්‍රයිවර් සහ ලේකම් වෙන මේ සිදුවීම ගැන ඔයා හිතන්නේ මොකක්ද? පහළින් Comment කරන්න. #AththaKatha #SriLanka",
+      "caption": "හිටපු මන්ත්‍රී අර්චුනා දැන් අලුත් මන්ත්‍රීතුමියගේ පෞද්ගලික ලේකම් සහ ඩ්‍රයිවර්! මේක ඇත්තටම දේශපාලන නිහතමානීකමක්ද, නැත්නම් Social Media Views ගන්න කරපු තවත් Drama එකක්ද? යාපනය දිස්ත්‍රික් පාර්ලිමේන්තු මන්ත්‍රී කෞෂල්‍යා නරේන්ද්‍රන් මහත්මිය විසින් ඇගේ පෞද්ගලික ලේකම් සහ රියදුරු තනතුර සඳහා හිටපු පාර්ලිමේන්තු මන්ත්‍රී අර්චුනා රාමනාදන් මහතාව නම් කරලා තියෙනවා. පහුගිය කාලේ පාර්ලිමේන්තුව ඇතුළෙත් Social Media වලත් ලොකු කතාබහක් ඇති කරපු අර්චුනා, මෙවර පාර්ලිමේන්තු නොතේරුණත් වෙනස්ම විදියකට ආපහු කරළියට ඇවිත් තියෙනවා. පාර්ලිමේන්තු මන්ත්‍රීවරුන්ට හිමි වෙන පෞද්ගලික කාර්ය මණ්ඩල දීමනා සහ පහසුකම් කියන්නේ ජනතාවගේ බදු සල්ලි. හිටපු මන්ත්‍රීවරයෙක් අලුත් මන්ත්‍රීවරියගේ ඩ්‍රයිවර් හරි ලේකම් හරි වෙන එකේ පෞද්ගලික වරදක් නැති වුණාට, උතුරේ අසරණ ජනතාවගේ ඇත්ත ප්‍රශ්න විසඳන්න පාර්ලිමේන්තු ගිය මන්ත්‍රීවරුන්ගෙන් ජනතාව බලාපොරොත්තු වෙන්නේ මේ වගේ Media Shows ද කියන එක හරිම සාධාරණ ප්‍රශ්නයක්. දේශපාලනය කියන්නේ Social Media Views සහ Memes හදන තැනක් නෙවෙයි. ජනතාවගේ බදු සල්ලියෙන් පඩි ගෙවන තනතුරුවලට පත්වෙලා මේ කරන නාදකවලින් උතුරේ ජනතාවගේ ඇත්ත ප්‍රශ්නවලට ලැබෙන විසඳුම මොකක්ද? හිටපු මන්ත්‍රීවරයෙක් අලුත් මන්ත්‍රීවරියගේ ඩ්‍රයිවර් සහ ලේකම් වෙන මේ සිදුවීම ගැන ඔයා හිතන්නේ මොකක්ද? පහළින් Comment කරන්න. #AththaKatha #SriLanka",
+      "photo_candidates": [
+        "https://www.newswire.lk/wp-content/uploads/2026/12/Archchuna-Kouwsalya.jpg",
+        "https://pixabay.com/get/g1a9338b9e9655834ec32c0c374b49a83fd94309a73c28302650fcf838eb332b31f467c6508668e086ee99322d985fca386599ac597a1c4eb8875062bec3ffc86_1280.jpg",
+        "https://pixabay.com/get/g2de21d66b2db8340700446443e9358e14f7cf933e6300a2366955b9d6c48b8506dc9b3680e6bf77f10660e0c4cfa8a7a5d3c4b10cb9948f5489ab4d4c67ee52d_1280.jpg"
+      ],
+      "draft_id": "af79bb12",
+      "created_at": "2026-12-11T13:58:07.032560+05:30",
+      "chat_id": "-1006067861492",
+      "photo_message_id": 25,
+      "telegram_file_id": "AgACAgUAAyEGAAMBaaw39AADGWsbtBibUga0Z-NTKkaNolNatfyaAAKWE2sbwoThVO64ZvpXQocDAQADAgADdwADPQQ",
+      "text_message_id": 26
     }
   }
 }
