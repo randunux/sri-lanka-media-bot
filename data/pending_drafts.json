@@ -1347,15 +1347,13 @@
       "unsplash_query": "manufacturing quality control"
     },
     "0341b7a1": {
+      "draft_id": "0341b7a1",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122113980351558064",
       "title": "LIFE CITIES Urban Project Launches in Vavuniya tomorrow",
       "summary": "Development work under the LIFE CITIES urban development programme is set to begin tomorrow, (December 12) in Vavuniya, starting with Continue Reading The post LIFE CITIES Urban Project Launches in Vavuniya tomorrow appeared first on Newswire .",
       "source_name": "NewsWire (Local)",
       "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "නගර සංවර්ධන ව්‍යාපෘතිය යටතේ **වවුනියාවේ සංවර්ධන කටයුතු** හෙට (12) සිට ආරම්භ වේ",
-      "facebook_post": "LIFE CITIES නාගරික සංවර්ධන වැඩසටහන යටතේ සංවර්ධන කටයුතු හෙට (දෙසැම්බර් 12) වවුනියාවෙන් ආරම්භ කිරීමට නියමිත බව නගර සංවර්ධන අධිකාරිය පවසයි. පළමු අදියර යටතේ තෝරාගත් ප්‍රමුඛතා ව්‍යාපෘති ක්‍රියාත්මක කිරීම මේ හරහා සිදු කෙරේ.\r\n\r\n2025 ජාතික අයවැය යෝජනාවක් ලෙස හැඳින්වුණු මෙම වැඩසටහන මඟින් යාපනය, බදුල්ල, මාතර සහ මඩකලපුව වැනි ප්‍රදේශවල ජනතාවට කොළඹ ජීවත් වන පිරිසට සමාන යහපත් නාගරික ජීවන තත්ත්වයක් ලබාදීම අරමුණු කරයි. සෑම නගරයකම අනන්‍යතාවට හා ආර්ථික විභවතාවට ගැළපෙන පරිදි ආරම්භ කෙරෙන මෙම ව්‍යාපෘතිය යටතේ නගර මධ්‍යස්ථාන නවීකරණය කිරීම සහ හරිත අවකාශයන් නිර්මාණය කිරීම සිදු වේ.\r\n\r\n#Vavuniya #LifeCities #UrbanDevelopment #voiceofjustice #voj #news",
-      "caption": "LIFE CITIES නාගරික සංවර්ධන වැඩසටහන යටතේ සංවර්ධන කටයුතු හෙට (දෙසැම්බර් 12) වවුනියාවෙන් ආරම්භ කිරීමට නියමිත බව නගර සංවර්ධන අධිකාරිය පවසයි. පළමු අදියර යටතේ තෝරාගත් ප්‍රමුඛතා ව්‍යාපෘති ක්‍රියාත්මක කිරීම මේ හරහා සිදු කෙරේ.\r\n\r\n2025 ජාතික අයවැය යෝජනාවක් ලෙස හැඳින්වුණු මෙම වැඩසටහන මඟින් යාපනය, බදුල්ල, මාතර සහ මඩකලපුව වැනි ප්‍රදේශවල ජනතාවට කොළඹ ජීවත් වන පිරිසට සමාන යහපත් නාගරික ජීවන තත්ත්වයක් ලබාදීම අරමුණු කරයි. සෑම නගරයකම අනන්‍යතාවට හා ආර්ථික විභවතාවට ගැළපෙන පරිදි ආරම්භ කෙරෙන මෙම ව්‍යාපෘතිය යටතේ නගර මධ්‍යස්ථාන නවීකරණය කිරීම සහ හරිත අවකාශයන් නිර්මාණය කිරීම සිදු වේ.\r\n\r\n#Vavuniya #LifeCities #UrbanDevelopment #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot-2026-12-11-194102.png",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Vavuniya_City.jpg/1280px-Vavuniya_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1363,15 +1361,7 @@
       ],
       "person_query": "",
       "topic_query": "Vavuniya town",
-      "unsplash_query": "city development sri lanka",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "0341b7a1",
-      "created_at": "2026-12-11T20:17:48.707273+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 442,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAbprHA2P0E2X4Hn2uXW4GhVLFaL1ygACeRZrG9cQ4FSfY4Ot6S4bMgEAAwIAA3cAAz0E",
-      "text_message_id": 443
+      "unsplash_query": "city development sri lanka"
     }
   }
 }
