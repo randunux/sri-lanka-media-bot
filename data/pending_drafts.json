@@ -5501,9 +5501,7 @@
       "chat_id": "-1006032738807",
       "photo_message_id": 349,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAV1rG7TP4pFar8DTScUgYaLeU__UuwACWRNrG1V_4FQh-gpOduvZ7wEAAwIAA3cAAz0E",
-      "text_message_id": null,
-      "fb_post_id": "1537866026068260_122113830477558064",
-      "fb_posted_at": "2026-12-11T09:15:49.841Z"
+      "text_message_id": null
     },
     "8667aea6": {
       "page": "voj",
@@ -5530,7 +5528,9 @@
       "chat_id": "-1006032738807",
       "photo_message_id": 350,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAV5rG7TjmxMXgXp6bh6F_assjTxjUQACWhNrG1V_4FTXZA4a023hqQEAAwIAA3cAAz0E",
-      "text_message_id": null
+      "text_message_id": null,
+      "fb_post_id": "1537866026068260_122113830591558064",
+      "fb_posted_at": "2026-12-11T09:16:02.718Z"
     },
     "dffc445f": {
       "page": "voj",
