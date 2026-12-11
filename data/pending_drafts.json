@@ -5490,7 +5490,9 @@
       "chat_id": "-1006032738807",
       "photo_message_id": 341,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAVVrG5jp6gus4TD88I706ZbkrOAa7AACHRNrG1V_4FRLGKMiHEMFkQEAAwIAA3cAAz0E",
-      "text_message_id": null
+      "text_message_id": null,
+      "fb_post_id": "1537866026068260_122113654761558064",
+      "fb_posted_at": "2026-12-11T06:32:21.322Z"
     }
   }
 }
