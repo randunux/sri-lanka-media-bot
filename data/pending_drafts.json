@@ -1,56 +1,5 @@
 {
   "drafts": {
-    "e77d2875": {
-      "draft_id": "e77d2875",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122113997955558064",
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "source_name": "BBC World News",
-      "category": "world_news",
-      "photo_candidates": [
-        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e8f6/live/7e670ce0-f544-11f1-9603-853cf5de6bc0.png",
-        "https://upload.wikimedia.org/wikipedia/commons/4/46/CHKO_%C4%8Cesk%C3%BD_les_%28CZE%29_-_typical_landscape.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Albert%2C_Joseph_-_K%C3%B6nig_Ludwig_II._von_Bayern_%281845-1886%29_%28Zeno_Fotografie%29.jpg/1280px-Albert%2C_Joseph_-_K%C3%B6nig_Ludwig_II._von_Bayern_%281845-1886%29_%28Zeno_Fotografie%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Bavaria forest gold",
-      "unsplash_query": "gold jewelry rings"
-    },
-    "744945b3": {
-      "draft_id": "744945b3",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122113998057558064",
-      "title": "සයිබර් ප්‍රහාර අවදානමක් හේතුවෙන් නවසීලන්ත මහ බැංකුවේ වෙබ් අඩවිය අක්‍රිය කෙරේ",
-      "summary": "සයිබර් ප්‍රහාර අවදානමක් හේතුවෙන් නවසීලන්ත මහ බැංකුවේ වෙබ් අඩවිය අක්‍රිය කෙරේ Read more>>> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
-      "source_name": "Hiru News",
-      "category": "world_news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Banknotes_%28AM_2003.104.6-29%29.jpg/1280px-Banknotes_%28AM_2003.104.6-29%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hinewai_Reserve_-_gorse%2C_Banks_Peninsula%2C_New_Zealand.jpg/1280px-Hinewai_Reserve_-_gorse%2C_Banks_Peninsula%2C_New_Zealand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hinewai_Reserve_-_main_gate%2C_Banks_Peninsula%2C_New_Zealand.jpg/1280px-Hinewai_Reserve_-_main_gate%2C_Banks_Peninsula%2C_New_Zealand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Reserve Bank of New Zealand",
-      "unsplash_query": "cyber security digital data lock"
-    },
-    "88a81c86": {
-      "draft_id": "88a81c86",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122113998255558064",
-      "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
-      "summary": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11% pv magazine Global",
-      "source_name": "pv magazine Global",
-      "category": "business",
-      "photo_candidates": [
-        "https://upload.wikimedia.org/wikipedia/commons/b/b8/Electricity_sector_in_Sri_Lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg/1280px-Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sri-Lanka_DNI_Solar-resource-map_GlobalSolarAtlas_World-Bank-Esmap-Solargis.png/1280px-Sri-Lanka_DNI_Solar-resource-map_GlobalSolarAtlas_World-Bank-Esmap-Solargis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka renewable energy",
-      "unsplash_query": "solar battery storage"
-    },
     "ed639c8e": {
       "draft_id": "ed639c8e",
       "page": "voj",
@@ -1349,6 +1298,87 @@
       "photo_message_id": 586,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAkprHS1UbMG_HkY3map38ph24YDzogACzBVrG9cQ6FTPbJGojC361QEAAwIAA3cAAz0E",
       "text_message_id": 587
+    },
+    "27a0b55d": {
+      "page": "voj",
+      "title": "India extends emergency humanitarian assistance to flood-affected communities in Sri Lanka",
+      "summary": "India extends emergency humanitarian assistance to flood-affected communities in Sri Lanka Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "ගංවතුරෙන් පීඩාවට පත් ශ්‍රී ලාංකිකයන්ට **ඉන්දියාවෙන් හදිසි මානුෂීය ආධාර** පිරිනැමේ",
+      "facebook_post": "දිවයින පුරා පවතින අයහපත් කාලගුණික තත්ත්වය හේතුවෙන් ගංවතුරින් සහ ආපදාවලින් පීඩාවට පත්ව සිටින ජනතාව වෙනුවෙන් හදිසි මානුෂීය ආධාර සැපයීමට ඉන්දියාව පියවර ගෙන තිබේ. ඉන්දීය රජය විසින් මෙම සහන සැලසීමේ වැඩපිළිවෙළ ක්‍රියාත්මක කරනු ලබන්නේ පීඩාවට පත් ජනතාවගේ අත්‍යවශ්‍ය කඩිනම් අවශ්‍යතා සම්පූර්ණ කිරීමේ අරමුණිනි.\n\nමෙම ආධාර තොගයට අත්‍යවශ්‍ය ආහාර ද්‍රව්‍ය, පානීය ජලය, ඖෂධ සහ තාවකාලික නවාතැන් සඳහා අවශ්‍ය උපකරණ ඇතුළත් වේ. දෙරට අතර පවතින සමීප ද්විපාර්ශ්වික සබඳතා සහ අසල්වැසියාට ප්‍රමුඛතාව ලබාදීමේ ප්‍රතිපත්තිය යටතේ ඉන්දීය මහකොමසාරිස් කාර්යාලයේ අධීක්ෂණයෙන් මෙම ද්‍රව්‍ය අදාළ Disaster Management බලධාරීන් වෙත භාරදීමට නියමිතය.",
+      "caption": "දිවයින පුරා පවතින අයහපත් කාලගුණික තත්ත්වය හේතුවෙන් ගංවතුරින් සහ ආපදාවලින් පීඩාවට පත්ව සිටින ජනතාව වෙනුවෙන් හදිසි මානුෂීය ආධාර සැපයීමට ඉන්දියාව පියවර ගෙන තිබේ. ඉන්දීය රජය විසින් මෙම සහන සැලසීමේ වැඩපිළිවෙළ ක්‍රියාත්මක කරනු ලබන්නේ පීඩාවට පත් ජනතාවගේ අත්‍යවශ්‍ය කඩිනම් අවශ්‍යතා සම්පූර්ණ කිරීමේ අරමුණිනි.\n\nමෙම ආධාර තොගයට අත්‍යවශ්‍ය ආහාර ද්‍රව්‍ය, පානීය ජලය, ඖෂධ සහ තාවකාලික නවාතැන් සඳහා අවශ්‍ය උපකරණ ඇතුළත් වේ. දෙරට අතර පවතින සමීප ද්විපාර්ශ්වික සබඳතා සහ අසල්වැසියාට ප්‍රමුඛතාව ලබාදීමේ ප්‍රතිපත්තිය යටතේ ඉන්දීය මහකොමසාරිස් කාර්යාලයේ අධීක්ෂණයෙන් මෙම ද්‍රව්‍ය අදාළ Disaster Management බලධාරීන් වෙත භාරදීමට නියමිතය.\n\n#SriLankaFloods #IndiaSriLanka #HumanitarianAid #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/India_Sri_Lanka_Locator.svg/1280px-India_Sri_Lanka_Locator.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sri_Lanka_North_Eastern_Province_locator_map.svg/1280px-Sri_Lanka_North_Eastern_Province_locator_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "India Sri Lanka Aid",
+      "unsplash_query": "humanitarian aid relief",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "ගංවතුරෙන් පීඩාවට පත් ජනතාවට හදිසි සහන සලසන ඉන්දීය ආධාර වැඩපිළිවෙළ සෘජුවම සාමාන්‍ය ජනතාවගේ පැවැත්මට බලපාන බැවිනි.",
+      "draft_id": "27a0b55d",
+      "created_at": "2026-12-12T17:16:07.408068+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 588,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAkxrHTQBN8BeXI_SIyGYnNCd8jfmfAAC0hVrG9cQ6FQZOvVh0Q25YAEAAwIAA3cAAz0E",
+      "text_message_id": 589
+    },
+    "bd4c4655": {
+      "page": "voj",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "default",
+      "card_headline": "ඊශ්‍රායල ප්‍රහාරයකින් මියගිය ගැබිණි මවකගේ කුසින් **බිළිඳෙකු නිරුපද්‍රිතව** බේරාගනියි",
+      "facebook_post": "ඊශ්‍රායල ගුවන් ප්‍රහාරයකින් බරපතළ තුවාල ලබා මියගිය ගැබිණි මවකගේ කුස තුළ සිටි බිළිඳෙකු හදිසි ශල්‍යකර්මයක් මඟින් නිරුපද්‍රිතව බේරාගැනීමට ගාසා තීරයේ වෛද්‍යවරුන් සමත්ව තිබේ. දකුණු දිග ගාසා තීරයේ ඛාන් යුනිස්හි පිහිටි Nasser රෝහලේ ළමා රෝග අංශයේ වෛද්‍යවරුන් විසින් මෙම සංකීර්ණ ශල්‍යකර්මය සිදුකර ඇති අතර, 37 හැවිරිදි මව සහ ඇගේ සැමියා එම ප්‍රහාරයෙන් ජීවිතක්ෂයට පත්ව ඇති බව වාර්තා වේ.\n\nඛාන් යුනිස් හි අල්-මවාසි ප්‍රදේශයේ තහඩු සෙවිලි කළ තාවකාලික නිවසක් ඉලක්ක කර ඊශ්‍රායලය එල්ල කළ මෙම ප්‍රහාරයෙන් මව රෝහල්ගත කළ මොහොතේදීම මියගොස් තිබූ අතර, වෛද්‍යවරුන් ක්ෂණිකව ක්‍රියාත්මක වී කෘත්‍රිම ශ්වසනය ලබාදෙමින් දරුවා දැඩි සත්කාර ඒකකයට ඇතුළත් කර තිබේ. නව ඊශ්‍රායල අගමැති Gadi Eisenkot බලයට පත්වීමත් සමඟ ගාසා තීරය පුරා යළි ක්‍රියාත්මක වූ ගුවන් ප්‍රහාර හමුවේ ගතවූ දෙදින තුළ පමණක් පුද්ගලයින් 15 දෙනෙකුට වැඩි පිරිසක් ජීවිතක්ෂයට පත්ව ඇතැයි එරට සහන සේවා වාර්තා තහවුරු කරයි.",
+      "caption": "ඊශ්‍රායල ගුවන් ප්‍රහාරයකින් බරපතළ තුවාල ලබා මියගිය ගැබිණි මවකගේ කුස තුළ සිටි බිළිඳෙකු හදිසි ශල්‍යකර්මයක් මඟින් නිරුපද්‍රිතව බේරාගැනීමට ගාසා තීරයේ වෛද්‍යවරුන් සමත්ව තිබේ. දකුණු දිග ගාසා තීරයේ ඛාන් යුනිස්හි පිහිටි Nasser රෝහලේ ළමා රෝග අංශයේ වෛද්‍යවරුන් විසින් මෙම සංකීර්ණ ශල්‍යකර්මය සිදුකර ඇති අතර, 37 හැවිරිදි මව සහ ඇගේ සැමියා එම ප්‍රහාරයෙන් ජීවිතක්ෂයට පත්ව ඇති බව වාර්තා වේ.\n\nඛාන් යුනිස් හි අල්-මවාසි ප්‍රදේශයේ තහඩු සෙවිලි කළ තාවකාලික නිවසක් ඉලක්ක කර ඊශ්‍රායලය එල්ල කළ මෙම ප්‍රහාරයෙන් මව රෝහල්ගත කළ මොහොතේදීම මියගොස් තිබූ අතර, වෛද්‍යවරුන් ක්ෂණිකව ක්‍රියාත්මක වී කෘත්‍රිම ශ්වසනය ලබාදෙමින් දරුවා දැඩි සත්කාර ඒකකයට ඇතුළත් කර තිබේ. නව ඊශ්‍රායල අගමැති Gadi Eisenkot බලයට පත්වීමත් සමඟ ගාසා තීරය පුරා යළි ක්‍රියාත්මක වූ ගුවන් ප්‍රහාර හමුවේ ගතවූ දෙදින තුළ පමණක් පුද්ගලයින් 15 දෙනෙකුට වැඩි පිරිසක් ජීවිතක්ෂයට පත්ව ඇතැයි එරට සහන සේවා වාර්තා තහවුරු කරයි.\n\n#GazaWar #WorldNews #MiddleEastUpdate #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg/1280px-2026_Israeli_legislative_election_%28results_by_district%2C_bloc_and_vote_percentage%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Gadi Eisenkot",
+      "topic_query": "Gaza Hospital",
+      "unsplash_query": "hospital newborn care",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "යුද්ධයේ බිහිසුණු ඛේදවාචකය හමුවේ මියගිය මවකගේ කුසින් අලුත උපන් බිළිඳෙකු බේරාගැනීමේ සංවේදී මානුෂීය පුවතක් වීම.",
+      "draft_id": "bd4c4655",
+      "created_at": "2026-12-12T17:17:24.344499+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 590,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAk5rHTROh1qMFzIEULU59zplzilAyQAC0xVrG9cQ6FQFYtTR5kYZ7gEAAwIAA3cAAz0E",
+      "text_message_id": 591
+    },
+    "b2f92c89": {
+      "page": "voj",
+      "title": "Sri Lanka launches all-inclusive Maritime Directory",
+      "summary": "Sri Lanka launches all-inclusive Maritime Directory Maritime Gateway",
+      "source_name": "Maritime Gateway",
+      "category": "business",
+      "color_preset": "business",
+      "card_headline": "ශ්‍රී ලංකාවේ සමුද්‍රීය ක්ෂේත්‍රයේ තොරතුරු ඇතුළත් **Maritime Directory** ප්‍රකාශයට පත්කෙරේ",
+      "facebook_post": "ශ්‍රී ලංකාවේ සමුද්‍රීය හා සාගරික කර්මාන්ත ක්ෂේත්‍රයේ සියලු තොරතුරු එකම වහලක් යටට ගෙන එමින් නව Maritime Directory (සමුද්‍රීය නාමාවලිය) එළිදක්වා තිබේ. Maritime Gateway ආයතනය විසින් හඳුන්වා දී ඇති මෙම නව සංග්‍රහය හරහා මෙරට වරාය සේවා, නාවික ප්‍රවාහන, සැපයුම් දාම සහ සමුද්‍රීය වෙළෙඳපොළට අදාළ සවිස්තරාත්මක දත්ත සහ සම්බන්ධතා තොරතුරු පහසුවෙන් ලබාගත හැකි වෙයි.\n\nදිවයින ජාත්‍යන්තර සමුද්‍රීය මධ්‍යස්ථානයක් ලෙස තවදුරටත් සංවර්ධනය කිරීමේ අරමුණින් මෙම නාමාවලිය සකස් කර ඇති අතර, දේශීය හා විදේශීය ආයෝජකයින්ට මෙන්ම සමුද්‍රීය ක්ෂේත්‍රයේ වෘත්තිකයන්ට මෙහි ඇති වැදගත්කම ඉහළය. නැව් තදබදය, සැපයුම් සේවා සහ වරාය සංවර්ධන කටයුතු පිළිබඳ නිවැරදි දත්ත වෙත පහසුවෙන් ප්‍රවේශ වීමට මෙමඟින් මාවත විවර වන බව කර්මාන්තයේ නියුතු ප්‍රවීණයෝ පෙන්වා දෙති.",
+      "caption": "ශ්‍රී ලංකාවේ සමුද්‍රීය හා සාගරික කර්මාන්ත ක්ෂේත්‍රයේ සියලු තොරතුරු එකම වහලක් යටට ගෙන එමින් නව Maritime Directory (සමුද්‍රීය නාමාවලිය) එළිදක්වා තිබේ. Maritime Gateway ආයතනය විසින් හඳුන්වා දී ඇති මෙම නව සංග්‍රහය හරහා මෙරට වරාය සේවා, නාවික ප්‍රවාහන, සැපයුම් දාම සහ සමුද්‍රීය වෙළෙඳපොළට අදාළ සවිස්තරාත්මක දත්ත සහ සම්බන්ධතා තොරතුරු පහසුවෙන් ලබාගත හැකි වෙයි.\n\nදිවයින ජාත්‍යන්තර සමුද්‍රීය මධ්‍යස්ථානයක් ලෙස තවදුරටත් සංවර්ධනය කිරීමේ අරමුණින් මෙම නාමාවලිය සකස් කර ඇති අතර, දේශීය හා විදේශීය ආයෝජකයින්ට මෙන්ම සමුද්‍රීය ක්ෂේත්‍රයේ වෘත්තිකයන්ට මෙහි ඇති වැදගත්කම ඉහළය. නැව් තදබදය, සැපයුම් සේවා සහ වරාය සංවර්ධන කටයුතු පිළිබඳ නිවැරදි දත්ත වෙත පහසුවෙන් ප්‍රවේශ වීමට මෙමඟින් මාවත විවර වන බව කර්මාන්තයේ නියුතු ප්‍රවීණයෝ පෙන්වා දෙති.\n\n#SriLankaMaritime #MaritimeDirectory #ShippingLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/An_ariel_view_of_the_Port_of_Colombo_from_the_Lotus_Tower.jpg/1280px-An_ariel_view_of_the_Port_of_Colombo_from_the_Lotus_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/ColomboPortLighthouse.jpg/1280px-ColomboPortLighthouse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Adm_Steve_Koehler%2C_commander%2C_U_S_Pacific_Fleet%2C_tours_Colombo_Port_while_on_travel_to_Sri_Lanka_%289530858%29.jpg/1280px-Adm_Steve_Koehler%2C_commander%2C_U_S_Pacific_Fleet%2C_tours_Colombo_Port_while_on_travel_to_Sri_Lanka_%289530858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Colombo Port Sri Lanka",
+      "unsplash_query": "cargo ship port",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "b2f92c89",
+      "created_at": "2026-12-12T17:17:44.697607+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 592,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAlBrHTRiocCuJhD4WR7wXscuuEeMgAAC1BVrG9cQ6FRGrguMjMJ0iAEAAwIAA3cAAz0E",
+      "text_message_id": 593
     }
   }
 }
