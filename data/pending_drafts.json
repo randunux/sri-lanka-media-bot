@@ -1226,15 +1226,13 @@
       "unsplash_query": "parliament chamber voting"
     },
     "f49f6c08": {
+      "draft_id": "f49f6c08",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122114241315558064",
       "title": "කොළඹ වරාය නගරයේ පැවති සාදයකින් පසු මුහුදට ඇද වැටුණු පුද්ගලයෙකු ජීවිතක්ෂයට",
       "summary": "කොළඹ වරාය නගරයේ පැවති සාදයකින් පසු මුහුදට ඇද වැටුණු පුද්ගලයෙකු ජීවිතක්ෂයට Read more>>> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
       "source_name": "Hiru News",
       "category": "local_news",
-      "color_preset": "breaking",
-      "card_headline": "කොළඹ වරාය නගරයේ සාදයකින් පසු **මුහුදට ඇද වැටී** පුද්ගලයෙකු මරුට",
-      "facebook_post": "කොළඹ Port City (කොළඹ වරාය නගරය) ප්‍රදේශයේ පවත්වා තිබෙන සාදයක් අතරතුරදී මුහුදට ඇද වැටුණු පුද්ගලයෙකු අවාසනාවන්ත ලෙස ජීවිතක්ෂයට පත්ව තිබේ. මෙම අනතුර සිදුවූ ආකාරය සහ මියගිය පුද්ගලයා පිළිබඳ වැඩිදුර විමර්ශන මේ වන විට පොලිසිය විසින් ආරම්භ කර ඇත.",
-      "caption": "කොළඹ Port City (කොළඹ වරාය නගරය) ප්‍රදේශයේ පවත්වා තිබෙන සාදයක් අතරතුරදී මුහුදට ඇද වැටුණු පුද්ගලයෙකු අවාසනාවන්ත ලෙස ජීවිතක්ෂයට පත්ව තිබේ. මෙම අනතුර සිදුවූ ආකාරය සහ මියගිය පුද්ගලයා පිළිබඳ වැඩිදුර විමර්ශන මේ වන විට පොලිසිය විසින් ආරම්භ කර ඇත.\n\n#PortCity #ColomboNews #SriLanka #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/An_ariel_view_of_the_Port_of_Colombo_from_the_Lotus_Tower.jpg/1280px-An_ariel_view_of_the_Port_of_Colombo_from_the_Lotus_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Asian_Digital_Finance_Forum_%26_Awards_2025_at_Port_City_Colombo.jpg/1280px-Asian_Digital_Finance_Forum_%26_Awards_2025_at_Port_City_Colombo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1242,15 +1240,7 @@
       ],
       "person_query": "",
       "topic_query": "Colombo Port City",
-      "unsplash_query": "Colombo Port City ocean",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "f49f6c08",
-      "created_at": "2026-12-12T08:16:04.559254+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 484,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAeRrHLVvDTiYz1_nHs_KqMZ3yztkZgACphRrG9cQ6FTOiN4zd-B6-AEAAwIAA3cAAz0E",
-      "text_message_id": 485
+      "unsplash_query": "Colombo Port City ocean"
     }
   }
 }
