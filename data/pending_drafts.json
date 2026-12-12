@@ -1089,15 +1089,13 @@
       "unsplash_query": "parliament building hall"
     },
     "c209b043": {
+      "draft_id": "c209b043",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122114213415558064",
       "title": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death",
       "summary": "The Nagoya District Court ordered the government to pay around ¥26 million ($161,000) in damages on Friday to the family of a Sri Lankan woman who died while in custody… The post Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death appeared first on DailyNews .",
       "source_name": "Daily News (Local)",
       "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "නාගෝසා අධිකරණයෙන් **යෙන් මිලියන 26ක** වන්දි නියෝගයක්: අත්අඩංගුවේදී මියගිය ශ්‍රී ලංකා කාන්තාවගේ පවුලට සාධාරණයක්",
-      "facebook_post": "ජපානයේ රඳවා තබා සිටියදී මියගිය ශ්‍රී ලංකා ජාතික තරුණියක වන රමාරි කුෂානි සඳමාලි (විශාල ආන්දෝලනයක් ඇති කළ නඩුවක මියගිය තැනැත්තිය) වෙනුවෙන් Nagoya District Court (නාගෝසා දිස්ත්‍රික් අධිකරණය) විසින් රජයට එරෙහිව ඓතිහාසික නඩු තීන්දුවක් ප්‍රකාශයට පත් කර තිබේ. ඒ අනුව ඇයගේ පවුලේ සාමාජිකයන්ට යෙන් මිලියන 26ක (ඇමරිකානු ඩොලර් 161,000කට ආසන්න මුදලක්) වන්දි මුදක් ගෙවන ලෙස අධිකරණය නියෝග කර ඇත.\n\nමෙම ඛේදනීය සිදුවීම සම්බන්ධයෙන් රජයේ බලධාරීන්ගේ වගකීම් විරහිතභාවය සහ අමානුෂික සැලකීම් දැඩි ලෙස විවේචනයට ලක් වූ අතර, සිරභාරයේ පසුවන විදේශීය පුරවැසියන්ගේ ආරක්ෂාව සහ මානව හිමිකම් සුරැකීම සම්බන්ධයෙන් ජපාන බලධාරීන්ට එරෙහිව එල්ල වූ දැඩි ජාත්‍යන්තර පීඩනය හමුවේ මෙම අධිකරණ තීරණය ලබා දී තිබේ.",
-      "caption": "ජපානයේ රඳවා තබා සිටියදී මියගිය ශ්‍රී ලංකා ජාතික තරුණියක වන රමාරි කුෂානි සඳමාලි (විශාල ආන්දෝලනයක් ඇති කළ නඩුවක මියගිය තැනැත්තිය) වෙනුවෙන් Nagoya District Court (නාගෝසා දිස්ත්‍රික් අධිකරණය) විසින් රජයට එරෙහිව ඓතිහාසික නඩු තීන්දුවක් ප්‍රකාශයට පත් කර තිබේ. ඒ අනුව ඇයගේ පවුලේ සාමාජිකයන්ට යෙන් මිලියන 26ක (ඇමරිකානු ඩොලර් 161,000කට ආසන්න මුදලක්) වන්දි මුදක් ගෙවන ලෙස අධිකරණය නියෝග කර ඇත.\n\nමෙම ඛේදනීය සිදුවීම සම්බන්ධයෙන් රජයේ බලධාරීන්ගේ වගකීම් විරහිතභාවය සහ අමානුෂික සැලකීම් දැඩි ලෙස විවේචනයට ලක් වූ අතර, සිරභාරයේ පසුවන විදේශීය පුරවැසියන්ගේ ආරක්ෂාව සහ මානව හිමිකම් සුරැකීම සම්බන්ධයෙන් ජපාන බලධාරීන්ට එරෙහිව එල්ල වූ දැඩි ජාත්‍යන්තර පීඩනය හමුවේ මෙම අධිකරණ තීරණය ලබා දී තිබේ.\n\n#NagoyaCourt #SriLankanDeath #JusticeLK #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nagoya_Station_-_View_from_the_Main_Building_in_Nagoya_Campus_of_Aichi_University_2022-6-29.jpg/1280px-Nagoya_Station_-_View_from_the_Main_Building_in_Nagoya_Campus_of_Aichi_University_2022-6-29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Judge_Tomoko_Akane%2C_President_of_the_International_Criminal_Court_-_20250319_EP-182157A_LD1_0179.jpg/1280px-Judge_Tomoko_Akane%2C_President_of_the_International_Criminal_Court_-_20250319_EP-182157A_LD1_0179.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1105,15 +1103,7 @@
       ],
       "person_query": "",
       "topic_query": "Nagoya court Japan",
-      "unsplash_query": "courtroom gavel justice",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "විදේශ රටක සිරභාරයේදී අහිමි වූ ශ්‍රී ලංකා පුරවැසියකුගේ ජීවිතයට යුක්තිය ඉල්ලා කළ නඩුවකින් ලැබුණු ඓතිහාසික ජයග්‍රහණයක්.",
-      "draft_id": "c209b043",
-      "created_at": "2026-12-12T06:02:09.844047+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 464,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAdBrHJYLC8m6M5E3bdP-tyRypWubXgACRhRrG9cQ6FSqKdAvGRWc3QEAAwIAA3cAAz0E",
-      "text_message_id": 465
+      "unsplash_query": "courtroom gavel justice"
     },
     "86768b5d": {
       "page": "voj",
