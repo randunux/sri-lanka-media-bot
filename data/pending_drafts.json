@@ -1,22 +1,5 @@
 {
   "drafts": {
-    "97a8f671": {
-      "draft_id": "97a8f671",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122114282547558064",
-      "title": "Immigration system exposed in cyber security breach",
-      "summary": "A vulnerability in a Sri Lankan immigration system may have left sensitive travel and personal information accessible to attackers, including details contained in thousands of repatriation and deportation applications. International technology publication Wired, citing findings by cybersecurity researcher Eaton Zveare, reported that Sri Lanka was among six countries whose passport, visa and immigration systems contained […]",
-      "source_name": "The Island (Local)",
-      "category": "tech",
-      "photo_candidates": [
-        "http://island.lk/wp-content/uploads/2026/12/Immigration-system.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Mcdelivery.JPG/1280px-Mcdelivery.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://pixabay.com/get/g502a1c1784811f290dbdcb546110f64bae72ae504d3748abcb9999654831358527f1f9c1afeefef0e1c7d3ccb0385d3ac3912a28e26905f92b8b59d08494c904_1280.jpg"
-      ],
-      "person_query": "Eaton Zveare",
-      "topic_query": "Cyber security breach",
-      "unsplash_query": "cyber security data breach"
-    },
     "cb5a1eea": {
       "draft_id": "cb5a1eea",
       "page": "voj",
@@ -1439,6 +1422,33 @@
       "photo_message_id": 624,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAnBrHZMcYJKKc3Zrp6MgAnIcwFtdNQACJxJrG9cQ8FQFePi41RnVYgEAAwIAA3cAAz0E",
       "text_message_id": 625
+    },
+    "7cd6cdb3": {
+      "page": "voj",
+      "title": "Advisory issued for severe lightning",
+      "summary": "Advisory issued for severe lightning Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "weather",
+      "color_preset": "breaking",
+      "card_headline": "දිවයින් පුරා ප්‍රදේශ කිහිපයකට **තද අකුණු අනතුරු ඇඟවීමක්** නිකුත් කෙරේ",
+      "facebook_post": "දිවයින පුරා පවතින සක්‍රීය කාලගුණ තත්ත්වය හේතුවෙන් ප්‍රදේශ කිහිපයකට තද අකුණු ඇතිවීමේ දැඩි අවදානමක් පවතින බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විශේෂ නිවේදනයක් නිකුත් කරමින් සඳහන් කරයි. අකුණු සහ ගිගුරුම් සහිත වැසි පවතින අවස්ථාවලදී එළිමහනේ හෝ ගස් යට රැඳී සිටීමෙන් වළකින ලෙසත්, විදුලි උපකරණ භාවිතයේදී වැඩි සැලකිල්ලක් දක්වන ලෙසත් බලධාරීන් මහජනතාවගෙන් ඉල්ලා සිටී. විශේෂයෙන්ම විවෘත භූමි සහ ජලාශ ආශ්‍රිතව ගැවසෙන පිරිස් මේ පිළිබඳව දැඩි අවධානයෙන් පසුවිය යුතු බවද කාලගුණ විද්‍යා දෙපාර්තමේන්තුව වැඩිදුරටත් අවධාරණය කරයි.",
+      "caption": "දිවයින පුරා පවතින සක්‍රීය කාලගුණ තත්ත්වය හේතුවෙන් ප්‍රදේශ කිහිපයකට තද අකුණු ඇතිවීමේ දැඩි අවදානමක් පවතින බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විශේෂ නිවේදනයක් නිකුත් කරමින් සඳහන් කරයි. අකුණු සහ ගිගුරුම් සහිත වැසි පවතින අවස්ථාවලදී එළිමහනේ හෝ ගස් යට රැඳී සිටීමෙන් වළකින ලෙසත්, විදුලි උපකරණ භාවිතයේදී වැඩි සැලකිල්ලක් දක්වන ලෙසත් බලධාරීන් මහජනතාවගෙන් ඉල්ලා සිටී. විශේෂයෙන්ම විවෘත භූමි සහ ජලාශ ආශ්‍රිතව ගැවසෙන පිරිස් මේ පිළිබඳව දැඩි අවධානයෙන් පසුවිය යුතු බවද කාලගුණ විද්‍යා දෙපාර්තමේන්තුව වැඩිදුරටත් අවධාරණය කරයි.\n\n#WeatherAlertLK #SriLankaWeather #SevereLightning #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Nivar_2020-11-25_0815Z.jpg/1280px-Nivar_2020-11-25_0815Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tropical_Cyclon_Nivar_%28MODIS_2020-11-28%29.jpg/1280px-Tropical_Cyclon_Nivar_%28MODIS_2020-11-28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tropical_Cyclone_Maha_%28MODIS_2019-11-06%29.jpg/1280px-Tropical_Cyclone_Maha_%28MODIS_2019-11-06%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Department of Meteorology Sri Lanka",
+      "unsplash_query": "lightning thunderstorm sky",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "7cd6cdb3",
+      "created_at": "2026-12-13T01:01:06.018970+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 626,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAnJrHaD9z6foEldU3ZR2wvpOVYEXjAACKxJrG9cQ8FSgnDxzm42cVgEAAwIAA3cAAz0E",
+      "text_message_id": 627
     }
   }
 }
