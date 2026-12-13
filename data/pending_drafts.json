@@ -1,22 +1,5 @@
 {
   "drafts": {
-    "57c978cc": {
-      "draft_id": "57c978cc",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122114285205558064",
-      "title": "Chinese restaurant in Colombo fined Rs. 168,000 over food labelling violations",
-      "summary": "A Chinese restaurant in Slave Island, Colombo, has been fined Rs. 168,000 following a raid conducted by Public Health Inspectors Continue Reading The post Chinese restaurant in Colombo fined Rs. 168,000 over food labelling violations appeared first on Newswire .",
-      "source_name": "NewsWire (Local)",
-      "category": "local_news",
-      "photo_candidates": [
-        "https://www.newswire.lk/wp-content/uploads/2026/12/1000024927.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Emblem_of_Colombo_Municipal_Council_01.svg/1280px-Emblem_of_Colombo_Municipal_Council_01.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Colombo_city_skyline_at_night.png/1280px-Colombo_city_skyline_at_night.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Colombo Municipal Council",
-      "unsplash_query": "Chinese restaurant food"
-    },
     "d6691840": {
       "draft_id": "d6691840",
       "page": "voj",
@@ -1528,6 +1511,33 @@
       "photo_message_id": 642,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAoJrHefB55pIqT8WR3X1rf2X2bgINwACRxJrG9cQ8FSrWaTvqMYTKgEAAwIAA3cAAz0E",
       "text_message_id": 643
+    },
+    "98b0aa8f": {
+      "page": "voj",
+      "title": "Sri Lanka’s economy is recovering, but its households are not",
+      "summary": "Sri Lanka’s economy is recovering, but its households are not Daily FT",
+      "source_name": "Daily FT",
+      "category": "business",
+      "color_preset": "business",
+      "card_headline": "ආර්ථිකය යථා තත්ත්වයට ආවත් **සාමාන්‍ය ජනතාවගේ ජීවන මට්ටම** තවමත් පහතින් පවතින්නේ ඇයි?",
+      "facebook_post": "ශ්‍රී ලංකාවේ මැක්‍රෝ ආර්ථික දර්ශක සහ විදේශ සංචිත යම් ප්‍රගතියක් පෙන්නුම් කළද, මෙරට සාමාන්‍ය ගෘහස්ථ පවුල්වල සැබෑ ආර්ථික මට්ටම තවමත් යථා තත්ත්වයට පත්ව නොමැති බව Daily FT වාර්තා කරයි. ගෝලීය ආයතන සහ IMF වැඩසටහන යටතේ ලැබී ඇති මූල්‍ය ස්ථාවරත්වය තවමත් ජනතාවගේ දෛනික ජීවන බර ලිහිල් කිරීමට සමත්ව නොමැති බව පෙනී යයි.\n\nInflation (උද්ධමනය) පාලනය වී තිබුණද, පසුගිය වසර කිහිපය තුළ දැවැන්ත ලෙස ඉහළ ගිය භාණ්ඩ හා සේවා මිල ගණන් ඒ ආකාරයෙන්ම පවතිද්දී සාමාන්‍ය ජනතාවගේ යථා ආදායම් වර්ධනය වී නොමැත. ඉහළ Tax බර සහ සේවා ගාස්තු හේතුවෙන් මධ්‍යම සහ අඩු ආදායම්ලාභී පවුල්වල Purchasing Power (මිලදී ගැනීමේ හැකියාව) තවදුරටත් අඩපණ වී තිබේ. රටේ මූල්‍ය දර්ශකවල ධනාත්මක වෙනස්කම් සිදු වුවද, එහි සැබෑ වාසිය සාමාන්‍ය පුරවැසියාගේ සාක්කුවට දැනෙන තෙක් ආර්ථික පුනර්ජීවනය පූර්ණ එකක් ලෙස සැලකිය නොහැකි බව ආර්ථික විද්‍යාඥයෝ පෙන්වා දෙති.",
+      "caption": "ශ්‍රී ලංකාවේ මැක්‍රෝ ආර්ථික දර්ශක සහ විදේශ සංචිත යම් ප්‍රගතියක් පෙන්නුම් කළද, මෙරට සාමාන්‍ය ගෘහස්ථ පවුල්වල සැබෑ ආර්ථික මට්ටම තවමත් යථා තත්ත්වයට පත්ව නොමැති බව Daily FT වාර්තා කරයි. ගෝලීය ආයතන සහ IMF වැඩසටහන යටතේ ලැබී ඇති මූල්‍ය ස්ථාවරත්වය තවමත් ජනතාවගේ දෛනික ජීවන බර ලිහිල් කිරීමට සමත්ව නොමැති බව පෙනී යයි.\n\nInflation (උද්ධමනය) පාලනය වී තිබුණද, පසුගිය වසර කිහිපය තුළ දැවැන්ත ලෙස ඉහළ ගිය භාණ්ඩ හා සේවා මිල ගණන් ඒ ආකාරයෙන්ම පවතිද්දී සාමාන්‍ය ජනතාවගේ යථා ආදායම් වර්ධනය වී නොමැත. ඉහළ Tax බර සහ සේවා ගාස්තු හේතුවෙන් මධ්‍යම සහ අඩු ආදායම්ලාභී පවුල්වල Purchasing Power (මිලදී ගැනීමේ හැකියාව) තවදුරටත් අඩපණ වී තිබේ. රටේ මූල්‍ය දර්ශකවල ධනාත්මක වෙනස්කම් සිදු වුවද, එහි සැබෑ වාසිය සාමාන්‍ය පුරවැසියාගේ සාක්කුවට දැනෙන තෙක් ආර්ථික පුනර්ජීවනය පූර්ණ එකක් ලෙස සැලකිය නොහැකි බව ආර්ථික විද්‍යාඥයෝ පෙන්වා දෙති.\n\n#SriLankaEconomy #EconomicRecovery #DailyFT #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/25/Sri_lanka2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg/1280px-20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/20160122_Sri_Lanka_3637%2B2-5_Colombo_sRGB_%2825470224160%29.jpg/1280px-20160122_Sri_Lanka_3637%2B2-5_Colombo_sRGB_%2825470224160%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Central Bank Sri Lanka",
+      "unsplash_query": "economy finance money",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "මහ ආර්ථික දර්ශක යහපත් වුවද සාමාන්‍ය පවුල්වල ජීවන වියදම් බර අඩු නොවීම ජනතාවගේ දෛනික පැවැත්මට සෘජුවම බලපාන බැවිනි.",
+      "draft_id": "98b0aa8f",
+      "created_at": "2026-12-13T06:16:12.494602+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 644,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAoRrHerWX7zSbRrZClxprrhOOshgKQACSBJrG9cQ8FSludNNMG-qUQEAAwIAA3cAAz0E",
+      "text_message_id": 645
     }
   }
 }
