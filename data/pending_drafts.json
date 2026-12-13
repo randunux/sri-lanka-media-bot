@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "46f2a45b": {
-      "page": "voj",
-      "title": "Lankan passport data exposed in cyber flaw",
-      "summary": "Sri Lanka is among six countries whose border and immigration systems were found to have serious security vulnerabilities potentially exposing sensitive personal information, according to international technology publication WIRED. The vulnerabilities were uncovered in systems operated by Sri Lanka, Nigeria, Ethiopia, Ghana, Fiji and Zambia by cybersecurity researcher Eaton Zveare, who presented his findings at […]",
-      "source_name": "The Island (Local)",
-      "category": "tech",
-      "color_preset": "tech",
-      "card_headline": "ලංකාවේ ආගමන විගමන පද්ධතියේ **තොරතුරු 40,000ක්** අනාරක්ෂිත කළ Cyber දෝෂයක් හෙළිවෙයි",
-      "facebook_post": "ශ්‍රී ලංකාවේ ආගමන හා විගමන පද්ධතිය තුළ පැවති බරපතළ Cyber ආරක්ෂණ දෝෂයක් හේතුවෙන් පුද්ගලයින් 40,000කගේ සංවේදී තොරතුරු අනාරක්ෂිත තත්ත්වයට පත්ව තිබූ බව ජාත්‍යන්තර තාක්ෂණික සඟරාවක් වන WIRED අනාවරණය කරයි. පසුගිය බ්‍රහස්පතින්දා ලන්ඩන් නුවර පැවති Black Hat Europe ආරක්ෂණ සමුළුවේදී Cybersecurity පර්යේෂක Eaton Zveare විසින් මෙම විමර්ශන වාර්තාව ප්‍රසිද්ධියට පත් කර තිබේ.\n\nමෙම දෝෂය ශ්‍රී ලංකාවේ Readmission Case Management System (RCMS) පද්ධතියට සෘජුවම බලපා ඇති අතර, පුද්ගලයින් පිටුවහල් කිරීම් සහ නැවත ගෙන්වා ගැනීමේ අයදුම්පත්වල අඩංගු ගමන් බලපත්‍ර අංක, ආගමන නීති උල්ලංඝනය කිරීම් මෙන්ම ඇතැම් ඇඟිලි සලකුණු (Fingerprints) ද අනාවරණය වීමේ අවදානමකට ලක්ව තිබුණි. ශ්‍රී ලංකාවට අමතරව නයිජීරියාව සහ ඉතියෝපියාව ඇතුළු රටවල් හයක ද මෙවැනි දුර්වලතා හඳුනාගෙන ඇති අතර, ඒ හරහා OpenAI ප්‍රධානී Sam Altman ඇතුළු ප්‍රබල පුද්ගලයින්ගේ දත්ත ද අනතුරේ වැටී තිබූ බව වාර්තා වේ.\n\nඅදාළ ආරක්ෂණ දෝෂය මේ වන විට නිවැරදි කර ඇති බව ප්‍රකාශ වුවද, මීට පෙර හැකර්වරුන් (Hackers) ශ්‍රී ලංකා පද්ධතියට ඇතුළු වූ බවට සාක්ෂි හමුවී ඇති බව පර්යේෂකයා පෙන්වා දෙයි. කිසියම් තොරතුරක් සොරකම් කර ඇත්ද නැතහොත් තොරතුරු අනාවරණය වූවන්ට ඒ පිළිබඳ දැනුම් දෙනවාද යන්න මෙතෙක් පැහැදිලි නොමැති අතර, ආගමන විගමන දෙපාර්තමේන්තුව හෝ Sri Lanka CERT මේ පිළිබඳ විමසීම්වලට මෙතෙක් ප්‍රතිචාර දක්වා නොමැත.",
-      "caption": "ශ්‍රී ලංකාවේ ආගමන හා විගමන පද්ධතිය තුළ පැවති බරපතළ Cyber ආරක්ෂණ දෝෂයක් හේතුවෙන් පුද්ගලයින් 40,000කගේ සංවේදී තොරතුරු අනාරක්ෂිත තත්ත්වයට පත්ව තිබූ බව ජාත්‍යන්තර තාක්ෂණික සඟරාවක් වන WIRED අනාවරණය කරයි. පසුගිය බ්‍රහස්පතින්දා ලන්ඩන් නුවර පැවති Black Hat Europe ආරක්ෂණ සමුළුවේදී Cybersecurity පර්යේෂක Eaton Zveare විසින් මෙම විමර්ශන වාර්තාව ප්‍රසිද්ධියට පත් කර තිබේ.\n\nමෙම දෝෂය ශ්‍රී ලංකාවේ Readmission Case Management System (RCMS) පද්ධතියට සෘජුවම බලපා ඇති අතර, පුද්ගලයින් පිටුවහල් කිරීම් සහ නැවත ගෙන්වා ගැනීමේ අයදුම්පත්වල අඩංගු ගමන් බලපත්‍ර අංක, ආගමන නීති උල්ලංඝනය කිරීම් මෙන්ම ඇතැම් ඇඟිලි සලකුණු (Fingerprints) ද අනාවරණය වීමේ අවදානමකට ලක්ව තිබුණි. ශ්‍රී ලංකාවට අමතරව නයිජීරියාව සහ ඉතියෝපියාව ඇතුළු රටවල් හයක ද මෙවැනි දුර්වලතා හඳුනාගෙන ඇති අතර, ඒ හරහා OpenAI ප්‍රධානී Sam Altman ඇතුළු ප්‍රබල පුද්ගලයින්ගේ දත්ත ද අනතුරේ වැටී තිබූ බව වාර්තා වේ.\n\nඅදාළ ආරක්ෂණ දෝෂය මේ වන විට නිවැරදි කර ඇති බව ප්‍රකාශ වුවද, මීට පෙර හැකර්වරුන් (Hackers) ශ්‍රී ලංකා පද්ධතියට ඇතුළු වූ බවට සාක්ෂි හමුවී ඇති බව පර්යේෂකයා පෙන්වා දෙයි. කිසියම් තොරතුරක් සොරකම් කර ඇත්ද නැතහොත් තොරතුරු අනාවරණය වූවන්ට ඒ පිළිබඳ දැනුම් දෙනවාද යන්න මෙතෙක් පැහැදිලි නොමැති අතර, ආගමන විගමන දෙපාර්තමේන්තුව හෝ Sri Lanka CERT මේ පිළිබඳ විමසීම්වලට මෙතෙක් ප්‍රතිචාර දක්වා නොමැත.\n\n#CyberSecurityLK #DataBreach #SriLankaImmigration #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "http://island.lk/wp-content/uploads/2026/12/Lankan-passport.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg/1280px-Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://upload.wikimedia.org/wikipedia/commons/a/aa/Wade_Foster%2C_Jack_Altman%2C_%26_Sam_Altman_%2852530311472%29_%284x5_cropped_on_Jack%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-      ],
-      "person_query": "Sam Altman",
-      "topic_query": "Cybersecurity Data Breach",
-      "unsplash_query": "cyber security data",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "ශ්‍රී ලාංකික පුරවැසියන්ගේ ගමන් බලපත්‍ර සහ ජීවමිතික ඇඟිලි සලකුණු රාජ්‍ය පද්ධතිය තුළ මෙලෙස අනාරක්ෂිත වීම බරපතළ ඛේදවාචකයකි.",
-      "draft_id": "46f2a45b",
-      "created_at": "2026-12-13T07:46:52.514382+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 654,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAo5rHgABFsPRTNOdZEFzgs6ktZKwgNEAAv0faxuKtPFUaYfb_G22R9gBAAMCAAN3AAM9BA",
-      "text_message_id": 655
-    },
     "4b449f6e": {
       "page": "voj",
       "title": "CIABOC probes Rs. 10m cheques in Siriliya Saviya case",
@@ -1619,6 +1592,33 @@
       "photo_message_id": 772,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAwRrHo12PxsXZeaLRX0DYlFo02pbdwACTSRrG4q08VReqBB1x8qkagEAAwIAA3cAAz0E",
       "text_message_id": 773
+    },
+    "b5dcf2be": {
+      "page": "voj",
+      "title": "Festive season crackdown: CAA conducts 1,597 raids, imposes Rs. 8.84mn in fines",
+      "summary": "The Consumer Affairs Authority (CAA) has conducted 1,597 raids across the country within 20 days as part of a special Continue Reading The post Festive season crackdown: CAA conducts 1,597 raids, imposes Rs. 8.84mn in fines appeared first on Newswire .",
+      "source_name": "NewsWire (Local)",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "උත්සව සමයේ **පාරිභෝගික අධිකාරිය වැටලීම් 1,597ක්** සිදුකර රුපියල් මිලියන 8.84ක දඩ අයකරයි",
+      "facebook_post": "නත්තල් සහ අලුත් අවුරුදු උත්සව සමය වෙනුවෙන් පාරිභෝගික ජනතාව සුරක්ෂිත කිරීමේ විශේෂ වැඩසටහන යටතේ දිවයින පුරා වැටලීම් 1,597ක් සිදු කිරීමට පාරිභෝගික කටයුතු පිළිබඳ අධිකාරිය (CAA) පියවර ගෙන තිබේ. නොවැම්බර් 23 වැනිදා සිට දෙසැම්බර් 12 වැනිදා දක්වා කාලය තුළ සිදු කළ මෙම පරීක්ෂාවන්හිදී වෙළෙඳුන් 1,263 දෙනෙකු නීතිය උල්ලංඝනය කර ඇති බව හඳුනාගෙන ඇත.\n\nඅදාළ නීති විරෝධී ක්‍රියාවලට සම්බන්ධ වෙළෙඳුන්ට එරෙහිව නඩු 993ක් පවරා ඇති අතර, අධිකරණ ක්‍රියාමාර්ග ඔස්සේ අවසන් වූ නඩු 932කදී රුපියල් මිලියන 8.84ක දඩ මුදලක් අය කර ගැනීමට ද කටයුතු කර තිබේ. වැඩි මිලට භාණ්ඩ අලෙවි කිරීම, කල්ඉකුත් වූ භාණ්ඩ ළඟ තබා ගැනීම, මිල දර්ශන ප්‍රදර්ශනය නොකිරීම සහ ව්‍යාජ වට්ටම් ලබා දීම ඇතුළු චෝදනා රැසක් මුල් කරගනිමින් Supermarkets, ඖෂධසැල් සහ ඇඳුම් වෙළෙඳසැල් ආදී ස්ථාන රැසක් පරීක්ෂාවට ලක් කර ඇත.\n\nලබන 2027 ජනවාරි 15 වැනිදා දක්වා මෙම විශේෂ මෙහෙයුම ක්‍රියාත්මක වන අතර, පාරිභෝගිකයින්ට සිදුවන අසාධාරණයන් පිළිබඳව 1977 ක්ෂණික ඇමතුම් අංකය ඔස්සේ පාරිභෝගික අධිකාරිය වෙත පැමිණිලි ඉදිරිපත් කළ හැකිය.",
+      "caption": "නත්තල් සහ අලුත් අවුරුදු උත්සව සමය වෙනුවෙන් පාරිභෝගික ජනතාව සුරක්ෂිත කිරීමේ විශේෂ වැඩසටහන යටතේ දිවයින පුරා වැටලීම් 1,597ක් සිදු කිරීමට පාරිභෝගික කටයුතු පිළිබඳ අධිකාරිය (CAA) පියවර ගෙන තිබේ. නොවැම්බර් 23 වැනිදා සිට දෙසැම්බර් 12 වැනිදා දක්වා කාලය තුළ සිදු කළ මෙම පරීක්ෂාවන්හිදී වෙළෙඳුන් 1,263 දෙනෙකු නීතිය උල්ලංඝනය කර ඇති බව හඳුනාගෙන ඇත.\n\nඅදාළ නීති විරෝධී ක්‍රියාවලට සම්බන්ධ වෙළෙඳුන්ට එරෙහිව නඩු 993ක් පවරා ඇති අතර, අධිකරණ ක්‍රියාමාර්ග ඔස්සේ අවසන් වූ නඩු 932කදී රුපියල් මිලියන 8.84ක දඩ මුදලක් අය කර ගැනීමට ද කටයුතු කර තිබේ. වැඩි මිලට භාණ්ඩ අලෙවි කිරීම, කල්ඉකුත් වූ භාණ්ඩ ළඟ තබා ගැනීම, මිල දර්ශන ප්‍රදර්ශනය නොකිරීම සහ ව්‍යාජ වට්ටම් ලබා දීම ඇතුළු චෝදනා රැසක් මුල් කරගනිමින් Supermarkets, ඖෂධසැල් සහ ඇඳුම් වෙළෙඳසැල් ආදී ස්ථාන රැසක් පරීක්ෂාවට ලක් කර ඇත.\n\nලබන 2027 ජනවාරි 15 වැනිදා දක්වා මෙම විශේෂ මෙහෙයුම ක්‍රියාත්මක වන අතර, පාරිභෝගිකයින්ට සිදුවන අසාධාරණයන් පිළිබඳව 1977 ක්ෂණික ඇමතුම් අංකය ඔස්සේ පාරිභෝගික අධිකාරිය වෙත පැමිණිලි ඉදිරිපත් කළ හැකිය.\n\n#ConsumerAffairs #CAASriLanka #FestiveSeasonLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_4891.jpeg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sri_Lankan_economic_crisis_2022.jpg/1280px-Sri_Lankan_economic_crisis_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/India_Sri_Lanka_Locator.svg/1280px-India_Sri_Lanka_Locator.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Consumer Affairs Authority Sri Lanka",
+      "unsplash_query": "supermarket shopping market",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "උත්සව සමයේදී වෙළෙඳුන් අසාධාරණ ලෙස මිල ඉහළ දැමීම සහ බාල භාණ්ඩ අලෙවි කිරීම සාමාන්‍ය ජනතාවගේ මුදල් පසුම්බියට සහ සෞඛ්‍යයට සෘජුවම බලපායි.",
+      "draft_id": "b5dcf2be",
+      "created_at": "2026-12-13T18:02:20.072043+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 774,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAwZrHpBXwrYP619gDOfPP2l5VNEhXwACXiRrG4q08VQHXkzJ45G4qAEAAwIAA3cAAz0E",
+      "text_message_id": 775
     }
   }
 }
