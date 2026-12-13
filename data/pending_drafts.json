@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "91f9db09": {
-      "page": "voj",
-      "title": "Heavy traffic reported on several roads in Colombo",
-      "summary": "Heavy traffic reported on several roads in Colombo Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "කොළඹ ප්‍රධාන මාර්ග කිහිපයක **දැඩි රථවාහන තදබදයක්** හටගනී",
-      "facebook_post": "කොළඹ නගරයේ ප්‍රධාන මාර්ග කිහිපයක මේ වන විට දැඩි රථවාහන තදබදයක් හටගෙන ඇති බව වාර්තා වේ. අධික වාහන සංඛ්‍යාවක් ගමන් කිරීම සහ ප්‍රධාන ප්‍රවේශ මාර්ගවල පවතින තදබදය හමුවේ මෙම තත්ත්වය නිර්මාණය වී තිබේ.\n\nමේ හේතුවෙන් එම මාර්ග භාවිත කරන රියදුරන්ට සහ මගීන්ට විකල්ප මාර්ග භාවිත කරන ලෙස පොලිසිය උපදෙස් දෙයි. විශේෂයෙන්ම කාර්යබහුල වේලාවන්හිදී සිදුවන අපහසුතාවන් අවම කර ගැනීමට විමසිලිමත් වන ලෙසද දැනුම් දෙනු ලැබේ.",
-      "caption": "කොළඹ නගරයේ ප්‍රධාන මාර්ග කිහිපයක මේ වන විට දැඩි රථවාහන තදබදයක් හටගෙන ඇති බව වාර්තා වේ. අධික වාහන සංඛ්‍යාවක් ගමන් කිරීම සහ ප්‍රධාන ප්‍රවේශ මාර්ගවල පවතින තදබදය හමුවේ මෙම තත්ත්වය නිර්මාණය වී තිබේ.\n\nමේ හේතුවෙන් එම මාර්ග භාවිත කරන රියදුරන්ට සහ මගීන්ට විකල්ප මාර්ග භාවිත කරන ලෙස පොලිසිය උපදෙස් දෙයි. විශේෂයෙන්ම කාර්යබහුල වේලාවන්හිදී සිදුවන අපහසුතාවන් අවම කර ගැනීමට විමසිලිමත් වන ලෙසද දැනුම් දෙනු ලැබේ.\n\n#ColomboTraffic #TrafficUpdateLK #SriLankaNews #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://upload.wikimedia.org/wikipedia/commons/2/25/22_boeing_772_app_cmb.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Colombo.Express.wmt.jpg/1280px-Colombo.Express.wmt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/25_Feb_2011_Colombo_Kilmore_looking_north.jpg/1280px-25_Feb_2011_Colombo_Kilmore_looking_north.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Colombo Traffic",
-      "unsplash_query": "traffic jam city",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "91f9db09",
-      "created_at": "2026-12-12T20:16:28.687616+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 616,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAmhrHV5HIDvZ8WCCrGE1O8uwlKIePAACGRZrG9cQ6FSvqXLZv5tBNQEAAwIAA3cAAz0E",
-      "text_message_id": 617
-    },
     "7c48326d": {
       "page": "voj",
       "title": "Kamindu Mendis doubtful for first ODI against India",
@@ -1618,6 +1591,33 @@
       "photo_message_id": 734,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAt5rHlRxhaA07BKtxh8KoRl_GFYX4gACdiJrG4q08VRwLf3NFJd9lQEAAwIAA3cAAz0E",
       "text_message_id": 735
+    },
+    "143b448c": {
+      "page": "voj",
+      "title": "Army to the rescue in landslide-hit village",
+      "summary": "Army to the rescue in landslide-hit village The Sunday Times, Sri Lanka",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "category": "weather",
+      "color_preset": "breaking",
+      "card_headline": "නායගිය ගම්මානයේ පිරිස බේරාගැනීමට **යුද හමුදා සෙබළුන්** හදිසි මෙහෙයුමක",
+      "facebook_post": "අධික වර්ෂාපතනය හේතුවෙන් නායයෑමට ලක්වූ ගම්මානයේ සිරවී සිටින ජනතාව මුදාගැනීම සඳහා යුද හමුදාව විසින් විශේෂ හදිසි Search and Rescue (සෙවුම් සහ මුදාගැනීමේ) මෙහෙයුමක් ආරම්භ කර තිබේ. අයහපත් කාලගුණයත් සමඟ පස් කඳු කඩා වැටීම හේතුවෙන් ගමනාගමන මාර්ග පද්ධතියට හානි සිදුවී ඇති අතර, පීඩාවට පත් ප්‍රදේශ වෙත ළඟාවීම ද දැඩි අභියෝගාත්මක වී ඇත.\n\nආපදාවට ලක්වූ ප්‍රදේශවාසීන්ට අත්‍යවශ්‍ය සහන සැලසීම සහ අවදානම් කලාපවල සිටින පිරිස් සුරක්ෂිත ස්ථාන වෙත යොමු කිරීම සඳහා විශේෂ හමුදා කණ්ඩායම් යොදවා තිබේ. ඉදිරි පැය කිහිපය තුළ නායයෑම් අවදානම තවදුරටත් පැවතිය හැකි බැවින් ප්‍රදේශවාසීන්ට අතිශය විමසිල්ලෙන් පසුවන ලෙස Disaster Management (ආපදා කළමනාකරණ) අංශ වැඩිදුරටත් දැනුම් දෙයි.",
+      "caption": "අධික වර්ෂාපතනය හේතුවෙන් නායයෑමට ලක්වූ ගම්මානයේ සිරවී සිටින ජනතාව මුදාගැනීම සඳහා යුද හමුදාව විසින් විශේෂ හදිසි Search and Rescue (සෙවුම් සහ මුදාගැනීමේ) මෙහෙයුමක් ආරම්භ කර තිබේ. අයහපත් කාලගුණයත් සමඟ පස් කඳු කඩා වැටීම හේතුවෙන් ගමනාගමන මාර්ග පද්ධතියට හානි සිදුවී ඇති අතර, පීඩාවට පත් ප්‍රදේශ වෙත ළඟාවීම ද දැඩි අභියෝගාත්මක වී ඇත.\n\nආපදාවට ලක්වූ ප්‍රදේශවාසීන්ට අත්‍යවශ්‍ය සහන සැලසීම සහ අවදානම් කලාපවල සිටින පිරිස් සුරක්ෂිත ස්ථාන වෙත යොමු කිරීම සඳහා විශේෂ හමුදා කණ්ඩායම් යොදවා තිබේ. ඉදිරි පැය කිහිපය තුළ නායයෑම් අවදානම තවදුරටත් පැවතිය හැකි බැවින් ප්‍රදේශවාසීන්ට අතිශය විමසිල්ලෙන් පසුවන ලෙස Disaster Management (ආපදා කළමනාකරණ) අංශ වැඩිදුරටත් දැනුම් දෙයි.\n\n#SriLankaWeather #LandslideAlert #SriLankaArmy #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://pixabay.com/get/gdd6d9fa6f6ea74d219731616ee2785d1c3af864192b2cea7bac6cb2a7f20deab6a62a9f49662249a07cd2e94db2a3cc155bc11d557fe5557231b88ed308cac85_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Army Rescue Landslide",
+      "unsplash_query": "landslide rescue army",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "ගංවතුර සහ නායයෑම් අවදානම් හමුවේ ගම්මාන පිටින් අවතැන්වන ජනතාවගේ ආරක්ෂාව සහ ක්ෂණික සහන සැලසීමේ කාර්යක්ෂමතාව පිළිබඳව සංවේදී මහජන අවධානයක් යොමුවන බැවිනි.",
+      "draft_id": "143b448c",
+      "created_at": "2026-12-13T14:01:31.164395+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 736,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAuBrHlfmEIZVzOh-NwerAAHLJpRQCRkAAoAiaxuKtPFUqpe7mUQmP8kBAAMCAAN3AAM9BA",
+      "text_message_id": 737
     }
   }
 }
