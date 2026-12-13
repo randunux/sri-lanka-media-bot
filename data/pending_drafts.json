@@ -1,58 +1,5 @@
 {
   "drafts": {
-    "7cd6cdb3": {
-      "page": "voj",
-      "title": "Advisory issued for severe lightning",
-      "summary": "Advisory issued for severe lightning Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "weather",
-      "color_preset": "breaking",
-      "card_headline": "දිවයින් පුරා ප්‍රදේශ කිහිපයකට **තද අකුණු අනතුරු ඇඟවීමක්** නිකුත් කෙරේ",
-      "facebook_post": "දිවයින පුරා පවතින සක්‍රීය කාලගුණ තත්ත්වය හේතුවෙන් ප්‍රදේශ කිහිපයකට තද අකුණු ඇතිවීමේ දැඩි අවදානමක් පවතින බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විශේෂ නිවේදනයක් නිකුත් කරමින් සඳහන් කරයි. අකුණු සහ ගිගුරුම් සහිත වැසි පවතින අවස්ථාවලදී එළිමහනේ හෝ ගස් යට රැඳී සිටීමෙන් වළකින ලෙසත්, විදුලි උපකරණ භාවිතයේදී වැඩි සැලකිල්ලක් දක්වන ලෙසත් බලධාරීන් මහජනතාවගෙන් ඉල්ලා සිටී. විශේෂයෙන්ම විවෘත භූමි සහ ජලාශ ආශ්‍රිතව ගැවසෙන පිරිස් මේ පිළිබඳව දැඩි අවධානයෙන් පසුවිය යුතු බවද කාලගුණ විද්‍යා දෙපාර්තමේන්තුව වැඩිදුරටත් අවධාරණය කරයි.",
-      "caption": "දිවයින පුරා පවතින සක්‍රීය කාලගුණ තත්ත්වය හේතුවෙන් ප්‍රදේශ කිහිපයකට තද අකුණු ඇතිවීමේ දැඩි අවදානමක් පවතින බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විශේෂ නිවේදනයක් නිකුත් කරමින් සඳහන් කරයි. අකුණු සහ ගිගුරුම් සහිත වැසි පවතින අවස්ථාවලදී එළිමහනේ හෝ ගස් යට රැඳී සිටීමෙන් වළකින ලෙසත්, විදුලි උපකරණ භාවිතයේදී වැඩි සැලකිල්ලක් දක්වන ලෙසත් බලධාරීන් මහජනතාවගෙන් ඉල්ලා සිටී. විශේෂයෙන්ම විවෘත භූමි සහ ජලාශ ආශ්‍රිතව ගැවසෙන පිරිස් මේ පිළිබඳව දැඩි අවධානයෙන් පසුවිය යුතු බවද කාලගුණ විද්‍යා දෙපාර්තමේන්තුව වැඩිදුරටත් අවධාරණය කරයි.\n\n#WeatherAlertLK #SriLankaWeather #SevereLightning #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Nivar_2020-11-25_0815Z.jpg/1280px-Nivar_2020-11-25_0815Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tropical_Cyclon_Nivar_%28MODIS_2020-11-28%29.jpg/1280px-Tropical_Cyclon_Nivar_%28MODIS_2020-11-28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tropical_Cyclone_Maha_%28MODIS_2019-11-06%29.jpg/1280px-Tropical_Cyclone_Maha_%28MODIS_2019-11-06%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Department of Meteorology Sri Lanka",
-      "unsplash_query": "lightning thunderstorm sky",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "7cd6cdb3",
-      "created_at": "2026-12-13T01:01:06.018970+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 626,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAnJrHaD9z6foEldU3ZR2wvpOVYEXjAACKxJrG9cQ8FSgnDxzm42cVgEAAwIAA3cAAz0E",
-      "text_message_id": 627
-    },
-    "247af612": {
-      "page": "voj",
-      "title": "Sri Lanka Intensifies Crackdown on Cybercrime, Over 1,450 Foreign Nationals Arrested",
-      "summary": "Sri Lanka Intensifies Crackdown on Cybercrime, Over 1,450 Foreign Nationals Arrested Newsfirst.",
-      "source_name": "Newsfirst.",
-      "category": "law",
-      "color_preset": "default",
-      "card_headline": "ශ්‍රී ලංකාවේ Cybercrime මෙහෙයුම් සැරවෙයි: **විදේශිකයින් 1,450කට වැඩි පිරිසක්** අත්අඩංගුවට",
-      "facebook_post": "ශ්‍රී ලංකාව තුළ සංවිධානාත්මකව ක්‍රියාත්මක වන Cybercrime සහ ඩිජිටල් මූල්‍ය ජාවාරම් මර්දනය කිරීම සඳහා ආරක්ෂක අංශ ආරම්භ කළ දැවැන්ත මෙහෙයුම් හමුවේ මේ වන විට විදේශිකයින් 1,450කට වැඩි පිරිසක් අත්අඩංගුවට ගෙන තිබේ. දිවයිනේ ප්‍රදේශ රැසක පිහිටි සුඛෝපභෝගී නිවාස සහ සංචාරක නිකේතන වටලමින් මෙම පිරිස අත්අඩංගුවට ගෙන ඇත්තේ අන්තර්ජාලය ඔස්සේ ජාත්‍යන්තර මට්ටමින් සිදුකරන මූල්‍ය වංචා සම්බන්ධයෙනි.\n\nමෙලෙස අත්අඩංගුවට පත්වූවන් අතරින් වැඩිපිරිසක් Tourist Visa මත මෙරටට පැමිණ විදේශීය වැසියන් ඉලක්ක කරගනිමින් ජාලගත මූල්‍ය වංචාවල නිරත වූවන් බවට විමර්ශනවලදී අනාවරණය වී ඇත. ජාවාරම්කරුවන් භාවිත කළ පරිගණක, ජංගම දුරකථන ඇතුළු ඩිජිටල් උපාංග රැසක් ද පොලිස් භාරයට ගෙන ඇති අතර, සිද්ධිය සම්බන්ධයෙන් පරිගණක අපරාධ විමර්ශන කොට්ඨාසය සහ ආගමන විගමන දෙපාර්තමේන්තුව එක්ව වැඩිදුර විමර්ශන මෙහෙයවයි.",
-      "caption": "ශ්‍රී ලංකාව තුළ සංවිධානාත්මකව ක්‍රියාත්මක වන Cybercrime සහ ඩිජිටල් මූල්‍ය ජාවාරම් මර්දනය කිරීම සඳහා ආරක්ෂක අංශ ආරම්භ කළ දැවැන්ත මෙහෙයුම් හමුවේ මේ වන විට විදේශිකයින් 1,450කට වැඩි පිරිසක් අත්අඩංගුවට ගෙන තිබේ. දිවයිනේ ප්‍රදේශ රැසක පිහිටි සුඛෝපභෝගී නිවාස සහ සංචාරක නිකේතන වටලමින් මෙම පිරිස අත්අඩංගුවට ගෙන ඇත්තේ අන්තර්ජාලය ඔස්සේ ජාත්‍යන්තර මට්ටමින් සිදුකරන මූල්‍ය වංචා සම්බන්ධයෙනි.\n\nමෙලෙස අත්අඩංගුවට පත්වූවන් අතරින් වැඩිපිරිසක් Tourist Visa මත මෙරටට පැමිණ විදේශීය වැසියන් ඉලක්ක කරගනිමින් ජාලගත මූල්‍ය වංචාවල නිරත වූවන් බවට විමර්ශනවලදී අනාවරණය වී ඇත. ජාවාරම්කරුවන් භාවිත කළ පරිගණක, ජංගම දුරකථන ඇතුළු ඩිජිටල් උපාංග රැසක් ද පොලිස් භාරයට ගෙන ඇති අතර, සිද්ධිය සම්බන්ධයෙන් පරිගණක අපරාධ විමර්ශන කොට්ඨාසය සහ ආගමන විගමන දෙපාර්තමේන්තුව එක්ව වැඩිදුර විමර්ශන මෙහෙයවයි.\n\n#CybercrimeLK #SriLankaPolice #CrimeNewsLK #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ratified_Convention_on_Cybercrime.svg/1280px-Ratified_Convention_on_Cybercrime.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://pixabay.com/get/gda75c02602e7615f9df57a86d1ea8110d9373e29ca8bf0efa9771e743307c7af5339c7298f58389442a8b9e729c03032a864fa71ea7675e785bc70d70f91659e_1280.jpg"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka Police Cybercrime",
-      "unsplash_query": "cybercrime police arrest",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "සංචාරක වීසා මත පැමිණෙන විදේශිකයන් මෙරට තුළ සංවිධානාත්මක සයිබර් ජාවාරම්වල නිරත වීම ජාතික ආරක්ෂාවට මෙන්ම රටේ තොරතුරු තාක්ෂණික ක්ෂේත්‍රයේ විශ්වාසනීයත්වයට ද දැඩි තර්ජනයකි.",
-      "draft_id": "247af612",
-      "created_at": "2026-12-13T05:01:06.320895+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 628,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAnRrHdk8eN_avWFRI2Hs4yZaJi_yOgACNRJrG9cQ8FSGycKPQi0WzQEAAwIAA3cAAz0E",
-      "text_message_id": 629
-    },
     "75bcf566": {
       "page": "voj",
       "title": "මත්ද්‍රව්‍ය කිලෝ 10කට අධික ප්‍රමාණයක් සමග පස්දෙනෙකු අත්අඩංගුවට",
@@ -1618,6 +1565,60 @@
       "photo_message_id": 744,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAuhrHmJucWQAASlvWBvL3rGKd_ZAuCEAAuMiaxuKtPFUUAq6JlUpgtoBAAMCAAN3AAM9BA",
       "text_message_id": 745
+    },
+    "6a35d8f4": {
+      "page": "voj",
+      "title": "Malaysian woman held in Sri Lanka over drugs hidden in chocolate, coffee packets",
+      "summary": "Malaysian woman held in Sri Lanka over drugs hidden in chocolate, coffee packets Free Malaysia Today",
+      "source_name": "Free Malaysia Today",
+      "category": "law",
+      "color_preset": "default",
+      "card_headline": "චොකලට් සහ කෝපි පැකට්වල හැංගූ මත්ද්‍රව්‍ය සමඟ **මැලේසියානු කාන්තාවක්** ශ්‍රී ලංකාවේදී අත්අඩංගුවට",
+      "facebook_post": "චොකලට් සහ කෝපි පැකට් තුළ සූක්ෂ්ම ලෙස සඟවා තිබූ මත්ද්‍රව්‍ය තොගයක් සමඟ මැලේසියානු ජාතික කාන්තාවක ශ්‍රී ලංකාවේදී අත්අඩංගුවට ගෙන තිබේ. ගුවන්තොටුපොළ පරීක්ෂාවකදී මෙම සැකකාරිය කොටුකර ගෙන ඇති අතර, අදාළ මත්ද්‍රව්‍යවල ප්‍රමාණය සහ වටිනාකම පිළිබඳව ඉදිරි විමර්ශන ක්‍රියාත්මක වේ. විදේශයන්හි සිට ශ්‍රී ලංකාවට මත්ද්‍රව්‍ය ජාවාරම් කිරීමේ ජාලයන් මැඩපැවැත්වීම සඳහා ආරක්ෂක අංශ සෝදිසි මෙහෙයුම් තර කර ඇති අතර, අත්අඩංගුවට ගත් සැකකාරිය සම්බන්ධයෙන් වැඩිදුර ප්‍රශ්න කිරීම් සිදුකෙරේ. විමර්ශන කටයුතු අවසන් වීමෙන් පසුව ඇය අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිතය.",
+      "caption": "චොකලට් සහ කෝපි පැකට් තුළ සූක්ෂ්ම ලෙස සඟවා තිබූ මත්ද්‍රව්‍ය තොගයක් සමඟ මැලේසියානු ජාතික කාන්තාවක ශ්‍රී ලංකාවේදී අත්අඩංගුවට ගෙන තිබේ. ගුවන්තොටුපොළ පරීක්ෂාවකදී මෙම සැකකාරිය කොටුකර ගෙන ඇති අතර, අදාළ මත්ද්‍රව්‍යවල ප්‍රමාණය සහ වටිනාකම පිළිබඳව ඉදිරි විමර්ශන ක්‍රියාත්මක වේ. විදේශයන්හි සිට ශ්‍රී ලංකාවට මත්ද්‍රව්‍ය ජාවාරම් කිරීමේ ජාලයන් මැඩපැවැත්වීම සඳහා ආරක්ෂක අංශ සෝදිසි මෙහෙයුම් තර කර ඇති අතර, අත්අඩංගුවට ගත් සැකකාරිය සම්බන්ධයෙන් වැඩිදුර ප්‍රශ්න කිරීම් සිදුකෙරේ. විමර්ශන කටයුතු අවසන් වීමෙන් පසුව ඇය අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිතය.\n\n#DrugBustSL #MalaysianNational #CrimeNewsLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sri_Lanka_Customs_Flag.svg/1280px-Sri_Lanka_Customs_Flag.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/8/84/30_of_%27Ceylon_and_the_Cingalese%3B_their_history%2C_government_and_religion-_the_antiquities%2C_institutions%2C_produce%2C_revenue_and_capabilities_of_the_Island-_with_anecdotes_illustrating_the_manners_and_customs_of_the_people%27_%2811034123405%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "https://upload.wikimedia.org/wikipedia/commons/2/20/A_W_A_Plate_Ballet_School_Kandy_Wide_World_Mag_522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Customs",
+      "unsplash_query": "airport security customs",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "6a35d8f4",
+      "created_at": "2026-12-13T15:03:20.087739+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 746,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAuprHmZiAAEtIFVgxZwv54_AlCI7UPMAAv8iaxuKtPFUC3djKL91ecgBAAMCAAN3AAM9BA",
+      "text_message_id": 747
+    },
+    "070ad613": {
+      "page": "voj",
+      "title": "NPP government turns the PTA on YouTube remarks despite repeal pledge",
+      "summary": "NPP government turns the PTA on YouTube remarks despite repeal pledge Tamil Guardian",
+      "source_name": "Tamil Guardian",
+      "category": "politics",
+      "color_preset": "default",
+      "card_headline": "PTA අහෝසි කිරීමේ පොරොන්දුව කඩකරමින් **YouTube අදහස් දැක්වීමකට** PTA බලතල යොදාගනී",
+      "facebook_post": "ත්‍රස්තවාදය වැළැක්වීමේ පනත (PTA) සම්පූර්ණයෙන්ම අහෝසි කරන බවට NPP ආණ්ඩුව ලබා දුන් ප්‍රතිපත්තිමය පොරොන්දුව බලපවත්වද්දී, YouTube නාලිකාවක කරන ලද අදහස් දැක්වීමකට එරෙහිව නැවතත් මෙම මර්දනකාරී පනත යොදාගැනීම සම්බන්ධයෙන් දැඩි විවේචන එල්ල වෙමින් පවතියි.\n\nදශක ගණනාවක් තිස්සේ මානව හිමිකම් ක්‍රියාකාරීන් සහ සිවිල් සංවිධාන විසින් අභියෝගයට ලක් කළ PTA පනත අවලංගු කරන බවට ආණ්ඩුව සහතික වී තිබුණද, සමාජ මාධ්‍ය ප්‍රකාශ පවා මර්දනය කිරීමට එම බලතල භාවිත කිරීම හරහා ආණ්ඩුවේ ප්‍රකාශිත ස්ථාවරය පිළිබඳව බරපතළ ප්‍රශ්නාර්ථයක් මතුව ඇති බව චෝදනා එල්ල වේ.",
+      "caption": "ත්‍රස්තවාදය වැළැක්වීමේ පනත (PTA) සම්පූර්ණයෙන්ම අහෝසි කරන බවට NPP ආණ්ඩුව ලබා දුන් ප්‍රතිපත්තිමය පොරොන්දුව බලපවත්වද්දී, YouTube නාලිකාවක කරන ලද අදහස් දැක්වීමකට එරෙහිව නැවතත් මෙම මර්දනකාරී පනත යොදාගැනීම සම්බන්ධයෙන් දැඩි විවේචන එල්ල වෙමින් පවතියි.\n\nදශක ගණනාවක් තිස්සේ මානව හිමිකම් ක්‍රියාකාරීන් සහ සිවිල් සංවිධාන විසින් අභියෝගයට ලක් කළ PTA පනත අවලංගු කරන බවට ආණ්ඩුව සහතික වී තිබුණද, සමාජ මාධ්‍ය ප්‍රකාශ පවා මර්දනය කිරීමට එම බලතල භාවිත කිරීම හරහා ආණ්ඩුවේ ප්‍රකාශිත ස්ථාවරය පිළිබඳව බරපතළ ප්‍රශ්නාර්ථයක් මතුව ඇති බව චෝදනා එල්ල වේ.\n\n#NPPGovernment #PTASriLanka #HumanRightsLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg/1280px-Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sri_Lanka_North_Eastern_Province_locator_map.svg/1280px-Sri_Lanka_North_Eastern_Province_locator_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a6/Flag_of_the_Sri_Lankan_Army.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka PTA",
+      "unsplash_query": "protest law srilanka",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "Using anti-terror legislation against online remarks sets a dangerous precedent for citizen free speech.",
+      "draft_id": "070ad613",
+      "created_at": "2026-12-13T15:04:53.769236+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 748,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAuxrHma_TPY93YlhcSXgp6caebhq5wACBCNrG4q08VTIpyStGdTkowEAAwIAA3cAAz0E",
+      "text_message_id": 749
     }
   }
 }
