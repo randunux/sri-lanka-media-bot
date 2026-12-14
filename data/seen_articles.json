@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d9f4f85255a69f60",
-      "url": "https://www.newswire.lk/2026/12/08/vishmi-gunaratne-sathya-sandeepani-nominated-for-icc-womens-player-of-the-month-award",
-      "title": "Vishmi Gunaratne, Sathya Sandeepani nominated for ICC Women’s Player of the Month award",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T18:19:19.781744+05:30"
-    },
-    {
-      "url_hash": "5ddb462059bb5925",
-      "url": "https://dailynews.lk/2026/12/08/local/1055768/sri-lanka-climbs-nine-places-to-119th-in-global-economic-freedom-index",
-      "title": "Sri Lanka climbs nine places to 119th in global economic freedom index",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-08T18:19:21.156075+05:30"
-    },
-    {
-      "url_hash": "a35660c035b49905",
-      "url": "https://hiru.lk/J9wr3v",
-      "title": "අයහපත් කාලගුණික තත්ත්වය හේතුවෙන් හෙට සහ අනිද්දා පැවැත්වීමට නියමිත සාමාන්‍ය පෙළ විභාගය කල් දමයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-08T18:19:36.401581+05:30"
-    },
-    {
       "url_hash": "402e2b66be6172e8",
       "url": "https://www.newswire.lk/2026/12/08/metro-park-ride-facility-opens-at-ekala-walking-path",
       "title": "Metro Park & Ride Facility opens at Ekala walking path",
@@ -10774,6 +10753,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-14T17:01:44.661129+05:30",
       "card_headline": "ඇමති උපාලි පන්නිලගේ මන්ත්‍රී ධුරයට එරෙහි රිට පෙමක් 2027 පෙබරවාරි මස සලකා බැලීමට අධිකරණ තීන්දු"
+    },
+    {
+      "url_hash": "9abe5f04731580c6",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsSHhOVVFjLWFlZzY4a1Q5ZXFJSm5ZYno2UTJINWFOSlhzTGVlZmhRbXRoSXJSSm5DUjdSZXZZbDczeGJNY3hF",
+      "title": "President arrives in parliament",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T17:15:55.870503+05:30"
+    },
+    {
+      "url_hash": "d74d05ddf96cbcb7",
+      "url": "https://dailynews.lk/2026/12/14/breaking-news/1057014/tiktok-permanently-bans-palestinian-activist-hamzah-saadah",
+      "title": "TikTok permanently bans Palestinian Activist Hamzah Saadah",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-14T17:15:55.884244+05:30"
+    },
+    {
+      "url_hash": "b18f900a4281a107",
+      "url": "https://dailynews.lk/2026/12/14/breaking-news/1057011/government-to-introduce-licensing-rules-for-tourist-and-safari-drivers",
+      "title": "Government to Introduce Licensing Rules for Tourist and Safari Drivers",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-14T17:20:36.086496+05:30",
+      "card_headline": "ජාතික උද්‍යාන ආශ්‍රිත සංචාරක සහ සෆාරි රියදුරන්ට නව බලපත්‍ර ක්‍රමවේදයක්"
     }
   ]
 }
