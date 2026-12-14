@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9f0a7765636e57b1",
-      "url": "https://www.newswire.lk/2026/12/08/todays-news-digest-december-8",
-      "title": "Today’s News Digest – December 8",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T19:46:56.733289+05:30"
-    },
-    {
-      "url_hash": "3241a49a177744c7",
-      "url": "https://dailynews.lk/2026/12/08/local/1055786/sri-lankan-media-approach-war-against-iran-from-an-anti-war-perspective-lake-house-media-executive",
-      "title": "Sri Lankan media approach war against Iran from an anti-war perspective: Lake House media executive",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-08T19:47:09.701415+05:30"
-    },
-    {
       "url_hash": "786b8766a3526af4",
       "url": "https://dailynews.lk/2026/12/08/world/1055774/indian-air-force-appoints-first-woman-to-command-an-operational-flying-unit",
       "title": "Indian Air Force appoints first woman to command an operational flying unit",
@@ -10782,6 +10768,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T18:50:07.073030+05:30",
       "card_headline": "හර්ෂව දේශපාලනයට ගෙනා රනිල් මුදල් ඇමතිකම දුන්නේ රවීට බව ජනපති කියයි"
+    },
+    {
+      "url_hash": "ed0a36ec5b44bf2f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sRzFsQ1ZER3lMdTJGM2ZjRXlLdHBTS2hfek5uRXhXdUJiYU5pRUpkNjRFZTdNbmllcmV5X0Y0bi1GbndfeVdB",
+      "title": "Ferrari boss Frederic Vasseur steps down",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T19:00:50.000478+05:30"
+    },
+    {
+      "url_hash": "83bb17188fd97e5e",
+      "url": "https://www.newswire.lk/2026/12/14/another-imf-deal-president-reveals-what-happens-next",
+      "title": "Another IMF deal? President reveals what happens next",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T19:01:02.959284+05:30",
+      "card_headline": "ජාත්‍යන්තර මූල්‍ය අරමුදලේ නව IMF සහය අවශ්‍යදැයි තීරණය කිරීම සති දෙකකින්"
     }
   ]
 }
