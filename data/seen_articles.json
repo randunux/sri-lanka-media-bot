@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e673df89b6002673",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBscTVseVhKckJsRjkxelRpWEZoa1VHU1ZXTUY0dzRTQVFEeld1VFpIcHYxOE84bkV3VzkyWE1yQ3FTY1J6elEw",
-      "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T00:01:52.320027+05:30"
-    },
-    {
       "url_hash": "783dfb0a735555c8",
       "url": "https://www.newswire.lk/2026/12/08/major-cyberattack-on-australia-post-exposes-data-of-over-5-million-people",
       "title": "Major cyberattack on Australia Post exposes data of over 5 million people",
@@ -10787,6 +10780,13 @@
       "title": "2027 විසර්ජන පනත් කෙටුම්පතට කථානායකවරයාගේ සහතිකය",
       "source_name": "Hiru News",
       "seen_at": "2026-12-14T20:30:43.873368+05:30"
+    },
+    {
+      "url_hash": "6260828a9b83497b",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkhiRDlad01SdlpJZFppZXk4b25LdjRMUW9YS2xabGU5eVVCOWFfZ2NoSDZRUDk4WWd4NVFwcXp3Y1FjWmNpZjU5c0h2QmM1V01uZ0FvQlVnVE9WT2d5QWdwR3ExZURsSnpkUkpfbVZIWm1CMi13RVBLaHdwNTM1MFdlbDlUY2JIN0dhTzNOdFFGSmppYjlrMFBveGxBZElKb2habVpQTjNhRU9DV2dWOXRIalVvTko3WEN4bERkVU1IUjg",
+      "title": "Gavaskar Questions India's Bowling Combination, Middle-Order Collapse After Sri Lanka Defeat",
+      "source_name": "Open Magazine",
+      "seen_at": "2026-12-14T20:48:23.967654+05:30"
     }
   ]
 }
