@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "402e2b66be6172e8",
-      "url": "https://www.newswire.lk/2026/12/08/metro-park-ride-facility-opens-at-ekala-walking-path",
-      "title": "Metro Park & Ride Facility opens at Ekala walking path",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T18:32:32.714198+05:30"
-    },
-    {
-      "url_hash": "667dac3a318453e4",
-      "url": "https://www.newswire.lk/2026/12/08/cabinet-approves-rs-212-million-phase-ii-development-of-pettah-bus-stand",
-      "title": "Cabinet approves Rs.212 million Phase II development of Pettah bus stand",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T18:45:48.024155+05:30"
-    },
-    {
-      "url_hash": "e210f45ee9aeb364",
-      "url": "https://dailynews.lk/2026/12/08/world/1055771/brazilian-scientists-discover-worlds-largest-marine-forest",
-      "title": "Brazilian scientists discover world’s largest marine forest",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-08T18:45:56.006043+05:30"
-    },
-    {
-      "url_hash": "a4214b9d24d40120",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTlURUk0d1FJd3ZqV1FST3VvUHZadE1PaHI5WmZCNUxCQWFLbFdvMFgwT1Voazk5TVBRZzB1YVRINjhTQkxMWFphM0R0TTVNLVJOcmpmX3d3MC1jc1kxdks1VWNzYXFBODQzNG4tclpoam4wd1lKOGlDRWFseGpPemViMkhCTFZzMldIRXRyTHByeFNxWFAxQ2wxakh4ZkxlMkt5TE5XbVAybEE",
-      "title": "Sri Lanka cabinet approves new JICA-backed horticulture project",
-      "source_name": "Hortidaily",
-      "seen_at": "2026-12-08T18:46:18.463139+05:30"
-    },
-    {
-      "url_hash": "7c8b7ad7aacaf9b1",
-      "url": "https://www.newswire.lk/2026/12/08/investor-sought-for-tourism-and-recreation-project-near-gregory-lake",
-      "title": "Investor sought for tourism and recreation project near Gregory Lake",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T19:02:20.900666+05:30"
-    },
-    {
       "url_hash": "9e1224e1df8ad017",
       "url": "https://hiru.lk/v03fTG",
       "title": "රාජාංගනය, නොච්චියාගම, වනාතවිල්ලුව සහ කරුවලගස්වැව යන ප්‍රා: ලේ කොට්ඨාසවලට අයත් කලා ඔය ආශ්‍රිත පහත් බිම් ප්‍රදේශවල ගංවතුර තත්ත්වය තවදුරටත් ඉහළට",
@@ -10775,6 +10740,43 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-14T17:20:36.086496+05:30",
       "card_headline": "ජාතික උද්‍යාන ආශ්‍රිත සංචාරක සහ සෆාරි රියදුරන්ට නව බලපත්‍ර ක්‍රමවේදයක්"
+    },
+    {
+      "url_hash": "433a6fda5d696188",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
+      "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-14T17:30:52.126659+05:30"
+    },
+    {
+      "url_hash": "403481e3f877ab8a",
+      "url": "https://hiru.lk/FVM3Tw",
+      "title": "ජනපති පාර්ලිමේන්තු සභා ගර්භයට පැමිණෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T17:30:52.144020+05:30"
+    },
+    {
+      "url_hash": "26a81d9d40a2ee44",
+      "url": "https://www.newswire.lk/2026/12/14/president-addresses-parliament-on-final-day-of-budget-debate",
+      "title": "President addresses Parliament on final day of Budget Debate",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T17:33:36.982879+05:30"
+    },
+    {
+      "url_hash": "4651ffc0dec92375",
+      "url": "https://www.newswire.lk/2026/12/14/defence-ministry-begins-operations-at-new-premises-in-kotte",
+      "title": "Defence Ministry begins operations at new premises in Kotte",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T17:37:08.070022+05:30",
+      "card_headline": "ආරක්ෂක අමාත්‍යාංශයේ මෙහෙයුම් ශ්‍රී ජයවර්ධනපුර කෝට්ටේ නව පරිශ්‍රයේදී නිල වශයෙන් ඇරඹෙයි"
+    },
+    {
+      "url_hash": "a88694af9cd0c506",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5IVjZfRDN5MDN1cmJNNTlab1RybEcyWDRJWXNhYXd0dm84RkNjVndJclVyQjBDRlFXSmc0NXZaUDNRemEyYkhN",
+      "title": "President dismisses opposition hopes of a split within NPP: “It will never happen”",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T17:38:14.269320+05:30",
+      "card_headline": "NPP දෙකඩ වීමේ විපක්ෂයේ බලාපොරොත්තු කිසිදා ඉටු නොවන බව ජනපති කියයි"
     }
   ]
 }
