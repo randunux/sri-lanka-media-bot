@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "86ba9d5b0e8e00ff",
-      "url": "https://www.newswire.lk/2026/12/08/major-flood-risk-in-13-divisional-secretariat-areas-along-mahaweli-river",
-      "title": "Major flood risk in 13 Divisional Secretariat areas along Mahaweli River",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T17:46:47.090141+05:30"
-    },
-    {
       "url_hash": "b2b4310b9e88a578",
       "url": "https://dailynews.lk/2026/12/08/local/1055707/rs-212m-approved-for-second-phase-of-pettah-bus-stand-renovation",
       "title": "Rs 212m approved for second phase of Pettah bus stand renovation",
@@ -10772,6 +10765,13 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T16:35:13.444130+05:30",
       "card_headline": "ඉන්දීය වෙළෙඳපොළේ පවතින ඩොලර් මිලියන 800ක අපනයන අවස්ථාව යළි අවධානයට"
+    },
+    {
+      "url_hash": "2241fb8ddb160ccb",
+      "url": "https://www.newswire.lk/2026/12/14/pillayan-further-remanded-over-2008-killings-in-batticaloa",
+      "title": "Pillayan further remanded over 2008 killings in Batticaloa",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T16:47:11.058530+05:30"
     }
   ]
 }
