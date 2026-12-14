@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8ac23c2eccc076c4",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-07T22:58:16.797989+05:30"
-    },
-    {
-      "url_hash": "320337480c510de7",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o",
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-07T22:59:19.518751+05:30"
-    },
-    {
       "url_hash": "179028a935f279e6",
       "url": "https://adaderana.lk/news/252921",
       "title": "27-year-old woman hacked to death in Ambalangoda",
@@ -10732,6 +10718,20 @@
       "source_name": "TheWire.in",
       "seen_at": "2026-12-14T09:46:25.368078+05:30",
       "card_headline": "ඉන්දීය ජනරජ දින ප්‍රධාන අමුත්තා ලෙස ජනපති Anura Kumara Dissanayake සහභාගී වේ"
+    },
+    {
+      "url_hash": "369ed59db0624796",
+      "url": "https://www.newswire.lk/2026/12/14/privileges-committee-to-meet-today-over-new-mp-kowsalyas-ltte-remarks",
+      "title": "Privileges Committee to meet today over new MP Kowsalya’s LTTE remarks",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T10:00:45.767135+05:30"
+    },
+    {
+      "url_hash": "3d8109bb933bf127",
+      "url": "https://www.newswire.lk/2026/12/14/budget-2027-university-staff-in-black-protest-unions-launch-protest-week",
+      "title": "Budget 2027: University staff in black protest, unions launch protest week",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T10:00:45.776962+05:30"
     }
   ]
 }
