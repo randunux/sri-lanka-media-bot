@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "786b8766a3526af4",
-      "url": "https://dailynews.lk/2026/12/08/world/1055774/indian-air-force-appoints-first-woman-to-command-an-operational-flying-unit",
-      "title": "Indian Air Force appoints first woman to command an operational flying unit",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-08T19:47:22.017120+05:30"
-    },
-    {
-      "url_hash": "b3220308e0988218",
-      "url": "https://hiru.lk/3PryYA",
-      "title": "අර්ච්චුනාගෙන් හිස් වූ මන්ත්‍රී ධුරයට කෞෂල්‍යා නරේන්ද්‍රන් පත් කරමින් ගැසට් නිවේදනයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-08T19:47:24.751489+05:30"
-    },
-    {
-      "url_hash": "5241706d9e393497",
-      "url": "https://hiru.lk/dG94jQ",
-      "title": "ඇලහැර, බකමූණ, තමන්කඩුව සහ දිඹුලාගල යන ප්‍රදේශවල පහත් බිම්වල ගංවතුර තත්ත්වය තවදුරටත් ඉහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-08T19:47:35.659451+05:30"
-    },
-    {
-      "url_hash": "92e67ac96832fa37",
-      "url": "https://www.newswire.lk/2026/12/08/cabinet-approves-contracts-for-25-battery-energy-storage-projects-across-sri-lanka",
-      "title": "Cabinet approves contracts for 25 battery energy storage projects across Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T20:16:04.427860+05:30"
-    },
-    {
-      "url_hash": "4a8bbbe10a9adada",
-      "url": "https://www.newswire.lk/2026/12/08/only-rs-87-6-billion-spent-of-rs-500-billion-allocated-for-disaster-relief-in-2026",
-      "title": "Only Rs. 87.6 billion spent of Rs. 500 billion allocated for disaster relief in 2026",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T20:16:30.369698+05:30"
-    },
-    {
       "url_hash": "2d8c836cde65e3ad",
       "url": "https://www.newswire.lk/2026/12/08/over-200-mm-of-rain-in-24-hours-where-did-it-rain-the-most",
       "title": "Over 200 mm of rain in 24 hours: Where did it rain the most?",
@@ -10783,6 +10748,42 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T19:01:02.959284+05:30",
       "card_headline": "ජාත්‍යන්තර මූල්‍ය අරමුදලේ නව IMF සහය අවශ්‍යදැයි තීරණය කිරීම සති දෙකකින්"
+    },
+    {
+      "url_hash": "05baca37c0e8084b",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mMDFrYThyQU5GVFFMYWpsWDN2NDRxY3JkaEJjR3RybHdUSzIyTG1yTEpJWHNxQnhZNVNtbUUwbXZKOXNSeFNR",
+      "title": "2027 Budget passed in parliament",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T19:15:56.226181+05:30"
+    },
+    {
+      "url_hash": "6758a512cd8194c2",
+      "url": "https://hiru.lk/w19fkW",
+      "title": "2027 අයවැය තෙවනවර කියවීම සම්මතයි : පක්ෂව 160 - විපක්ෂව 61",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T19:15:56.244230+05:30"
+    },
+    {
+      "url_hash": "f84ec7d6bdf9bdf7",
+      "url": "https://www.newswire.lk/2026/12/14/meta-reveals-cause-of-global-outage-rules-out-cyberattack",
+      "title": "Meta reveals cause of global outage, rules out cyberattack",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T19:15:56.262319+05:30"
+    },
+    {
+      "url_hash": "c41e48c4fcfc0aff",
+      "url": "https://www.newswire.lk/2026/12/14/2027-budget-passed-in-parliament-with-99-vote-majority",
+      "title": "2027 Budget passed in Parliament with 99-vote majority",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T19:18:07.847463+05:30",
+      "card_headline": "2027 Budget එක වැඩි ඡන්ද 99කින් පාර්ලිමේන්තුවේදී සම්මත වෙයි"
+    },
+    {
+      "url_hash": "65de907ef083d73f",
+      "url": "https://www.newswire.lk/2026/12/14/tourism-levy-collections-surge-by-nearly-50-in-first-11-months-of-2026",
+      "title": "Tourism levy collections surge by nearly 50% in first 11 months of 2026",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T19:18:14.340675+05:30"
     }
   ]
 }
