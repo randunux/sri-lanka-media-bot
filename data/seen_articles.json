@@ -1,55 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8ec48b5f6b557267",
-      "url": "https://adaderana.lk/news/252878",
-      "title": "China's Communist Party vows tighter discipline before leadership reshuffle",
-      "source_name": "Ada Derana (Local)",
-      "seen_at": "2026-12-07T17:05:51.810916+05:30"
-    },
-    {
-      "url_hash": "5c03c1c1f8e819e5",
-      "url": "https://adaderana.lk/news/252877",
-      "title": "Spill gates of 27 major reservoirs opened amid heavy rains across Sri Lanka",
-      "source_name": "Ada Derana (Local)",
-      "seen_at": "2026-12-07T17:09:20.286866+05:30"
-    },
-    {
-      "url_hash": "19f1cc397341a463",
-      "url": "https://adaderana.lk/news/252900",
-      "title": "Prosecution concludes arguments against Keheliya and 11 others in substandard drug case",
-      "source_name": "Ada Derana (Local)",
-      "seen_at": "2026-12-07T21:25:16.380566+05:30"
-    },
-    {
-      "url_hash": "80a9623b2c82785c",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-07T21:42:18.037882+05:30"
-    },
-    {
-      "url_hash": "03603e64b60bd241",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-07T22:40:56.633504+05:30"
-    },
-    {
-      "url_hash": "44bda0991b3678c4",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-07T22:41:27.042829+05:30"
-    },
-    {
-      "url_hash": "aaec881538f3cc09",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-07T22:46:10.579638+05:30"
-    },
-    {
       "url_hash": "8ac23c2eccc076c4",
       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -10729,6 +10680,58 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-14T09:31:48.883164+05:30",
       "card_headline": "භාණ්ඩාගාර බැඳුම්කර වෙන්දේසියේදී රුපියල් බිලියන 205.05ක් පිළිගැනේ"
+    },
+    {
+      "url_hash": "aad79198c30244cb",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU3FDUkdTY0I4VDhYbmlqaF9QZlQ0dzRraGpvaHpoNWJHakZKa3NMNzNZdm0tTWVXQmVkNWRGQlBvbFVMQVg2MHBWS1BmUWs3VXBhUVRiOUxiVGpXb2ctbWpfSnowWmFQZmNOd1M1Q19IcjdpWEdVdDYxcExzemFjU0kxdUxrM2k5ZG93NGZqMk9reU9ScEdfd0UzelZYQUV5cVhreWl0TUY5a3FHcXQzLVdSdEpKbGNIOVZ3UjkzdzBEY0E",
+      "title": "Mendis, Rathnayake centuries power Sri Lanka to record chase against India - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-14T09:45:49.804613+05:30"
+    },
+    {
+      "url_hash": "f494ff0ce7894a34",
+      "url": "https://www.newswire.lk/2026/12/14/missing-father-found-buried-on-property-teenage-son-arrested",
+      "title": "Missing father found buried on property; teenage son arrested",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T09:45:49.820907+05:30"
+    },
+    {
+      "url_hash": "a8b8c6987a21ab41",
+      "url": "https://dailynews.lk/2026/12/14/breaking-news/1056946/strong-earthquake-in-northwest-china-kills-at-least-39",
+      "title": "Strong earthquake in northwest China kills at least 39",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-14T09:45:49.837138+05:30"
+    },
+    {
+      "url_hash": "cadbc49675b51ad5",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdVptYkVuSThGQ0JGMjByakl6S0ZMeXJTWnNYLTVScFRBeWo3TnB0b05DMVdhXzZBTXY5Q2ZsZTFFSEhfQTA2T1BfMmt4c2gwYkh3dTFqTWx2ZUdWd0Y0WjI3d1JvdHhha3B3dXBGMld3YWZmeEdhMXI2d0N3dzh2d01GalNRYkJ6Z2pXQlNtWWVZdUVHcl9RWnlHTWItV0hkdVA5ZU9jMW5nWVlLZEJBM3ZPTnNzd0lkbTlMbllRdzEyNDk1cjhUSDRhTF9vcnRPRXJwODcxbkFLOVlKNlMxWWNn",
+      "title": "Sri Lanka: Bunker supplier Serdaka Global marks company milestone with first marine refuelling bunker tanker ‘ELBE’",
+      "source_name": "Manifold Times",
+      "seen_at": "2026-12-14T09:45:49.853261+05:30"
+    },
+    {
+      "url_hash": "12917c115c41fc1c",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aZWVqbl9GUU9KTVVqNWZvekRObnhWdk8tMFlHZkZlYkV1QmR1VzRDbEVBbGZEZEVSNFIxdndoaEYzTmRKd2pj",
+      "title": "Only four foreign nationals without Sri Lankan ancestry granted citizenship in country's history",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T09:46:03.480374+05:30",
+      "card_headline": "ශ්‍රී ලංකා වංශකතාවේ මෙතෙක් පුරවැසිභාවය ලබා දී ඇත්තේ විදේශිකයන් 4 දෙනෙකුට පමණයි"
+    },
+    {
+      "url_hash": "6d3b385d3564043f",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQWN0SHBpdkxEN0ZaeV9KOWwzMTc5YjU5dmxaU19CYTNHendWYWswZWg3VEc3MUx0MkpqWlhYNFIyT09oZnhvbFNMaV9RNlRldExpTUkxUDdiME9hbnBGckRPTEhqczdHOHBCUW1hOFZKaVRqUHZPeDBHVWtBQkU1TXRkNHRPSEx4TjNGZVJMeVhHb1A1WEtwNg",
+      "title": "Cyclone Kaani: Maldives Downgrades National Disaster as Sri Lanka Flooding Toll Rises",
+      "source_name": "fish4news.co.uk",
+      "seen_at": "2026-12-14T09:46:14.248791+05:30",
+      "card_headline": "Cyclone Kaani : ශ්‍රී ලංකාවේ ගංවතුර මරණ සංඛ්‍යාව ඉහළට යන අතර මාලදිවයින ජාතික ආපදාව පහළ දමයි"
+    },
+    {
+      "url_hash": "fc7e66d9c1087ae4",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0NLVkQ0RjQzSUVhXzNwVWtsM1FXdkRTNkFFN3N3YmdXNkJRTkw3Y3F1ZzNubnZPcHBkU2NYZkV4a0w5dndQLXNMSnZjRGZRSm5MYWNoNTB6T25JTWRYWTJjNWFxSUhsT0xDRFFJYV83eG5iWHpZWnVQemZKTFFSajVNZWhfTXVPWDAtaTFPRTRjazY3TDY2MFYtOTdmWjNtS2dCbDdjakVfN01wSDQ3NXR1NVFYSzBjc3FiQ0xyaGJxbGfSAcgBQVVfeXFMTmlOamFXekVic3BiTmxGZ0tRUnc2dTY3X2E1VTRVaUFnSlVLbTVWYk9ncEFLaFdzSkN2YklQelg3SU9ValBvdU14YXhuOTVEU2FwOUhyYnk2cWpTeDlydWtkQllZNE93eEhhOUEwSnJoWmhtMS1KczN4NGtiT0NFcUp2b2s2Z0tHMVBETEo3WXBTM041T05fNnNDdU5kYVRwVUtOQUZ3TWI2NWhEaTJGdXV4STVPWmRQVmEtTmIxWTF5Rk5qY0p4LWU",
+      "title": "Sri Lankan President Anura Kumara Dissanayake to Be Chief Guest for 2027 Republic Day",
+      "source_name": "TheWire.in",
+      "seen_at": "2026-12-14T09:46:25.368078+05:30",
+      "card_headline": "ඉන්දීය ජනරජ දින ප්‍රධාන අමුත්තා ලෙස ජනපති Anura Kumara Dissanayake සහභාගී වේ"
     }
   ]
 }
