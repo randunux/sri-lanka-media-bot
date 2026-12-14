@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "63db6582185eb5f9",
-      "url": "https://www.newswire.lk/2026/12/08/bribery-commission-to-file-indictments-against-former-srilankan-airlines-chairman",
-      "title": "Bribery Commission to file indictments against former SriLankan Airlines Chairman",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T13:17:07.886900+05:30"
-    },
-    {
-      "url_hash": "cfbfb3e223c5b2be",
-      "url": "https://www.newswire.lk/2026/12/08/heavy-rains-section-of-kurunegala-anuradhapura-road-temporarily-closed",
-      "title": "Heavy rains: Section of Kurunegala- Anuradhapura road temporarily closed",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T13:17:21.854153+05:30"
-    },
-    {
-      "url_hash": "72489b1274b33255",
-      "url": "http://island.lk/committee-on-public-finance-approves-supplementary-estimates-amounting-to-rs-31-8-bn",
-      "title": "Committee on Public Finance approves supplementary estimates amounting to Rs. 31.8 bn",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-08T13:17:34.158567+05:30"
-    },
-    {
-      "url_hash": "171b784a60953942",
-      "url": "https://www.lankabusinessonline.com/2026/12/07/tvs-motor-to-double-indonesia-capacity-with-us50mn-investment",
-      "title": "TVS Motor to double Indonesia capacity with US$50Mn investment",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-08T13:17:54.837201+05:30"
-    },
-    {
-      "url_hash": "b2abf6aeed5aa789",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzRiazY4N0xOVGxkTFlzZ0Rrd2xzMnhwUlZOX3UwM0UyU1d2NmdQbHZvRGN1aldzRXdmb1RjeHZLajI1ejFwSjFoVjZMbVJ5QlNxX3hVRWdhWko5akpGczk3RE9GeVoyRW1LSXdRMHVHajRwdktZcnp6Z0xmSmlSZm1VbU9JLV8zRDNUcEoyUzFVczJRY295S1k1anoyeFE",
-      "title": "SL needs zero-cost reforms, fresh IMF program for 7% growth",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-08T13:18:03.235717+05:30"
-    },
-    {
-      "url_hash": "1635abc01e7c757d",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFlpcXFZRlVESzg0TmxGbEFnLW1fNHdubWlnMnJYT1BvN0VlM0szYlc5Qk5ENDdCLTRzMk9JaXpmcER0MlB6N29wTVFtRUZvdDhvd2ZzWlRWNmlqN0ZSeFI3VnhYUEhzclYwUUh1aDR1MHM0Z2N5TE5pSF9zRHF5TUgxZXVHVmJNSVgzbmJ3YUNiQW1KMER3UlpIZThubk9BdW9yRzNvUjVnT3B5cmVZ",
-      "title": "Vehicle excise duty revenue rises 18% to Rs. 411.1 b in first 10 months",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-08T13:18:12.684290+05:30"
-    },
-    {
       "url_hash": "779ab51b80b3b988",
       "url": "https://www.newswire.lk/2026/12/08/senaro-records-272-5-sales-growth-securing-third-place-in-sri-lankas-motorcycle-market",
       "title": "SENARO records 272.5% sales growth, securing third place in Sri Lanka’s motorcycle market",
@@ -10745,6 +10703,50 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T13:01:22.911435+05:30",
       "card_headline": "ඇප ඉල්ලා Namal Rajapaksa ගොනු කළ සංශෝධන පෙම ජනවාරි 20 වැනිදා කැඳවීමට නියෝග"
+    },
+    {
+      "url_hash": "b83081d286424b40",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RZ1FBTlNwVXlKOEFuR2pLVUdpdnhqOTBhWk9ZYnZVOW1GQVh5bEtXNVJBQV9iYWU3S19GSnBtellIQy1pd0N3",
+      "title": "Krrish Case: HC orders notices on Namal Rajapaksa’s bail revision petition",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T13:15:43.073151+05:30"
+    },
+    {
+      "url_hash": "a0bbe49b8e110804",
+      "url": "https://www.lankabusinessonline.com/2026/12/14/opinion-when-cyberattacks-become-an-economic-risk",
+      "title": "Opinion: When Cyberattacks Become an Economic Risk",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-14T13:15:43.084167+05:30"
+    },
+    {
+      "url_hash": "be2870b7b151b7fd",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5UZGxDcjFxRjJNTmd6UHFNOUdCN1dmQTB4M1VpMExqVUtRTkxjRnE0TEtZeldKa3pFUGYzbTRhSUZiUjZMRVRB",
+      "title": "IndiGo cancels over 260 flights across India after Microsoft Azure outage disrupts operations",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T13:15:43.094752+05:30"
+    },
+    {
+      "url_hash": "2818ad7c22dc5e86",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11M2JsRjZNUTBmSDQ0cGtjWUxNN0lPMHFmV1NxRWNnNEVkSHllMUdCMTZlcHJOWWNWS0RzTDllWld5VkZBNzZB",
+      "title": "State university employees stage black-clad protest today",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T13:15:43.105202+05:30"
+    },
+    {
+      "url_hash": "1ef049208af464e5",
+      "url": "https://www.newswire.lk/2026/12/14/ganemulla-sanjeewa-murder-earlier-plot-at-attanagalla-court-revealed",
+      "title": "Ganemulla Sanjeewa murder: Earlier plot at Attanagalla court revealed",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T13:16:04.681674+05:30",
+      "card_headline": "ගණේමුල්ල සංජීව ඝාතනයට අත්තනගල්ල අධිකරණයේදීත් කුමන්ත්‍රණයක් කළ බව CCDය හෙළි කරයි"
+    },
+    {
+      "url_hash": "098e7ae9a5807211",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWnVXWnZJVmVPSjE2VENPVElLRE5zSS1xODR3UGtwbjZiaEIwYVhlNWo5X21GaXhvZFU1elFhT1YyVDlLNWxkZ25fUjVQdnlKRTJiejBzYldxYzZiTV90Rkk5U1M0Mm5uemN0Tmtva1dtMXZ3SGdvUFFzVzRNLVNLeDlyMDlLdXoxMmhzalhpLTlydklXcEs0bWFfZVJ0Zjd4bUppVFpQMGQ4QXFaTERFOXFiTUxUTE0",
+      "title": "Kilinochchi protest targets Sri Lanka's new terror bill and anti-worker laws",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-14T13:16:46.887926+05:30",
+      "card_headline": "නව ත්‍රස්ත පනතට සහ කම්කරු ප්‍රතිසංස්කරණවලට එරෙහිව කිලිනොච්චියේ ජනතාව වීදි බසියි"
     }
   ]
 }
