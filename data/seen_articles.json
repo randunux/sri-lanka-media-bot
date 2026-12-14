@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "659a883a425399d8",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go",
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-09T01:01:02.545089+05:30"
-    },
-    {
-      "url_hash": "59d17d3ec6d892b8",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkFTWTFnR3RfNS1UWVY3VENCeHNkYl9QZDhEbExTZEw2dEN4b1M5RkEzcWYxVS00bDVpLVZWd25wdUxSSUxXMW9xcThELVJWdEctVzlqZlBhOHVEM1JTTF91Yk8wYjQ2aFJxVml3QUY5RWgxRUoxeTFCVFlpOXNXUnFwaXlRTVB0bkZZUU5aS2xQV0FYZ1E4Wl9kM2hKMlo1SWZlZkhFSEF2aFRHUU1HZXlR",
-      "title": "Sri Lanka issues red alert as Bay of Bengal deep depression heads toward cyclone",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-09T01:01:10.068515+05:30"
-    },
-    {
-      "url_hash": "fcaf156532fc7bd1",
-      "url": "https://hiru.lk/ZhVjr4",
-      "title": "තවදුරටත් තීව්‍ර වී හෙට ප්‍රබල වෙන සුළි කුණාටුව 'කානි' ලෙස නම්කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T01:01:24.189126+05:30"
-    },
-    {
       "url_hash": "4c9dcc629175836d",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTR4eUdTOW0wdk1vREg1d3ZkMXJIYWNNSy1MZXRyV1FYdWZJTU1xTlltUGsyMk95RERrOFZjYW40cXl4S2tlM09BMHdIN2x0SVg3REV3NFFKNkhNbC11YlFaYVRxSW1Da21KS3pMM0tFOGYwN29ZTGlsM1BLa1VLTVdNRENsNm0zQS1XcF8yV3Q1aTBIVTJTNmhUc2FPOE5ZVGtZN2VhbjA4eVhDLVQ4",
       "title": "Five companies in race to supply 1,000 double cabs to Govt",
@@ -10788,6 +10767,27 @@
       "title": "Milan Rathnayaka fights but Pakistan in control",
       "source_name": "ESPNcricinfo - Sri Lanka Cricket",
       "seen_at": "2026-12-15T03:00:50.809847+05:30"
+    },
+    {
+      "url_hash": "a0d0028dccc81b55",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWHphd1FXeGpfdmV1TmxtaFpIU0tNODRPQVBrNFc3V0t6dUYyRVRyNEF2a2JCNWhYcHFKYWFoaE9jNTVLUlB1VE9kb0N2Wi1HNXVseXBBdHJ0WHZjdnd5U2lDTm93VzhzUnhLS2ZySHVHZjZyR2N0RTlTZUZCNkJqcDBFbnpPSnFjeVhmVGlsVTN5QnVtMkQwSHhqTjVWeU5qT1BkWFVWLUJPd3UzSFFQaC1ubE1jT1FDd3hWYVdHSXR6R2tXa1dtM3ZJRFQ0LVZScVE",
+      "title": "Hellmann partners Exotec to bring intelligent robotics to Siemens’ intralogistics operations",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T04:00:53.112368+05:30"
+    },
+    {
+      "url_hash": "374b73a0367730f1",
+      "url": "https://www.cricinfo.com/ci/content/story/1563048.html",
+      "title": "Ghori, bowlers put Pakistan in command despite Kumara five-for",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-15T04:00:53.128609+05:30"
+    },
+    {
+      "url_hash": "7d162ef5dff79f7b",
+      "url": "https://srilankacricket.lk/2026/12/prima-u15-slyl-points-table",
+      "title": "Prima U15 SLYL | Points Table",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-15T04:00:53.144848+05:30"
     }
   ]
 }
