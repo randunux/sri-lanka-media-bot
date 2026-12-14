@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9e95c68298bfd056",
-      "url": "https://www.newswire.lk/2026/12/08/padeniya-daladagama-road-closed-due-to-flooding",
-      "title": "Padeniya-Daladagama road closed due to flooding",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T16:32:08.046442+05:30"
-    },
-    {
-      "url_hash": "55631f57416cbf52",
-      "url": "https://dailynews.lk/2026/12/08/local/1055665/former-sports-minister-navin-dissanayake-welcomes-sri-lankas-new-cricket",
-      "title": "Former sports minister Navin Dissanayake welcomes Sri Lanka’s new Cricket",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-08T16:32:21.241766+05:30"
-    },
-    {
       "url_hash": "cea41d4f20161a18",
       "url": "https://hiru.lk/sQPAB0",
       "title": "ආබාධ සහිත පුද්ගලයින්ගේ අයිතිවාසිකම් ගැන පෙත්සමක්: අගමැති ඇතුළු 8 දෙනෙකුට අභියාචනාධිකරණයෙන් නොතීසි",
@@ -10766,6 +10752,20 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T15:57:28.032107+05:30",
       "card_headline": "උත්සව සමයේ ගිනිකෙළි අනතුරු වළක්වා ගැනීමට පොලිසියෙන් දැඩි අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "d43d098ecd1fb307",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQajBaWE14TUFrYUxndHowUXJ6ZmdoODdsMFFIcVdBa1oxUkdXVVdDLTZ0Q0F3V1A0endPcGE2eHNPb3YzN25CU1o0ZzRodWFTeXFWV1JYZ0dWY1pqN2pySzRaS0o2X0lMSmRRV3pBVEx6b3B4UGtpem4wU29TYkVmMHQ2S1MwZjdGWURMejdzaUp6c3ZLZ1hRdnlOa1d3Q3JE",
+      "title": "New hope for special children and their families",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-14T16:00:48.070787+05:30"
+    },
+    {
+      "url_hash": "e01a8513ef244a0d",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzhwdFpvU2dtTzk5X0lWUlhJaE1Wc1ozSWpibmFJWlBOYXI1RW5FMTlHY2JIYjBRRWlsXzExMjRPdi1ZaWJTX2YxNjJockRxZlp4Sm9tbTd3dVI0ZHRyTURDWVJ2RmNqQ2Z6Qi1CUS1TenlyS2htS2t3cEF0eEJENHJPMDg",
+      "title": "Who led Ashoka’s Buddhist mission to Sri Lanka?",
+      "source_name": "Britannica",
+      "seen_at": "2026-12-14T16:00:48.088077+05:30"
     }
   ]
 }
