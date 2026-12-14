@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a5cdaa4e566d5522",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVdLaTl4S29YUWlrbzBkOEZuR2pBVXBkV1gzMFM2eTlBd1hJel9oakx2ZlQ0cGQ5V19ieFB5NU5kQ19FWUtJQjB2Z3FhV1Z3dGRJS0o3WW15YVAxT1l4VnVyNWpZdE5PdTFvYjFuOHZQMWdSbFQwSUFIMUtOc08ycnZjY0NNeWZyR0lXVHpSZXI3ZC1mN3duWlZHeVRnYkdsZXc",
-      "title": "District Results - Hambantota",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-08T11:38:32.559380+05:30"
-    },
-    {
-      "url_hash": "9f2e173eaf252b23",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sbXZIYlBRZ0Q1MEpmczBMTmhzYzUxQl9qU0ltdE5Nc2R0ME9paW1Ya2d5aFNyU2xGcE1ZdHdhTHlmS3luVDBJ",
-      "title": "'Yal Devi' train to operate daily from today",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-08T11:38:52.153917+05:30"
-    },
-    {
-      "url_hash": "9325e9a03af45337",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HUW1VNjlxUV84OHU3amdyUWhiZ1cwYVQ4RVVOMjZaSVhTeUVzYTBBb1gwOXUwaUh3SVFWbHljZFJiOEp1R004",
-      "title": "Somawathiya–Sungavila road closed as water levels rise",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-08T11:39:03.934778+05:30"
-    },
-    {
       "url_hash": "37d1c3a89c985f15",
       "url": "https://www.newswire.lk/business/shangri-la-colombo-partners-with-chaiwala-colombo-to-introduce-signature-tea-recipes-at-central",
       "title": "Shangri-La Colombo Partners with Chaiwala Colombo to Introduce Signature Tea Recipes at Central",
@@ -10735,6 +10714,28 @@
       "title": "Meta outage reported worldwide, Sri Lankan users also affected",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T10:46:21.391444+05:30"
+    },
+    {
+      "url_hash": "4a1e8de632745ee1",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMjNHMVhBT2xwTUxGcnB3ZlppZGowRTkyV2xFQi1haXNqcnphSEZoLWtlVDVzN1oycHFtdkI0ckpVMUtILVpIYnQ0b212VktsWVdUNTRZQWpBNERqVXdQZFVOeUZxVndZWTJGS2FtWFEtVlpqQVJWdDl0b1dKTWhIV2NxVUE2c2d5cnlobWY0bGV0R05tYWlMSzhub3l5RGgxa1JF",
+      "title": "Local Authority - Kotmale Pradeshiya Sabha",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T11:00:42.253071+05:30"
+    },
+    {
+      "url_hash": "6b3559fb60f13b49",
+      "url": "https://www.newswire.lk/2026/12/14/iran-says-it-destroyed-us-drone-communications-center-at-kuwaiti-air-base",
+      "title": "Iran says it destroyed US drone communications center at Kuwaiti air base",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T11:00:42.263858+05:30"
+    },
+    {
+      "url_hash": "00cc678c75242d27",
+      "url": "https://www.newswire.lk/2026/12/14/indias-indigo-airlines-cancels-hundreds-of-flights-amid-global-microsoft-outage",
+      "title": "India’s Indigo airlines cancels hundreds of flights amid global Microsoft outage",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T11:01:10.546408+05:30",
+      "card_headline": "Microsoft Azure බිඳ වැටීමෙන් IndiGo ගුවන් ගමන් 250කට වැඩි ප්‍රමාණයක් අවලංගුයි"
     }
   ]
 }
