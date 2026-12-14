@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "80f7ebae7e214d8c",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVkN1TlFtcmplQWlIOGFTMGRkanBZRF9vd0VDVWRoTDBFdnpQZWxFY2g3Sm5BVzN4c3h1VUFBckZZbEhSbDBFWXhEUjdfbEpmTEotMWlHSC15cG9RV1JodTBScEpOM040SU9oWW92cFgwRXlrVkJscDh6dXZUVDFFNWJ6TDJxSm5mUXZjUW5qYW5HSzU5Wkc4WDhyOHRtOVpUYVZoTUZ3",
-      "title": "Local Authority - Wennappuwa Pradeshiya Sabha - Ada Derana",
-      "source_name": "Sri Lanka Breaking (Ada Derana, Newsfirst, Daily Mirror)",
-      "seen_at": "2026-12-08T11:28:12.672776+05:30"
-    },
-    {
-      "url_hash": "b3e1efeefb02bbd1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56OWNyYkpjaFJHM2JMZk9hUnk5ZWRBQlVKYjIyMjJyY1Qxc3k2NDBGQzdBRHk1Z043b1lzUW03VDNOU1lDTERv",
-      "title": "Minor flood warning issued for low-lying areas of Kala Oya Basin - Ada Derana",
-      "source_name": "Sri Lanka Breaking (Ada Derana, Newsfirst, Daily Mirror)",
-      "seen_at": "2026-12-08T11:28:38.986933+05:30"
-    },
-    {
       "url_hash": "a5cdaa4e566d5522",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVdLaTl4S29YUWlrbzBkOEZuR2pBVXBkV1gzMFM2eTlBd1hJel9oakx2ZlQ0cGQ5V19ieFB5NU5kQ19FWUtJQjB2Z3FhV1Z3dGRJS0o3WW15YVAxT1l4VnVyNWpZdE5PdTFvYjFuOHZQMWdSbFQwSUFIMUtOc08ycnZjY0NNeWZyR0lXVHpSZXI3ZC1mN3duWlZHeVRnYkdsZXc",
       "title": "District Results - Hambantota",
@@ -10735,6 +10721,20 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T10:31:07.072522+05:30",
       "card_headline": "පාදුක්කෙන් සොරාගත් මෝටර් රථයකින් වාහන අමතර කොටස් මාෆියාවක් මාට්ටු"
+    },
+    {
+      "url_hash": "86e535028c26550f",
+      "url": "https://www.newswire.lk/2026/12/14/shanakiyan-hopes-anojan-will-become-a-beacon-of-ethnic-and-religious-harmony",
+      "title": "Shanakiyan hopes Anojan will become a beacon of ethnic and religious harmony",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T10:46:10.462673+05:30"
+    },
+    {
+      "url_hash": "e9b0214c4a018b75",
+      "url": "https://www.newswire.lk/2026/12/14/meta-outage-reported-worldwide-sri-lankan-users-also-affected",
+      "title": "Meta outage reported worldwide, Sri Lankan users also affected",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T10:46:21.391444+05:30"
     }
   ]
 }
