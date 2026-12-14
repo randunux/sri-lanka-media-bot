@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "976ac554f8954d08",
-      "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds",
-      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
-      "source_name": "Al Jazeera World",
-      "seen_at": "2026-12-08T11:11:23.090091+05:30"
-    },
-    {
       "url_hash": "80f7ebae7e214d8c",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVkN1TlFtcmplQWlIOGFTMGRkanBZRF9vd0VDVWRoTDBFdnpQZWxFY2g3Sm5BVzN4c3h1VUFBckZZbEhSbDBFWXhEUjdfbEpmTEotMWlHSC15cG9RV1JodTBScEpOM040SU9oWW92cFgwRXlrVkJscDh6dXZUVDFFNWJ6TDJxSm5mUXZjUW5qYW5HSzU5Wkc4WDhyOHRtOVpUYVZoTUZ3",
       "title": "Local Authority - Wennappuwa Pradeshiya Sabha - Ada Derana",
@@ -10734,6 +10727,14 @@
       "source_name": "ReliefWeb",
       "seen_at": "2026-12-14T10:17:40.357422+05:30",
       "card_headline": "ජාතික ඩෙංගු මර්දන ඒකකයෙන් නවතම සතිපතා වාර්තාව නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "77955a992f3f5c95",
+      "url": "https://www.newswire.lk/2026/12/14/morning-walk-turns-costly-stolen-car-leads-police-to-suspected-vehicle-parts-racket",
+      "title": "Morning walk turns costly: Stolen car leads Police to suspected vehicle parts racket",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T10:31:07.072522+05:30",
+      "card_headline": "පාදුක්කෙන් සොරාගත් මෝටර් රථයකින් වාහන අමතර කොටස් මාෆියාවක් මාට්ටු"
     }
   ]
 }
