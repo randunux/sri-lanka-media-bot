@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3bbed2bd282820f5",
-      "url": "https://www.newswire.lk/2026/12/08/rs-87-82-billion-bia-terminal-project-contract-to-be-awarded-to-japanese-firm",
-      "title": "Rs. 87.82 billion BIA terminal project contract to be awarded to Japanese firm",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T19:16:12.093757+05:30"
-    },
-    {
       "url_hash": "2bd2ea96c09d75e2",
       "url": "https://www.newswire.lk/2026/12/08/colombo-east-container-terminal-to-get-15-hybrid-straddle-carriers",
       "title": "Colombo East Container Terminal to get 15 hybrid straddle carriers",
@@ -10778,6 +10771,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T17:57:54.689315+05:30",
       "card_headline": "කෙහෙළිය ඇතුළු තිදෙනාට එරෙහි GI බට 600 නඩුවේ සාක්ෂි විභාගය පෙබරවාරි 3ට"
+    },
+    {
+      "url_hash": "4d328e73d068ed6e",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9QSDBDZVRURW9NbjFVMlQ1aGFpLUtRb25MUUx5a2FtRU1ZVVZZYi1fT0MzUGx5MHh0bERpSUF5TnluT0gyT2Jr",
+      "title": "Sri Lanka’s Next Move: IMF deal or a new financial path?",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-14T18:18:15.974644+05:30",
+      "card_headline": "ලංකාවේ ආර්ථික අනාගතයට IMF ගිවිසුම ප්‍රමාණවත්ද නැත්නම් අලුත් මඟක් තෝරාගන්නවාද?"
     }
   ]
 }
