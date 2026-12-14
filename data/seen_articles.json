@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "59be7f4cab714c1e",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWFYOUkxS01YeUtkOFBpeF9KU3VIendaTFVNS2NiZmlGMmlWSUtNMGY3LUgyX3Uyalh0d0tIdjhwT1ZISmg0X0Q4NUgzcE5GeHFqZEw3eWtoLTRXeW1ZODJOeVZvQURxZEcxeVlHMGdkZ0dURkJ5YlVPaDZXd3piZEtPNHBMN281",
-      "title": "Weather Alert – U.S. Embassy in Sri Lanka (December 07, 2026)",
-      "source_name": "U.S. Embassy in Sri Lanka (.gov)",
-      "seen_at": "2026-12-08T12:16:38.414234+05:30"
-    },
-    {
-      "url_hash": "2d8b6bd59f27c8a0",
-      "url": "https://www.cricinfo.com/ci/content/story/1565973.html",
-      "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-08T12:16:51.265025+05:30"
-    },
-    {
       "url_hash": "c96c035e2427ada8",
       "url": "https://www.cricinfo.com/ci/content/story/1565921.html",
       "title": "Change on the cards at Sri Lanka Cricket after national Cricket Bill is passed",
@@ -10739,6 +10725,21 @@
       "title": "WhatsApp, Facebook and Instagram largely restored after global outage",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T12:16:02.743208+05:30"
+    },
+    {
+      "url_hash": "bd14460f72bcbfce",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-14T12:31:05.454413+05:30"
+    },
+    {
+      "url_hash": "24e7afa1ae8960cf",
+      "url": "https://www.lankabusinessonline.com/2026/12/14/new-cranes-at-hambantota-strengthen-sri-lankas-transhipment-hub-ambitions",
+      "title": "New cranes at Hambantota strengthen Sri Lanka’s transhipment hub ambitions",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-14T12:32:01.264814+05:30",
+      "card_headline": "හම්බන්තොට වරායේ ධාරිතාව නංවමින් නව Cranes 9ක් මෙරටට ළඟා වෙයි"
     }
   ]
 }
