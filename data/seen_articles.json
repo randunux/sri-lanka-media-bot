@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "779ab51b80b3b988",
-      "url": "https://www.newswire.lk/2026/12/08/senaro-records-272-5-sales-growth-securing-third-place-in-sri-lankas-motorcycle-market",
-      "title": "SENARO records 272.5% sales growth, securing third place in Sri Lanka’s motorcycle market",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T13:31:07.869255+05:30"
-    },
-    {
-      "url_hash": "dd69435e1cb03939",
-      "url": "https://www.newswire.lk/2026/12/08/harak-kata-bribery-case-against-rakhitha-rajapaksha-to-be-recalled-in-march",
-      "title": "Harak Kata bribery case against Rakhitha Rajapaksha to be recalled in March",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T13:32:09.554918+05:30"
-    },
-    {
-      "url_hash": "70ecf9da97598faf",
-      "url": "https://www.lankabusinessonline.com/2026/12/04/adb-to-help-expand-agricultural-finance-strengthen-agribusiness-competitiveness-in-sri-lanka",
-      "title": "ADB to help expand agricultural finance, strengthen agribusiness competitiveness in Sri Lanka",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-08T13:33:35.701482+05:30"
-    },
-    {
-      "url_hash": "82ad556d19bae410",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSklKd19oWk9kVU9xcFJIdElRZ2pmZE5QaFhYX09JLXgxbzdBNHpld2MzY3AxU2laYXdoWWJCTWdBVkV3VDNKM2hVcVdGNjNCOW1VZ0RYckF6MUFtNEEzVFc3cWUyQmhzcmtzcDdDMm9Ib04zV3ltWHZJdDc1VGJVa2NJV1JjXy1lU2tPOC13OUNuRk5vYXJJcV9qbVY1X2VSeWpKQzlOdDVJWXNza1pVU0pVVXN4UGhwVTBTOFRIcw",
-      "title": "Money market liquidity extends record-breaking run; hits new all-time high",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-08T13:33:40.786411+05:30"
-    },
-    {
       "url_hash": "055119b9f87bcf44",
       "url": "https://dailynews.lk/2026/12/08/breaking-news/1055634/sri-lanka-womens-u19-team-departs-for-acc-asia-cup-2026-in-dubai",
       "title": "Sri Lanka Women’s U19 Team Departs for ACC Asia Cup 2026 in Dubai",
@@ -10747,6 +10719,36 @@
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-14T13:16:46.887926+05:30",
       "card_headline": "නව ත්‍රස්ත පනතට සහ කම්කරු ප්‍රතිසංස්කරණවලට එරෙහිව කිලිනොච්චියේ ජනතාව වීදි බසියි"
+    },
+    {
+      "url_hash": "f1029b3d0ca1000a",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVlV0eU1rS29RRkRyYjZ2Y3I2QWJWNlJBWEJkeFRrbDU2LTB0VzZVcHZxN2RrX3lVcVFkWU1fTWFMSjU3MVViRWlTR0tTZllKQXhIZTMtRWVKSHpLYWxReVB5MEUzOXR5eXlzdHhHVjNHY3RYQkRmRDhSYXhHb096Vk9yMmY4TmV4cFNuaFdnY1hqX0E",
+      "title": "Sri Lankan athletes look to building careers beyond sport",
+      "source_name": "OCA Asia",
+      "seen_at": "2026-12-14T13:30:44.254011+05:30"
+    },
+    {
+      "url_hash": "e639cf05185562d9",
+      "url": "https://hiru.lk/Pq2Zry",
+      "title": "G20 සමුළුවට සමගාමීව ඉන්දියාව, කැනඩාව සහ ඔස්ට්‍රේලියාව අතර ත්‍රෛපාර්ශ්වික හමුවක් අද",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T13:30:44.264079+05:30"
+    },
+    {
+      "url_hash": "2fb7a7d047ce4299",
+      "url": "https://www.newswire.lk/2026/12/14/i-resigned-18-months-before-the-tender-deputy-minister-reveals-story-behind-metro-bus-digital-controversy",
+      "title": "“I resigned 18 months before the tender”: Deputy Minister reveals story behind Metro Bus Digital controversy",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T13:31:08.996060+05:30",
+      "card_headline": "Metro Bus ටෙන්ඩර් චෝදනා ප්‍රතික්ෂේප කරමින් නියෝජ්‍ය ඇමති එරංගගෙන් අභියෝගයක්"
+    },
+    {
+      "url_hash": "cddd163f63528a14",
+      "url": "https://hiru.lk/tk8dhX",
+      "title": "මහවැලියේ බැම්ම හදන්න යුද හමුදාවෙන් 100 ක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T13:31:28.850167+05:30",
+      "card_headline": "මහවැලි ගඟේ බැම්ම පිළිසකර කිරීම සඳහා යුද හමුදා භටයින් 100ක් යොදවයි"
     }
   ]
 }
