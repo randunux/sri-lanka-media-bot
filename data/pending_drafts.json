@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "fa9af3a4": {
-      "page": "voj",
-      "title": "President relaxes TIN rules, limits mandatory registration to 17 categories",
-      "summary": "President relaxes TIN rules, limits mandatory registration to 17 categories Daily FT",
-      "source_name": "Daily FT",
-      "category": "business",
-      "color_preset": "business",
-      "card_headline": "TIN රෙගුලාසි ලිහිල් කරයි: අනිවාර්ය ලියාපදිංචිය **ප්‍රවර්ග 17කට** පමණක් සීමා කෙරේ",
-      "facebook_post": "රටේ බදු පද්ධතිය තුළ දැඩි කතාබහකට ලක් වූ TIN (Taxpayer Identification Number - බදු ගෙවන්නන් හඳුනාගැනීමේ අංකය) රෙගුලාසි සම්බන්ධයෙන් රජය තීරණාත්මක ප්‍රතිපත්තිමය සංශෝධනයක් සිදු කර තිබේ. Daily FT වාර්තා කරන පරිදි, මීට පෙර සියලුම පුරවැසියන් සඳහා අනිවාර්ය කර තිබූ TIN අංක ලියාපදිංචිය, විශේෂිත ප්‍රවර්ග 17කට පමණක් සීමා කිරීමට ජනාධිපතිවරයා පියවර ගෙන ඇත.\n\nමෙම නව ප්‍රතිසංස්කරණය හරහා සාමාන්‍ය පුරවැසියන්ට සහ ව්‍යාපාරික ප්‍රජාවට මතුව තිබූ අනවශ්‍ය නිලධාරීවාදී බාධක සහ පීඩනය අවම වනු ඇතැයි ආර්ථික විශ්ලේෂකයෝ පෙන්වා දෙති. කෙසේ වෙතත්, රාජ්‍ය ආදායම් ඉලක්ක ආරක්ෂා කරගනිමින් බදු ජාලය විධිමත් කිරීමේ අරමුණින් හඳුන්වා දී ඇති මෙම සීමා කිරීම් රටේ සමස්ත මූල්‍ය විනයට සහ බදු එකතු කිරීමේ ක්‍රියාවලියට බලපාන ආකාරය ඉදිරි මාසවලදී තීරණාත්මක වනු ඇත.",
-      "caption": "රටේ බදු පද්ධතිය තුළ දැඩි කතාබහකට ලක් වූ TIN (Taxpayer Identification Number - බදු ගෙවන්නන් හඳුනාගැනීමේ අංකය) රෙගුලාසි සම්බන්ධයෙන් රජය තීරණාත්මක ප්‍රතිපත්තිමය සංශෝධනයක් සිදු කර තිබේ. Daily FT වාර්තා කරන පරිදි, මීට පෙර සියලුම පුරවැසියන් සඳහා අනිවාර්ය කර තිබූ TIN අංක ලියාපදිංචිය, විශේෂිත ප්‍රවර්ග 17කට පමණක් සීමා කිරීමට ජනාධිපතිවරයා පියවර ගෙන ඇත.\n\nමෙම නව ප්‍රතිසංස්කරණය හරහා සාමාන්‍ය පුරවැසියන්ට සහ ව්‍යාපාරික ප්‍රජාවට මතුව තිබූ අනවශ්‍ය නිලධාරීවාදී බාධක සහ පීඩනය අවම වනු ඇතැයි ආර්ථික විශ්ලේෂකයෝ පෙන්වා දෙති. කෙසේ වෙතත්, රාජ්‍ය ආදායම් ඉලක්ක ආරක්ෂා කරගනිමින් බදු ජාලය විධිමත් කිරීමේ අරමුණින් හඳුන්වා දී ඇති මෙම සීමා කිරීම් රටේ සමස්ත මූල්‍ය විනයට සහ බදු එකතු කිරීමේ ක්‍රියාවලියට බලපාන ආකාරය ඉදිරි මාසවලදී තීරණාත්මක වනු ඇත.\n\n#SriLankaEconomy #TINRules #BusinessLK #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg/1280px-Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wahlbezirkskarte_Pr%C3%A4sidentschaft_Sri_Lanka_2024.svg/1280px-Wahlbezirkskarte_Pr%C3%A4sidentschaft_Sri_Lanka_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/1280px-PIIGS_Mk_4_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka tax department",
-      "unsplash_query": "tax document sri lanka",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "සාමාන්‍ය ජනතාවට බරක් වූ TIN රෙගුලාසි ලිහිල් කිරීම රටේ බදු සංස්කෘතියට සහ දෛනික ජීවිතයට සෘජුවම බලපාන තීරණයකි.",
-      "draft_id": "fa9af3a4",
-      "created_at": "2026-12-14T09:31:20.820132+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 834,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACA0JrH2oTMeRlXPI0JcvBbiWMHq69LgACMRZrG4q0-VS-yzU3p4FksgEAAwIAA3cAAz0E",
-      "text_message_id": 835
-    },
     "53463f07": {
       "page": "voj",
       "title": "ගුවන්තොටුපොළ බදු ගෙවීම පැහැර හැරි ශ්‍රීලංකන් ඇතුළු ගුවන් සමාගම් 5කට නීතිමය පියවර ගැනීමට සූදානම්",
@@ -1619,6 +1592,33 @@
       "photo_message_id": 960,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACA8BrH_ns9SOfIjaOOPEr-ctlIPk-SgAChBhrG3DSAAFVcp_MEjRr0_MBAAMCAAN3AAM9BA",
       "text_message_id": 961
+    },
+    "d7147e97": {
+      "page": "voj",
+      "title": "PAFFREL, parliamentary caucus discuss quotas for persons with disabilities in politics",
+      "summary": "A special discussion was held at the Parliamentary Complex between the Parliamentary Caucus for Persons with Disabilities and the People’s Continue Reading The post PAFFREL, parliamentary caucus discuss quotas for persons with disabilities in politics appeared first on Newswire .",
+      "source_name": "NewsWire (Local)",
+      "category": "politics",
+      "color_preset": "default",
+      "card_headline": "දේශපාලනයේ **ප්‍රතිශත නියෝජනයක්** වෙනුවෙන් පාර්ලිමේන්තු උත්සාහයක්: PAFFREL සමඟ විශේෂ සාකච්ඡාවක්",
+      "facebook_post": "ශ්‍රී ලංකාවේ මැතිවරණ සහ දේශපාලන ක්‍රියාවලීන් සඳහා ආබාධිත පුද්ගලයන්ගේ සහභාගීත්වය හා නියෝජනය ඉහළ නැංවීම අරමුණු කරගනිමින් පාර්ලිමේන්තු සංකීර්ණයේදී විශේෂ සාකච්ඡාවක් පවත්වන ලදී. ආබාධිත පුද්ගලයන් වෙනුවෙන් වූ පාර්ලිමේන්තු සංසදය සහ PAFFREL සංවිධානය එක්ව මෙම සාකච්ඡාව මෙහෙයවන ලදී.\n\nදෘශ්‍ය, ශ්‍රවණ සහ බුද්ධිමය ආබාධ සහිත පුද්ගලයන්ට තීරණ ගැනීමේ ක්‍රියාවලීන්ට සහභාගී වීමට අවශ්‍ය ව්‍යවස්ථාදායක සහ ව්‍යුහාත්මක ප්‍රතිසංස්කරණ සිදුකිරීමේ දැඩි අවශ්‍යතාව මෙහිදී මතු කෙරිණි. දේශපාලන පක්ෂවල තීරණ ගැනීමේ ආයතනවල මෙන්ම නාමයෝජනා ලැයිස්තුවල ආබාධිත පුද්ගලයන්ට සහ කාන්තාවන්ට ප්‍රමාණවත් නියෝජනයක් තහවුරු කිරීම සඳහා නීතිමය සහ ප්‍රතිපත්තිමය රාමුවක් හඳුන්වා දීම පිළිබඳව ද පුළුල් ලෙස සාකච්ඡා කර තිබේ.\n\nආබාධිත පුද්ගලයන්ට අනුකම්පාවෙන් සැලකීමෙන් ඔබ්බට ගොස් ඔවුන්ගේ නීතිමය අයිතිවාසිකම් සහ වරප්‍රසාද සුරක්ෂිත කළ යුතු බව පාර්ලිමේන්තු සංසදයේ සභාපති, පාර්ලිමේන්තු මන්ත්‍රී සුගත් වසන්ත ද සිල්වා මහතා මෙහිදී අවධාරණය කළේය. සෑම අමාත්‍යාංශයකම ආබාධිත ප්‍රවේශ්‍යතාව වෙනුවෙන් වගකිවයුතු නිලධාරීන් පත් කිරීම ඇතුළු යෝජනා කිහිපයක් ද ඉදිරිපත් වූ අතර, PAFFREL විධායක අධ්‍යක්ෂ රොහාන් හෙට්ටිආරච්චි ඇතුළු පිරිසක් මෙම අවස්ථාවට එක් වූහ.",
+      "caption": "ශ්‍රී ලංකාවේ මැතිවරණ සහ දේශපාලන ක්‍රියාවලීන් සඳහා ආබාධිත පුද්ගලයන්ගේ සහභාගීත්වය හා නියෝජනය ඉහළ නැංවීම අරමුණු කරගනිමින් පාර්ලිමේන්තු සංකීර්ණයේදී විශේෂ සාකච්ඡාවක් පවත්වන ලදී. ආබාධිත පුද්ගලයන් වෙනුවෙන් වූ පාර්ලිමේන්තු සංසදය සහ PAFFREL සංවිධානය එක්ව මෙම සාකච්ඡාව මෙහෙයවන ලදී.\n\nදෘශ්‍ය, ශ්‍රවණ සහ බුද්ධිමය ආබාධ සහිත පුද්ගලයන්ට තීරණ ගැනීමේ ක්‍රියාවලීන්ට සහභාගී වීමට අවශ්‍ය ව්‍යවස්ථාදායක සහ ව්‍යුහාත්මක ප්‍රතිසංස්කරණ සිදුකිරීමේ දැඩි අවශ්‍යතාව මෙහිදී මතු කෙරිණි. දේශපාලන පක්ෂවල තීරණ ගැනීමේ ආයතනවල මෙන්ම නාමයෝජනා ලැයිස්තුවල ආබාධිත පුද්ගලයන්ට සහ කාන්තාවන්ට ප්‍රමාණවත් නියෝජනයක් තහවුරු කිරීම සඳහා නීතිමය සහ ප්‍රතිපත්තිමය රාමුවක් හඳුන්වා දීම පිළිබඳව ද පුළුල් ලෙස සාකච්ඡා කර තිබේ.\n\nආබාධිත පුද්ගලයන්ට අනුකම්පාවෙන් සැලකීමෙන් ඔබ්බට ගොස් ඔවුන්ගේ නීතිමය අයිතිවාසිකම් සහ වරප්‍රසාද සුරක්ෂිත කළ යුතු බව පාර්ලිමේන්තු සංසදයේ සභාපති, පාර්ලිමේන්තු මන්ත්‍රී සුගත් වසන්ත ද සිල්වා මහතා මෙහිදී අවධාරණය කළේය. සෑම අමාත්‍යාංශයකම ආබාධිත ප්‍රවේශ්‍යතාව වෙනුවෙන් වගකිවයුතු නිලධාරීන් පත් කිරීම ඇතුළු යෝජනා කිහිපයක් ද ඉදිරිපත් වූ අතර, PAFFREL විධායක අධ්‍යක්ෂ රොහාන් හෙට්ටිආරච්චි ඇතුළු පිරිසක් මෙම අවස්ථාවට එක් වූහ.\n\n#ParliamentLK #PAFFREL #DisabilityRights #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://www.newswire.lk/wp-content/uploads/2026/12/53ab29fb-fab8-4bb7-8960-14c4755af16f.jpeg",
+        "https://pixabay.com/get/g517cabd0b0a8b12193a71d76cb340d0f67ff9a159ff57fcdeda148123e7bb88df67195607b9316e18b1f9c3d74b675451405dedbc5fb64d1e8c6610134d1b7cd_1280.jpg",
+        "https://pixabay.com/get/g8786405a34039751eace595e54a2401c085f1d86a91a71895c56755d35549cae88410f0a70fd259b396d49bb4ed5e870203242c3d6f5727b547a1ad7b342f3a2_1280.jpg"
+      ],
+      "person_query": "Sugath Wasantha de Silva",
+      "topic_query": "Parliament Complex Sri Lanka",
+      "unsplash_query": "Sri Lanka parliament building",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "ආබාධිත පුද්ගලයන්ට දේශපාලනයේ සහ තීරණ ගැනීමේ බලයේ නිසි නියෝජනයක් ලබා දීම සමාජ සාධාරණත්වය වෙනුවෙන් ඉතා වැදගත් වේ.",
+      "draft_id": "d7147e97",
+      "created_at": "2026-12-14T20:01:17.889330+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 963,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACA8NrH_24Qc0-NrCWIHi63j7Oq0IgGgACjxhrG3DSAAFV72WxjcEM-mEBAAMCAAN3AAM9BA",
+      "text_message_id": 964
     }
   }
 }

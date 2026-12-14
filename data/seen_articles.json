@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "81fe855bb18cf974",
-      "url": "http://island.lk/3000-metric-tons-of-unpeeled-cashew-in-shell-cashew-to-be-imported-for-domestic-consumption",
-      "title": "3,000 metric tons of unpeeled Cashew (In-Shell Cashew) to be imported for domestic consumption",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-08T20:34:24.692721+05:30"
-    },
-    {
-      "url_hash": "196961bf82ade0f0",
-      "url": "http://island.lk/possibility-of-a-major-flood-situation-within-the-next-48-hours-in-the-low-lying-areas-adjacent-to-the-mahaweli-river",
-      "title": "Possibility of a major flood situation within the next 48 hours in the low-lying areas adjacent to the Mahaweli River",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-08T20:34:32.618378+05:30"
-    },
-    {
       "url_hash": "791d0709244c82db",
       "url": "http://island.lk/implementation-of-phase-ii-of-developing-the-pettah-central-bus-stand",
       "title": "Implementation of Phase II of Developing the Pettah Central Bus Stand",
@@ -10786,6 +10772,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T19:45:09.619070+05:30",
       "card_headline": "ශ්‍රී ලංකා - ඉන්දීය මුහුදු සමා සාකච්ඡා කන්කසන්තුරේ මුහුදු තීරයේදී සාර්ථකව පවත්වයි"
+    },
+    {
+      "url_hash": "d9f4090dfd627003",
+      "url": "https://hiru.lk/37cYHv",
+      "title": "කෞෂල්‍යා නරේන්ද්‍රන් සහ කාදර් මස්තාන් 2027 අයවැයට පක්ෂව ඡන්දය දෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T20:00:58.657897+05:30"
+    },
+    {
+      "url_hash": "f9285d925244952c",
+      "url": "https://www.newswire.lk/2026/12/14/paffrel-parliamentary-caucus-discuss-quotas-for-persons-with-disabilities-in-politics",
+      "title": "PAFFREL, parliamentary caucus discuss quotas for persons with disabilities in politics",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T20:01:21.150806+05:30",
+      "card_headline": "දේශපාලනයේ ප්‍රතිශත නියෝජනයක් වෙනුවෙන් පාර්ලිමේන්තු උත්සාහයක්: PAFFREL සමඟ විශේෂ සාකච්ඡාවක්"
     }
   ]
 }
