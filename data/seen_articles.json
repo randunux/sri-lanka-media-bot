@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9e1224e1df8ad017",
-      "url": "https://hiru.lk/v03fTG",
-      "title": "රාජාංගනය, නොච්චියාගම, වනාතවිල්ලුව සහ කරුවලගස්වැව යන ප්‍රා: ලේ කොට්ඨාසවලට අයත් කලා ඔය ආශ්‍රිත පහත් බිම් ප්‍රදේශවල ගංවතුර තත්ත්වය තවදුරටත් ඉහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-08T19:03:02.854479+05:30"
-    },
-    {
-      "url_hash": "70bc12e2eb418bcf",
-      "url": "https://hiru.lk/r67YTh",
-      "title": "පොළොන්නරුව - මඩකලපුව මාර්ගය ගල්ලෑල්ල ප්‍රදේශයෙන්, සෝමාවතී විහාර පිවිසුම් මාර්ගය සහ අවට ප්‍රදේශයේ ගංවතුර තවදුරටත් ඉහළ යෑමේ අවදානමක් පවතින නිසා අවධානයෙන් සිටින ලෙස ජනතාවට උපදෙස්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-08T19:03:14.109508+05:30"
-    },
-    {
       "url_hash": "3bbed2bd282820f5",
       "url": "https://www.newswire.lk/2026/12/08/rs-87-82-billion-bia-terminal-project-contract-to-be-awarded-to-japanese-firm",
       "title": "Rs. 87.82 billion BIA terminal project contract to be awarded to Japanese firm",
@@ -10777,6 +10763,21 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-14T17:38:14.269320+05:30",
       "card_headline": "NPP දෙකඩ වීමේ විපක්ෂයේ බලාපොරොත්තු කිසිදා ඉටු නොවන බව ජනපති කියයි"
+    },
+    {
+      "url_hash": "013d7d5451671f2a",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMnpKdG53d2JTUFRtYUJjY0NJcXBXMGJMSy13UzcxVXI4bGRLLWE5WEhSRlA0MmF1OVJOazJVQ1FsbUF1aUZXYnkzdjc1a0dpLTJWUDV6YVQ0Z3U0UHR0dGMzMGc4MmRTVHR1VUk1V3dhb2VBZll2NWtmWWI0Q3RUOXo5SkFHdw",
+      "title": "El Niño–Induced Hazards Contingency Plan",
+      "source_name": "ReliefWeb",
+      "seen_at": "2026-12-14T17:45:45.855692+05:30"
+    },
+    {
+      "url_hash": "9b2abf1dd50bc93c",
+      "url": "https://www.newswire.lk/2026/12/14/keheliya-rambukwellas-rupavahini-gi-pipe-case-postponed-to-february-3",
+      "title": "Keheliya Rambukwella’s Rupavahini GI pipe case postponed to February 3",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T17:57:54.689315+05:30",
+      "card_headline": "කෙහෙළිය ඇතුළු තිදෙනාට එරෙහි GI බට 600 නඩුවේ සාක්ෂි විභාගය පෙබරවාරි 3ට"
     }
   ]
 }
