@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c17e9b3533455185",
-      "url": "https://www.newswire.lk/2026/12/08/8-spill-gates-opened-at-deduru-oya-reservoir-public-warned-of-flooding-risks",
-      "title": "8 spill gates opened at Deduru Oya Reservoir, public warned of flooding risks",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T17:16:57.596088+05:30"
-    },
-    {
-      "url_hash": "e9f87b35c5169c89",
-      "url": "https://dailynews.lk/2026/12/08/local/1055682/heavy-rain-disrupts-train-services-on-upcountry-railway-line",
-      "title": "Heavy rain disrupts train services on upcountry railway line",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-08T17:17:12.633856+05:30"
-    },
-    {
-      "url_hash": "da61247d25ddb93c",
-      "url": "https://hiru.lk/ALLt2H",
-      "title": "දීඝවාපි මහා සෑයේ ප්‍රතිසංස්කරණ කටයුතු අධීක්ෂණයට විශේෂ කමිටුවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-08T17:17:32.264964+05:30"
-    },
-    {
-      "url_hash": "5e0a636873570579",
-      "url": "https://www.newswire.lk/2026/12/08/sea-recedes-unusually-along-weligama-coast-dmc-rules-out-tsunami-threat",
-      "title": "Sea recedes unusually along Weligama coast; DMC rules out tsunami threat",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T17:31:16.252655+05:30"
-    },
-    {
       "url_hash": "86ba9d5b0e8e00ff",
       "url": "https://www.newswire.lk/2026/12/08/major-flood-risk-in-13-divisional-secretariat-areas-along-mahaweli-river",
       "title": "Major flood risk in 13 Divisional Secretariat areas along Mahaweli River",
@@ -10770,6 +10742,36 @@
       "source_name": "ucanews.com",
       "seen_at": "2026-12-14T16:26:09.081853+05:30",
       "card_headline": "සිමෙන්ති කර්මාන්තශාලාවට එරෙහිව ජනතාව ඇරඹූ විරෝධතාවට කාදිනල් හිමිපාණන් එක්වෙයි"
+    },
+    {
+      "url_hash": "157643f885c47325",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZzBiTzJST2pCQ2ZjcEJ2M2pUcEZ0b0hlT3lZeER0cVdDbHNwWEYtOUJHWUZUMFdGMFBhOUpjOGVwTVZjVXBSSU9tRG5MRG1kaUxmWDBrQjd0WFdHZk1iekNVd1hEejJ4N0ZacWdGWkVoVUZETEJnT2FnRWh1Z3luaUt6cGs3NFJLSl92RW9FOG5qQ1V3MXl0ZnJmcGVJMFdHVjM0WGdacGNtV1FJejBpeWNnZUhHdw",
+      "title": "M’sian Woman Loses iPhone 16 Pro Max In JB, Finds Its Location In Sri Lanka 2 Weeks Later | WeirdKaya",
+      "source_name": "Newswav",
+      "seen_at": "2026-12-14T16:30:58.988633+05:30"
+    },
+    {
+      "url_hash": "5dafe80058d51e84",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-14T16:30:59.003456+05:30"
+    },
+    {
+      "url_hash": "fbbe0b998c9d9209",
+      "url": "https://www.newswire.lk/2026/12/14/former-jvp-mp-arrested-over-13-year-old-slfp-may-day-rally-granted-bail",
+      "title": "Former JVP MP arrested over 13-year-old SLFP May Day rally, granted bail",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T16:33:43.262243+05:30",
+      "card_headline": "රාජ්‍ය දැව සංස්ථාවේ මුදල් අවභාවිත කළ හිටපු JVP මන්ත්‍රී සිරිපාල අමරසිංහ අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "25f48c61e04e7852",
+      "url": "https://www.newswire.lk/2026/12/14/sri-lankas-us-800-million-untapped-export-opportunity-in-india-back-in-focus",
+      "title": "Sri Lanka’s US$ 800 million untapped export opportunity in India back in focus",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T16:35:13.444130+05:30",
+      "card_headline": "ඉන්දීය වෙළෙඳපොළේ පවතින ඩොලර් මිලියන 800ක අපනයන අවස්ථාව යළි අවධානයට"
     }
   ]
 }
