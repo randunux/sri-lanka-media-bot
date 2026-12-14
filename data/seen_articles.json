@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f344487708ed79ee",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-      "title": "Germany facing watershed as far-right AfD nears real power for first time",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-08T14:15:21.553624+05:30"
-    },
-    {
-      "url_hash": "f41d0a42af88d70f",
-      "url": "https://hiru.lk/Y29zKf",
-      "title": "ඉන්දීය ගුවන් හමුදාවේ ඉදිරිපෙළ මෙහෙයුම් ඒකකයක අණදෙන නිලධාරිනිය ලෙස ප්‍රථම වරට කාන්තාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-08T14:15:34.361690+05:30"
-    },
-    {
-      "url_hash": "0ab99d0f63cc130c",
-      "url": "https://www.newswire.lk/2026/12/08/sri-lanka-elected-to-world-food-programme-executive-board-for-the-first-time",
-      "title": "Sri Lanka elected to World Food Programme Executive Board for the first time",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T14:30:59.538117+05:30"
-    },
-    {
-      "url_hash": "5d3c1a8db222e5ab",
-      "url": "https://www.newswire.lk/2026/12/08/apeksha-hospital-to-get-rs-2-billion-seven-storey-ward-complex",
-      "title": "Apeksha Hospital to get Rs. 2 billion seven-storey ward complex",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T14:31:58.593215+05:30"
-    },
-    {
       "url_hash": "9dfa950dc1d60e8b",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91dmdFcmRqMGFyOFcyM0RXbnptWGdtbGFXcnJyOFRsWjhwUFc0U19KdmdvVW5zbDc3b25naGM1anVJVnFtU1p1dlFYbmdNdw",
       "title": "About Us | Sri Lanka News | Ada Derana | Truth First",
@@ -10758,6 +10730,36 @@
       "source_name": "ESPNcricinfo - Sri Lanka Cricket",
       "seen_at": "2026-12-14T14:31:27.376284+05:30",
       "card_headline": "ඉන්දීය ODI තරගාවලියට පැතුම් සහ හසරංග නැවතත් ශ්‍රී ලංකා සංචිතයට"
+    },
+    {
+      "url_hash": "ab4c91034c19d9d1",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORllOWlpyZFBBSFVPMVdNTkJCYVoxQVVpT0NhZk1zem1UdlpjLXpsNDVxYWxVNU1YRnBRbDlMUHdLV19oZEFaZk5NRU1kVm9CVUpLSGF0VVAzVXlfM2dPTWl3V1Vtd01XZzJGei1uQWhHakxWSE11TUR5WHBCWGx2Rm9zdjUzN19Ka0gzVHBVUUF6VTQ",
+      "title": "Pre-match Sri Lanka U20 vs Maldivas U20, AFC Asian Cup U20 Round 2",
+      "source_name": "BeSoccer Livescore",
+      "seen_at": "2026-12-14T14:45:43.540814+05:30"
+    },
+    {
+      "url_hash": "d66c06530463ef68",
+      "url": "https://hiru.lk/xCRh9d",
+      "title": "අර්ජුන් ඇලෝසියස් අල්ලස් කොමිසමෙන් අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T14:45:43.550006+05:30"
+    },
+    {
+      "url_hash": "60aa9b54fcdbd365",
+      "url": "https://www.newswire.lk/2026/12/14/arjun-aloysius-arrested-by-bribery-commission",
+      "title": "Arjun Aloysius arrested by Bribery Commission",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T14:47:50.937515+05:30",
+      "card_headline": "Perpetual Treasuries හිමිකරු Arjun Aloysius අල්ලස් කොමිසම මගින් අත්අඩංගුවට ගැනේ"
+    },
+    {
+      "url_hash": "e5f93c1345a8ab6c",
+      "url": "https://www.newswire.lk/2026/12/14/man-trapped-in-water-board-operated-well-dies-after-army-rescue",
+      "title": "Man trapped in Water Board-operated well dies after Army rescue",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T14:59:25.120303+05:30",
+      "card_headline": "ගලිගමුව ජල මණ්ඩල ළිඳක සිරවී මුදාගත් පුද්ගලයා රෝහලේදී ජීවිතක්ෂයට පත්වෙයි"
     }
   ]
 }
