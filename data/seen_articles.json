@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8e7151d21dc084b9",
-      "url": "https://www.cricinfo.com/ci/content/story/1565569.html",
-      "title": "Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-08T13:55:36.602988+05:30"
-    },
-    {
-      "url_hash": "12ab1f68b7abd6a9",
-      "url": "https://www.newswire.lk/2026/12/08/two-arrested-with-3000-illegally-imported-cigarettes-in-matara",
-      "title": "Two arrested with 3,000 illegally imported cigarettes in Matara",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T14:01:16.821212+05:30"
-    },
-    {
-      "url_hash": "62e9b0b45117bf80",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmNaWXpucEFGTF9ybTh2a0RVcXhBUW03ZW9XS3M4Sk43Y2pKVkQ4RUNqVkxVT1owTlM1Tm1WaWxRMmxjLUhWLXdURGlQdG9Pb0d6NmNZSFllMUpuLVlka01BX0Q1VzNic0hwbkNBTDBhZjVPR2diTlUzQnNtZnViSkxBTDc0VG9xRkJYMUxtOUNtano4Wnc",
-      "title": "Chamudi leads Sri Lanka to ACC Women’s Under-19 Asia Cup",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-08T14:01:39.496943+05:30"
-    },
-    {
-      "url_hash": "0e436db84fa4c1ad",
-      "url": "https://www.cricinfo.com/ci/content/story/1564893.html",
-      "title": "WTC final scenarios: Race heats up between India, Australia and New Zealand",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-08T14:01:40.776165+05:30"
-    },
-    {
-      "url_hash": "ebe6d2fe0a707f0a",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-08T14:01:49.929121+05:30"
-    },
-    {
-      "url_hash": "29c4dfb00063ca53",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
-      "title": "North Koreans told to use app to donate for warships",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-08T14:02:13.549222+05:30"
-    },
-    {
       "url_hash": "95175d6825b7c62f",
       "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
       "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
@@ -10755,6 +10713,49 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-14T14:03:08.357691+05:30",
       "card_headline": "චීනයේ සිදුවූ ප්‍රබල භූකම්පනයෙන් මියගිය සංඛ්‍යාව 61 දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "6d7cd0e9455a6412",
+      "url": "https://www.newswire.lk/2026/12/14/sri-lanka-partners-with-undp-and-coca-cola-foundation-to-tackle-plastic-pollution",
+      "title": "Sri Lanka partners with UNDP and Coca-Cola Foundation to tackle plastic pollution",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T14:15:47.824413+05:30"
+    },
+    {
+      "url_hash": "e896b7a0950a8469",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQUVYY1NRdW5TaVVCZm13M2p5Tl9rRmlRRExUUkh3SGZJRUdMQ2NnSHhfYmxXQUN3R1JhNDV1bFdVQkZyeDBhMXAzcF93aDFQUFRoQnp0UjV0cFRkYWhYMnNJdmlfeFh5aWwyRXh1T3NXWHE3WEx1VU5PcHlOcVNHREtOMGVvTzIyUHg5QldURjhwQXc0SWlnbG55Q1gzY2xjSnpldy1fOFgxMElMT2hPMUR0ellRTEU5TUNMdnZWdmY5dw",
+      "title": "PMK urges Union govt not to invite Sri Lankan President as Republic Day chief guest",
+      "source_name": "The News Minute",
+      "seen_at": "2026-12-14T14:15:47.837734+05:30"
+    },
+    {
+      "url_hash": "89b512e2c7915944",
+      "url": "https://www.cricinfo.com/ci/content/story/1565715.html",
+      "title": "Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-14T14:15:47.850953+05:30"
+    },
+    {
+      "url_hash": "b6dc26df776693e9",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-14T14:15:47.864058+05:30"
+    },
+    {
+      "url_hash": "4ff6fb3d49111f02",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do",
+      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-14T14:15:47.877291+05:30"
+    },
+    {
+      "url_hash": "82f529e7577515d2",
+      "url": "https://www.newswire.lk/2026/12/14/cbsl-rates-today-rupee-appreciates-slightly-against-us-dollar-2",
+      "title": "CBSL rates today: Rupee appreciates slightly against US Dollar",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T14:16:35.512757+05:30",
+      "card_headline": "ඇමෙරිකානු US Dollar හමුවේ ශ්‍රී ලංකා රුපියල සුළු වශයෙන් ශක්තිමත් වෙයි"
     }
   ]
 }
