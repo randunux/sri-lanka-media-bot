@@ -1,59 +1,5 @@
 {
   "drafts": {
-    "b4ba12cc": {
-      "page": "voj",
-      "title": "CERT to scan security vulnerability of Immigration Dept computer systems",
-      "summary": "CERT to scan security vulnerability of Immigration Dept computer systems The Sunday Times, Sri Lanka",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "category": "tech",
-      "color_preset": "tech",
-      "card_headline": "ආගමන විගමන පද්ධතියේ **ආරක්ෂිත තාක්ෂණික දෝෂ** සෙවීමට CERT පරීක්ෂණයක්",
-      "facebook_post": "ආගමන හා විගමන දෙපාර්තමේන්තුවේ පරිගණක පද්ධතිවල පවතින සයිබර් ආරක්ෂණ දුර්වලතා සහ තාක්ෂණික දෝෂ පිළිබඳ පුළුල් සොයා බැලීමක් සිදු කිරීමට ශ්‍රී ලංකා පරිගණක හදිසිප්‍රතිචාර සංසදය (CERT) පියවර ගෙන තිබේ. දෙපාර්තමේන්තු පද්ධති වෙත එල්ල විය හැකි සයිබර් ප්‍රහාර සහ දත්ත කාන්දුවීම් වැළැක්වීම මෙහි ප්‍රධාන අරමුණයි.\n\nමෙම පරීක්ෂාව හරහා පද්ධතිවල ඇති ආරක්ෂක සිදුරු හඳුනාගෙන ඒවා ශක්තිමත් කිරීමට අවශ්‍ය තාක්ෂණික උපදෙස් අදාළ බලධාරීන් වෙත ලබා දීමට නියමිතය. රටේ සංවේදී පුද්ගල දත්ත සහ විදේශගමන් බලපත්‍ර තොරතුරු ආරක්ෂා කිරීම උදෙසා CERT ආයතනය මෙම පරිගණක පද්ධති පරීක්ෂාව සක්‍රීයව සිදු කිරීමට සැලසුම් කර ඇත.",
-      "caption": "ආගමන හා විගමන දෙපාර්තමේන්තුවේ පරිගණක පද්ධතිවල පවතින සයිබර් ආරක්ෂණ දුර්වලතා සහ තාක්ෂණික දෝෂ පිළිබඳ පුළුල් සොයා බැලීමක් සිදු කිරීමට ශ්‍රී ලංකා පරිගණක හදිසිප්‍රතිචාර සංසදය (CERT) පියවර ගෙන තිබේ. දෙපාර්තමේන්තු පද්ධති වෙත එල්ල විය හැකි සයිබර් ප්‍රහාර සහ දත්ත කාන්දුවීම් වැළැක්වීම මෙහි ප්‍රධාන අරමුණයි.\n\nමෙම පරීක්ෂාව හරහා පද්ධතිවල ඇති ආරක්ෂක සිදුරු හඳුනාගෙන ඒවා ශක්තිමත් කිරීමට අවශ්‍ය තාක්ෂණික උපදෙස් අදාළ බලධාරීන් වෙත ලබා දීමට නියමිතය. රටේ සංවේදී පුද්ගල දත්ත සහ විදේශගමන් බලපත්‍ර තොරතුරු ආරක්ෂා කිරීම උදෙසා CERT ආයතනය මෙම පරිගණක පද්ධති පරීක්ෂාව සක්‍රීයව සිදු කිරීමට සැලසුම් කර ඇත.\n\n#CyberSecurity #SriLankaTech #CERT #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2013_Federal_Reserve_Bank_of_New_York_from_west.jpg/1280px-2013_Federal_Reserve_Bank_of_New_York_from_west.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sri_Lanka_%28orthographic_projection%29.svg/1280px-Sri_Lanka_%28orthographic_projection%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Pacific_Air_Forces_Commander_visits_Sri_Lanka_%289815354%29.jpg/1280px-Pacific_Air_Forces_Commander_visits_Sri_Lanka_%289815354%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Cyber Security Sri Lanka",
-      "unsplash_query": "cyber security server",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "b4ba12cc",
-      "created_at": "2026-12-13T13:46:48.291619+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 734,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAt5rHlRxhaA07BKtxh8KoRl_GFYX4gACdiJrG4q08VRwLf3NFJd9lQEAAwIAA3cAAz0E",
-      "text_message_id": 735
-    },
-    "143b448c": {
-      "page": "voj",
-      "title": "Army to the rescue in landslide-hit village",
-      "summary": "Army to the rescue in landslide-hit village The Sunday Times, Sri Lanka",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "category": "weather",
-      "color_preset": "breaking",
-      "card_headline": "නායගිය ගම්මානයේ පිරිස බේරාගැනීමට **යුද හමුදා සෙබළුන්** හදිසි මෙහෙයුමක",
-      "facebook_post": "අධික වර්ෂාපතනය හේතුවෙන් නායයෑමට ලක්වූ ගම්මානයේ සිරවී සිටින ජනතාව මුදාගැනීම සඳහා යුද හමුදාව විසින් විශේෂ හදිසි Search and Rescue (සෙවුම් සහ මුදාගැනීමේ) මෙහෙයුමක් ආරම්භ කර තිබේ. අයහපත් කාලගුණයත් සමඟ පස් කඳු කඩා වැටීම හේතුවෙන් ගමනාගමන මාර්ග පද්ධතියට හානි සිදුවී ඇති අතර, පීඩාවට පත් ප්‍රදේශ වෙත ළඟාවීම ද දැඩි අභියෝගාත්මක වී ඇත.\n\nආපදාවට ලක්වූ ප්‍රදේශවාසීන්ට අත්‍යවශ්‍ය සහන සැලසීම සහ අවදානම් කලාපවල සිටින පිරිස් සුරක්ෂිත ස්ථාන වෙත යොමු කිරීම සඳහා විශේෂ හමුදා කණ්ඩායම් යොදවා තිබේ. ඉදිරි පැය කිහිපය තුළ නායයෑම් අවදානම තවදුරටත් පැවතිය හැකි බැවින් ප්‍රදේශවාසීන්ට අතිශය විමසිල්ලෙන් පසුවන ලෙස Disaster Management (ආපදා කළමනාකරණ) අංශ වැඩිදුරටත් දැනුම් දෙයි.",
-      "caption": "අධික වර්ෂාපතනය හේතුවෙන් නායයෑමට ලක්වූ ගම්මානයේ සිරවී සිටින ජනතාව මුදාගැනීම සඳහා යුද හමුදාව විසින් විශේෂ හදිසි Search and Rescue (සෙවුම් සහ මුදාගැනීමේ) මෙහෙයුමක් ආරම්භ කර තිබේ. අයහපත් කාලගුණයත් සමඟ පස් කඳු කඩා වැටීම හේතුවෙන් ගමනාගමන මාර්ග පද්ධතියට හානි සිදුවී ඇති අතර, පීඩාවට පත් ප්‍රදේශ වෙත ළඟාවීම ද දැඩි අභියෝගාත්මක වී ඇත.\n\nආපදාවට ලක්වූ ප්‍රදේශවාසීන්ට අත්‍යවශ්‍ය සහන සැලසීම සහ අවදානම් කලාපවල සිටින පිරිස් සුරක්ෂිත ස්ථාන වෙත යොමු කිරීම සඳහා විශේෂ හමුදා කණ්ඩායම් යොදවා තිබේ. ඉදිරි පැය කිහිපය තුළ නායයෑම් අවදානම තවදුරටත් පැවතිය හැකි බැවින් ප්‍රදේශවාසීන්ට අතිශය විමසිල්ලෙන් පසුවන ලෙස Disaster Management (ආපදා කළමනාකරණ) අංශ වැඩිදුරටත් දැනුම් දෙයි.\n\n#SriLankaWeather #LandslideAlert #SriLankaArmy #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://pixabay.com/get/gdd6d9fa6f6ea74d219731616ee2785d1c3af864192b2cea7bac6cb2a7f20deab6a62a9f49662249a07cd2e94db2a3cc155bc11d557fe5557231b88ed308cac85_1280.jpg"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka Army Rescue Landslide",
-      "unsplash_query": "landslide rescue army",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "ගංවතුර සහ නායයෑම් අවදානම් හමුවේ ගම්මාන පිටින් අවතැන්වන ජනතාවගේ ආරක්ෂාව සහ ක්ෂණික සහන සැලසීමේ කාර්යක්ෂමතාව පිළිබඳව සංවේදී මහජන අවධානයක් යොමුවන බැවිනි.",
-      "draft_id": "143b448c",
-      "created_at": "2026-12-13T14:01:31.164395+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 736,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACAuBrHlfmEIZVzOh-NwerAAHLJpRQCRkAAoAiaxuKtPFUqpe7mUQmP8kBAAMCAAN3AAM9BA",
-      "text_message_id": 737
-    },
     "a649364b": {
       "page": "voj",
       "title": "Anguruwatota Elders’ Home Fire",
@@ -1619,6 +1565,60 @@
       "photo_message_id": 852,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACA1RrH38dOIOzL0etAUubs8NQhqyUawAC6xZrG4q0-VS1dJhTLb-k5QEAAwIAA3cAAz0E",
       "text_message_id": 853
+    },
+    "a783ddc1": {
+      "page": "voj",
+      "title": "Sri Lanka records over USD 8.2 billion in workers’ remittances in 11 months",
+      "summary": "Sri Lanka records over USD 8.2 billion in workers’ remittances in 11 months Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "business",
+      "color_preset": "business",
+      "card_headline": "ගෙවුණු මාස 11 තුළ **USD බිලියන 8.2ක** විදෙස් ප්‍රේෂණ මෙරටට",
+      "facebook_post": "ගෙවුණු මාස 11ක කාලය තුළ විදේශගත ශ්‍රමිකයන් විසින් මෙරටට එවා ඇති විදේශ ප්‍රේෂණ ප්‍රමාණය (Workers’ Remittances) ඇමරිකානු USD බිලියන 8.2 ඉක්මවා වාර්තාගත මට්ටමකට ළඟා වී ඇති බව ශ්‍රී ලංකා මහ බැංකු වාර්තා පෙන්වා දෙයි.\n\nමෙරට ආර්ථික අර්බුදයෙන් පසු විදේශ සංචිත ශක්තිමත් කරමින් විනිමය අනුපාතය ස්ථාවරව පවත්වා ගැනීමට විදෙස්ගත ශ්‍රමිකයන්ගේ මෙම ඉපැයීම් සෘජුවම දායක වී ඇති අතර, නිල බැංකු පද්ධතිය හරහා මෙරටට මුදල් ගලා ඒමේ කැපී පෙනෙන ප්‍රවණතාවක් ද මේ හරහා තහවුරු වේ.",
+      "caption": "ගෙවුණු මාස 11ක කාලය තුළ විදේශගත ශ්‍රමිකයන් විසින් මෙරටට එවා ඇති විදේශ ප්‍රේෂණ ප්‍රමාණය (Workers’ Remittances) ඇමරිකානු USD බිලියන 8.2 ඉක්මවා වාර්තාගත මට්ටමකට ළඟා වී ඇති බව ශ්‍රී ලංකා මහ බැංකු වාර්තා පෙන්වා දෙයි.\n\nමෙරට ආර්ථික අර්බුදයෙන් පසු විදේශ සංචිත ශක්තිමත් කරමින් විනිමය අනුපාතය ස්ථාවරව පවත්වා ගැනීමට විදෙස්ගත ශ්‍රමිකයන්ගේ මෙම ඉපැයීම් සෘජුවම දායක වී ඇති අතර, නිල බැංකු පද්ධතිය හරහා මෙරටට මුදල් ගලා ඒමේ කැපී පෙනෙන ප්‍රවණතාවක් ද මේ හරහා තහවුරු වේ.\n\n#SriLankaEconomy #RemittancesLK #CentralBankLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/25/Sri_lanka2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg/1280px-20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/20160122_Sri_Lanka_3637%2B2-5_Colombo_sRGB_%2825470224160%29.jpg/1280px-20160122_Sri_Lanka_3637%2B2-5_Colombo_sRGB_%2825470224160%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Central Bank Sri Lanka",
+      "unsplash_query": "money foreign exchange",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "රටේ ආර්ථිකය ඔසවා තබන විදෙස් ශ්‍රමිකයන්ගේ කැපවීම සහ ඔවුන්ට හිමිවිය යුතු රාජ්‍ය ඇගයීම පිළිබඳ කතිකාවකට ඉඩක් තිබීම.",
+      "draft_id": "a783ddc1",
+      "created_at": "2026-12-14T12:02:09.561067+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 854,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACA1ZrH41r1AMDUvIk1IccqLMCMZGUuwACdBdrG4q0-VScLfQZzHBAoAEAAwIAA3cAAz0E",
+      "text_message_id": 855
+    },
+    "6d9ea5b2": {
+      "page": "voj",
+      "title": "China funds Sri Lanka’s entire school uniform material requirement for 2027",
+      "summary": "The Government of China has donated the entire school uniform fabric requirement for Sri Lanka’s 2027 academic year, benefiting more than 4.17 million students across the country. The official handover… The post China funds Sri Lanka’s entire school uniform material requirement for 2027 appeared first on DailyNews .",
+      "source_name": "Daily News (Local)",
+      "category": "local_news",
+      "color_preset": "positive",
+      "card_headline": "2027 පාසල් නිල ඇඳුම් සඳහා **චීන රජයෙන්** සම්පූර්ණ රෙදි තොගයක් පරිත්‍යාග කෙරේ",
+      "facebook_post": "ශ්‍රී ලංකාවේ 2027 අධ්‍යයන වර්ෂය සඳහා අවශ්‍ය පාසල් නිල ඇඳුම් රෙදි තොගය සම්පූර්ණයෙන්ම ලබා දීමට චීන රජය පියවර ගෙන තිබේ. Daily News වාර්තා කරන පරිදි, මෙම ප්‍රදානය මගින් දිවයින පුරා පාසල් සිසුන් මිලියන 4.17කට අධික සංඛ්‍යාවකට සෘජු ප්‍රතිලාභ සැලසෙනු ඇත.",
+      "caption": "ශ්‍රී ලංකාවේ 2027 අධ්‍යයන වර්ෂය සඳහා අවශ්‍ය පාසල් නිල ඇඳුම් රෙදි තොගය සම්පූර්ණයෙන්ම ලබා දීමට චීන රජය පියවර ගෙන තිබේ. Daily News වාර්තා කරන පරිදි, මෙම ප්‍රදානය මගින් දිවයින පුරා පාසල් සිසුන් මිලියන 4.17කට අධික සංඛ්‍යාවකට සෘජු ප්‍රතිලාභ සැලසෙනු ඇත.\n\n#SchoolUniforms #ChinaAid #EducationLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/a/a6/Flag_of_the_Sri_Lankan_Army.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Dutugemunu%2C_Sri_Lanka_-_panoramio_%281%29.jpg/1280px-Dutugemunu%2C_Sri_Lanka_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Kingswood_College%2C_Kandy%2C_Sri_Lanka.png/1280px-Flag_of_Kingswood_College%2C_Kandy%2C_Sri_Lanka.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka schools",
+      "unsplash_query": "school uniforms fabric",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "6d9ea5b2",
+      "created_at": "2026-12-14T12:02:27.650096+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 856,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACA1hrH418zkUWz5WU9mZ1-vU29K_8EgACdRdrG4q0-VStZUhZ81J5OAEAAwIAA3cAAz0E",
+      "text_message_id": 857
     }
   }
 }
