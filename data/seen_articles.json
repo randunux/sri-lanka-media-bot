@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "791d0709244c82db",
-      "url": "http://island.lk/implementation-of-phase-ii-of-developing-the-pettah-central-bus-stand",
-      "title": "Implementation of Phase II of Developing the Pettah Central Bus Stand",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-08T20:34:40.309968+05:30"
-    },
-    {
-      "url_hash": "74d47b3d1f913090",
-      "url": "http://island.lk/establishment-of-a-centralized-electronic-ticketing-system-for-major-tourist-attraction-places-in-sri-lanka",
-      "title": "Establishment of a Centralized Electronic Ticketing System for Major Tourist Attraction places in Sri Lanka",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-08T20:35:19.851998+05:30"
-    },
-    {
       "url_hash": "646cbcac0966794d",
       "url": "http://island.lk/implementation-of-cyber-security-projects-by-the-sri-lanka-computer-emergency-readiness-team",
       "title": "Implementation of Cyber Security Projects by the Sri Lanka Computer Emergency Readiness Team",
@@ -10787,6 +10773,20 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T20:01:21.150806+05:30",
       "card_headline": "දේශපාලනයේ ප්‍රතිශත නියෝජනයක් වෙනුවෙන් පාර්ලිමේන්තු උත්සාහයක්: PAFFREL සමඟ විශේෂ සාකච්ඡාවක්"
+    },
+    {
+      "url_hash": "64d7f2102c037a29",
+      "url": "https://hiru.lk/3qmBJp",
+      "title": "ලාංකික සිසුන්ට දකුණු කොරියාවේ උසස් අධ්‍යාපනය සමඟ රැකියා අවස්ථා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T20:15:47.984910+05:30"
+    },
+    {
+      "url_hash": "b83384d265591c79",
+      "url": "https://www.newswire.lk/2026/12/14/speaker-endorses-2027-budget-making-it-law",
+      "title": "Speaker endorses 2027 Budget, making it law",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T20:15:50.608755+05:30"
     }
   ]
 }
