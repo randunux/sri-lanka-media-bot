@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "646cbcac0966794d",
-      "url": "http://island.lk/implementation-of-cyber-security-projects-by-the-sri-lanka-computer-emergency-readiness-team",
-      "title": "Implementation of Cyber Security Projects by the Sri Lanka Computer Emergency Readiness Team",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-08T20:35:24.323976+05:30"
-    },
-    {
-      "url_hash": "8dd5c97ad49c4090",
-      "url": "https://www.newswire.lk/2026/12/08/57-road-rollers-and-15-backhoe-loaders-handed-over-to-rda",
-      "title": "57 road rollers and 15 backhoe loaders handed over to RDA",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T21:14:04.986527+05:30"
-    },
-    {
       "url_hash": "e673df89b6002673",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBscTVseVhKckJsRjkxelRpWEZoa1VHU1ZXTUY0dzRTQVFEeld1VFpIcHYxOE84bkV3VzkyWE1yQ3FTY1J6elEw",
       "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record",
@@ -10787,6 +10773,20 @@
       "title": "Speaker endorses 2027 Budget, making it law",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T20:15:50.608755+05:30"
+    },
+    {
+      "url_hash": "8bffd52f95ee33bb",
+      "url": "https://dailynews.lk/2026/12/14/breaking-news/1057145/parliament-passes-2027-appropriation-bill-speakers-endorsement-granted",
+      "title": "Parliament Passes 2027 Appropriation Bill; Speaker’s Endorsement Granted",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-14T20:30:43.863398+05:30"
+    },
+    {
+      "url_hash": "413c08833124adec",
+      "url": "https://hiru.lk/6k7LKz",
+      "title": "2027 විසර්ජන පනත් කෙටුම්පතට කථානායකවරයාගේ සහතිකය",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T20:30:43.873368+05:30"
     }
   ]
 }
