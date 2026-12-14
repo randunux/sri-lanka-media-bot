@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "adc7196dedac5542",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-08T12:37:56.230843+05:30"
-    },
-    {
-      "url_hash": "1b86129f009ead11",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zN1J1Q3V0U2lGdVU0cE5xaEpXTGVzdUNWX1VtVFdLa1A5bWRiUUFMdk13WFpNS3pnX2lGcmMwWE1HcTNyU1RYUnZfdWlFVzFTYUdCVUN4SHI",
-      "title": "Sri Lanka health minister's bogus quote on taking in Indian doctors spread amid trade union strikes",
-      "source_name": "AFP Fact Check",
-      "seen_at": "2026-12-08T12:45:59.364835+05:30"
-    },
-    {
-      "url_hash": "705300cd05bde347",
-      "url": "https://www.newswire.lk/2026/12/08/cyclone-expected-tomorrow-severe-cyclonic-storm-by-friday-met-department",
-      "title": "Cyclone expected tomorrow, severe cyclonic storm by Friday: Met Department",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-08T13:01:11.464349+05:30"
-    },
-    {
-      "url_hash": "95b753ccffa1e619",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fWWxzRl9jQ3ctVndsdmM2TkRCaUVRRHZPeXNEOGYtdTVSSUc5Q2RNbGs3b3Z5Z2loMHNjU3lra3d5aFN4QWNv",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-08T13:16:51.231150+05:30"
-    },
-    {
       "url_hash": "63db6582185eb5f9",
       "url": "https://www.newswire.lk/2026/12/08/bribery-commission-to-file-indictments-against-former-srilankan-airlines-chairman",
       "title": "Bribery Commission to file indictments against former SriLankan Airlines Chairman",
@@ -10742,6 +10714,37 @@
       "source_name": "ESPNcricinfo - Sri Lanka Cricket",
       "seen_at": "2026-12-14T12:46:28.244818+05:30",
       "card_headline": "ක්‍රීඩා ඇමති බලපෑම් අවසන් කරන නව SLC පනතක් වසර 53කට පසු"
+    },
+    {
+      "url_hash": "92d102de16cbdf0b",
+      "url": "https://dailynews.lk/2026/12/14/breaking-news/1056958/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-14T13:00:46.802485+05:30"
+    },
+    {
+      "url_hash": "54e4b5b7728bad14",
+      "url": "https://www.newswire.lk/2026/12/14/income-tax-alert-notice-for-taxpayers",
+      "title": "Income tax alert: Notice for Taxpayers",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T13:01:02.168297+05:30",
+      "card_headline": "ආදායම් බදු වාර්තා භාර දීමේ අවසාන දිනය අදයි: දඩවලින් බේරීමට වහාම ක්‍රියාත්මක වන්න"
+    },
+    {
+      "url_hash": "c96c035e2427ada8",
+      "url": "https://www.cricinfo.com/ci/content/story/1565921.html",
+      "title": "Change on the cards at Sri Lanka Cricket after national Cricket Bill is passed",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-14T13:01:10.138916+05:30",
+      "card_headline": "ශ්‍රී ලංකා ක්‍රිකට් පාලක මණ්ඩලය වෙනස් කරමින් නව ක්‍රිකට් පනතක් පාර්ලිමේන්තුවට"
+    },
+    {
+      "url_hash": "8a5ef8486d736d5b",
+      "url": "https://www.newswire.lk/2026/12/14/namal-rajapaksas-bail-petition-to-be-heard-on-january-20",
+      "title": "Namal Rajapaksa’s bail petition to be heard on January 20",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T13:01:22.911435+05:30",
+      "card_headline": "ඇප ඉල්ලා Namal Rajapaksa ගොනු කළ සංශෝධන පෙම ජනවාරි 20 වැනිදා කැඳවීමට නියෝග"
     }
   ]
 }
