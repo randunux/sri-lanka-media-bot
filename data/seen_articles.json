@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "783dfb0a735555c8",
-      "url": "https://www.newswire.lk/2026/12/08/major-cyberattack-on-australia-post-exposes-data-of-over-5-million-people",
-      "title": "Major cyberattack on Australia Post exposes data of over 5 million people",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T00:01:52.321837+05:30"
-    },
-    {
-      "url_hash": "a889c5c2f46c56a4",
-      "url": "http://island.lk/establishment-of-clean-colombo-higher-level-committee-and-six-colombo-municipal-council-administrative-district-action-committees",
-      "title": "Establishment of ‘Clean Colombo’ Higher Level Committee and Six Colombo Municipal Council Administrative District Action Committees",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T00:01:52.323639+05:30"
-    },
-    {
       "url_hash": "f5a36c998a6d442f",
       "url": "https://dailynews.lk/2026/12/08/world/1055921/japan-sentences-former-defence-forces-member-to-death-for-2018-double-murder",
       "title": "Japan sentences former Defence Forces member to death for 2018 double murder",
@@ -10787,6 +10773,21 @@
       "title": "Gavaskar Questions India's Bowling Combination, Middle-Order Collapse After Sri Lanka Defeat",
       "source_name": "Open Magazine",
       "seen_at": "2026-12-14T20:48:23.967654+05:30"
+    },
+    {
+      "url_hash": "c15a76e0d68b68b3",
+      "url": "https://hiru.lk/wwYQ7W",
+      "title": "සර්බියාවේ පිපිරීමෙන් ශ්‍රී ලාංකික ශ්‍රමිකයෙකුට තුවාල  -සුවදුක් බැලීමට නියෝජ්‍ය අමාත්‍ය අරුන් හේමචන්ද්‍ර දුරකථනයෙන් එක්වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T21:00:57.529279+05:30"
+    },
+    {
+      "url_hash": "2664fe2df94912c1",
+      "url": "https://www.newswire.lk/2026/12/14/sri-lankan-migrant-worker-injured-in-serbia-explosion",
+      "title": "Sri Lankan migrant worker injured in Serbia explosion",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T21:01:17.930025+05:30",
+      "card_headline": "සර්බියාවේදී සිදුවූ පිපිරීමකින් ශ්‍රී ලාංකික සේවකයෙකුට බරපතල තුවාල ලැබූ බව ඇමති කියයි"
     }
   ]
 }
