@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "179028a935f279e6",
-      "url": "https://adaderana.lk/news/252921",
-      "title": "27-year-old woman hacked to death in Ambalangoda",
-      "source_name": "Ada Derana (Local)",
-      "seen_at": "2026-12-08T10:20:17.273154+05:30"
-    },
-    {
-      "url_hash": "adbbda7cab5aab63",
-      "url": "https://adaderana.lk/news/252917",
-      "title": "15 Indian fishermen arrested for illegal poaching in Sri Lankan waters",
-      "source_name": "Ada Derana (Local)",
-      "seen_at": "2026-12-08T10:20:37.674569+05:30"
-    },
-    {
-      "url_hash": "364967536350a679",
-      "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
-      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
-      "source_name": "Al Jazeera World",
-      "seen_at": "2026-12-08T10:42:19.969542+05:30"
-    },
-    {
       "url_hash": "976ac554f8954d08",
       "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds",
       "title": "Australia’s business conditions plummet amid recession fears, survey finds",
@@ -10732,6 +10711,29 @@
       "title": "Budget 2027: University staff in black protest, unions launch protest week",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T10:00:45.776962+05:30"
+    },
+    {
+      "url_hash": "172718bba82ab200",
+      "url": "https://www.newswire.lk/2026/12/14/users-report-disruptions-to-whatsapp-instagram-and-facebook",
+      "title": "Users report disruptions to WhatsApp, Instagram and Facebook",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T10:15:48.909763+05:30"
+    },
+    {
+      "url_hash": "486f12dc4b7c430c",
+      "url": "https://dailynews.lk/2026/12/14/breaking-news/1056949/meta-outage-disrupts-facebook-instagram-and-whatsapp-services",
+      "title": "Meta outage disrupts Facebook, Instagram and WhatsApp services",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-14T10:16:08.742901+05:30",
+      "card_headline": "Meta සමාගමේ Facebook සහ WhatsApp බිඳ වැටෙයි: ලොව පුරා පරිශීලකයින් අපහසුතාවයේ"
+    },
+    {
+      "url_hash": "c1a4fc8998e0fd61",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOUV3MDZESVRDaTVlb2s3ZE4taHdhWnRHNkxQaTlRUnhCNnQ0WUJsSGlvN1NMb1pKQjE3RU5PQnZZUGpJSm82bDlqbGZZbkd3Z0MtaF9YYXk2WGo4QkhyeWJaTHV3MlhaMjlLdEluWGdCTGQ0Q25NY1VCZTgwaXFsVEJxcnI3MktTQktyQjR1SlQ4bjZBckRhYnlVejN0LWdXQXRvakFubjBSNGh0YkJuVnp1LTJFVk1tclBwMkQ5U2lfZmlzRFBfQTlOcUtnaGt3dk5sTVZn",
+      "title": "Sri Lanka National Dengue Control Unit: Weekly Dengue Update, Week 49 (30th November - 06th December 2026)",
+      "source_name": "ReliefWeb",
+      "seen_at": "2026-12-14T10:17:40.357422+05:30",
+      "card_headline": "ජාතික ඩෙංගු මර්දන ඒකකයෙන් නවතම සතිපතා වාර්තාව නිකුත් කෙරේ"
     }
   ]
 }
