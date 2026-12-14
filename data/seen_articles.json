@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "95175d6825b7c62f",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
-      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-08T14:02:23.887693+05:30"
-    },
-    {
-      "url_hash": "fddf0282f7ac66ed",
-      "url": "https://hiru.lk/9yfFRR",
-      "title": "වොෂින්ටන් නගරය අලංකරණ ව්‍යාපෘතිවලට TikTok සමාගමෙන් ලැබුණු මුදලුත් යොදවයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-08T14:02:25.949121+05:30"
-    },
-    {
-      "url_hash": "b163459f2e52fde6",
-      "url": "https://hiru.lk/Ss5mYH",
-      "title": "මහනුවර, නුවරඑළිය, මාතලේ දිස්ත්‍රික්කවලට අදාළව පැනවූ නායයාම් රතු නිවේදන සහ බදුල්ල, කෑගල්ල සහ කුරුණෑගලට අදාළ අදියර 2 යටතේ වන නායයෑම් අවදානම තවත් පැය 24 කින් දීර්ඝ කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-08T14:02:36.709492+05:30"
-    },
-    {
-      "url_hash": "fb479e80cc457220",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vNlFmcjJ3X2RsU0pMTDA0WURHNEJmTXJZRDdwRlVLUDd6YnpNUnZnYTVzSjZmejBWYTNaLVdQT19Sc1BhTUNQdVhjM09PSHRsS0RxaENMcExKeXZ2emRYaV9ZWjk4UTJo",
-      "title": "Doctors and nurses in the US, Canada, Sri Lanka and Australia demand freedom for Palestinian Dr Abu Safiya, imprisoned by Israel",
-      "source_name": "World Socialist Web Site",
-      "seen_at": "2026-12-08T14:15:09.166495+05:30"
-    },
-    {
       "url_hash": "f344487708ed79ee",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
       "title": "Germany facing watershed as far-right AfD nears real power for first time",
@@ -10756,6 +10728,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-14T14:16:35.512757+05:30",
       "card_headline": "ඇමෙරිකානු US Dollar හමුවේ ශ්‍රී ලංකා රුපියල සුළු වශයෙන් ශක්තිමත් වෙයි"
+    },
+    {
+      "url_hash": "b3739083a25e4d5e",
+      "url": "https://hiru.lk/AsR4YP",
+      "title": "පළාත් සභා ඡන්දය පවත්වන ක්‍රමය ගැන පක්ෂ 4කින් විශේෂ කාරක සභාවට යෝජනා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-14T14:30:46.895352+05:30"
+    },
+    {
+      "url_hash": "0e436db84fa4c1ad",
+      "url": "https://www.cricinfo.com/ci/content/story/1564893.html",
+      "title": "WTC final scenarios: Race heats up between India, Australia and New Zealand",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-14T14:30:46.911703+05:30"
+    },
+    {
+      "url_hash": "8904b7ff68fa0b5c",
+      "url": "https://www.newswire.lk/2026/12/14/over-400-kg-of-explosives-go-missing-from-police-supervised-storage-facility",
+      "title": "Over 400 kg of explosives go missing from Police-supervised storage facility",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-14T14:31:09.427735+05:30",
+      "card_headline": "හුංගම පොලිස් ආරක්ෂාව යටතේ තිබූ පුපුරන ද්‍රව්‍ය කිලෝ 400ක් අතුරුදහන්"
+    },
+    {
+      "url_hash": "8e7151d21dc084b9",
+      "url": "https://www.cricinfo.com/ci/content/story/1565569.html",
+      "title": "Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-14T14:31:27.376284+05:30",
+      "card_headline": "ඉන්දීය ODI තරගාවලියට පැතුම් සහ හසරංග නැවතත් ශ්‍රී ලංකා සංචිතයට"
     }
   ]
 }
