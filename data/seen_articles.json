@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "475fb45ddfcc03c0",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcjd0SVRvY3BkZmhyaE5kbnZ1TEp0aHZlb2RmeGZoR1E1dm5GM1VoWHduT1p1TFhDNDVhS1NXeXBjem55dlJwM1pFNGs0NUdIZEdCTlFDMEIzZ3J4RDlxQnpwR0ZSclhubXh2SnVqX0RDbmw1XzI2UXN4S0EwMC1OT0FWZW9EYWkxRmRHTQ",
-      "title": "Three Teams Chase the 2026 Asia Rugby Emirates U19 Men’s Championship Crown in Colombo",
-      "source_name": "Asia Rugby",
-      "seen_at": "2026-12-09T08:16:16.539884+05:30"
-    },
-    {
-      "url_hash": "c027cda3ea809de8",
-      "url": "https://hiru.lk/QGRgR9",
-      "title": "ගත වූ පැය 24 තුළ වැඩිම වර්ෂාපතනය මහනුවර පන්විලට – මිලිමීටර් 311.6ක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T08:31:25.921235+05:30"
-    },
-    {
       "url_hash": "7095e7724df5a0bd",
       "url": "https://hiru.lk/Qw1dpf",
       "title": "නාවික හමුදාවේ 76 වන සංවත්සරයට සමගාමීව ජ්‍යෙෂ්ඨ නිලධාරීන් 16ක් ඇතුළු සෙසු නිලයන් 663කට උසස්වීම්",
@@ -10820,6 +10806,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T11:19:05.511359+05:30",
       "card_headline": "හිටපු විභාග කොමසාරිස් ජනරාල් අනුර එදිරිසිංහ අභාවප්‍රාප්ත වෙයි"
+    },
+    {
+      "url_hash": "3c2938f7e9071d42",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54WlRMSU1ySVBOd1RJMVc4S2dvbVVLckRrUVdBeVZsU280aXgyVjE5T1ZDWmhOUjVBaUdsVndyeTVpakwxb1dENlFlbFp0RHJjb1FCVVQ4V3B6TXdJblc4eFZyNVBkRFRq",
+      "title": "Comprehensive Economic Partnership Agreement between India and Sri Lanka",
+      "source_name": "Ministry of External Affairs",
+      "seen_at": "2026-12-15T11:30:50.371291+05:30"
+    },
+    {
+      "url_hash": "7632dcef8c3d96ab",
+      "url": "https://hiru.lk/GZjZT0",
+      "title": "හොරණ රජමහා විහාරස්ථානයේ සැතපෙන බුද්ධ ප්‍රතිමාවකට නිධන් හොරුන්ගෙන් හානි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T11:35:58.053820+05:30",
+      "card_headline": "හොරණ රජමහා විහාරස්ථානයේ සැතපෙන බුද්ධ ප්‍රතිමාවකට නිධන් හොරුන්ගෙන් දැඩි හානි"
     }
   ]
 }
