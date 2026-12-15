@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f34a15aec9ae1b13",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-      "title": "Iran declares public shutdown over flu outbreak and gas shortages",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-09T13:15:47.014903+05:30"
-    },
-    {
-      "url_hash": "1c4e5456dc8f514d",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SdEdOR2RPOUNGUmtiOHNieFpfWUUyRWpVRVVNTmZiR3lTMmo1dFZMWTBlcFB6TFhKZjlDM3VpY1NUX0J0bFRB",
-      "title": "Cyclonic Storm ‘Kaani’ to pass off Sri Lanka’s southern coast as red warning remains in effect",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T13:15:49.320582+05:30"
-    },
-    {
-      "url_hash": "ff3b8f4e9433759a",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVUMxVEVCUk9MSGk0NENZcExjSVZycVdGMmRrWjFOdVBoUGdta01VUkt0T2s1UlVFZDF2b1N0NjRxdEN3NGs1RWtzY1lVOVRCbEd0Q3FJSUhlWEU1c1ZRemhIcjZrUE1KM0puanlPSjR4MWJkaTJaNVJHc2pJcTNDOUU0QTRpV3FWaFE",
-      "title": "CFC maintain unbeaten run to dominate Super Six",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T13:31:19.442624+05:30"
-    },
-    {
-      "url_hash": "d5bb26fb8a8cbc99",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tZHpKWlc4Z0pYOTFNRWVyQ2wtWVdacjN3V212RUk4WlA5eGxLVFhTWFdKNzA4SGpaRFdIS1drdVRVSjljRERN",
-      "title": "Ex-Navy Commander Admiral Piyal De Silva passes away",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T13:50:41.960304+05:30"
-    },
-    {
-      "url_hash": "84a4a1640908ec64",
-      "url": "https://www.newswire.lk/2026/12/09/ranils-rs-16-6-million-uk-trip-case-to-be-taken-up-in-january",
-      "title": "Ranil’s Rs. 16.6 million UK trip case to be taken up in January",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T13:50:41.964343+05:30"
-    },
-    {
       "url_hash": "e01019e2e5a65b7a",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdTd0clpPVjFRVWt3alNkUzRpdEsyaU1ORkZMUS1icWtnV3M3N3YyNzdyXzhwNnRlczNGbDZqdUdCVnR5UXlFeXBZd1VwaHM2Z2VfWXhoN0NDVjlFUXZEUEZwOE1JbnF5c2ExVVM4Um9Yel90R29ZTWNMdlZTLWI2c3h2UHZJOU5VTXZyc1BzaXpzdzRyZWoxQ0RpdkV6WlVJNEdjWjQwYWgydjBEVEc3N1NTOW9YdlFvWkwxVk1EdHJDSS1MbXJFcU5mWQ",
       "title": "Ambassador Of Sri Lanka Visits Carbokarn Activated Carbon Manufacturing Facility In Chonburi, Thailand",
@@ -10843,6 +10808,42 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-15T15:39:07.821550+05:30",
       "card_headline": "කෞශල්‍යා නරේන්ද්‍රන් සමඟ Budget එකට කිසිදු එකඟතාවක් නැති බව කැබිනට් ප්‍රකාශක කියයි"
+    },
+    {
+      "url_hash": "d442c78e23cdb137",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1lnQWNHam45cEdKUkxiUDQ4YkVxMmVKVVBOVGw5c01BMFFWYjg0VFotNWdxaHgyTmVvRU42NDhvNnJTRW9KNm9ac0VpRWZwU1VabmtMZ1Q0MzQ2XzNYMTBySU5kVnpNUU1rR1I5U1E0TVJCaE11S0hUWlFMc2ZtbXhXVERCV29NTE1ZaWZpbzd6NUtHNkVxZkZIUVh2QQ",
+      "title": "District Results - Badulla",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T15:45:52.003645+05:30"
+    },
+    {
+      "url_hash": "3e2d24e0ae156027",
+      "url": "https://www.newswire.lk/2026/12/15/new-destinations-newer-aircraft-srilankan-airlines-reveal-5-year-revival-plan",
+      "title": "New destinations, newer aircraft: SriLankan Airlines reveal 5-year revival plan",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T15:45:52.018237+05:30"
+    },
+    {
+      "url_hash": "aa7d0c4a325d7a6c",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-15T15:45:52.032655+05:30"
+    },
+    {
+      "url_hash": "036b0c821f34b1f9",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzBMUlNMcFhDQ1FNOEJDQ3MwSVlZSWJYY1drdHlwdG9JOUZKS1NSTVdhdG1yR2tVXzVMdWRPNktqeHR6TlZ3MkJFS3laT2tjelZIck50dTdEbTJVMkNSRHNsQ2ItSXFsbDVSV2ZSSmFmaDFNNzZuR2hzdXpiMEs2RGxuZFlQd1ZkdTRjZFd5bllwY2ozYWQ0U3JZR3k",
+      "title": "District Results - Mannar",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T15:45:52.046957+05:30"
+    },
+    {
+      "url_hash": "96e2c736a4ef7b35",
+      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057201/soc-reviews-sl-airlines-five-year-plan-and-ratmalana-airport-development",
+      "title": "SOC Reviews SL Airlines’ Five-Year Plan and Ratmalana Airport Development",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T15:46:59.433488+05:30",
+      "card_headline": "SriLankan Airlines පස් අවුරුදු සැලසුම සහ රත්මලාන සංවර්ධනය SOC කාරක සභාවේ අවධානයට"
     }
   ]
 }
