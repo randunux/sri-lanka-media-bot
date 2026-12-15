@@ -1265,15 +1265,13 @@
       "unsplash_query": "courtroom gavel justice"
     },
     "888a2c02": {
+      "draft_id": "888a2c02",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122115596517558064",
       "title": "තන්තිරිය ප්‍රදේශයේ නායයෑමක් හේතුවෙන් බණ්ඩාරවෙල – බදුල්ල ප්‍රධාන මාර්ගයේ ගමනාගමනය ඇණහිටී",
       "summary": "තන්තිරිය ප්‍රදේශයේ නායයෑමක් හේතුවෙන් බණ්ඩාරවෙල – බදුල්ල ප්‍රධාන මාර්ගයේ ගමනාගමනය ඇණහිටී Read more>>> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
       "source_name": "Hiru News",
       "category": "weather",
-      "color_preset": "breaking",
-      "card_headline": "තන්තිරිය ප්‍රදේශයේ නායයෑමක් නිසා **බණ්ඩාරවෙල බදුල්ල ප්‍රධාන මාර්ගයේ** ගමනාගමනය ඇණහිටී",
-      "facebook_post": "බණ්ඩාරවෙල - බදුල්ල ප්‍රධාන මාර්ගයේ තන්තිරිය ප්‍රදේශයෙන් සිදු වූ හදිසි නායයෑමක් හේතුවෙන් අදාළ මාර්ගයේ රථවාහන ගමනාගමනය සම්පූර්ණයෙන්ම ඇණහිට තිබේ. මාර්ගයට පස් කඳු සහ ගස් කඩා වැටීම හේතුවෙන් එම මාර්ගයේ ගමනාගමන කටයුතු මේ වන විට තාවකාලිකව අත්හිටුවා ඇති බව පොලිසිය පවසයි.\n\nමේ හේතුවෙන් අදාළ මාර්ගය භාවිත කරන රියදුරන්ට විකල්ප මාර්ග භාවිත කරන ලෙසත්, ප්‍රදේශයේ පවතින අයහපත් කාලගුණික තත්ත්වය හමුවේ නායයෑමේ අවදානම් සහිත ස්ථාන පිළිබඳව දැඩි අවධානයකින් පසුවන ලෙසත් බලධාරීන් ඉල්ලා සිටියි. මාර්ගයේ ඇති පස් සහ බාධක ඉවත් කර ගමනාගමනය යථා තත්ත්වයට පත් කිරීමේ කටයුතු මේ වන විට ආරම්භ කර ඇත.",
-      "caption": "බණ්ඩාරවෙල - බදුල්ල ප්‍රධාන මාර්ගයේ තන්තිරිය ප්‍රදේශයෙන් සිදු වූ හදිසි නායයෑමක් හේතුවෙන් අදාළ මාර්ගයේ රථවාහන ගමනාගමනය සම්පූර්ණයෙන්ම ඇණහිට තිබේ. මාර්ගයට පස් කඳු සහ ගස් කඩා වැටීම හේතුවෙන් එම මාර්ගයේ ගමනාගමන කටයුතු මේ වන විට තාවකාලිකව අත්හිටුවා ඇති බව පොලිසිය පවසයි.\n\nමේ හේතුවෙන් අදාළ මාර්ගය භාවිත කරන රියදුරන්ට විකල්ප මාර්ග භාවිත කරන ලෙසත්, ප්‍රදේශයේ පවතින අයහපත් කාලගුණික තත්ත්වය හමුවේ නායයෑමේ අවදානම් සහිත ස්ථාන පිළිබඳව දැඩි අවධානයකින් පසුවන ලෙසත් බලධාරීන් ඉල්ලා සිටියි. මාර්ගයේ ඇති පස් සහ බාධක ඉවත් කර ගමනාගමනය යථා තත්ත්වයට පත් කිරීමේ කටයුතු මේ වන විට ආරම්භ කර ඇත.\n\n#BadullaNews #LandslideLK #TrafficAlertLK #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/CPA_Koslanda_IMG_5174_%2815716313365%29.jpg/1280px-CPA_Koslanda_IMG_5174_%2815716313365%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Frank_Slide%2C_Canada.jpg/1280px-Frank_Slide%2C_Canada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1281,15 +1279,7 @@
       ],
       "person_query": "",
       "topic_query": "Badulla Landslide",
-      "unsplash_query": "landslide road block",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "888a2c02",
-      "created_at": "2026-12-15T13:16:08.034570+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1037,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBA1rIPBDFNLgjmHs-lh7Bv2V8fU3jwACSxVrG3DSCFXNKE6dv-T7XAEAAwIAA3cAAz0E",
-      "text_message_id": 1038
+      "unsplash_query": "landslide road block"
     },
     "9eb8c171": {
       "page": "voj",
