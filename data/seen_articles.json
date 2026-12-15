@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dbdcc49862423f6c",
-      "url": "http://island.lk/st-josephs-clinch-third-successive-basketball-title",
-      "title": "St. Joseph’s clinch third successive basketball title",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:00:49.264062+05:30"
-    },
-    {
-      "url_hash": "77a111fc38316305",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZDhTcWhCeGFhb1ZVaE5aa1BtLUNSUFJXU1NVd1lsZHIzV2tVdkJNVU4zd25pdWR1Sk9MS1phOUVnQmZRN0RkY1dVbG1DOEhHYW9VMTFLV09hSUpJa0tOUGY4THpmX19FUFRZNGFVcWFDNlFueGd0RjFzRjZPRmM",
-      "title": "SLC elections in three months, says Eran",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T06:00:49.266663+05:30"
-    },
-    {
-      "url_hash": "e33c4228327b4cf7",
-      "url": "http://island.lk/navy-responds-to-the-island-report",
-      "title": "Navy responds to The Island report",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:00:49.269345+05:30"
-    },
-    {
-      "url_hash": "fb27dec660c630cb",
-      "url": "http://island.lk/in-search-of-venerable-dr-walpola-rahula",
-      "title": "In search of Venerable Dr. Walpola Rahula",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:00:49.272000+05:30"
-    },
-    {
-      "url_hash": "5a5472dca77d9201",
-      "url": "http://island.lk/ladies-college-and-s-thomas-preparatory-emerge-overall-champions-at-inaugural-schools-alumni-padel-championships",
-      "title": "Ladies’ College and S. Thomas’ Preparatory emerge overall champions at inaugural Schools Alumni Padel Championships",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:00:49.274619+05:30"
-    },
-    {
-      "url_hash": "49197b38dc4b0725",
-      "url": "http://island.lk/baurs-earns-great-place-to-work-certification-as-employees-rate-its-culture-highly",
-      "title": "Baurs earns Great Place to Work certification as employees rate its culture highly",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:00:49.277277+05:30"
-    },
-    {
       "url_hash": "daac6a4245dba7d4",
       "url": "http://island.lk/medical-and-legal-camp-for-the-needy",
       "title": "Medical and legal camp for the needy",
@@ -10804,6 +10762,49 @@
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-15T08:16:30.526665+05:30",
       "card_headline": "නිදහස් අධ්‍යාපනයේ ණය ගෙවීමට රටට සේවය කරන්නැයි වැඩබලන අගවිනිසුරු සිසුන්ගෙන් ඉල්ලයි"
+    },
+    {
+      "url_hash": "c6934bcaac0e0a57",
+      "url": "http://island.lk/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+      "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T08:30:49.593198+05:30"
+    },
+    {
+      "url_hash": "0c106f77d67db5ea",
+      "url": "https://hiru.lk/8M2xDh",
+      "title": "අමාත්‍ය විජිත හේරත් හෙට රුසියාවේ නිල සංචාරයක",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T08:30:49.608748+05:30"
+    },
+    {
+      "url_hash": "506f01ec124ce46b",
+      "url": "http://island.lk/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon",
+      "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T08:30:49.623950+05:30"
+    },
+    {
+      "url_hash": "369aee6a370e9874",
+      "url": "http://island.lk/us-and-india-announce-trade-deal-at-g20-summit",
+      "title": "US and India announce trade deal at G20 summit",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T08:30:49.639150+05:30"
+    },
+    {
+      "url_hash": "5000fa084421083f",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdG4wWjRFQ3pJc1VOa25xNlBKX29hOFhqVTlnWjFKWG5lZkVMZ043ay1FUHRWWTUyTXQ0VXNHaDVsOHNxd3d0U3VoaFlTOXZ6bDlVaEhCQXNnSU5iMC01RzZsNzRYU0ZYOFBLVUdDb1JQY2NzVEEwelBtV3B4QUhZX2Jna0hsMXQxclRkWUhzMUFpTEx5T0ZIS1k1YWZOMHVScWtN",
+      "title": "Budget third reading approved by 99-vote majority - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-15T08:31:02.810606+05:30",
+      "card_headline": "වැඩි ඡන්ද 99කින් ට් තෙවැනි කියවීම පාර්ලිමේන්තුවේදී වැඩිමහල් අනුමැතියකින් සම්මත වෙයි"
+    },
+    {
+      "url_hash": "29587d9a57ba2220",
+      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057172/malaysian-woman-arrested-at-bia-with-cannabis-worth-rs-174m",
+      "title": "Malaysian Woman Arrested at BIA with Cannabis Worth Rs.174M",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T08:31:07.795150+05:30"
     }
   ]
 }
