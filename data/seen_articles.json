@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6a7703347b0bb063",
-      "url": "https://hiru.lk/Da0Vfv",
-      "title": "හිටපු ජනාධිපති රනිල්ට එරෙහි නඩුව ලබන 06 වැනිදාට කල් යයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T13:00:54.146669+05:30"
-    },
-    {
-      "url_hash": "5437954d79af6554",
-      "url": "https://www.newswire.lk/business/a-new-chapter-in-preventive-healthcare-hayleys-introduces-nura-to-sri-lanka",
-      "title": "A new chapter in preventive healthcare: Hayleys introduces NURA to Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T13:00:54.149689+05:30"
-    },
-    {
-      "url_hash": "532da716fa5127a1",
-      "url": "https://hiru.lk/Wr3ZYW",
-      "title": "''සාධාරණ සමාජයක් පිළිබඳව විශ්වාසය තබනවා නම් අල්ලස සහ දූෂණය තුරන් කිරීමට කටයුතු කළ යුතුයි'' - ජනපති",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T13:00:54.152644+05:30"
-    },
-    {
       "url_hash": "28b3e52fd2e123cf",
       "url": "https://www.newswire.lk/2026/12/09/cyclone-kaani-moves-away-from-sri-lanka-towards-maldives-heavy-rain-warning-issued-for-10-districts",
       "title": "Cyclone Kaani moves away from Sri Lanka towards Maldives; heavy rain warning issued for 10 districts",
@@ -10840,6 +10819,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-15T15:04:11.373929+05:30",
       "card_headline": "ශ්‍රී ලංකාවේ ජල සම්පාදන ක්ෂේත්‍රය නවීකරණයට චීනයේ තාක්ෂණික සහාය ඉල්ලයි"
+    },
+    {
+      "url_hash": "8c9903cc99cde47e",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6S0FvRnE3cFhTSWVHNl9jWFU2R3gxVzNkcnhPX3J2QnU3bjhmZjIxZk9Qb3NjZ2Y0ZEw2UmxWYWVGbl9fVDJr",
+      "title": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T15:16:02.894135+05:30"
+    },
+    {
+      "url_hash": "f6e69556cdbb6741",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHRFc2ZDRmJ0NU9hcHA5V1VYREN0eWZiYTlxc0hzT2V2RnhkUDhMbzJLbjU5VDloWTV5VWZTaHVOX3RPeWlFM2tsQXVYM2QwYXJwQlA2WFlaczJvLW1LbU9DT1hvTkhvcDEyVlRMeHRPWWpfVGNKVkN3bHI1bzh3SEdTOW0yRWlqY21EWVhOUEJteDBGUEo1M3JrWHRaZXlNMFhIb2VpemdOQXhGZ2g5TWhDVjVuQXFRbzg2dmMzWG13TzBFRWIzeC1TVTFjWmV2dXNidEx4QQ",
+      "title": "Ministry of Crab and UNDP Sri Lanka renew commitment to mangrove restoration and coastal conservation",
+      "source_name": "United Nations Development Programme",
+      "seen_at": "2026-12-15T15:16:02.910981+05:30"
+    },
+    {
+      "url_hash": "85faa26d6428bcd4",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFpiWURTcTFRUXdUU1A0dnZfS2p5SnM0TUw4dEthbGdOaEhoOVhwWjBqVkp3bDhUcUJNcDZMMzJYM19NUFloOU5NMEFxdEU0VWhPaUtfZlJzZXhPWnpKRHctYmRKZG5nMUV3V1JCUk9JTUxpZnFjLTBmSk9ZWjlxVS05Qm03UlVmY3hvdUpR",
+      "title": "New Sri Lankan Scorpion Species Found in Lowland Rainforests",
+      "source_name": "Bioengineer.org",
+      "seen_at": "2026-12-15T15:16:24.899480+05:30",
+      "card_headline": "ලංකාවේ පහතරට තෙත් වනාන්තරවලින් අලුත් ගෝනුස්සන් විශේෂයක් විද්‍යාඥයින් සොයාගනියි"
     }
   ]
 }
