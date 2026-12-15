@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9e7051a6cd06739f",
-      "url": "http://island.lk/no-tsunami-threat-despite-unusual-sea-conditions-off-weligama-dmc-assures-public",
-      "title": "No tsunami threat despite unusual sea conditions off Weligama, DMC assures public",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:16:32.420747+05:30"
-    },
-    {
-      "url_hash": "f1070db49f879eac",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSk1tUTY3RkhydVNqdGxIZVZ2UmpidURBc2UxWHpmb2lwb0hRU1o2dW83SkEySlJSU0U2cDc3bjZXekdkNTVDd21wX3BhTERldmFSbjhMeFBKS2VhYnNSN0JyLXlJWEo4SEVpTnZxMVNYcjNVSGZEdS1JSTA5TXNNQ0tVZWpJeU41TEF2bkdFTm1JWE9oM0VWZER6Yi1MNURCMkVVd0R6NTA",
-      "title": "LOLC sells 9.9% Seylan Bank stake to Ceylon Steel in Rs. 2.75 b deal",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T06:16:39.646438+05:30"
-    },
-    {
       "url_hash": "6c611e7b4002ad92",
       "url": "http://island.lk/debt-office-rejects-t-bill-bids-to-curb-high-rates",
       "title": "Debt Office rejects T-bill bids to curb high rates",
@@ -10810,6 +10796,21 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-15T09:16:16.019427+05:30",
       "card_headline": "ප්‍රමිතියෙන් තොර ගල් අඟුරු ආනයනයට හිටපු ඇමතිවරයෙකුගේ සෘජු සම්බන්ධයක් ඇතැයි ඩී. වී. චානක චෝදනා කරයි"
+    },
+    {
+      "url_hash": "df274f1d394bb502",
+      "url": "https://hiru.lk/M9dBhT",
+      "title": "පාකිස්තානයේ සෞඛ්‍ය සේවකයින් දෙදෙනෙකු වෙඩි තබා ඝාතනය කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T09:31:11.750795+05:30"
+    },
+    {
+      "url_hash": "b8b4c94b8f3e995b",
+      "url": "https://hiru.lk/hQdMh0",
+      "title": "යුරෝ මිලියන 48ක ක්‍රිප්ටෝ වංචා ජාලයක් සයිප්‍රස් මෙහෙයුමකින් බිඳ දමයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T09:31:29.670950+05:30",
+      "card_headline": "සයිප්‍රස් මෙහෙයුමකින් බිඳ වැටෙයි: යුරෝ මිලියන 48ක ක්‍රිප්ටෝ වංචා ජාලයක්"
     }
   ]
 }
