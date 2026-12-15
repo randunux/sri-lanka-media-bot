@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a14e20814e8fa2a8",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRQWkxWeVhyRmtzUWpQdzh4VjdpZjJtaDcxWXdKa09kcm1fNUlFek1Wc1NReUpUa0lXb29VV0RITXkwMnBtamJoSFBiRllsRlVxdUFnSmFRRGFfT0ZGamRzak1sWjMyY0FVZDFYdW9wVHlMUFJOZnJINWdnQ0QzM254X3U4dVRGQUJOMi1obzhEQTNDTWpOaTMtSFBiWGN4UUtiMXBHOV82SW1TQS1tVER4ajJ2OTRTbGwwTHJRMFlPN1ls",
-      "title": "Neptune Recyclers hands over first sustainability disclosure report",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T05:00:47.148470+05:30"
-    },
-    {
-      "url_hash": "1340f3836f740968",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN3d3bWpqRGF6SERMbHEzbDRzSjlZQWtvUERlYW54WXZDYk9uUU9VWTAtSHBkMFd2d2VLQk5HT1o1ZlgxV2xHRmQ0d3FMU2pZcTF3emNzVl9VUzM4ZHAwWGV2aFNpSzlVZWJ4eDlON0FxYjdYbUlna19DYUhPQTBsX2NVNVF2X2JjOFNCSGhfMXFOSVdUZlNYNTl1aEZ0UnZKczJIaDA5Z09CbUhrOVBJ",
-      "title": "W15 Collection Wins Four Medals at 23rd Culinary Art Food Expo 2026",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T05:00:47.149960+05:30"
-    },
-    {
-      "url_hash": "bde9aef94d934cf7",
-      "url": "https://www.newswire.lk/2026/12/08/navy-deploys-20-disaster-relief-teams-across-four-provinces",
-      "title": "Navy deploys 20 disaster relief teams across four provinces",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T05:00:59.640983+05:30"
-    },
-    {
       "url_hash": "adfcfd7e6613970a",
       "url": "https://www.newswire.lk/2026/12/08/is-your-bottled-water-safe-major-factory-raid-raises-concerns",
       "title": "Is your bottled water safe? Major factory raid raises concerns",
@@ -10802,6 +10781,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T07:46:10.133900+05:30",
       "card_headline": "නත්තල සහ අලුත් අවුරුද්ද වෙනුවෙන් සටන් විරාම තුනකට රුසියාව එකඟ වෙයි"
+    },
+    {
+      "url_hash": "3869d84456452791",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQkZBN0doSUYwbkV2T2xCRnh6ZE5VQklHQWJNeDBTeDd4RUZZMnlReVFwSEF3dHBYQmlnaWtRQWNJVWRaN0gwbzBCZGdwTy0yMGxvbEx1TlhQeFNSNXVrQlVRUTVZenhiVFNaV0pEbHBhVjBqa1QyRkdlNW96WnQ3MkZ5NzEwcTYtNWFEcEtyVkhFOXMxSWVvUEdaWmJHeDlkbUxqM1Ztbw",
+      "title": "Lanka’s shift from anti-colonial champion to abstainer",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-15T08:00:53.233123+05:30"
+    },
+    {
+      "url_hash": "c6dd07409caa07d3",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wZm1ROGFWNTIyWmdHWUM2bTRUazF0UGlWVVFZSmM4bFFZS085Q2dPSmRiTXYzcEpCSFoyTVdaenk1NVg5R3hYbXY3NnZtXzBTTlBiTlBxRXVlUHRVUkpzZ0JzV1NTZ3JiN1phakVIUUgxUUxzdks1WUd3",
+      "title": "Sri Lanka vs Singapore: Tactical Analysis of the 63–53 Victory in the 2022 Asian Netball Championship Final",
+      "source_name": "Tekedia",
+      "seen_at": "2026-12-15T08:00:53.249771+05:30"
+    },
+    {
+      "url_hash": "8c01dada9495c3a2",
+      "url": "https://hiru.lk/3V7SkB",
+      "title": "මෙන්ඩිස් සමාගමේ අධ්‍යක්ෂකවරුන් තිදෙනා අද යළිත් අධිකරණයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T08:01:15.856149+05:30",
+      "card_headline": "ඩබ්ලිව් එම් මෙන්ඩිස් සමාගමේ අධ්‍යක්ෂවරුන් තිදෙනා අද යළි අධිකරණය හමුවට"
     }
   ]
 }
