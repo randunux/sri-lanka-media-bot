@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dd45177cadd9967a",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaZkZMVmd5SEwyMHlIOTJJcUp1ZmVDRHdiMzR5YnBjei1NeDA0aUZ2aFFWVDFYSEJtQkxoMWk3aXBjWkRBd1ZR",
-      "title": "Sri Lanka Sinhala Breaking News Headlines Current Political News Sri lanka",
-      "source_name": "Ada.lk",
-      "seen_at": "2026-12-09T06:16:09.068908+05:30"
-    },
-    {
-      "url_hash": "74a5b59cddeb8682",
-      "url": "http://island.lk/ec-dismisses-oshalas-objection-clears-way-for-kaushalya",
-      "title": "EC dismisses Oshala’s objection, clears way for Kaushalya",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:16:09.071334+05:30"
-    },
-    {
-      "url_hash": "e6ff387eec74c7ba",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVlNhc3l4VjZSdWJhSnpCdHFTZEdzQXVaMEdJZkVZaE9ZZmNYT2RkRy1jeE91TmZfS2tWOGUtdHlaLVFHa2lMOTcwaHpmWFVidUtIUXhHZDJ1Wk5ReEpuVHd1UWhGdF81XzV4QUcxdDA4ZGVoYnRxdXVWcFc3OThnWVZfWlpFeHhZMno2Y2k5TXBhWjBveVc2SlI1elBnX2hwWW01ZmlsSmN5cjFuU2RvYURoY2dkMGRoRGZ5YTVxZzFSbzdTaWJ1ZElRSFR4dlFEOHdDSEhiLWd1MlRhVnJwZG44QkkyM3NOeDlxVjhxQlItMllrYkNQU0k5TjF1THpqM3BMcWd5MnNod2NhckZUbVVWNnNJN1d4UU05TThMOElXNDA",
-      "title": "Guardians of the Nation's Maritime Heritage and Stewards of National Security and Economic Prosperity on a Proud 76 Year Journey",
-      "source_name": "Sri Lanka Navy",
-      "seen_at": "2026-12-09T06:16:09.073736+05:30"
-    },
-    {
       "url_hash": "bd603272392a523a",
       "url": "http://island.lk/red-alert-as-deep-depression-set-to-become-cyclone",
       "title": "Red alert as deep depression set to become cyclone",
@@ -10807,6 +10786,28 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-15T08:46:27.352988+05:30",
       "card_headline": "මාතර නගරය නවීකරණය කරන 'LIFE Cities' සංවර්ධන ව්‍යාපෘතිය අද සිට ක්‍රියාත්මකයි"
+    },
+    {
+      "url_hash": "b1c9235f9fa7b98f",
+      "url": "https://hiru.lk/c0Qyb8",
+      "title": "ගෝලීය පාලනයේදී සාමුහිකව කටයුතු කිරීම වැදගත් - G20 නායක සමුළුවේදී චීන ජනපති",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T09:00:48.661110+05:30"
+    },
+    {
+      "url_hash": "4c1e35c1cc136324",
+      "url": "https://www.newswire.lk/2026/12/15/unidentified-womans-body-found-in-mahaweli-river",
+      "title": "Unidentified woman’s body found in Mahaweli River",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T09:01:40.138413+05:30",
+      "card_headline": "පල්ලෙකැලේ නත්තාරම්පොත මහවැලි ගඟේ තිබී හඳුනානොගත් කාන්තා මළසිරුරක් හමුවෙයි"
+    },
+    {
+      "url_hash": "4d58b7c9d8deb4d8",
+      "url": "https://www.newswire.lk/2026/12/15/over-17-kg-of-kush-seized-at-bia-malaysian-woman-arrested",
+      "title": "Over 17 kg of Kush seized at BIA, Malaysian woman arrested",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T09:01:42.199926+05:30"
     }
   ]
 }
