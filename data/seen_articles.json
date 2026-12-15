@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6c611e7b4002ad92",
-      "url": "http://island.lk/debt-office-rejects-t-bill-bids-to-curb-high-rates",
-      "title": "Debt Office rejects T-bill bids to curb high rates",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:16:49.667293+05:30"
-    },
-    {
-      "url_hash": "64ec647f984acc8e",
-      "url": "https://hiru.lk/60TFq4",
-      "title": "කානි අද ප්‍රබල සුළි කුණාටුවක් බවට පත්වන ලකුණු – මි.මී. 100 ඉක්මවූ තද වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T06:30:58.109606+05:30"
-    },
-    {
-      "url_hash": "77569c94e1e8351b",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNai05SGV2S05hT1ZYTzBqM1lwQUZCUjZhQ0V5ZWJVeWhMSF9Cb1MzWEJMOGppTkRCcHVZUG5QMkhObzVubzlKZlFURjRieVRDSzRobkNnenJlN1dQR1dGZS1yejB2VHg0NDJ3OTZ3THpmZUlBSGNVakdLMEVuUTFJazdOMWMzTmNMM0thei05bGNyd3ZyYlNIZzdadEx3T09ad3VBQzJtLVNiRUhkZkFJR1Nfbmw0S1R4Tl9rNDUxMUllUzRGOWtTMWc2TW1ILUxMdkxpSkxkZnkwUQ",
-      "title": "Sri Lanka–China Business Council launches “Silk Road Dialogues” with call to turn China +1 into export growth",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T06:45:47.486697+05:30"
-    },
-    {
-      "url_hash": "ae4bb75bb814ddc9",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41QW9hTFczVDJfOFB6UnhQVHpJZHdrWVNlRnhqeTdoVDNINlNCMnpvT1NFUExITmFrSkg4c01hdDBMSTFNdzRZ",
-      "title": "Red warning issued as Cyclonic Storm ‘Kaani’ gains strength near Sri Lanka",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T06:45:47.489877+05:30"
-    },
-    {
       "url_hash": "8409c918a00e5773",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vcThXSzBBSjE4ZHBvSUM2bE1yVnpsSXF0SVctVk9odENMM0FUN1hsaFZXZjVkcENud2JqZFJhbkJfT1VmT2Q0",
       "title": "Police freeze Rs. 8.6 million vehicle over suspected money laundering",
@@ -10811,6 +10783,35 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T09:31:29.670950+05:30",
       "card_headline": "සයිප්‍රස් මෙහෙයුමකින් බිඳ වැටෙයි: යුරෝ මිලියන 48ක ක්‍රිප්ටෝ වංචා ජාලයක්"
+    },
+    {
+      "url_hash": "902374cebd52598d",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkhRSjRMUjdSSlhRTU1mQUFmaXdwcUhsNndMTUNyY0t2N2lXZnRXVkFxcU5YcEp0anB5VF8wbWFPRUVDZl9uNDBUTUFGQnptd19faGpiYXVGdFl3N0ZPNGEzak9xclZhakpRekhud3lEdVBmeE5uZ21memdQY3hralktWDRJaUhXR19hUmN2bUZNT0pvVkRtbVU4dGo2R0JiajhicQ",
+      "title": "District Results - Anuradhapura",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T09:46:00.827668+05:30"
+    },
+    {
+      "url_hash": "7a7b8fd397c5506d",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRDVIa3VxQkxJLWhzS0x3OTVaa2hjTUw1VC0zWldzanBvdThmc2pqZU5VUnR5SkF2WGVTZ25OS0MySmhYaC1NZUk1VlpOZjFWYWxBWFVUNFRfdGQwMkFBSncxenUzOFpYSEczNm9Oa2R0YWwtU0NSWHByRUFwTUkzWVBYaS1INmR3NW1ZUExVWTRMODRVMlVaSkY2YVhmU1l4Wnc",
+      "title": "District Results - Mullaitivu",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T09:46:00.838969+05:30"
+    },
+    {
+      "url_hash": "85f265aab4f08ff8",
+      "url": "https://www.newswire.lk/2026/12/15/anojan-meets-faiszer-musthapha-legal-team-after-return-from-saudi-arabia",
+      "title": "Anojan meets Faiszer Musthapha, legal team after return from Saudi Arabia",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T09:46:25.491679+05:30",
+      "card_headline": "සවුදියේ මරණ දඬුවමින් නිදහස් වූ කල්මුණේ අනෝජන් නීතිඥ කණ්ඩායම හමුවෙයි"
+    },
+    {
+      "url_hash": "af081efdde1cb759",
+      "url": "https://www.newswire.lk/2026/12/15/foreign-minister-vijitha-herath-to-undertake-three-day-official-visit-to-russia",
+      "title": "Foreign Minister Vijitha Herath to undertake three-day official visit to Russia",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T09:48:09.039599+05:30"
     }
   ]
 }
