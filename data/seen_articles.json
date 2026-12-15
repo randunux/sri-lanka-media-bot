@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "825be4e14047711c",
-      "url": "https://www.newswire.lk/2026/12/09/22-year-old-motorcyclist-killed-in-marine-drive-accident",
-      "title": "22-year-old motorcyclist killed in Marine Drive accident",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T10:46:10.882664+05:30"
-    },
-    {
-      "url_hash": "e3e5ab74ded8466e",
-      "url": "https://www.newswire.lk/2026/12/09/news-director-manager-financial-assistance-from-the-asian-development-bank-for-the-implementation-of-the-agriculture-value-chain-financing-and-commercialization-sector-development-program-the-gov",
-      "title": "Notice for those travelling to Nuwara Eliya",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T11:00:52.985860+05:30"
-    },
-    {
-      "url_hash": "faaafedef49ce71d",
-      "url": "https://hiru.lk/tgTd54",
-      "title": "කරවල සහ උම්බලකඩ නිෂ්පාදනවලට නව රක්ෂණාවරණයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T11:00:52.987880+05:30"
-    },
-    {
-      "url_hash": "6ecd7bb743f16ba6",
-      "url": "https://www.newswire.lk/2026/12/09/cweic-brings-business-and-diplomatic-leaders-together-at-colombo-luncheon",
-      "title": "CWEIC Brings Business and Diplomatic Leaders Together at Colombo Luncheon",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T11:00:52.989868+05:30"
-    },
-    {
-      "url_hash": "01a9b7bffbf54c35",
-      "url": "https://hiru.lk/GtL7Qv",
-      "title": "රාජාංගණය ජලාශයේ වාන් දොරටු 22ක් විවෘත කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T11:01:06.289885+05:30"
-    },
-    {
       "url_hash": "cbcb4a0839856fa9",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMXZXOUlhTmhmbURFT3otUkJ1UEJLaENMS2Q3N3ZFUUpLb3oxX0NNdVAzWE9LT1RHanlwVG1UX1hUWC1GQzVyZ2FsMFZScDI2bVhTNzFSMW5ocEhmR3htdVBON2lOR20yazV5YXNCeWNNTVFuRkhrN1NkR3Iyc0RyU1RXRXVOd2JYMzkwSWlMWWJYeXZsTWhyQjBPOFhxbEZvaUpFbGlOMFAzd0E",
       "title": "CORRECTED – Sri Lanka awards $783mn airport terminal contract to Japan’s Taisei",
@@ -10826,6 +10791,43 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-15T13:18:26.814249+05:30",
       "card_headline": "අප්‍රිකාවේ දැඩි නීති ගෙන එන LGBT විරෝධී පනත ජනපති අනුමැතියට"
+    },
+    {
+      "url_hash": "b5f2a23157d2104d",
+      "url": "https://www.newswire.lk/2026/12/15/suspected-treasure-hunters-damage-ancient-buddha-statue-in-horana",
+      "title": "Suspected treasure hunters damage ancient Buddha statue in Horana",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T13:30:57.263823+05:30"
+    },
+    {
+      "url_hash": "b956cb704180f155",
+      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057198/us-towns-entire-police-force-resigns-after-70-year-old-woman-tasered-in-traffic-stop",
+      "title": "US town’s entire police force resigns after 70-year-old woman tasered in traffic stop",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T13:30:57.279798+05:30"
+    },
+    {
+      "url_hash": "f0c1d4bc585f6883",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcS1HdVM1R2VCOHNMdGFoRVpVV2xZSXZvTWRWNmt5cXVSUWVlYzM0Y1VnRnU3MFl0OHg1XzcxQzVfVGM1ZEI0NThrWTNIZDBiN2VPMi1SZGJIVlVWazhUMksxcjNRclRsdEViSVhHQ09nYXBQemh0VVVTSU1rZEoxdnJkd3pjdG1Gd3JUQnZXaWZXMnV2Z3c0MVRJeWpoRXN2bVFwNzI4VGtsRlFiS2RkeDNSYXNwWXA1",
+      "title": "M W Institute of Culinary Art bridges education, global hospitality careers",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T13:30:57.295717+05:30"
+    },
+    {
+      "url_hash": "f751e0a5bc65b7d6",
+      "url": "https://hiru.lk/CN257b",
+      "title": "දිස්ත්‍රික්ක 14කට අද ප්‍රබල අකුණු ගැන අනතුරු ඇඟවීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T13:31:43.056328+05:30",
+      "card_headline": "දිස්ත්‍රික්ක 14කට ප්‍රබල අකුණු අනතුරු ඇඟවීමක් කාලගුණ විද්‍යා දෙපාර්තමේන්තුවෙන්"
+    },
+    {
+      "url_hash": "38d4df3423e13e82",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tT01jbXloRVBHMDlSQUdWVlFFT2JfUnFDT2hVek4zQ3R2cU1tMHFzUnVGZDREN1RHSnE0",
+      "title": "Arjun Aloysius and two others further remanded | Sri Lanka News | Ada Derana | Truth First",
+      "source_name": "Howl.Link",
+      "seen_at": "2026-12-15T13:32:28.598302+05:30",
+      "card_headline": "අර්ජුන් ඇලෝසියස් ඇතුළු සැකකරුවන් තිදෙනා තවදුරටත් රිමාන්ඩ් කිරීමට අධිකරණය නියෝග කරයි"
     }
   ]
 }
