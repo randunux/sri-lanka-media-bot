@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "40a8fa4409718540",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN05xcDVhTGkyeWkzZWpCNGJhUHBJd20xcU8zYkFFMG1USTNVSmNwTWRQbENGbDFyTk9tNkhWaWJJR1dVdHVkLTl2Z1E1OUF4S3A1eXZkVnBhLVc4LVBjT2xtYzNONENOSEVTMnk4b2tNU2k2cUxHZ1AxcFlHeHRIQnBkTlR2ZHYzT1pvOERTQWE5Z3M5",
-      "title": "Sri Lanka among 133 states pledging to uphold rules of war",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-09T10:01:18.449229+05:30"
-    },
-    {
       "url_hash": "f301d66479573948",
       "url": "https://hiru.lk/H0a0kR",
       "title": "මහ වැස්සෙන් කඳපොළ එළවළු වගා බිම් ජලයෙන් යටවෙයි : ගොවීන් දැඩි අසීරුතාවක",
@@ -10823,6 +10816,13 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-15T12:45:57.227385+05:30",
       "card_headline": "ක්‍රිෂ් නඩුවේදී නාමල් රාජපක්ෂ සහ ජානකී සිරිවර්ධන යළි රිමාන්ඩ්"
+    },
+    {
+      "url_hash": "f6085df92edbaf16",
+      "url": "https://hiru.lk/12nBBp",
+      "title": "ලොව ප්‍රකට ‘Tomorrowland’ සැණකෙළිය 2027 දීත් තායිලන්තයේදී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T13:00:48.098773+05:30"
     }
   ]
 }
