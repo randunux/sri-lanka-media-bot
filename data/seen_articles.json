@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d19cb4cbe08be659",
-      "url": "https://www.newswire.lk/2026/12/09/landslide-warnings-issued-for-seven-districts-16-areas-under-red-alert",
-      "title": "Landslide warnings issued for seven districts, 16 areas under Red alert",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T09:45:43.090640+05:30"
-    },
-    {
       "url_hash": "2098c8c34f273b38",
       "url": "https://www.newswire.lk/business/alliance-finance-and-micro-cars-partner-to-make-vehicle-ownership-more-accessible",
       "title": "Alliance Finance and Micro Cars Partner to Make Vehicle Ownership More Accessible",
@@ -10822,6 +10815,13 @@
       "title": "කෘත්‍රිම බුද්ධි මාදිලි ක්‍රියාත්මක වන ආකාරය අපිත් සම්පූර්ණයෙන් දන්නේ නැහැ – Anthropic ප්‍රධානියා කියයි",
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T12:15:47.183567+05:30"
+    },
+    {
+      "url_hash": "32514f4d75be036a",
+      "url": "https://hiru.lk/bZ4vLT",
+      "title": "පැතුම් නිස්සංකට ඩොලර් මිලියන 1.2ක PSL ගිවිසුමක් – IPL වෙන්දේසියටත් එක්වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T12:31:09.569208+05:30"
     }
   ]
 }
