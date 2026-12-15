@@ -1,55 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "57f79c1d77fd48da",
-      "url": "https://www.newswire.lk/2026/12/09/suspect-arrested-with-2000-illegally-imported-cigarettes-in-negombo",
-      "title": "Suspect arrested with 2,000 illegally imported cigarettes in Negombo",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T09:15:48.174197+05:30"
-    },
-    {
-      "url_hash": "a69e941820bdcbb9",
-      "url": "http://island.lk/showers-will-occur-at-times-in-the-central-uva-and-southern-provinces-and-in-polonnaruwa-ampara-and-batticaloa-districts",
-      "title": "Showers will occur at times in the Central, Uva and Southern provinces and in Polonnaruwa, Ampara and Batticaloa districts",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T09:15:48.176062+05:30"
-    },
-    {
-      "url_hash": "2db9166719689264",
-      "url": "https://www.newswire.lk/2026/12/09/police-probe-suspicious-death-of-man-found-lying-on-road-in-mihintale",
-      "title": "Police probe suspicious death of man found lying on road in Mihintale",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T09:15:48.177991+05:30"
-    },
-    {
-      "url_hash": "edf57c6583b7630a",
-      "url": "http://island.lk/landslide-early-warnings-issued-to-the-districts-of-badulla-kandy-kegalle-kurunegala-matale-monaragala-and-nuwara-eliya",
-      "title": "Landslide Early Warnings issued to the districts of Badulla, Kandy, Kegalle, Kurunegala, Matale, Monaragala and Nuwara Eliya",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T09:16:02.866192+05:30"
-    },
-    {
-      "url_hash": "a29895ab1397f315",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wMS01ejNOZ2RGM0c2WlpGbkk0UkMxemVaVWVTTklNNFNVRHQtZjRmenUxeXE5LUVNME9rWGdVRXZpX2hrSEJj",
-      "title": "Oil edges lower as US crude and fuel inventories rise",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T09:30:47.553596+05:30"
-    },
-    {
-      "url_hash": "bf358b37388248cf",
-      "url": "https://hiru.lk/qxQ0zN",
-      "title": "සයිබර් ප්‍රහාර අවදානම හමුවේ Anthropic සමාගම නව AI මාදිලිවලට සීමා පනවයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T09:30:47.556915+05:30"
-    },
-    {
-      "url_hash": "4131e99d51070689",
-      "url": "https://www.newswire.lk/2026/12/09/cyclone-kaani-warning-issued-to-naval-and-fishing-communities",
-      "title": "Cyclone Kaani: Warning issued to naval and fishing communities",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T09:30:49.382294+05:30"
-    },
-    {
       "url_hash": "cc4505e9af2022ba",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdm9KNEFXeWtod0Ntd2RFVW43RjJhYjZEV3NjMXYycVJBdU5hZjhFSlVIYlRKTzh1MU96Qm5lcmNYbHc4djRpQmFlMl8xWmYzWFJvVE14RjdESnBaLWdpWDNQRFRLY1c5UllMc1d3QXdWVkpIMTdFaXFyV3dxS2ROcnQzei1TLVBsSnpGMjFKZkE4UzBrRVA3S0hmSEhwVEVCYUdTSzU0M2tNcVg4RzBsbHJubnJEZ2tOdFR2d080VjlsVlR2Y2xRWElMd1Z6LVkxN2x1VlBoeDhwdE83Nzl3NGpJRk9mMzRpMXgzMzdaTzNfbTJVUEE",
       "title": "Two new studies call for faster, more survivor-centred justice for sexual and gender-based violence in Sri Lanka",
@@ -10822,6 +10773,55 @@
       "source_name": "EconomyNext",
       "seen_at": "2026-12-15T11:46:03.041616+05:30",
       "card_headline": "දේශපාලන බලපෑම්වලින් ආරක්ෂා වීමට Central Bank ස්වාධීනත්වය අත්‍යවශ්‍යයි කියා ජනපති පවසයි"
+    },
+    {
+      "url_hash": "a188bcef54e3a415",
+      "url": "https://www.newswire.lk/business/prime-lands-residencies-plc-sets-the-gold-standard-at-tags-2026",
+      "title": "Prime Lands Residencies PLC Sets the Gold Standard at TAGS 2026",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T12:00:46.601249+05:30"
+    },
+    {
+      "url_hash": "b82b9528a5d5be93",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbTdMd3VRYXk1djByS2V6R3hnTENobzN0X3cxS2Iwbk1jcTIyNVEyUGl3akNNX1hHclM2OXJGSnFlZ25nVl8wX0FGMUQ4c21DeWhmYkM0eW1obFFueFNDRnhWWUhOaG9BMTQyanF0ZlozcTR6bEllb2c4ZEJDNXRTSHY4d3VDSTJtUFJHYnp0TExLekNzM3V6bmIxQVIzSVNfVExmWEs5UkNScGN4X3c",
+      "title": "Softlogic Life’s breast cancer awareness campaign",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-15T12:00:46.617872+05:30"
+    },
+    {
+      "url_hash": "de0ab19c4e1e261b",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5qZG9mME04V2NkOHZYekhFYmdEWWQ0UXRRdW5ydWtVWFNqcWdTSmQwTzRmbUNfVVFjaUdHMWMwbw",
+      "title": "Daily FT",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T12:00:46.634338+05:30"
+    },
+    {
+      "url_hash": "8225c3cd04e56e57",
+      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o",
+      "title": "Judge throws out classified leak case against former FBI boss James Comey",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-15T12:00:46.650569+05:30"
+    },
+    {
+      "url_hash": "0133734abea48581",
+      "url": "https://hiru.lk/gAn7Np",
+      "title": "දෙමළ පක්ෂ නියෝජිතයින් ජනාධිපති ලේකම් කාර්යාලය ඉදිරිපිට විරෝධතාවක",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T12:00:46.666853+05:30"
+    },
+    {
+      "url_hash": "d58a08c1eb1534af",
+      "url": "https://www.newswire.lk/2026/12/15/parliaments-sporting-showdown-full-list-of-winners",
+      "title": "Parliament’s sporting showdown: Full list of winners",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T12:00:46.683219+05:30"
+    },
+    {
+      "url_hash": "848488ef6ec65758",
+      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057192/first-parliamentary-sitting-of-the-new-year-on-january-5",
+      "title": "First Parliamentary Sitting of the New Year on January 5",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T12:00:48.553942+05:30"
     }
   ]
 }
