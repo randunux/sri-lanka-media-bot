@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f2dc6750d1db73eb",
-      "url": "https://hiru.lk/PT9qYT",
-      "title": "කෑගල්ලේ කාණුවකින් නාඳුනන මළ සිරුරක් හමුවෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T07:30:59.649231+05:30"
-    },
-    {
       "url_hash": "2080b3f701d27a2c",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYzRlY2taeWFjUTI4MTZ1OXd0dTlVYndsejJRdVFnZTdabWpBdFZEZmY0UHV1NHpVWWdHajA4bjdfM2YxWTdpcUNHaUhBRnBiWllMOFFDcHdyWG5vWkJWNWJKbXNpTjJ3MzJ6WmlEMFdBbGFEUGw2NXF4cVB0Szh1RU9OeURyZmxqMUp1UXoxSHR1OVJaZ05vY3hONTF1VFV2bzBZ",
       "title": "Local Authority - Wattala-Mabole Urban Council",
@@ -10816,6 +10809,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-15T10:31:16.779912+05:30",
       "card_headline": "විශ්වවිද්‍යාල අනධ්‍යයන සේවකයන්ගෙන් හෙට දිවයින පුරා සංකේත වැඩවර්ජනයක්"
+    },
+    {
+      "url_hash": "803d0b0aff3511da",
+      "url": "https://hiru.lk/6mcV8b",
+      "title": "හුංගම ගබඩාවකින් පුපුරණ ද්‍රව්‍ය කිලෝ 400 ක් අතුරුදන් : භාරකරු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T10:46:04.842406+05:30",
+      "card_headline": "හුංගම ගබඩාවකින් පුපුරණ ද්‍රව්‍ය කිලෝ 400ක් අතුරුදන්: ගබඩා භාරකරු අත්අඩංගුවට"
     }
   ]
 }
