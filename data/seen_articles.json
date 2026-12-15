@@ -1,55 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "07eb3d5c1096739d",
-      "url": "https://hiru.lk/5T4g39",
-      "title": "හිටපු අමාත්‍ය ෆීලික්ස් පෙරේරා අභාවප්‍රාප්ත වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T12:00:53.681154+05:30"
-    },
-    {
-      "url_hash": "de41417229e9eeea",
-      "url": "https://www.newswire.lk/2026/12/09/adb-cuts-sri-lankas-2027-economic-growth-forecast-to-4",
-      "title": "ADB cuts Sri Lanka’s 2027 economic growth forecast to 4%",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T12:01:06.686218+05:30"
-    },
-    {
-      "url_hash": "f10350d49a76db3e",
-      "url": "https://www.lankabusinessonline.com/2026/12/09/sri-lanka-ranks-119th-in-2026-economic-freedom-report",
-      "title": "Sri Lanka Ranks 119th in 2026 Economic Freedom Report",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-09T12:01:20.124254+05:30"
-    },
-    {
-      "url_hash": "4ead0a1738841177",
-      "url": "https://www.newswire.lk/2026/12/09/sajith-questions-new-age-limits-and-qualifications-for-justices-of-the-peace",
-      "title": "Sajith questions new age limits and qualifications for Justices of the Peace",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T12:16:05.754712+05:30"
-    },
-    {
-      "url_hash": "51ae8e23afbe614d",
-      "url": "https://www.lankabusinessonline.com/2026/12/09/opinion-can-sri-lanka-earn-the-foreign-exchange-to-sustain-7-growth",
-      "title": "Opinion: Can Sri Lanka Earn the Foreign Exchange to Sustain 7% Growth?",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-09T12:16:05.757654+05:30"
-    },
-    {
-      "url_hash": "c67737a909882c58",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOWZvN2VEQ25ITG1YbDNZSzdxWHJKck54aE5SdTN1MFNYQXJlMWV4OHMtM1JEeGRTWTRlcGs0bU93cjYxTGlyb0ktZGMxRExzSWYySzAyTERKV1I4bUYzMTJuY2F4emFHbDEwVzNLdjdpWGoyR1p3TTFhbllyTGRIM2dZNmlreEptRWc",
-      "title": "Sri Lanka issues red alert as cyclone forms off coast",
-      "source_name": "IntelliNews",
-      "seen_at": "2026-12-09T12:16:05.760488+05:30"
-    },
-    {
-      "url_hash": "cf314bee37982d49",
-      "url": "https://www.newswire.lk/2026/12/09/former-minister-felix-perera-passes-away-at-81",
-      "title": "Former Minister Felix Perera passes away at 81",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T12:16:05.763306+05:30"
-    },
-    {
       "url_hash": "2d5b7d8f91ea48c2",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGF3WF9Oa3czdmNJM2tObHdyTHE4dURDQlk0MDI5SHo4clRGUVBPNjl0Q2psLXU0bG5MaE5kUTYzZDVPWC1qVXM3TW9BT1E5ZFFUdjJYRkNiTlhvM1FNYmZDcGpsS3JmYUNVckVyUXUxQmhHTE9rRGxhYmdjUV81OXZtQjExVlljQ3pFakthSTRaM3lHUUpDRFZzV2wtRm1wY1NYWWFjYUg1V1kwUW1ZZE5tb2JrbVhRdC1tMFZUV29GUQ",
       "title": "Dialog Axiata brings Meari smart security camera range to Sri Lanka with ZoomTech",
@@ -10831,6 +10782,59 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-15T14:16:40.972893+05:30",
       "card_headline": "අල්ලස් නිලධාරීන්ට බැණවැදුණු විශේෂඥ වෛද්‍යවරියගේ දියණිය ප්‍රසිද්ධියේ සමාව ගැනීමේ කොන්දේසියට යටත් වෙයි"
+    },
+    {
+      "url_hash": "afe5a82b220ac642",
+      "url": "https://www.newswire.lk/2026/12/15/namal-gets-relief-in-airbus-case-but-remains-in-remand",
+      "title": "Namal gets relief in Airbus case, but remains in remand",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T14:45:50.623374+05:30"
+    },
+    {
+      "url_hash": "0a69df3007573684",
+      "url": "https://www.newswire.lk/2026/12/15/sri-lanka-to-conduct-islandwide-preschool-census-in-2027",
+      "title": "Sri Lanka to conduct islandwide preschool census in 2027",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T14:45:50.636872+05:30"
+    },
+    {
+      "url_hash": "d0196c4c285aa101",
+      "url": "https://www.newswire.lk/2026/12/15/if-you-run-in-2029-ill-endorse-you-president-trump-tells-pm-modi",
+      "title": "‘If you run in 2029, I’ll endorse you’: President Trump tells PM Modi",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T14:45:50.650355+05:30"
+    },
+    {
+      "url_hash": "ed319aedbf251638",
+      "url": "https://hiru.lk/BP9Mt6",
+      "title": "ආබාධ සහිත සහ වකුගඩු ආධාර ලබන අස්වැසුම ප්‍රතිලාභීන්ගේ මාසික දීමනාව රුපියල් 12,500 දක්වා ඉහළ නැංවීමට කැබිනට් අනුමැතිය",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T14:46:18.021047+05:30",
+      "card_headline": "ආබාධිත සහ වකුගඩු ආධාර ලබන අස්වැසුම මාසික දීමනාව 12,500 දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "aeddd023ba878f69",
+      "url": "https://hiru.lk/GxW1cN",
+      "title": "කැළණියේ පෞද්ගලික රෝහලක් වටලා මත්කරල් සහ මත්පෙති 11,000ක් සහ කල් ඉකුත් වූ ඖෂධ සමග හෙදියක් අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T14:47:09.993238+05:30",
+      "card_headline": "කැළණියේ පෞද්ගලික රෝහලක් වටලා මත්පෙති 11,000ක් සමඟ හෙදියක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "7f4c116075626dfc",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oNDd0b1hSRVNIY0FjclVZWWY2eEEyT3dIN2YwQTgyb1R5bVFVUU5SNkpRMy05ZElCNVNKenVMdHg5VjhQRWww",
+      "title": "MP Namal Rajapaksa granted bail in Airbus aircraft case",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T14:47:45.561220+05:30",
+      "card_headline": "Airbus ගුවන්යානා නඩුවේ සැකකාර පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂට ඇප හිමි වෙයි"
+    },
+    {
+      "url_hash": "4f9efab113a490c0",
+      "url": "http://island.lk/political-parties-views-sought-on-electoral-system-for-provincial-council-elections",
+      "title": "Political parties’ views Sought on Electoral System for Provincial Council Elections",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T14:48:31.307622+05:30",
+      "card_headline": "ඉන්දියානු ඉස්සන් ශ්‍රී ලංකා Label යටතේ යවන ජාවාරමක් FSP හෙළි කරයි"
     }
   ]
 }
