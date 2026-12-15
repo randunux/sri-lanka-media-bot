@@ -1405,15 +1405,13 @@
       "text_message_id": 1020
     },
     "4d36d531": {
+      "draft_id": "4d36d531",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122115573585558064",
       "title": "University non-academic staff to launch islandwide strike tomorrow",
       "summary": "By Newswire Editorial Non-academic staff of Sri Lanka’s state universities are set to launch an islandwide token strike tomorrow (16) Continue Reading The post University non-academic staff to launch islandwide strike tomorrow appeared first on Newswire .",
       "source_name": "NewsWire (Local)",
       "category": "local_news",
-      "color_preset": "breaking",
-      "card_headline": "විශ්වවිද්‍යාල අනධ්‍යයන සේවකයන්ගෙන් හෙට **දිවයින පුරා සංකේත** වැඩවර්ජනයක්",
-      "facebook_post": "රජයේ විශ්වවිද්‍යාලවල අනධ්‍යයන සේවකයන්ගේ ගැටලු සඳහා විසඳුම් ලබාදීමට රජය අපොහොසත් වීම හේතුවෙන් හෙට (16) දිවයින පුරා ක්‍රියාත්මක වන පරිදි සංකේත වැඩවර්ජනයක් ආරම්භ කිරීමට තීරණය කර තිබේ. ජාතික විශ්වවිද්‍යාල 17ක් නියෝජනය කරමින් අනධ්‍යයන සේවකයන් 14,000කට අධික පිරිසක් මෙම වෘත්තීය සමීති ක්‍රියාමාර්ගයට එක්වන බව විශ්වවිද්‍යාල අනධ්‍යයන සේවක එක්සත් සේවක සංගම් කොංග්‍රසයේ ලේකම් පී. පී. නිශාන්ත මහතා සඳහන් කරයි.\n\nපසුගිය සඳුදා (14) රජය විසින් 2027 Budget (අයවැය) සම්මත කරනු ලැබුවද, විශ්වවිද්‍යාල අනධ්‍යයන සේවකයන් මතු කළ කිසිදු ගැටලුවකට මෙතෙක් නිසි විසඳුමක් ලබා දී නොමැති බව ඔහු පෙන්වා දෙයි. හෙට දිනයේ ක්‍රියාත්මක වන මෙම සංකේත වැඩවර්ජනයෙන් පසුවද බලධාරීන් විසින් තම ඉල්ලීම්වලට විසඳුම් ලබා දීමට අපොහොසත් වුවහොත්, අඛණ්ඩ වෘත්තීය සමීති ක්‍රියාමාර්ග වෙත යොමු වන බවට නිශාන්ත මහතා දැඩි ලෙස අනතුරු අඟවා සිටියි.",
-      "caption": "රජයේ විශ්වවිද්‍යාලවල අනධ්‍යයන සේවකයන්ගේ ගැටලු සඳහා විසඳුම් ලබාදීමට රජය අපොහොසත් වීම හේතුවෙන් හෙට (16) දිවයින පුරා ක්‍රියාත්මක වන පරිදි සංකේත වැඩවර්ජනයක් ආරම්භ කිරීමට තීරණය කර තිබේ. ජාතික විශ්වවිද්‍යාල 17ක් නියෝජනය කරමින් අනධ්‍යයන සේවකයන් 14,000කට අධික පිරිසක් මෙම වෘත්තීය සමීති ක්‍රියාමාර්ගයට එක්වන බව විශ්වවිද්‍යාල අනධ්‍යයන සේවක එක්සත් සේවක සංගම් කොංග්‍රසයේ ලේකම් පී. පී. නිශාන්ත මහතා සඳහන් කරයි.\n\nපසුගිය සඳුදා (14) රජය විසින් 2027 Budget (අයවැය) සම්මත කරනු ලැබුවද, විශ්වවිද්‍යාල අනධ්‍යයන සේවකයන් මතු කළ කිසිදු ගැටලුවකට මෙතෙක් නිසි විසඳුමක් ලබා දී නොමැති බව ඔහු පෙන්වා දෙයි. හෙට දිනයේ ක්‍රියාත්මක වන මෙම සංකේත වැඩවර්ජනයෙන් පසුවද බලධාරීන් විසින් තම ඉල්ලීම්වලට විසඳුම් ලබා දීමට අපොහොසත් වුවහොත්, අඛණ්ඩ වෘත්තීය සමීති ක්‍රියාමාර්ග වෙත යොමු වන බවට නිශාන්ත මහතා දැඩි ලෙස අනතුරු අඟවා සිටියි.\n\n#UniversityStrike #NonAcademicStaff #SriLanka #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://pixabay.com/get/g0fe63fc0d14c8129db4078670b6dc0c7701e02597e25841e51f6ffe8b119b01468bdeca46686f8e013a5ea41f866c1c8012b5cc2a804e1cecfd43dd0581f0164_1280.jpg",
         "https://pixabay.com/get/g091fc925fa2961491fdd1a79e1898c63561da081fe9b35163fd285205e1cba3928e026f8ca3c4d80e75422ef496c878a92a1f854a4a46c3b8b095a5ccfe5dd67_1280.jpg",
@@ -1421,15 +1419,7 @@
       ],
       "person_query": "P P Nishantha",
       "topic_query": "Sri Lanka University",
-      "unsplash_query": "university campus sri lanka",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "විශ්වවිද්‍යාල අනධ්‍යයන සේවකයන්ගේ වැඩවර්ජනය හේතුවෙන් දහස් සංඛ්‍යාත සිසුන්ගේ අධ්‍යයන කටයුතුවලට බාධා එල්ල වීම.",
-      "draft_id": "4d36d531",
-      "created_at": "2026-12-15T10:31:13.648728+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1021,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACA_1rIMmb7PrCBCDgmOpzdta5CURB2gACGBVrG3DSCFUWOXGptKNCYAEAAwIAA3cAAz0E",
-      "text_message_id": 1022
+      "unsplash_query": "university campus sri lanka"
     },
     "a3236653": {
       "draft_id": "a3236653",
