@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "adfcfd7e6613970a",
-      "url": "https://www.newswire.lk/2026/12/08/is-your-bottled-water-safe-major-factory-raid-raises-concerns",
-      "title": "Is your bottled water safe? Major factory raid raises concerns",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T05:01:12.002692+05:30"
-    },
-    {
-      "url_hash": "dbbcc5689ab440ea",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSi0yNzc3U29iemFoSExTQmRKQ1NhREtGdFp5enRVYXNkTXRiNDl6dllHSkZVSTdVYzJNRU9ITnBmRllfV0hUT21pYUNsQVFic213VkdSOEQ0d3I2X01FT3Vmd1lIZjVndm5jVGJzbTRhRTBuU2hLMGZHX3lhVmoyOFE5UDFobVFzYzQ1YmhIa1ZjZ1pFaTFBOGJGVW5jLW93",
-      "title": "What Does 212mm of Rain in a Day Mean for Kandy? - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-09T06:00:49.258298+05:30"
-    },
-    {
-      "url_hash": "3235e6a429de5ee0",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQN3dHUVFFa1hOLVlQbzdUMG1BZ3JJNDgxZlBXWkJSM29oeFBMd01SRkllZjctNVNJQlA5d2dUUWZULU5wM2RGMXkwY282bFlxNnBMZ3FJTjd3V0FBSHROS19zdWFMR3hVSnRmeTBpUzhmTU1PRVJmZ21GUjQ3OS0zRWlzVmFJUjE2eF9QNFlWMmUtSGpERDRnNUMycE83RkM1Zlg3Q243QkpXZ1NfNzkwMHNKSWVsY3Y0VkNtV2hoVWNHNl83TU5wNExyUjU3OWNGNXljTndLd1ZwR0lnTjRGdVk0a3l5MXoxd09ZeXV3R1JvWlBfVk1JbFYwNlU",
-      "title": "Hemas Hospitals achieves Sri Lanka’s first private-sector paediatric liver transplant, advancing national healthcare capabilities",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T06:00:49.261088+05:30"
-    },
-    {
       "url_hash": "dbdcc49862423f6c",
       "url": "http://island.lk/st-josephs-clinch-third-successive-basketball-title",
       "title": "St. Joseph’s clinch third successive basketball title",
@@ -10803,6 +10782,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T08:01:15.856149+05:30",
       "card_headline": "ඩබ්ලිව් එම් මෙන්ඩිස් සමාගමේ අධ්‍යක්ෂවරුන් තිදෙනා අද යළි අධිකරණය හමුවට"
+    },
+    {
+      "url_hash": "30b8db47337cfae4",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ2RYcHJFUUhwaDRYT3JJQkpXRml6Tm1DT2lUWFhJTnIyYUZDUXdBamRXajQ0cVR0M2VRX2NUTUlpRWg1M05Ia3QyQ0tTNE9zM0oxamNtYWVFZjRmVmc5NEZZcE5PX2V5VExPdjNQdkdra1JvY0xqNGdXd2xETGpJUXdwMkxiN2xBUXpOX240OFRINjlyZjUyMXA2TFhWVDZ3ZXIwUmg1NkJIZzBVOEhWaEk5TTFYNnNOQ2FLT010ZlhGREptcmtWb1dEMWdBRG90WmxqNEFxSQ",
+      "title": "Are we heading for world war three? No, but maybe for something just as dangerous",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-15T08:15:43.286116+05:30"
+    },
+    {
+      "url_hash": "95a340fd697bc6c9",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkVnYmo3dGstVWx6bFdrQVAxNkRQam01ZHdYY2QtRkRfQ0RKSkNaWXdoem1EVjJRUndqUGJmNmoydW5pT2NzOS1BRXk3OV9xSjJ4SUgzX1V6WV83aTRmY3dhQWJ3eS1XLVJwV3NhZnFFME1XSGVlWWxnY3UwSW5HTGFNRENBZC1ucWVna0VLc2ZnMkJnYkctaDJ2THZtLTNCVGVjUg",
+      "title": "Deeghawapi rebuild may involve external specialists",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-15T08:15:43.298732+05:30"
+    },
+    {
+      "url_hash": "9b4131d906a28a41",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWVpwZUdrLUdSR3RXQjBtUzJjeDJDemlPU3d6VWNObGswZnhfYnBBZjNRNGtHSUZnSHI5V0RVYVNkS01WeGFGajQ5LWxldU9UajdEdmlXRkZsajNnRzNfSnB3OG1xXzJmMWdfSmM4YXQxaGgwNzRwZmE3MzQ0UmY0bkdkSThTQ3l0Qm1CaEdYdWstWFFhcDJLWGtzbm5JNXdGSFZnbVZUc3FHU1EyMEF1RC1vT19HcWZFM0tQM2diR2hRb00",
+      "title": "Repay debt of free education by serving Sri Lanka: Acting CJ tells students",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-15T08:16:30.526665+05:30",
+      "card_headline": "නිදහස් අධ්‍යාපනයේ ණය ගෙවීමට රටට සේවය කරන්නැයි වැඩබලන අගවිනිසුරු සිසුන්ගෙන් ඉල්ලයි"
     }
   ]
 }
