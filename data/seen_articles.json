@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "28b3e52fd2e123cf",
-      "url": "https://www.newswire.lk/2026/12/09/cyclone-kaani-moves-away-from-sri-lanka-towards-maldives-heavy-rain-warning-issued-for-10-districts",
-      "title": "Cyclone Kaani moves away from Sri Lanka towards Maldives; heavy rain warning issued for 10 districts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T13:01:11.753247+05:30"
-    },
-    {
-      "url_hash": "2bd71d2e92f25536",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12SU4wTHdVWU9xck1Oa2tBR0hTSFY2Q21aWExGNW5MWWRKSlAyMlJWMVV4TEhlWkZrX1UwUnJpX1VIOU1JSXVr",
-      "title": "Minister inspects historic Deegawapi Stupa following sudden collapse",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T13:01:14.114929+05:30"
-    },
-    {
-      "url_hash": "ab876ff05cdb9f85",
-      "url": "https://www.newswire.lk/2026/12/09/us-announces-15-million-grant-to-boost-sri-lankas-digital-infrastructure-cybersecurity-and-ai",
-      "title": "US announces $15 million grant to boost Sri Lanka’s digital infrastructure, cybersecurity and AI",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T13:01:31.120754+05:30"
-    },
-    {
-      "url_hash": "abca5e599750f231",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-09T13:15:47.003211+05:30"
-    },
-    {
-      "url_hash": "ef22ae51c15656f9",
-      "url": "https://hiru.lk/P2L1rp",
-      "title": "දිට්වා ආපදාවට වෙන් කළ රුපියල් බිලියන 500න් වැය කර ඇත්තේ බිලියන 87.6ක් පමණයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T13:15:47.007201+05:30"
-    },
-    {
-      "url_hash": "6816fc7e7e2cf213",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-09T13:15:47.010994+05:30"
-    },
-    {
       "url_hash": "f34a15aec9ae1b13",
       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
       "title": "Iran declares public shutdown over flu outbreak and gas shortages",
@@ -10841,6 +10799,50 @@
       "source_name": "Bioengineer.org",
       "seen_at": "2026-12-15T15:16:24.899480+05:30",
       "card_headline": "ලංකාවේ පහතරට තෙත් වනාන්තරවලින් අලුත් ගෝනුස්සන් විශේෂයක් විද්‍යාඥයින් සොයාගනියි"
+    },
+    {
+      "url_hash": "a1ea110de062bf22",
+      "url": "https://www.newswire.lk/2026/12/15/talks-held-to-boost-korean-language-in-sri-lankan-schools",
+      "title": "Talks held to boost Korean language in Sri Lankan schools",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T15:30:53.119927+05:30"
+    },
+    {
+      "url_hash": "59b04e46b7212ca9",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1cjhJdm9uV21SNlhoQllWakxPazluaUhZVWxIZG9vcVZKdWRETzhaOE83RzhVNU9Xa1hlSkl6ZVRoMzdIN19yR01LTl9jdTdFVVVIR2ZDMEFWS0dzU3QwUzVVQ1B3MzZMaC1TQS0yaXJKc01aeW5TUjNib2U",
+      "title": "China donates school uniform fabric to Sri Lanka for 2027",
+      "source_name": "Xinhua",
+      "seen_at": "2026-12-15T15:30:53.136697+05:30"
+    },
+    {
+      "url_hash": "041a5852600cae7c",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWdjS1V1TURUeUFnbGRtM01qS2FUZTBPcGM2UFpQUDVJYlJXUWUzTzVuRy1hVXhKTGg0QUNKY0QxdHRGdWJ1UWVsSGlwTkpkSE1qQjU3b3h4S3M2dDVDbnBSX2VUSEs3Umh2b19iN0ZhaHVzQlladVpVNTYwR01oZm5R",
+      "title": "False quote linked to Sri Lankan official stokes ethnic tensions over restaurant demolition",
+      "source_name": "Yahoo",
+      "seen_at": "2026-12-15T15:30:53.153266+05:30"
+    },
+    {
+      "url_hash": "7b3e0a045b274be6",
+      "url": "https://www.newswire.lk/2026/12/15/gmoa-postpones-trade-union-action-until-december-18-ahead-of-meeting-with-president",
+      "title": "GMOA postpones trade union action until December 18 ahead of meeting with President",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T15:31:13.973362+05:30"
+    },
+    {
+      "url_hash": "2f582363a0d3b4c2",
+      "url": "https://www.newswire.lk/2026/12/15/a-new-look-for-matara-23-projects-worth-rs-5-8-billion-revealed",
+      "title": "A new look for Matara: 23 projects worth Rs. 5.8 billion revealed",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T15:32:30.240233+05:30",
+      "card_headline": "මාතර නගරයේ සංවර්ධනය වෙනුවෙන් රුපියල් බිලියන 5.8ක ව්‍යාපෘති 23ක් ඇරඹෙයි"
+    },
+    {
+      "url_hash": "68ffcbb9870129a3",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3MnlHNVotbzdDdmtxLVBleVN6Sk4zYjNsemJPdmdCN3lRNjhyYkRVRUdKWTBzZFRlcjVaX1AyRjB1OHNXYlpr",
+      "title": "No agreement with Kowsalya Narenthiran over Budget support - Cabinet Spokesman",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T15:39:07.821550+05:30",
+      "card_headline": "කෞශල්‍යා නරේන්ද්‍රන් සමඟ Budget එකට කිසිදු එකඟතාවක් නැති බව කැබිනට් ප්‍රකාශක කියයි"
     }
   ]
 }
