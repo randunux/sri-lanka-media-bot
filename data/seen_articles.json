@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c0a1d7cb2148b3ed",
-      "url": "https://dailynews.lk/2026/12/09/breaking-news/1055843/government-not-encouraging-solar-power-mp-bandara",
-      "title": "Government not encouraging solar power – MP Bandara",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-09T04:01:26.251990+05:30"
-    },
-    {
       "url_hash": "ed5f10da6d55c4c1",
       "url": "https://dailynews.lk/2026/12/09/sports/1055873/48th-jxg-mha-7-a-side-hockey-on-december-13",
       "title": "48th JXG-MHA 7-A-Side Hockey on December 13",
@@ -10799,6 +10792,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-15T06:46:03.835381+05:30",
       "card_headline": "වැල්ලවත්ත දුම්රියපළ අසලදී දුම්රියට යට වී තායි ජාතිකයෙකු ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "f02e66a9cac5933a",
+      "url": "https://hiru.lk/G6McJ0",
+      "title": "රු. මි. 170ක් වටිනා මත්ද්‍රව්‍ය කිලෝ 17ක් අඩංගු පැකට් 30ක් සමග මැලේසියානු තරුණියක් කටුනායක ගුවන් තොටුපළේදී අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T07:01:35.910077+05:30",
+      "card_headline": "රුපියල් මිලියන 170ක මත්ද්‍රව්‍ය සමඟ මැලේසියානු තරුණියක් කටුනායකදී අත්අඩංගුවට"
     }
   ]
 }
