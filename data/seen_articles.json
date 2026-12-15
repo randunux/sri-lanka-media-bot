@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ed5f10da6d55c4c1",
-      "url": "https://dailynews.lk/2026/12/09/sports/1055873/48th-jxg-mha-7-a-side-hockey-on-december-13",
-      "title": "48th JXG-MHA 7-A-Side Hockey on December 13",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-09T04:01:26.253538+05:30"
-    },
-    {
-      "url_hash": "5bc253f626097e49",
-      "url": "https://dailynews.lk/2026/12/09/breaking-news/1055836/cyclonic-storm-threat-prompts-emergency-response-measures",
-      "title": "Cyclonic storm threat prompts emergency response measures",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-09T04:01:30.360106+05:30"
-    },
-    {
-      "url_hash": "d1a26fa64754c945",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PTjRUUGp3VVlLbjNoTHhBSGpTUktNX1BETWxtYTNDMmJxWHBMVkRKOGl1dUJKLUxDc015UzQ2Qjg5U3dUQWgtOE5Ydi1aUklDQmhaS1BkdWN0bHg2Ukc1WFhwMjNLTVN6T2RHeVZrMA",
-      "title": "Local Authorities Election 2025",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T05:00:47.140960+05:30"
-    },
-    {
       "url_hash": "01564d7b43ba1ddf",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1U1a1daZ2I5UENqUXNjVGV5NUtLRmhNN2NxTW04Q09WNWg5ajg2YmxDMDB6ZEJaNEhFUFJzazRUZ1AteWFZUm53QTF3TFVCTVp4dG04ckswQUl6YzFXdVJ6eWp5SzVCeGZ2NDdCeHhSMGRLVVN1cmp2YjlmLWdlNk56MFJCNTlVelFoM0U4aXU3RXZoTHM0eGNkc1ZyUFZMcUNKR2dxN2pqbm52OXlkLWlOVG8xaHVt",
       "title": "MCA Cricket: McLarens, Asia Asset, Maliban, Hirdaramani in Division 'E' semis",
@@ -10800,6 +10779,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T07:01:35.910077+05:30",
       "card_headline": "රුපියල් මිලියන 170ක මත්ද්‍රව්‍ය සමඟ මැලේසියානු තරුණියක් කටුනායකදී අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "c951c8b6ac4031be",
+      "url": "https://hiru.lk/1BRBmK",
+      "title": "G20 සමුළුවේදී අමෙරිකාව සහ ඉන්දියාව අතර වෙළෙඳ ගිවිසුමක් – ඩොලර් බිලියන 500ක භාණ්ඩ මිලදී ගැනීමට ඉන්දියාව එකඟ වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T07:30:53.948070+05:30"
+    },
+    {
+      "url_hash": "5acbef604d343af6",
+      "url": "https://hiru.lk/5J8gBN",
+      "title": "අමෙරිකාව සහ වියට්නාමය G20 සමුළුවේදී වෙළෙඳ ගිවිසුමකට අත්සන් තබයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T07:30:53.964470+05:30"
+    },
+    {
+      "url_hash": "0999810e657c6273",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzlQc2RrMENJaTdtMXlRVnVzOENWeW1tVmNTeVA4REkxMkhOZDdUQTVTWGtvbUVBWEZ2VWlsU0gxTURBSExDby1PQ0thSFFHU3NlZFRJMGM1OHdxUkExbFRBWGk0eE1EU1pCZ2l0TFhwZ0I4SGgybmhXV3QzWF82S1UyT1dDQVlOUFlqUXR3Wlg0S2pteEVZcUE3ZXB3Xy1NcTA5Y0QxeWV4SGs4WW40ZjRFdTVrdGo3",
+      "title": "WealthTrust public holding rises to 22.87% after Iconic Trust sell-down",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T07:31:15.968092+05:30",
+      "card_headline": "Iconic Trust කොටස් විකිණීමත් සමඟ WealthTrust මහජන කොටස් ප්‍රමාණය 22.87% දක්වා ඉහළට"
     }
   ]
 }
