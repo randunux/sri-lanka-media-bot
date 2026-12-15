@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e01019e2e5a65b7a",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdTd0clpPVjFRVWt3alNkUzRpdEsyaU1ORkZMUS1icWtnV3M3N3YyNzdyXzhwNnRlczNGbDZqdUdCVnR5UXlFeXBZd1VwaHM2Z2VfWXhoN0NDVjlFUXZEUEZwOE1JbnF5c2ExVVM4Um9Yel90R29ZTWNMdlZTLWI2c3h2UHZJOU5VTXZyc1BzaXpzdzRyZWoxQ0RpdkV6WlVJNEdjWjQwYWgydjBEVEc3N1NTOW9YdlFvWkwxVk1EdHJDSS1MbXJFcU5mWQ",
-      "title": "Ambassador Of Sri Lanka Visits Carbokarn Activated Carbon Manufacturing Facility In Chonburi, Thailand",
-      "source_name": "MENAFN.com",
-      "seen_at": "2026-12-09T14:00:54.606192+05:30"
-    },
-    {
-      "url_hash": "a657a4d1e92b22fc",
-      "url": "https://hiru.lk/B63cAk",
-      "title": "සංචාරකයින්ගේ සහාය සහ පැමිණිලි සඳහා 1912 ශ්‍රී ලංකා සංචාරක හදිසි දුරකථන සේවාව පැය 24 පුරා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T14:00:54.610111+05:30"
-    },
-    {
-      "url_hash": "a923dc27f73d90dd",
-      "url": "https://www.newswire.lk/2026/12/09/80-people-from-49-families-rescued-following-bridge-collapse-in-ududumbara",
-      "title": "80 people from 49 families rescued following bridge collapse in Ududumbara",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T14:01:22.930423+05:30"
-    },
-    {
       "url_hash": "5a6e31e2e7e39d05",
       "url": "https://www.newswire.lk/2026/12/09/bia-second-passenger-terminal-contract-awarded-to-japanese-firm-construction-to-resume-in-2027",
       "title": "BIA second passenger terminal: Contract awarded to Japanese firm, construction to resume in 2027",
@@ -10844,6 +10823,28 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-15T15:46:59.433488+05:30",
       "card_headline": "SriLankan Airlines පස් අවුරුදු සැලසුම සහ රත්මලාන සංවර්ධනය SOC කාරක සභාවේ අවධානයට"
+    },
+    {
+      "url_hash": "e5175b139580d5b3",
+      "url": "https://dailynews.lk/2026/12/15/local/1057205/pm-calls-for-equal-access-to-english-education",
+      "title": "PM calls for equal access to English education",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T16:01:25.255908+05:30"
+    },
+    {
+      "url_hash": "5a96d9804b2bace1",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWjE5Y1prb1M0dXoxTzhmSHVFVno0SHYwSG5lZTBmX3E3ajBzUmVDMDgzekhLSC1rTV9zSEpza2ctRFM1RS1mTWlGWVNDbjdDaEdKd3RlSWg0QnFGZ1ZDRWs0V1FRci13UUd3X25KdTdjeEZOelpZUndsdU1ISmxrdDg2NTZHMFYyRG9WNkV6WlBqSW15cExNY2IxTm1Ha05GTTVES2hpYW5Id0x5SlFPM0hSbG5ReW02ZlNzMjA2OV96c1VEWEN0a0N6Y214OWM2aHJxbXZR",
+      "title": "LOLC Life Assurance strengthens islandwide presence through branch expansion and relocations",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T16:01:25.267083+05:30"
+    },
+    {
+      "url_hash": "8f5dcf9454de48ca",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9McFlDN3E2QzZmSENnNHpIZlFVV1VMelp5cUlweVppNVZYS2dkN3ZUMmpVSlZXd1JjTHBycWRoRFN0ZkFyMDBV",
+      "title": "Former State Minister Nalaka Godahewa remanded until December 29",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T16:02:37.512776+05:30",
+      "card_headline": "හිටපු රාජ්‍ය ඇමති නාලක ගොඩහේවා දෙසැම්බර් 29 දක්වා රක්ෂිත බන්ධනාගාරගත කෙරේ"
     }
   ]
 }
