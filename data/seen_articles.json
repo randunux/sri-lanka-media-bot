@@ -1,76 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2d5b7d8f91ea48c2",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGF3WF9Oa3czdmNJM2tObHdyTHE4dURDQlk0MDI5SHo4clRGUVBPNjl0Q2psLXU0bG5MaE5kUTYzZDVPWC1qVXM3TW9BT1E5ZFFUdjJYRkNiTlhvM1FNYmZDcGpsS3JmYUNVckVyUXUxQmhHTE9rRGxhYmdjUV81OXZtQjExVlljQ3pFakthSTRaM3lHUUpDRFZzV2wtRm1wY1NYWWFjYUg1V1kwUW1ZZE5tb2JrbVhRdC1tMFZUV29GUQ",
-      "title": "Dialog Axiata brings Meari smart security camera range to Sri Lanka with ZoomTech",
-      "source_name": "Telecompaper",
-      "seen_at": "2026-12-09T12:16:05.766128+05:30"
-    },
-    {
-      "url_hash": "e3631efba6a2e5e2",
-      "url": "https://hiru.lk/D9rtMd",
-      "title": "මල්වතු ඔය පිටාර ගැලීමෙන් අනුරාධපුර පූජා නගරයේ පහත් බිම් රැසක් ජලයෙන් යටවෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T12:16:19.417291+05:30"
-    },
-    {
-      "url_hash": "ab1b9474cd46e401",
-      "url": "https://hiru.lk/6LvXqR",
-      "title": "හිටපු නාවික හමුදාපති අද්මිරාල් පියල් ද සිල්වා අභාවප්‍රාප්ත වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T12:16:38.334647+05:30"
-    },
-    {
-      "url_hash": "317e50883da83534",
-      "url": "https://www.newswire.lk/2026/12/09/early-warnings-must-lead-to-early-action-namal-questions-sri-lankas-disaster-preparedness",
-      "title": "“Early warnings must lead to early action”: Namal questions Sri Lanka’s disaster preparedness",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T12:31:20.816758+05:30"
-    },
-    {
-      "url_hash": "7d0437dc93ba06e0",
-      "url": "https://hiru.lk/CV4nSH",
-      "title": "හිටපු ජනාධිපති රනිල් වික්‍රමසිංහ කොළඹ කොටුව මහේස්ත්‍රාත් අධිකරණයට පැමිණෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T12:31:37.487944+05:30"
-    },
-    {
-      "url_hash": "115a49ea98af4733",
-      "url": "https://www.lankabusinessonline.com/2026/12/09/operation-gaja-kavantissa-and-arikomban-economic-lessons-for-india-and-sri-lanka",
-      "title": "Operation Gaja, Kavantissa and Arikomban: Economic Lessons for India and Sri Lanka",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-09T12:45:49.462794+05:30"
-    },
-    {
-      "url_hash": "a165faf0f82a74cd",
-      "url": "https://hiru.lk/1jRWnK",
-      "title": "'''දූෂණය, අල්ලස හරියට හ‍යිඩ්‍රා රාක්ෂයෙක් වගේ'' - ජනපති",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T12:45:49.466516+05:30"
-    },
-    {
-      "url_hash": "e5865dad3a69b939",
-      "url": "https://www.lankabusinessonline.com/2026/12/09/connecting-colombo-kuala-lumpur-commodity-investment-corridor-could-carry-benefits-of-cooperation-to-farming-families",
-      "title": "Connecting Colombo & Kuala Lumpur: Commodity Investment Corridor could carry benefits of cooperation to farming families",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-09T12:45:49.470166+05:30"
-    },
-    {
-      "url_hash": "b0d7a704a21b9b1e",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Cb19iZ1M3RV9VLV81c05ITmZ4UXdjWW9SZ1VjNzFPRUV5aExjbWo3S1NUdTIxMVNMRUlBSTZsSDZTajMzdFM0",
-      "title": "Govt. prepared to provide emergency relief amid severe weather – Cabinet Spokesman",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T12:45:52.665026+05:30"
-    },
-    {
-      "url_hash": "318de05afce93143",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBNTFFmdFJONWQwMDVYRktKVnF4a1JIWnpmcnhMTkJFRFlpa0JRMjZTN2Y0dnd5V2swVVZXUm5aUGhjanpxbnpB",
-      "title": "Cabinet approves Rs. 1.69 billion contract to replace fuel storage tanks at Kolonnawa",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T12:46:06.158815+05:30"
-    },
-    {
       "url_hash": "6a7703347b0bb063",
       "url": "https://hiru.lk/Da0Vfv",
       "title": "හිටපු ජනාධිපති රනිල්ට එරෙහි නඩුව ලබන 06 වැනිදාට කල් යයි",
@@ -10835,6 +10765,81 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-15T14:48:31.307622+05:30",
       "card_headline": "ඉන්දියානු ඉස්සන් ශ්‍රී ලංකා Label යටතේ යවන ජාවාරමක් FSP හෙළි කරයි"
+    },
+    {
+      "url_hash": "d30718dc12f1adad",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RYmZYMmF2WGxhZVdhUlpGeFJ1ZWxadm5xY1d6Uy1zSjlUbUtWeGhKZERWdnRxTzdJNVljS1NxVks3eER3b0RZ",
+      "title": "GMOA to decide on future trade union action over unresolved issues today",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T15:00:55.277313+05:30"
+    },
+    {
+      "url_hash": "0f8768c511f17f23",
+      "url": "https://www.lankabusinessonline.com/2026/12/15/opinion-sri-lanka-needs-coordination-not-another-monetary-policy-prescription",
+      "title": "Opinion: Sri Lanka Needs Coordination, Not Another Monetary Policy Prescription",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-15T15:00:55.291222+05:30"
+    },
+    {
+      "url_hash": "4978db8a0281f091",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMmhWQnBfYlotcC1mOGZJX01FdDdkSXhwQUV6MzVMeVlBNHZOZXY5N3ZBcGU2RnNYanRzMUNfUXpnY0lzQzhqS0tGd0lteWFQdzM0dkIya2JyZUxOVzdYV0tnLWY4elFGT3BNdE82M0IzQnYyMENkTk1CVkVabVFJbE9neWF5WGFYY281MEIxMkV0M0VPM05hM1lxMjRkNjQ",
+      "title": "Chatham Luxury and IWC Schaffhausen host watchmaking workshop",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T15:00:55.304752+05:30"
+    },
+    {
+      "url_hash": "2c7f519da08b18c8",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEhDQW01cm5nYVNib1FMUEp3MnhKSmRVeFcyVkhGbUlZWVc1UG53TTgzWVpFTXpOdDltVEgwTXp4X2NFZ21jMUhxNTcyMVFyZVZKSHhRdVBvR1l0TzZYdi1CTkxtZzdYUXI0cjlkUFU0eDdvUXRqUlFjR3lObTAwODdNdXFYN2hzcUhkN0gtclh6QUh4ZFVwWVMxamc0TmtyVS1kR2tqdVA2blhoemZXOFU0UWZnTzdlNmZTSmRRdGEydlBvd2RCQU1hNNIB0AFBVV95cUxNMzF3QzFRV1pqRGtSQnk5OWMwd0pOMUVJUHVpV29oNVYwZlFuaVlpY0NvLUNYeWNNUHcteXZMVGFHNmM3U0ZLUExTTm9uaWFDLWdNNHp2QUZFQXlCYXdhbmhUYktvaGtYMk1zNll1YVlTZkw3OHF1SXJiTzZ3dUFBNFljSFB2Zm5ydkFUbFV2bFFkMlI2bjRKOEJEZl90WU5BQXpRa0pRZTl6Y3lsRk00dUFVV2gtdl9PbzBOZXFOSlZjMEFUSkYzOHhoeFlIQjls",
+      "title": "Assam Studies Sri Lanka’s Tea Auctions for Clues to Better Pay for 684,000 Workers",
+      "source_name": "Devdiscourse",
+      "seen_at": "2026-12-15T15:00:55.318384+05:30"
+    },
+    {
+      "url_hash": "9ed38b872e16bc32",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ3FLelZVNXRiSGUwYy1TUS00QjhIamNMeFlwUTZhaWhXT2JiZGNpajhwa3BVdWE4ZVRvbXhuQjYtakwtd05mM3hyQ05hWXVSTElwZDFmRnJYalJpOGVWWlVyY2h1ZW1MRUM0aEtDOUxsQ3NwRktVVnZHWWlzb0dvUFpJQ2hia09KNnRjdnlUREhldHJrbUl1VGV1NGV6YW94WFpZVkZteDlXNWlpTENUaEJPeVJUbzctd1E",
+      "title": "BOC brings Visa Corporate Credit Card to Sri Lanka’s business community",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T15:00:55.331789+05:30"
+    },
+    {
+      "url_hash": "a843d36199ac6b6a",
+      "url": "https://www.newswire.lk/2026/12/15/army-colonel-recalled-from-overseas-over-viral-audio-recordings",
+      "title": "Army Colonel recalled from overseas over viral audio recordings",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T15:01:26.709020+05:30",
+      "card_headline": "සෙබළෙකුට බැණවැදුණු හඬපටයක් නිසා යුද හමුදා කනල්වරයෙකු විදේශයන්හි සිට ආපසු කැඳවයි"
+    },
+    {
+      "url_hash": "dc00344b0caa522a",
+      "url": "https://www.newswire.lk/2026/12/15/lpboa-to-launch-conductor-less-metro-style-bus-service-within-a-month",
+      "title": "Private bus owners to launch conductor-less, metro style bus service",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T15:02:13.720046+05:30",
+      "card_headline": "කොන්දොස්තරලා නැති cashless බස් සේවාවක් මසක් ඇතුළත ඇරඹීමට පෞද්ගලික බස් සංගමයෙන් යෝජනාවක්"
+    },
+    {
+      "url_hash": "569b104ad1aa1eab",
+      "url": "https://www.newswire.lk/2026/12/15/united-motors-awarded-rs-2-billion-contact-to-supply-50-low-floor-bus",
+      "title": "United motors awarded Rs. 2 billion contact to supply 50 low- floor bus",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T15:03:05.001113+05:30",
+      "card_headline": "නාගරික ප්‍රවාහනයට low-floor බස් 50ක් සැපයීමට United Motors සමාගමට රුපියල් බිලියන 2.06ක කොන්ත්‍රාත්තුවක්"
+    },
+    {
+      "url_hash": "676cf002331f2752",
+      "url": "https://www.newswire.lk/2026/12/15/three-young-heroes-save-o-l-student-from-drowning-in-galle",
+      "title": "Three young heroes save O/L student from drowning in Galle",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T15:03:28.197583+05:30",
+      "card_headline": "ගාල්ල කොටුවේදී ගිලෙමින් සිටි O/L සිසුවා බේරාගත් වීර පාසල් සිසුන් 3දෙනා"
+    },
+    {
+      "url_hash": "fe3151ef4078172d",
+      "url": "https://www.newswire.lk/2026/12/15/sri-lanka-seeks-chinas-support-to-modernise-water-supply-sector",
+      "title": "Sri Lanka seeks China’s support to modernise water supply sector",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T15:04:11.373929+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ ජල සම්පාදන ක්ෂේත්‍රය නවීකරණයට චීනයේ තාක්ෂණික සහාය ඉල්ලයි"
     }
   ]
 }
