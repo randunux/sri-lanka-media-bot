@@ -1,146 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9643ae285bcee377",
-      "url": "https://www.newswire.lk/business/sri-lankas-maya-tangalle-named-among-worlds-top-10-hotels-of-2026-by-the-gallivanters-guide",
-      "title": "Sri Lanka’s Maya Tangalle named among world’s top 10 hotels of 2026 by The Gallivanter’s Guide",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T03:00:56.592039+05:30"
-    },
-    {
-      "url_hash": "14fa706f781f8c85",
-      "url": "https://dailynews.lk/2026/12/09/features/1055756/the-man-who-won-geneva",
-      "title": "The man who won Geneva",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-09T03:00:56.594261+05:30"
-    },
-    {
-      "url_hash": "49d787f34508c920",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeFhVZU5jeWZFc0xJTEFCc292UmpVOTdabXp6OU9mSVNjcjFiSXc2ZVd5UmstSHg4aEI0cWhoRnc2Sl9OT3R0NnpvS1ROYTE5MHhCdUV3Z2pxQVJkT3lzZEpMOWtmTkYzLWdacFBmemtaZUdDdW1iWFctOUctOVdHVWR2azFXc0tOOU9QdmVmejRreF82dXFHX19sa0tWZWdCZVE5Wks4My1ZZy0ySWI3TkVpcEpsc29TMzJiWFdSOXRncjJKTkJmLUZsM0xhTk5PYmhZM1pKZFFqUEt5TzNJSW1Kd0RzOWRYT3BCd1BMOA",
-      "title": "Two Young Innovators Aged 8 and 14 Bring Young Minds to Life to Inspire the Next Generation of Entrepreneurs",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-09T03:00:56.596467+05:30"
-    },
-    {
-      "url_hash": "5c7a224b22d3854d",
-      "url": "https://www.lankabusinessonline.com/2026/12/03/morisons-ezemor-brings-first-locally-manufactured-ezetimibe-to-sri-lankas-fight-against-high-cholesterol",
-      "title": "Morison’s EzeMor brings first locally manufactured Ezetimibe to Sri Lanka’s fight against high cholesterol",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-09T03:00:56.598659+05:30"
-    },
-    {
-      "url_hash": "b20ca22f58dc7270",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWlHZmdFTHpjOVpacXQyRHhieG9MdHRTSXBnbzE5NFlYUGxhVkQxRG5VNHNxbmIwdTNNVk94MllqQUsxUFI3dDI1T1lPV2kxQ2d0cVJnczN0RFlGby0yRkV6am9pb1p2TXBodFQwWklwVk5lQXZhOTZvVFpuMjlVdm5sclRQNmltSC0wRVlTVjIyMkZpMUdveXZoQU9RcG9HUktqMlJUbzlrRFhUc3JybUJTbTJPeFVTaWc",
-      "title": "C.W. Mackie completes Rs. 776 m acquisition of controlling stakes in Iceman firms",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T03:00:56.604750+05:30"
-    },
-    {
-      "url_hash": "620f3b717942346e",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjR3RWJlbzJZTW9sbWFjdHZfekZkaV94eDlYNnZ3c2xZR3IwTXpiOWVodlZjV2lUckYyVjdjUEV6d3YtcHhoQmpNd3l5Y3UtbTdoV1l2RHVwNW9YaG1sZ2ZGcmRVU195a1AySmszWUZYcDRDaTJCS0loaTFuSmM0dXVFSlVMT09hMGc",
-      "title": "Sri Lanka cancels school exams, expecting cyclonic storm",
-      "source_name": "Macau Business",
-      "seen_at": "2026-12-09T03:00:56.607088+05:30"
-    },
-    {
-      "url_hash": "75a8a745e171fab0",
-      "url": "https://www.cricinfo.com/ci/content/story/1562902.html",
-      "title": "Pakistan bring Jamal in and bowl; Jayasuriya comes in for Sri Lanka",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-09T03:00:56.609394+05:30"
-    },
-    {
-      "url_hash": "33ff1b1c7317e736",
-      "url": "https://srilankacricket.lk/2026/11/prima-under-15-slyl-2026-squads",
-      "title": "Prima Under 15 SLYL 2026 | Squads",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-09T03:00:56.611712+05:30"
-    },
-    {
-      "url_hash": "b6d9982998c81abc",
-      "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo",
-      "title": "Indigenous deaths in custody jump to record level in Australia",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-09T03:00:56.614031+05:30"
-    },
-    {
-      "url_hash": "194ec69fbe665bcf",
-      "url": "https://hiru.lk/YK51Pb",
-      "title": "දේවහුව ජලාශය වාන් දමයි: කැකිරාව - ගලේවෙල මාර්ගය ජලයෙන් යට වෙලා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T03:00:56.616658+05:30"
-    },
-    {
-      "url_hash": "569cfb1f767ef8e3",
-      "url": "https://dailynews.lk/2026/12/09/business/1055821/sl-pitches-strategic-construction-real-estate-partnerships-to-indian-delegation",
-      "title": "SL pitches strategic construction, real estate partnerships to Indian Delegation",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-09T03:00:56.618991+05:30"
-    },
-    {
-      "url_hash": "ceea0abc90bcf319",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVZLYmQtWmsxRTAtR3lfaGU0cnFzSXZCX2NUaVZvaTNkV3I5bXAzOWhucW9xOWJXNC0zZTRUTzgwdXFaSi1zN0owSTRLQWRFdEpDRUd1b0dpWllFaFhidEFQM2dTTDYteWsyRHJsVnkzUk9yVXVuOFZVLW4za1M4bEIxcENQcG1CTm1fV3dUM28yN2xaY2V5bW1uc3htdXhqSnBsZEVJV2JISzJhdEVVb0ZNNDdDREFsNUpDMFk2bzFUY3ByX2c",
-      "title": "Chinese AI drama highlights technology partnership in Sri Lanka’s tea industry",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-09T03:00:56.621347+05:30"
-    },
-    {
-      "url_hash": "805ae5031f2a273a",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNk42OV9QR0MwNkRpcUdFbTZMSFJYbHd2cS1HVTBURExkZFlGdmFGOW5sS0pUQVRqTTliM0pTQkdzWVZWSDVMVm1BbEpMSVpEMDdBRS1ia2taN0FCWnkwLWtzSnMtY3g4T2dFYmtpd2lqM1l1alRfQUV3dnNsVFc0dHJMbG01Ym5lSGdFVFJ1Qnp3U1Rjb1hqTncxdkNOZXh0aHVGVlROMUF5LVpEY1JSZWZ4cXFFQQ",
-      "title": "SLT-Mobitel triumphs with five honours at 2026 International ARC Awards",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T03:00:56.623682+05:30"
-    },
-    {
-      "url_hash": "227eeb2b9e0ebba4",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTY4ZlZscG5FMUppVGJoNTZ0Z3U1WmN5MXZjYVp3dnc0Z2E1eEcxbUlvektiM09ReFVkRzI1cS1RR1I2NVlvUTRxMEVMVnhaSmNkYjhlemg0dzBiWDgzeG02bVhmODlDWl9pQlRkVWRvdUEtQ21OaUhKc1dLbVh1ZVRlZVdxbUpfbG5EOVItRXpNTmFsalRRMGc2Y0dmblpwejZfdjlLRi1wQ2pUUzZLQWhsMENjSFRsaUhVMUVmUlNBbFZLclFqak5RTkZ1Y29pMV9MT2Rn",
-      "title": "Sri Lanka Revives $783 Million Bandaranaike International Airport Terminal Expansion After Years of Delays",
-      "source_name": "FL360aero",
-      "seen_at": "2026-12-09T03:00:56.626029+05:30"
-    },
-    {
-      "url_hash": "2d5f2b7705c6b36d",
-      "url": "https://www.cricinfo.com/ci/content/story/1562828.html",
-      "title": "Pakistan, Sri Lanka primed for more experimentation in Rawalpindi",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-09T03:00:56.628432+05:30"
-    },
-    {
-      "url_hash": "29f344ccfa326ea5",
-      "url": "https://srilankacricket.lk/2026/11/mcc-laws-of-cricket-introduced-in-sinhala-and-tamil",
-      "title": "MCC Laws of Cricket Introduced in Sinhala and Tamil!",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-09T03:00:56.630809+05:30"
-    },
-    {
-      "url_hash": "14d19a370d2a06c9",
-      "url": "https://hiru.lk/h52FkK",
-      "title": "ශ්‍රී ලංකාවේ ඩිජිටල් පරිවර්තන ගමන ශක්තිමත් කිරීම සඳහා අමෙරිකා එක්සත් ජනපදයෙන් අමෙරිකානු ඩොලර් මිලියන 15ක ප්‍රදානයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T03:00:56.633250+05:30"
-    },
-    {
-      "url_hash": "d6752b81043177f5",
-      "url": "https://www.newswire.lk/2026/12/08/cyclone-kaani-forms-south-of-sri-lanka-latest-update",
-      "title": "Cyclone Kaani forms south of Sri Lanka : Latest update",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T03:01:10.620068+05:30"
-    },
-    {
-      "url_hash": "0992b2b95dfa1465",
-      "url": "http://island.lk/41-major-reservoirs-and-over-35-medium-scale-reservoirs-managed-by-the-department-of-irrigation-are-spilling",
-      "title": "41 major reservoirs and over 35 medium-scale reservoirs managed by the Department of Irrigation are spilling –",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T03:01:24.165605+05:30"
-    },
-    {
-      "url_hash": "ba2cc0935eb25429",
-      "url": "https://dailynews.lk/2026/12/09/breaking-news/1055846/probes-into-easter-attacks-past-high-profile-murders-nearing-completion-minister",
-      "title": "Probes into Easter attacks, past high-profile murders nearing completion – Minister",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-09T04:01:26.231667+05:30"
-    },
-    {
       "url_hash": "e9adc0f0a7a85c89",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREtGNmp2Z1pLelNyQ19zYWNDZzljcXY5UHMtQXpQenNwaTRkZEk4WVJHQlNqRC1yYkdXX1ViLUtRUFJUUmdhN1Zyb0kxNTkxX1RzckR4c1Y2anl0cEZkcDRpYm9wMXNqTWRjLXRtUFR4eUpNdG1lWHJFUmZoNkZpd08yR0dUZ3lkVXhkMWE3dVdHTjJPQXlnQ2FBcHp4ektW",
       "title": "Lanka Ventures, LVL Energy Fund appoint Palitha Gamage to Board",
@@ -10788,6 +10648,154 @@
       "title": "Has plutocracy invaded democracy in Sri Lanka?",
       "source_name": "Daily FT",
       "seen_at": "2026-12-15T05:00:45.082745+05:30"
+    },
+    {
+      "url_hash": "7ae44f79b5b58e2e",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFFwVUhsNXdQZ2xkbFpWQ0RtcU52ZFgyeEFZLVM4N2FvcHE1eUVSVndCajkydHdGd2drMFc3aGdLTXNuQzAyVmYyc0VoM0FvTUVjOExMVTh2bXlxYTJlN080RWtkZG5rQnVGbjhMZHhTT0FkNmhyc1Ryd2IxNHBmQ3ZMLWxRT2MwWElLRk1BZ2Y3SldLcTJlQXU4MlpnMGVMQXV3",
+      "title": "Local Authority - Katunayake-Seeduwa Urban Council",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T06:01:11.112449+05:30"
+    },
+    {
+      "url_hash": "67339a03dfec3edd",
+      "url": "https://www.newswire.lk/2026/12/15/government-won-the-budget-but-did-the-people-win-sajith-questions",
+      "title": "Government won the Budget, but did the people win? Sajith questions",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T06:01:11.148261+05:30"
+    },
+    {
+      "url_hash": "0f8a63c1aba023b2",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTF3YThKM0JqbnpYOGNBZTJNNVZDVldudWkySXFOdkIxUzZqZVpMQmVCbXJuWDljQmtEZF9ralpyeElwazd5ek4ybnpxSVREZXZWU2NpNVhobTRQMzYxWVBEVmxzZEdHWkpFRzRUMzJPS284aWRSdzZSLXV5akVIbDJhNzg3ejRqZjNTWV82bGhnR0dLd25XVkN4ZlNzTEcwbHB0TGNwbC0xZ19GaW5aT2Y4UQ",
+      "title": "EDB holds SME Awareness Forum in Badulla to help Uva entrepreneurs go global",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T06:01:11.186641+05:30"
+    },
+    {
+      "url_hash": "96448a3429db68ff",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEtqODVvV1Z2NEozTmt6ZVhOZXVfbmt4VkU1dUhuaUtON0Q5ZkxtOU1wWVI0VElkSGM0WHBFdDRuUFpTeU5mZzIwbnBPLUtXcjNQTVk0eF9ucnV0eURSNm5SaWVlQ2h5RWVtak1XSXhSX3ZMUkRVN09SN2w2WEp1WDlKY0R0NUlxcllIbEVTb0d0ZU1h",
+      "title": "Häfele strengthens retail footprint in Sri Lanka",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T06:01:11.230429+05:30"
+    },
+    {
+      "url_hash": "3b30fe4de6b9b0f0",
+      "url": "https://srilankacricket.lk/2026/12/slc-begins-distribution-of-cricket-equipment-bags-to-schools",
+      "title": "SLC Begins Distribution of Cricket Equipment Bags to Schools",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-15T06:01:11.255874+05:30"
+    },
+    {
+      "url_hash": "98b9bd90238c748c",
+      "url": "http://island.lk/records-tumble-as-sri-lanka-stun-india",
+      "title": "Records tumble as Sri Lanka stun India",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T06:01:11.282759+05:30"
+    },
+    {
+      "url_hash": "3232fb78245f630c",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOW5fQmxPWHFaZWlXSHhGb2dVdzFoUGN1RmxZLXlaMDdjTFpJN0JCeTZsQ091bXczSUl1X3FSRHRGQVhQRTdERGhDU19vYTVFbFF0YU54NlFjQVN0TEpkZlZwUlY3Xy00b08wOUNxOGU2UmFla3B3cnVmUXVuWVByNGZSS1ZkS2gtVGJ4d3dRMFRFXzZ6YW9ZeXNnR0FPUjlhMjd5SUFpOXRsNFMzbkNHNWlyQ1A2NkQyT1VCYUVYNjJ2S2M",
+      "title": "Strengthening political stability: Building trust, good governance and sustainable democracy",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T06:01:11.308609+05:30"
+    },
+    {
+      "url_hash": "c9746ddae18a174f",
+      "url": "http://island.lk/softlogic-takes-integrated-retail-healthcare-and-lifestyle-experience-to-grandpass",
+      "title": "Softlogic takes integrated retail, healthcare and lifestyle experience to Grandpass",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T06:01:11.330706+05:30"
+    },
+    {
+      "url_hash": "a152fd0cb7e910f5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96YkozR3l6VWF1Y0tBLTB1eHpkWTJZM3JkY3YzOGN1S1Nud1Y1UC1aUGxwdTZxcE4tOEpMV2pVODRRN19KMHdGZVVjQ2FPblhXVmFCX3p5bU5jd3RzTzhTYUFJNA",
+      "title": "Power of a receipt",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-15T06:01:11.356613+05:30"
+    },
+    {
+      "url_hash": "038a7779d69bf524",
+      "url": "http://island.lk/neither-overreaction-nor-denial",
+      "title": "Neither overreaction nor denial",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T06:01:11.382888+05:30"
+    },
+    {
+      "url_hash": "2dfb00a1b10acca5",
+      "url": "http://island.lk/the-king-and-ai-machina-carta",
+      "title": "The King and AI: Machina Carta",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T06:01:11.410203+05:30"
+    },
+    {
+      "url_hash": "b6d4f71261684560",
+      "url": "http://island.lk/hypocrisy-and-shamelessness-undermining-franchise",
+      "title": "Hypocrisy and shamelessness undermining franchise",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T06:01:11.435529+05:30"
+    },
+    {
+      "url_hash": "965470e994b4cfab",
+      "url": "https://dailynews.lk/2026/12/15/local/1057154/future-tax-concessions-will-not-adversely-affect-economy-president",
+      "title": "Future tax concessions will not adversely affect economy – President",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T06:01:37.322106+05:30",
+      "card_headline": "අනාගත Tax සහන මගින් රටේ ආර්ථිකයට බලපෑමක් නොවන බව ජනපති කියයි"
+    },
+    {
+      "url_hash": "00d0142b8ae5e185",
+      "url": "https://www.cricinfo.com/ci/content/story/1567033.html",
+      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-15T06:01:59.654022+05:30",
+      "card_headline": "ඩොලර් මිලියන 1.2ක ගිවිසුමකට යමින් පැතුම් නිශ්ශංක PSL තරගාවලියේ Karachi Kings කණ්ඩායමට"
+    },
+    {
+      "url_hash": "0da8af74d61688d1",
+      "url": "https://srilankacricket.lk/2026/12/harshitha-samarawickrama-appointed-sri-lanka-womens-national-team-captain",
+      "title": "Harshitha Samarawickrama Appointed Sri Lanka Women’s National Team Captain",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-15T06:02:26.714377+05:30",
+      "card_headline": "ශ්‍රී ලංකා කාන්තා ක්‍රිකට් නව නායිකාව ලෙස හර්ෂිතා සමරවික්‍රම පත් කෙරේ"
+    },
+    {
+      "url_hash": "35be1f76e52cd9fa",
+      "url": "https://dailynews.lk/2026/12/15/business/1057066/more-government-agencies-join-ncsoc",
+      "title": "More government agencies join NCSOC",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T06:02:40.429971+05:30",
+      "card_headline": "ජාතික සයිබර් ආරක්ෂණ මධ්‍යස්ථානය සමඟ රාජ්‍ය ආයතන 18ක් අලුතින් ගිවිසුම් අත්සන් කරයි"
+    },
+    {
+      "url_hash": "fd88879412746141",
+      "url": "https://www.newswire.lk/2026/12/14/police-issue-guidelines-on-loudspeaker-use-during-festive-season",
+      "title": "Police issue guidelines on loudspeaker use during festive season",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T06:02:51.435466+05:30",
+      "card_headline": "උත්සව සමයේ අධික ශබ්ද විකාශන යන්ත්‍ර භාවිතයට පොලිසියෙන් දැඩි මාර්ගෝපදේශ නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "c3e4691a0ce91e67",
+      "url": "http://island.lk/metro-bus-digital-project-govt-dares-opposition-to-move-bribery-commission",
+      "title": "Metro bus digital project: govt. dares Opposition to move Bribery Commission",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T06:03:03.650652+05:30",
+      "card_headline": "මෙට්‍රෝ බස් ඩිජිටල් ව්‍යාපෘතිය: අල්ලස් කොමිසමට පැමිණිලි කරන ලෙස විපක්ෂයට නියෝජ්‍ය ඇමති අභියෝගයක්"
+    },
+    {
+      "url_hash": "af9b7c0d7a5922ba",
+      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057162/risk-of-external-financing-gap-emerging-in-2028-dilith",
+      "title": "Risk of external financing gap emerging in 2028 – Dilith",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T06:03:13.711881+05:30",
+      "card_headline": "2028 වසර වන විට බාහිර මූල්‍ය පරතරයක් මතුවීමේ අවදානමක් පවතින බව දිලිත් පාර්ලිමේන්තුවේදී කියයි"
+    },
+    {
+      "url_hash": "67b01bd3bdba2896",
+      "url": "http://island.lk/ex-jvp-lawmaker-arrested-on-corruption-accusations-granted-bail",
+      "title": "Ex-JVP lawmaker arrested on corruption accusations, granted bail",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T06:03:24.540979+05:30",
+      "card_headline": "දූෂණ චෝදනා මත අත්අඩංගුවට ගත් සිරිපාල අමරසිංහට ඇප"
     }
   ]
 }
