@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "edbb9a0b9983e9e5",
-      "url": "https://dailynews.lk/2026/12/09/business/1055813/india-sri-lanka-confluence-urges-shift-from-stabilisation-to-sustained-expansion",
-      "title": "India-Sri Lanka Confluence urges shift from stabilisation to sustained expansion",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-09T04:01:26.248909+05:30"
-    },
-    {
-      "url_hash": "1544436ba41c0959",
-      "url": "https://www.newswire.lk/2026/12/08/ntu-singapore-delegation-to-visit-sri-lanka-to-explore-higher-education-cooperation",
-      "title": "NTU Singapore delegation to visit Sri Lanka to explore higher education cooperation",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T04:01:26.250468+05:30"
-    },
-    {
       "url_hash": "c0a1d7cb2148b3ed",
       "url": "https://dailynews.lk/2026/12/09/breaking-news/1055843/government-not-encouraging-solar-power-mp-bandara",
       "title": "Government not encouraging solar power – MP Bandara",
@@ -10798,6 +10784,21 @@
       "title": "අදත් ප්‍රදේශ රැසකට වැසි – ඇතැම් ස්ථානවලට මිලිමීටර් 50 ඉක්මවූ වැසි",
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T06:31:28.222017+05:30"
+    },
+    {
+      "url_hash": "a7ea6d2b52515f2e",
+      "url": "https://hiru.lk/Rn3KqS",
+      "title": "වොරන් බෆට්ගේ අවසන් කැමැත්ත හෙළිවෙයි – බිරිඳට ඩොලර් මිලියන 100ක්, දරුවන්ට මිලියන 20 බැගින්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T06:45:52.761578+05:30"
+    },
+    {
+      "url_hash": "e0d11eba696fabf6",
+      "url": "https://www.newswire.lk/2026/12/15/thai-national-killed-after-being-hit-by-train-near-wellawatte",
+      "title": "Thai national killed after being hit by train near Wellawatte",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T06:46:03.835381+05:30",
+      "card_headline": "වැල්ලවත්ත දුම්රියපළ අසලදී දුම්රියට යට වී තායි ජාතිකයෙකු ජීවිතක්ෂයට"
     }
   ]
 }
