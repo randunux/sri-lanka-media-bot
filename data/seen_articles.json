@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e9adc0f0a7a85c89",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREtGNmp2Z1pLelNyQ19zYWNDZzljcXY5UHMtQXpQenNwaTRkZEk4WVJHQlNqRC1yYkdXX1ViLUtRUFJUUmdhN1Zyb0kxNTkxX1RzckR4c1Y2anl0cEZkcDRpYm9wMXNqTWRjLXRtUFR4eUpNdG1lWHJFUmZoNkZpd08yR0dUZ3lkVXhkMWE3dVdHTjJPQXlnQ2FBcHp4ektW",
-      "title": "Lanka Ventures, LVL Energy Fund appoint Palitha Gamage to Board",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T04:01:26.233438+05:30"
-    },
-    {
-      "url_hash": "dfa8d322ec863010",
-      "url": "https://www.cricinfo.com/ci/content/story/1562785.html",
-      "title": "Bangladesh, USA to host men's and women's LA28 qualifying tournaments",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-09T04:01:26.235022+05:30"
-    },
-    {
-      "url_hash": "3e854d61402f16f0",
-      "url": "https://srilankacricket.lk/2026/11/fixtures-announced-for-u15-sri-lanka-youth-league-2026",
-      "title": "Fixtures announced for U15 Sri Lanka Youth League 2026",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-09T04:01:26.236545+05:30"
-    },
-    {
-      "url_hash": "89ea6c2db01514ff",
-      "url": "https://hiru.lk/73tayG",
-      "title": "ශ්‍රීලන්කන් ගුවන් සේවකයින් සැළසුම් කළ වර්ජනය අත්හිටුවයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T04:01:26.238069+05:30"
-    },
-    {
       "url_hash": "a4e01e5ec800b719",
       "url": "https://dailynews.lk/2026/12/09/sports/1055837/sl-on-six-match-six-venue-white-ball-series-in-india",
       "title": "SL on ‘six-match, six-venue’ white-ball series in India",
@@ -10796,6 +10768,35 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-15T06:03:24.540979+05:30",
       "card_headline": "දූෂණ චෝදනා මත අත්අඩංගුවට ගත් සිරිපාල අමරසිංහට ඇප"
+    },
+    {
+      "url_hash": "33ff1b1c7317e736",
+      "url": "https://srilankacricket.lk/2026/11/prima-under-15-slyl-2026-squads",
+      "title": "Prima Under 15 SLYL 2026 | Squads",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-15T06:15:55.878697+05:30"
+    },
+    {
+      "url_hash": "f25274d0b52c4ece",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-15T06:15:55.892649+05:30"
+    },
+    {
+      "url_hash": "29f344ccfa326ea5",
+      "url": "https://srilankacricket.lk/2026/11/mcc-laws-of-cricket-introduced-in-sinhala-and-tamil",
+      "title": "MCC Laws of Cricket Introduced in Sinhala and Tamil!",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-15T06:15:55.906391+05:30"
+    },
+    {
+      "url_hash": "c6470f5f8d58c161",
+      "url": "http://island.lk/foreign-prawns-local-labels-export-racket-threatens-industry-fsp",
+      "title": "Foreign prawns, local labels: Export racket threatens industry: FSP",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-15T06:16:32.560801+05:30",
+      "card_headline": "විදේශ ඉස්සන් ලංකාවේ නමින් ප්‍රතිඅපනයනය කිරීමේ මහා පරිමාණ ජාවාරමක් ගැන හෙළිදරව්වක්"
     }
   ]
 }
