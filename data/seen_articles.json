@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "133e8b7c4ece15d9",
-      "url": "https://hiru.lk/sGDc2Q",
-      "title": "මාලිමාවට බලය හිමි මැදවච්චිය ප්‍රාදේශීය සභාවේ අයවැය පරාදයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T11:45:45.987744+05:30"
-    },
-    {
-      "url_hash": "61fd616fb2e0305f",
-      "url": "https://hiru.lk/jK1xA3",
-      "title": "මහනුවර, මාතලේ සහ නුවරඑළියට නායයෑමේ රතු අනතුරු ඇඟවීම් – තවත් දිස්ත්‍රික්ක 4කට අනතුරු ඇඟවීම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T12:00:48.036309+05:30"
-    },
-    {
       "url_hash": "07eb3d5c1096739d",
       "url": "https://hiru.lk/5T4g39",
       "title": "හිටපු අමාත්‍ය ෆීලික්ස් පෙරේරා අභාවප්‍රාප්ත වෙයි",
@@ -10830,6 +10816,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T14:07:16.372983+05:30",
       "card_headline": "ජනපති සමඟ සාකච්ඡාවකට එකඟ වෙමින් GMOA වර්ජනය තාවකාලිකව කල් දමයි"
+    },
+    {
+      "url_hash": "a94253b5c5c6e94e",
+      "url": "https://www.newswire.lk/2026/12/15/over-1200-sri-lankans-aged-above-100-receive-government-pensions",
+      "title": "Over 1,200 Sri Lankans aged above 100 receive government pensions",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T14:16:08.636063+05:30"
+    },
+    {
+      "url_hash": "9ba682607c8e203d",
+      "url": "https://www.newswire.lk/2026/12/15/open-court-apology-bribery-commission-agrees-to-withdraw-charges-against-dr-maheshis-daughter",
+      "title": "Open court apology: Bribery Commission agrees to withdraw charges against Dr. Maheshi’s daughter",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T14:16:40.972893+05:30",
+      "card_headline": "අල්ලස් නිලධාරීන්ට බැණවැදුණු විශේෂඥ වෛද්‍යවරියගේ දියණිය ප්‍රසිද්ධියේ සමාව ගැනීමේ කොන්දේසියට යටත් වෙයි"
     }
   ]
 }
