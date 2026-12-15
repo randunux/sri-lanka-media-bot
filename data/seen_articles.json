@@ -1,83 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "68a7121774415ba4",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTJnM21UQzZkNWlSd3RraUZ0andOT2UtRTFKYm5jT0N5ODJWNWw5NWQ1OFNuSEdDUWo3M2FsUDhPbnJkbi0zR1JFbG0zNkdSbk1ZNzItYVJuMDdURnhlMkRNbGRldThxM2xGOEpmdWdoZWhjZWdsR2FUR0NZUk5wNnRjckRDTGpEaHFaSDRqc3BENXRtTWFIb2RaNDNIYVdfbGhFTEtFbzllMlE",
-      "title": "Northwood University opens global hub in Sri Lanka",
-      "source_name": "MLive.com",
-      "seen_at": "2026-12-10T00:00:52.409342+05:30"
-    },
-    {
-      "url_hash": "119ffac2073260ee",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T00:00:52.415781+05:30"
-    },
-    {
-      "url_hash": "de10a3af099fb6ad",
-      "url": "https://hiru.lk/csNA9G",
-      "title": "'කානි' ප්‍රබල සුළි කුණාටුවක් දක්වා වර්ධනය වෙයි: දිවයිනෙන් ඉවත්ව මාලදිවයින දෙසට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T00:00:52.420311+05:30"
-    },
-    {
-      "url_hash": "c49bdf2a1c5e1843",
-      "url": "https://dailynews.lk/2026/12/09/local/1056176/dian-gomes-re-elected-to-iba-board-for-third-consecutive-term",
-      "title": "Dian Gomes re-elected to IBA board for third consecutive term",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T00:00:52.424739+05:30"
-    },
-    {
-      "url_hash": "57c5f61acc1ab7ab",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3JwVkw2UEg3RWpHTU5SUlU3T2tjNUVHdEJRbG5fWl9CN2FkdVE2ZmdyOHVZdFhQckludWt2LTJGUVk2YXZDcUxMQ3pRcWl5NWdGWWVITkExRVZ6THVjc3poTEdGOXJMTk1tSU1jaUNaZVdPVTZaelhzejJMaXVMdjRjR2FEdVpzWjNDWTl2RWJ4X3k4cmo2Z09R",
-      "title": "The Kandy Club celebrates 150 years in style",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-10T00:00:52.429125+05:30"
-    },
-    {
-      "url_hash": "9a9c60331210bb97",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T00:00:52.433545+05:30"
-    },
-    {
-      "url_hash": "4b016fabcc17713d",
-      "url": "https://hiru.lk/DfR0YP",
-      "title": "බණ්ඩාරවෙල - බදුල්ල මාර්ගය රථවාහන ධාවනයට යළි විවෘත කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T00:00:52.437948+05:30"
-    },
-    {
-      "url_hash": "313e490aae401d1c",
-      "url": "https://dailynews.lk/2026/12/09/world/1056150/ai-driven-cyber-attacks-target-major-australian-companies-exposing-millions-of-customers-data",
-      "title": "AI-driven cyber-attacks target major Australian companies, exposing millions of customers’ data",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T00:00:52.442365+05:30"
-    },
-    {
-      "url_hash": "af673b99fed6c427",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjZIUmlhckxjZVROU0ozODdrdXNDQTM1aTFnOXJ2bjJzQm8xN3NNZ2pQbWV4V3JkWkVzNi1SRVBPdW9OekZCY0NQbGVrM053ZDN4MXo0QklfZVBXcXRBMjd4VldSdWtnczBFdUlMVzRQLU9jSmE3QWc2cEVFcmFSYU1QMC1wcjdfQXNfcExPcGlYLUVLeEFEWUY1dlpEUEtDdjF0NXpBTGU",
-      "title": "Red Lantern Ceremony and Christmas Tree Lighting at GFH",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-10T00:00:52.446806+05:30"
-    },
-    {
-      "url_hash": "2bf5ed4c287aa9ca",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOanJCeVBFU05KUTYyMEtPMDBWYU1nTzllcDQ3R1lxSU1tYWduWnRYcE1SVmczQUdKLVZDSVBWZVBPZFZFU2p3YTFLbzl1UHAzNkU4TGNVUm41X1FrVExrRWIzbVZ0UktXVW1XUDZHcDZvS2RaTmtTQjgxc2g3SmV5MTNEZnBUSFB6VldRekJKVEJQaG56SzU1V2pwNUIxUUF5YXZSN1JsSUczb2xQRzVTdFQxMmphbEctaFQtYkV5X2ZMR0ZXbUhIc0RaZ0RIYldWSkprM1JQM1RFdXBSR2RHTlY0WkpPdnh2OUxtS2pPRDlCLUpVMHc",
-      "title": "Sri Lanka advances preparedness and health security through the Universal Health and Preparedness Review (UHPR)",
-      "source_name": "World Health Organization (WHO)",
-      "seen_at": "2026-12-10T00:00:52.451340+05:30"
-    },
-    {
-      "url_hash": "abc88faa0d5f5b70",
-      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo",
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T00:00:52.455765+05:30"
-    },
-    {
       "url_hash": "609fc5bbfa9267e8",
       "url": "https://www.newswire.lk/2026/12/09/earth-mound-blocks-bandarawela-badulla-main-road-near-thanthiriya",
       "title": "Earth mound blocks Bandarawela-Badulla main road near Thanthiriya",
@@ -10854,6 +10777,84 @@
       "title": "Revival of the Past: Sri Lanka’s Unfinished Business in Parliament",
       "source_name": "www.daily-sun.com",
       "seen_at": "2026-12-16T01:00:56.546687+05:30"
+    },
+    {
+      "url_hash": "1dcc0fb51240c9e2",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWFTbFk1c3Vodk0zaEZkd0xFTmowNDl5YzdyY1dZcjRhMGUwVWR2Q0daMjBYZzRUb2I2Qm14UTJrcUpBVEpva0hYWTlsMXVTWThHaVZLbkZKY1J5a01DOE91YlA4YXpTcnpCN0s2TGFiNnNsMWF0aFh3NVVpWV94WE5VbXl2N2dQS0V1SW5sQUE5bHVJTndDTw",
+      "title": "Namal granted bail in Airbus bribery case - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-16T02:01:18.609146+05:30"
+    },
+    {
+      "url_hash": "4492055590026d35",
+      "url": "https://dailynews.lk/2026/12/16/sports/1057462/sri-lanka-one-win-away-from-historic-series-win-india-will-fight-to-stay-alive",
+      "title": "Sri Lanka one win away from historic series win India will fight to stay alive",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T02:01:18.746561+05:30"
+    },
+    {
+      "url_hash": "6c043ce69aaf47ee",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1mT3YzVEdsOVNteEN6eGZJMFR3d1NYdFpYdzRqZ2plb3VaLXlRVy1Sc2V5U1UzaE1SbUhYSkx1dXNTUQ",
+      "title": "Sri Lanka's BIG Comeback! 🇱🇰 From Economic Crisis to the Next Dubai?",
+      "source_name": "YouTube",
+      "seen_at": "2026-12-16T02:01:18.858442+05:30"
+    },
+    {
+      "url_hash": "1cdf082fa1ccd5e8",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-16T02:01:18.988523+05:30"
+    },
+    {
+      "url_hash": "89a5fffad440d092",
+      "url": "https://hiru.lk/B64gF4",
+      "title": "විදෙස් රැකියා සිහින මවමින් ලක්ෂ ගණන් ගැරූ වෙන්නප්පුවේ ජාවාරම හිරු CIA හෙළි කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T02:01:19.110761+05:30"
+    },
+    {
+      "url_hash": "167b4209c13d989e",
+      "url": "https://dailynews.lk/2026/12/16/general-opinion/1057353/wasted-watts-to-clean-fuel",
+      "title": "Wasted watts to clean fuel",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T02:01:19.229466+05:30"
+    },
+    {
+      "url_hash": "8b0f432b7c8f51b6",
+      "url": "https://dailynews.lk/2026/12/16/features/1057363/lost-promise-of-post-war-reconciliation",
+      "title": "Lost promise of post-war reconciliation",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T02:01:19.357583+05:30"
+    },
+    {
+      "url_hash": "6f05e7484d45fc27",
+      "url": "https://dailynews.lk/2026/12/16/local/1057430/aswesuma-benefits-to-be-amended-next-year",
+      "title": "Aswesuma benefits to be amended next year",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T02:01:19.481151+05:30"
+    },
+    {
+      "url_hash": "046dc8e12f7d5e50",
+      "url": "https://dailynews.lk/2026/12/16/sports/1057463/mcgrath-leads-australia-to-comfortable-win-over-sri-lanka",
+      "title": "McGrath leads Australia to comfortable win over Sri Lanka",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T02:01:19.496475+05:30"
+    },
+    {
+      "url_hash": "42fbe6ff30c4ba07",
+      "url": "https://dailynews.lk/2026/12/16/business/1057317/blue-arc-invests-over-us2-mn-in-new-electrical-manufacturing-plant",
+      "title": "Blue Arc invests over US$2 Mn in new electrical manufacturing plant",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T02:01:19.526710+05:30"
+    },
+    {
+      "url_hash": "342206bf1722fb77",
+      "url": "https://dailynews.lk/2026/12/16/breaking-news/1057429/former-state-minister-godahewa-remanded-in-bribery-case",
+      "title": "Former State Minister Godahewa remanded in bribery case",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T02:02:28.736670+05:30",
+      "card_headline": "හිටපු රාජ්‍ය ඇමති නාලක ගොඩහේවා දෙසැම්බර් 29 දක්වා රක්ෂිත බන්ධනාගාරයට"
     }
   ]
 }
