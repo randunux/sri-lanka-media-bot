@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "609fc5bbfa9267e8",
-      "url": "https://www.newswire.lk/2026/12/09/earth-mound-blocks-bandarawela-badulla-main-road-near-thanthiriya",
-      "title": "Earth mound blocks Bandarawela-Badulla main road near Thanthiriya",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T00:00:52.460274+05:30"
-    },
-    {
-      "url_hash": "9a6cd489630959b1",
-      "url": "https://dailynews.lk/2026/12/09/local/1056105/new-digital-id-programme-government-partners-with-infosys-to-transform-public-services",
-      "title": "New digital ID programme: Government partners with Infosys to transform public services",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T00:00:52.464733+05:30"
-    },
-    {
-      "url_hash": "4f984525b62a563e",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa2ZDN2U3WEcyLXFPcS14QWJabHlsRGk0MU9mS0R1M3VmOGxKVUxUM0Q2X3ZmczR2Vkk1dGRsMlRVVk45N21EUkt0VlFpck1kRFh0T2FwSVg2UmxVLXlKbTFmRGxNcnpVRngzR21sY1JFQ1hkZzZNdTljUHZBZkVlRXhZclZPdHJHOXZBMGNwcDZ1Sm9WeEU0dmZiNU5jXzZFLUJ4MlYzNFhUUUpWMUhuYXBTY3BnM1N6QnlGZFJ3TmFrZU9kcmRVYmxRamtFeFh4eWN4b1N3",
-      "title": "THASL commends on government push to fast track BIA expansion and key expressway projects",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-10T00:00:52.469252+05:30"
-    },
-    {
       "url_hash": "dda5b9fdb24d2ecd",
       "url": "https://hiru.lk/xBdH5k",
       "title": "ශ්‍රී ලංකා ඩිජිටල් හැඳුනුම්පත් වැඩසටහනට ඉන්දියාවේ Infosys සමාගම සමඟ ගිවිසුම් අත්සන් කෙරේ",
@@ -10855,6 +10834,27 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-16T02:02:28.736670+05:30",
       "card_headline": "හිටපු රාජ්‍ය ඇමති නාලක ගොඩහේවා දෙසැම්බර් 29 දක්වා රක්ෂිත බන්ධනාගාරයට"
+    },
+    {
+      "url_hash": "e9b307dc7dcca6fa",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlBjWkw2bkZ1VVFpREl3emM1LXpCajhoemozVEtCOHdfX0V0bE9Fc1VJUVZMSTRXY2RWdVF4cWV3UzNQek1kVHVYX2h2OGZDZkpsbXFjbGVCdl9MTVMwOEpyUzNYT09xeGZQYjU4V2ZwMXhVeVBfd2liUkpmcTM1ZklWN3AxZGl0Z0UtTVdCWW9Nb19MbUZZMFBuSlpXc1lUVWZqQnRuQzU4Z3VwVnRLTmFuYjhhTnhmVkNyeUt3",
+      "title": "Anil Koswatte appointed Vice Chairman of International Chamber of Commerce Sri Lanka",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-16T03:00:51.670753+05:30"
+    },
+    {
+      "url_hash": "676408bfd0ac4d18",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNTFOcWU5a210eVZ2cEI4b0lmdHE0d3dJNElMU2kteTZoLVZvbi1Jcy1wLXpNX1l5d0wycGpHeUhNUDRCdHl3TGtsNVZoTFVBMXdpNkdqREVwcnluYTA5OHJHUEtOVjNuX3FmS0hzS1hXRmE4eW1PTXdFZ2xjZXhmSi1WclQ4cVhFakRWRFBjX21pWnJtUVUxbHo0bTV1N3Y4S256UGN0SzJNa0Z6Tnc",
+      "title": "Budget support will not affect action against Kausalya Narendran – Minister",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-16T03:00:51.685555+05:30"
+    },
+    {
+      "url_hash": "8f96b6748b31d65b",
+      "url": "https://dailynews.lk/2026/12/16/breaking-news/1057421/namal-gets-bail-in-airbus-transaction-trial-at-bar-case",
+      "title": "Namal gets bail in Airbus transaction Trial-at-Bar case",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T03:01:23.385435+05:30"
     }
   ]
 }
