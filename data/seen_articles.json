@@ -1,62 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "daac6a4245dba7d4",
-      "url": "http://island.lk/medical-and-legal-camp-for-the-needy",
-      "title": "Medical and legal camp for the needy",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:00:49.280163+05:30"
-    },
-    {
-      "url_hash": "63066f8c28ebe49a",
-      "url": "http://island.lk/a-protest-sans-venom",
-      "title": "A Protest sans Venom",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:00:49.282838+05:30"
-    },
-    {
-      "url_hash": "49495f3e637ef2b4",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnoyNHZRZWYzdnIxcW9YLUNtMEJTUG5oc3lXeW81YW4zOFhUakRxbEN2ekhGYkFsbW9wUWc4V2xXTEV3b0VLd0IyZ1k4Z3M5TDRSdWM5ZFpQN0NreHJxbzdDcmJYVlRxNlJWbTYyYVIyb3JIeGxmZFpqVUVZOVNldUlkSG15b1FocTZsVUZvLXhoOVZMUE5vOFVuMFBwSDlobzItdW9yVENDQXJUMEhnODV3",
-      "title": "Deep Depression Threatens Sri Lanka And Maldives, Heavy Rains And Flood Warnings Issued",
-      "source_name": "DD News",
-      "seen_at": "2026-12-09T06:00:51.458108+05:30"
-    },
-    {
-      "url_hash": "e58237c48848abd4",
-      "url": "https://www.lankabusinessonline.com/2026/12/03/imf-unlocks-usd-340mn-disbursement-urges-sri-lanka-to-accelerate-reforms-to-protect-hard-won-gains",
-      "title": "IMF Unlocks USD 340Mn Disbursement; Urges Sri Lanka to Accelerate Reforms to Protect Hard-Won Gains",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-09T06:01:05.825404+05:30"
-    },
-    {
-      "url_hash": "8e685fda35caaf18",
-      "url": "http://island.lk/lasantha-thajudeen-murder-probes-and-other-cases-reopened-wijepala",
-      "title": "Lasantha, Thajudeen murder probes and other cases reopened: Wijepala",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:01:18.618716+05:30"
-    },
-    {
-      "url_hash": "6fc0d0248b49e0bf",
-      "url": "http://island.lk/rs-26-5-bn-grid-investment-anchors-2027-energy-budget-as-private-sector-gets-bigger-role",
-      "title": "Rs. 26.5 bn grid investment anchors 2027 energy budget as private sector gets bigger role",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-09T06:01:30.116186+05:30"
-    },
-    {
-      "url_hash": "ed12f17f7d020e83",
-      "url": "https://www.newswire.lk/2026/12/09/fake-human-rights-directors-hrcsl-issues-public-warning",
-      "title": "Fake human rights directors: HRCSL issues public warning",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T06:01:41.791384+05:30"
-    },
-    {
-      "url_hash": "613745651b9b608b",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXMxSGlhS0YwdURlc2pHQkFCVzFET0F6cHctbDZqZzZ5M3dlTUt3b3lOUnVpUHVqU25CS2owN3lUbUs5b0ZSeU54dzZjNk5SRVRFTTh1UWU2azJCS19kY19kMDhJUnhfSFdUNmtaZEc3Q29wWEJkNjI0cTY2WkhNRlAyaFc4MFpTQS0zekwyTmZuclZUZThpZnpsZW1NUWFsN2FnUGFxMnlOVzk0Zk10SFZPakdxbW1tbTVzc2liRQ",
-      "title": "CBSL responds: IMF reveals NDB withdrawals capital hit, deposit after Rs. 13.6 b fraud",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T06:01:51.502826+05:30"
-    },
-    {
       "url_hash": "dd45177cadd9967a",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaZkZMVmd5SEwyMHlIOTJJcUp1ZmVDRHdiMzR5YnBjei1NeDA0aUZ2aFFWVDFYSEJtQkxoMWk3aXBjWkRBd1ZR",
       "title": "Sri Lanka Sinhala Breaking News Headlines Current Political News Sri lanka",
@@ -10805,6 +10749,64 @@
       "title": "Malaysian Woman Arrested at BIA with Cannabis Worth Rs.174M",
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-15T08:31:07.795150+05:30"
+    },
+    {
+      "url_hash": "b9ddaa8ec75816fe",
+      "url": "https://www.newswire.lk/2026/12/15/heavy-showers-above-50-mm-expected-in-several-areas-marine-advisory-remains-in-effect",
+      "title": "Heavy showers above 50 mm expected in several areas; marine advisory remains in effect",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T08:45:51.878842+05:30"
+    },
+    {
+      "url_hash": "bf5f36a7bff2d072",
+      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057181/ferrari-announces-resignation-of-fred-vasseur-as-team-principal",
+      "title": "Ferrari announces resignation of Fred Vasseur as Team Principal",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T08:45:51.895392+05:30"
+    },
+    {
+      "url_hash": "01564d7b43ba1ddf",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1U1a1daZ2I5UENqUXNjVGV5NUtLRmhNN2NxTW04Q09WNWg5ajg2YmxDMDB6ZEJaNEhFUFJzazRUZ1AteWFZUm53QTF3TFVCTVp4dG04ckswQUl6YzFXdVJ6eWp5SzVCeGZ2NDdCeHhSMGRLVVN1cmp2YjlmLWdlNk56MFJCNTlVelFoM0U4aXU3RXZoTHM0eGNkc1ZyUFZMcUNKR2dxN2pqbm52OXlkLWlOVG8xaHVt",
+      "title": "MCA Cricket: McLarens, Asia Asset, Maliban, Hirdaramani in Division 'E' semis",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-15T08:45:51.911878+05:30"
+    },
+    {
+      "url_hash": "2a7bd4ee7b237f4f",
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo",
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-15T08:45:51.928424+05:30"
+    },
+    {
+      "url_hash": "bd94ebfe34e3bae3",
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o",
+      "title": "First major redesign of Euro banknotes revealed",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-15T08:45:51.944905+05:30"
+    },
+    {
+      "url_hash": "f2fa8db285da1a8b",
+      "url": "https://hiru.lk/JS59Tr",
+      "title": "වැඩ තහනම් PC, IPට ඇඳ හෙට්ටිවීදියේ රන් භාණ්ඩ නිශ්පාදනාගාරයකට ඇතුළු වී පවුම් 70ක් කොල්ලකයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T08:46:12.587655+05:30",
+      "card_headline": "IP ලෙස වෙස්ගත් වැඩතහනම් PC හෙට්ටිවීදියේ රන් පවුම් 70ක් කොල්ලකයි"
+    },
+    {
+      "url_hash": "b38bb67fb31730dc",
+      "url": "https://hiru.lk/njd7S2",
+      "title": "මිරිස් සහ කහ කුඩු මිල තවත් ඉහළට - ඇතැම් වෙළෙඳුන්ගෙන් කූට ජාවාරමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T08:46:17.830910+05:30"
+    },
+    {
+      "url_hash": "9d5bb0ec2d1ed601",
+      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057175/matara-life-cities-development-programme-to-launch-today",
+      "title": "Matara ‘LIFE Cities’ Development Programme to Launch Today",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T08:46:27.352988+05:30",
+      "card_headline": "මාතර නගරය නවීකරණය කරන 'LIFE Cities' සංවර්ධන ව්‍යාපෘතිය අද සිට ක්‍රියාත්මකයි"
     }
   ]
 }
