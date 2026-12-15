@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f301d66479573948",
-      "url": "https://hiru.lk/H0a0kR",
-      "title": "මහ වැස්සෙන් කඳපොළ එළවළු වගා බිම් ජලයෙන් යටවෙයි : ගොවීන් දැඩි අසීරුතාවක",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T10:15:59.052802+05:30"
-    },
-    {
-      "url_hash": "6e6b1a3abee99dfa",
-      "url": "https://hiru.lk/TDcX8s",
-      "title": "ඉහළ කොත්මලේ ජලාශයේ වාන් දොරටු දෙකක් තවදුරටත් විවෘත කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T10:16:09.150854+05:30"
-    },
-    {
-      "url_hash": "8aa622f1407e8939",
-      "url": "https://www.newswire.lk/2026/12/09/how-sri-lanka-ubered-in-2026-from-the-busiest-day-to-the-longest-ride-10-surprising-facts",
-      "title": "How Sri Lanka Ubered in 2026: From the busiest day to the longest ride – 10 surprising facts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T10:30:57.061196+05:30"
-    },
-    {
-      "url_hash": "2077cf311d1750e6",
-      "url": "https://www.newswire.lk/business/hilton-yala-strengthens-its-commitment-to-wildlife-conservation-through-participation-in-wild-lanka-international-symposium-2026",
-      "title": "Hilton Yala Strengthens Its Commitment to Wildlife Conservation Through Participation in Wild Lanka International Symposium 2026",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T10:30:57.063795+05:30"
-    },
-    {
-      "url_hash": "c93e2d126ace95d5",
-      "url": "https://www.newswire.lk/2026/12/09/six-unanswered-calls-health-minister-reveals-details-of-babys-death-during-gmoa-strike",
-      "title": "“Six unanswered calls” : Health Minister reveals details of baby’s death during GMOA strike",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T10:31:13.573903+05:30"
-    },
-    {
-      "url_hash": "061eef02f90f4671",
-      "url": "https://hiru.lk/wsqRz1",
-      "title": "නුවරඑළියට ඝන මීදුම් තත්ත්වයක් – සැලකිලිමත්ව රිය ධාවනය කරන්නැයි පොලිසියෙන් දැනුම්දීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T10:31:25.919601+05:30"
-    },
-    {
       "url_hash": "825be4e14047711c",
       "url": "https://www.newswire.lk/2026/12/09/22-year-old-motorcyclist-killed-in-marine-drive-accident",
       "title": "22-year-old motorcyclist killed in Marine Drive accident",
@@ -10823,6 +10781,51 @@
       "title": "ලොව ප්‍රකට ‘Tomorrowland’ සැණකෙළිය 2027 දීත් තායිලන්තයේදී",
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T13:00:48.098773+05:30"
+    },
+    {
+      "url_hash": "89bc0c551e53f7ae",
+      "url": "https://www.newswire.lk/2026/12/15/ministry-of-crab-pledges-rs-3-million-to-support-mangrove-conservation-in-sri-lanka",
+      "title": "Ministry of Crab pledges Rs. 3 million to support mangrove conservation in Sri Lanka",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T13:15:45.280107+05:30"
+    },
+    {
+      "url_hash": "b9c8b3c36762931e",
+      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057195/awards-and-certificates-presented-to-winners-of-annual-parliamentary-indoor-games-tournament",
+      "title": "Awards and Certificates Presented to Winners of Annual Parliamentary Indoor Games Tournament",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-15T13:15:45.295814+05:30"
+    },
+    {
+      "url_hash": "a3cfe5f53599d3ad",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjdFNU9sc0RIbDNCcUY1U0FXLTE0VUVaalJfVHZoUy0wQ3hHWk1QSThPZ09xLTNRUC0yNndPbURtODEtWHFyNFFDOUF1SHNxU1gxZ21xd3JFWS1Jb1VobnRpTFBqd1pjNFNKVTZtTVRUMGR0N3pOWGJ0TndXM25uUGtUekZOOFJvMXZwSFhDazZSeTh1blZ6VllFX1ZSVllrOWRTcmFpeUZYUmNMU0tvRnlzdVhscnVnLUF6MnNVUQ",
+      "title": "Sri Lanka Business Forum in Bursa strengthens economic ties with Türkiye | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-15T13:15:45.310695+05:30"
+    },
+    {
+      "url_hash": "598f903b852a8d8e",
+      "url": "https://hiru.lk/j3QHKM",
+      "title": "තන්තිරිය ප්‍රදේශයේ නායයෑමක් හේතුවෙන් බණ්ඩාරවෙල – බදුල්ල ප්‍රධාන මාර්ගයේ ගමනාගමනය ඇණහිටී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T13:16:12.400651+05:30",
+      "card_headline": "තන්තිරිය ප්‍රදේශයේ නායයෑමක් නිසා බණ්ඩාරවෙල බදුල්ල ප්‍රධාන මාර්ගයේ ගමනාගමනය ඇණහිටී"
+    },
+    {
+      "url_hash": "bc1d54413578c99a",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEtkU05RZ08xc0NKcktlWmdLOHg5MzFkU3plNnhJS0FYTGxUWF9qYTVfbm9sdm00T1Fmcjl2cFAyYmljOHI5aWUtNGxyWHpyWmJfRHZhMGZNdmtYQXYwdnI4QVR1RVBaTnAxeUNCYlo4WXhUMlNEd3FXTnJhNERJMVNVWnktQWZHTWh2cjh2dDNsZTNqazZ4ZHVkQS1Vdll3c3hoekVVcmFPMjlqMl9EUEdyZ0xBekE1dURXZWxwNzA",
+      "title": "18th IMF Bailout or Economic Independence? Sri Lanka President Sets 14-Day Countdown",
+      "source_name": "Newsfirst.",
+      "seen_at": "2026-12-15T13:18:14.560202+05:30",
+      "card_headline": "18 වැනි IMF සහනයද ආර්ථික නිදහසද තෝරාගැනීමට ජනපතිගෙන් දින 14ක කාලයක්"
+    },
+    {
+      "url_hash": "e3779d8ecf1c67b1",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-15T13:18:26.814249+05:30",
+      "card_headline": "අප්‍රිකාවේ දැඩි නීති ගෙන එන LGBT විරෝධී පනත ජනපති අනුමැතියට"
     }
   ]
 }
