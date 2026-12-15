@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b95720b12bfd3a52",
-      "url": "https://hiru.lk/gF2J1H",
-      "title": "GMOA වර්ජනය අද උදේ 08.00ට අවසන්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T07:15:45.400295+05:30"
-    },
-    {
-      "url_hash": "be329703dc0dd9fc",
-      "url": "https://hiru.lk/BhxD5A",
-      "title": "හූති සටන්කාමීන්ගෙන් එල්ල වූ මිසයිල 4ක් සෞදිය ගුවනේදීම විනාශ කරයි: රියාද් නුවර කිංඩම් කුළුණටත් හානි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T07:30:48.973408+05:30"
-    },
-    {
       "url_hash": "f2dc6750d1db73eb",
       "url": "https://hiru.lk/PT9qYT",
       "title": "කෑගල්ලේ කාණුවකින් නාඳුනන මළ සිරුරක් හමුවෙයි",
@@ -10815,6 +10801,21 @@
       "title": "Former State Minister Nalaka Godahewa arrives at Bribery Commission",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-15T10:15:55.045943+05:30"
+    },
+    {
+      "url_hash": "b000775acbe76873",
+      "url": "https://hiru.lk/46tdSj",
+      "title": "පක්ෂ විපක්ෂ භේදයෙන් තොරව රටේ ව්‍යවසායකත්වය දිරිගන්වන්න සහයෝගය ලබා දිය යුතුයි - විපක්ෂ නායක සජිත්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T10:30:59.105841+05:30"
+    },
+    {
+      "url_hash": "35c7bac43df2441f",
+      "url": "https://www.newswire.lk/2026/12/15/university-non-academic-staff-to-launch-islandwide-strike-tomorrow",
+      "title": "University non-academic staff to launch islandwide strike tomorrow",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T10:31:16.779912+05:30",
+      "card_headline": "විශ්වවිද්‍යාල අනධ්‍යයන සේවකයන්ගෙන් හෙට දිවයින පුරා සංකේත වැඩවර්ජනයක්"
     }
   ]
 }
