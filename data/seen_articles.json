@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2080b3f701d27a2c",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYzRlY2taeWFjUTI4MTZ1OXd0dTlVYndsejJRdVFnZTdabWpBdFZEZmY0UHV1NHpVWWdHajA4bjdfM2YxWTdpcUNHaUhBRnBiWllMOFFDcHdyWG5vWkJWNWJKbXNpTjJ3MzJ6WmlEMFdBbGFEUGw2NXF4cVB0Szh1RU9OeURyZmxqMUp1UXoxSHR1OVJaZ05vY3hONTF1VFV2bzBZ",
-      "title": "Local Authority - Wattala-Mabole Urban Council",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-09T07:45:45.798055+05:30"
-    },
-    {
-      "url_hash": "4346bf3bf93095f5",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdE1LaWtYaFVxeTBlYzVqc0tLb0dYR3dUemUxQ0VuUUJncHZJSUFxZjNxRFR0dFg0X3hpcEU4ZmRaMk02RHhLVTFGR213czcyaWVncno0LWhOV2ZTSlRpcHNQYWsxQmVsenFxMTllWTBxRGpxOVlDVjdwdUlaV3hUWlNSTTN4RER1SFQ3MVBWSF92MllfY0JTaEpidGltT3ZGS3ZnMWdRSWYtWTdQSUdTUExn",
-      "title": "Whither entrepreneurship: Extraordinary rewards impossible without risk-taking",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T07:45:45.799871+05:30"
-    },
-    {
       "url_hash": "47aaac1f2de4ae2c",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWRYTWY2MzB3VGFYOWMyT1VFQnRjNWdMdzdwZjlaVEpfX3FYS2VwN1ZpUXVQazdWLXd1Qi00ck0zZHBUd2JQUHczbE5teHk3NEdKYjU5NlY2VGx2ZktmT0tmMmtoaGZ5OFNzTXVuTG5YNjZBWFFHUXRTcTM2c2pJR2pPbWZsTVl6NHpfUkZ5TVZIMVhsTGVneHpkdkdXRkpseC1XTmlKMFBCNWhzdFRTUERnbWd2ZGJ5QXI1Q1BfbFJLRTVUdFNnb1hKdEE2UUZranZMUGp5Sks",
       "title": "Sri Lanka Revises RTTE Type Approval Rules",
@@ -10817,6 +10803,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-15T10:46:04.842406+05:30",
       "card_headline": "හුංගම ගබඩාවකින් පුපුරණ ද්‍රව්‍ය කිලෝ 400ක් අතුරුදන්: ගබඩා භාරකරු අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "10baa0d0b33db9d9",
+      "url": "https://hiru.lk/TKVqy3",
+      "title": "ඇමසන් වනාන්තරය රැකගැනීමට දිවි කැප කළ ආදිවාසී නායක රඕනි අභාවප්‍රාප්ත වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T11:01:11.312302+05:30"
+    },
+    {
+      "url_hash": "1d2f99da32b63995",
+      "url": "https://hiru.lk/W2yQkK",
+      "title": "ෆේස්බුක් සජීවී විකාශයක් අතරතුර මෙක්සිකානු සමාජ මාධ්‍ය නිර්මාණකරුවකු වෙඩි ප්‍රහාරයකින් මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T11:01:11.323466+05:30"
     }
   ]
 }
