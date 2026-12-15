@@ -1,55 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f2aa6254091af05f",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOFpFdXZZT3MzYUo1dXd3ejFScmx6QkpYY3FKN19FRzdDVWZXc0kxTFpNTWZxN0JXNWRZSjhzMTM3Y1V0YURQQnAyWE9NeVhES1NqbjVHRUtPSVZZRVZlUmZKeG9XQUpCZHY0VGlZa3p0MGdxTml1aEVuWmF0NzJxUkh6dkFWRXlGUEo2eDBPck1NVldQTXk0SFU4ZWxqV1JFZ3VSM0hRUFptOTBQSWtkSkRQekNnbmJndXlZZA",
-      "title": "Sri Lanka’s tourism potential showcased at Amazing Asia Festival in Brussels",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-09T17:30:49.158241+05:30"
-    },
-    {
-      "url_hash": "499c14b2c1f4baeb",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xd2xWOTU1d0FnZkhpUEpscWplc2xmSXpMSEFEY0RPSTE2NEhzemtTRlozZHdvRU1EVXMtZFllNzlDQmFkWVRSNzlnM0lLS3ItVXJld2NTczhTTnJFWkZLN2JOMS1hNDU0cjFxd1NzcEItaThFWldOMnM3Tnk",
-      "title": "Adverse weather affects over 23,700 people in Sri Lanka as cyclonic storm intensifies",
-      "source_name": "Xinhua",
-      "seen_at": "2026-12-09T17:45:48.806580+05:30"
-    },
-    {
-      "url_hash": "9f023c9266b7143b",
-      "url": "https://hiru.lk/4MqmP4",
-      "title": "දුරකථන අංකය වෙනස් නොකර ජාල අතර මාරු වීමේ ගිවිසුම අත්සන් කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-09T17:45:48.811127+05:30"
-    },
-    {
-      "url_hash": "61576fbc4423971b",
-      "url": "https://dailynews.lk/2026/12/09/local/1055979/gmoa-ends-token-strike-in-three-provinces",
-      "title": "GMOA ends token strike in three provinces.",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-09T17:46:02.696604+05:30"
-    },
-    {
-      "url_hash": "5a361a6c950b96b8",
-      "url": "https://www.newswire.lk/2026/12/09/basl-introduces-voluntary-ai-guidelines-for-legal-professionals",
-      "title": "BASL introduces voluntary AI guidelines for legal professionals",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T17:46:23.100612+05:30"
-    },
-    {
-      "url_hash": "f5dace4fd669deaf",
-      "url": "https://dailynews.lk/2026/12/09/local/1056008/international-anti-corruption-day-marked-under-presidents-patronage",
-      "title": "International Anti-Corruption Day marked under president’s patronage",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-09T18:00:50.455246+05:30"
-    },
-    {
-      "url_hash": "696a5546a0b312dc",
-      "url": "https://www.newswire.lk/2026/12/09/cyclone-kaani-moves-away-when-will-the-heavy-rain-ease",
-      "title": "Cyclone Kaani moves away: When will the heavy rain ease?",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-09T18:01:00.171762+05:30"
-    },
-    {
       "url_hash": "972f34fd2dde7845",
       "url": "https://www.newswire.lk/2026/12/09/number-portability-5-sri-lanka-telcos-sign-agreements-whats-next-for-users",
       "title": "Number portability: 5 Sri Lanka telcos sign agreements, what’s next for users?",
@@ -10853,6 +10804,56 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-15T22:42:03.184486+05:30",
       "card_headline": "කොම්පඤ්ඤවීදියේ බෙයිරා වැව් දුම්රිය පාලම රුපියල් මිලියන 795ක් වැය කරමින් ප්‍රතිසංස්කරණයට"
+    },
+    {
+      "url_hash": "c9688abeabc89f09",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-15T22:45:54.672877+05:30"
+    },
+    {
+      "url_hash": "5d0674213cd7adf8",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjVktacnQ2Z0RmaUszRlI3T3d4MlVwOHR2cS1mMFVBWWFRUzUtZnpwUlV0U2I5VnRXQ3UwNVZ3SVNBeC1MakFJ",
+      "title": "GMOA defers trade union action following assurances of meeting with President",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T22:45:54.690213+05:30"
+    },
+    {
+      "url_hash": "d3d4bea6917af07c",
+      "url": "https://www.newswire.lk/2026/12/15/slc-tells-contracted-players-not-to-withdraw-from-ipl-auction",
+      "title": "SLC tells contracted players not to withdraw from IPL auction",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T22:45:54.707634+05:30"
+    },
+    {
+      "url_hash": "a144fd956cbc1839",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-15T22:45:54.725319+05:30"
+    },
+    {
+      "url_hash": "8cde67793d27f174",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCUWlCbUt4RGlTZmRMUXVCZUtab0VNTU11cmszRDlzTk1lOHd2QXk3WGRRMENyT1JUMGdqR3NEZFo4Z2lhYUdv",
+      "title": "EU lawmakers criminalise designing AI that produces child sex abuse content",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-15T22:45:54.742578+05:30"
+    },
+    {
+      "url_hash": "4607e1ff88d8db69",
+      "url": "https://hiru.lk/3c6MNQ",
+      "title": "2026 වසරේ 03 වන කාර්තුව සඳහා දළ දේශීය නිෂ්පාදිතයේ වර්ධන වේගය 2.6% ක් ලෙස, ඇස්තමේන්තු කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-15T22:45:54.759793+05:30"
+    },
+    {
+      "url_hash": "79f48a3fec596547",
+      "url": "https://www.newswire.lk/2026/12/15/aswesuma-allowances-for-persons-with-disabilities-and-kidney-patients-to-increase-to-rs-12500",
+      "title": "Aswesuma allowances for persons with disabilities and kidney patients to increase to Rs. 12,500",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-15T22:47:42.535850+05:30",
+      "card_headline": "අස්වැසුම ආබාධිත සහ වකුගඩු දීමනාව රුපියල් 12,500 දක්වා වැඩි කිරීමට කැබිනට් අනුමැතිය"
     }
   ]
 }
