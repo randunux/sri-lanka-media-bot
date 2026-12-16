@@ -1,69 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2e656732e4c83681",
-      "url": "https://hiru.lk/szb3pZ",
-      "title": "හැරී පොටර් ප්‍රකාශන සමාගමට Anthropic වෙතින් දැවැන්ත වන්දි මුදලක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T14:45:52.830184+05:30"
-    },
-    {
-      "url_hash": "b617b43e558c530c",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o",
-      "title": "Indian state races to fight spread of deadly Nipah virus",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T14:47:48.017680+05:30"
-    },
-    {
-      "url_hash": "77812dc6184bf15c",
-      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
-      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T14:48:33.031641+05:30"
-    },
-    {
-      "url_hash": "6cc798b84f6f190b",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJVlJlb295M3k4UFEzVHVHcEhCSEt6OC1PSTVGSzhEYmd6WV9xb3pqWG1CVzJkYlhMREtORWR1SHpoMFNlcU5N",
-      "title": "\"No truth\": Rajinikanth dismisses reports of his name being considered for President's post",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-10T15:00:53.133155+05:30"
-    },
-    {
-      "url_hash": "a35c7dbdaae879c4",
-      "url": "https://dailynews.lk/2026/12/10/breaking-news/1056236/karnataka-passes-bill-to-establish-indias-first-ai-university-in-bengaluru",
-      "title": "Karnataka passes Bill to establish India’s first AI university in Bengaluru",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T15:00:53.139454+05:30"
-    },
-    {
-      "url_hash": "a6e941e9977e7b2c",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdVlPX1N2YVdoajFkejQtS0NocGxXWlR2Z2JEaU5Sc0hwX2dMQ0hVbzItUGphazljMTJGM1hlaFI4dkJXaGUwZHZEOGhMbU9vVDNWWk4wQXRWMVR1VzNVQ1lhb2d5YU5OaFYtYXRQQnF5S0FMdzRRTE9vT2pwY0ZrYy1sR3V3S0xmdFRheXZKQUZ6LU5ydjd1TzZFTGN4eWw0dzcxMG14ajkwWGVYRWc",
-      "title": "Kalubowitiyana Tea Factory sets benchmark with record dividend payout",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T15:01:13.980049+05:30"
-    },
-    {
-      "url_hash": "99b06da32347bd46",
-      "url": "https://dailynews.lk/2026/12/10/local/1056239/18-more-sri-lankan-state-institutions-join-national-cyber-security-hub",
-      "title": "18 more Sri Lankan state institutions join national cyber security hub",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T15:06:32.446534+05:30"
-    },
-    {
-      "url_hash": "65b60a52694dd2cc",
-      "url": "https://www.newswire.lk/2026/12/10/uda-chairman-inspects-damage-to-kirulapone-residencies-apartment-complex",
-      "title": "UDA Chairman inspects damage to Kirulapone Residencies apartment complex",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T15:30:50.278246+05:30"
-    },
-    {
-      "url_hash": "83804e168d8f8229",
-      "url": "https://hiru.lk/Y6YRHm",
-      "title": "අයහපත් කාලගුණය හේතුවෙන් කල් දැමුණු සාමාන්‍ය පෙළ විභාගය හෙට යළි ඇරඹෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T15:30:50.287919+05:30"
-    },
-    {
       "url_hash": "6d7531d28620da3f",
       "url": "https://www.newswire.lk/2026/12/10/gce-o-l-examination-to-resume-new-update",
       "title": "GCE O/L examination to resume : New update",
@@ -10906,6 +10843,71 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-16T20:24:23.355079+05:30",
       "card_headline": "නොවැම්බර් මාසයේදී මූල්‍ය සහ සංචාරක සේවා අංශය ශ්‍රී ලංකාවේ වර්ධනයට මග පෙන්වයි"
+    },
+    {
+      "url_hash": "a165341f3c9ed155",
+      "url": "http://island.lk/ins-jamuna-arrives-in-colombo-for-official-visit",
+      "title": "INS Jamuna arrives in Colombo for official visit",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-16T20:46:21.143695+05:30"
+    },
+    {
+      "url_hash": "e2438a7888bc3b10",
+      "url": "https://dailynews.lk/2026/12/16/world/1057713/duke-and-duchess-of-sussex-share-2026-christmas-card-with-prince-archie-and-princess-lilibet",
+      "title": "Duke and Duchess of Sussex share 2026 Christmas card with Prince Archie and Princess Lilibet",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T20:46:21.156488+05:30"
+    },
+    {
+      "url_hash": "560265ee286758be",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlNnc1BnbVA1UGpGdU5PdTdRR1hwblhaWk9vNTFYODRYYUFqZi1tMnI1SXI2Rk1ERV9SZUpnTWhlTnFzRHZPdjBmR2tfbWNNMzgwSGxoSG5zQ2NRU2xTNzRuUlFqalpWWUluVVZ6MTh0TUVJZk9VUjFhUTFWV0djSDJpbHcwQkZURnZJQWNBczI",
+      "title": "Sports Diary for this week - December 17-24",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-16T20:46:21.168726+05:30"
+    },
+    {
+      "url_hash": "ec9d82e2b7acb28d",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-16T20:46:21.180631+05:30"
+    },
+    {
+      "url_hash": "c0d021767b90413f",
+      "url": "https://hiru.lk/8CHTy2",
+      "title": "බදුල්ල, ප්‍රදේශයට තවත් රික්ටර් මාපක 2.3ක භූකම්පනයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T20:46:21.192418+05:30"
+    },
+    {
+      "url_hash": "872d0c523246751a",
+      "url": "https://www.newswire.lk/2026/12/16/indian-hc-spouses-association-donates-rs-800000-for-upgrades-at-lrh",
+      "title": "Indian HC spouses’ association donates Rs. 800,000 for upgrades at LRH",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T20:46:21.204122+05:30"
+    },
+    {
+      "url_hash": "d77f26586eba0392",
+      "url": "https://www.newswire.lk/2026/12/16/british-auxiliary-ship-lyme-bay-makes-port-call-in-colombo",
+      "title": "British Auxiliary Ship Lyme Bay makes port call in Colombo",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T20:46:21.215814+05:30"
+    },
+    {
+      "url_hash": "f12a825f4cde84d6",
+      "url": "https://www.newswire.lk/2026/12/16/two-minor-earth-tremors-reported-near-hali-ela",
+      "title": "Two minor earth tremors reported near Hali-Ela",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T20:47:05.920575+05:30",
+      "card_headline": "හාලිඇළ ප්‍රදේශයේ මිනිත්තු 6ක් ඇතුළත සුළු භූකම්පන දෙකක් වාර්තා වෙයි"
+    },
+    {
+      "url_hash": "b56df7eff151a91b",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1sLVJpcnhNb0pjTEZXYjIzcHJVQzBod3p5YzhVSS1OSzFPNUlZM293N1JidjZ3SXlIbWZrQm5RRmltUWtISG1Z",
+      "title": "Tamil Nadu political leaders demand withdrawal of invitation to President Anura Dissanayake for India's Republic Day",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-16T20:49:16.124371+05:30",
+      "card_headline": "ජනපතිට ඉන්දීය ජනරජ දිනයට දුන් ආරාධනය ඉල්ලා අස්කර ගන්නා ලෙස තමිල්නාඩු නායකයන්ගෙන් ඉල්ලීමක්"
     }
   ]
 }
