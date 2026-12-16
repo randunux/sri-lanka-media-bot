@@ -1,69 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0aabcb94badfd074",
-      "url": "https://www.newswire.lk/2026/12/10/keheliyas-substandard-medicine-case-verdict-to-be-delivered-on-january-29",
-      "title": "Keheliya’s substandard medicine case: Verdict to be delivered on January 29",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T14:01:37.406254+05:30"
-    },
-    {
-      "url_hash": "98fa6353a87d2aa8",
-      "url": "https://www.newswire.lk/2026/12/10/five-year-old-boy-dies-after-falling-into-water-filled-toilet-pit-in-medagama",
-      "title": "Five-year-old boy dies after falling into water-filled toilet pit in Medagama",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T14:01:56.341643+05:30"
-    },
-    {
-      "url_hash": "75787f0676a188d0",
-      "url": "https://www.newswire.lk/2026/12/10/janashakthi-group-acquires-25-4-stake-in-amana-takaful-for-rs-2-2-billion",
-      "title": "Janashakthi Group acquires 25.4% stake in Amana Takaful for Rs. 2.2 billion",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T14:02:15.733881+05:30"
-    },
-    {
-      "url_hash": "ea1a64c11cf74871",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMnNzdDJQbWpiNGUya2VsR2hiLU9VMGs5NlZyTkZvVENtUHBwS0hCby1JejctaUFybFRraXNZVHloVEJublhSRzRucjhRckhFZjZfemJEUHNLYkgzc1FOdUY1UnlnS0Z6WHBscVNCd252cXJtQk5OY082Nm5kMTR2QmxYR3JWQS1UMWxFOVRRX1RnX0VQdDNZbjZn",
-      "title": "SLCUA recognises Muttaiah Devaraj’s contribution to cricket",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T14:15:56.874339+05:30"
-    },
-    {
-      "url_hash": "eecd0c40abc2f431",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORWNVWHl1WkZjR0RfXy1zRjVtNzNiZU9Tc2NHWkpIdmlkcDRhLTEzbjBOV2p4ZThqTzY4dmpzSHk1dkpkNmxldUdEYXQ2YWRubHRsRkoxWVhYcmJYeEk4cjBIZlV6WWhZOWVHVFc2UzNIbUZQYUxyTi04TVRKZ1d2c2ljajJiZXBfR0lxOGJib3VNMkFsbU5TRGZuaTZDc1FfUE8zdW5TZm0",
-      "title": "Treasury, ADB sign $ 100 m loan to expand agri value chain financing",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T14:16:44.906546+05:30"
-    },
-    {
-      "url_hash": "5f2b59e241da6fec",
-      "url": "https://www.lankabusinessonline.com/2026/12/10/from-ditwah-to-kaani-a-university-consultancy-agenda-for-india-and-sri-lanka",
-      "title": "From Ditwah to Kaani: A University Consultancy Agenda for India and Sri Lanka",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-10T14:31:15.294207+05:30"
-    },
-    {
-      "url_hash": "cc35480df3047138",
-      "url": "https://hiru.lk/qCh1d5",
-      "title": "දිස්ත්‍රික්ක තුනක නායයෑමේ රතු නිවේදන දීර්ඝ කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T14:31:36.835081+05:30"
-    },
-    {
-      "url_hash": "55c3c0d58e521e00",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQldmVl9qLXl3S3N6QWtvZTdocFlPVjV0SWlaVlBhVEhrTWtoNC1rNnZ5TFBubWp3cnczbG9BTnNRMFR0aGdtYlI0Q3NHRFVXUnJuaGE2SVhJQlh5OTN4MjFUeG5xTWhrTjJWUnFOMXQzbUVNYnZiMXZJQXJpQmd3WmtYdnMxM3A4QVV0ZTdsTEE0ZUdCUVE",
-      "title": "Video: LIVE: Cyclone Kaani impacts Sri Lanka, thousands evacuated",
-      "source_name": "livetube.tv",
-      "seen_at": "2026-12-10T14:31:56.047906+05:30"
-    },
-    {
-      "url_hash": "6213eae66d16cbdb",
-      "url": "https://www.lankabusinessonline.com/2026/12/10/opinion-transition-to-post-quantum-encryption-rapid-response",
-      "title": "Opinion: Transition to post-quantum encryption – Rapid Response",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-10T14:45:52.823630+05:30"
-    },
-    {
       "url_hash": "2e656732e4c83681",
       "url": "https://hiru.lk/szb3pZ",
       "title": "හැරී පොටර් ප්‍රකාශන සමාගමට Anthropic වෙතින් දැවැන්ත වන්දි මුදලක්",
@@ -10903,6 +10840,72 @@
       "title": "Florida couple charged after pet raccoon kills baby at nursery",
       "source_name": "BBC World News",
       "seen_at": "2026-12-16T20:07:51.920014+05:30"
+    },
+    {
+      "url_hash": "12e8d9fbb4b51020",
+      "url": "https://dailynews.lk/2026/12/16/world/1057673/russia-and-ukraine-swap-1004-prisoners-in-latest-stage-of-largest-war-exchange",
+      "title": "Russia and Ukraine swap 1,004 prisoners in latest stage of largest war exchange",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T20:15:58.231616+05:30"
+    },
+    {
+      "url_hash": "7ed523687bae90a5",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVF9yS0c3UllhakNzTS1Ibm5kQTZaSkJmTmRzejJ3WWZUX2s0WW1ScEVfT0RPRDYwWGZneWJtVk84VWxCMVVMRl80SGxPbHREZTUxVVpseU05b0FHRFdSRTNnak01Q3R6dm15Ykw2VkQ2RGo4VGdtSVRCemdLYzdSeGg2dnBWaHN0aTZRb28zVHpVeFNwSjMzZWZ4ZWlxQlNRckxLeXFzR0thbGxTYk1YdVVTalhURkQwbWk0WVNRNzBEVUZuZjlVRkxfOFhTV0JWRU0tWWc3Y0thcU5MOFNDVW1KbWJaYW8",
+      "title": "Sailing: YASL Brings Asian and Oceanian Optimist Championship back to Sri Lanka as UAE’s Herve takes command",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-16T20:15:58.251637+05:30"
+    },
+    {
+      "url_hash": "f7fb740854d6e4da",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXM3RTlueWVwQXFZRTB6SjlsYlRURUpCQ1pyY0ltdHpmMm1OdktvZFhXSmdKREt4ZnM2aWtrRERPSmhWcFh0Z3JGTFRWMl9MOVlpa1BlekpoaVpfREYxcl9RZlM3Mkw5cjlIbV83Wjh5eHRlbjdnUDhsZFRMRE10WUUza194NC1laGROUVhXaXE4bF91MjdKeVNHLXZqN2RLUThHWGktUEM3UENQ",
+      "title": "“There were patients sleeping on the floor”: Sri Lanka’s hospitals overwhelmed by dengue outbreaks",
+      "source_name": "Gavi, the Vaccine Alliance",
+      "seen_at": "2026-12-16T20:15:58.271211+05:30"
+    },
+    {
+      "url_hash": "09aadeb564e9becd",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo",
+      "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-16T20:15:58.290977+05:30"
+    },
+    {
+      "url_hash": "b54ad3630fc62565",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT0I5VWR2ak1WOHBkMDVadzBFQlZ5dXJRaGxVSEpFbnpqTXA3cm5od3NkcVhQUDZBUmZEUzZNV2VOZ1pFQ0dDbmdValJzMXhsdFotN1RmSWZYeDdNb3R1cDhFVlVrd3hvb3YtVnpsb2wyWmh2WXdrNlRlZnQxMEJnM3lGRnk3TFJPZEM3TjJVbGx6SmpyZmpj",
+      "title": "South Asia Regional SAMBO Championships Held in Colombo",
+      "source_name": "International SAMBO Federation",
+      "seen_at": "2026-12-16T20:15:58.309339+05:30"
+    },
+    {
+      "url_hash": "7397437d7dfdd038",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PMmJiSm96RDc4U3o0X29scENrMmJLNEpfSURfOVhiU21oUk9VemJ5TjNMUU5mbVJrU3ZlWnBWMjZkbWxJQ1dj",
+      "title": "Buddhist monks have right to speak on national issues, says Chief Prelate",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-16T20:15:58.329218+05:30"
+    },
+    {
+      "url_hash": "fe2ecc7d0156c42e",
+      "url": "https://www.newswire.lk/2026/12/16/epf-withdrawal-for-migrating-sri-lankans-important-court-case",
+      "title": "EPF withdrawal for migrating Sri Lankans: Important court case",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T20:17:49.344314+05:30",
+      "card_headline": "PR වීසා නැතත් විදෙස්ගත වූවන්ට EPF මුදල් ලබාගැනීමට අභියාචනාධිකරණයේදී එකඟතාවක්"
+    },
+    {
+      "url_hash": "f1c654cfdc4b80a5",
+      "url": "https://www.newswire.lk/2026/12/16/president-orders-urgent-steps-to-cut-poultry-and-egg-production-costs",
+      "title": "President orders urgent steps to cut poultry and egg production costs",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T20:23:19.263787+05:30",
+      "card_headline": "බිත්තර සහ කුකුළු මස් නිෂ්පාදන වියදම අඩු කිරීමට ජනපතිගෙන් කඩිනම් නියෝග"
+    },
+    {
+      "url_hash": "93ad8585087c21ea",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JcFg3UVk3emN4cUNjUkVPcUphT2hKMDZQcklKRUlkalFEQUFvRFowWDVfeEFCendwRFZicTZkTm5JdEV5c1hF",
+      "title": "Financial and tourism-related services drive Sri Lanka's services sector growth in November",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-16T20:24:23.355079+05:30",
+      "card_headline": "නොවැම්බර් මාසයේදී මූල්‍ය සහ සංචාරක සේවා අංශය ශ්‍රී ලංකාවේ වර්ධනයට මග පෙන්වයි"
     }
   ]
 }
