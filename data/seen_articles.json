@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3ca03a3d4af4b9d5",
-      "url": "http://island.lk/labour-unrest-spreads-as-unions-threaten-further-action",
-      "title": "Labour unrest spreads as unions threaten further action",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:31:07.783362+05:30"
-    },
-    {
       "url_hash": "023df05ac100139a",
       "url": "http://island.lk/world-carrom-champions-receive-warm-welcome-home",
       "title": "World Carrom Champions receive warm welcome home",
@@ -10881,6 +10874,13 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-16T10:04:05.898646+05:30",
       "card_headline": "ණය පැහැර හැරීමේ නඩුවෙන් ශ්‍රී ලංකාවට එරෙහිව ඩොලර් මිලියන 370ක තීන්දුවක්"
+    },
+    {
+      "url_hash": "d8d605e0c6aa7a48",
+      "url": "https://www.newswire.lk/2026/12/16/sri-lankas-high-commissioner-designate-to-canada-presents-preliminary-credentials",
+      "title": "Sri Lanka’s High Commissioner-designate to Canada presents preliminary credentials",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T10:16:13.721685+05:30"
     }
   ]
 }
