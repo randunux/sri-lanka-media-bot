@@ -1,83 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a68e3d831ede48be",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T17:17:31.653345+05:30"
-    },
-    {
-      "url_hash": "9dcbfdc5966f6c38",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T17:18:15.568532+05:30"
-    },
-    {
-      "url_hash": "cc5b36154edf42e8",
-      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o",
-      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T17:21:29.663008+05:30"
-    },
-    {
-      "url_hash": "9c852bc0e6d8d760",
-      "url": "https://hiru.lk/dGp2v5",
-      "title": "ඕස්ට්‍රේලියාවේ අධිකරණ දෙපාර්තමේන්තුවේ දත්ත ආරක්ෂාව කඩවීමට හේතුව මානව අත්වැරදීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T17:30:50.856991+05:30"
-    },
-    {
-      "url_hash": "eb5dded054c30066",
-      "url": "https://hiru.lk/WCvYt6",
-      "title": "තණමල්විල මාරක අනතුරකින් සිසුවියක් මරුට: 7කට තුවාල",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T17:31:14.199187+05:30"
-    },
-    {
-      "url_hash": "33c376cc030d14c2",
-      "url": "https://dailynews.lk/2026/12/10/breaking-news/1056259/pm-addresses-salary-and-administrative-issues-in-education-sector",
-      "title": "PM Addresses Salary and Administrative Issues in Education Sector",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T17:31:33.849678+05:30"
-    },
-    {
-      "url_hash": "d67c40b4e049b106",
-      "url": "https://dailynews.lk/2026/12/10/local/1056246/sri-lanka-committed-to-transforming-vocational-education-says-pm",
-      "title": "Sri Lanka committed to transforming vocational education, says PM",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T17:45:46.878096+05:30"
-    },
-    {
-      "url_hash": "02eb35e9b1b57686",
-      "url": "https://hiru.lk/S8QrFq",
-      "title": "සිංගප්පූරුවේ චැංගි ගුවන්තොටුපොළට සයිබර් ප්‍රහාරයක් – මගීන් ලක්ෂ 17කගේ පෞද්ගලික දත්ත සොරාගැනේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T17:45:46.884401+05:30"
-    },
-    {
-      "url_hash": "0d5aa79013b568c7",
-      "url": "https://dailynews.lk/2026/12/10/local/1056265/mas-holdings-restructures-sri-lankan-operations-amid-global-apparel-market-challenges",
-      "title": "MAS Holdings restructures Sri Lankan operations amid global apparel market challenges",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T17:45:46.891947+05:30"
-    },
-    {
-      "url_hash": "bb41074232fdea5f",
-      "url": "https://www.newswire.lk/2026/12/10/11-year-old-girl-killed-9-injured-in-thanamalwila-accident",
-      "title": "11-year-old girl killed, 9 injured in Thanamalwila accident",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T17:46:08.238945+05:30"
-    },
-    {
-      "url_hash": "99e2c8391acd4879",
-      "url": "https://www.newswire.lk/2026/12/10/navy-extends-public-viewing-of-warships-new-dates-and-times-announced",
-      "title": "Navy extends public viewing of warships: New dates and times announced",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T18:00:53.723391+05:30"
-    },
-    {
       "url_hash": "860c8973bee79cbf",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmtyR2d1OUFxMk1RaWk2OUZrNF93Ym1HRHRjTjdCTEJEQ2FWME9RY0ljd1p6NjFjU2VCbzdPX2lzSDQ0U2NZNVZwcll3NFdidjF0aDltNWtJS2lBUlhJWGtjSWdrRGdWd2JvZUwtdURsVkk1dGsyVTF1SjVnalI0Nk40cVlxTFRZaVFjcmE1UUlSZTZXVXpXcGpjRVJpeXZ3NHpieVJiNWxwVGluSVRKdS04aHFYT09FMFBWSTlYeXQ0SWhwb2c",
       "title": "Motorsport: SpeedBay to host Sri Lanka’s first-ever SWS 24-Hour Endurance Challenge",
@@ -10916,6 +10839,84 @@
       "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
       "source_name": "BBC World News",
       "seen_at": "2026-12-17T01:00:58.747450+05:30"
+    },
+    {
+      "url_hash": "4d1b1661c09a71c5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN09xbURKQmR5TVNTcVhnRGwxLXZGeDZrcmUwRHhIUFlLRllkdWxobUszMUlJb1ZORXhSMVpORTJvdTFIMDBjSUR0Zmtkc2M3TTgxYVJlWmE4cTktbDdZVVhoUFh4RjE1S2ZzU1ZzSDBBSVBkbHJhSUxCcWNRUmNCUWRmeGhOQ21yVDNoNF9tRjdvQnk3MUVV",
+      "title": "Harsha hits back at President AKD over economist remarks",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-17T02:01:00.341001+05:30"
+    },
+    {
+      "url_hash": "65082942fb6f47ab",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VMlFWdWRDOWxmVEZqdUtMS3VvV2VXX3huYUVGbHpISVF2eTRodXA3RnhjMndxTkl4RG1BdWg2b0U3QkxicUM0",
+      "title": "Education must produce responsible, skilled and compassionate citizens: PM Harini",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T02:01:00.359073+05:30"
+    },
+    {
+      "url_hash": "21c32c5e589de5ad",
+      "url": "https://dailynews.lk/2026/12/17/business/1057612/govt-pledges-support-to-expand-colombo-dockyards-shipbuilding-capacity",
+      "title": "Govt pledges support to expand Colombo Dockyard’s shipbuilding capacity",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T02:01:00.376054+05:30"
+    },
+    {
+      "url_hash": "c7a503f51df8c5b9",
+      "url": "https://www.newswire.lk/2026/12/17/two-rare-sri-lankan-leopard-cubs-born-at-uk-wildlife-reserve",
+      "title": "Two rare Sri Lankan leopard cubs born at UK wildlife reserve",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T02:01:00.394079+05:30"
+    },
+    {
+      "url_hash": "4a2180d44395e4f3",
+      "url": "https://dailynews.lk/2026/12/17/business/1057613/ansell-opens-global-talent-excellence-hub-at-port-city-colombo",
+      "title": "Ansell opens global Talent Excellence Hub at Port City Colombo",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T02:01:00.412258+05:30"
+    },
+    {
+      "url_hash": "636198e4b976d52b",
+      "url": "https://www.newswire.lk/2026/12/16/lakshapathi-vs-jeewitheta-kotiyak-court-rejects-eaps-application",
+      "title": "‘Lakshapathi’ vs ‘Jeewitheta Kotiyak’: Court rejects EAP’s application",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T02:01:00.430313+05:30"
+    },
+    {
+      "url_hash": "5f73889ae59f1987",
+      "url": "https://dailynews.lk/2026/12/17/sports/1057758/wellalages-94-fails-to-stop-india-from-levelling-series",
+      "title": "Wellalage’s 94* fails to stop India from levelling series",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T02:01:00.448459+05:30"
+    },
+    {
+      "url_hash": "769a0e5414b028b0",
+      "url": "https://dailynews.lk/2026/12/17/features/1057693/corruption-under-spotlight",
+      "title": "Corruption under spotlight",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T02:01:00.466355+05:30"
+    },
+    {
+      "url_hash": "20d4a35d49ba1711",
+      "url": "https://dailynews.lk/2026/12/17/sports/1057779/limansa-82-steers-sri-lanka-past-nepal-into-semis",
+      "title": "Limansa (82*) steers Sri Lanka past Nepal into semis",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T02:01:00.484693+05:30"
+    },
+    {
+      "url_hash": "fc0fb929f092a9e9",
+      "url": "https://dailynews.lk/2026/12/17/general-opinion/1057685/new-political-culture-needs-to-face-old-wounds",
+      "title": "New political culture needs to face old wounds",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T02:01:00.502611+05:30"
+    },
+    {
+      "url_hash": "cab7f2790091de58",
+      "url": "https://dailynews.lk/2026/12/17/local/1057650/public-warned-of-ai-powered-online-shopping-scams",
+      "title": "Public warned of AI-Powered online shopping scams",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T02:01:23.507580+05:30",
+      "card_headline": "කෘත්‍රිම බුද්ධිය භාවිතයෙන් සිදු කෙරෙන මාර්ගගත අන්තර්ජාල වංචා ගැන ශ්‍රී ලංකා CERT දැඩි අනතුරු ඇඟවීමක් කරයි"
     }
   ]
 }
