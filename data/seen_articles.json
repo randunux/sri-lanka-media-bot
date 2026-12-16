@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a66c51e232f7f034",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmZkUHd0VTNnSkpNTFlxRWVIZ2xCNHFWamEwaFBPYnhRTUZLYlRaZ1lZNnZpem4wYTlpSDM2b3M5Q2Y1ZDVHMjc3cjBPdDZDeXY4OEhEM2V3ZHVvaWlLWDRZVW9wcWozX3l1QzVmNWY0dmMxQm8zNENWQ1ZQNHFpSFYyOEgzOHdx",
-      "title": "Sri Lanka, Nepal, Philippines, Hungary: Chief Justice Impeachments in Broken Democracies",
-      "source_name": "조선일보",
-      "seen_at": "2026-12-10T02:00:50.908822+05:30"
-    },
-    {
-      "url_hash": "85910a5f6903a06b",
-      "url": "https://dailynews.lk/2026/12/10/business/1056023/edb-guides-trincomalee-farmers-towards-value-added-organic-exports",
-      "title": "EDB guides Trincomalee farmers towards value-added organic exports",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T02:00:50.912605+05:30"
-    },
-    {
       "url_hash": "d1f13f97a617b44d",
       "url": "https://dailynews.lk/2026/12/10/world/1056140/houthis-hit-saudi-arabias-kingdom-tower-13-injured",
       "title": "Houthis hit Saudi Arabia’s Kingdom Tower, 13 injured",
@@ -10866,6 +10852,21 @@
       "title": "Pathum Nissanka signs three-year PSL deal with Karachi Kings",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-16T07:16:17.459856+05:30"
+    },
+    {
+      "url_hash": "70833719da61f458",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-16T07:31:25.535793+05:30"
+    },
+    {
+      "url_hash": "0f186aa9e69895b6",
+      "url": "https://hiru.lk/CmMKz6",
+      "title": "තමන් මියගිය බවට ව්‍යාජ මරණ සහතිකයක් සැකසූ පුද්ගලයෙකු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T07:31:39.960127+05:30",
+      "card_headline": "තමන් මියගිය බවට ව්‍යාජ මරණ සහතිකයක් සකස් කළ පුද්ගලයෙකු අත්අඩංගුවට"
     }
   ]
 }
