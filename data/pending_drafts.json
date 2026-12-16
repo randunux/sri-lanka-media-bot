@@ -1370,15 +1370,13 @@
       "text_message_id": 1144
     },
     "1eb395a5": {
+      "draft_id": "1eb395a5",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122115868353558064",
       "title": "Police warn of 2 major banking scams targeting Sri Lankans after 17 complaints in Kandy",
       "summary": "Police warn of 2 major banking scams targeting Sri Lankans after 17 complaints in Kandy Newswire",
       "source_name": "Newswire",
       "category": "local_news",
-      "color_preset": "breaking",
-      "card_headline": "මහනුවරින් පැමිණිලි 17ක්: **බැංකු ජාවාරම් 2ක්** ගැන පොලිසියෙන් හදිසි අනතුරු ඇඟවීමක්",
-      "facebook_post": "මහනුවර ප්‍රදේශයෙන් පමණක් පැමිණිලි 17ක් වාර්තා වීමත් සමඟ, ශ්‍රී ලාංකිකයන්ගේ බැංකු ගිණුම් ඉලක්ක කරගනිමින් ක්‍රියාත්මක වන ප්‍රධාන සංවිධානාත්මක ජාවාරම් දෙකක් (Scams) පිළිබඳව පොලිසිය මහජනතාව වෙත හදිසි අනතුරු ඇඟවීමක් නිකුත් කර තිබේ.\n\nමෙම ජාවාරම්කරුවන් බැංකු නිලධාරීන් ලෙස පෙනී සිටිමින් මුදල් හා පෞද්ගලික දත්ත පැහැර ගැනීමට කටයුතු කරන බවට තොරතුරු අනාවරණය වී ඇත. ඒ අනුව, තමන් වෙත පැමිණෙන නොදන්නා දුරකථන ඇමතුම්, SMS පණිවුඩ හෝ OTP (One-Time Password) අංක කිසිදු හේතුවක් මත වෙනත් පාර්ශ්වයන් වෙත ලබා නොදෙන ලෙසත්, යම් සැකකටයුතු සිදුවීමක් වාර්තා වුවහොත් වහාම ළඟම ඇති පොලිස් ස්ථානයට දැනුම් දෙන ලෙසත් පොලිස් මූලස්ථානය ජනතාවගෙන් ඉල්ලා සිටියි.",
-      "caption": "මහනුවර ප්‍රදේශයෙන් පමණක් පැමිණිලි 17ක් වාර්තා වීමත් සමඟ, ශ්‍රී ලාංකිකයන්ගේ බැංකු ගිණුම් ඉලක්ක කරගනිමින් ක්‍රියාත්මක වන ප්‍රධාන සංවිධානාත්මක ජාවාරම් දෙකක් (Scams) පිළිබඳව පොලිසිය මහජනතාව වෙත හදිසි අනතුරු ඇඟවීමක් නිකුත් කර තිබේ.\n\nමෙම ජාවාරම්කරුවන් බැංකු නිලධාරීන් ලෙස පෙනී සිටිමින් මුදල් හා පෞද්ගලික දත්ත පැහැර ගැනීමට කටයුතු කරන බවට තොරතුරු අනාවරණය වී ඇත. ඒ අනුව, තමන් වෙත පැමිණෙන නොදන්නා දුරකථන ඇමතුම්, SMS පණිවුඩ හෝ OTP (One-Time Password) අංක කිසිදු හේතුවක් මත වෙනත් පාර්ශ්වයන් වෙත ලබා නොදෙන ලෙසත්, යම් සැකකටයුතු සිදුවීමක් වාර්තා වුවහොත් වහාම ළඟම ඇති පොලිස් ස්ථානයට දැනුම් දෙන ලෙසත් පොලිස් මූලස්ථානය ජනතාවගෙන් ඉල්ලා සිටියි.\n\n#BankingScam #KandyNews #SriLankaPolice #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://upload.wikimedia.org/wikipedia/commons/d/de/Pol.sri_lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/The_Kingsbury_Hotel.JPG/1280px-The_Kingsbury_Hotel.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1386,15 +1384,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka Police",
-      "unsplash_query": "cyber crime banking",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "Financial scams directly affect ordinary citizens' hard-earned savings, making urgent public awareness critical.",
-      "draft_id": "1eb395a5",
-      "created_at": "2026-12-16T09:32:30.912615+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1145,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBHlrIg1ZR59tWAaDV4M0o3XydX2_4wACUhZrGzcTEFWVY1jI6beGYQEAAwIAA3cAAz0E",
-      "text_message_id": 1146
+      "unsplash_query": "cyber crime banking"
     }
   }
 }
