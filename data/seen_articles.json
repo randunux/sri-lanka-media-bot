@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "54d0a47eabd6a152",
-      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
-      "title": "Nigeria demands justice after citizen is shot dead by South African police",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T15:46:03.806396+05:30"
-    },
-    {
-      "url_hash": "a0e3d0ebaf54ed28",
-      "url": "https://www.newswire.lk/2026/12/10/parliamentary-committee-hears-proposals-for-electoral-reforms",
-      "title": "Parliamentary committee hears proposals for electoral reforms",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T16:00:50.031497+05:30"
-    },
-    {
-      "url_hash": "8535fbdb0cabe33b",
-      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
-      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T16:00:50.037726+05:30"
-    },
-    {
       "url_hash": "ca57e74b79f26e2b",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZR1czWnhfMGxYZmg5clUyTXdqMG5JNlY5RlgzcDhwcTdoY2RabGtmRmVnZ290VGdkc2Y1RHJLOHk0Mmp2LWtB",
       "title": "‘India series especially important before World Cup’: Chameera backs Sri Lanka to challenge hosts",
@@ -10910,6 +10889,27 @@
       "source_name": "Sri Lanka",
       "seen_at": "2026-12-16T21:06:50.693429+05:30",
       "card_headline": "මන්ත්‍රී කෞෂල්‍යට එරෙහි වරප්‍රසාද විමර්ශනය කල් තැබීමට කාරක සභාව තීරණය කරයි"
+    },
+    {
+      "url_hash": "af70de4c2febad5f",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BTFI2MHZJRGxWZmFNSG9YRGdkZm5NSHB2VzFHX1B1bUN3Szd6UFRTVm9kUjJlYUtOZEU4bXhTNlcyLVJHLXM0ZXI2dzRrNUdWMW1XVTg4Vzl1aWtXTzItcDlxN3V5NlhYQXExVQ",
+      "title": "- - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-16T21:15:53.893698+05:30"
+    },
+    {
+      "url_hash": "2afc0fa84a67b63f",
+      "url": "https://dailynews.lk/2026/12/16/breaking-news/1057761/catherine-hosts-annual-royal-carol-service-at-westminster-abbey",
+      "title": "Catherine hosts annual royal carol service at Westminster Abbey",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T21:15:53.906490+05:30"
+    },
+    {
+      "url_hash": "8fb7355bbffc3539",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDVrT2tTeE9US21VczJGWjgwcE9Rc1VjaFJlSXdHMWtxOHFfWjZsV1RpaEFVZzdxVHAtanhSaFlhcl9DLXREV3FVeVBNRDBuNDhKbVpBbW1fZG9WdWhsV2Y1Q2NfOGYyc3Z6M1FuR2RQOVMwVEJiSUQ3SUlxODhTR1BlaFFhX0k5dDNmMHBGMU1FQQ",
+      "title": "Sri Lanka loses US$370 million debt battle in US court",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-16T21:21:46.851844+05:30"
     }
   ]
 }
