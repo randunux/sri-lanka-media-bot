@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b90e48d799d946a6",
-      "url": "https://www.newswire.lk/2026/12/09/ranil-should-also-be-held-accountable-if-keheliya-is-responsible-lawyer",
-      "title": "Ranil should also be held accountable if Keheliya is responsible: Lawyer",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T02:00:50.885928+05:30"
-    },
-    {
-      "url_hash": "8f66da4c4014f1e3",
-      "url": "https://dailynews.lk/2026/12/10/features/1056095/government-scores-abroad",
-      "title": "Government scores abroad",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T02:00:50.890095+05:30"
-    },
-    {
-      "url_hash": "1833a88d2303cd96",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkVLQzZrd2pHZkpLMEg2QjZTTHlJS1VIREd6RkNaMmRRYk9tUWc2WW1MTGdhZnFkbGRVQlBnTXJqXzQydkxwX2RGLWtnVy1EQXFWVWt5TXhZZ3pmLU9DMWlWS0xuUDNZWjJEQlgwXzREeWZKQVJWSmZyaUIzTjkyMlVrbkxNMnhILXplVjRJMi1SVF9pQk5FT3g5NGZDZlFvZ0JIcGJhRQ",
-      "title": "Sri Lanka signs Infosys deal for $100M national digital ID program",
-      "source_name": "Biometric Update",
-      "seen_at": "2026-12-10T02:00:50.893926+05:30"
-    },
-    {
-      "url_hash": "9b2a81fb2c52e5bb",
-      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T02:00:50.897630+05:30"
-    },
-    {
-      "url_hash": "a081f33234eea075",
-      "url": "https://www.newswire.lk/2026/12/09/kalubowitiyana-tea-factory-pays-record-rs-19-1-million-divided-to-treasury",
-      "title": "Kalubowitiyana Tea Factory pays record Rs. 19.1 million dividend to Treasury",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T02:00:50.901428+05:30"
-    },
-    {
       "url_hash": "2e418f77cde2ec68",
       "url": "https://dailynews.lk/2026/12/10/general-opinion/1056088/turning-awareness-into-action-to-end-gender-based-violence",
       "title": "Turning awareness into action to end gender-based violence",
@@ -10864,6 +10829,43 @@
       "title": "Govt. to obtain US$ 98 million ADB loan for Digital Economy Development Programme",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-16T06:31:09.183987+05:30"
+    },
+    {
+      "url_hash": "6bcc5bee52acfa3b",
+      "url": "https://hiru.lk/T86Jsp",
+      "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර දෙවැනි එක්දින තරගය අද",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T07:00:52.423710+05:30"
+    },
+    {
+      "url_hash": "cffd1e2ec4978110",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRUhBd3Z5bWxicTJWcjFCZ05qeFpzVDRvd3BodXpac1JyRHgyRlJVb045TU9WZXlWWFQ1TmthTlZUeUxyRllKNUNBZVhSVTFXZ3NGVlJuTHhQRkQ1WUdfS3N6dnlaWnVGX202OHpyc0hLS0ZBWERsRzhCTDljenBJb1dpcGZ6U2pSVC00eUh3MEtucmNHX0NFZTM2bjBxTDJkR2l0Rlo1VGljZw",
+      "title": "Algama fires superb 67 to seize Gold Division lead at Prima Junior Open",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-16T07:00:52.443063+05:30"
+    },
+    {
+      "url_hash": "de3a297a08f37aee",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjljSDZzNV93bjdoTWI4TnhLNTg5bVBpSXdtaDFsMTM0NHBnVGFKN1VBczlSNDcwN3NSVUhIQ2txd3hseHNqOWR2cVZpdVlOQW5GeG84dDE3OHVINmlkNV9RbndZR1JWMnBPVkF0TUdiV3MtRWIwa1FEZ3NEUmdPYlFsSnd1YWMwcHRaR3FLNlowQmNnUWxtTU5qWQ",
+      "title": "Namal gets bail in Airbus case, stays remanded over Krrish deal",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-16T07:00:52.460601+05:30"
+    },
+    {
+      "url_hash": "528c29225e615f13",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXFnRTdKZVhkM1BSU25QVXdkenRBU2JLMnpZVXhQak9tWnlwbUVtN0VMQ0xwOGJYSjBwcmg0Z1M1enVZY2ZpbFR4enBtZzNNVlBFYVJ6dVZ0UVZlVW5WdjBKbTBORHVBVzgyenBmcU1PM29CMFVoaHRRQmhzZGM4SG10YkszLWxadDJGR0Rab0xTTmZNWldFX3RybUR3anluV0dFS1hmUQ",
+      "title": "SriLankan to lean on State funds till 2030 despite expansion plan",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-16T07:01:13.200746+05:30",
+      "card_headline": "ව්‍යාප්ත කෙරුණද SriLankan Airlines 2030 දක්වාම රජයේ මුදල් මත යැපෙයි"
+    },
+    {
+      "url_hash": "79ace6a546b307ef",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUM1YjBPa1lramg3OTJaOThHLXV5Skh5NVlDRVNTSzFaU21KX0NBM1VCUDdHOWR3MHJLdG9KUEU3NTJGZXVWQUtmd0tPNGNGQ25wVVJQUVhYT05RcmgyVzNRdEJqd29mQmVXZ2JJeWpZbmhCUWZVVlFJdWQ5MFZTMVV3dWFGN1lrUXBJUllhMHIxOVlRekNNd0pldTVaQlZvdDk0UTU0MGc0a1JuT2xZXzFZXzlpcUVET1E",
+      "title": "EDB targets $ 2.5 b coconut exports by 2030 amid raw material supply constraints",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-16T07:01:24.975162+05:30",
+      "card_headline": "පොල් අපනයන ආදායම 2030 වන විට ඩොලර් බිලියන 2.5ක් දක්වා ඉහළ නැංවීමට EDB ඉලක්කයක්"
     }
   ]
 }
