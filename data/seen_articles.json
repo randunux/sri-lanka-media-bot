@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a85ad0e8520ffd9e",
-      "url": "http://island.lk/women-mps-cross-10-mark-for-first-time",
-      "title": "Women MPs cross 10% mark for first time",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:00:51.894487+05:30"
-    },
-    {
-      "url_hash": "bfdbe6217331edc2",
-      "url": "http://island.lk/exercise-is-medicine-move-more-live-longer-protect-your-heart",
-      "title": "Exercise is Medicine: Move more, live longer, protect your heart",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:00:51.899195+05:30"
-    },
-    {
-      "url_hash": "4c3f21365539e59a",
-      "url": "http://island.lk/nalin-turns-married-life-into-musical-comedy",
-      "title": "Nalin turns married life into musical comedy",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:00:51.903961+05:30"
-    },
-    {
-      "url_hash": "2fd9a45bdc5dd45e",
-      "url": "https://www.newswire.lk/2026/12/09/microfinance-borrowers-charged-interest-rates-of-up-to-400-survey-finds",
-      "title": "Microfinance borrowers charged interest rates of up to 400%, survey finds",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T06:01:46.056755+05:30"
-    },
-    {
-      "url_hash": "4657c5a90d9c505e",
-      "url": "https://www.newswire.lk/2026/12/09/copf-approves-rs-27-4-billion-in-supplementary-estimates",
-      "title": "COPF approves Rs.27.4 billion in supplementary estimates",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T06:01:57.397299+05:30"
-    },
-    {
       "url_hash": "05a5582a5bb3aaf9",
       "url": "http://island.lk/commonwealth-secretariat-scrutinises-sls-debt-management-reforms",
       "title": "Commonwealth Secretariat scrutinises SL’s debt management reforms",
@@ -10873,6 +10838,44 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-16T09:01:17.738038+05:30",
       "card_headline": "සිරිලිය නඩුවේ හිටපු ලේකම්වරිය රහස් ප්‍රකාශයක් ලබාදීමට මහේස්ත්‍රාත් හමුවට"
+    },
+    {
+      "url_hash": "c52dfa38d3a5ed1f",
+      "url": "https://hiru.lk/GH4kAz",
+      "title": "රජය විශ්වවිද්‍යාල අනධ්‍යන සේවකයන්ගෙන් පවා දැන් පළි ගන්නවා - විපක්ෂ නායක සජිත්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T09:15:47.491844+05:30"
+    },
+    {
+      "url_hash": "9fae096a8993dd4f",
+      "url": "https://www.newswire.lk/2026/12/16/man-arrested-for-faking-own-death-to-have-court-cases-closed",
+      "title": "Man arrested for faking own death to have court cases closed",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T09:15:47.523109+05:30"
+    },
+    {
+      "url_hash": "0e1c061a8b885840",
+      "url": "https://www.newswire.lk/2026/12/16/rs-4-87-billion-project-launched-to-replace-120-year-old-kelaniya-railway-bridge",
+      "title": "Rs. 4.87 billion project launched to replace 120-year-old Kelaniya railway bridge",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T09:16:09.413100+05:30",
+      "card_headline": "කැලණි ගඟ හරහා රුපියල් බිලියන 4.8ක නව දෙපථ දුම්රිය පාලමක වැඩ ඇරඹෙයි"
+    },
+    {
+      "url_hash": "665ec6c55c2bd669",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ncHN2ZFVmR1Rtblh5WFdzaGJMOExfZlo4OFFfcTVjQ0Jxd3ZNc2llUjdTNzRBa3VYNXhlQ1NKeVZOQmtPeEtv",
+      "title": "Sajith questions increased university admissions amid cuts to staff allowances and facilities",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-16T09:16:35.049841+05:30",
+      "card_headline": "විශ්වවිද්‍යාල දීමනා හා පහසුකම් කපමින් සිසුන් බඳවා ගැනීමට එරෙහිව සජිත්ගෙන් ප්‍රශ්න"
+    },
+    {
+      "url_hash": "6f0d5924837c76ed",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DV3V0VFZ1TFJGbkI4ZUNOaHJkaU4tNHFzTHJNdWJjN3hJTGtnRV9ITGUySGk2dUY3RHFSZWRobG55V004MzZB",
+      "title": "Government institutions to upgrade websites for AI-based public information service",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-16T09:16:46.333033+05:30",
+      "card_headline": "රාජ්‍ය ආයතනවල වෙබ් අඩවි නවීකරණයට AI තාක්ෂණය මත පදනම් වූ සේවාවක්"
     }
   ]
 }
