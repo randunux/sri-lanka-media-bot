@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5cc7a909ef2a59e1",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVBqc2U5MFVUdC1Ud1dhQ3Y5LXNFczV2aFhKVG8tTjdHVXMzQy1nT25VOEx3eTVUVFYyaVZhWXA2dDV2QXlWbm5WYXVMM19xTlpSTlZ6OS1xQVprN19tYkRaWlJPV3M0eHR5Z2RPUmRZcDV1VGhfdHhlZGZyUl80aWlQWmI5cTdodV9Hc3hHLU9HSWhVTF9YQURoNVRNVzc0ZGRmOG9iTzJnbFBVSGc",
-      "title": "CIABOC launches mobile platform for confidential corruption complaints",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T06:46:22.606568+05:30"
-    },
-    {
-      "url_hash": "16ab96ffa4eea77e",
-      "url": "https://hiru.lk/PHnFg5",
-      "title": "මෘදුකාංග දෝෂයකින් ජපානයේ ගුවන් ගමන් 100කට අධික සංඛ්‍යාවක් අවලංගු කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T07:00:54.083694+05:30"
-    },
-    {
-      "url_hash": "faf958d08a793867",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZlhOZUR1anp1d1N6VlJXcjBzUFZyN2lBQmZfRTdtclBlNHBpR2dtekRzQTQ1cm5lbkVWeU5UVzY0YVhNQjlub0U2VENoQ0REeldfYXN5TWotNkt2SkMxbEFpS01VTS0zcUdINGdoYV9uOTlSVnB2b3MzV1VCaE12cjlNU3RqNnE1LU1hQll2ekdJcVpTTWc",
-      "title": "Informal lenders charging 100%-400% interest, CoPF told",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T07:01:12.481594+05:30"
-    },
-    {
-      "url_hash": "e0d695353d12ea9c",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEJTU2p2MFZXYTVzOVNvYnZwbkJCUmMwT25BZ0gzQVJYRms2dzNCbFl5dG0xSDU2SWNXMmZ6bzEwUEtTWGZYMXEwT3dKbEY4b3UyNTdPNjZxckhhVzNBSVlRN212dkpuc1VMRGZucVpvTDQ0MTN5Z1BfRHdVM3hBbWpXR1d2d3NJTDRlUXdqdVRjOTRpV1JqZl85MA",
-      "title": "Cargills appoints Indira Malwatte as Co-Deputy Chairperson",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T07:15:53.720967+05:30"
-    },
-    {
-      "url_hash": "23783f1bbfb37646",
-      "url": "https://www.newswire.lk/2026/12/10/new-bia-domestic-terminal-upgrades-to-sigiriya-and-china-bay-airports-announced",
-      "title": "New BIA domestic terminal, upgrades to Sigiriya and China Bay airports announced",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T07:17:09.655550+05:30"
-    },
-    {
       "url_hash": "f31f59bb4d4b2f7c",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2VMc2ZNamV6Sk1FYVdSMUpXcTNZaDhZeWh6YmJmV29LRk9BbFdpdThXVTdKRm5PejMxX09jcl9vNWxoRkdFSU9ueVdfQ2xxN19xTnVKeGhIZERfVUxuLWpYQ3RCWTh1V3NvYWRrMS10WHljTlJ0WHlYLUhDWnJvVGZKRDQxVWVQemhsYTM2aU5wU3BsM0E",
       "title": "CSE ends down 0.4%, dips below 21,000 points",
@@ -10882,6 +10847,43 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-16T10:31:33.075693+05:30",
       "card_headline": "කොළඹ කොටුවේ ඉඩම් ගනුදෙනුවකට අදාළව රුපියල් මිලියන 7ක අල්ලසක් ගැනීමේ චෝදනාවට නාලක ගවා රක්ෂිත බන්ධනාගාරයට"
+    },
+    {
+      "url_hash": "74f1503c67da0b3c",
+      "url": "https://www.newswire.lk/2026/12/16/another-blow-for-ipl-liam-livingstone-retires-ahead-of-auction",
+      "title": "Another blow for IPL: Liam Livingstone retires ahead of auction",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T10:45:57.171912+05:30"
+    },
+    {
+      "url_hash": "80fe668bff2f4ca6",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVZVNXY3TTVWM3FCcVJ3b0RLNG9SV2hodkxxclJzVkhOaEVIV082d3BNX2V1bWQ3TWVMSlg1YTdiZG1FbXN2MUxURVlEVHNkai03MERkZnVJWk5OZjE5QUZkUEhtN1g4MDJlUlhmOFNXMFBTVm4xVGYybHZTdTVobFZCMGNZUHl4cl9ETDYwY0ZjY1gxa2JMM3QwcWNfaklxZUdnNDVTUHN0d3JvQUVR",
+      "title": "Sri Lankan troops decorated in Haiti despite unresolved child abuse scandal",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-16T10:45:57.189540+05:30"
+    },
+    {
+      "url_hash": "fbd55a66819cf2cc",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xbl8taHpOb2lTUjlBREdxVnlkckJaS2JmNXpyNEZNQVVwcllNZlZFUGlWc2dwclc5WUVDbm1kSzFUeTFxdjZV",
+      "title": "Rs. 100,000 compensation approved for each hectare of damaged farmland",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-16T10:46:19.255674+05:30"
+    },
+    {
+      "url_hash": "a3f8b58187dea2f3",
+      "url": "https://www.newswire.lk/2026/12/16/father-arrested-over-alleged-assault-of-two-and-a-half-year-old-daughter-in-chilaw",
+      "title": "Father arrested over alleged assault of two-and-a-half-year-old daughter in Chilaw",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T10:46:39.828240+05:30",
+      "card_headline": "ප්‍රචණ්ඩ ලෙස පහරකෑමට ලක් වූ දෙකහමාරක දරුවාගේ පියා පුත්තලමේදී අඩස්සියට"
+    },
+    {
+      "url_hash": "b9761c2e028a41e6",
+      "url": "https://hiru.lk/cQY7r2",
+      "title": "2027 ජාත්‍යන්තර තේ සමුළුවේ සත්කාරකත්වය ශ්‍රී ලංකාවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T10:46:58.343151+05:30",
+      "card_headline": "ගෝලීය කෘෂිකාර්මික ක්ෂේත්‍රයේ දැවැන්ත ජයග්‍රහණයක්: 2027 ජාත්‍යන්තර තේ සමුළුවේ සත්කාරකත්වය ශ්‍රී ලංකාවට"
     }
   ]
 }

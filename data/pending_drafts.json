@@ -1,39 +1,5 @@
 {
   "drafts": {
-    "9eb8c171": {
-      "draft_id": "9eb8c171",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122115596703558064",
-      "title": "18th IMF Bailout or Economic Independence? Sri Lanka President Sets 14-Day Countdown",
-      "summary": "18th IMF Bailout or Economic Independence? Sri Lanka President Sets 14-Day Countdown Newsfirst.",
-      "source_name": "Newsfirst.",
-      "category": "politics",
-      "photo_candidates": [
-        "https://upload.wikimedia.org/wikipedia/commons/b/be/Dissanayake_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://upload.wikimedia.org/wikipedia/commons/1/19/Anura_Kumara_Dissanayake_in_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Anura_Kumara_Dissanayake_at_a_Gathering_in_Homagama%2C_Pitipana_%282025%29.jpg/1280px-Anura_Kumara_Dissanayake_at_a_Gathering_in_Homagama%2C_Pitipana_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "Anura Kumara Dissanayake",
-      "topic_query": "Sri Lanka IMF",
-      "unsplash_query": "sri lanka economy"
-    },
-    "4e0dd764": {
-      "draft_id": "4e0dd764",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122115596859558064",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "source_name": "BBC World News",
-      "category": "world_news",
-      "photo_candidates": [
-        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/a/a0/John_Mahama_in_South_Korea_2026.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://pixabay.com/get/g704951edf36dd8a897db8bc042974b8c126264f0c7a0b67582de4a67236a2163281f2db27539ee18fc4b577b67edbbb33744db63ea0493245cf0aea2b8901aae_1280.jpg"
-      ],
-      "person_query": "John Mahama",
-      "topic_query": "Ghana Parliament",
-      "unsplash_query": "Ghana flag protest"
-    },
     "f0d493b1": {
       "draft_id": "f0d493b1",
       "page": "voj",
@@ -1345,6 +1311,60 @@
       "person_query": "Nalaka Godahewa",
       "topic_query": "Colombo Fort",
       "unsplash_query": "sri lanka court"
+    },
+    "ce7a2434": {
+      "page": "voj",
+      "title": "Father arrested over alleged assault of two-and-a-half-year-old daughter in Chilaw",
+      "summary": "By Newswire Editorial A 33-year-old man has been arrested by the Chilaw Police over the alleged assault and cruelty inflicted Continue Reading The post Father arrested over alleged assault of two-and-a-half-year-old daughter in Chilaw appeared first on Newswire .",
+      "source_name": "NewsWire (Local)",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "ප්‍රචණ්ඩ ලෙස පහරකෑමට ලක් වූ **දෙකහමාරක දරුවාගේ පියා** පුත්තලමේදී අඩස්සියට",
+      "facebook_post": "විදෙස්ගතව සිටින මව සමඟ ඇති වූ ආරවුලක් දුරදිග යෑමෙන් සිය වයස අවුරුදු දෙකාරක දැරියට ර ලෙස පහරදී තුවාල සිදුකළ 33 හැරිදි පියෙකු පුත්තලම සහ වනාතවිල්ලුව ප්‍රදේශවලදී පුත්තලම පොලිසිය විසින් අත්අඩංගුවට ගෙන තිබේ. දැරියගේ මුහුණට බරපතළ තුවාල සිදුව ඇති අතර, ඇය මේ වන විට පුත්තලම මූලික රෝහලේ වෛද්‍ය අධීක්ෂණය යටතේ ආරක්ෂිතව පසුවේ.\n\nපොලිසිය පවසන පරිදි, සැකකරු පසුගිය 13 වැනි දින රාත්‍රියේ දෙුරුඔය ප්‍රදේශයේ පිහිටි දැරියගේ මිත්තණියගේ නිවසට ගොස් දරුවා බලහත්කාරයෙන් රැගෙන ගොස් ඇත. පසුව පහරකෑමට ලක් වූ දරුවාගේ වීඩියෝ පටයක් විදෙස්ගත මව විසින් මිත්තණිය වෙත WhatsApp හරහා එවීමත් සමඟ මෙම අමානුෂික ක්‍රියාව අනාවරණය වී තිබේ. 15 වැනි දින සැකකරු විසින් දරුවාව පුත්තලමේ පිහිටි සිය මවට භාර දීමෙන් පසු, ඔවුන් දරුවාව පුත්තලම පොලිස් ස්ථානයට රැගෙනවිස් රෝහල්ගත කර ඇත. අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිත සැකකරු සම්බන්ධයෙන් වැඩිදුර පරීක්ෂණ පොලිසිය විසින් ක්‍රියාත්මක කරනු ලබයි.",
+      "caption": "විදෙස්ගතව සිටින මව සමඟ ඇති වූ ආරවුලක් දුරදිග යෑමෙන් සිය වයස අවුරුදු දෙකාරක දැරියට ර ලෙස පහරදී තුවාල සිදුකළ 33 හැරිදි පියෙකු පුත්තලම සහ වනාතවිල්ලුව ප්‍රදේශවලදී පුත්තලම පොලිසිය විසින් අත්අඩංගුවට ගෙන තිබේ. දැරියගේ මුහුණට බරපතළ තුවාල සිදුව ඇති අතර, ඇය මේ වන විට පුත්තලම මූලික රෝහලේ වෛද්‍ය අධීක්ෂණය යටතේ ආරක්ෂිතව පසුවේ.\n\nපොලිසිය පවසන පරිදි, සැකකරු පසුගිය 13 වැනි දින රාත්‍රියේ දෙුරුඔය ප්‍රදේශයේ පිහිටි දැරියගේ මිත්තණියගේ නිවසට ගොස් දරුවා බලහත්කාරයෙන් රැගෙන ගොස් ඇත. පසුව පහරකෑමට ලක් වූ දරුවාගේ වීඩියෝ පටයක් විදෙස්ගත මව විසින් මිත්තණිය වෙත WhatsApp හරහා එවීමත් සමඟ මෙම අමානුෂික ක්‍රියාව අනාවරණය වී තිබේ. 15 වැනි දින සැකකරු විසින් දරුවාව පුත්තලමේ පිහිටි සිය මවට භාර දීමෙන් පසු, ඔවුන් දරුවාව පුත්තලම පොලිස් ස්ථානයට රැගෙනවිස් රෝහල්ගත කර ඇත. අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිත සැකකරු සම්බන්ධයෙන් වැඩිදුර පරීක්ෂණ පොලිසිය විසින් ක්‍රියාත්මක කරනු ලබයි.\n\n#ChildAbuseLK #ChilawPolice #SriLankaNews #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://www.newswire.lk/wp-content/uploads/2026/12/Child-assault-chillaw.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vijaya_kumaratunga_Death_scene.jpg/1280px-Vijaya_kumaratunga_Death_scene.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/The_Kingsbury_Hotel.JPG/1280px-The_Kingsbury_Hotel.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Chilaw Police Station",
+      "unsplash_query": "child protection sri lanka",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "දෙමාපියන්ගේ පෞද්ගලික ආරවුල් නිසා අහිංසක දරුවන් අතිශය අමාරු තත්ත්වයන්ට හා හිංසාවන්ට ලක්වීම සම්බන්ධයෙන් සමාජයේ දැඩි අවධානය යොමු විය යුතුය.",
+      "draft_id": "ce7a2434",
+      "created_at": "2026-12-16T10:46:35.855893+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1157,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBIVrIh62w4c3opia9GgJpmy1S1S7QQACexZrGzcTEFVa_NntVN-pxwEAAwIAA3cAAz0E",
+      "text_message_id": 1158
+    },
+    "1a9fc6ed": {
+      "page": "voj",
+      "title": "2027 ජාත්‍යන්තර තේ සමුළුවේ සත්කාරකත්වය ශ්‍රී ලංකාවට",
+      "summary": "2027 ජාත්‍යන්තර තේ සමුළුවේ සත්කාරකත්වය ශ්‍රී ලංකාවට Read more >> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
+      "source_name": "Hiru News",
+      "category": "business",
+      "color_preset": "positive",
+      "card_headline": "ගෝලීය කෘෂිකාර්මික ක්ෂේත්‍රයේ දැවැන්ත ජයග්‍රහණයක්: **2027 ජාත්‍යන්තර තේ සමුළුවේ** සත්කාරකත්වය ශ්‍රී ලංකාවට",
+      "facebook_post": "ශ්‍රී ලංකාවේ තේ කර්මාන්ත ඉතිහාසයේ සුවිශේෂී ලකුක් සනිටුහන් කරමින්, 2027 ජාත්‍යන්තර තේ සමුළුවේ සත්කාරකත්වය දිනා ගැනීමට ශ්‍රී ලංකාව සමත්ව තිබේ. ලෝක තේ නිෂ්පාදනයේ සහ අපනයනයේ ප්‍රමුඛ පෙළේ නාමයක් දරන මෙරටට මෙම ජාත්‍යන්තර අවස්ථාව හිමිවීම තුළින්, ලෝක වෙළෙඳපොළ තුළ ලංකා තේ (Ceylon Tea) සන්නාමය තවත් ශක්තිමත් වනු ඇතැයි අපේක්ෂා කෙරේ. මෙම සමුළුව හරහා ගෝලීය තේ විශේෂඥයින්, ආයෝජකයින් සහ ව්‍යාපාරිකයින් රැසක් මෙරටට ගෙන්වා ගැනීමටත්, දේශීය තේ අපනයන ක්ෂේත්‍රයට නවීන තාක්ෂණය හා වෙළෙඳපොළ අවස්ථා පුළුල් කර ගැනීමටත් රජය සහ කර්මාන්ත ක්ෂේත්‍රයේ ප්‍රධානීන් මේ වන විටත් සූදානම් වෙමින් සිටියි.",
+      "caption": "ශ්‍රී ලංකාවේ තේ කර්මාන්ත ඉතිහාසයේ සුවිශේෂී ලකුක් සනිටුහන් කරමින්, 2027 ජාත්‍යන්තර තේ සමුළුවේ සත්කාරකත්වය දිනා ගැනීමට ශ්‍රී ලංකාව සමත්ව තිබේ. ලෝක තේ නිෂ්පාදනයේ සහ අපනයනයේ ප්‍රමුඛ පෙළේ නාමයක් දරන මෙරටට මෙම ජාත්‍යන්තර අවස්ථාව හිමිවීම තුළින්, ලෝක වෙළෙඳපොළ තුළ ලංකා තේ (Ceylon Tea) සන්නාමය තවත් ශක්තිමත් වනු ඇතැයි අපේක්ෂා කෙරේ. මෙම සමුළුව හරහා ගෝලීය තේ විශේෂඥයින්, ආයෝජකයින් සහ ව්‍යාපාරිකයින් රැසක් මෙරටට ගෙන්වා ගැනීමටත්, දේශීය තේ අපනයන ක්ෂේත්‍රයට නවීන තාක්ෂණය හා වෙළෙඳපොළ අවස්ථා පුළුල් කර ගැනීමටත් රජය සහ කර්මාන්ත ක්ෂේත්‍රයේ ප්‍රධානීන් මේ වන විටත් සූදානම් වෙමින් සිටියි.\n\n#SriLankaTea #CeylonTea #GlobalTeaSummit2027 #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/ed/James_Taylor_1894.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tea_plantation_Haputale.jpg/1280px-Tea_plantation_Haputale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://pixabay.com/get/g1d0cbbf6b0956128e112020fbb1394154759e435799138bee0027139c9f4b81bc1ba90adc5c01adebb325b985d915de94dad8c16da49bfc0c63eef39039d3276_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "Ceylon Tea plantation",
+      "unsplash_query": "sri lanka tea plantation",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "මෙරට තේ කර්මාන්තයට සහ ආර්ථිකයට නව ජවයක් ගෙන දෙන ජාත්‍යන්තර සත්කාරකත්වයක් වීම.",
+      "draft_id": "1a9fc6ed",
+      "created_at": "2026-12-16T10:46:54.989285+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1159,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBIdrIh7Jf5YDVBe0LMnjQqGiMOIeOAACfBZrGzcTEFWRP0lz4mwmpgEAAwIAA3cAAz0E",
+      "text_message_id": 1160
     }
   }
 }
