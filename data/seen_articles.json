@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b5107b9d0c5da947",
-      "url": "https://dailynews.lk/2026/12/10/sports/1056181/chameera-awarded-ceat-t20-bowler-of-the-year",
-      "title": "Chameera awarded CEAT T20 Bowler of the Year",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T02:00:50.931442+05:30"
-    },
-    {
-      "url_hash": "b7710124815f3ce5",
-      "url": "https://dailynews.lk/2026/12/10/business/1056022/top-exporters-honoured-at-28th-presidential-export-awards",
-      "title": "Top exporters honoured at 28th Presidential Export Awards",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T02:00:50.935109+05:30"
-    },
-    {
       "url_hash": "9a040a6e057a47e8",
       "url": "https://dailynews.lk/2026/12/10/business/1056021/adb-provides-us100-mn-to-transform-sri-lankas-agriculture-sector",
       "title": "ADB provides US$100 Mn to transform Sri Lanka’s agriculture sector",
@@ -10869,6 +10855,22 @@
       "source_name": "Upstream Online",
       "seen_at": "2026-12-16T07:48:38.251074+05:30",
       "card_headline": "මුහුදු තීරයේ ඛනිජ තෙල් ගවේෂණ ලංසු කැඳවීමේ කාලය දීර්ඝ කෙරේ"
+    },
+    {
+      "url_hash": "6e4ae39ad62f6b94",
+      "url": "https://hiru.lk/R5rkV9",
+      "title": "රිය අනතුරක් පිටුපස සැඟවුණු ඝාතනයක් ගැන පොලිසියෙන් අනාවරණයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T08:03:36.932399+05:30",
+      "card_headline": "සාමාන්‍ය රිය අනතුරක් පිටුපස සැඟවුණු ඝාතනයක් තිබූ බව පොලිසිය හෙළිකරයි"
+    },
+    {
+      "url_hash": "08dce9422c445e08",
+      "url": "https://hiru.lk/dc7H4n",
+      "title": "අධික වර්ෂාවෙන් හානි වූ වගාබිම් සඳහා රුපියල් ලක්ෂයක් දක්වා වන්දි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T08:04:01.907717+05:30",
+      "card_headline": "අධික වර්ෂාවෙන් විනාශ වූ වගාබිම් සඳහා රුපියල් ලක්ෂයක උපරිම වන්දියක්"
     }
   ]
 }
