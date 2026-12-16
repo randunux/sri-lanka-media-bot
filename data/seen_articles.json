@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f6c3d607f653e677",
-      "url": "https://hiru.lk/fT4YDc",
-      "title": "ඉන්දියාවේ නිපා වෛරසය පැතිර යයි – පස් දෙනෙකු මරුට, 700කට ආසන්න පිරිසක් නිරෝධායනයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T08:30:52.306978+05:30"
-    },
-    {
-      "url_hash": "226bdddd46c16f53",
-      "url": "https://www.newswire.lk/2026/12/10/google-reveals-sri-lanka-among-indias-top-3-trending-travel-destinations",
-      "title": "Google reveals Sri Lanka among India’s top 3 trending travel destinations",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T08:31:06.065155+05:30"
-    },
-    {
       "url_hash": "f23e4cbcc5cdcb9a",
       "url": "https://hiru.lk/qj5c1G",
       "title": "Nvidia CEO ගේ වැටුප ඩොලර් 1ට අඩු කෙරේ : 2028 වෙනකන් බෝනසුත් නෑ",
@@ -10885,6 +10871,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-16T11:16:01.647225+05:30",
       "card_headline": "රුසියාවේ නිල සංචාරයක විදේශ අමාත්‍ය විජිත හේරත් මොස්කව් නුවරට පිවිසෙයි"
+    },
+    {
+      "url_hash": "b336d9530f535b84",
+      "url": "https://hiru.lk/1mk0dR",
+      "title": "අමෙරිකානු ෆෙඩරල් ආයතන සහ NASA ඉලක්ක කරගත් දැවැන්ත AI සයිබර් ප්‍රහාරයක් ගැන තොරතුරු එළියට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T11:31:01.202855+05:30"
+    },
+    {
+      "url_hash": "5a07c3e9583320b2",
+      "url": "https://www.newswire.lk/2026/12/16/wild-elephant-found-dead-in-somawathiya-as-floodwaters-recede",
+      "title": "Wild elephant found dead in Somawathiya as floodwaters recede",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T11:31:17.233570+05:30",
+      "card_headline": "සෝමාවතිය ප්‍රදේශයේ ගංවතුර බැස යෑමත් සමඟ වන අලි මළකඳක් හමුවෙයි"
     }
   ]
 }
