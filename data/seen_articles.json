@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b58c932fc7db45bf",
-      "url": "http://island.lk/sri-lankas-digital-future-to-be-built-in-partnership-with-us-govt",
-      "title": "Sri Lanka’s digital future to be built in partnership with US govt.",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:00:51.880002+05:30"
-    },
-    {
-      "url_hash": "487cc4c749bbfc08",
-      "url": "http://island.lk/basketball-community-mourns-former-navy-commander-piyal-de-silva",
-      "title": "Basketball community mourns former Navy Commander Piyal de Silva",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:00:51.884887+05:30"
-    },
-    {
-      "url_hash": "120f28a4714cd23b",
-      "url": "http://island.lk/emergency-tourist-assistance-activated-on-1912-hotline",
-      "title": "Emergency tourist assistance activated on 1912 hotline",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:00:51.889690+05:30"
-    },
-    {
       "url_hash": "a85ad0e8520ffd9e",
       "url": "http://island.lk/women-mps-cross-10-mark-for-first-time",
       "title": "Women MPs cross 10% mark for first time",
@@ -10871,6 +10850,29 @@
       "title": "Is Sri Lanka risking another phase of bankruptcy?",
       "source_name": "Daily FT",
       "seen_at": "2026-12-16T08:45:57.147540+05:30"
+    },
+    {
+      "url_hash": "c2acc22650b97b2d",
+      "url": "https://hiru.lk/8L8acF",
+      "title": "IPL ක්‍රීඩක වෙන්දේසිය අද",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T09:00:48.318613+05:30"
+    },
+    {
+      "url_hash": "53d6c34e541e6247",
+      "url": "https://www.newswire.lk/2026/12/16/road-accident-turns-out-to-be-murder-in-meerigama",
+      "title": "Road accident turns out to be murder in Meerigama",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T09:01:05.390084+05:30",
+      "card_headline": "මීරිගම රිය අනතුරක් ලෙස පෙන්නා කළ මරුට හැරුණු ඝාතනය: ත්‍රිරෝද රථ රියැදුරු අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "f554e19c6ea93683",
+      "url": "https://hiru.lk/5XcJPy",
+      "title": "සිරිලිය නඩුවේ හිටපු ලේකම්වරියගෙන් රහස් ප්‍රකාශයක් අද",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T09:01:17.738038+05:30",
+      "card_headline": "සිරිලිය නඩුවේ හිටපු ලේකම්වරිය රහස් ප්‍රකාශයක් ලබාදීමට මහේස්ත්‍රාත් හමුවට"
     }
   ]
 }
