@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "35168050cc95cc20",
-      "url": "https://hiru.lk/4Y7mZt",
-      "title": "සයිබර් ප්‍රහාර රැල්ල හමුවේ ඕස්ට්‍රේලියාවේ මූල්‍ය ආයතන සිය ගණනක් හදිසි සාකච්ඡාවකට කැඳවයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T17:01:04.758136+05:30"
-    },
-    {
       "url_hash": "537b9fb926e09d38",
       "url": "https://hiru.lk/T8KcnD",
       "title": "පුත්තලම සහ මඩකලපුව දුම්රිය මාර්ගවල ධාවන කටයුතු යළි යථා තත්ත්වයට",
@@ -10916,6 +10909,13 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-16T22:34:06.084574+05:30",
       "card_headline": "ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් සිරියාවේ එක්සත් ජාතීන්ගේ සාමසාධක භටයන් දෙදෙනෙක් ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "044c37845e315219",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko",
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-16T22:49:15.806049+05:30"
     }
   ]
 }
