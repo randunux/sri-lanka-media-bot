@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ec049bd9a2678f32",
-      "url": "https://hiru.lk/kF99A7",
-      "title": "කුඩු සෙල්විගේ ප්‍රධාන වෙඩික්කරු ඇතුළු දෙදෙනෙකු හෝමාගමදී අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T08:16:25.661391+05:30"
-    },
-    {
-      "url_hash": "23cf83d5195244a7",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvczBoOFZWM2ExVkdPZThGeFc0UjFici1oc1p5MlVEdnYwRGE2RTdJUUdteUJPZ0poVFZVX1U5c0tGUFdscmotdkpjMjR1dlgtWHBzTWYya1NWeEpxVUNaNnFKSHgySC1n",
-      "title": "Sri Lanka: Public-Private Partnerships Bill to accelerate privatisation",
-      "source_name": "World Socialist Web Site",
-      "seen_at": "2026-12-10T08:16:53.160586+05:30"
-    },
-    {
-      "url_hash": "997da7056a646384",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqOEdVSW50TzJ5elU5Tk5BLXMxM0ozYmRKRHBhODdXcFItVWxZdDVsZ3haa1VsUkNUeHR1TXMtN1h2cFJTV3BF",
-      "title": "Israel’s parliament repeals key part of Netanyahu’s judicial overhaul",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-10T08:16:54.361688+05:30"
-    },
-    {
       "url_hash": "f6c3d607f653e677",
       "url": "https://hiru.lk/fT4YDc",
       "title": "ඉන්දියාවේ නිපා වෛරසය පැතිර යයි – පස් දෙනෙකු මරුට, 700කට ආසන්න පිරිසක් නිරෝධායනයට",
@@ -10884,6 +10863,28 @@
       "title": "BASL හිටපු ලේකම් නීතිඥ චතුර ගල්හේනගේ ඡායාරූපය නිරාවරණය කිරීම සභාපති රජීව් අතින්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-16T11:00:45.431976+05:30"
+    },
+    {
+      "url_hash": "33ab48387cc7eddc",
+      "url": "https://hiru.lk/PvW1wZ",
+      "title": "Android උපාංගවලත් හානිකර මෘදුකාංග : Kaspersky වෙතින් අනාවරණයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T11:15:47.646631+05:30"
+    },
+    {
+      "url_hash": "4ecc5c045d8d4860",
+      "url": "https://www.newswire.lk/2026/12/16/india-sri-lanka-2nd-odi-sold-out-amid-ro-ko-farewell-speculation",
+      "title": "India-Sri Lanka 2nd ODI sold out amid Ro-Ko farewell speculation",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T11:15:47.665437+05:30"
+    },
+    {
+      "url_hash": "7e97e3147bf5b564",
+      "url": "https://www.newswire.lk/2026/12/16/vijitha-herath-welcomed-in-moscow-ahead-of-bilateral-talks-with-russian-foreign-minister",
+      "title": "Vijitha Herath welcomed in Moscow ahead of bilateral talks with Russian Foreign Minister",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T11:16:01.647225+05:30",
+      "card_headline": "රුසියාවේ නිල සංචාරයක විදේශ අමාත්‍ය විජිත හේරත් මොස්කව් නුවරට පිවිසෙයි"
     }
   ]
 }
