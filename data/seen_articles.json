@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a91724cb3e4bdd49",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcnZ3REFTeVA1YlVvOTBIMno4ek51TmxhV2o0WXhWd2tocnhwN0lQY2F4eTdjSE1GQmVBaW5Fa0V0ZzJqaF92WkItMXZDZFVCZC1JSTRlaWdDMWQwY3Z6dU40eGRqX09md3NUeE5pOTU3WDZRRVg1Q1hIQm9nb2J0Rl9Qa3pfOW1TbkhlYjhpbVNIY1BSQndSODJRbFBoT2VFcFRvOWFwZ0ZkVWl4ZXlF",
-      "title": "News - DSCU Advising Guides Sri Lanka’s First Tabletop Disaster Response Exercise",
-      "source_name": "DVIDS",
-      "seen_at": "2026-12-10T04:00:55.754566+05:30"
-    },
-    {
-      "url_hash": "e04db52c05fcf6d1",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T04:00:55.759703+05:30"
-    },
-    {
-      "url_hash": "cf45cc844fce6b03",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnVkYzVzRFdDSk9IOE1mVkxKMTI4U2k1c1pXclFtSE5iVFNJdXZnaTI3b3lvZ0dHYmdUYzVscThHTUdMMGpjS1dCY2VGUG9aX3YwWEE1UEFYSndXMnhXNjVzM2lqUk95Y1hlQkZBV2hXaGU1R3dUWklIeDVFZ0UtOFpab3B3OHlhSDRWTXhORjhUVHBINkFZaE03T3g0SjVyQkg5VF9n",
-      "title": "BAT Plans to Introduce Smokeless Nicotine Products in Sri Lanka",
-      "source_name": "Tobacco Reporter",
-      "seen_at": "2026-12-10T04:00:55.764949+05:30"
-    },
-    {
-      "url_hash": "5cb231fccb69dae3",
-      "url": "http://island.lk/cloud-security-alliance-appoints-new-board-for-sri-lanka-chapter",
-      "title": "Cloud Security Alliance appoints new Board for Sri Lanka chapter",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:00:51.874943+05:30"
-    },
-    {
       "url_hash": "b58c932fc7db45bf",
       "url": "http://island.lk/sri-lankas-digital-future-to-be-built-in-partnership-with-us-govt",
       "title": "Sri Lanka’s digital future to be built in partnership with US govt.",
@@ -10871,6 +10843,34 @@
       "title": "අවුරුදු 100 පැනපු 1,200කට පෙන්ෂන්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-16T08:31:23.601987+05:30"
+    },
+    {
+      "url_hash": "f75cac56bf7f77d8",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2pNbVk5RXgzeHNKOFlFSHFBWWNnSGlRUmpzaXdzbVBQZVUzTnRPX1B0MXdKZ3gtcThKeGxHT3R4U0MtNzNVWnpUZmdJTjExREFZMm9KSE5uX1BmUTBNLVZTOXZoMHJSajFLYldNSzF5Um9PeUU4Q25hX0JjeVNxbFFXNE04Wlo1OVdUMk1BdkxLUmVoNDdlR2NoOVk",
+      "title": "District Results - Ampara",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-16T08:45:52.335604+05:30"
+    },
+    {
+      "url_hash": "87ca529b7aa071e8",
+      "url": "https://www.newswire.lk/2026/12/16/ipl-auction-gets-17-late-additions-including-pavan-full-list",
+      "title": "IPL auction gets 17 late additions, including Pavan : Full list",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T08:45:52.348096+05:30"
+    },
+    {
+      "url_hash": "415622f2856b6e12",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDBxQ0d3TUpMUG95STI1LVRLY1VUYzZWNE5KX295YzhoUGgxRkhHejRNcU5kWW1BT0lZSEZOZ2cxa2Zscl9XNERySUh6ZW9kWmVYaEwwM2ExdUNqdHdJXy1zOFFjTXFaZ3JweDRQWHhkcjBsOG9JOHBiVkI3Ny04SEt6X2NPNHpWZ2RDaVZ4bUdkRFdiVUZjQ2JSNkpxWjVRZDE1bjRGZlQtU3Q0aDEtUG1RMWUwYk1mMk5kOWdPU2xiZw",
+      "title": "Yunnan medical team restores sight to 100 Sri Lankans through free cataract surgeries",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-16T08:45:52.360296+05:30"
+    },
+    {
+      "url_hash": "632c5507b37450be",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HZU40RHBMODhFaU9ZZ1R2MGtqZk00OEgtSENieHB1NWw2WTJoQU9YSzJWY1QtbV9oNXlwVzNiMTd2MURESU84SE5wdw",
+      "title": "Is Sri Lanka risking another phase of bankruptcy?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-16T08:45:57.147540+05:30"
     }
   ]
 }
