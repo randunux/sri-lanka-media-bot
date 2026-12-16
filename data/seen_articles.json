@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "860c8973bee79cbf",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmtyR2d1OUFxMk1RaWk2OUZrNF93Ym1HRHRjTjdCTEJEQ2FWME9RY0ljd1p6NjFjU2VCbzdPX2lzSDQ0U2NZNVZwcll3NFdidjF0aDltNWtJS2lBUlhJWGtjSWdrRGdWd2JvZUwtdURsVkk1dGsyVTF1SjVnalI0Nk40cVlxTFRZaVFjcmE1UUlSZTZXVXpXcGpjRVJpeXZ3NHpieVJiNWxwVGluSVRKdS04aHFYT09FMFBWSTlYeXQ0SWhwb2c",
-      "title": "Motorsport: SpeedBay to host Sri Lanka’s first-ever SWS 24-Hour Endurance Challenge",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-10T18:00:53.729979+05:30"
-    },
-    {
-      "url_hash": "9b05d97801767813",
-      "url": "https://www.newswire.lk/2026/12/10/ai-or-real-wildlife-officials-investigate-leopard-video",
-      "title": "AI or real? Wildlife officials investigate leopard video",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T18:01:14.905613+05:30"
-    },
-    {
-      "url_hash": "60aaf6a8a02334f5",
-      "url": "https://hiru.lk/1vqBG2",
-      "title": "ලොව සයිබර් ප්‍රහාර නතර නොවනු ඇති බවට සයිබර් ආරක්ෂක විශේෂඥයෙකුගෙන් අනතුරු ඇඟවීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T18:15:50.857448+05:30"
-    },
-    {
-      "url_hash": "c3ec303efc8b0ab5",
-      "url": "https://www.newswire.lk/2026/12/10/pm-addresses-education-pay-anomalies-in-parliament",
-      "title": "PM addresses education pay anomalies in Parliament",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T18:30:47.426541+05:30"
-    },
-    {
       "url_hash": "9b80d1fd2f538fe6",
       "url": "https://dailynews.lk/2026/12/10/breaking-news/1056322/sri-lanka-bids-farewell-to-south-african-high-commissioner-after-five-years",
       "title": "Sri Lanka Bids Farewell to South African High Commissioner After Five Years",
@@ -10917,6 +10889,34 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-17T02:01:23.507580+05:30",
       "card_headline": "කෘත්‍රිම බුද්ධිය භාවිතයෙන් සිදු කෙරෙන මාර්ගගත අන්තර්ජාල වංචා ගැන ශ්‍රී ලංකා CERT දැඩි අනතුරු ඇඟවීමක් කරයි"
+    },
+    {
+      "url_hash": "137f9de09cb88cf1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10cXQ1N05NM1R1empTX19LcUtRTzJlNW5NdlN4ZE9Lcmwtenk3aDhldFJkTTlsNU1ndWxHaHFrYjI4ay1vRmZF",
+      "title": "Hamilton Reserve Bank lawsuit judgment: Sri Lanka to seek legal advice on next step",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T03:00:48.670998+05:30"
+    },
+    {
+      "url_hash": "c689d25d61af1e6a",
+      "url": "https://www.newswire.lk/2026/12/17/matheesha-pathirana-bowled-15-overs-at-mumbai-indians-camp-before-record-breaking-ipl-bid",
+      "title": "Matheesha Pathirana bowled 15 overs at Mumbai Indians camp before record-breaking IPL bid",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T03:00:48.682185+05:30"
+    },
+    {
+      "url_hash": "6f69ff33c4b48434",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZW5nRE1ackxHcGd1UEVoUVN1amd3WkNUaElLV2RHejQwaWM1dS05a1NOSlZJQno5cGZCMEx2bmZ3enNDYmlNcDU4WTVBWF9xVVBLaldYQXN4aFNZNDA2YWVNcGkweXYzXzgxQ0trWVNFTzQwSm5DRGRmcjBKMF9BQUJmZkxIVHlMXzlYSHM3NS1NTmxDd0R0ZjRrbnAyVkhPUHRrT1VOVEtqeHVFWmM0aEtsRFdEVXd3OW5kdVZhUmNPd0I0bVRvbDV3TkExUGxhUVVYUW5ZTzkxQmhPb2toTU9HcU9NVEhGMUJNSV9hQUtTc2NWTUpXVHprcFZ0SXhpczZmVTJ0bnhlMUtHLUJ6YU9TVDdLTTR5Y0xSd0VR",
+      "title": "Hamilton Reserve Bank obtient un jugement sommaire de 370 millions USD contre le Sri Lanka devant un tribunal new-yorkais",
+      "source_name": "The Joplin Globe",
+      "seen_at": "2026-12-17T03:00:48.693247+05:30"
+    },
+    {
+      "url_hash": "8cf6db6540257c35",
+      "url": "https://dailynews.lk/2026/12/17/breaking-news/1057632/legal-advice-sought-regarding-hamilton-ruling-deputy-minister",
+      "title": "Legal advice sought regarding Hamilton ruling – Deputy Minister",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T03:00:48.704407+05:30"
     }
   ]
 }
