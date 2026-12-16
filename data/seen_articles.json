@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "05a5582a5bb3aaf9",
-      "url": "http://island.lk/commonwealth-secretariat-scrutinises-sls-debt-management-reforms",
-      "title": "Commonwealth Secretariat scrutinises SL’s debt management reforms",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:02:09.743096+05:30"
-    },
-    {
-      "url_hash": "f44fc20e9402a031",
-      "url": "http://island.lk/sri-lanka-and-indian-ocean-in-us-military-strategy",
-      "title": "Sri Lanka and Indian Ocean in US military strategy",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:02:25.026815+05:30"
-    },
-    {
-      "url_hash": "5ec4ab91e73ddb9e",
-      "url": "http://island.lk/dian-gomes-re-elected-to-international-boxing-board",
-      "title": "Dian Gomes re-elected to international boxing board",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:02:36.537355+05:30"
-    },
-    {
       "url_hash": "e883574dd8d83805",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbi1laktmTmt3LVc3VXN6YnQ4XzIyeE8tdUFoUk9vUXdJR29JX292QWc5aE90bmpiVjZabHVpZmJscmMwZG1KTE81Z2dVem1HOG1TZnNqU2VxQXB1UWVyTTF2UFk3NHhjSG51RGxHTFVOSDNUZlI2Nm9SQXJkVWM1UmRBdGdfZEdrcWpnTlVpNEJhcmlCVERTVHF0ZEd1OUdjaUxhVHF4bmtXWGd0SUlsdEhDT1I4ZWs",
       "title": "US unveils $ 15 m initiative to boost Sri Lanka’s digital infrastructure",
@@ -10876,6 +10855,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-16T09:16:46.333033+05:30",
       "card_headline": "රාජ්‍ය ආයතනවල වෙබ් අඩවි නවීකරණයට AI තාක්ෂණය මත පදනම් වූ සේවාවක්"
+    },
+    {
+      "url_hash": "5c7d51d5564b14e7",
+      "url": "https://www.newswire.lk/2026/12/16/icc-braces-for-lower-broadcast-revenue-tells-member-boards-to-expect-cuts-in-annual-shares",
+      "title": "ICC braces for lower broadcast revenue, tells member boards to expect cuts in annual shares",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T09:30:52.190366+05:30"
+    },
+    {
+      "url_hash": "af492e5be053f75d",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb0R5Tk5rclN3Vi1GMnk5YU1ibEczZHRTZjFYdU93LXdZTk5UOFEtakh5ck5kNDZhNWRmSThfTmNLR1k2UjZtaTRJdUNZRlk3R0w5cEZVbkxxTjVXeFF3UU1md3h6WW5fRTNpOTI0QU9wVTdwUjNRbjI0eEZ0OWU5UUs3alBPNVAweExRZEJUQjc4UWxvNzBGVQ",
+      "title": "Sri Lanka’s bank credit grows 23.6% as fraud becomes bigger threat",
+      "source_name": "IntelliNews",
+      "seen_at": "2026-12-16T09:30:52.205454+05:30"
+    },
+    {
+      "url_hash": "71a22a7c001d5475",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWQ5YnRhX2Fod0VZaUlCSW91WHBzTWc3ekxPVDZaTElXUGtCN3Y2RDdIenAxOTZVTUtNTGp1VFJYTnlOMVl3eElmRmFXeDByaHFwMUVxcExkSHNPa2RBOV96SkZ5SzFycGd1RFd4Nko4WTM5bDZOT3JlMmxZSHhIcklPd2hNUlpIa2JPTWxUSnBuVGdza3J5U1NCOGppbnRuckRUM2F3Ny1GSG5oZ0t5N0I5TVg1ejJPQUtsaUs5OHk",
+      "title": "Police warn of 2 major banking scams targeting Sri Lankans after 17 complaints in Kandy",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-16T09:32:34.481679+05:30",
+      "card_headline": "මහනුවරින් පැමිණිලි 17ක්: බැංකු ජාවාරම් 2ක් ගැන පොලිසියෙන් හදිසි අනතුරු ඇඟවීමක්"
     }
   ]
 }
