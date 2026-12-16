@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d1f13f97a617b44d",
-      "url": "https://dailynews.lk/2026/12/10/world/1056140/houthis-hit-saudi-arabias-kingdom-tower-13-injured",
-      "title": "Houthis hit Saudi Arabia’s Kingdom Tower, 13 injured",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T02:00:50.916257+05:30"
-    },
-    {
-      "url_hash": "2e608be4fb25c35a",
-      "url": "https://www.newswire.lk/2026/12/09/if-someone-says-the-public-service-cannot-function-without-bribery-let-it-be-dysfunctional-for-a-while-akd",
-      "title": "“If someone says the public service cannot function without bribery, let it be dysfunctional for a while.- AKD",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T02:00:50.920003+05:30"
-    },
-    {
-      "url_hash": "9063335c19b211c1",
-      "url": "https://dailynews.lk/2026/12/10/sports/1056180/chamudi-back-to-spearhead-sri-lanka",
-      "title": "Chamudi back to spearhead Sri Lanka",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T02:00:50.923822+05:30"
-    },
-    {
-      "url_hash": "49d1711e657edbe7",
-      "url": "https://dailynews.lk/2026/12/10/breaking-news/1056124/mp-kausalya-creates-furore-in-maiden-speech",
-      "title": "MP Kausalya creates furore in maiden speech",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T02:00:50.927608+05:30"
-    },
-    {
       "url_hash": "b5107b9d0c5da947",
       "url": "https://dailynews.lk/2026/12/10/sports/1056181/chameera-awarded-ceat-t20-bowler-of-the-year",
       "title": "Chameera awarded CEAT T20 Bowler of the Year",
@@ -10867,6 +10839,36 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-16T07:31:39.960127+05:30",
       "card_headline": "තමන් මියගිය බවට ව්‍යාජ මරණ සහතිකයක් සකස් කළ පුද්ගලයෙකු අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "c7ae23c1bdfda047",
+      "url": "https://hiru.lk/sLM09B",
+      "title": "iPhone 13 දුරකථනවල Green Line දෝෂයට විසඳුම් දෙන්නැයි ඉන්දියාවේ Apple නියෝජිත ආයතනයට නියෝගයක් : වගකීම් කාලය ඉක්මවා ගියත් නොමිලේ අලුත්වැඩියා කළ යුතුයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T07:45:52.372867+05:30"
+    },
+    {
+      "url_hash": "34192c7ebd9449cf",
+      "url": "https://hiru.lk/8rrAxR",
+      "title": "නවෝත්පාදනය සමස්ත මානව වර්ගයාට වැදගත් - චීන ජනපති",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T07:45:52.384521+05:30"
+    },
+    {
+      "url_hash": "8161377ff61c7bef",
+      "url": "https://hiru.lk/DLcp7d",
+      "title": "විදේශ අමාත්‍ය විජිත හේරත් තෙදින නිල සංචාරය සඳහා මොස්කව් නුවරට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T07:48:19.915744+05:30",
+      "card_headline": "විදේශ අමාත්‍ය විජිත හේරත් තෙදින නිල සංචාරයක් සඳහා රුසියාව බලා පිටත්වෙයි"
+    },
+    {
+      "url_hash": "0caf4185eb6753ca",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzAtSWI5ZXJOczdqR0JDR21CTlhYa3p5aGcyWXhEcmp0aVVybXpMa3pXUnYwUnp2MHk4bnBKT29hX2duLWlkeU5wTkNFN3RhYnR5MGx3TS1KRlB5MlFCMHhlQ2NWbEpJMUxRSmoxNXpPbTFoSk5ULVhjcF8zODNqZ05mOHE0YWZMVXBTczR6MThkNUQtampWaGQzbnpTaGRFX0VOQmxSdw",
+      "title": "Sri Lanka extends deadline for offshore bid round",
+      "source_name": "Upstream Online",
+      "seen_at": "2026-12-16T07:48:38.251074+05:30",
+      "card_headline": "මුහුදු තීරයේ ඛනිජ තෙල් ගවේෂණ ලංසු කැඳවීමේ කාලය දීර්ඝ කෙරේ"
     }
   ]
 }
