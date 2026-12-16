@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f31f59bb4d4b2f7c",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2VMc2ZNamV6Sk1FYVdSMUpXcTNZaDhZeWh6YmJmV29LRk9BbFdpdThXVTdKRm5PejMxX09jcl9vNWxoRkdFSU9ueVdfQ2xxN19xTnVKeGhIZERfVUxuLWpYQ3RCWTh1V3NvYWRrMS10WHljTlJ0WHlYLUhDWnJvVGZKRDQxVWVQemhsYTM2aU5wU3BsM0E",
-      "title": "CSE ends down 0.4%, dips below 21,000 points",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T07:31:22.790094+05:30"
-    },
-    {
-      "url_hash": "96e4313fbb3f58da",
-      "url": "https://hiru.lk/gnT2nB",
-      "title": "ශ්‍රී ලංකාවට එරෙහි පළමු එක්දින තරගයේදී ඉන්දීය ප්‍රමුඛ ක්‍රීඩකයින් 4ක් බංකුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T08:15:46.622607+05:30"
-    },
-    {
       "url_hash": "ec049bd9a2678f32",
       "url": "https://hiru.lk/kF99A7",
       "title": "කුඩු සෙල්විගේ ප්‍රධාන වෙඩික්කරු ඇතුළු දෙදෙනෙකු හෝමාගමදී අත්අඩංගුවට",
@@ -10884,6 +10870,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-16T10:46:58.343151+05:30",
       "card_headline": "ගෝලීය කෘෂිකාර්මික ක්ෂේත්‍රයේ දැවැන්ත ජයග්‍රහණයක්: 2027 ජාත්‍යන්තර තේ සමුළුවේ සත්කාරකත්වය ශ්‍රී ලංකාවට"
+    },
+    {
+      "url_hash": "1b45ca8d520a0d9e",
+      "url": "https://www.lankabusinessonline.com/2026/12/16/akbar-brothers-brings-century-of-ceylon-tea-heritage-to-sri-lanka-expo-2027",
+      "title": "Akbar Brothers brings century of ceylon tea heritage to Sri Lanka Expo 2027",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-16T11:00:45.413790+05:30"
+    },
+    {
+      "url_hash": "1667145328284c0b",
+      "url": "https://hiru.lk/J7WvMn",
+      "title": "BASL හිටපු ලේකම් නීතිඥ චතුර ගල්හේනගේ ඡායාරූපය නිරාවරණය කිරීම සභාපති රජීව් අතින්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T11:00:45.431976+05:30"
     }
   ]
 }
