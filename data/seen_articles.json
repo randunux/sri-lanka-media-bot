@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ca5275b5f2cf1229",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CY2pKSExsdHM1ZHpjN0NjU1hKWmpyQjVhMFM2dTJJWjJQQ2N6a3JUcGhyTXVCTUNURlJHaWRvX0NBLVRBWW5n",
-      "title": "Court to deliver decision on Namal Rajapaksa’s bail appeal on Dec. 15",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-10T17:16:40.411624+05:30"
-    },
-    {
-      "url_hash": "efc4734a28431e2e",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-10T17:17:10.863948+05:30"
-    },
-    {
       "url_hash": "a68e3d831ede48be",
       "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
       "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
@@ -10916,6 +10902,20 @@
       "title": "ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් සිරියාවේදී සාම සාධක භටයින් දෙදෙනෙකු මරුට: 15කට තුවාල",
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T00:01:29.839499+05:30"
+    },
+    {
+      "url_hash": "a1890f5a2aa2485d",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-17T01:00:58.728833+05:30"
+    },
+    {
+      "url_hash": "dc148dba5069a0ce",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-17T01:00:58.747450+05:30"
     }
   ]
 }
