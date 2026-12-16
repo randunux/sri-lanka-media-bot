@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "22ff110b3f0cba4e",
-      "url": "https://dailynews.lk/2026/12/10/local/1056123/fourteen-districts-hit-by-rain-landslides",
-      "title": "Fourteen districts hit by rain, landslides",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T03:00:51.700482+05:30"
-    },
-    {
-      "url_hash": "1e9ace5853ab9c09",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0FIYXExdzRDdlNNVHJmYVJYbWxXXzVkalMwdEZEcHdLUmNSQUxIUXIwZm9fb2RRYkdkMjFteVdCQ01SYUFQTEpvSGYtTXVUUExlbVRGdVVPMXRkeGZLTzBNSGZNaW1iU1F4UDFuekg0S2k3Q09BQ0xNcnlyN2ZOaG5hQ1l3MFpwUGxld2NVcw",
-      "title": "Sri Lanka, 13A And India: Lessons Unlearned – OpEd",
-      "source_name": "Eurasia Review",
-      "seen_at": "2026-12-10T03:00:51.704764+05:30"
-    },
-    {
-      "url_hash": "3559003f9496b975",
-      "url": "https://dailynews.lk/2026/12/10/photo-of-the-day/1056129/programme-to-eradicate-bribery-corruption-will-not-be-reversed-president",
-      "title": "Programme to eradicate bribery, corruption will not be reversed – President",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T03:00:51.708834+05:30"
-    },
-    {
-      "url_hash": "ad29a7b635f56ebe",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM09oZ2xiSVVSUnVJQWxvSGFmVE5sNlZ3bk0wbjFlYVFrZGQ4SXo5c1JKS2JRMUhkdjZrQWNUWTFyUlpUc2FkemlxTHVkMXZMdE9EM29sdFhTQTdTR3F2aXloTXI1cURqQ2tXUE9GbjFZYTZaVWw2Rjl1ZURjbk4wUjNxYjJSMXBHNm1na1R0VUdvYTNNejBRVHAtMkRHNWRLb2JFNmR3R185NHBSNUd0bEtMMmR0Y0Vva3NB",
-      "title": "Suspects arrested over death of tusker Kavanthissa released on bail",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-10T04:00:55.749368+05:30"
-    },
-    {
       "url_hash": "a91724cb3e4bdd49",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcnZ3REFTeVA1YlVvOTBIMno4ek51TmxhV2o0WXhWd2tocnhwN0lQY2F4eTdjSE1GQmVBaW5Fa0V0ZzJqaF92WkItMXZDZFVCZC1JSTRlaWdDMWQwY3Z6dU40eGRqX09md3NUeE5pOTU3WDZRRVg1Q1hIQm9nb2J0Rl9Qa3pfOW1TbkhlYjhpbVNIY1BSQndSODJRbFBoT2VFcFRvOWFwZ0ZkVWl4ZXlF",
       "title": "News - DSCU Advising Guides Sri Lanka’s First Tabletop Disaster Response Exercise",
@@ -10871,6 +10843,34 @@
       "title": "දුම්කොළ නිසා වසරකට 22,000 ක් මරුට",
       "source_name": "Hiru News",
       "seen_at": "2026-12-16T08:15:58.783994+05:30"
+    },
+    {
+      "url_hash": "b7fd48c613a59065",
+      "url": "http://island.lk/lagos-holds-pet-carnival-in-bid-for-guinness-world-record",
+      "title": "Lagos holds pet carnival in bid for Guinness World Record",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-16T08:30:51.668946+05:30"
+    },
+    {
+      "url_hash": "71a7ff5bf595dd47",
+      "url": "http://island.lk/canada-brazil-announce-launch-of-bilateral-free-trade-deal-negotiations",
+      "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-16T08:30:51.680594+05:30"
+    },
+    {
+      "url_hash": "0cd732ffda9ab60d",
+      "url": "http://island.lk/showers-will-occur-in-the-uva-province-and-in-batticaloa-ampara-polonnaruwa-and-matale-districts",
+      "title": "Showers will occur in the Uva province and in Batticaloa, Ampara, Polonnaruwa and Matale districts",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-16T08:30:51.692176+05:30"
+    },
+    {
+      "url_hash": "b6e79a45dae176fb",
+      "url": "https://hiru.lk/Cv47a9",
+      "title": "අවුරුදු 100 පැනපු 1,200කට පෙන්ෂන්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T08:31:23.601987+05:30"
     }
   ]
 }
