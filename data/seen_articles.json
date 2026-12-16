@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9a040a6e057a47e8",
-      "url": "https://dailynews.lk/2026/12/10/business/1056021/adb-provides-us100-mn-to-transform-sri-lankas-agriculture-sector",
-      "title": "ADB provides US$100 Mn to transform Sri Lanka’s agriculture sector",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T02:00:50.938840+05:30"
-    },
-    {
-      "url_hash": "2b5b5bf4aa11f378",
-      "url": "https://www.newswire.lk/2026/12/09/airport-taxi-shake-up-all-5-existing-counters-to-be-removed-by-december-31st",
-      "title": "Airport taxi shake-up: All 5 existing counters to be removed by December 31st",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-10T02:01:11.262158+05:30"
-    },
-    {
       "url_hash": "22ff110b3f0cba4e",
       "url": "https://dailynews.lk/2026/12/10/local/1056123/fourteen-districts-hit-by-rain-landslides",
       "title": "Fourteen districts hit by rain, landslides",
@@ -10871,6 +10857,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-16T08:04:01.907717+05:30",
       "card_headline": "අධික වර්ෂාවෙන් විනාශ වූ වගාබිම් සඳහා රුපියල් ලක්ෂයක උපරිම වන්දියක්"
+    },
+    {
+      "url_hash": "b6f1556133cf4454",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+      "title": "Trump closes G20 summit by defending relationship with Putin",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-16T08:15:52.417900+05:30"
+    },
+    {
+      "url_hash": "c5329de96884df54",
+      "url": "https://hiru.lk/NYQ8Gs",
+      "title": "දුම්කොළ නිසා වසරකට 22,000 ක් මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T08:15:58.783994+05:30"
     }
   ]
 }
