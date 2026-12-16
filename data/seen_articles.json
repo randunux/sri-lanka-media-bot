@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "06c452c522f3db2f",
-      "url": "http://island.lk/human-rights-day-wars-and-armed-conflicts-sri-lankas-silence",
-      "title": "Human Rights Day, wars and armed conflicts: Sri Lanka’s silence",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:30:51.693543+05:30"
-    },
-    {
-      "url_hash": "f292cb59049bd3d8",
-      "url": "http://island.lk/cyclone-kaani-intensifies-as-flood-threats-mount-in-several-river-basins",
-      "title": "Cyclone Kaani intensifies as flood threats mount in several river basins",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:30:54.756552+05:30"
-    },
-    {
       "url_hash": "3ca03a3d4af4b9d5",
       "url": "http://island.lk/labour-unrest-spreads-as-unions-threaten-further-action",
       "title": "Labour unrest spreads as unions threaten further action",
@@ -10880,6 +10866,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-16T09:46:50.269911+05:30",
       "card_headline": "උත්සව සමයේ ගමන් පහසුවට මකුඹුරේ සිට කොළඹට විශේෂ මෙට්‍රෝ බස් සේවයක් අද සිට"
+    },
+    {
+      "url_hash": "0aa7e03d28de95d8",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mQTNKV0JzR0pkTGctUmpKWmQ2azF4TTJIT2VoX2JLVlM3QkpNX04zTFBhM3lyQ2NIZ0xRYjFtV3JyeWs3VXZr",
+      "title": "National Preschool Census to be conducted in 2027 with Rs. 35 million allocation",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-16T10:00:48.247791+05:30"
+    },
+    {
+      "url_hash": "03c5a14b590c1a7e",
+      "url": "https://hiru.lk/Psq5sZ",
+      "title": "ණය පැහැර හැරීමේ නඩුවෙන් ශ්‍රී ලංකාවට එරෙහිව ඩොලර් මිලියන 370ක තීන්දුවක් : හැමිල්ටන් රිසර්ව් බැංකුවෙන් නිවේදනයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T10:04:05.898646+05:30",
+      "card_headline": "ණය පැහැර හැරීමේ නඩුවෙන් ශ්‍රී ලංකාවට එරෙහිව ඩොලර් මිලියන 370ක තීන්දුවක්"
     }
   ]
 }
