@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "023df05ac100139a",
-      "url": "http://island.lk/world-carrom-champions-receive-warm-welcome-home",
-      "title": "World Carrom Champions receive warm welcome home",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:31:18.935033+05:30"
-    },
-    {
-      "url_hash": "06ec7c44337ce830",
-      "url": "https://hiru.lk/KyQ33J",
-      "title": "ඕස්ට්‍රේලියානු දෘෂ්‍යාබාධිත ක්‍රිකට් කණ්ඩායම දිවයිනට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T06:45:52.955322+05:30"
-    },
-    {
-      "url_hash": "f071fc9797f3d0ed",
-      "url": "https://hiru.lk/r80KG9",
-      "title": "“කානි” ප්‍රබල සුළි කුණාටුව හෙට මාලදිවයින දෙසට - ප්‍රදේශ කිහිපයකට අදත් වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T06:45:52.959613+05:30"
-    },
-    {
-      "url_hash": "82681b96a0456224",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWU0dDBJWF92dkgxQ25jNHQ3RHc0bGd1Sk55VTFYdE5KQ29rUmxJVk01R3JyY1k2cDcyempvcGhDQlpsMzhKcUxweWF2a1g5V0RJNEhmMFZRRTdtcTMtYUZoS2x3ZlNjX29iSTJUSDdmNC1KTklCY1JSaDhQSTNOcmVfVUpLN0dyZmpvbTZKTUVVcm5EYWx4UFN4MV9TZXotV1NRN0NjSHNBd0RDaXNNMXlNbjRBdFFibFI5LTVKTkN4VXVHLU5j",
-      "title": "Govt. to call for EOIs for $ 300 m multimodal logistics park, to scrap foreign ownership caps",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T06:46:10.718970+05:30"
-    },
-    {
       "url_hash": "5cc7a909ef2a59e1",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVBqc2U5MFVUdC1Ud1dhQ3Y5LXNFczV2aFhKVG8tTjdHVXMzQy1nT25VOEx3eTVUVFYyaVZhWXA2dDV2QXlWbm5WYXVMM19xTlpSTlZ6OS1xQVprN19tYkRaWlJPV3M0eHR5Z2RPUmRZcDV1VGhfdHhlZGZyUl80aWlQWmI5cTdodV9Hc3hHLU9HSWhVTF9YQURoNVRNVzc0ZGRmOG9iTzJnbFBVSGc",
       "title": "CIABOC launches mobile platform for confidential corruption complaints",
@@ -10881,6 +10853,35 @@
       "title": "Sri Lanka’s High Commissioner-designate to Canada presents preliminary credentials",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-16T10:16:13.721685+05:30"
+    },
+    {
+      "url_hash": "3342aa2e8b34653e",
+      "url": "https://hiru.lk/gYW6yy",
+      "title": "මිනිසාට AI සමග වේගයෙන් ඉදිරියට යා නොහැකි යුගය ඇරඹී ඇතැයි Anthropic කියයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T10:31:17.212645+05:30"
+    },
+    {
+      "url_hash": "1a574cdaf95509e4",
+      "url": "https://www.newswire.lk/2026/12/16/big-blow-for-sri-lanka-hamilton-reserve-bank-announces-us370-million-court-victory",
+      "title": "Big blow for Sri Lanka: Hamilton Reserve Bank announces US$370 million court victory",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T10:31:17.225231+05:30"
+    },
+    {
+      "url_hash": "c083f03df1b17532",
+      "url": "https://hiru.lk/np94St",
+      "title": "නත්තලට පෙර කියුබාවේ සිරකරුවන් 709කට ජනාධිපති සමාව",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-16T10:31:17.237562+05:30"
+    },
+    {
+      "url_hash": "cf2fb41a734fe3bf",
+      "url": "https://www.newswire.lk/2026/12/16/bribery-commission-reveals-why-nalaka-godahewa-was-arrested",
+      "title": "Bribery Commission reveals why Nalaka Godahewa was arrested",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T10:31:33.075693+05:30",
+      "card_headline": "කොළඹ කොටුවේ ඉඩම් ගනුදෙනුවකට අදාළව රුපියල් මිලියන 7ක අල්ලසක් ගැනීමේ චෝදනාවට නාලක ගවා රක්ෂිත බන්ධනාගාරයට"
     }
   ]
 }
