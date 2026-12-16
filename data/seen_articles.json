@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e489c7966cec4e6f",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iOFlvSlBGeDhaWEI1V1gyVVgxT2lkX21JSkRPNllMQ2FPYk1uOXBYOENUQkZGakZQaEx3eVpDSEtibUl6UmZj",
-      "title": "2027 'very likely' to be hottest on record: UK weather agency",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-10T17:01:04.749084+05:30"
-    },
-    {
-      "url_hash": "e4a7d123df94dffb",
-      "url": "https://dailynews.lk/2026/12/10/breaking-news/1056256/modi-begins-europe-and-canada-tour-to-secure-major-trade-deals",
-      "title": "Modi Begins Europe and Canada Tour to Secure Major Trade Deals",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T17:01:04.753732+05:30"
-    },
-    {
       "url_hash": "35168050cc95cc20",
       "url": "https://hiru.lk/4Y7mZt",
       "title": "සයිබර් ප්‍රහාර රැල්ල හමුවේ ඕස්ට්‍රේලියාවේ මූල්‍ය ආයතන සිය ගණනක් හදිසි සාකච්ඡාවකට කැඳවයි",
@@ -10914,6 +10900,22 @@
       "title": "Wanindu Hasaranga signs deal with Gladiators; Matheesha Pathirana opts for IPL over PSL",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-16T22:15:57.879076+05:30"
+    },
+    {
+      "url_hash": "d242ba7c22c3503e",
+      "url": "https://www.cricinfo.com/ci/content/story/1567361.html",
+      "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-16T22:32:25.574527+05:30",
+      "card_headline": "Rohit Sharmaගේ 179 හමුවේ දුනිත් වෙල්ලාලගේ දැක්වූ සටන පරාජයෙන් කෙළවර වෙයි"
+    },
+    {
+      "url_hash": "39a1a23cb4c15951",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-16T22:34:06.084574+05:30",
+      "card_headline": "ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් සිරියාවේ එක්සත් ජාතීන්ගේ සාමසාධක භටයන් දෙදෙනෙක් ජීවිතක්ෂයට"
     }
   ]
 }
