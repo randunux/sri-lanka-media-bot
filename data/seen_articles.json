@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ca57e74b79f26e2b",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZR1czWnhfMGxYZmg5clUyTXdqMG5JNlY5RlgzcDhwcTdoY2RabGtmRmVnZ290VGdkc2Y1RHJLOHk0Mmp2LWtB",
-      "title": "‘India series especially important before World Cup’: Chameera backs Sri Lanka to challenge hosts",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-10T16:16:06.138754+05:30"
-    },
-    {
-      "url_hash": "723fcaadb6e8546a",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNm0zd0FQUnZ3U09URHZsZ0NteFVkSW5BVDVMS1plaTZfc25CRF9GbkdVUUtaQnY5dHNBU21vUlJqTENOOU9TZXhpNnpoUHd6SjVTV0dqVW1kN2o2TkczQWF3TXdWQmZTRlR4NW01Q1JwSDFGbGItNmhuRVVFUWdiMlZBak9DSjM3X1NpRm1td2EtZDJjWm5uNUlBdWttQUJ1ektnQ0tCbnZzaUgxeTRmYm1iLTdFdnNJbEZBSEJGSkxNNWFvand3U0Zsek9Gc0t4RGJuWXF5a3JYM0xy",
-      "title": "UCL - University of Lancashire, UK - Graduation 2026 Celebrating Excellence, Achievement and Global Success",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T16:18:52.563127+05:30"
-    },
-    {
       "url_hash": "46257271f8a0a5de",
       "url": "https://dailynews.lk/2026/12/10/local/1056242/o-l-examination-to-resume-tomorrow-after-two-day-weather-related-suspension",
       "title": "O/L examination to resume tomorrow after two-day weather-related suspension",
@@ -10910,6 +10896,20 @@
       "title": "Sri Lanka loses US$370 million debt battle in US court",
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-16T21:21:46.851844+05:30"
+    },
+    {
+      "url_hash": "dbe5d59aceff6b39",
+      "url": "https://www.newswire.lk/2026/12/16/sri-lanka-ayurveda-drugs-corporation-achieves-record-production-of-rs-142mn-in-october-2026",
+      "title": "Sri Lanka Ayurveda Drugs Corporation achieves record production of Rs. 142mn in October 2026",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T21:31:05.973673+05:30"
+    },
+    {
+      "url_hash": "79f04b6be7935a27",
+      "url": "https://dailynews.lk/2026/12/16/breaking-news/1057764/facebook-users-spot-new-purplelike-button-what-does-it-mean",
+      "title": "Facebook users spot new purple’like’ button – what does it mean?",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-16T21:31:05.988821+05:30"
     }
   ]
 }
