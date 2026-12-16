@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c1e7681848f7c5b0",
-      "url": "https://hiru.lk/zQN6Aa",
-      "title": "“කානි” ප්‍රබල සුළි කුණාටුවක් විය හැකියි: මුහුදු ප්‍රදේශවලට දැඩි අනතුරු ඇඟවීම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T01:00:54.937971+05:30"
-    },
-    {
-      "url_hash": "3bed3ea0fcd22951",
-      "url": "https://hiru.lk/4FP18z",
-      "title": "විශ්වවිද්‍යාල අනධ්‍යයන සේවකයින් හෙට සහ අනිද්දා යළි වර්ජනයක",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-10T01:01:11.013654+05:30"
-    },
-    {
       "url_hash": "c9578d809a6dfe86",
       "url": "https://hiru.lk/2HfQas",
       "title": "පුහුණුවීම් අතරතුර ඇති වූ හදිසි අසනීප තත්ත්වයක් හේතුවෙන් කොළඹ නාලන්දාවේ රගර් කණ්ඩායමේ උප නායක නෙත්මිර නවිත්මාල් දිවි ගමනට සමුදෙයි",
@@ -10863,6 +10849,21 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-16T06:04:25.742610+05:30",
       "card_headline": "පූර්ව පාසල් ගුරුවරුන් සඳහා එක වසරක ඩිප්ලෝමාවක් 2027 සිට ක්‍රියාත්මකයි"
+    },
+    {
+      "url_hash": "91188ca3aef24637",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY3NOQkRsWHVjU3R2YUt4cVZYQk40OUxtUENEQ2l2UDFkY2tRM2liOWtTbXMwNnlVN2k0MDlCTHVmbVZZN1E5eldKaG14ajBEMFYzZF9qdUZWMzlYUV9maVpheGtiYlRnTklDMXBxRzlUaHhrNXRJVUo5ekVnakI0TWFFdndlZXBuZHVtbk80d1ZuNUJnbDVv",
+      "title": "PMF Finance PLC appoints Prasanna Karandagolla as CEO",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-16T06:16:13.689539+05:30"
+    },
+    {
+      "url_hash": "e770f9455dcc3304",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0dNU1pxSU9feTZiVHhaU29rZFJFNGdSaWNUdjdsWUU1V2JIZldPb3NKRWZFdjRUZTNZVmxVNDMxV1d6S0UtcHpGb3hvU0FnSFUyMEE5cmR1cl9ZNndZMklsUE11S1RWcEFHY2hIZUZtd25zV2Z6VnBkd1VGUWJKWEowY0h2STA3TEM4YUVIdVZldmZXbmJBRXUxbzV6ejVONVVZ",
+      "title": "BIA Terminal 2 cost doubles in yen after crisis-era suspension",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-16T06:16:37.538405+05:30",
+      "card_headline": "ආර්ථික අර්බුදයෙන් පසු BIA Terminal 2 ව්‍යාපෘති පිරිවැය යෙන්වලින් දෙගුණ වෙයි"
     }
   ]
 }
