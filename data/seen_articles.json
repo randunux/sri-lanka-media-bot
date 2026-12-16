@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e883574dd8d83805",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbi1laktmTmt3LVc3VXN6YnQ4XzIyeE8tdUFoUk9vUXdJR29JX292QWc5aE90bmpiVjZabHVpZmJscmMwZG1KTE81Z2dVem1HOG1TZnNqU2VxQXB1UWVyTTF2UFk3NHhjSG51RGxHTFVOSDNUZlI2Nm9SQXJkVWM1UmRBdGdfZEdrcWpnTlVpNEJhcmlCVERTVHF0ZEd1OUdjaUxhVHF4bmtXWGd0SUlsdEhDT1I4ZWs",
-      "title": "US unveils $ 15 m initiative to boost Sri Lanka’s digital infrastructure",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-10T06:15:46.161689+05:30"
-    },
-    {
-      "url_hash": "3eeab2b25bd64ebf",
-      "url": "http://island.lk/seylan-bank-and-adb-partner-to-expand-trade-finance-access-for-sri-lankan-businesses",
-      "title": "Seylan Bank and ADB partner to expand trade finance access for Sri Lankan businesses",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:30:51.672567+05:30"
-    },
-    {
-      "url_hash": "b462337c66507233",
-      "url": "http://island.lk/new-mp-directed-to-confine-remarks-to-subject-under-debate",
-      "title": "New MP directed to confine remarks to subject under debate",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:30:51.678103+05:30"
-    },
-    {
-      "url_hash": "9047a6f6d36d90a4",
-      "url": "http://island.lk/when-will-they-ever-learn-2",
-      "title": "When will they ever learn?",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:30:51.683373+05:30"
-    },
-    {
-      "url_hash": "48eab8cbd8943d75",
-      "url": "http://island.lk/icj-ruling-on-myanmar-and-its-implications-for-global-south",
-      "title": "ICJ ruling on Myanmar and its implications for global South",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-10T06:30:51.688465+05:30"
-    },
-    {
       "url_hash": "06c452c522f3db2f",
       "url": "http://island.lk/human-rights-day-wars-and-armed-conflicts-sri-lankas-silence",
       "title": "Human Rights Day, wars and armed conflicts: Sri Lanka’s silence",
@@ -10877,6 +10842,44 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-16T09:32:34.481679+05:30",
       "card_headline": "මහනුවරින් පැමිණිලි 17ක්: බැංකු ජාවාරම් 2ක් ගැන පොලිසියෙන් හදිසි අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "bca3c1391acf28c8",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFlvdGlDMmZ4VDZHVkhIRFQ3QVNOR0J2VjVMU3hJRXNLclZhUFpDVXZ0OVhhb2E1d0tHUUg1ZlRsZmlpQmVfRElUY2tIYW04dVg4SnJqQ1dEMWQxU0FZRXU4STFRcDc0NDQ4N3YwWTBMY1RYWXgxMncxMmFMdXQ2NFIwWHp1aldYSnlPYkpB",
+      "title": "Lebanon eyes Sri Lanka export board model to boost trade",
+      "source_name": "IntelliNews",
+      "seen_at": "2026-12-16T09:45:52.186393+05:30"
+    },
+    {
+      "url_hash": "38a54f5462f02737",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUDltbk9KMzNDZWVlWnNfQ0RZWFZybGJLNXgwSFhBamxhZkpHZDBwWTVLd2NubktmenZZWXZHRHktbTZDUjdhckF1dE1zU3Z1WnJvdnNBNXZMd1YtY2pGcW5VMERJSERuay1vVTBidENfcjNzcDdxZDVhX1ViMm9yTjNjbjN1alJMYmRsbEVPaVE1ODUzaWo2SV8xN2hLWDBpMUFLSENoU2NDcVBLRzFWSmt5SnZIN2FO",
+      "title": "Sri Lanka and Guatemala Establish Mechanism for Regular Political Consultations",
+      "source_name": "Colombo Gazette",
+      "seen_at": "2026-12-16T09:45:52.204218+05:30"
+    },
+    {
+      "url_hash": "a35f1e2570038006",
+      "url": "https://www.newswire.lk/2026/12/16/private-hospital-drug-racket-schoolchildren-targeted-on-site-drug-consumption-facilitated",
+      "title": "Private hospital drug racket: Schoolchildren targeted, on-site drug consumption facilitated",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T09:46:12.229964+05:30",
+      "card_headline": "පාසල් සිසුන් ඉලක්ක කළ කැලණියේ පෞද්ගලික රෝහලක මත්පෙති ජාවාරමක් වටලයි"
+    },
+    {
+      "url_hash": "6f59efacc4b1f7c7",
+      "url": "https://www.newswire.lk/2026/12/16/sajith-urges-govt-to-learn-from-india-on-boosting-gem-and-jewellery-exports",
+      "title": "Sajith urges Govt to learn from India on boosting gem and jewellery exports",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T09:46:26.199933+05:30",
+      "card_headline": "මැණික් අපනයන වර්ධනය කර ගැනීමට ඉන්දියාවෙන් පාඩම් ඉගෙන ගන්නා ලෙස රජයට සජිත්ගෙන් දැඩි බලපෑමක්"
+    },
+    {
+      "url_hash": "7ee0b608c8b18106",
+      "url": "https://www.newswire.lk/2026/12/16/special-metro-bus-service-to-colombo-from-today-for-festive-season",
+      "title": "Special Metro bus service to Colombo from today for festive season",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-16T09:46:50.269911+05:30",
+      "card_headline": "උත්සව සමයේ ගමන් පහසුවට මකුඹුරේ සිට කොළඹට විශේෂ මෙට්‍රෝ බස් සේවයක් අද සිට"
     }
   ]
 }
