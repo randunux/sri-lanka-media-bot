@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5976f53d3d026a78",
-      "url": "https://dailynews.lk/2026/12/10/local/1056252/over-2100-tourists-arrive-in-colombo-aboard-german-cruise-ship-aidastella",
-      "title": "Over 2,100 tourists arrive in Colombo aboard German cruise ship AIDAstella",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-10T16:46:38.039535+05:30"
-    },
-    {
       "url_hash": "e489c7966cec4e6f",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iOFlvSlBGeDhaWEI1V1gyVVgxT2lkX21JSkRPNllMQ2FPYk1uOXBYOENUQkZGakZQaEx3eVpDSEtibUl6UmZj",
       "title": "2027 'very likely' to be hottest on record: UK weather agency",
@@ -10914,6 +10907,13 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-16T21:46:58.404398+05:30",
       "card_headline": "මන්තීර් ධුරයෙන් ඉල්ලා අස්වුණත් අර්චුනාගේ මැතිවරණ පෙත්සම ඉදිරියටම පවත්වාගෙන යාමට තීන්දුයි"
+    },
+    {
+      "url_hash": "72f3eeccfe1a7204",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vQmNxckdlVGJURVkwc214MWVNMHRBOFhPeXo2RE9jRjN2enU4ZEJjNzBuR1JRaDBZWWFsM0FCeWZ5OXRmNktJ",
+      "title": "Wanindu Hasaranga signs deal with Gladiators; Matheesha Pathirana opts for IPL over PSL",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-16T22:15:57.879076+05:30"
     }
   ]
 }
