@@ -1,56 +1,5 @@
 {
   "drafts": {
-    "ce7a2434": {
-      "draft_id": "ce7a2434",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122115885801558064",
-      "title": "Father arrested over alleged assault of two-and-a-half-year-old daughter in Chilaw",
-      "summary": "By Newswire Editorial A 33-year-old man has been arrested by the Chilaw Police over the alleged assault and cruelty inflicted Continue Reading The post Father arrested over alleged assault of two-and-a-half-year-old daughter in Chilaw appeared first on Newswire .",
-      "source_name": "NewsWire (Local)",
-      "category": "local_news",
-      "photo_candidates": [
-        "https://www.newswire.lk/wp-content/uploads/2026/12/Child-assault-chillaw.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vijaya_kumaratunga_Death_scene.jpg/1280px-Vijaya_kumaratunga_Death_scene.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/The_Kingsbury_Hotel.JPG/1280px-The_Kingsbury_Hotel.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Chilaw Police Station",
-      "unsplash_query": "child protection sri lanka"
-    },
-    "1a9fc6ed": {
-      "draft_id": "1a9fc6ed",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122115885927558064",
-      "title": "2027 ජාත්‍යන්තර තේ සමුළුවේ සත්කාරකත්වය ශ්‍රී ලංකාවට",
-      "summary": "2027 ජාත්‍යන්තර තේ සමුළුවේ සත්කාරකත්වය ශ්‍රී ලංකාවට Read more >> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
-      "source_name": "Hiru News",
-      "category": "business",
-      "photo_candidates": [
-        "https://upload.wikimedia.org/wikipedia/commons/e/ed/James_Taylor_1894.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tea_plantation_Haputale.jpg/1280px-Tea_plantation_Haputale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://pixabay.com/get/g1d0cbbf6b0956128e112020fbb1394154759e435799138bee0027139c9f4b81bc1ba90adc5c01adebb325b985d915de94dad8c16da49bfc0c63eef39039d3276_1280.jpg"
-      ],
-      "person_query": "",
-      "topic_query": "Ceylon Tea plantation",
-      "unsplash_query": "sri lanka tea plantation"
-    },
-    "3725b4e8": {
-      "draft_id": "3725b4e8",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122115886653558064",
-      "title": "Vijitha Herath welcomed in Moscow ahead of bilateral talks with Russian Foreign Minister",
-      "summary": "By Newswire Editorial Foreign Minister Vijitha Herath was welcomed by Russian Foreign Ministry officials upon his arrival in Moscow today Continue Reading The post Vijitha Herath welcomed in Moscow ahead of bilateral talks with Russian Foreign Minister appeared first on Newswire .",
-      "source_name": "NewsWire (Local)",
-      "category": "politics",
-      "photo_candidates": [
-        "https://www.newswire.lk/wp-content/uploads/2026/12/Vijitha-Herath-Russia.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2026-01-01_Sri_Lanka_Foreign_Minister_Vijitha_Herath_and_Professor_Muhammad_Yunus_meeting_in_Dhaka.jpg/1280px-2026-01-01_Sri_Lanka_Foreign_Minister_Vijitha_Herath_and_Professor_Muhammad_Yunus_meeting_in_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2026-01-01_Sri_Lankan_Minister_Vijitha_Herath_and_Muhammad_Yunus_meeting%2C_Jamuna%2C_Dhaka.jpg/1280px-2026-01-01_Sri_Lankan_Minister_Vijitha_Herath_and_Muhammad_Yunus_meeting%2C_Jamuna%2C_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "Vijitha Herath",
-      "topic_query": "Moscow Russia",
-      "unsplash_query": "Moscow Kremlin"
-    },
     "3805cb90": {
       "draft_id": "3805cb90",
       "page": "voj",
@@ -1508,6 +1457,87 @@
       "photo_message_id": 1317,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBSVrI2kPCtmTdsbZJYmjGQLC6WMLeAACTBxrGzcTGFXDiDYH8dYInwEAAwIAA3cAAz0E",
       "text_message_id": 1318
+    },
+    "b3b744fb": {
+      "page": "voj",
+      "title": "Israeli artillery strike kills four Nepalese UN peacekeepers in Syria",
+      "summary": "Four Nepalese United Nations peacekeepers were killed and 10 others wounded after Israeli artillery fire struck a UN facility in Continue Reading The post Israeli artillery strike kills four Nepalese UN peacekeepers in Syria appeared first on Newswire .",
+      "source_name": "NewsWire (Local)",
+      "category": "world_news",
+      "color_preset": "breaking",
+      "card_headline": "ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් සිරියාවේදී **නේපාල සාම සාධක භටයන් 4ක්** ජීවිතක්ෂයට",
+      "facebook_post": "දකුණු සිරියාවේ පිහිටි එක්සත් ජාතීන්ගේ සංවිධානයේ මුළුතැන්ගෙය සහ කඳවුරු ඉලක්ක කර එල්ල වූ ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් නේපාල එක්සත් ජාතීන්ගේ සාම සාධක භටයන් 4 දෙනෙකු ජීවිතක්ෂයට පත්ව තිබේ. යුද නිරෝධායන කලාපය නිරීක්ෂණය කරන UNDOF (එක්සත් ජාතීන්ගේ සිරියානු - ඊශ්‍රායල සටන් විරාම නිරීක්ෂණ බලකාය) මෙහෙයුමට අනුයුක්තව සේවය කළ තවත් සාම සාධක භටයන් 10 දෙනෙකු මෙම ප්‍රහාරයෙන් තුවාල ලබා ඇති බව එක්සත් ජාතීන්ගේ සංවිධානය තහවුරු කරයි.\n\n මෙහෙයුමකදී ගිනිකෙළි හෝ කාලතුවක්කු උණ්ඩයක් අතපසුවීමකින් මෙම අනතුර සිදුව ඇති බව ඊශ්‍රායල හමුදාව පිළිගෙන ඇති අතර, සිද්ධිය සම්බන්ධයෙන් දැඩි කණගාටුව ප්‍රකාශ කරමින් පුළුල් පරීක්ෂණයක් අරඹා තිබේ. කෙසේ වෙතත්, ජාත්‍යන්තර නීතියේ බරපතළ උල්ලංඝනයක් ලෙස මෙම ප්‍රහාරය දැඩි ලෙස හෙළා දකින නේපාලය සහ සිරියානු රජය, ඊට වගකිවයුත්තන් නීතියේ රැහැනට හසුකර දෙන ලෙස බල කර සිටියි.",
+      "caption": "දකුණු සිරියාවේ පිහිටි එක්සත් ජාතීන්ගේ සංවිධානයේ මුළුතැන්ගෙය සහ කඳවුරු ඉලක්ක කර එල්ල වූ ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් නේපාල එක්සත් ජාතීන්ගේ සාම සාධක භටයන් 4 දෙනෙකු ජීවිතක්ෂයට පත්ව තිබේ. යුද නිරෝධායන කලාපය නිරීක්ෂණය කරන UNDOF (එක්සත් ජාතීන්ගේ සිරියානු - ඊශ්‍රායල සටන් විරාම නිරීක්ෂණ බලකාය) මෙහෙයුමට අනුයුක්තව සේවය කළ තවත් සාම සාධක භටයන් 10 දෙනෙකු මෙම ප්‍රහාරයෙන් තුවාල ලබා ඇති බව එක්සත් ජාතීන්ගේ සංවිධානය තහවුරු කරයි.\n\n මෙහෙයුමකදී ගිනිකෙළි හෝ කාලතුවක්කු උණ්ඩයක් අතපසුවීමකින් මෙම අනතුර සිදුව ඇති බව ඊශ්‍රායල හමුදාව පිළිගෙන ඇති අතර, සිද්ධිය සම්බන්ධයෙන් දැඩි කණගාටුව ප්‍රකාශ කරමින් පුළුල් පරීක්ෂණයක් අරඹා තිබේ. කෙසේ වෙතත්, ජාත්‍යන්තර නීතියේ බරපතළ උල්ලංඝනයක් ලෙස මෙම ප්‍රහාරය දැඩි ලෙස හෙළා දකින නේපාලය සහ සිරියානු රජය, ඊට වගකිවයුත්තන් නීතියේ රැහැනට හසුකර දෙන ලෙස බල කර සිටියි.\n\n#UNPeacekeepers #SyriaConflict #IsraelMilitary #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261217_103001_Chrome.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/b/b7/Beate_Meinl-Reisinger_New-York_visit_-_March_2025_-_MGR8622_%28cropped_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://upload.wikimedia.org/wikipedia/commons/3/3a/21.04.2026_-_Reuni%C3%A3o_privada_com_o_Presidente_da_Rep%C3%BAblica_Portuguesa%2C_Ant%C3%B3nio_Jos%C3%A9_Seguro_-_55222243703_%28cropped_3x4%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "António Guterres",
+      "topic_query": "UNDOF Golan Heights",
+      "unsplash_query": "united nations peacekeepers",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "සාම සාධක මෙහෙයුම්වල නිරතව සිටි සොල්දාදුවන් පිරිසක් අනපේක්ෂිත ප්‍රහාරයකින් ජීවිතක්ෂයට පත්වීම ජාත්‍යන්තර අවධානයට ලක්විය යුතු මානුෂීය ව්‍යසනයකි.",
+      "draft_id": "b3b744fb",
+      "created_at": "2026-12-17T10:45:59.115029+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1319,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBSdrI3ARkksGWQVNO5asLYU_OdTt6AACQhVrGzcTIFXPLm-J8mU_fwEAAwIAA3cAAz0E",
+      "text_message_id": 1320
+    },
+    "91df1724": {
+      "page": "voj",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "breaking",
+      "card_headline": "ජෙෆ්රි එප්ස්ටීන් ලිපිගොනු පනතට **ඩොනල්ඩ් ට්‍රම්ප්** නියමිත කාල සීමාවට පෙර නිෂේධ බලය යොදයි",
+      "facebook_post": "අපරාධකරු ජෙෆ්රි එප්ස්ටීන් සම්බන්ධයෙන් පරීක්ෂා කෙරුණු ලිපිගොනු සහ ලේඛන ප්‍රසිද්ධ කිරීමට අදාළව කොංග්‍රසය විසින් සම්මත කරන ලද ද්විපාර්ශ්වික පනත් කෙටුම්පතකට අමෙරිකානු ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් විසින් සිය නිෂේධ බලය (Veto) ක්‍රියාත්මක කරනු ලැබ තිබේ. නියමිත කාල සීමාව අවසන් වීමට මිනිත්තු 20කට පමණ පෙර මෙම තීරණය කර ඇති අතර, ඊට හේතුවක් වගකිවයුතු අංශ විසින් වහාම ප්‍රකාශයට පත් කර නොමැත.\n\nපසුගිය දෙසැම්බර් මස මුලදී පාර්ලිමේන්තුවට ඉදිරිපත් වූ මෙම Epstein Files Transparency Act II පනත් කෙටුම්පත හරහා වින්දිතයින්ට මෙන්ම කොංග්‍රස් මන්ත්‍රීවරුන්ට ද අධිකරණය හමුවට යාමට අවස්ථාව සැලසී තිබිණි. එහෙත් ඩිමොක්‍රටික් පක්ෂයේ ප්‍රබල විරෝධය මැද ට්‍රම්ප් ගත් මෙම හදිසි තීරණයත් සමඟ ඉදිරි දේශපාලන අර්බුදයක් නිර්මාණය වී ඇති අතර, කොංග්‍රසය විසින් මෙම නිෂේධ බලය අභිබවා යාමට කටයුතු කරනු ඇති බවට දේශපාලන විචාරකයෝ අනාවැකි පළ කරති.",
+      "caption": "අපරාධකරු ජෙෆ්රි එප්ස්ටීන් සම්බන්ධයෙන් පරීක්ෂා කෙරුණු ලිපිගොනු සහ ලේඛන ප්‍රසිද්ධ කිරීමට අදාළව කොංග්‍රසය විසින් සම්මත කරන ලද ද්විපාර්ශ්වික පනත් කෙටුම්පතකට අමෙරිකානු ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් විසින් සිය නිෂේධ බලය (Veto) ක්‍රියාත්මක කරනු ලැබ තිබේ. නියමිත කාල සීමාව අවසන් වීමට මිනිත්තු 20කට පමණ පෙර මෙම තීරණය කර ඇති අතර, ඊට හේතුවක් වගකිවයුතු අංශ විසින් වහාම ප්‍රකාශයට පත් කර නොමැත.\n\nපසුගිය දෙසැම්බර් මස මුලදී පාර්ලිමේන්තුවට ඉදිරිපත් වූ මෙම Epstein Files Transparency Act II පනත් කෙටුම්පත හරහා වින්දිතයින්ට මෙන්ම කොංග්‍රස් මන්ත්‍රීවරුන්ට ද අධිකරණය හමුවට යාමට අවස්ථාව සැලසී තිබිණි. එහෙත් ඩිමොක්‍රටික් පක්ෂයේ ප්‍රබල විරෝධය මැද ට්‍රම්ප් ගත් මෙම හදිසි තීරණයත් සමඟ ඉදිරි දේශපාලන අර්බුදයක් නිර්මාණය වී ඇති අතර, කොංග්‍රසය විසින් මෙම නිෂේධ බලය අභිබවා යාමට කටයුතු කරනු ඇති බවට දේශපාලන විචාරකයෝ අනාවැකි පළ කරති.\n\n#DonaldTrump #JeffreyEpstein #USPolitics #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/06bc/live/710b5550-f964-11f1-86f1-6bc2a33d8627.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Donald_Trump%2C_Jr._%2855021618832%29_%28cropped_2%29.jpg/1280px-Donald_Trump%2C_Jr._%2855021618832%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Donald Trump",
+      "topic_query": "US Capitol Washington",
+      "unsplash_query": "us capitol building",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "91df1724",
+      "created_at": "2026-12-17T10:46:10.286013+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1321,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBSlrI3AbHpcSSj1nqEPSiFr2nCviUwACQxVrGzcTIFXbpMx2pyKvnwEAAwIAA3cAAz0E",
+      "text_message_id": 1322
+    },
+    "0e4f0641": {
+      "page": "voj",
+      "title": "Sri Lanka's Sineth Jayawardena goes unsold in opening round of 2027 IPL Auction",
+      "summary": "Sri Lanka's Sineth Jayawardena goes unsold in opening round of 2027 IPL Auction Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "cricket",
+      "color_preset": "default",
+      "card_headline": "2027 IPL වෙන්දේසියේදී ශ්‍රී ලංකා ක්‍රීඩක **සිනෙත් ජයවර්ධන** පළමු වටයේදී අලෙවි නොවෙයි",
+      "facebook_post": "ඉන්දීය ප්‍රමියර් ලීග් (IPL) 2027 ක්‍රීඩක වෙන්දේසියේ ආරම්භක වටයේදී ශ්‍රී ලංකා යොවුන් පිතිකරු සිනෙත් ජයවර්ධන අලෙවි නොවී ගිය බව වාර්තා වේ. ඩේ අඩේරා (Ada Derana) පුවත් සේවය වාර්තා කරන පරිදි, මෙවර වෙන්දේසියේ මූලික අදියරේදී ඔහු සඳහා කිසිදු ්රැන්චයිස් (Franchise) කණ්ඩායමකින් ඉල්ලුමක් ලැබී නැත.\n\nශ්‍රී ලංකා යොවුන් ක්‍රිකට් පිටියේ දස්කම් දක්වා ඇති සිනෙත් ජයවර්ධන මෙම ප්‍රමුඛ පෙළේ විස්සයි විස්ස ලීගයේ අලෙවි නොවී යාම ක්‍රිකට් විචාරකයින්ගේ විශේෂ අවධානයට ලක්ව තිබේ. කෙසේ වෙතත්, ඉදිරි වටවලදී හෝ වෙනත් සංචිත වෙන්දේසි අදියරවලදී ඔහු කෙරෙහි කණ්ඩායම්වල අවධානය යොමුවනු ඇතැයි ක්‍රිකට් ආරංචි මාර්ග සඳහන් කරයි.",
+      "caption": "ඉන්දීය ප්‍රමියර් ලීග් (IPL) 2027 ක්‍රීඩක වෙන්දේසියේ ආරම්භක වටයේදී ශ්‍රී ලංකා යොවුන් පිතිකරු සිනෙත් ජයවර්ධන අලෙවි නොවී ගිය බව වාර්තා වේ. ඩේ අඩේරා (Ada Derana) පුවත් සේවය වාර්තා කරන පරිදි, මෙවර වෙන්දේසියේ මූලික අදියරේදී ඔහු සඳහා කිසිදු ්රැන්චයිස් (Franchise) කණ්ඩායමකින් ඉල්ලුමක් ලැබී නැත.\n\nශ්‍රී ලංකා යොවුන් ක්‍රිකට් පිටියේ දස්කම් දක්වා ඇති සිනෙත් ජයවර්ධන මෙම ප්‍රමුඛ පෙළේ විස්සයි විස්ස ලීගයේ අලෙවි නොවී යාම ක්‍රිකට් විචාරකයින්ගේ විශේෂ අවධානයට ලක්ව තිබේ. කෙසේ වෙතත්, ඉදිරි වටවලදී හෝ වෙනත් සංචිත වෙන්දේසි අදියරවලදී ඔහු කෙරෙහි කණ්ඩායම්වල අවධානය යොමුවනු ඇතැයි ක්‍රිකට් ආරංචි මාර්ග සඳහන් කරයි.\n\n#SinethJayawardena #IPLAuction #SriLankaCricket #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://pixabay.com/get/g0256b21f37f97322e4bcc3f3b5556be815e273ef17fa8de575a978fe5936cfcc5521e861bd740f130a2252641e73c9c6b221e544311c5811da9d73c732f5211c_1280.jpg",
+        "https://pixabay.com/get/g289f50451aa198b46a0b3e73fe69cc1531ec049825acb882a68f43a7182d38e0c14aea4e6e65b3af5e74fb3e7aa61bac0338ed35f8b55344329a58c81f2f01f7_1280.jpg",
+        "https://pixabay.com/get/g11bd0b6a5e5d12e703732da6139433a94a1daad671973cbbbbd68d5bee4897c98b5841bc9bfec337d9b9929e8d71731b82a81c4bf84aa098342ab05d88c214be_1280.jpg"
+      ],
+      "person_query": "Sineth Jayawardena",
+      "topic_query": "IPL Auction cricket",
+      "unsplash_query": "cricket batsman stadium",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "0e4f0641",
+      "created_at": "2026-12-17T10:46:20.723278+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1323,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBStrI3AmVwABovfEbapRyzoVzMR5dz8AAkQVaxs3EyBV8MYVBtI8Gq4BAAMCAAN3AAM9BA",
+      "text_message_id": 1324
     }
   }
 }

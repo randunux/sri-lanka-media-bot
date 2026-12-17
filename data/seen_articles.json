@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "045a6bc499e5494a",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T07:45:51.166114+05:30"
-    },
-    {
-      "url_hash": "6d8755be5ceb5cca",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjFqSmd1bTd6dUVEd2RvdVAzZmQ3TzZtdDNsYjZRckxwdmJxdDZoQW13S0ZXOW5acU94YUhodEw1cUhDYnVlNGdjYXU3YmZiS2NzQno1dXhkM1VUeFJLU0Jpb0w0OXRRRHFIM3ctbnVqbUZWdG5CeEU4VE9Hc2gzbDBKbi15NWpsVW02VTNIYldxY0FTWkVRdW5xOTJfb1E4bEZLYnVFLUp4b0Z4S2tSNTJxVEdKVlNia2diblgtdDAzSTd4cUd1SA",
-      "title": "Public criticism rises as MP begins parliamentary career praising Prabhakaran - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-11T08:00:43.145331+05:30"
-    },
-    {
-      "url_hash": "32bb8ad7f492a2f2",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVh4SEFBdGp5MktOdjVJOFduVUh6UmZFYUNCNjFkTV9Hd2xOMUphV2Vqekhrb2FvYjJsNTVNc2MySm1OZS1EckdnZEF5RXd5S3hXSElfcHdSbGhQS3hVc21xSWljSmJVbGdwUFdqZlUyQ0hudmNha1dQelAtYmE2Vjlpb2FoNnRwanEtRUxnTXpRYU8xa0R4djk5WktZTkp6NEJieA",
-      "title": "Extreme Bike Tours offers up to 20% off 21-night Sri Lanka motorcycle tour",
-      "source_name": "travelweekly.com.au",
-      "seen_at": "2026-12-11T08:15:47.829203+05:30"
-    },
-    {
-      "url_hash": "bbb8b89aa946a638",
-      "url": "https://hiru.lk/3jz5HH",
-      "title": "විදේශ ගමන් බලපත්‍ර දත්ත අනාවරණය වීමේ සිද්ධියට ශ්‍රී ලංකාවත් ඇතුළත් බව WIRED වාර්තා කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T08:15:47.835028+05:30"
-    },
-    {
-      "url_hash": "4481518a441aa316",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GaHFMQTh6OXFCZGh5QUtVelczNVdlZUlBVVpob3FSaXI2N3VUVjBtNkI4RTlFUUVtU3NiTlR3ZW40eVRUU1VlSkR2STJ4LUdoa2hEX25rUE9VeGw1Y2JreDNhLVVTb29x",
-      "title": "Sri Lankan university unions block united struggle over pay and public education",
-      "source_name": "World Socialist Web Site",
-      "seen_at": "2026-12-11T08:30:48.395496+05:30"
-    },
-    {
       "url_hash": "a997f3b500e2491f",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5USUtfX2FWRG1oRFg3NW9LU2NFbDNOQU5tM0VhNVlHQjdYLWFLM0tRTU5yWjU5Ry1pemJB",
       "title": "Of Saris and Grapefruit: Critically Acclaimed Short Story Collection Enters Second Reprint - Lanka Business News",
@@ -10945,6 +10910,44 @@
       "title": "Roopa Hala Partners with Tissa Nagodavithana Films to Expand Global Access to Sri Lankan Cinema",
       "source_name": "Howl.Link",
       "seen_at": "2026-12-17T10:30:57.846431+05:30"
+    },
+    {
+      "url_hash": "5aa2931536d29b80",
+      "url": "https://www.newswire.lk/2026/12/17/watch-virat-kohlis-friendly-moment-with-gary-kirsten-goes-viral",
+      "title": "Watch: Virat Kohli’s friendly moment with Gary Kirsten goes viral",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T10:45:46.077071+05:30"
+    },
+    {
+      "url_hash": "e4406acad895219a",
+      "url": "https://hiru.lk/sR5Fpj",
+      "title": "දිවයිනේ අඩුම උෂ්ණත්වය අද නුවරඑළියෙන් - සෙල්සියස් අංශක 11ක් ලෙස සටහන් වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T10:45:46.088992+05:30"
+    },
+    {
+      "url_hash": "9bb10da038e9eeab",
+      "url": "https://www.newswire.lk/2026/12/17/israeli-artillery-strike-kills-four-nepalese-un-peacekeepers-in-syria",
+      "title": "Israeli artillery strike kills four Nepalese UN peacekeepers in Syria",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T10:46:02.759871+05:30",
+      "card_headline": "ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් සිරියාවේදී නේපාල සාම සාධක භටයන් 4ක් ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "a351ab1693a24de4",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-17T10:46:12.729800+05:30",
+      "card_headline": "ජෙෆ්රි එප්ස්ටීන් ලිපිගොනු පනතට ඩොනල්ඩ් ට්‍රම්ප් නියමිත කාල සීමාවට පෙර නිෂේධ බලය යොදයි"
+    },
+    {
+      "url_hash": "0cb7c0bfead1736f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00b3lqdi12Sy1nVFNCdkgteHB2TzN4RWpDRk5GVjM5RUFUUnJUZFpsYk96VDBKWm41cWFHN3FqYTloaFd2ZWFv",
+      "title": "Sri Lanka's Sineth Jayawardena goes unsold in opening round of 2027 IPL Auction",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T10:46:23.135666+05:30",
+      "card_headline": "2027 IPL වෙන්දේසියේදී ශ්‍රී ලංකා ක්‍රීඩක සිනෙත් ජයවර්ධන පළමු වටයේදී අලෙවි නොවෙයි"
     }
   ]
 }
