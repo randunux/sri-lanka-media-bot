@@ -1473,15 +1473,13 @@
       "unsplash_query": "digital payment mobile phone"
     },
     "757709bb": {
+      "draft_id": "757709bb",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122116200363558064",
       "title": "Two more Colombo Fort–Rambukkana train services resume",
       "summary": "By Newswire Editorial Sri Lanka Railways has announced the resumption of two additional train services between Colombo Fort and Rambukkana Continue Reading The post Two more Colombo Fort–Rambukkana train services resume appeared first on Newswire .",
       "source_name": "NewsWire (Local)",
       "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "කොළඹ කොටුව සහ රඹුක්කන අතර **අමතර දුම්රිය දෙකක්** යළි ධාවනයට",
-      "facebook_post": "කොළඹ කොටුව සහ රඹුක්කන අතර මගී පහසුව වෙනුවෙන් අතිරේක දුම්රිය ගමන්වාර දෙකක් අද (17) සහ හෙට (18) සිට යළි ක්‍රියාත්මක කිරීමට Sri Lanka Railways පියවර ගෙන තිබේ. ඒ අනුව අංක 1035 දරන දුම්රිය අද දින සිට කොළඹ කොටුවේ සිට රඹුක්කන බලා ධාවනය කෙරෙන අතර, අංක 1038 දරන දුම්රිය හෙට සිට රඹුක්කන සිට කොළඹ කොටුව බලා ධාවනය ආරම්භ කරනු ඇත.\n\nමෙම සේවාවන් යළි ආරම්භ කිරීමට සමගාමීව දැනට එම මාර්ගයේ ධාවනය වන අංක 1037 සහ 1040 දරන දුම්රියන්හි කාලසටහන් ද සංශෝධනය කර තිබේ. නව කාලසටහනට අනුව පස්වරු 4.35ට සහ පස්වරු 5.30ට කොළඹ කොටුවෙන් දුම්රිය ගමන් ආරම්භ වන අතර, රඹුක්කන සිට පෙරවරු 6.23ට කොළඹ කොටුව බලා දුම්රියක් ධාවනය වීමට නියමිතය.",
-      "caption": "කොළඹ කොටුව සහ රඹුක්කන අතර මගී පහසුව වෙනුවෙන් අතිරේක දුම්රිය ගමන්වාර දෙකක් අද (17) සහ හෙට (18) සිට යළි ක්‍රියාත්මක කිරීමට Sri Lanka Railways පියවර ගෙන තිබේ. ඒ අනුව අංක 1035 දරන දුම්රිය අද දින සිට කොළඹ කොටුවේ සිට රඹුක්කන බලා ධාවනය කෙරෙන අතර, අංක 1038 දරන දුම්රිය හෙට සිට රඹුක්කන සිට කොළඹ කොටුව බලා ධාවනය ආරම්භ කරනු ඇත.\n\nමෙම සේවාවන් යළි ආරම්භ කිරීමට සමගාමීව දැනට එම මාර්ගයේ ධාවනය වන අංක 1037 සහ 1040 දරන දුම්රියන්හි කාලසටහන් ද සංශෝධනය කර තිබේ. නව කාලසටහනට අනුව පස්වරු 4.35ට සහ පස්වරු 5.30ට කොළඹ කොටුවෙන් දුම්රිය ගමන් ආරම්භ වන අතර, රඹුක්කන සිට පෙරවරු 6.23ට කොළඹ කොටුව බලා දුම්රියක් ධාවනය වීමට නියමිතය.\n\n#SriLankaRailways #TrainSchedule #RambukkanaTrain #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sri_Lanka_Railroads_Map.svg/1280px-Sri_Lanka_Railroads_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://pixabay.com/get/g7077fe1e8f20b1abac3a0a5e63746ffe0e584c5fef6be1fc8088a8e9d6f2c6f3b9754d5e6dc7de3b84710664e9089dde61b2701d44118e89e568a44eedade06a_1280.jpg",
@@ -1489,15 +1487,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka Railways train",
-      "unsplash_query": "passenger train station",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "757709bb",
-      "created_at": "2026-12-17T09:34:10.270878+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1311,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBR9rI189jZT-1ybno6JgS-t7XVS-bwACORxrGzcTGFXaUXzougTx7gEAAwIAA3cAAz0E",
-      "text_message_id": 1312
+      "unsplash_query": "passenger train station"
     }
   }
 }
