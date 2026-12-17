@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dcf50026d5a49932",
-      "url": "https://www.newswire.lk/2026/12/11/strong-winds-of-up-to-50-kmph-expected-across-sri-lanka-today",
-      "title": "Strong winds of up to 50 kmph expected across Sri Lanka today",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T08:45:59.750583+05:30"
-    },
-    {
-      "url_hash": "9c44e77f238a968a",
-      "url": "https://www.newswire.lk/2026/12/11/o-l-examination-resumes-following-two-day-postponement",
-      "title": "O/L examination resumes following two-day postponement",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T09:15:51.158340+05:30"
-    },
-    {
       "url_hash": "394db8ff7b127c06",
       "url": "https://dailynews.lk/2026/12/11/local/1056478/oil-prices-drop-amid-us-iran-and-israeli-political-developments",
       "title": "Oil prices drop amid US-Iran and Israeli political developments",
@@ -10949,6 +10935,21 @@
       "title": "අධිකරණ ඇමති සහ යුරෝපා සංගමයේ ශ්‍රී ලංකා තානාපතිනිය අතර හමුවක්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T11:16:17.271912+05:30"
+    },
+    {
+      "url_hash": "7efc5389dfdd8edb",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU016RzJEc21mbktIaUFlcGE5S09CZzRQZWppQUREeEYzSFg0cXlxNTM3aG9FeVN1TllIR2hLZ25jOTdSNWswYXZjUzdfOVRfOVk3MmF1U1piSTZfaTI5QUhUdnc0MGxrRGt5LVcycFp5c1ZDT2xuQVdLN1RBY05yRjQtVndLeWY5UU5GMHJ0SU0xNDNlekFyMURiVk5YdHc",
+      "title": "District Results - Kalutara",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T11:30:39.598517+05:30"
+    },
+    {
+      "url_hash": "4382194fcd182a1b",
+      "url": "https://hiru.lk/P3QHrJ",
+      "title": "සභික ධූර අහිමි කළ ශ්‍රීලනිප සභිකවරියන් තිදෙනෙකුගේ පෙත්සම් අධිකරණය ප්‍රතික්ෂේප කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T11:30:56.836986+05:30",
+      "card_headline": "ශ්‍රීලනිප සභික ධූර අහිමි කළ පෙත්සම් තුනක් අධිකරණය විසින් ප්‍රතික්ෂේප කරයි"
     }
   ]
 }
