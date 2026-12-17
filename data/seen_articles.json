@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7cb5e19f2ab83530",
-      "url": "http://island.lk/artefacts-from-2000-year-old-godawaya-shipwreck-on-special-exhibition",
-      "title": "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:30:45.562260+05:30"
-    },
-    {
       "url_hash": "21dbdae8fdf4b570",
       "url": "http://island.lk/kaani-moves-away-from-lanka-as-maldives-braces-for-landfall",
       "title": "Kaani moves away from Lanka as Maldives braces for landfall",
@@ -10941,6 +10934,14 @@
       "title": "Fairly heavy rainfall exceeding 50 mm likely in several areas today",
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-17T09:16:00.209396+05:30"
+    },
+    {
+      "url_hash": "50b18f6979adbebf",
+      "url": "https://www.newswire.lk/2026/12/17/two-more-colombo-fort-rambukkana-train-services-resume",
+      "title": "Two more Colombo Fort–Rambukkana train services resume",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T09:34:14.490256+05:30",
+      "card_headline": "කොළඹ කොටුව සහ රඹුක්කන අතර අමතර දුම්රිය දෙකක් යළි ධාවනයට"
     }
   ]
 }
