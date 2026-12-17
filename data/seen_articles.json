@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bcaa259c50ed8aed",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM",
-      "title": "Cyclone Kaani: Storm lashes Maldives after triggering floods in Sri Lanka",
-      "source_name": "BBC",
-      "seen_at": "2026-12-11T10:00:51.410998+05:30"
-    },
-    {
-      "url_hash": "46f2e458c5042630",
-      "url": "https://hiru.lk/CZs7AC",
-      "title": "රාජ්‍ය සේවයේ III ශ්‍රේණියේ පොදු තරග විභාගයට අයදුම් කිරීමට දෙසැම්බර් 18 වැනිදා දක්වා අවස්ථාව",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T10:00:51.418370+05:30"
-    },
-    {
-      "url_hash": "a1947908e814cc0f",
-      "url": "https://hiru.lk/FdBnN6",
-      "title": "සජබ ගම්පහ ආසන සංවිධායක වරුණ රාජපක්ෂ CIDයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T10:00:51.425756+05:30"
-    },
-    {
-      "url_hash": "1b4408184a937912",
-      "url": "https://dailynews.lk/2026/12/11/world/1056488/us-folk-singer-don-mclean-best-known-for-american-pie-dies-at-the-age-of-81",
-      "title": "US folk singer Don McLean, best known for ‘American Pie,’ dies at the age of 81",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-11T10:15:53.027371+05:30"
-    },
-    {
-      "url_hash": "0f0ce027d6f2c261",
-      "url": "https://www.newswire.lk/2026/12/11/sjbs-waruna-rajapaksha-arrives-at-cid-to-record-statement",
-      "title": "SJB’s Waruna Rajapaksha arrives at CID to record statement",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T10:15:53.033868+05:30"
-    },
-    {
       "url_hash": "7762329e58a217f2",
       "url": "https://www.newswire.lk/2026/12/11/conjugal-visits-for-prisoners-faiszer-mustapha-raises-issue-in-parliament",
       "title": "Conjugal visits for prisoners: Faiszer Mustapha raises issue in Parliament",
@@ -10957,6 +10922,41 @@
       "source_name": "Lanka Business Online (Business)",
       "seen_at": "2026-12-17T12:16:30.220339+05:30",
       "card_headline": "Hugging Face හි අපරාධ කණ්ඩායම් මෘදුකාංග හරහා පරිගණක පාලනයට නව ක්‍රමයක් හෙළිවෙයි"
+    },
+    {
+      "url_hash": "313f51caa6f8f364",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORDhTT0ltemh3QmlHdVNrcUwxYUREMXJkZkxWUzI4RVRvQTFlSFlzNmdJTTl2T2NQcDgtZS1oQVBUUEhSWmE1ZVRqNWNGN0JUVXZkWENKYXRzU1pKRGlBanZZSGEyT2JmSWtNQ3BfUW1hWkhWWjc0M01uQVlmUFVCamFRcW1QcWp3aWdvZ2JEeDB5elk",
+      "title": "Sri Lanka’s Quiet Drift towards the US and Israel",
+      "source_name": "CounterPunch.org",
+      "seen_at": "2026-12-17T12:30:54.704189+05:30"
+    },
+    {
+      "url_hash": "6e4aea9329b1cbe6",
+      "url": "https://hiru.lk/1sfgH3",
+      "title": "ඩාවින්චිගේ 'අන්තිම රාත්‍රී භෝජන සංග්‍රහය' නැරඹීමට වැඩි පිරිසකට අවස්ථාවක් : ප්‍රවේශපත්‍ර ගාස්තුත් ඉහළට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T12:30:54.715791+05:30"
+    },
+    {
+      "url_hash": "8090e9c29318056d",
+      "url": "https://www.newswire.lk/2026/12/17/india-and-eu-sign-historic-free-trade-agreement-covering-two-billion-people",
+      "title": "India and EU sign historic free trade agreement covering two billion people",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T12:30:54.730729+05:30"
+    },
+    {
+      "url_hash": "b9958f8dd86006d6",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLWcyRGR5VmdfQWU4eU5vVWZiOXQ3UHU3bFNRRUpWYlNwNF8wVkpsRktaU3lTSjRpa29DejFhSTRWdHd6Ym5Kd3lQeUtraXpIZlVibFBweWpNNUZ3RlI1QjFqM2tMZF9sSXlzaURhSF95S2xPSXVWNlpMUUxETG51RVFJc2hPMGRWdkZudGFDRmVybUJnWDRWSUpnRUo3dkltY2dzYm5kZmYtQlFkSkhjaUQwVkhac0xIR1NFS2owSmo4bDMtZ1Y4c2dWa0lxd1kwUVNr",
+      "title": "Sri Lanka’s Digital ID: Modernisation must not outrun privacy, democracy and public trust | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-17T12:30:54.742164+05:30"
+    },
+    {
+      "url_hash": "701c9fa9a08486f6",
+      "url": "https://hiru.lk/Hf5yN7",
+      "title": "මාෆියා නායකයින්ගේ සොහොන් අසල සෙල්ෆි ගන්නා සංචාරකයින්ට ඉතාලියෙන් දඩ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T12:30:54.752913+05:30"
     }
   ]
 }
