@@ -1,62 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "43e3453fa3b8f594",
-      "url": "http://island.lk/vandalism-in-schools-a-growing-threat-to-discipline-and-educational-values",
-      "title": "Vandalism in schools: A growing threat to discipline and educational values",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:01:02.927836+05:30"
-    },
-    {
-      "url_hash": "8acc1476ac8be408",
-      "url": "http://island.lk/concrete-over-canopy-the-loss-of-mango-trees-near-royal-college-pool",
-      "title": "Concrete over Canopy: The loss of Mango trees near Royal College Pool",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:01:02.932491+05:30"
-    },
-    {
-      "url_hash": "94db69ae4b866cb4",
-      "url": "http://island.lk/walking-for-democracy-cost-of-constitutional-indifference",
-      "title": "Walking for Democracy: Cost of Constitutional Indifference",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:01:02.937069+05:30"
-    },
-    {
-      "url_hash": "1cc5c0015823e0b8",
-      "url": "http://island.lk/the-winner-a-lottery-of-lies-and-lethal-disguises",
-      "title": "The Winner: A lottery of lies and lethal disguises",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:01:02.941662+05:30"
-    },
-    {
-      "url_hash": "69c3c38f5ef1ad5c",
-      "url": "http://island.lk/a-hero-who-never-counted-his-achievements-admiral-piyal-de-silva",
-      "title": "A hero who never counted his achievements: Admiral Piyal De Silva",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:01:02.946194+05:30"
-    },
-    {
-      "url_hash": "b6470d898f34dbce",
-      "url": "https://www.newswire.lk/2026/12/10/harsha-questions-how-deputy-ministers-former-company-secured-metro-bus-contract",
-      "title": "Harsha questions how Deputy Minister’s former company secured Metro Bus contract",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T06:16:38.428247+05:30"
-    },
-    {
-      "url_hash": "f61965198ea0baac",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGhfLTRha2ZQQ1Z4bnZrejRaU2VDVVgtM0ZxQUlfaXhVdXVIdlpnbXFuOTFzQUV2X3U0NlZGNDBSa3ZLUVhXVHZ3OXprZWhaS1NqNDd6UEdSaE9MX3I1bDYwU09zRnBEQk5wUTJldFNCaS1GOGoyT0w0R0wycFJFUmJ3LXpzR2hpMjVmdXlFRWxpd2RwV2k1b29qNDJ1R1EtVGVn",
-      "title": "President appoints new RTI Commission headed by Dayarathna Lankapura",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-11T06:16:38.435897+05:30"
-    },
-    {
-      "url_hash": "a16410ec356a9b3e",
-      "url": "https://www.newswire.lk/2026/12/10/rmv-data-controversy-dayasiri-and-police-minister-clash",
-      "title": "RMV data controversy: Dayasiri and Police Minister clash",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T06:16:38.443304+05:30"
-    },
-    {
       "url_hash": "b9cf39323bdabbc9",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14M014Ymlyc0tFNEhBLWVoTzBXQmQ4aUtfY1ZGUWJERXlEX2phNTZ2STJfbEhDTUFqSWJheU14SjFIU00xN2Vj",
       "title": "Over 78,000 affected by inclement weather in Sri Lanka",
@@ -10935,6 +10879,63 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T08:16:31.475364+05:30",
       "card_headline": "කෝටි 14කට අධික වටිනාකමින් යුත් නීති විරෝධී දුම්වැටි තොගයක් සමඟ සැකකරුවෙක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "601cfa601b485eb1",
+      "url": "http://island.lk/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
+      "title": "Security Council fails to break deadlock over next UN secretary-general",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-17T08:30:43.233333+05:30"
+    },
+    {
+      "url_hash": "c9790b33b5dfaf0e",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbDktQVJQeUNVUzh1Rm11T2ZhaDZLZXBIWTlZR1c2VVlQOTF5N3hMb0loWFdudHhlZU9RU28yWExKVk5vWU8ybWZGZWFfdTJWZm15VVliQXBsclhaa0N6eHR4eWc3OUpvWGhTdThHZTFqejNmTTNwRWZDYjlmOE5UcVZwcw",
+      "title": "Govt. seeks legal advice on HRB ruling",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-17T08:30:43.244190+05:30"
+    },
+    {
+      "url_hash": "bb6677d0b70dbeed",
+      "url": "http://island.lk/special-discussion-on-the-management-and-standardisation-of-government-websites",
+      "title": "Special discussion on the Management and Standardisation of government websites",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-17T08:30:43.254951+05:30"
+    },
+    {
+      "url_hash": "f5e703e77fa83737",
+      "url": "https://hiru.lk/dwh86R",
+      "title": "අවසන් මොහොතේ IPL හැරයන ක්‍රීඩකයින්ට ජීවිතාන්තය දක්වා තහනමක්?",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T08:30:43.265690+05:30"
+    },
+    {
+      "url_hash": "76db29ea16b206aa",
+      "url": "http://island.lk/national-innovation-index-framework-slindex-launched",
+      "title": "National Innovation Index Framework (SLINDEX) launched",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-17T08:30:43.276534+05:30"
+    },
+    {
+      "url_hash": "dddbb8429f240418",
+      "url": "http://island.lk/sri-lanka-secures-500-new-employment-opportunities-in-tatarstan-russia-for-2027",
+      "title": "Sri Lanka Secures 500 New Employment Opportunities in Tatarstan, Russia for 2027",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-17T08:30:43.287272+05:30"
+    },
+    {
+      "url_hash": "cbddaa3779b57cb7",
+      "url": "http://island.lk/high-commissioner-of-the-republic-of-south-africa-to-sri-lanka-paid-a-farewell-call-on-prime-minister",
+      "title": "High Commissioner of the Republic of South Africa to Sri Lanka paid a farewell call on Prime Minister",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-17T08:30:43.298021+05:30"
+    },
+    {
+      "url_hash": "ebae1c5ce5473808",
+      "url": "https://hiru.lk/T90n4C",
+      "title": "කොළඹ ජාතික රෝහලේ 06 වැනි මහලෙන් රෝගියෙකු පනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T08:30:59.568261+05:30",
+      "card_headline": "කොළඹ ජාතික රෝහලේ 06 වැනි මහලෙන් පැන රෝගියෙකු ජීවිතක්ෂයට"
     }
   ]
 }
