@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a75fb9e0fa31c8be",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORnIyWlVXSUF6U1lUQWd1NXQ5U2s2Mm0yTF9VYlJtYnhucWRaZjk0cXFUZkxDWHJpRkktbmw4YzlfSERiN2FzR01mVkk2MjBPZFFYREJRY1hmeGJpUE5SdkUyVEFxZVMtMGotLXB5ZkJWeU0tMHZNMFJmdUhWN3pKOGQtcG81N1I3UWc",
-      "title": "First in: Southbeach Weligama, Sri Lanka",
-      "source_name": "CN Traveller",
-      "seen_at": "2026-12-11T05:00:41.330205+05:30"
-    },
-    {
-      "url_hash": "6efcf04265bb97cb",
-      "url": "http://island.lk/colombo-port-talks-amid-us-scrutiny-of-chip-smuggling-and-national-security-concerns",
-      "title": "Colombo Port talks amid US scrutiny of chip smuggling and national security concerns",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:01:02.908584+05:30"
-    },
-    {
-      "url_hash": "2a9844ee45ac1007",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcVhudE1fNnYxYnctVXVCVHAyWlM4VTJaWVcyakNwS0V2YVJFYmlGelpqMm43M0s0NjJxRkE0bHZDdWJCRDJsWG9XdVB3ZHNvY2RGTTZGeklSTHI4b0x6UWFnV0NoQWRZMVhOMVVGRlJyMDlqenA3Rms5QTBNTE1YX0J2MjRpbXVNS0RobFF5R0c",
-      "title": "CSE approves LB Finance Rs. 7 b debenture listing",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-11T06:01:02.913534+05:30"
-    },
-    {
-      "url_hash": "2792325dcb32340f",
-      "url": "http://island.lk/monetary-tightening-across-the-world",
-      "title": "Monetary tightening across the world",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:01:02.918288+05:30"
-    },
-    {
       "url_hash": "952508268565662b",
       "url": "http://island.lk/janashakthi-buys-25-44-stake-in-amana-takaful-upping-total-holding-in-insurer",
       "title": "Janashakthi buys 25.44 % stake in Amana Takaful, upping total holding in insurer",
@@ -10931,6 +10903,37 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T07:47:39.743741+05:30",
       "card_headline": "එක්දින ක්‍රිකට් පිටියේ වාර්තා අලුත් කරමින් දුනිත් වෙල්ලාලගේ සහ වනිඳු හසරංග කැපී පෙනෙති"
+    },
+    {
+      "url_hash": "a9b5783eb2913d70",
+      "url": "https://hiru.lk/54phsW",
+      "title": "නව හැරී පොටර් කතා මාලාව වෙනුවෙන් විශේෂ සමරු කාසි පහක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T08:00:59.944639+05:30"
+    },
+    {
+      "url_hash": "d7e65bce26288b1b",
+      "url": "https://hiru.lk/L81hd5",
+      "title": "හැමිල්ටන් රිසර්ව් බැංකුවට ගෙවිය යුතු ණය ගැන අධිකරණ නියෝගය අයි. එම්. එෆ් නිරීක්ෂණය කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T08:02:11.893242+05:30",
+      "card_headline": "Hamilton Reserve බැංකුවේ ණය නියෝගය IMF හි දැඩි නිරීක්ෂණයට ලක්වෙයි"
+    },
+    {
+      "url_hash": "e540ba3c16188101",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3lxeFZLcU1pUzBHcDFJdUF1ZU03NWV5dzZYWmlxY1dULWF2MlJrY3VzR0xUUzBxRjZrcmpYMFJzUVIzUGg2NU1MUllKamlrRm5scGZqS21MRHNEZ1VaLS1BclFjWi1tYVpQaXlNU0l2MXh5eURpeXJ5XzRYeEw1S191OWNraHZaNXc",
+      "title": "Chinese Communist Party delegation to visit Sri Lanka",
+      "source_name": "IntelliNews",
+      "seen_at": "2026-12-17T08:02:23.859947+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ සංචාරයක් සඳහා චීන කොමියුනිස්ට් පක්ෂයේ දූත පිරිසක් පැමිණෙයි"
+    },
+    {
+      "url_hash": "836cdad2dda4ecd0",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTi1tdVAwREJycFFJb3MyUjFfRGNLZ0hrYlRfcmtjakMzNDV3SE5ZVVpoY2ItQmdRUnMyaDRwZlZDckw4d0VObE5paWVRU3NZcVRaVXllX2xEdnRlSDRNMmltWTNDNkJpZGhDSkEtSzY4c1NYOER1VGJKNTEzZjJsNzFjNjE2WHVCY2tpTnpOSnptT3lXNE4tZV9PQlN3SVY3bkFfTlhXSjdWb1EwS1N0V3d3M1VzZkhpQ2RUTmY2VVVFQQ",
+      "title": "T-Bill auction take-up improves further; rates continue to hold broadly steady",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-17T08:02:35.302536+05:30",
+      "card_headline": "භාණ්ඩාගාර බිල්පත් වෙන්දේසි ඉල්ලුම ඉහළට: ප්‍රතිශත අගයන් තවදුරටත් ස්ථාවරව"
     }
   ]
 }
