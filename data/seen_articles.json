@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "21dbdae8fdf4b570",
-      "url": "http://island.lk/kaani-moves-away-from-lanka-as-maldives-braces-for-landfall",
-      "title": "Kaani moves away from Lanka as Maldives braces for landfall",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:30:45.570996+05:30"
-    },
-    {
-      "url_hash": "b6c095d3ddff7656",
-      "url": "http://island.lk/treasurys-cash-buffer-faces-rs-240bn-dealer-test",
-      "title": "Treasury’s cash buffer faces Rs. 240bn dealer test",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:30:45.583473+05:30"
-    },
-    {
-      "url_hash": "54d5fe55a2d6b3cb",
-      "url": "https://hiru.lk/yHkVr3",
-      "title": "‘American Pie’ ගීතයෙන් ලොවක් වසඟ කළ අමෙරිකානු ගායක ඩොන් මැක්ලීන් දිවියෙන් සමුගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T06:46:06.411710+05:30"
-    },
-    {
-      "url_hash": "b3cd1f5a6cae441a",
-      "url": "https://hiru.lk/pQ3BT3",
-      "title": "කානි” සුළි කුණාටුවේ බලපෑම අඩුවෙයි  දිවයිනේ ප්‍රදේශ කිහිපයකට අදත් වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T06:46:06.418005+05:30"
-    },
-    {
-      "url_hash": "7d9e1e78b2db549c",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlNVWk5tc3F0OUc2aklKRG5KN3piY0xRZjZmWkxqNzZVUmhXMnBfS1RKQXJDOWY2Wkg3UnBGelFyZ05ZbzBYNmVCQnB4V0pkWEc3Y3R1VEZILXRYWms5ODhJcG1faWJtRUY4VExOUkhqMm0wb2tFd0dfaTU1QWgwNHNfYXRaSVpnZ1U2bGpRR2F2c1E",
-      "title": "The ‘crouching tiger, hidden dragon’ of cyber-crime today",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-11T07:15:47.853069+05:30"
-    },
-    {
-      "url_hash": "5036be55ee006550",
-      "url": "https://hiru.lk/Wyn2v5",
-      "title": "නිව්යෝර්ක්හිදී චීන සූපවේදියෙකු ඝාතනය කිරීමට එරෙහිව චීනයේ දැඩි විරෝධයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T07:15:47.859106+05:30"
-    },
-    {
       "url_hash": "bfd922dc5ea1846b",
       "url": "https://hiru.lk/G6dgjB",
       "title": "දින දෙකක් කල්ගිය සාමාන්‍ය පෙළ විභාගය අද යළි ඇරඹේ",
@@ -10942,6 +10900,50 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-17T09:34:14.490256+05:30",
       "card_headline": "කොළඹ කොටුව සහ රඹුක්කන අතර අමතර දුම්රිය දෙකක් යළි ධාවනයට"
+    },
+    {
+      "url_hash": "f125e001f836a0af",
+      "url": "https://www.newswire.lk/2026/12/17/patient-critically-injured-after-falling-from-seventh-floor-of-colombo-national-hospital",
+      "title": "Patient critically injured after falling from seventh floor of Colombo National Hospital",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T09:45:42.525413+05:30"
+    },
+    {
+      "url_hash": "17e0da6cc42ff2c7",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTGNoV2JvZk1WSDJXdWpob1ZPbGJxa0lOTGQ0dDBnYmxpd0NJeHU3RXR2MVJnNTg1TUJObG5ScjluTkRfSGQ4eWc4eXlhdEI5R3RjOEdPeUJiY1FEMkRZSjdoeVpNYWRzUENHSHNZYTctS29mUGZ5c05fOTJwdDNsYVNIMHpBZ0d2bGhKbzA0TUpoT0Eta2dOag",
+      "title": "MAC Holdings celebrates 30 years of business excellence",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-17T09:45:42.537566+05:30"
+    },
+    {
+      "url_hash": "cb6036114e187923",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-17T09:45:42.549321+05:30"
+    },
+    {
+      "url_hash": "035af1ceedc80480",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHNLcmNfMnlqb19FV0JDMjJ4ZXBEMmRtZkJOVHJCLTZ4US05ZzNUakkzUEpVV2o5ZTFnN2pjZ0I5U0pwVllQdmNlVURPWDB3ejg3cWpoc091N2ZSaU5PTmh1TnFFLXRPWWV5WnNCMmZVc00tWWhuVXZxaFVvYUxRZ1ZWb1AyUWp5NUF1RGxWOWJOcXJpcTZ2UW1VWE5BbjV2ZEdsbFZXZjRYTTZ0UmluY1ZsS0owMk9zNExqQllhVzJXV3JrLWF5cWFPd24xWHpOaDlCc0Y2aHIzdw",
+      "title": "New model for FDIs: Capital Metals, Ambeon and Myland put capital markets at heart of mineral development",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-17T09:45:42.561193+05:30"
+    },
+    {
+      "url_hash": "115a13dfa8d16d2f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqXzhJTThRa1I0N3A4dkFwdWFJcmJMaHFRNkEwc0dJVllOS2p3LWZzV29nX0hlaVdQb1lVcFE0a3FqNGxOZXBB",
+      "title": "Yoshitha Rajapaksa had no legitimate income to purchase Rs. 38 million worth of land, court told",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T09:45:54.862937+05:30",
+      "card_headline": "රුපියල් මිලියන 38ක ඉඩමක් මිලදී ගැනීමට යෝෂිත රාජපක්ෂට නීත්‍යානුකූල ආදායමක් නොමැති බව අධිකරණයට කියයි"
+    },
+    {
+      "url_hash": "2b1f6e30d0bdfe42",
+      "url": "https://dailynews.lk/2026/12/17/local/1057792/kandy-and-jaffna-metro-bus-services-set-to-begin-in-2027",
+      "title": "Kandy and Jaffna Metro Bus services set to begin in 2027",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T09:46:04.462595+05:30",
+      "card_headline": "මහනුවර සහ යාපනය නගරවල මෙට්‍රෝ බස් සේවය 2027 වසරේදී ආරම්භ කෙරේ"
     }
   ]
 }
