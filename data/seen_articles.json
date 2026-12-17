@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "71b7fdd4d8b1bf4f",
-      "url": "https://www.newswire.lk/2026/12/11/president-akd-visits-deegawapi-stupa-amid-reports-of-another-collapse",
-      "title": "President AKD visits Deegawapi Stupa amid reports of another collapse",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T13:01:04.422880+05:30"
-    },
-    {
       "url_hash": "c2ef5a55313716b1",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FY3JkV2gyZVhNcnlZRDBhN2Nqdk56cjdtdkd6S2xNYmJGMTl3bDQ5Y3pzTFRnU2xUNXhPWWVTeHdLTXdXamdj",
       "title": "New Witcher 4 trailer introduces Lady Gaga, Matthew Lewis, and Travis Fimmel’s characters",
@@ -10973,6 +10966,14 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-17T15:26:03.813437+05:30",
       "card_headline": "Tatarstan වෙතින් ශ්‍රී ලාංකිකයින්ට නව රැකියා අවස්ථා 500ක් හිමිවෙයි"
+    },
+    {
+      "url_hash": "cf7bab869681643c",
+      "url": "https://www.newswire.lk/2026/12/17/three-nabbed-over-abduction-and-assault-of-16-year-old-boy",
+      "title": "Three nabbed over abduction and assault of 16-year-old boy",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T15:31:27.318631+05:30",
+      "card_headline": "16 හැවිරිදි සිසුවෙකු පැහැරගෙන ගොස් පහරදුන් සැකකරුවන් තිදෙනෙකු කෙසෙල්වත්තේදී අත්අඩංගුවට"
     }
   ]
 }
