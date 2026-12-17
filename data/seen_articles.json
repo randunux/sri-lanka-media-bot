@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bfd922dc5ea1846b",
-      "url": "https://hiru.lk/G6dgjB",
-      "title": "දින දෙකක් කල්ගිය සාමාන්‍ය පෙළ විභාගය අද යළි ඇරඹේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T07:15:47.865055+05:30"
-    },
-    {
-      "url_hash": "92af1c635d23fb19",
-      "url": "https://hiru.lk/9hgJcX",
-      "title": "ශ්‍රී ලංකාව සමග එක්දින තරගාවලියට ඔස්ට්‍රේලියානු කාන්තා ක්‍රිකට් කණ්ඩායම දිවයිනට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T07:15:47.870938+05:30"
-    },
-    {
       "url_hash": "84928f8bd6e2c26a",
       "url": "https://hiru.lk/QQv48W",
       "title": "ඊශ්‍රායල වරායන්ට සේන්දු වන නෞකාවලට වසර දෙකක හෝමූස් ගමන් තහනමක් පනවන බව ඉරානය කියයි",
@@ -10944,6 +10930,20 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-17T09:46:04.462595+05:30",
       "card_headline": "මහනුවර සහ යාපනය නගරවල මෙට්‍රෝ බස් සේවය 2027 වසරේදී ආරම්භ කෙරේ"
+    },
+    {
+      "url_hash": "d9e7502f4dda3076",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTlI0T1owNklnYVR5cGxiRVVtV0ZjQWxJcV9nbExINkZvRFVxd0d0QUJZVTV2a2liUm5OODYxSTVUTU1RcVVGRGtHLTVaWE1PaFBpVlFLeE9FOGYxa0FpbE9CRmh1dVZwZzV0TzN4eU9VTjBEazFWbUdwQ0RDMzE3UlRSWEkzdnB1c1hfM3ZKTjJORmxLMldIVWRHc1h5MnZyTlE",
+      "title": "Local Authority - Dehiwala-Mt.Lavinia Municipal Council",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T10:00:48.695476+05:30"
+    },
+    {
+      "url_hash": "1d5a6a9e16262475",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQXZMLWVkdG9ScUZ4UGFwWXRqNUlwRm9sbWs5LS1wMUFOblpuN0h4Y25uakJ1YzZHNS1pOUZwTnU1d2ozSXJnUnYyU055U1M0VWVXd0tDNlJoYnpMN0FndC1Hcm1nUmFUY3Voemo5TS1ZR2wzdE5zQzlQZ1R1QmpFeUYyRlJUUEFvVXEzdUdLcWo5S1lwdnpHRkJmMGs",
+      "title": "District Results - Matara",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T10:00:48.711551+05:30"
     }
   ]
 }
