@@ -1126,15 +1126,13 @@
       "unsplash_query": "sri lanka police"
     },
     "5631ebc0": {
+      "draft_id": "5631ebc0",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122116280415558064",
       "title": "Mahaweli River water levels gradually receding; no flood threat reported",
       "summary": "Mahaweli River water levels gradually receding; no flood threat reported Ada Derana",
       "source_name": "Ada Derana",
       "category": "weather",
-      "color_preset": "default",
-      "card_headline": "මහවැලි ගඟේ ජල මට්ටම පහළට: **ගංවතුර අවදානම පහව ගිය බව** වාර්තා වෙයි",
-      "facebook_post": "මහවැලි ගඟේ ජල මට්ටම මේ වන විට ක්‍රමයෙන් පහළ බැස යමින් පවතින බවත්, ප්‍රදේශයට කිසිදු ගංවතුර අවදානමක් නොමැති බවත් වාරිමාර්ග දෙපාර්තමේන්තුව පවසයි.\n\nපසුගිය දිනවල පැවැති අධික වර්ෂාපතනයත් සමඟ මහවැලි ගං ධාරා ප්‍රදේශවල ජල මට්ටම යම් තාක් දුරට ඉහළ ගියද, පවතින කාලගුණික වෙනස්වීම් හමුවේ එම තත්ත්වය සාමාන්‍ය අතට හැරෙමින් පවතී. කෙසේ වෙතත්, ගංඟා ආශ්‍රිත පහත් බිම්වල වෙසෙන ජනතාව කාලගුණික තත්ත්වයන් පිළිබඳව ඉදිරියටත් විමසිල්ලෙන් පසුවන ලෙස බලධාරීහු වැඩිදුරටත් දැනුම් දෙති.",
-      "caption": "මහවැලි ගඟේ ජල මට්ටම මේ වන විට ක්‍රමයෙන් පහළ බැස යමින් පවතින බවත්, ප්‍රදේශයට කිසිදු ගංවතුර අවදානමක් නොමැති බවත් වාරිමාර්ග දෙපාර්තමේන්තුව පවසයි.\n\nපසුගිය දිනවල පැවැති අධික වර්ෂාපතනයත් සමඟ මහවැලි ගං ධාරා ප්‍රදේශවල ජල මට්ටම යම් තාක් දුරට ඉහළ ගියද, පවතින කාලගුණික වෙනස්වීම් හමුවේ එම තත්ත්වය සාමාන්‍ය අතට හැරෙමින් පවතී. කෙසේ වෙතත්, ගංඟා ආශ්‍රිත පහත් බිම්වල වෙසෙන ජනතාව කාලගුණික තත්ත්වයන් පිළිබඳව ඉදිරියටත් විමසිල්ලෙන් පසුවන ලෙස බලධාරීහු වැඩිදුරටත් දැනුම් දෙති.\n\n#MahaweliRiver #SriLankaWeather #FloodAlertLK #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mahaweli_River_flowing_through_Thennakumbura.jpg/1280px-Mahaweli_River_flowing_through_Thennakumbura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tamil_Nadu_from_Space_%28Courtesy-_NASA%29.jpg/1280px-Tamil_Nadu_from_Space_%28Courtesy-_NASA%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1142,15 +1140,7 @@
       ],
       "person_query": "",
       "topic_query": "Mahaweli River Sri Lanka",
-      "unsplash_query": "river water level",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "5631ebc0",
-      "created_at": "2026-12-17T13:17:47.879083+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1347,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBUNrI5Oni66j4cPfnCXDS4ZWAYSHjQACLBhrGzcTIFUyaakRCcLz7QEAAwIAA3cAAz0E",
-      "text_message_id": 1348
+      "unsplash_query": "river water level"
     },
     "b834160a": {
       "page": "voj",
