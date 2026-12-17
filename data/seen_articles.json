@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "952508268565662b",
-      "url": "http://island.lk/janashakthi-buys-25-44-stake-in-amana-takaful-upping-total-holding-in-insurer",
-      "title": "Janashakthi buys 25.44 % stake in Amana Takaful, upping total holding in insurer",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:01:02.923119+05:30"
-    },
-    {
       "url_hash": "43e3453fa3b8f594",
       "url": "http://island.lk/vandalism-in-schools-a-growing-threat-to-discipline-and-educational-values",
       "title": "Vandalism in schools: A growing threat to discipline and educational values",
@@ -10934,6 +10927,14 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-17T08:02:35.302536+05:30",
       "card_headline": "භාණ්ඩාගාර බිල්පත් වෙන්දේසි ඉල්ලුම ඉහළට: ප්‍රතිශත අගයන් තවදුරටත් ස්ථාවරව"
+    },
+    {
+      "url_hash": "6cf9a15b6d8715be",
+      "url": "https://hiru.lk/tH8w8K",
+      "title": "කෝටි 14කට අධික වටිනාකමකින් යුත් නීති විරෝධී දුම්වැටි තොගයක් සමග සැකකරුවෙකු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T08:16:31.475364+05:30",
+      "card_headline": "කෝටි 14කට අධික වටිනාකමින් යුත් නීති විරෝධී දුම්වැටි තොගයක් සමඟ සැකකරුවෙක් අත්අඩංගුවට"
     }
   ]
 }
