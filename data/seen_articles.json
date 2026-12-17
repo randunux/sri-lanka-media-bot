@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "555bfebb9711fb6b",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T04:00:50.914045+05:30"
-    },
-    {
       "url_hash": "a75fb9e0fa31c8be",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORnIyWlVXSUF6U1lUQWd1NXQ5U2s2Mm0yTF9VYlJtYnhucWRaZjk0cXFUZkxDWHJpRkktbmw4YzlfSERiN2FzR01mVkk2MjBPZFFYREJRY1hmeGJpUE5SdkUyVEFxZVMtMGotLXB5ZkJWeU0tMHZNMFJmdUhWN3pKOGQtcG81N1I3UWc",
       "title": "First in: Southbeach Weligama, Sri Lanka",
@@ -10930,6 +10923,14 @@
       "title": "ඇන්ත්‍රැක්ස් ආසාදිත හිපෝගේ මස් ආහාරයට ගත් කෙන්යාවේ පස්දෙනෙක් මරුට",
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T07:15:46.041257+05:30"
+    },
+    {
+      "url_hash": "96d73dbec7dd59ad",
+      "url": "https://hiru.lk/qf2GB7",
+      "title": "දුනිත් වෙල්ලාලගේ හා වනිඳු හසරංග ශ්‍රී ලංකා එක්දින ක්‍රිකට් වාර්තා අලුත් කරති",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T07:47:39.743741+05:30",
+      "card_headline": "එක්දින ක්‍රිකට් පිටියේ වාර්තා අලුත් කරමින් දුනිත් වෙල්ලාලගේ සහ වනිඳු හසරංග කැපී පෙනෙති"
     }
   ]
 }
