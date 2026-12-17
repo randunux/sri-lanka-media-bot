@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f462068f2fdbd32a",
-      "url": "http://island.lk/presidential-secretariat-wins-second-gold-award-in-2026-for-integritylink-at-icac-2026",
-      "title": "Presidential Secretariat Wins Second Gold Award in 2026 for IntegrityLink at ICAC 2026",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T18:48:55.972294+05:30"
-    },
-    {
       "url_hash": "8f54e89cc90484c5",
       "url": "https://dailynews.lk/2026/12/11/world/1056539/ukrainian-general-killed-in-kyiv-car-bombing-amid-russian-missile-attacks",
       "title": "Ukrainian general killed in Kyiv car bombing amid Russian missile attacks",
@@ -10959,6 +10952,13 @@
       "title": "At least 13 killed by mudslide in Peruvian Andes",
       "source_name": "BBC World News",
       "seen_at": "2026-12-18T04:00:48.482379+05:30"
+    },
+    {
+      "url_hash": "c282af54952a210e",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZFN2R0RZYkIzVU9NcXhBQXdiTTdXckRoOEppVU41WmZtWjliVFBZZ01hLW9qYjl2MVJfZEttSDVSNnRnLU8zY3lGMUVYV2U2TzBFWjBLenBSLXNhSnpGV1N6ZkUwUU1xMFd4VXVVYUpaYWZXS0VzUGZVbGhCRjh1MnBEaWRGbmNxQjVpai1OMWp1UEgzVjZheTh4UGo2UlBiYTczR3ZCb2tYZURZeDBiZ1haaTkyN1pvaU9sOHhjSFZIdnhxbGgxUWQxejhhVEtVM0E",
+      "title": "As Butterflies Sweep Sri Lanka, Global Study Finds Expanding Ranges Linked to Climate Change",
+      "source_name": "The Good Men Project",
+      "seen_at": "2026-12-18T05:00:43.696063+05:30"
     }
   ]
 }
