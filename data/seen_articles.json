@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c117b10aff745f37",
-      "url": "https://www.newswire.lk/2026/12/11/chinas-vehicle-exports-hit-historic-high-in-2026-crossing-10-million-for-the-first-time",
-      "title": "China’s vehicle exports hit historic high in 2026, crossing 10 million for the first time",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T08:45:59.721862+05:30"
-    },
-    {
-      "url_hash": "be977ada9a7ace63",
-      "url": "https://dailynews.lk/2026/12/11/breaking-news/1056426/sl-refugees-who-fled-to-india-without-passports-can-return-after-security-clearance",
-      "title": "SL refugees who fled to India without passports can return after security clearance",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-11T08:45:59.728998+05:30"
-    },
-    {
-      "url_hash": "c012981d5a982f0a",
-      "url": "https://hiru.lk/L3bqrx",
-      "title": "''කානි\" මාලදිවයිනට ළඟා වෙයි - දූපත් 4කට අනතුරු ඇඟවීම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T08:45:59.736143+05:30"
-    },
-    {
-      "url_hash": "738239eadf95774f",
-      "url": "https://www.newswire.lk/2026/12/11/netanyahu-removed-israels-new-pm-sworn-in",
-      "title": "Netanyahu removed : Israel’s new PM sworn in",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T08:45:59.743463+05:30"
-    },
-    {
       "url_hash": "dcf50026d5a49932",
       "url": "https://www.newswire.lk/2026/12/11/strong-winds-of-up-to-50-kmph-expected-across-sri-lanka-today",
       "title": "Strong winds of up to 50 kmph expected across Sri Lanka today",
@@ -10948,6 +10920,35 @@
       "title": "No cause for alarm over possible further earth tremors: expert",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-17T11:01:54.243181+05:30"
+    },
+    {
+      "url_hash": "0c9d28da5a957d59",
+      "url": "https://www.newswire.lk/2026/12/17/britain-plans-mandatory-150-annual-bbc-fee-for-all-households",
+      "title": "Britain plans mandatory £150 annual BBC fee for all households",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T11:15:53.121973+05:30"
+    },
+    {
+      "url_hash": "a48bacdcb9d0665e",
+      "url": "https://www.newswire.lk/2026/12/17/google-to-pay-record-1-billion-over-childrens-online-privacy-violations",
+      "title": "Google to pay record $1 billion over children’s online privacy violations",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T11:15:53.140780+05:30"
+    },
+    {
+      "url_hash": "3cc9f00c1fc3c915",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGpub29pcUQtVEx3VGo1bGtqZk5CWFVqYnk4b25RRFNaSXdXcjFvdnBxXzAzYklsY1p3OUdxeVFlcGZkNHVZWVFLRG5QWFg3djkzM25JSGFHLXpmaElHa1B4RnlybnRHRVd4Rkc5cTYxLUxPZVBST0V6M21DdUdud09ZTHNBR2VQVm4wRGJ3WTBMRjZmT29SbGZRMkxmU1VGMWh5WjFDRzdGUnYtMVFfa3Bxcw",
+      "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
+      "source_name": "Mongabay",
+      "seen_at": "2026-12-17T11:16:09.342637+05:30",
+      "card_headline": "වාසස්ථාන විනාශ වීම හේතුවෙන් ශ්‍රී ලංකාවේ අලි දැඩි සමාජ බිඳවැටීමකට"
+    },
+    {
+      "url_hash": "913dcdfc46a65f75",
+      "url": "https://hiru.lk/LYTfK1",
+      "title": "අධිකරණ ඇමති සහ යුරෝපා සංගමයේ ශ්‍රී ලංකා තානාපතිනිය අතර හමුවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T11:16:17.271912+05:30"
     }
   ]
 }
