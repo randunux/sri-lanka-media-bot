@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5eb4f4c82a8e1766",
-      "url": "https://www.newswire.lk/2026/12/11/colombos-luxury-residential-boom-brings-road-capacity-into-focus",
-      "title": "Colombo’s luxury residential boom brings road capacity into focus",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T11:01:18.864114+05:30"
-    },
-    {
-      "url_hash": "bd94322b973e949c",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdG81VkY4Q3pfeG14LWstd0NLdkR1MXltYmNIQVQ4NzlPS0RhM1RtdmRiVmdqeUJDTERpUUotU21ZbFZBYWNNZ3RMdDN5N2tHTWx2V1NxREp1M240UDltT09rMXJqRHRuVnU5OEZMQmlIbTk3ZWVUZDBpejZNYnZsYS1ISWNDSWdDSUhQTWNQOXhIMmpQcHBpNWZ1TGtCWkx4RzR1RHhLSElJclQ0",
-      "title": "Investing in Resilience: Connecting Sri Lanka’s Climate Priorities with Business and Finance",
-      "source_name": "Global Green Growth Institute",
-      "seen_at": "2026-12-11T11:15:37.317945+05:30"
-    },
-    {
-      "url_hash": "84541242b105b3b9",
-      "url": "https://hiru.lk/3LMTh2",
-      "title": "මෝදිගේ කැනඩා සංචාරය වෙනුවෙන් නයගරා දිය ඇල්ලේ පැහැය වෙනස් වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T11:30:44.629168+05:30"
-    },
-    {
-      "url_hash": "8422606fdd2ffe8f",
-      "url": "https://dailynews.lk/2026/12/11/world/1056496/1056496",
-      "title": "UNICEF marks 80 years of protecting children worldwide",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-11T11:45:47.675817+05:30"
-    },
-    {
-      "url_hash": "dd711b01b69ae94e",
-      "url": "https://hiru.lk/skXAK9",
-      "title": "ශිරන්ති රාජපක්ෂ සහ ප්‍රදීප් කාරියවසම් යන  දෙදෙනාට එරෙහිව ‘සිරිලිය සවිය’ ගිණුම පිළිබඳ විමර්ශන තවදුරටත් සිදු කරන බව අල්ලස් කොමිසම අධිකරණයට දන්වයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T11:45:47.683797+05:30"
-    },
-    {
-      "url_hash": "595e1516a01c40ff",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13bmRGWGJCQ2VJdzVKbElTYThvbFVoRjdOZHNsOEg5SmFRTlNzUXpXNHZLSWxzbkp0OHJEMW05cVNHZGk3R2F3",
-      "title": "MP Chamara Sampath granted bail in bribery case",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-11T11:46:04.700481+05:30"
-    },
-    {
       "url_hash": "e2a079305e48d16c",
       "url": "https://dailynews.lk/2026/12/11/world/1056500/lady-gaga-joins-the-witcher-4-cast",
       "title": "Lady Gaga joins ‘The Witcher 4’ cast",
@@ -10962,6 +10920,49 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-17T13:46:42.655444+05:30",
       "card_headline": "බලපත්‍ර අලුත් නොකළ ගිනිඅවි අත්අඩංගුවට ගැනීමට පොලිස්පතිගෙන් සියලු පොලිස් ස්ථානවලට උපදෙස්"
+    },
+    {
+      "url_hash": "e1239d484d0136e2",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pTGNBbnNsckhqWjktMnJHSUZET2E3OG5vVWtaRVBWTnFVSHA4cmE3WVJMNGlVaUU1RG1oMGJGellsSDJVLTZV",
+      "title": "Court to consider petition challenging government's decision to share citizens' biometric data with Indian company",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T14:00:58.662064+05:30"
+    },
+    {
+      "url_hash": "519895b83a587091",
+      "url": "https://www.newswire.lk/business/goldi-sands-hotel-champions-environmental-sustainability-with-beach-clean-up-programme-2026",
+      "title": "Goldi Sands Hotel Champions Environmental Sustainability with Beach Clean-Up Programme 2026",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T14:00:58.677359+05:30"
+    },
+    {
+      "url_hash": "91b1c11ce658fe4d",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-17T14:00:58.692234+05:30"
+    },
+    {
+      "url_hash": "845a883230b61804",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1yRXRjanh6UTUtUGhjRWFQelRaZl9Zc0g4b1FiTVFULWFxUmFNa3pyZUlzcUJIRGNsVUJPT18zdURFSlJoYmpn",
+      "title": "India beat Sri Lanka by 96 runs in second ODI, level series",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T14:00:58.707021+05:30"
+    },
+    {
+      "url_hash": "2c070dd8b5163492",
+      "url": "https://hiru.lk/1X4kf9",
+      "title": "ගිනි අවි බලපත්‍ර වාර්ෂිකව අලුත් කිරීම අනිවාර්යයි - පොලිස් මූලස්ථානය",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T14:01:59.697596+05:30"
+    },
+    {
+      "url_hash": "bf69e5d21f9112f0",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-17T14:02:55.946145+05:30",
+      "card_headline": "මාධ්‍යවේදිනියකට මරණ තර්ජන එල්ල කළ Auckland නගරාධිපතිට ගැටුම් නිරාකරණ පුහුණුවක්"
     }
   ]
 }
