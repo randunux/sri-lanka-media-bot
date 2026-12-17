@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3198f4cbc8de7b86",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjJzR3YycjF1cldrSVdhSjBPcU4wcmtwYXE1eEFWdUx0M2dsSC1nT0JCektib0owby1vLTQ3dDdDR2k5U1RsMm84U0NsbTFoN2t4RVBhQkxFX0lNNlg2R0xDbXBUcUhTdmNldjAzMGpnb0FTbVFscE5rT21YRWVmOGVKNmhuZw",
-      "title": "Harsha urges inclusive digital ID rollout",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-11T12:45:51.043876+05:30"
-    },
-    {
-      "url_hash": "8d30af05c719b565",
-      "url": "https://www.newswire.lk/2026/12/11/bribery-commission-says-investigations-into-siriliya-saviya-accounts-ongoing",
-      "title": "Bribery Commission says investigations into ‘Siriliya Saviya’ accounts ongoing",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T12:46:15.679864+05:30"
-    },
-    {
       "url_hash": "2d0db00fe463ff13",
       "url": "https://hiru.lk/cq5FTq",
       "title": "ශ්‍රව්‍ය දෘශ්‍ය තාක්ෂණය ඔස්සේ අධිකරණයට සාක්ෂි ලබාදීමට අදාළ පනත් කෙටුම්පතට කාරක සභා අනුමැතිය",
@@ -10969,6 +10955,20 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-17T14:52:53.554377+05:30",
       "card_headline": "2027 වසරේ පළාත් සභාවලට රුපියල් බිලියන 660ක් ලබාදීමට මුදල් කොමිසමේ නිර්දේශයක්"
+    },
+    {
+      "url_hash": "4a6da9d7b8904865",
+      "url": "https://hiru.lk/fy16R5",
+      "title": "බ්‍රිතාන්‍යයේ ඉතිහාසගත උණුසුම්ම වසර බවට 2026 පත්වන ලකුණු",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T15:00:54.645403+05:30"
+    },
+    {
+      "url_hash": "8dce7976975978c6",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-17T15:01:33.865674+05:30"
     }
   ]
 }
