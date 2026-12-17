@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a997f3b500e2491f",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5USUtfX2FWRG1oRFg3NW9LU2NFbDNOQU5tM0VhNVlHQjdYLWFLM0tRTU5yWjU5Ry1pemJB",
-      "title": "Of Saris and Grapefruit: Critically Acclaimed Short Story Collection Enters Second Reprint - Lanka Business News",
-      "source_name": "Howl.Link",
-      "seen_at": "2026-12-11T08:45:59.707474+05:30"
-    },
-    {
-      "url_hash": "b59d3af1ac3a113e",
-      "url": "https://hiru.lk/tfdN7L",
-      "title": "පා. මන්ත්‍රී චන්දිමගේ සුරතින් බේරුවලට රුපියල් ලක්ෂ 35ක බක්කි කරත්ත දෙකක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T08:45:59.714704+05:30"
-    },
-    {
       "url_hash": "c117b10aff745f37",
       "url": "https://www.newswire.lk/2026/12/11/chinas-vehicle-exports-hit-historic-high-in-2026-crossing-10-million-for-the-first-time",
       "title": "China’s vehicle exports hit historic high in 2026, crossing 10 million for the first time",
@@ -10948,6 +10934,20 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-17T10:46:23.135666+05:30",
       "card_headline": "2027 IPL වෙන්දේසියේදී ශ්‍රී ලංකා ක්‍රීඩක සිනෙත් ජයවර්ධන පළමු වටයේදී අලෙවි නොවෙයි"
+    },
+    {
+      "url_hash": "3452e1222c79f5b3",
+      "url": "https://www.lankabusinessonline.com/2026/12/17/edb-concludes-mentoring-programme-for-women-led-exporters",
+      "title": "EDB Concludes Mentoring Programme for Women-Led Exporters",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-17T11:00:48.876242+05:30"
+    },
+    {
+      "url_hash": "87ac5b19573b2ef0",
+      "url": "https://www.newswire.lk/2026/12/17/no-cause-for-alarm-over-possible-further-earth-tremors-expert",
+      "title": "No cause for alarm over possible further earth tremors: expert",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T11:01:54.243181+05:30"
     }
   ]
 }
