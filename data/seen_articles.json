@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a590c799c0e5d0c6",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ28wckpMeUFqRHVxZzlCanNZeFZxeS0yRkIzUnliRThSR1BPb255cEZzZWZMOHo0RlVwNDJwVlo4VmNDYzZEZnYxZUNmQjFDTEpOVnl1UUtfUmNFS05fQTJqdGIzSHF1SGI2bTRFendfenpIal9oUWdvdndURXlnaUVCRGlkZlNlTkE5OC1seksxLWhyekhOYkUtN2I3a3d5djBLTWNvd21XX3hqRE5rQ19kUFdDSklwcHFOQ3JpRQ",
-      "title": "McLarens Group leads countrywide badminton training initiative to develop Lankan talent",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-11T14:30:53.326226+05:30"
-    },
-    {
       "url_hash": "1afbd4f8c7b9158d",
       "url": "https://hiru.lk/T1nLkB",
       "title": "වඳවීමේ තර්ජනයට ලක්ව ඇති ආසියානු රන් බළලුන් වාණිජ අභිජනනයට ඉන්දුනීසියාවෙන් පියවරක්",
@@ -10983,6 +10976,13 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T16:32:17.209101+05:30",
       "card_headline": "මැතිවරණ පොරොන්දුවක් කඩකිරීම නිසා පිංකම් ගෙදරකදී NPP මන්ත්‍රීවරයෙකුට පහරදීමක්"
+    },
+    {
+      "url_hash": "be3fdfeff1b2af55",
+      "url": "https://www.newswire.lk/2026/12/17/resource-rich-uva-province-does-not-need-to-be-poor-minister",
+      "title": "Resource-rich Uva Province does not need to be poor – Minister",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T16:46:00.706022+05:30"
     }
   ]
 }
