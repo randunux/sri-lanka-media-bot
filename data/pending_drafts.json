@@ -1483,15 +1483,13 @@
       "text_message_id": 1314
     },
     "9f7383bb": {
+      "draft_id": "9f7383bb",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122116202211558064",
       "title": "Kandy and Jaffna Metro Bus services set to begin in 2027",
       "summary": "Metro bus services are scheduled to commence in the Kandy and Jaffna districts in 2027, with Cabinet approval granted to import 50 buses for the proposed operations, Deputy Minister of… The post Kandy and Jaffna Metro Bus services set to begin in 2027 appeared first on DailyNews .",
       "source_name": "Daily News (Local)",
       "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "මහනුවර සහ යාපනය නගරවල **මෙට්‍රෝ බස් සේවය** 2027 වසරේදී ආරම්භ කෙරේ",
-      "facebook_post": "මහනුවර සහ යාපනය යන දිස්ත්‍රික්ක කේන්ද්‍ර කරගනිමින් නව මෙට්‍රෝ බස් සේවාවක් (Metro Bus service) 2027 වසරේදී ආරම්භ කිරීමට නියමිත බව රජය නිවේදනය කරයි. මෙම ප්‍රවාහන ව්‍යාපෘතියේ මූලික කටයුතු වෙනුවෙන් බස් රථ 50ක් ආනයනය කිරීම සඳහා කැබිනට් අනුමැතිය මේ වන විට හිමිව තිබේ.\n\nමෙම නව සේවාව ක්‍රියාත්මක වීමත් සමඟ ප්‍රධාන නගරවල දෛනික මගී ප්‍රවාහන තදබදයට විසඳුම් ලැබෙනු ඇති අතර, මගී ජනතාවට වඩාත් කාර්යක්ෂම සහ සුවපහසු ගමන් පහසුකම් සැලසෙනු ඇතැයි ප්‍රවාහන අමාත්‍යාංශය අපේක්ෂා කරයි.",
-      "caption": "මහනුවර සහ යාපනය යන දිස්ත්‍රික්ක කේන්ද්‍ර කරගනිමින් නව මෙට්‍රෝ බස් සේවාවක් (Metro Bus service) 2027 වසරේදී ආරම්භ කිරීමට නියමිත බව රජය නිවේදනය කරයි. මෙම ප්‍රවාහන ව්‍යාපෘතියේ මූලික කටයුතු වෙනුවෙන් බස් රථ 50ක් ආනයනය කිරීම සඳහා කැබිනට් අනුමැතිය මේ වන විට හිමිව තිබේ.\n\nමෙම නව සේවාව ක්‍රියාත්මක වීමත් සමඟ ප්‍රධාන නගරවල දෛනික මගී ප්‍රවාහන තදබදයට විසඳුම් ලැබෙනු ඇති අතර, මගී ජනතාවට වඩාත් කාර්යක්ෂම සහ සුවපහසු ගමන් පහසුකම් සැලසෙනු ඇතැයි ප්‍රවාහන අමාත්‍යාංශය අපේක්ෂා කරයි.\n\n#KandyMetro #JaffnaBus #SriLankaTransport #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://upload.wikimedia.org/wikipedia/commons/0/0c/A_Foton_C12_%22Lanka_Meto_Transit%22_Bus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Jaffna_montage.jpg/1280px-Jaffna_montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1499,15 +1497,7 @@
       ],
       "person_query": "",
       "topic_query": "Kandy Jaffna Bus service",
-      "unsplash_query": "Sri Lanka public transport bus",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "9f7383bb",
-      "created_at": "2026-12-17T09:46:01.445133+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1315,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBSNrI2IDo5HIRx9w0LUnReKVSGQUcwACPxxrGzcTGFW4Ikk-YbhoRwEAAwIAA3cAAz0E",
-      "text_message_id": 1316
+      "unsplash_query": "Sri Lanka public transport bus"
     }
   }
 }
