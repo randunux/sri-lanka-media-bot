@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2a0e6594cfe47cbe",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWldJOFItZnhFTlNwZHQyM3RubmpDcm16dGtVQm5DRzUteDV5NlcyR1hnZjNodmlKQjZnbHdtMzJOSkdTcnA3RWtSN2lmZF9xdmxXMFcxS25YSExiRUgzTU93NXM5VlVEbEk5RGZQMDc0alFNQ0RZdTBVWFFDMlpUdElEajVVUGVxbnN6UENVZVpsNXRtUTRDNA",
-      "title": "Sri Lanka pushes interim digital ID rollout to January",
-      "source_name": "Biometric Update",
-      "seen_at": "2026-12-11T04:00:50.902465+05:30"
-    },
-    {
-      "url_hash": "e0092551a2d6208e",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T04:00:50.908243+05:30"
-    },
-    {
       "url_hash": "555bfebb9711fb6b",
       "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
       "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
@@ -10930,6 +10916,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T07:01:55.701929+05:30",
       "card_headline": "2027 වසර සඳහා රුසියාවේ නව රැකියා 500ක් ශ්‍රී ලංකාවට හිමිවේ"
+    },
+    {
+      "url_hash": "8f0cde9690675267",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-17T07:15:46.029611+05:30"
+    },
+    {
+      "url_hash": "10e281912a492175",
+      "url": "https://hiru.lk/d8CTS2",
+      "title": "ඇන්ත්‍රැක්ස් ආසාදිත හිපෝගේ මස් ආහාරයට ගත් කෙන්යාවේ පස්දෙනෙක් මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T07:15:46.041257+05:30"
     }
   ]
 }
