@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f52bbc1c748855d6",
-      "url": "https://hiru.lk/x5p0hN",
-      "title": "ප්‍රවීණ මාධ්‍යවේදී හඩ්සන් සමරසිංහ අභාවප්‍රාප්ත වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T10:31:04.610096+05:30"
-    },
-    {
-      "url_hash": "fbc08bc54cfc3410",
-      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T10:31:04.615401+05:30"
-    },
-    {
-      "url_hash": "f4bcbd7a4783aaac",
-      "url": "https://hiru.lk/Y6Ch4p",
-      "title": "මහා පරිමාණ මත්ද්‍රව්‍ය ජාවාරම්කරුවෙකු වන අබ්දුල් රහීම් ගුවන්තොටේදී අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T10:31:04.620494+05:30"
-    },
-    {
-      "url_hash": "7c4a51e4523d93ed",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13dEFJNDZMU2lUX1lfQVMyWXlJektoZFBLYmxDeFB5dXJPSXk5TXpsSnRSb0tWX2RRR3NwYmREMV9xRFB3RUpN",
-      "title": "'He'll do great job': Trump invites new Israeli PM Gadi Eisenkot to White House",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-11T10:41:26.700344+05:30"
-    },
-    {
       "url_hash": "680eb375b77ed9ef",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUxHWGowTmxhb1pQbFUwdktHa3EzSHpQcHZtaUY1cmtRVVVPRF82cG5tS3RIZllDdGpaSGRRR3ItLUdscV80WlVLbGF0X2NCcWttU3dQMGN5Rm5HS3lieU1zOHBuUXI0SW1IU01aNlQ4aUwzUGRhSjZjaWZTVGVrRDZKOWNFNFpUanJzQkJHMUZ2SEU",
       "title": "EXPLAINER – U.S. rate hike; Why should Sri Lanka be concerned?",
@@ -10958,6 +10930,35 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-17T12:46:04.701453+05:30",
       "card_headline": "රුපියල් මිලියන 59ක මුදල් විශුද්ධිකරණ නඩුව: යෝෂිත රාජපක්ෂට එරෙහි විමර්ශන නඩු විභාගය මාර්තු මාසයේදී"
+    },
+    {
+      "url_hash": "3d5949bcc079b64b",
+      "url": "https://www.lankabusinessonline.com/2026/12/17/the-changing-face-of-plantation-management-from-experience-to-precision",
+      "title": "The changing face of plantation management: From experience to precision",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-17T13:00:42.878488+05:30"
+    },
+    {
+      "url_hash": "7b5605d9c9b3336d",
+      "url": "https://hiru.lk/4q1kKB",
+      "title": "නව හැරී පොටර් කතා මාලාවේ ප්‍රථම දර්ශනය අතරතුර විරෝධතාවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T13:00:42.889585+05:30"
+    },
+    {
+      "url_hash": "a448cd8af648bd19",
+      "url": "https://www.newswire.lk/2026/12/17/court-orders-harak-kata-to-give-evidence-in-disciplinary-inquiry-against-police-officer",
+      "title": "Court orders Harak Kata to give evidence in disciplinary inquiry against Police officer",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T13:00:57.330321+05:30",
+      "card_headline": "පොලිස් නිලධාරියාගේ විනය පරීක්ෂණයට සාක්ෂි දීමට ‘හරක් කටා’ සීඅයිඩීයට ගෙන ඒමට නියෝග"
+    },
+    {
+      "url_hash": "cfbe41e76239c73b",
+      "url": "https://hiru.lk/yT7s7A",
+      "title": "භූ විද්‍යා හා පතල් කැනීම් කාර්යාංශයේ නිලධාරීන් විරෝධතාවක",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T13:00:59.862616+05:30"
     }
   ]
 }
