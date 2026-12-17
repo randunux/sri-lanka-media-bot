@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7ff6e6e16f5f8b8a",
-      "url": "https://dailynews.lk/2026/12/11/local/1056475/itn-pays-treasury-dividends-after-13-years-grants-staff-bonuses-after-12-years",
-      "title": "ITN pays Treasury dividends after 13 years, grants staff bonuses after 12 years",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-11T09:30:48.573101+05:30"
-    },
-    {
-      "url_hash": "0bca1740d3fc8373",
-      "url": "http://island.lk/the-true-progress-of-a-country-must-be-measured-by-the-quality-of-life-it-provides-to-its-citizens-prime-minister",
-      "title": "The true progress of a country must be measured by the quality of life it provides to its citizens. – Prime Minister",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T09:30:48.578836+05:30"
-    },
-    {
       "url_hash": "80be150245169525",
       "url": "https://dailynews.lk/2026/12/11/local/1056485/o-l-examination-resumes-today-with-english-paper",
       "title": "O/L examination resumes today with English paper",
@@ -10954,6 +10940,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-17T11:50:14.927289+05:30",
       "card_headline": "දකුණු සුඩානයේදී වෙඩි ප්‍රහාරයට ලක්වූ පොලිස් නිලධාරියෙකුගේ ජීවිතය බේරාගත් ශ්‍රී ලංකා හමුදා වෛද්‍ය කණ්ඩායම"
+    },
+    {
+      "url_hash": "8dc4ef7a57308ae9",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50NGNyUkFsb24wVW9WUWxidWoxYVlVTWRqR0NuYU01NkltVjBzUmkwT0dfR2RnZ0R1SjdtSWVVckplUzU1MjA4",
+      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T12:00:59.345462+05:30"
+    },
+    {
+      "url_hash": "6eb141e50c9afb3b",
+      "url": "https://hiru.lk/d8K9Qf",
+      "title": "ඩිජිටල් හැඳුනුම්පත් ව්‍යාපෘතියට එරෙහි පෙත්සම සලකා බැලීම මාර්තු 2 වැනිදාට කල් යයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T12:01:18.070276+05:30",
+      "card_headline": "ඩිජිටල් හැඳුනුම්පත් ව්‍යාපෘතියට එරෙහි පෙත්සම මාර්තු 2 වැනිදාට කල් යයි"
     }
   ]
 }
