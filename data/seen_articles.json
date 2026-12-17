@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e2a079305e48d16c",
-      "url": "https://dailynews.lk/2026/12/11/world/1056500/lady-gaga-joins-the-witcher-4-cast",
-      "title": "Lady Gaga joins ‘The Witcher 4’ cast",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-11T12:00:50.750670+05:30"
-    },
-    {
-      "url_hash": "7f3aeea74dcea591",
-      "url": "https://hiru.lk/P1LW1w",
-      "title": "2027දී මෙරට බැංකු ක්ෂේත්‍රයේ ලාභ ඉහළ යනු ඇතැයි පුරෝකථනයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T12:00:50.758838+05:30"
-    },
-    {
-      "url_hash": "3348f3536492aa80",
-      "url": "https://www.newswire.lk/2026/12/11/severe-lightning-warning-issued-for-five-districts",
-      "title": "Severe lightning warning issued for five districts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T12:01:20.834144+05:30"
-    },
-    {
       "url_hash": "79fea66803bfd0b9",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPampFZUNIM29tMlBLQnM4NWVrUzV0UWFfdy12V0RLLXJnRmpMUkE0N0xaTERqQVpOSTEydXEteEFmcG8tLVJwcGFfb2RSNEhFOE1qNTZ6SEhHMVF6VEJEU0IzUTBUYjFEd1p4TGJSVF9NSmNRb2NoZl8zVkhkSVVqX2sxMzRMQWJsUGlZRm9VUXZSZWVmUzZHNFJB",
       "title": "Sri Lanka sends final group of 244 to Haiti’s anti-gang force",
@@ -10963,6 +10942,29 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-17T14:02:55.946145+05:30",
       "card_headline": "මාධ්‍යවේදිනියකට මරණ තර්ජන එල්ල කළ Auckland නගරාධිපතිට ගැටුම් නිරාකරණ පුහුණුවක්"
+    },
+    {
+      "url_hash": "7aa3255b0f7d98c1",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-17T14:15:47.405786+05:30"
+    },
+    {
+      "url_hash": "dc4d2c870823dde4",
+      "url": "https://www.newswire.lk/2026/12/17/wellawatte-railway-station-to-be-modernised-within-six-months",
+      "title": "Wellawatte Railway Station to be modernised within six months",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T14:17:24.927848+05:30",
+      "card_headline": "වැල්ලවත්ත දුම්රිය ස්ථානය මාස 6කින් නවීකරණය කිරීමේ ‘Dream Destination’ ව්‍යාපෘතිය ඇරඹෙයි"
+    },
+    {
+      "url_hash": "92648c9c1911187d",
+      "url": "https://hiru.lk/8jPqBX",
+      "title": "Google සමාගමට ඩොලර් බිලියනයක වන්දියක් - සිසුන්ගේ AI භාවිතයටත් නව සීමා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T14:18:28.311034+05:30",
+      "card_headline": "Google සමාගමට ඩොලර් බිලියනයක වන්දියක්: සිසුන්ගේ AI භාවිතයටත් නව සීමා"
     }
   ]
 }
