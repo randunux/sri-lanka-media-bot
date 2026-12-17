@@ -1,89 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3b3c729f447c098b",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NoOThVc3RFX0NXT3FoU2ZaMWhreXFSUlNZa3A0MURSYTlqNklMM0hQdjliRUtfcVIzTGc4ZWxCcWZOX3FEcnNNdHgza1VnQ09kRnJsbmpGSDlMcEdwMUNYOUhkU3hadlE1bUJmd3p3YXFLNlhpbnRSOWtBOG0taGFzOFRVTFZnRTVOX0VzemlTWlNEYWJXZllObkJ2TnkwWUpZUGdqVWtvQklpOS1sUDA3ZDExbW9xck5iZWNSd0NfQQ",
-      "title": "Sri Lanka seeks New Zealand transit waiver to bring woman stranded in Rarotonga home",
-      "source_name": "Islands Business",
-      "seen_at": "2026-12-11T17:46:21.777133+05:30",
-      "card_headline": "රාරෝටොන්ගා හි සිරවූ ශ්‍රී ලාංකික කාන්තාව මුදාගැනීමට New Zealand සංක්‍රමණික සහන ඉල්ලයි"
-    },
-    {
-      "url_hash": "712a0e7b7d27d566",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX3NrY1dUamlIMWpxaDM0UmNQMDJIeHU0N3FCWEZiUWhYOVYxRkh6SVhWNGprY0lPcktYQ2M4X2NaR1hTTWU5NVNieVV6QVFwY2tTaXJYWlZ3d3dXdVBvZXRRb0daVl9MT0p5cEdudWw4dFNCZ3F6LWM1SkxwZkdPSGtFUFJZYXVKdzV5aUNR",
-      "title": "CSE ends down 0.17% on mixed sentiment",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-11T17:46:42.554801+05:30",
-      "card_headline": "කොළඹ කොටස් වෙළෙඳපොළේ 0.17%ක සුළු පහත වැටීමක් සටහන් වෙයි"
-    },
-    {
-      "url_hash": "a77801ff29072065",
-      "url": "https://www.newswire.lk/2026/12/11/cyclone-kaani-expected-to-weaken-as-rough-seas-forecast-in-several-areas",
-      "title": "Cyclone Kaani expected to weaken as rough seas forecast in several areas",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T18:03:18.153354+05:30"
-    },
-    {
-      "url_hash": "722246ed5349c5b0",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T18:03:18.161176+05:30"
-    },
-    {
-      "url_hash": "a3a653a26862c702",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
-      "title": "Internet-famous monkey Punch dies aged one",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T18:03:18.168982+05:30"
-    },
-    {
-      "url_hash": "6b0b06974b10a891",
-      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
-      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T18:03:18.176648+05:30"
-    },
-    {
-      "url_hash": "70cdf17906817ee1",
-      "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo",
-      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T18:03:18.184304+05:30"
-    },
-    {
-      "url_hash": "6060886d695075cc",
-      "url": "https://hiru.lk/arXY5J",
-      "title": "ආසියානු රග්බි 19න් පහළ පිරිමි ශූරතාවලිය : 62-19ක් ලෙස චීන තායිපේ පරදා ශ්‍රී ලංකාවට විශිෂ්ට ජයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T18:09:20.255643+05:30",
-      "card_headline": "ආසියානු රග්බි ශූරතාවලියේදී චීන තායිපේ පරදා ශ්‍රී ලංකාවට 62-19ක දැවැන්ත ජයක්"
-    },
-    {
-      "url_hash": "7568e0f0176c73de",
-      "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo",
-      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T18:09:38.087082+05:30",
-      "card_headline": "ඊශ්‍රායලයේ නව අගමැතිවරයා ලෙස Gadi Eisenkot විශ්වාසභංගයෙන් තේරී පත්වෙයි"
-    },
-    {
-      "url_hash": "7283cfd37b6b928b",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-      "title": "Car bomb kills Ukrainian general in centre of Kyiv",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T18:09:55.310421+05:30",
-      "card_headline": "කීව් නුවර මෝටර් රථ බෝම්බ පිපිරීමකින් යුක්‍රේන ජෙනරාල්වරයෙකු ඇතුළු 4ක් මරුට"
-    },
-    {
-      "url_hash": "5ab825fdaa4b605d",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo",
-      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T18:10:07.672282+05:30",
-      "card_headline": "විදුහී කණ්ඩායමක් ලෙස අමෙරිකානු වීසා ඉල්ලා රැවටූ පුද්ගලයින් 6ක් පකිස්ථානයේදී අත්අඩංගුවට"
-    },
-    {
       "url_hash": "eb63b340cc81aac0",
       "url": "https://dailynews.lk/2026/12/11/breaking-news/1056529/deadline-for-using-qr-codes-to-purchase-2027-school-stationery-set-for-december-27",
       "title": "Deadline for using QR codes to purchase 2027 school stationery set for December 27",
@@ -10970,6 +10887,83 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-18T01:02:47.172010+05:30",
       "card_headline": "ප්‍රධාන ජලාශ 32ක් සහ මධ්‍යම ප්‍රමාණයේ ජලාශ 29ක් තවදුරටත් වාන් දමයි"
+    },
+    {
+      "url_hash": "5b2e822630f5b378",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObVFXel94dGlXTGs2NVlYRVlpeXFScERiTnBsMzh5bTMxaFJBSDcyVzhsejZVblhkR0RmU3cxQ0lQNC1qMkVIRDRYU2VOX3N1WHRLT3JhWHg0YzRnb2V2WW5vbWl3MkFSMk1EY0xURnl5UV9pMmlrWko1ZFlBaVN5V0xJekxKTTRzblFuOGlQZjdyZ2E0Q0FUNDhubUx2b2htLUJrSg",
+      "title": "Relief for solar power producers? Parliament discusses compensation",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-18T02:00:57.064440+05:30"
+    },
+    {
+      "url_hash": "0e47b5bb4e438438",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1BaTJDVE9KUlc0RDM5U1RSVTNUemZWSUMtWjR6MWVod1dYczdZU0FacjNkZWxOQjVJdElva0xNdlY2SktrcXYw",
+      "title": "President stresses public servants’ responsibility for successful implementation of Budget proposals",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T02:00:57.084107+05:30"
+    },
+    {
+      "url_hash": "1d9be86c8188984c",
+      "url": "https://www.newswire.lk/2026/12/18/your-best-friend-should-be-your-driver-ex-army-commander-responds-to-viral-video",
+      "title": "“Your best friend should be your driver”: Ex-Army Commander responds to viral video",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T02:00:57.103978+05:30"
+    },
+    {
+      "url_hash": "dc5f1129f0ee7f08",
+      "url": "https://hiru.lk/gxhGb3",
+      "title": "කොළඹ සුර සැප විඳින ඇමති කල්ලියක් ගැන හිරු බලයේදී වරුණගෙන් අනාවරණයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T02:00:57.124015+05:30"
+    },
+    {
+      "url_hash": "8fd40b2763182e8d",
+      "url": "https://dailynews.lk/2026/12/18/features/1057945/jhas-diplomatic-legacy",
+      "title": "Jha’s diplomatic legacy",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T02:00:57.144321+05:30"
+    },
+    {
+      "url_hash": "0d8614a86beae5ce",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTNuTmZ3Si1QN2dkTmg1eWhBSUIyWGlRZzhhcmpSaWIzMnZzNDBrcVI2M1JicDhRMlJ6cFRCbTV5TGEwcDhteXk0NGtDclo5TVZTWm52Z01ST0FrY1RScmpKbWhSb1VQRnhNTVZxYlR5M2psUGpDZ0ZfN083Yl9GT2JpaHJrM2tuazZ4SFZNV00xMGJQRE1TcElyQkQyLWFVQlc1aw",
+      "title": "TikTok hit with massive €1.91 billion fine over addictive features",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-18T02:00:57.164734+05:30"
+    },
+    {
+      "url_hash": "a91145c9b7bcb5f8",
+      "url": "https://dailynews.lk/2026/12/18/general-opinion/1057934/gen-zs-relationship-with-religion",
+      "title": "Gen Z’s relationship with religion",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T02:00:57.184792+05:30"
+    },
+    {
+      "url_hash": "88c12ec965dcf2d5",
+      "url": "https://dailynews.lk/2026/12/18/sports/1058021/wellalage-hasaranga-record-stand-gives-india-a-late-scare",
+      "title": "Wellalage-Hasaranga record stand gives India a late scare",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T02:00:57.205063+05:30"
+    },
+    {
+      "url_hash": "3b3f7818143dd2ed",
+      "url": "https://dailynews.lk/2026/12/18/sports/1058016/sri-lanka-women-look-to-level-series-against-australia",
+      "title": "Sri Lanka Women look to level series against Australia",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T02:00:57.225766+05:30"
+    },
+    {
+      "url_hash": "e09bc2e44c55fc20",
+      "url": "https://dailynews.lk/2026/12/18/business/1057890/business-leaders-urge-government-to-establish-manufacturing-export-driven-economy",
+      "title": "Business leaders urge Government to establish manufacturing, export-driven economy",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T02:00:57.245343+05:30"
+    },
+    {
+      "url_hash": "e4035a18996b1d61",
+      "url": "https://dailynews.lk/2026/12/18/sports/1058022/algama-breaks-par-in-all-three-rounds-to-retain-title",
+      "title": "Algama breaks par in all three rounds to retain title",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T02:00:57.265360+05:30"
     }
   ]
 }
