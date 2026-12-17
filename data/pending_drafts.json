@@ -1324,15 +1324,13 @@
       "text_message_id": 1386
     },
     "72dfdfd0": {
+      "draft_id": "72dfdfd0",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122116287267558064",
       "title": "France to consider revised bill to bar social media access for under-15",
       "summary": "France to consider revised bill to bar social media access for under-15 Ada Derana",
       "source_name": "Ada Derana",
       "category": "world_news",
-      "color_preset": "default",
-      "card_headline": "වයස අවුරුදු 15ට අඩු අයට **සමාජ මාධ්‍ය තහනම්** කිරීමට ප්‍රංශය නව පනත් කෙටුම්පතක් සලකා බලයි",
-      "facebook_post": "වයස අවුරුදු 15ට අඩු දරුවන්ට සමාජ මාධ්‍ය වෙත ප්‍රවේශ වීම වැළැක්වීම සඳහා වන සංශෝධිත පනත් කෙටුම්පතක් සලකා බැලීමට ප්‍රංශ රජය තීරණය කර තිබේ. ඩිජිටල් අවකාශය තුළ බාලවයස්කරුවන් ආරක්ෂා කිරීමේ අරමුණින් මෙම නව පියවර ගෙන ඇති බව විදෙස් වාර්තා පෙන්වා දෙයි.\n\nමෙම පනත් කෙටුම්පත හරහා සමාජ මාධ්‍ය වේදිකාවලට ප්‍රවේශ වීමේදී දැඩි වයස් සීමා සහ පාලන යාන්ත්‍රණ ක්‍රියාත්මක කිරීමට අපේක්ෂිතය. මෑත කාලීනව ළමුන්ගේ මානසික සෞඛ්‍යය සහ ඩිජිටල් ඇබ්බැහිවීම් සම්බන්ධයෙන් මතුව ඇති බරපතල තත්ත්වයන් සැලකිල්ලට ගනිමින්, යුරෝපා රටවල් රැසක දරුවන්ගේ අන්තර්ජාල භාවිතය නියාමනය කිරීමේ දැඩි ප්‍රතිපත්ති වෙත යොමු වෙමින් පවතියි.",
-      "caption": "වයස අවුරුදු 15ට අඩු දරුවන්ට සමාජ මාධ්‍ය වෙත ප්‍රවේශ වීම වැළැක්වීම සඳහා වන සංශෝධිත පනත් කෙටුම්පතක් සලකා බැලීමට ප්‍රංශ රජය තීරණය කර තිබේ. ඩිජිටල් අවකාශය තුළ බාලවයස්කරුවන් ආරක්ෂා කිරීමේ අරමුණින් මෙම නව පියවර ගෙන ඇති බව විදෙස් වාර්තා පෙන්වා දෙයි.\n\nමෙම පනත් කෙටුම්පත හරහා සමාජ මාධ්‍ය වේදිකාවලට ප්‍රවේශ වීමේදී දැඩි වයස් සීමා සහ පාලන යාන්ත්‍රණ ක්‍රියාත්මක කිරීමට අපේක්ෂිතය. මෑත කාලීනව ළමුන්ගේ මානසික සෞඛ්‍යය සහ ඩිජිටල් ඇබ්බැහිවීම් සම්බන්ධයෙන් මතුව ඇති බරපතල තත්ත්වයන් සැලකිල්ලට ගනිමින්, යුරෝපා රටවල් රැසක දරුවන්ගේ අන්තර්ජාල භාවිතය නියාමනය කිරීමේ දැඩි ප්‍රතිපත්ති වෙත යොමු වෙමින් පවතියි.\n\n#France #SocialMediaBan #WorldNews #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Coat_of_arms_of_the_Commonwealth_of_Australia.svg/1280px-Coat_of_arms_of_the_Commonwealth_of_Australia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Online_age_verification_laws_by_country.png/1280px-Online_age_verification_laws_by_country.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1340,15 +1338,7 @@
       ],
       "person_query": "",
       "topic_query": "France social media ban",
-      "unsplash_query": "smartphone social media",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "72dfdfd0",
-      "created_at": "2026-12-17T16:08:59.718967+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1387,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBWtrI7vFo2jlfXxJ5hn36VjZpzXJsAACbhlrGzcTIFXR65lxGwJdogEAAwIAA3cAAz0E",
-      "text_message_id": 1388
+      "unsplash_query": "smartphone social media"
     }
   }
 }
