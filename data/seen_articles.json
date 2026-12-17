@@ -1,55 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "80be150245169525",
-      "url": "https://dailynews.lk/2026/12/11/local/1056485/o-l-examination-resumes-today-with-english-paper",
-      "title": "O/L examination resumes today with English paper",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-11T09:45:47.398120+05:30"
-    },
-    {
-      "url_hash": "20c4b5625604110d",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT1lRVWJoTE9KOUxHalNuTTBWVEhuN0Rvc1hUb2RhUVFXU0ZoeTEtV3dEOEQwblRncTlpWFp4WmxFbm1ucHlLMFc3dDkzUi1KX2kySjlLVHN0MUNZTTRTcVYzWmVlemVwWi1RVnRuZ1F3QkdTQVkyVHpOTU1Oenk0a1VZRXRWM2xWaW52ajFRbkd0WW1h",
-      "title": "Govt. and World Bank working on power wheeling plan",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-11T09:45:47.404971+05:30"
-    },
-    {
-      "url_hash": "6b1e6eeaff7d9793",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkF2QW5wRXEwYmhlQTNIRmNVMDdNTDI3N085Z0ZNQ0MtVHpyY0MwbDJadHBKZ0xpVnZvY21xTFozaUJFclllbFFzbXVNZXpUN2xja0lDUm1ueXNfZHhJS1hOQzRvQm55UkZuSTZlSXlSSW40cWtOa2xfWHZxbHphM2k0Y1E2UjRHQndVWFVTcWo0WHoxYTlwS1JHT0xxQkJVU1JycmFn",
-      "title": "Local Authority - Point Pedro Urban Council",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-11T10:00:51.372820+05:30"
-    },
-    {
-      "url_hash": "1bb03d9a216fc1ca",
-      "url": "https://www.newswire.lk/business/sampath-bank-private-banking-recognised-with-best-private-banking-for-customer-service-in-sri-lanka-2026-by-the-asian-banker",
-      "title": "Sampath Bank Private Banking Recognised with Best Private Banking for Customer Service in Sri Lanka 2026 by The Asian Banker",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T10:00:51.381169+05:30"
-    },
-    {
-      "url_hash": "5b6cb7907a3f08ba",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZHg5YS15QVhzTi05bUFyb2drYzMyVERCdGNoVGlJUWdacDdxVzdlZTEwSF85VDFTWFpNc01UQTczbkxianVNbFRHbHNIM0diQlBQVWo4WUtHekphaWNCWWRtZXJ5SUx2T2xpbnBIWDV5ejBHOEdMclhRU0UwZkdYNWEzaWk5dUNKdmk5NVllU1VocndlNFViQl9VTS1LakJuaFQ0VmduQU5ldmxOb3ZIN0VRUWRmZFVrcUFPcnktVVd4eFNE",
-      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-      "source_name": "WIRED",
-      "seen_at": "2026-12-11T10:00:51.388604+05:30"
-    },
-    {
-      "url_hash": "705a09b6b3eeb4fb",
-      "url": "https://hiru.lk/pmFw1R",
-      "title": "චාමර සම්පත් අධිකරණයට ‍රැගෙන එයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T10:00:51.396106+05:30"
-    },
-    {
-      "url_hash": "4dd98ef1edc925a1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xaXNfVVVmUm01M2UyTEFxMmJaME5JMVI5ODd2Z1N1Qm5hNmkwR3VtSTlfX0ZuUEE2X3dOT2lYb25aRG54bzdF",
-      "title": "Ada Derana crosses 4 million subscriber mark on YouTube",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-11T10:00:51.403594+05:30"
-    },
-    {
       "url_hash": "bcaa259c50ed8aed",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM",
       "title": "Cyclone Kaani: Storm lashes Maldives after triggering floods in Sri Lanka",
@@ -10955,6 +10906,57 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T12:01:18.070276+05:30",
       "card_headline": "ඩිජිටල් හැඳුනුම්පත් ව්‍යාපෘතියට එරෙහි පෙත්සම මාර්තු 2 වැනිදාට කල් යයි"
+    },
+    {
+      "url_hash": "05e2ca7d2ad6375f",
+      "url": "https://www.newswire.lk/2026/12/17/digital-id-petition-over-biometric-data-sharing-with-indian-firm-fixed-for-march",
+      "title": "Digital ID : Petition over biometric data sharing with Indian firm fixed for March",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T12:15:51.233354+05:30"
+    },
+    {
+      "url_hash": "58cf0deb83e8fee5",
+      "url": "https://dailynews.lk/2026/12/17/local/1057795/england-to-offer-free-bus-travel-for-16-and-17-year-olds-from-april-2028",
+      "title": "England to offer free bus travel for 16 and 17-year-olds from April 2028",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-17T12:15:51.250969+05:30"
+    },
+    {
+      "url_hash": "b77380b2311c02fa",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQczQ2LWExNWZncnU5enRhMF9Id0NMQmthWGgxVmtvRzIwUnU4ME1ZSjN4WFNNa2hKSVFsWVZDaUFrc1NuWmozNTRkU0dteDYydjRDQkRzRGgxWnpvdmczQUhySmlTVEI1dEtyMW9BejNudGstbWpXQk1XY2FDOW5DcUZ5ZG95N0NjbEp1dmxsOHEtTmpiRjY2V0xJLVFrdWpYcEpPaXVmd1p2QmVlTHVjLUxVZnVDZWlWUTMwbHN6VzkyODNCQ2hiLUoxbjhFQ3AxOTN2UkcweU1mRnJU",
+      "title": "European Union-Funded CIRCULAR project Reaches Over 400 Schools Through Circular Economy and Alternatives to Plastics Education Initiative",
+      "source_name": "EEAS",
+      "seen_at": "2026-12-17T12:15:51.268500+05:30"
+    },
+    {
+      "url_hash": "b2a78dbab996eadf",
+      "url": "https://hiru.lk/SCaa7s",
+      "title": "පැය 24න් නැරඹුම් මිලියන 71.2ක් -  ෂාරුක්ගේම වාර්තාවක් බිඳිමින්  ‘King’ පූර්ව ප්‍රචාරක පටය නව වාර්තාවක් තබයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T12:15:51.285164+05:30"
+    },
+    {
+      "url_hash": "82ddb7f7d279abe2",
+      "url": "https://hiru.lk/bPd4qK",
+      "title": "ත්‍රස්ත ප්‍රහාර සැලසුම් කළ 22 හැවිරිදි බ්‍රිතාන්‍ය තරුණයෙකුට වසර 20ක සිර දඬුවමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T12:15:51.301477+05:30"
+    },
+    {
+      "url_hash": "2e003ab885593d6a",
+      "url": "https://www.newswire.lk/2026/12/17/more-political-interference-not-less-unp-slams-new-cricket-act",
+      "title": "More political interference, not less: UNP slams new Cricket Act",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T12:16:11.529603+05:30",
+      "card_headline": "නව ක්‍රිකට් පනතින් රජයේ මැදිහත්වීම වැඩිවීම ICC තහනමකට හේතු විය හැකැයි UNP අනතුරු අඟවයි"
+    },
+    {
+      "url_hash": "2992c491eeb5f22b",
+      "url": "https://www.lankabusinessonline.com/2026/12/17/kaspersky-finds-malicious-ai-models-on-hugging-face-getting-remote-access-to-victims-devices",
+      "title": "Kaspersky finds malicious AI models on Hugging Face getting remote access to victims’ devices",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-17T12:16:30.220339+05:30",
+      "card_headline": "Hugging Face හි අපරාධ කණ්ඩායම් මෘදුකාංග හරහා පරිගණක පාලනයට නව ක්‍රමයක් හෙළිවෙයි"
     }
   ]
 }
