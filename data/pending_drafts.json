@@ -1177,15 +1177,13 @@
       "unsplash_query": "police officer weapon"
     },
     "c137306f": {
+      "draft_id": "c137306f",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122116280769558064",
       "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
       "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
       "source_name": "BBC World News",
       "category": "world_news",
-      "color_preset": "default",
-      "card_headline": "මාධ්‍යවේදිනියකට **මරණ තර්ජන එල්ල කළ** Auckland නගරාධිපතිට ගැටුම් නිරාකරණ පුහුණුවක්",
-      "facebook_post": "චීන සංචාරයක් පිළිබඳව ප්‍රශ්න කළ ප්‍රකට මාධ්‍යවේදිනියකට බැන වැදී මරණ තර්ජන එල්ල කිරීමේ සිදුවීමක් සම්බන්ධයෙන් New Zealand හි Auckland නගරාධිපති Wayne Brown හට විශේෂ Conflict Resolution Training (ගැටුම් නිරාකරණය පිළිබඳ පුහුණුවක්) හැදෑරීමට සිදුව තිබේ. චීනයේ Guangzhou නගරයේ කළ සංචාරයකින් පසු \"ප්‍රජාතන්ත්‍රවාදයේ කාලය අවසන්\" යැයි ප්‍රකාශ කරමින් ආන්දෝලනයක් ඇති කළ නගරාධිපතිවරයාගෙන් මෙම ප්‍රශ්න කිරීම සිදුකර ඇත්තේ ප්‍රකට මාධ්‍යවේදී Anna Fifield විසිනි.\n\nඋත්සවයකදී ඇති වූ මෙම තියුණු සංවාදයේදී නගරාධිපතිවරයා තමන්ට අසභ්‍ය වචනයෙන් බැන වැදී කාර්යාලයට පැමිණෙන ලෙස පවසමින් මරණ තර්ජන කළ බව Anna Fifield සිය Substack සටහනක හෙළි කර ඇත. සිද්ධිය සම්බන්ධයෙන් Auckland Council මඟින් විශේෂ රැස්වීමක් කැඳවා ඇති අතර, නගරාධිපතිවරයා සිය ප්‍රචණ්ඩ හැසිරීම පිළිබඳව නිල වශයෙන් ක්ෂමාපතෙමින් ඉදිරියේදී මෙවැනි සිදුවීම් නොවීමට වගබලා ගන්නා බවට පොරොන්දු වී තිබේ.",
-      "caption": "චීන සංචාරයක් පිළිබඳව ප්‍රශ්න කළ ප්‍රකට මාධ්‍යවේදිනියකට බැන වැදී මරණ තර්ජන එල්ල කිරීමේ සිදුවීමක් සම්බන්ධයෙන් New Zealand හි Auckland නගරාධිපති Wayne Brown හට විශේෂ Conflict Resolution Training (ගැටුම් නිරාකරණය පිළිබඳ පුහුණුවක්) හැදෑරීමට සිදුව තිබේ. චීනයේ Guangzhou නගරයේ කළ සංචාරයකින් පසු \"ප්‍රජාතන්ත්‍රවාදයේ කාලය අවසන්\" යැයි ප්‍රකාශ කරමින් ආන්දෝලනයක් ඇති කළ නගරාධිපතිවරයාගෙන් මෙම ප්‍රශ්න කිරීම සිදුකර ඇත්තේ ප්‍රකට මාධ්‍යවේදී Anna Fifield විසිනි.\n\nඋත්සවයකදී ඇති වූ මෙම තියුණු සංවාදයේදී නගරාධිපතිවරයා තමන්ට අසභ්‍ය වචනයෙන් බැන වැදී කාර්යාලයට පැමිණෙන ලෙස පවසමින් මරණ තර්ජන කළ බව Anna Fifield සිය Substack සටහනක හෙළි කර ඇත. සිද්ධිය සම්බන්ධයෙන් Auckland Council මඟින් විශේෂ රැස්වීමක් කැඳවා ඇති අතර, නගරාධිපතිවරයා සිය ප්‍රචණ්ඩ හැසිරීම පිළිබඳව නිල වශයෙන් ක්ෂමාපතෙමින් ඉදිරියේදී මෙවැනි සිදුවීම් නොවීමට වගබලා ගන්නා බවට පොරොන්දු වී තිබේ.\n\n#AucklandMayor #WayneBrown #MediaFreedom #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/179e/live/20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wayne_Brown_%281988%29_1.jpg/1280px-Wayne_Brown_%281988%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1193,15 +1191,7 @@
       ],
       "person_query": "Wayne Brown",
       "topic_query": "Auckland Council New Zealand",
-      "unsplash_query": "Auckland New Zealand",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "A powerful politician held accountable and forced into conduct training for abusing a journalist highlights public ethics.",
-      "draft_id": "c137306f",
-      "created_at": "2026-12-17T14:02:51.548456+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1353,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBUlrI542NwULqtrqHxcKB6oX7HLBTwACfBhrGzcTIFXe_eifl_ozzwEAAwIAA3cAAz0E",
-      "text_message_id": 1354
+      "unsplash_query": "Auckland New Zealand"
     },
     "c1ed7b47": {
       "page": "voj",
