@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "680eb375b77ed9ef",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUxHWGowTmxhb1pQbFUwdktHa3EzSHpQcHZtaUY1cmtRVVVPRF82cG5tS3RIZllDdGpaSGRRR3ItLUdscV80WlVLbGF0X2NCcWttU3dQMGN5Rm5HS3lieU1zOHBuUXI0SW1IU01aNlQ4aUwzUGRhSjZjaWZTVGVrRDZKOWNFNFpUanJzQkJHMUZ2SEU",
-      "title": "EXPLAINER – U.S. rate hike; Why should Sri Lanka be concerned?",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-11T10:41:26.706859+05:30"
-    },
-    {
-      "url_hash": "809ddbd5fb1795ee",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o",
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-11T10:41:26.713239+05:30"
-    },
-    {
-      "url_hash": "48e90b01d41e5490",
-      "url": "https://www.newswire.lk/2026/12/11/met-department-warns-of-possible-new-low-pressure-system-south-of-sri-lanka",
-      "title": "Met Department warns of possible new low-pressure system south of Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T10:41:46.440085+05:30"
-    },
-    {
       "url_hash": "2510413f79604f7d",
       "url": "https://www.newswire.lk/2026/12/11/major-drug-trafficking-suspect-arrested-at-bia-following-deportation-from-dubai",
       "title": "Major drug trafficking suspect arrested at BIA following deportation from Dubai",
@@ -10959,6 +10938,28 @@
       "title": "භූ විද්‍යා හා පතල් කැනීම් කාර්යාංශයේ නිලධාරීන් විරෝධතාවක",
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T13:00:59.862616+05:30"
+    },
+    {
+      "url_hash": "9c608cb2697ce4f5",
+      "url": "https://hiru.lk/Sz2aJz",
+      "title": "වව්නියාවේ ව්‍යවසායකයින්ට රාජ්‍ය සහය දෙන්න නි. ඇමති  චතුරංග ගිහින්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T13:16:24.220450+05:30"
+    },
+    {
+      "url_hash": "4c54414fb03450bf",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GVGVPT1o1OE1NWThEd1hudUdiS0dTODBoZHR3T1o2eEpoUDI1eHlrQUhfYzdtQVJ6bUdYMW1VMFRBeHRZSnZn",
+      "title": "Mahaweli River water levels gradually receding; no flood threat reported",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T13:17:52.380345+05:30",
+      "card_headline": "මහවැලි ගඟේ ජල මට්ටම පහළට: ගංවතුර අවදානම පහව ගිය බව වාර්තා වෙයි"
+    },
+    {
+      "url_hash": "e6f8ba2045ce9d5b",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wQUpySkZQSUg0VVVkOHpwUWdKWXF3c3c1LU1mZHBOQW1URnB4cm5Cb3ZJYVMtSUhmSXNlWTJyRUN1R0dFS2hJ",
+      "title": "Rohit Sharma’s 179 powers India to 397/8 against Sri Lanka",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-17T13:17:58.102755+05:30"
     }
   ]
 }
