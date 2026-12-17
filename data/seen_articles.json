@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b9cf39323bdabbc9",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14M014Ymlyc0tFNEhBLWVoTzBXQmQ4aUtfY1ZGUWJERXlEX2phNTZ2STJfbEhDTUFqSWJheU14SjFIU00xN2Vj",
-      "title": "Over 78,000 affected by inclement weather in Sri Lanka",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-11T06:30:45.503187+05:30"
-    },
-    {
-      "url_hash": "f6d51cd4f2a7277f",
-      "url": "http://island.lk/pnm-questions-refusal-to-allow-chinese-vessel-amid-alleged-indian-pressure",
-      "title": "PNM questions refusal to allow Chinese vessel amid alleged Indian pressure",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:30:45.510198+05:30"
-    },
-    {
-      "url_hash": "edd1610beb36e579",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CUWlBSzJ5ZFdwTExpNDRld3IwbERkdlBPT3BFU19YcDQ0bW5UZVlNdHlWSVU3YVRrSVZINnBTYnpQSzIwRkQ3cTVpZF9jOW5Hd2psUTV2ZlpXRWx6eFoxeXl5Rjh2TmtabWIyWDdWaTNFd0NIYTBHZmRR",
-      "title": "Counting the cost, not yet the value",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-11T06:30:45.517295+05:30"
-    },
-    {
-      "url_hash": "0d614715b8aa5477",
-      "url": "https://hiru.lk/hqJDm7",
-      "title": "නෙතන්යාහුගේ දීර්ඝකාලීන පාලනය අවසන් කරමින් හිටපු හමුදා ප්‍රධානී ගාඩි අයිසන්කොට් ඊශ්‍රායල නව අග්‍රාමාත්‍ය ධුරයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T06:30:45.524391+05:30"
-    },
-    {
-      "url_hash": "8956fe2c6b625bd2",
-      "url": "http://island.lk/unp-decries-space-for-outright-political-meddling-under-newly-adopted-slc-act",
-      "title": "UNP decries space for outright political meddling under newly adopted SLC Act",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-11T06:30:45.533236+05:30"
-    },
-    {
       "url_hash": "9a46fc99966b50ba",
       "url": "http://island.lk/iutuf-warns-of-tougher-trade-union-action",
       "title": "IUTUF warns of tougher trade union action",
@@ -10936,6 +10901,45 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-17T08:30:59.568261+05:30",
       "card_headline": "කොළඹ ජාතික රෝහලේ 06 වැනි මහලෙන් පැන රෝගියෙකු ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "caed140782da37d5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUpvNEU3NnVjSloxdmRwZkdhcG05M3VUODBQWnNtTDRPRDZra2ZrbnplM2drdzFOaGRQZDFiLWFCTFYwYmFud2xoNnJkamZFUVoybDVqU1pValRWWGRYamUtRzdvcXVWOFp2REMzSTVjMVBLemJWOU40UWdoQnh4WFNR",
+      "title": "Art from Sri Lanka’s last kingdom at Norton Simon Museum",
+      "source_name": "NextShark",
+      "seen_at": "2026-12-17T09:00:43.571172+05:30"
+    },
+    {
+      "url_hash": "6ba9ef1f08aec1ec",
+      "url": "https://www.newswire.lk/2026/12/17/man-arrested-with-9-kg-of-ice-narcotics-in-horana",
+      "title": "Man arrested with 9 kg of ICE narcotics in Horana",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T09:03:50.880415+05:30",
+      "card_headline": "හොරණ නිවසක් වටලා ICE කිලෝ 9ක් සමඟ සැකකරුවෙකු අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "9190517f56e02765",
+      "url": "https://www.newswire.lk/2026/12/17/912000-illegally-imported-cigarettes-seized-in-wellampitiya-48-year-old-arrested",
+      "title": "912,000 illegally imported cigarettes seized in Wellampitiya; 48-year-old arrested",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T09:04:10.342748+05:30",
+      "card_headline": "වැල්ලම්පිටියේදී නීතිවිරෝධී ලෙස ගෙන වූ සිගරට් ලක්ෂ 9කට අධික තොගයක් සමඟ සැකකරුවෙක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "566795202220c131",
+      "url": "https://hiru.lk/3WhP41",
+      "title": "වසරේ මේ දක්වා පයින් ගිය 900ක් මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-17T09:04:21.678081+05:30",
+      "card_headline": "දිවයින පුරා රිය අනතුරුවලින් මේ දක්වා පාදීන් 900ක් මරුට"
+    },
+    {
+      "url_hash": "6c58eed903f9d895",
+      "url": "https://www.newswire.lk/2026/12/17/60-sri-lankan-central-bank-officials-undergo-specialised-training-in-india",
+      "title": "60 Sri Lankan Central Bank officials undergo specialised training in India",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-17T09:04:32.675747+05:30",
+      "card_headline": "මධ්‍යම බැංකු නිලධාරීන් 60කට ඉන්දියාවෙන් විශේෂ පුහුණුවක් සහ නායකත්ව සංවර්ධන වැඩසටහනක්"
     }
   ]
 }
