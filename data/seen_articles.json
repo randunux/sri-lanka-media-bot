@@ -1,38 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dfe1842dd155855c",
-      "url": "https://www.newswire.lk/2026/12/11/global-passport-data-exposure-in-6-countries-sri-lanka-launches-investigation",
-      "title": "Global passport data exposure in 6 countries: Sri Lanka launches investigation",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T18:30:31.726010+05:30",
-      "card_headline": "ජාත්‍යන්තර ප්‍රමුඛයින්ගේ දත්ත ගොනු 40,000ක් අවදානමකට ලක්වීම ගැන ශ්‍රී ලංකාවෙන් විමර්ශනයක්"
-    },
-    {
-      "url_hash": "ed5e0f542a5a5004",
-      "url": "https://www.newswire.lk/2026/12/11/man-arrested-under-pta-over-youtube-remarks-police-reveal-more-details",
-      "title": "Man arrested under PTA over YouTube remarks: Police reveal more details",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T18:31:02.857750+05:30",
-      "card_headline": "YouTube හරහා ජාතිවාදය ඇවිස්සූ දෙහිවල පුද්ගලයා ත්‍රස්තවාදය වැළැක්වීමේ පනතින් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "8d3e6f8609507ddc",
-      "url": "https://dailynews.lk/2026/12/11/local/1056532/committee-approves-bill-to-enable-witness-testimony-through-video-links",
-      "title": "Committee approves bill to enable witness testimony through video links",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-11T18:31:28.695725+05:30",
-      "card_headline": "සාක්ෂිකරුවන්ට Video Links හරහා සාක්ෂි දීමට ඉඩ සලසන පනත් කෙටුම්පතට අනුමැතිය"
-    },
-    {
-      "url_hash": "6fef3d73552a28a7",
-      "url": "https://hiru.lk/Jy8ptQ",
-      "title": "පානීය ජල පිරිපහදු රසායනික ප්‍රමිතිය ගැන මන්ත්‍රී ඩී.වී ස්වාධීන විගණනයක් ඉ‍ල්ලයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T18:32:31.706657+05:30",
-      "card_headline": "පානීය ජල පිරිපහදු රසායනික ගැන ස්වාධීන විගණනයක් මන්ත්‍රී ඩී.වී ඉල්ලයි"
-    },
-    {
       "url_hash": "f462068f2fdbd32a",
       "url": "http://island.lk/presidential-secretariat-wins-second-gold-award-in-2026-for-integritylink-at-icac-2026",
       "title": "Presidential Secretariat Wins Second Gold Award in 2026 for IntegrityLink at ICAC 2026",
@@ -10963,6 +10931,34 @@
       "title": "Premadasa allocates Rs.10 Mn for school smart boards from DCB funds",
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-18T03:00:59.003416+05:30"
+    },
+    {
+      "url_hash": "e41c1f42c5f3a228",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta29TOEFDWkN2Ulh3UGpOSzdZV2kyNHhFQ01yUXpJemNaeTRaTWl2ZzZVR0lWRXNBRWsta2hfb0NCUTV0SVE0",
+      "title": "Sri Lanka wants to buy Russian fuel, awaiting procurement clearance – FM Vijitha Herath",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T04:00:48.444635+05:30"
+    },
+    {
+      "url_hash": "9374cdb7d994739d",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T04:00:48.457272+05:30"
+    },
+    {
+      "url_hash": "fbdf8e6d5f374cc0",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T04:00:48.469667+05:30"
+    },
+    {
+      "url_hash": "6737172e455aae38",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T04:00:48.482379+05:30"
     }
   ]
 }
