@@ -1,99 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2aacc0ee1dba9b1c",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
-      "title": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-12T21:30:59.808273+05:30"
-    },
-    {
-      "url_hash": "cc03fb9fac8696bc",
-      "url": "https://www.newswire.lk/2026/12/12/mahaweli-flood-protection-embankment-leaking-notice-for-trinco",
-      "title": "Mahaweli flood protection embankment leaking: Notice for Trinco",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T00:00:45.022883+05:30"
-    },
-    {
-      "url_hash": "766b2415cb7630cd",
-      "url": "http://island.lk/wins-for-mclarens-group-expo-lanka-ndb-slim-south-asian-technologies-and-akbar-brothers-group-on-saturday",
-      "title": "Wins for McLarens Group, Expo Lanka NDB, SLIM, South Asian Technologies and Akbar Brothers Group on Saturday",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T00:00:45.031708+05:30"
-    },
-    {
-      "url_hash": "f7bbf41fb1ae22ba",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZcVdhZklnbXhmbVNjbmVHa1o3MkczNFZwdGd5UHdRdWlJenZLYVNsdUlUQ0dhSEtsMUpTbUw2MWdTMGUzRFJqb244aHBFdw",
-      "title": "Bangladesh suffer defeat to Sri Lanka in Women's U19 Asia Cup",
-      "source_name": "Bangladesh Sangbad Sangstha (BSS)",
-      "seen_at": "2026-12-13T00:00:45.040409+05:30"
-    },
-    {
-      "url_hash": "cc861900c15348a0",
-      "url": "https://hiru.lk/jBp8pF",
-      "title": "19න් පහළ ආසියානු කුසලාන කාන්තා 20-20 තරගාවලිය ශ්‍රී ලංකා යොවුන් ක්‍රීඩිකාවන්ට පළමු තරගයෙන් කඩුලු 3ක ජයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T00:00:45.054335+05:30"
-    },
-    {
-      "url_hash": "9d96fc55aac7a9b5",
-      "url": "https://hiru.lk/HZzC6q",
-      "title": "භාණ්ඩාගාරයෙන් එළියට ගිය ඩොලර් මිලියන 2.1 ගැන තවම අපි හොයනවා - නි. ඇමති අනිල්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T00:00:45.062870+05:30"
-    },
-    {
-      "url_hash": "33944582304b99a0",
-      "url": "https://hiru.lk/5SsZTG",
-      "title": "මහවැලි ගඟ ආරක්ෂණ බැම්මේ ඉලන්දමඩු ප්‍රදේශයේ කාන්දුවක් වාර්තා වන බැවින් සේරුවිල - නීලපොළ සහ මූතුර් කංගුවේලි පහත් බිම්වල ජනතාවට වහාම ඉවත් වන ලෙස උපදෙස්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T00:01:57.232045+05:30",
-      "card_headline": "මහවැලි ආරක්ෂණ බැම්මේ කාන්දුවක්: පහත් බිම්වල ජනතාවට වහාම ඉවත්වන ලෙස දැනුම්දෙයි"
-    },
-    {
-      "url_hash": "f52f7a301287e00d",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-13T01:00:52.908108+05:30"
-    },
-    {
-      "url_hash": "336f4d9b0dffc3f5",
-      "url": "https://hiru.lk/12x3aG",
-      "title": "සර්බියාවේ පිපිරීමෙන් මියගිය ගණන 11ක් දක්වා ඉහළට : 1,800කට ආසන්න පිරිසකට තුවාල",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T01:00:52.918855+05:30"
-    },
-    {
-      "url_hash": "da3d2329ace71f8a",
-      "url": "https://hiru.lk/r59y4J",
-      "title": "බියගම සිට රත්මලාන දක්වා නව මෙට්‍රෝ බස් සේවාව හෙට සිට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T01:00:52.929266+05:30"
-    },
-    {
-      "url_hash": "90a27b559af34477",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsUk1JWFpMdUhzbjdfa2FfWk5TbWRjd3dUaktfQnQ3Rm95YU9TM0lvRDFNWk91aWctT0FLeXVPY3dmYks3LTRZ",
-      "title": "Advisory issued for severe lightning",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T01:01:10.367442+05:30",
-      "card_headline": "දිවයින් පුරා ප්‍රදේශ කිහිපයකට තද අකුණු අනතුරු ඇඟවීමක් නිකුත් කෙරේ"
-    },
-    {
-      "url_hash": "aebea9a73d82b5e1",
-      "url": "https://www.newswire.lk/2026/12/13/new-metro-bus-service-from-biyagama-to-rathmalana-launches-today-full-route",
-      "title": "New Metro bus service from Biyagama to Rathmalana launches today : Full Route",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T02:00:43.144176+05:30"
-    },
-    {
-      "url_hash": "d116df1587212e1a",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU1yTmpKUmdxR1hJQkh4QkJZb1VZcDVrZnNGd1M3a2xPdS1pX0dZT216Rzc4d0pKeTVGUHB1dHdrNHh3c2dWb3Iwa1J6TzQ5UGRvRWlrbHlUMldPNVhSY2NOaDZsZWY2LUVZU1R0V2ZMSnU2OXVMX0g2R0gwLUlJMkZhSFNLYTZfSENPZnhFMnZJRklqYlZoY1pPMzdFQ21kWGZVUFR3YW04YzhRNE9RakRrclk1MHVJRnlz",
-      "title": "Sri Lanka increases digital government spending as cloud and AI projects advance",
-      "source_name": "Biometric Update",
-      "seen_at": "2026-12-13T02:00:43.152575+05:30"
-    },
-    {
       "url_hash": "a2f5dd471adbd44c",
       "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
       "title": "Belgium's prime minister resigns after failed budget negotiations",
@@ -10950,6 +10857,98 @@
       "title": "Low-pressure area develops southeast of Sri Lanka; fishermen cautioned",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-19T00:01:16.370386+05:30"
+    },
+    {
+      "url_hash": "e06689663fd04061",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4zXzh3TVFVb0h1d2VTdjd4dXdkMHpERldORENEVlprMC1fQ0dNUnMyR09VS3dkVUM2OTVLU1VFOEZYcEFzSHFv",
+      "title": "Child online safety must be ensured through evidence-based national approach, not trend-driven decisions – PM",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T01:01:42.975386+05:30"
+    },
+    {
+      "url_hash": "15fbc531b430e575",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcF91dEtKbUNtQXBvbFF4bW9CR2trOTRzQU1rZEtkekkxdVkwR1lObkpqZkJsb0U4em10Wl9BTHhmdVlqS25TRzBmbllKNkN3SDR4RHlfYi1WT3FOREJPR0p3Z3lrUXRsT3lmX3VsQ0FhZVY5ak42enNyZ2pVWTQ5UEZrWDVvaDQ",
+      "title": "Two ledgers: What nation removes, and restores",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-19T01:01:42.988424+05:30"
+    },
+    {
+      "url_hash": "9c481f659457cffd",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2ltUVNzX3pSaUJSTzVUbC1EcnREMFBBRFlwbEtWRXpobUgzTndha21SUGllVUlCM0VFaG5oUFZpQUx0OGxVUkl1VkFldkVMeDJhVm5LTWU4c25zbFlsY3pPQUVWSFdpb3FTZEktb2xhWURONFh4WktCWjNTU3NJcWNhdnZNdEp4dHk0YkpnTVgwN2FjaU5FeThIekh2cjlQRkhLOVRVRlRlUVhIQUU5SEhGZ2FiU3g4ZDNyeHY4OTlpRWY0TFE",
+      "title": "India, Sri Lanka Resume Negotiations On Economic And Technology Cooperation Pact, Investment Treaty",
+      "source_name": "Mena FN",
+      "seen_at": "2026-12-19T01:01:43.001281+05:30"
+    },
+    {
+      "url_hash": "e406d31bfa812a2b",
+      "url": "https://www.cricinfo.com/ci/content/story/1566719.html",
+      "title": "India and Sri Lanka meet after two years with eye on World Cup",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-19T01:01:43.013587+05:30"
+    },
+    {
+      "url_hash": "0fae4cd890040b8e",
+      "url": "https://hiru.lk/ryn2HZ",
+      "title": "සයිබර් ප්‍රහාරවලින් කැනඩාවේ නගර අක්‍රිය වීමේ අවදානමක් - අගමැති අනතුරු අඟවයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T01:01:43.025847+05:30"
+    },
+    {
+      "url_hash": "36861d750f102558",
+      "url": "https://hiru.lk/G54sHr",
+      "title": "රට හැරයන තරුණයින් රඳවා ගැනීමට ඉතාලියේ සිසිලියෙන් මාසිකව යුරෝ 500ක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T01:01:43.038073+05:30"
+    },
+    {
+      "url_hash": "8654c34b14312c0d",
+      "url": "https://www.newswire.lk/2026/12/19/china-approves-new-mercedes-benz-joint-venture",
+      "title": "China approves new Mercedes-Benz joint venture",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T01:01:43.050194+05:30"
+    },
+    {
+      "url_hash": "26471ca4f4ed067b",
+      "url": "https://hiru.lk/G3kxhn",
+      "title": "දීඝවාපි මහා සෑයේ වත්මන් තත්ත්වය සහ එහි සංරක්ෂණ කටයුතු පිළිබඳ විශේෂ සාකච්ඡාවක් ජනපති ප්‍රධානත්වයෙන්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T01:01:43.063010+05:30"
+    },
+    {
+      "url_hash": "64f73d95682e40db",
+      "url": "https://www.newswire.lk/2026/12/19/wales-becomes-first-uk-nation-to-ban-wet-wipes-containing-plastic",
+      "title": "Wales becomes first UK nation to ban wet wipes containing plastic",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T01:01:43.075252+05:30"
+    },
+    {
+      "url_hash": "d3e82efc63242e13",
+      "url": "https://hiru.lk/8dBHpg",
+      "title": "ජනපති සමග කළ සාකච්ඡාව සාධනීයයි - GMOA",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T01:01:43.087460+05:30"
+    },
+    {
+      "url_hash": "494fbbde04690a09",
+      "url": "https://hiru.lk/9WP25b",
+      "title": "\"චූන් එකේ ඉන්න පුළුවන් විදිහට මෝචරියත් හදනවා\" - නි. ඇමති නාමල් කරුණාරත්න",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T01:01:43.099765+05:30"
+    },
+    {
+      "url_hash": "85bca8d7f6650ad0",
+      "url": "https://hiru.lk/a5YGXy",
+      "title": "ජපානය විසින් අභ්‍යවකාශයේ බියර් නිෂ්පාදනයට සැරසෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T01:01:43.111813+05:30"
+    },
+    {
+      "url_hash": "2728b7d6b1c25fe3",
+      "url": "https://hiru.lk/BNtV9d",
+      "title": "ගිනිගත් නෞකාවෙන් ඉන්ධන කාන්දු වෙයි - ශ්‍රී ලංකා මුහුදටත් බලපෑම් ඇතිවීමේ අවදානමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T01:01:58.550286+05:30",
+      "card_headline": "ගිනිගත් නෞකාවෙන් ඉන්ධන කාන්දුවක්: ශ්‍රී ලංකා මුහුදට බලපෑම් ඇතිවීමේ දැඩි අවදානමක්"
     }
   ]
 }
