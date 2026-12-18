@@ -1,113 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a2f5dd471adbd44c",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-13T02:00:43.160775+05:30"
-    },
-    {
-      "url_hash": "fa29185766ff1fdf",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlR1JwREdXNVhXUU1PN0lCU1VEMTZKbEhXR0dFY3RvWVBZYjQ3QzYzcjVjMVhyNUZkMEV6VGlxblNNRHM0dmpqZkl4ZmtNUXBGeU9oY1FpQW9QZGZRV2dmVml6VEVmaWxOYmE0dlVOanlxX3NxaUE",
-      "title": "Adverse Weather in Sri Lanka",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T04:00:47.248911+05:30"
-    },
-    {
-      "url_hash": "3006a136fba09f26",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRFVmUWh1X3Z1bE96WkJUSFNaQW9Ud0ZLaDZacXBlU2plakdGMDNOdk9EWXpBU212RjFwWTNkYTN5SVR6NDFZd3gyTDFsWXVYYzZxRnM4YmNlQmRULWo0ekdzZ3dpaEI5RjlOZWJzNG8wMmZUMVVaRkh5bmZNUkF3MG82WlZZMllHVDdKb0llWnUySDBmYVJMM29BTG9yc3lXaGVHOFNvYmtWcXJ1cVBsRFRWT0lKWTdYd1ZnVERTOXh2ZDdwQVpn",
-      "title": "Minister Herath speaks with Maldivian counterpart on impact of Cyclone Kaani",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T04:00:47.261614+05:30"
-    },
-    {
-      "url_hash": "9595984fe8d10843",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTF9Rb0pCSlpreFVNNnFVNnFJNUdQeV9TT01oSlYxRWZyenJldlMtcWhPNUtPQngwcXc0RHZ3bnhXX1AzS29icUVEcEVnSmZ0Z1R2TnF3Y25RcHFZVUJna0gzZVU0Sm1Ka1E2M3Y4akNoOTBlQ1lmTzhUOE9TVktNMFdoQjNUWEw2NWRYYlBMRmxTUQ",
-      "title": "How did the Dutch govern Sri Lanka’s coastal territories?",
-      "source_name": "Britannica",
-      "seen_at": "2026-12-13T04:00:47.274185+05:30"
-    },
-    {
-      "url_hash": "e2aa7e1f8a94fd31",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXFLLW5DcXJvOGNHQURhdHlneU5sZkNKSkFScW1VRHY4SVdRVUhfVkthci1kUGNwWkM3b0pCXy0xOTNVVUpCcHRIbk1LWDFjTXRhTHhaeG9UQ2tFYXo3bjBvSHBObUthUEMwMW80T3NSMEs5MVN0M21FZmxTdUVDalFmSk5SMl9QMnNablVGY24xdlZONkVHUm9OSko",
-      "title": "Texas firefighter hailed a hero remains in ICE detention",
-      "source_name": "San Antonio Express-News",
-      "seen_at": "2026-12-13T04:00:47.286587+05:30"
-    },
-    {
-      "url_hash": "a38e3c8d2d313b41",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRkhuZHpqRGFrbWZaeldxcjczM2NxVFdudXpPQmdqRUFOMy1pRVlMMENUbVQzSU9aR3RpVUd2VS04dGRkdjJzN2cxNG03ajhaZ2MyZTVfMXFBSXVyV2o2VTZ5em9CSGVPVWVET3hYMExhMjMtYkpXclpnQTNLcS1QMGRDMldtRy1ZZzBjRjhGdi13Z2w0OXFHMmRhdnJYREp6cGVhUVNPbERQOGlkS3dnUE1sMA",
-      "title": "S. H. Sarath named Best Artists of George Keyt Foundation’s Sri Lankan Artists",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T05:00:50.858696+05:30"
-    },
-    {
-      "url_hash": "810e7ed697509aa5",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWHh4aWVDU3B2QjBmRVVCOHR0M3RGZ09BQ0hyUnVXeXZyZGxiRWNGS0ZLUjFncHVEQWljbGxZWmctajY4Z0F1RERFUzRvTHJKanlVT05leEMyNE95OE9TdFE0OTFvN0FqbUt2Qi1GYTNZbXZUdm9HUTNzblBaRnJYYTI2aEliNVpvZ2R1ODlSNFB5TXdfaEtUX1pTLTRFcl9UVnNtRTVTMFJWTklGbnlhcGNBNGRVZVB6Ql9MTjdFY09GNzFpdjFLYkU2c0Ezdw",
-      "title": "Tropical cyclones Kaani and Bertrand near the equator",
-      "source_name": "https://eu-space.europa.eu/",
-      "seen_at": "2026-12-13T05:00:50.868110+05:30"
-    },
-    {
-      "url_hash": "3e74da2345b0a3f7",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvUml6WUZ1VjcwRUNBMjZuYWJsMWFIb0ZYTWZEZU5aVkdwdHlvX3F6N3IyNVV5R1doZnFUN1V2Mlg4TWtUVnJ0ZjJNVkZoMHprTFE",
-      "title": "EAST UPS celebrates five years in Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T05:00:50.876611+05:30"
-    },
-    {
-      "url_hash": "1a00b32aed4e407c",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1DVGZLTEpGa1hkSGpXOGdhc0xDeTFDWG5KUmdkMVVBNDFNNXRLMzYtSTdEZXFwMUhkeVhPVENFTVE3WWVz",
-      "title": "FT View Editorial",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T05:00:50.884981+05:30"
-    },
-    {
-      "url_hash": "51150a752558b9b1",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTMtLXVTNUNkdkVIanJURXVzdGkyN2pJRlA0WjRhbmgxXzRCdG5QcWFET3JkRnU5Qm9DbnBTbmQwNmNSYzVvNHg2SkNtMVd5OHR3S0pnTW1LMW9DdzlGLWRnYjVCZldUX2d4bHZMQTh5UnhaU1FkeFFiejNvNTdhX1l6clJXVFJRellNZDdUUDl3N1dxWHEzUWE5eXVwaWhsS096Qi1jRDZJSXpwNFRYZHZn",
-      "title": "hachajah explores life’s in-between spaces in new EP, ‘The Dancing Hourglass’",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T05:00:50.893408+05:30"
-    },
-    {
-      "url_hash": "39138ce356d76218",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTXZpdVlqc1ppZG1ON3owc1B0TGNXV2ltTmtSVzVzNUVHWE5jaFlvX0t5WmtyZFk1S1NZTjllRVJOT3REeDkwSGM3dlQ1WGVlZVJIZl9YSnZBQUw2X2pwQU1feG5aN2RXaUVPU2dYeHVHLTRXTlc2RXE0TTRhOFZkRzhETjlVcExfSm5qVjJiX0haUUdCa1dzT242MlpsRGV4VUVhbWVHT0I1VmF5M0pDRGhVNktEcVBuNmMw",
-      "title": "Sri Lanka Intensifies Crackdown on Cybercrime, Over 1,450 Foreign Nationals Arrested",
-      "source_name": "Newsfirst.",
-      "seen_at": "2026-12-13T05:01:09.224942+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ Cybercrime මෙහෙයුම් සැරවෙයි: විදේශිකයින් 1,450කට වැඩි පිරිසක් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "a9912049c0f783e9",
-      "url": "https://hiru.lk/x3TPJX",
-      "title": "මත්ද්‍රව්‍ය කිලෝ 10කට අධික ප්‍රමාණයක් සමග පස්දෙනෙකු අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T05:01:25.781974+05:30",
-      "card_headline": "මංකොල්ල කණ්ඩායමක් ඇතුළු සැකකරුවන් පස්දෙනෙකු මත්ද්‍රව්‍ය කිලෝ 10ක් සමඟ අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "9efe3085cf8d7ca9",
-      "url": "http://island.lk/cyclone-kaani-bypasses-sri-lanka-as-the-sinopec-refinery-project-unravels-in-hambantota",
-      "title": "Cyclone Kaani bypasses Sri Lanka as the Sinopec Refinery Project unravels in Hambantota",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:01:07.456201+05:30"
-    },
-    {
-      "url_hash": "ac9bb60b53e3de3d",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdnBZaXBxai15NzRTajNrU3pYOGZNSXdqNW56bXMwcHBkRC1Tcnh3bzEzN0p5VnF1MHdNeEtkRjZ3UG5tMkdBcENXaG9VQmlseE1QajMwYTVmMUlrS2pUbTA3X0s4Mk1vWHZocGV2VTh6TzZkS3psdGI5a0JzUk8tSkhESWkxWmtpT2U1ZWVlY2ItNFgxUGxDZ295bFVyRTJEdW1GN0ZSTVAwMjJLWDVV",
-      "title": "Make disaster risk core of development, fiscal planning: ODI Global CEO",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T06:01:07.465453+05:30"
-    },
-    {
-      "url_hash": "ceda18359187cab9",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNE1yazV3dHJobmp2Q01FczJSQUQtcVJWOG1Db0lvQWZSVXJ5dzJ2RVJKR2tvcHkxQ1dFRWlaUllIc1FoZ0VXVXdBekJmSWtYUVIyWElNVVhzSEZFQ054TWJaeXBQb0NUNjNyeXNZRF85NFduendJNERRd0xEUUpCNHFvd9IBhwFBVV95cUxOU3pWdjVaWXRBTE9Wb0NGSFJ4N0p1VFY1d3JNakVHTWdfel92aUxxcEYxTDVwOWx2YnJmcTZBUDlvZzRydGh3X0pILVJGZ1FGUkUxWHNsQ2lYZXd1bjZuRjFtVF9oZWc1ZXFjaHk5SC1RTGhZZm00QmZmZHhTR3h4Yy1DOGM4Y1k",
-      "title": "Sri Lanka ends blanket tax number requirement",
-      "source_name": "Daily Excelsior",
-      "seen_at": "2026-12-13T06:01:07.474378+05:30"
-    },
-    {
       "url_hash": "f54855ddb53dff33",
       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
       "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
@@ -10949,6 +10842,111 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T01:01:58.550286+05:30",
       "card_headline": "ගිනිගත් නෞකාවෙන් ඉන්ධන කාන්දුවක්: ශ්‍රී ලංකා මුහුදට බලපෑම් ඇතිවීමේ දැඩි අවදානමක්"
+    },
+    {
+      "url_hash": "90cf0c05542f884d",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tZ2hjbzZCUFRKNjREaGp5MjN2ejBlQTdDTXc0RWNUUU5iRnAyazRldDlNWk9JcG9mTXJUWnJHWFhzQkJmMFNZ",
+      "title": "Women's World Cup ticket sales pass 1 million mark",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T02:01:03.732613+05:30"
+    },
+    {
+      "url_hash": "fd02f523287840ef",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUEFRTzJ5dUR2OFlmN2JkeEFVYVprSHFzYVpOQzdZam1MT3FHQVJhN2xvT2NPVEtrUFV5dWJZNnB4OFRKbjNhdDB1c0dkS281Tll1cVRtYlJhU3M2Y3otYjdKd3FLMkk2a0RuYlYzWGhvS3E2M0V6dU1RUU03MTlod3lPNktCUm5YRElqeGxJdzJnVlZh",
+      "title": "Tatarstan to offer 500 jobs to Sri Lankan workers in 2027",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-19T02:01:03.750851+05:30"
+    },
+    {
+      "url_hash": "d7bbc556086f2690",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-19T02:01:03.768929+05:30"
+    },
+    {
+      "url_hash": "0d0943a4727c725b",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-19T02:01:03.786865+05:30"
+    },
+    {
+      "url_hash": "d71603b07fd522ca",
+      "url": "https://www.newswire.lk/2026/12/19/sri-lanka-and-india-move-to-resume-etca-negotiations",
+      "title": "Sri Lanka and India move to resume ETCA negotiations",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T02:01:03.804781+05:30"
+    },
+    {
+      "url_hash": "0fa994afe997c5e9",
+      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058235/fiscal-discipline-essential-for-countrys-economic-revival",
+      "title": "Fiscal discipline essential for country’s economic revival",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T02:01:03.822730+05:30"
+    },
+    {
+      "url_hash": "4e9719b5025536c1",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-19T02:01:03.840592+05:30"
+    },
+    {
+      "url_hash": "0a7cfee412598991",
+      "url": "https://dailynews.lk/2026/12/19/features/1058204/sustainable-development-does-not-exist",
+      "title": "Sustainable development does not exist",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T02:01:03.860433+05:30"
+    },
+    {
+      "url_hash": "485d87cf0d38fa11",
+      "url": "https://dailynews.lk/2026/12/19/sports/1058131/sri-lanka-and-india-brace-for-decisive-odi-series-showdown",
+      "title": "Sri Lanka and India brace for decisive ODI series showdown",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T02:01:03.878801+05:30"
+    },
+    {
+      "url_hash": "7f851b3c1d3156c7",
+      "url": "https://dailynews.lk/2026/12/19/sports/1058130/umayangana-danodya-chamodhi-rescue-sri-lanka-against-pakistan",
+      "title": "Umayangana, Danodya, Chamodhi rescue Sri Lanka against Pakistan",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T02:01:03.897001+05:30"
+    },
+    {
+      "url_hash": "08eb755cadf51806",
+      "url": "https://www.newswire.lk/2026/12/18/indian-navy-joins-sri-lanka-navy-in-galle-face-beach-clean-up",
+      "title": "Indian Navy joins Sri Lanka Navy in Galle Face beach clean-up",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T02:01:03.915088+05:30"
+    },
+    {
+      "url_hash": "4c3e802c78b59c00",
+      "url": "https://dailynews.lk/2026/12/19/sports/1058139/hettiarachchis-five-wicket-haul-sends-st-sebastians-tumbling-for-73",
+      "title": "Hettiarachchi’s five-wicket haul sends St. Sebastian’s tumbling for 73",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T02:01:03.933237+05:30"
+    },
+    {
+      "url_hash": "2c6ebd643b04d065",
+      "url": "https://dailynews.lk/2026/12/19/sports/1058141/sri-lanka-bid-for-asian-rugby-supremacy-today",
+      "title": "Sri Lanka bid for Asian Rugby supremacy today",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T02:01:03.951410+05:30"
+    },
+    {
+      "url_hash": "9fae5db4975f0634",
+      "url": "https://www.newswire.lk/2026/12/18/government-hospitals-to-serve-only-no-added-sugar-yoghurt-under-new-health-initiative",
+      "title": "Government hospitals to serve only no-added-sugar yoghurt under new health initiative",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T02:01:03.969986+05:30"
+    },
+    {
+      "url_hash": "b14360d15a0e62ea",
+      "url": "https://dailynews.lk/2026/12/19/sports/1058145/sl-australia-second-womens-odi-ends-in-no-result",
+      "title": "SL-Australia second Women’s ODI ends in no result",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T02:01:03.988146+05:30"
     }
   ]
 }
