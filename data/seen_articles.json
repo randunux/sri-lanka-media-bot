@@ -1,50 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c9a78785354eaca0",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-12T17:17:27.030758+05:30",
-      "card_headline": "ඊශ්‍රායල ප්‍රහාරයකින් මියගිය ගැබිණි මවකගේ කුසින් බිළිඳෙකු නිරුපද්‍රිතව බේරාගනියි"
-    },
-    {
-      "url_hash": "538df6ed87279b42",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2F6WklJODhLS3RVbXdWTjl6MjNKcVc0TjRZNlJueHlhUktjSU1FXzFMNlhTM0xLUVMzcERNdGVUcVd5em82S19SeEZ2dWh2NUFNZHNxNW9waWJkOXctSzJhSzJiR3VQdG1JU3NjcV9rZEVVWXl3UXNOM1hXUkdxQ1ZPTE1vRW44ZGhlRnNZUFpIQQ",
-      "title": "Sri Lanka launches all-inclusive Maritime Directory",
-      "source_name": "Maritime Gateway",
-      "seen_at": "2026-12-12T17:17:47.270469+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ සමුද්‍රීය ක්ෂේත්‍රයේ තොරතුරු ඇතුළත් Maritime Directory ප්‍රකාශයට පත්කෙරේ"
-    },
-    {
-      "url_hash": "279119ad22cfef55",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1bENNcG1PaFpraW5Ub0U1VWEtVURBVFNWajFwdlFvM2Ztei1iQ2ZIUGQ2MGE5bndaS1RDX1dyclRBWV9HMWI4",
-      "title": "International Human Rights Day marked worldwide today",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T17:30:51.310950+05:30"
-    },
-    {
-      "url_hash": "4ecd869e39461cc9",
-      "url": "https://www.newswire.lk/2026/12/12/police-rescue-father-and-five-year-old-daughter-after-alarming-facebook-posts",
-      "title": "Police rescue father and five-year-old daughter after alarming Facebook posts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T17:30:51.323828+05:30"
-    },
-    {
-      "url_hash": "7ca63a69a7f5f610",
-      "url": "https://dailynews.lk/2026/12/12/world/1056710/global-cyber-attacks-expose-millions-of-records-as-ai-threats-intensify",
-      "title": "Global cyber attacks expose millions of records as AI threats intensify",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T17:30:51.336540+05:30"
-    },
-    {
-      "url_hash": "bde45ad4a30251c7",
-      "url": "https://hiru.lk/GfSn8k",
-      "title": "\"අවුරුදු දෙක, තුනක් ඉවසීමෙන් ඉන්න.. අපි රටට සුබ අනාගතයක් හදනවා\" - මාලිමා මන්ත්‍රී උපුල්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T17:30:51.349254+05:30"
-    },
-    {
       "url_hash": "ef83b124a85d7186",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tUkI3VFdUd2xneU5wdWRXbVlobElmSXp3MXJ2T0lkQkZ3Nlpna0hVRzQ4TjJxd04tVzA3eG1tY3FEaXpGbGdj",
       "title": "Google Gemini's new AI models can transcribe audio, identify speakers in 93 languages",
@@ -10963,6 +10919,49 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-18T18:02:36.396881+05:30",
       "card_headline": "පවුල් ලක්ෂ 10කට රුපියල් බිලියන 11.9ක අස්වැසුම සහ අතිරේක දීමනා ගෙවීම ඇරඹෙයි"
+    },
+    {
+      "url_hash": "4368a98277c5f8be",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aRmxVU2NPN3RSaDc3V3ktMm50bWpUVzdoa21FSUxGU3I0aUxpWlNaMXNrOWpzUUtCbEMwbjhmM0VuQXp4aDJB",
+      "title": "Canada to commit US$250 billion in India investments under trade deal, minister says",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T18:15:54.040008+05:30"
+    },
+    {
+      "url_hash": "4b0d3b525201011f",
+      "url": "https://www.newswire.lk/2026/12/18/heavy-rain-of-up-to-100-mm-expected-in-uva-and-four-districts",
+      "title": "Heavy rain of up to 100 mm expected in Uva and four districts",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T18:15:54.060612+05:30"
+    },
+    {
+      "url_hash": "c6675eda4fc12551",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONl9FSEI5ektXeEhCQ0k4YWlYckxILVNSS1NtT2ZOX0JrQzBHR3dFZndPbmNMMndNR2xNeTBFVjByeThpc181a1FrdzEzQUtJUWx1Yjh1RGFFanlCUW9XZFJqckZ5UFJLVENyamwwazRlZ3VGYks2WEtEdS00Z0dvcmpiRFByUzRmcTg5VzBxVTk0ZzNoMU8xOUZvSjczTUtrVUI3S1h4R0NGaU0",
+      "title": "Celebrate the Festive Season @ Harpos Cafes and Restaurants",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-18T18:15:54.079341+05:30"
+    },
+    {
+      "url_hash": "fb97bd5ac79b0879",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+      "title": "German states back commission to assess possible AfD ban",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T18:15:54.098140+05:30"
+    },
+    {
+      "url_hash": "cb64e267d6cf441c",
+      "url": "https://hiru.lk/f3D7ww",
+      "title": "එයාර් බස් නඩුවව අදාළව  නාමල් රාජපක්ෂ වෙනුවෙන් ලිමිණි සහ නිපුණ ඇප තැන්පත් කරති",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T18:15:54.117128+05:30"
+    },
+    {
+      "url_hash": "c0345c2c5ee09e4a",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmxqVFNXbjBOcmZTYlBPR1ZtYzh4eGdlMzdVcnZyemRYbTc4dWV4SzhiRVk2Rk05cGNjSm9CSmo4V3lsdmdoSmlIWEFwMXdpQnBqaXJ1YnhEN0hwNFRZb3RaUWRZZzlIcjRoOGRSTGg2LTd6TEJPX2RLNGR4NERmd04wenR5a25GT1l6eGVweWM4R0dwOTY1bGtTZW50bVFiQWFRamFidFA0LS00VXhsSXA5UWJrY1JzREhCWVhOZW04VGJNR05yNVU3YTNYUnhCanFSOUVGVmNuUkptakdZZmhReGo",
+      "title": "Sri Lanka approves US$98m ADB loan for digital economy programme",
+      "source_name": "Developing Telecoms",
+      "seen_at": "2026-12-18T18:18:31.651357+05:30",
+      "card_headline": "ඩිජිටල් ආර්ථික පරිවර්තනය වෙනුවෙන් ඩොලර් මිලියන 98ක ADB ණයක් අනුමත වෙයි"
     }
   ]
 }
