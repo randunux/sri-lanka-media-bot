@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4f36e642fa94f924",
-      "url": "https://www.newswire.lk/2026/12/12/massive-turnout-in-canada-as-pm-modi-addresses-indian-community",
-      "title": "Massive turnout in Canada as PM Modi addresses Indian community",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T11:00:42.606684+05:30"
-    },
-    {
-      "url_hash": "2be8b14071559340",
-      "url": "https://www.newswire.lk/2026/12/12/malaysian-womans-chocolate-coffee-turn-out-to-be-rs-280-mn-in-drugs-at-sl-airport",
-      "title": "Malaysian woman’s ‘chocolate & coffee’ turn out to be Rs 280 mn in drugs at SL Airport",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T11:01:29.638122+05:30",
-      "card_headline": "චොකලට් මුවාවෙන් රැගෙන ආ රුපියල් මිලියන 280ක මත්ද්‍රව්‍ය කටුනායකදී පොලිස් දැලට"
-    },
-    {
-      "url_hash": "2528585eafc4a85c",
-      "url": "https://hiru.lk/3qYXqB",
-      "title": "රාජ්‍ය සේවයේ තාවකාලික සහ අනියම් සේවකයින්ට ස්ථිර පත්වීම් ලබාදීමට නව චක්‍රලේඛයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T11:01:45.289544+05:30",
-      "card_headline": "රාජ්‍ය සේවයේ තාවකාලික සහ අනියම් සේවකයින් සඳහා ස්ථිර පත්වීම් ලබාදීමට නව චක්‍රලේඛයක්"
-    },
-    {
-      "url_hash": "ccff263ed80259d8",
-      "url": "https://www.lankabusinessonline.com/2026/12/12/video-microsofts-asp-net-vulnerability-nemesiis",
-      "title": "VIDEO: Microsoft’s ASP.net vulnerability – NemesIIS",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-12T11:15:48.850415+05:30"
-    },
-    {
       "url_hash": "44741d5fe2552ce9",
       "url": "https://hiru.lk/xSM34Y",
       "title": "පාකිස්ථානයට ඩොලර් බිලියන 1.2 ක මූල්‍ය සහනයක් ලබාදීමට IMF අනුමැතිය",
@@ -10971,6 +10941,35 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-18T14:04:52.489174+05:30",
       "card_headline": "සාක්ෂි සැඟවූ බවට පැමිණිල්ලට චෝදනා කරමින් Elizabeth Holmes නැවත අධිකරණය හමුවට"
+    },
+    {
+      "url_hash": "c818bcd65d19c9be",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T14:16:20.447129+05:30"
+    },
+    {
+      "url_hash": "0ee0579cfa6435a4",
+      "url": "https://www.newswire.lk/business/emerging-media-recognised-among-sri-lankas-leading-b2b-brands-at-slim-brand-excellence-awards-2026",
+      "title": "Emerging Media recognised among Sri Lanka’s leading B2B brands at SLIM Brand Excellence Awards 2026",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T14:16:20.460022+05:30"
+    },
+    {
+      "url_hash": "9943aaacc006cdbc",
+      "url": "https://www.newswire.lk/2026/12/18/parliamentary-committee-seeks-further-civil-society-views-on-proposed-anti-terrorism-bill",
+      "title": "Parliamentary Committee seeks further civil society views on proposed anti-terrorism Bill",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T14:17:25.017295+05:30",
+      "card_headline": "යෝජිත ත්‍රස්ත විරෝධී පනත ගැන සිවිල් සංවිධාන නියෝජිතයන්ගේ අදහස් විමසයි"
+    },
+    {
+      "url_hash": "f8f16b421550e0c5",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nOHoyYjhaYXhfWHhXeEtOWFFxaW1qXzhFRDdXVkNiaHQwTTNaWGxUV0cxRGlDQUlSMzZUNE5GeTNGeW56ZkZr",
+      "title": "MP Namal Rajapaksa produced before court",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T14:25:48.007726+05:30"
     }
   ]
 }
