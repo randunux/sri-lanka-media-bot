@@ -1,22 +1,5 @@
 {
   "drafts": {
-    "6f30c482": {
-      "draft_id": "6f30c482",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122116282251558064",
-      "title": "Pillayan remanded until December 31",
-      "summary": "Pillayan remanded until December 31 Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "law",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Governor_Mr._Ajith_Nivard_Cabraal_%28cropped%29.png/1280px-Governor_Mr._Ajith_Nivard_Cabraal_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://pixabay.com/get/g62936bf8637766bdf4b4380f738f7ce679a6d760e33eda2fc81e984fb2ba4861f4d21c94074cc8fc176d5cd3ff3cba4925f3e594abafc5d85a6b9c55ffb79a53_1280.jpg",
-        "https://pixabay.com/get/gacfcb2362d9c088c7d2cd68ed088c1a51f2af8821d910da1533f3cf5d970bb748cb932f788d3c4e61df020301339e874f075a9162be265742e22aa6aaf81a039_1280.jpg"
-      ],
-      "person_query": "Sivanesathurai Chandrakanthan",
-      "topic_query": "Sri Lanka Court",
-      "unsplash_query": "courtroom gavel court"
-    },
     "b83446b2": {
       "draft_id": "b83446b2",
       "page": "voj",
@@ -1315,6 +1298,33 @@
       "photo_message_id": 1499,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBdtrJM_imBp__TnGSU_rVHmfV2O8tAAC4RNrG53yKFUK7JaB354sGgEAAwIAA3cAAz0E",
       "text_message_id": 1500
+    },
+    "7e4e3f6e": {
+      "page": "voj",
+      "title": "Finance Committee approves revised import taxes on essential food items",
+      "summary": "Finance Committee approves revised import taxes on essential food items Newswire",
+      "source_name": "Newswire",
+      "category": "politics",
+      "color_preset": "business",
+      "card_headline": "අත්‍යවශ්‍ය ආහාර ද්‍රව්‍යවල **ආනයනික බදු සංශෝධනයට** පාර්ලිමේන්තු මූල්‍ය කමිටුවේ අනුමැතිය",
+      "facebook_post": "රට තුළ අත්‍යවශ්‍ය ආහාර ද්‍රව්‍යවල මිල ස්ථාවරව පවත්වාගෙන යාමේ අරමුණින්, ඒ සඳහා වන සංශෝධිත ආනයනික බදු ප්‍රතිපත්තියට පාර්ලිමේන්තු මූල්‍ය කමිටුව විසින් නිල වශයෙන් අනුමැතිය ලබා දී තිබේ. නව ආනයනික බදු සංශෝධන හරහා පාරිභෝගික ජනතාවට සහන සැලසීම සහ වෙළඳපොළ තුළ අසාධාරණ මිල ඉහළ යෑම් පාලනය කිරීම අපේක්ෂිතය. කෙසේ වෙතත්, මෙම බදු ප්‍රතිසංස්කරණ ක්‍රියාත්මක කිරීමේදී දේශීය නිෂ්පාදකයන්ට සහ ආනයනකරුවන්ට ඇති වන බලපෑම් පිළිබඳව ද ඉදිරියේදී දැඩි අවධානයක් යොමු කරන බව බලධාරීහු පෙන්වා දෙති.",
+      "caption": "රට තුළ අත්‍යවශ්‍ය ආහාර ද්‍රව්‍යවල මිල ස්ථාවරව පවත්වාගෙන යාමේ අරමුණින්, ඒ සඳහා වන සංශෝධිත ආනයනික බදු ප්‍රතිපත්තියට පාර්ලිමේන්තු මූල්‍ය කමිටුව විසින් නිල වශයෙන් අනුමැතිය ලබා දී තිබේ. නව ආනයනික බදු සංශෝධන හරහා පාරිභෝගික ජනතාවට සහන සැලසීම සහ වෙළඳපොළ තුළ අසාධාරණ මිල ඉහළ යෑම් පාලනය කිරීම අපේක්ෂිතය. කෙසේ වෙතත්, මෙම බදු ප්‍රතිසංස්කරණ ක්‍රියාත්මක කිරීමේදී දේශීය නිෂ්පාදකයන්ට සහ ආනයනකරුවන්ට ඇති වන බලපෑම් පිළිබඳව ද ඉදිරියේදී දැඩි අවධානයක් යොමු කරන බව බලධාරීහු පෙන්වා දෙති.\n\n#SriLankaEconomy #FinanceCommittee #ImportTax #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sri_Lanka_Parliament_2024.svg/1280px-Sri_Lanka_Parliament_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/New_Sri_Lankan_Parliament_in_Kotte.jpg/1280px-New_Sri_Lankan_Parliament_in_Kotte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Parliament of Sri Lanka",
+      "unsplash_query": "supermarket shelves food market",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "අත්‍යවශ්‍ය ආහාර ද්‍රව්‍යවල බදු වෙනස්වීම් සෘජුවම සාමාන්‍ය ජනතාවගේ දෛනික ජීවන වියදමට සහ මුදල් පසුම්බියට බලපායි.",
+      "draft_id": "7e4e3f6e",
+      "created_at": "2026-12-18T12:00:54.635729+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1501,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBd1rJNMi_WOEULg7blQE5aEo1m8FnwAC5BNrG53yKFXB9qsV3wumUgEAAwIAA3cAAz0E",
+      "text_message_id": 1502
     }
   }
 }

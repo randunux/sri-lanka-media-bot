@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "004b08c640c27d8a",
-      "url": "http://island.lk/showers-in-the-central-uva-southern-and-eastern-provinces-and-in-anuradhapura-polonnaruwa-and-mulativu-districts",
-      "title": "Showers in the Central, Uva, Southern and Eastern provinces and in Anuradhapura, Polonnaruwa and Mulativu districts",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T08:46:06.666063+05:30"
-    },
-    {
-      "url_hash": "1db77c3fa3da46a5",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-12T08:46:06.675527+05:30"
-    },
-    {
-      "url_hash": "ee3f657f1e585d32",
-      "url": "https://hiru.lk/wa2PQP",
-      "title": "නෙතන්යාහුගෙන් පසු ඊශ්‍රායලයේ නව නායකත්වය සමග සබඳතා ශක්තිමත් කර ගැනීමට ට්‍රම්ප් සූදානම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T08:46:06.685029+05:30"
-    },
-    {
       "url_hash": "e0ab650d0d51f281",
       "url": "https://www.newswire.lk/2026/12/12/global-oil-prices-crash-to-lowest-level-since-august",
       "title": "Global Oil prices crash to lowest level since August",
@@ -10965,6 +10944,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-18T11:47:06.908669+05:30",
       "card_headline": "මෙම වසරේ සංචාරක පැමිණීම ලක්ෂ 22ක සීමාව ඉක්මවා යයි"
+    },
+    {
+      "url_hash": "aef8c300e0182cf1",
+      "url": "https://dailynews.lk/2026/12/18/local/1058069/johann-peries-becomes-first-sri-lankan-to-ski-to-south-pole",
+      "title": "Johann Peries becomes first Sri Lankan to ski to South Pole",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T12:00:47.492816+05:30"
+    },
+    {
+      "url_hash": "096a527582f4a06d",
+      "url": "https://www.newswire.lk/2026/12/18/renewable-energy-developers-threaten-legal-action-over-unpaid-rs-5-5bn-compensation",
+      "title": "Renewable energy developers threaten legal action over unpaid Rs. 5.5bn compensation",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T12:00:47.503816+05:30"
+    },
+    {
+      "url_hash": "dc9efa3ea2488f3c",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaDNQVGptR3ZqZDlrNnM2WUlXSGRIMm0xT3dxb0VjNkNzRGptYWlJQ1ZtUGZhdVF2QUJrNEpZa3daejV3ZE1CNWI0LVRscVJPNm1jWGZJNktKMlNoQzVGZkFUTS1tZEZwbkhSdzl0Yl9qMUJJTm5iNElzWXJwN1VIS2FFSG1OTkxkRm5hNVY3NlFlVlJlNDN2U2RYanVFV0ZHX0d1bDBwTGlrRk0",
+      "title": "Finance Committee approves revised import taxes on essential food items",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-18T12:00:59.999627+05:30",
+      "card_headline": "අත්‍යවශ්‍ය ආහාර ද්‍රව්‍යවල ආනයනික බදු සංශෝධනයට පාර්ලිමේන්තු මූල්‍ය කමිටුවේ අනුමැතිය"
     }
   ]
 }
