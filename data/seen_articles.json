@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6e574805e88824f6",
-      "url": "https://www.newswire.lk/2026/12/11/sri-lanka-police-announces-special-festive-season-security-programme",
-      "title": "Sri Lanka Police announces special festive season security programme",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T19:52:02.253080+05:30",
-      "card_headline": "උත්සව සමයේ මහජන ආරක්ෂාව වෙනුවෙන් පොලිස් විශේෂ වැඩපිළිවෙළක් රට පුරා ක්‍රියාත්මකයි"
-    },
-    {
-      "url_hash": "e3d1562e4d3755fe",
-      "url": "https://hiru.lk/24hSv1",
-      "title": "'ගම්පහ ඔස්මන්'ගේ පෙත්සමට ජනවාරි 28ට පෙර විරෝධතා ගොනු කරන්නැයි අභියාචනාධිකරණය නීතිපතිට නියම කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T19:53:34.749571+05:30",
-      "card_headline": "ගම්පහ ඔස්මන්ගේ පෙත්සමට ජනවාරි 28ට පෙර විරෝධතා ගොනු කරන්නැයි නීතිපතිට නියෝග"
-    },
-    {
       "url_hash": "ab1721bdd7fb3576",
       "url": "https://www.newswire.lk/2026/12/11/parliamentarians-caucus-focuses-on-national-commission-on-women",
       "title": "Parliamentarians’ Caucus focuses on National Commission on Women",
@@ -10958,6 +10942,21 @@
       "title": "Christmas begins at Courtyard by Marriott Colombo",
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-18T06:15:47.989967+05:30"
+    },
+    {
+      "url_hash": "65f3c429524908fb",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY1dqc0lQYl9kNUpzZ0IyU1ljSGlDTFc1bHFlQ0FvbWtsSF92dVpOMWtZTVlKdWNNOVpwcmZrd3dkY3d4LXdFMHdSMzRVcW1pNjFnbmJ2OEc3NkktcnJPNDlscHo5cW5xa2w5ZHZfMVh6eE9qVmdGRFFHVWY5S0Y0QjRpSkhQSmpXVkRXMXA0RzRmOFRqU2lyaVo0bUc0WDNVVi1Pb0hxLWVvaEFCQVhtZTgzbW9SLW5XQkI1X2ZZbC1Ib0JWdWNydC1oR3RsaWNHdi1Lc0M5TEJqQQ",
+      "title": "LOLC’s Divi Saviya ‘Obai Mamai Ape Ratai’ receives top recognition at SLIM Brand Excellence Awards 2026",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-18T06:30:49.847950+05:30"
+    },
+    {
+      "url_hash": "df932a11ab4479c4",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T06:48:40.489094+05:30",
+      "card_headline": "නව Artex මෙවලම නිසා ලොව පුරා සයිබර් ප්‍රහාර දැවැන්ත ලෙස ඉහළට"
     }
   ]
 }
