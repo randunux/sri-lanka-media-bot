@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "44cbd692635f5f98",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdllwbER3eF8yTUZ1RnYyczdBenFIeDZVc1k2ZWhSdy02QURoUmhYcUhxMjRZeGFZYW9SOVhVZWFyaDVPZ08xeEQtcGFoelktZ2ZqU3B2UlpLa2xXSjRrZWJEeDNrTUFfUTlDS01UZE5qUFMteGdNUGE1aVhRYm5ObV9XUGxGV3lmd1BYSXR5VVp5azBLYkUyYUFFNl95bW9oTEhxbFNVTHIyMG5JZHRNQUxYNFBmdTFlc2xJenFtdm1EOEFURWZmYW1iZkNoWjA",
-      "title": "PropertyGuru Asia Property Awards 2026 champion excellence across Sri Lanka and the Middle East",
-      "source_name": "Asia Property Awards",
-      "seen_at": "2026-12-11T21:30:55.992160+05:30"
-    },
-    {
-      "url_hash": "0f1a23621fd6fafc",
-      "url": "https://www.newswire.lk/2026/12/11/new-tin-rules-come-into-effect-as-gazette-making-registration-mandatory-for-all-adults-is-revoked",
-      "title": "New TIN rules come into effect as Gazette making registration mandatory for all adults is revoked",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T21:31:08.110640+05:30",
-      "card_headline": "සියලු පුරවැසියන්ට අනිවාර්ය කළ TIN ලියාපදිංචි කිරීමේ ගැසට් නිවේදනය ඉවත් කෙරේ"
-    },
-    {
-      "url_hash": "0b8ff16717b6c799",
-      "url": "https://hiru.lk/7hhB5H",
-      "title": "TIN ලියාපදිංචිය අනිවාර්ය කරමින් නිකුත් කළ ගැසට් නිවේදනය සංශෝධනය කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T21:51:59.720776+05:30"
-    },
-    {
-      "url_hash": "3fffd80acfd6706e",
-      "url": "https://hiru.lk/92xaT3",
-      "title": "නාලන්දා විද්‍යාලයේ රග්බි උපනායක නෙත්මිර සෝසුසුම් මැද අවසන් ගමන් යයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T21:51:59.731757+05:30"
-    },
-    {
       "url_hash": "e1da486472624497",
       "url": "https://www.newswire.lk/2026/12/11/new-tin-rules-full-list-of-17-categories-required-to-obtain-a-tin",
       "title": "New TIN rules: Full list of 17 categories required to obtain a TIN",
@@ -10953,6 +10924,35 @@
       "source_name": "中华人民共和国外交部",
       "seen_at": "2026-12-18T07:16:35.138478+05:30",
       "card_headline": "සමුද්‍රීය සහයෝගීතාව ශක්තිමත් කිරීමට චීන - ශ්‍රී ලංකා සාකච්ඡා ආරම්භ වෙයි"
+    },
+    {
+      "url_hash": "be82ea0ebc1482cc",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVJwNHBzX3o3aFlYMmY3MXc5X1VpYWF0OGJsbTUzRGk4eTBYU0hkVVZHSFEwMi1ObWlubUtuN05IMVcwNTliN2Fzd043ZTlraE5nbE1CLVlJYnFGODlRU1FKN1VGNEctUDd4RU5yc2lLNER3UVlnczloTjROZUUydkdOeXY1OTdHMi1aSl91Nm5WRmpBLVJJTkFMSQ",
+      "title": "Govt. and GMOA should settle differences amicably",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-18T07:30:49.844692+05:30"
+    },
+    {
+      "url_hash": "d053dc159a0c05e1",
+      "url": "https://hiru.lk/drB05C",
+      "title": "දශක අටකට පසු අමෙරිකාවෙන් නව ගොඩබිම් ක්ෂීරපායී විශේෂයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T07:30:49.863449+05:30"
+    },
+    {
+      "url_hash": "254f571a01154710",
+      "url": "https://hiru.lk/1gW2XF",
+      "title": "වත්තේගම පිය–පුතු ගැටුමෙන් පුතා මරුට – පියා අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T07:33:24.763888+05:30",
+      "card_headline": "වත්තේගම ඇතිවූ පිය–පුතු ගැටුමකින් පුතා ජීවිතක්ෂයට: සැකකාර පියා පොලිස් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "1c8de615d661438f",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRHBGZHNGQlBlUnU5NUUtQ3ZHVmp4VHQzdzlla1loaG1SNmZHcFdZSC1INVN4TGlTTUFRMjFTeFNKcXVEQ0o5eFRQc1hfRkVIbWYtSmpMaTg2QThkWFdqSmNoS1QwMzRKQ1FEejMwZElXdWVlZTdrTjg1LU1pNGotWlZOT3BYM09IS1lVdDVaaHNRb21kMGFFOHdjRDc0SGN3NTFvek1Oaw",
+      "title": "China, Sri Lanka agree to strengthen maritime ties",
+      "source_name": "StreetInsider",
+      "seen_at": "2026-12-18T07:33:37.260339+05:30"
     }
   ]
 }
