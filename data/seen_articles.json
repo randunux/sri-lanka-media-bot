@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d7259a2d36ec1883",
-      "url": "http://island.lk/microfinance-debt-linked-to-family-break-ups-suicides",
-      "title": "Microfinance debt linked to family break-ups, suicides",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T06:01:07.078835+05:30"
-    },
-    {
-      "url_hash": "53c02d3d5e5c3855",
-      "url": "https://dailynews.lk/2026/12/12/local/1056654/dr-archchuna-nominated-for-new-role-under-mp-kowshalya",
-      "title": "Dr. Archchuna nominated for new role under MP Kowshalya",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T06:01:07.085609+05:30"
-    },
-    {
       "url_hash": "0e3e36a08195b7c5",
       "url": "http://island.lk/rajagiriya-toastmasters-celebrates-ten-years-of-growing-communicators",
       "title": "Rajagiriya Toastmasters celebrates ten years of growing communicators",
@@ -10964,6 +10950,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-18T10:01:17.829616+05:30",
       "card_headline": "කතා නොකර AI සමඟ රහසිගතව සංවාද කළ හැකි නව මුඛ උපාංගයක් නිපදවයි"
+    },
+    {
+      "url_hash": "614ddf844e7a5815",
+      "url": "https://www.newswire.lk/2026/12/18/russia-appreciates-sri-lankas-balanced-position-on-ukraine",
+      "title": "Russia appreciates Sri Lanka’s ‘balanced position’ on Ukraine",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T10:15:52.642489+05:30"
+    },
+    {
+      "url_hash": "e832cd549c89b6f3",
+      "url": "https://hiru.lk/Q9Af8p",
+      "title": "වාහන ලියාපදිංචි ලියකියවිලි සම්පූර්ණ කරගැනීමට මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුවෙන් විශේෂ ඒකකයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T10:18:13.744136+05:30",
+      "card_headline": "වාහන ලියාපදිංචි ලියකියවිලි සම්පූර්ණ කිරීමට මෝටර් රථ දෙපාර්තමේන්තුවෙන් විශේෂ ඒකකයක්"
     }
   ]
 }

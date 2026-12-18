@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "3fa17285": {
-      "page": "voj",
-      "title": "Sri Lankan military medical team saves injured Police officer in South Sudan",
-      "summary": "By Newswire Editorial A Sri Lankan military medical team serving under the United Nations Mission in South Sudan (UNMISS) has Continue Reading The post Sri Lankan military medical team saves injured Police officer in South Sudan appeared first on Newswire .",
-      "source_name": "NewsWire (Local)",
-      "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "දකුණු සුඩානයේදී වෙඩි ප්‍රහාරයට ලක්වූ පොලිස් නිලධාරියෙකුගේ **ජීවිතය බේරාගත්** ශ්‍රී ලංකා හමුදා වෛද්‍ය කණ්ඩායම",
-      "facebook_post": "එක්සත් ජාතීන්ගේ සංවිධානයේ සාම සාධක මෙහෙයුම් යටතේ දකුණු සුඩානයේ සේවය කරන ශ්‍රී ලංකා හමුදා වෛද්‍ය කණ්ඩායමක් විසින් එරට පොලිස් නිලධාරියෙකුගේ ජීවිතය බේරාගැනීමට සමත්ව තිබේ. රක්ෂිත ප්‍රදේශයකදී හඳුනා නොගත් සන්නද්ධ පිරිසකගේ ප්‍රහාරයකින් බරපතල තුවාල ලැබූ දකුණු සුඩාන පොලිස් නිලධාරියෙකුට SRIMED Level 2 Hospital (ශ්‍රී ලංකා වෛද්‍ය මට්ටම 2 රෝහල) මගින් මෙම ජීවිතාරක්ෂක හදිසි සැකසුම් ප්‍රතිකාර ලබාදී ඇත.",
-      "caption": "එක්සත් ජාතීන්ගේ සංවිධානයේ සාම සාධක මෙහෙයුම් යටතේ දකුණු සුඩානයේ සේවය කරන ශ්‍රී ලංකා හමුදා වෛද්‍ය කණ්ඩායමක් විසින් එරට පොලිස් නිලධාරියෙකුගේ ජීවිතය බේරාගැනීමට සමත්ව තිබේ. රක්ෂිත ප්‍රදේශයකදී හඳුනා නොගත් සන්නද්ධ පිරිසකගේ ප්‍රහාරයකින් බරපතල තුවාල ලැබූ දකුණු සුඩාන පොලිස් නිලධාරියෙකුට SRIMED Level 2 Hospital (ශ්‍රී ලංකා වෛද්‍ය මට්ටම 2 රෝහල) මගින් මෙම ජීවිතාරක්ෂක හදිසි සැකසුම් ප්‍රතිකාර ලබාදී ඇත.\n\n#SriLankaArmy #UNMISS #SouthSudan #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://www.newswire.lk/wp-content/uploads/2026/12/SL-medic-team-sudan.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sri_Lanka_film_clapperboard.svg/1280px-Sri_Lanka_film_clapperboard.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://pixabay.com/get/ge97afdc76b1405e2722c55b05a343bb8c431d1d1a3a08d6e9f0b46238a1af113a55412892dab2fab29219c5aeac20bdc1e1b93f7130a7143d5526ac615a3da70_1280.jpg"
-      ],
-      "person_query": "Roshan Jayamanna",
-      "topic_query": "Sri Lanka military medical team South Sudan",
-      "unsplash_query": "military hospital doctor surgery",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "ශ්‍රී ලංකා සාම සාධක හමුදා වෛද්‍යවරුන් විදෙස් රටකදී සිදුකළ මෙම මානුෂීය මෙහෙයුම ජාත්‍යන්තරය තුළ රටේ කීර්තිය නංවන ආඩම්බරකාරී සිදුවීමකි.",
-      "draft_id": "3fa17285",
-      "created_at": "2026-12-17T11:50:12.420634+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1335,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBTdrI38dsFlRc6h1pAOj5rGZ9TXosAACjxZrGzcTIFVcn8YowmmWBwEAAwIAA3cAAz0E",
-      "text_message_id": 1336
-    },
     "4c5a2f09": {
       "page": "voj",
       "title": "ඩිජිටල් හැඳුනුම්පත් ව්‍යාපෘතියට එරෙහි පෙත්සම සලකා බැලීම මාර්තු 2 වැනිදාට කල් යයි",
@@ -1365,6 +1338,33 @@
       "photo_message_id": 1473,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBcFrJLcUZ9k4h-MFK_-WfwrqqhtQsQACkhNrG53yKFWjA_IO3eSrHQEAAwIAA3cAAz0E",
       "text_message_id": 1474
+    },
+    "a6928656": {
+      "page": "voj",
+      "title": "වාහන ලියාපදිංචි ලියකියවිලි සම්පූර්ණ කරගැනීමට මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුවෙන් විශේෂ ඒකකයක්",
+      "summary": "වාහන ලියාපදිංචි ලියකියවිලි සම්පූර්ණ කරගැනීමට මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුවෙන් විශේෂ ඒකකයක් Read more>>> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
+      "source_name": "Hiru News",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "වාහන ලියාපදිංචි ලියකියවිලි සම්පූර්ණ කිරීමට **මෝටර් රථ දෙපාර්තමේන්තුවෙන්** විශේෂ ඒකකයක්",
+      "facebook_post": "වාහන ලියාපදිංචි කිරීමේ ක්‍රියාවලියට අදාළ ලියකියවිලි කඩිනමින් සම්පූර්ණ කරගැනීම සඳහා මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුව (DMT) විසින් විශේෂ ඒකකයක් ස්ථාපිත කිරීමට පියවර ගෙන තිබේ. සේවා ලබාගැනීමට පැමිණෙන මහජනතාව මුහුණ දෙන ප්‍රමාදයන් අවම කරමින් වඩාත් විධිමත් හා කඩිනම් සේවාවක් සැලසීම මෙහි ප්‍රධාන අරමුණයි.\n\nමෙම විශේෂ ඒකකය හරහා වාහන ලියාපදිංචි ලේඛනවල පවතින ගැටලු නිරාකරණය කරගැනීමට සහ අවශ්‍ය ලියකියවිලි සම්පූර්ණ කිරීමට සේවාලාභීන්ට ඍජුවම පහසුකම් සැලසෙනු ඇත. ඒ ඔස්සේ දිනපතා දෙපාර්තමේන්තුව වෙත පැමිණෙන ජනතාවට තම සේවාවන් කඩිනමින් ඉටුකර ගැනීමට හැකිවන බව දන්වා සිටියි.",
+      "caption": "වාහන ලියාපදිංචි කිරීමේ ක්‍රියාවලියට අදාළ ලියකියවිලි කඩිනමින් සම්පූර්ණ කරගැනීම සඳහා මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුව (DMT) විසින් විශේෂ ඒකකයක් ස්ථාපිත කිරීමට පියවර ගෙන තිබේ. සේවා ලබාගැනීමට පැමිණෙන මහජනතාව මුහුණ දෙන ප්‍රමාදයන් අවම කරමින් වඩාත් විධිමත් හා කඩිනම් සේවාවක් සැලසීම මෙහි ප්‍රධාන අරමුණයි.\n\nමෙම විශේෂ ඒකකය හරහා වාහන ලියාපදිංචි ලේඛනවල පවතින ගැටලු නිරාකරණය කරගැනීමට සහ අවශ්‍ය ලියකියවිලි සම්පූර්ණ කිරීමට සේවාලාභීන්ට ඍජුවම පහසුකම් සැලසෙනු ඇත. ඒ ඔස්සේ දිනපතා දෙපාර්තමේන්තුව වෙත පැමිණෙන ජනතාවට තම සේවාවන් කඩිනමින් ඉටුකර ගැනීමට හැකිවන බව දන්වා සිටියි.\n\n#MotorTrafficLK #VehicleRegistration #SriLanka #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/California_Department_of_Motor_Vehicles_Headquarters.jpg/1280px-California_Department_of_Motor_Vehicles_Headquarters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://pixabay.com/get/gf7b629259a6cbc66206ef284c05cf3209af1e3cc43d6a8ea4007799b28c88aeffc8e47a82f5b9644532929631e5d08fee07af26c1f320cc2b32d65f76b1d7a31_1280.jpg",
+        "https://pixabay.com/get/g585c2754c5afdf639d20b886c4f003053722dc43b8f0630104212a29f0aad37f266141d3b2006cede973f19b82fcc3aa62cf3ec8735cdac312c20ca68cb326a9_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "Department of Motor Traffic",
+      "unsplash_query": "vehicle registration document",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "a6928656",
+      "created_at": "2026-12-18T10:18:10.401553+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1475,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBcNrJLsMNP2cNW-iFzRaYRdJR04IUwACnhNrG53yKFX4uwH1dpBbFgEAAwIAA3cAAz0E",
+      "text_message_id": 1476
     }
   }
 }
