@@ -601,15 +601,13 @@
       "text_message_id": 1418
     },
     "017e0bff": {
+      "draft_id": "017e0bff",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122116541643558064",
       "title": "නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වලත් පොළොන්නරුව දිස්ත්‍රික්කයටත් අද දිනයේ වැසි හෝ ගිගුරුම් සහිත වැසි",
       "summary": "නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වලත් පොළොන්නරුව දිස්ත්‍රික්කයටත් අද දිනයේ වැසි හෝ ගිගුරුම් සහිත වැසි Read more >> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
       "source_name": "Hiru News",
       "category": "weather",
-      "color_preset": "default",
-      "card_headline": "පළාත් 4කට සහ පොළොන්නරුවට අද **ගිගුරුම් සහිත වැසි** ඇතිවන බවට නිවේදනයක්",
-      "facebook_post": "නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වලට මෙන්ම පොළොන්නරුව දිස්ත්‍රික්කයට අද දිනයේ වැසි හෝ ගිගුරුම් සහිත වැසි ඇතිවිය හැකි බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි. ඇතැම් ස්ථානවලට පස්වරු කාලයේදී තද වැසි තත්ත්වයක් වර්ධනය වීමේ හැකියාවක් පවතී.\n\nගිගුරුම් සහිත වැසි සමඟ ඇතිවිය හැකි තාවකාලික තද සුළං සහ අකුණු මඟින් සිදුවන අනතුරු අවම කර ගැනීමට අවශ්‍ය පූර්වාරක්ෂිත පියවර ගන්නා ලෙස කාලගුණ විද්‍යා දෙපාර්තමේන්තුව ජනතාවගෙන් ඉල්ලා සිටියි.",
-      "caption": "නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වලට මෙන්ම පොළොන්නරුව දිස්ත්‍රික්කයට අද දිනයේ වැසි හෝ ගිගුරුම් සහිත වැසි ඇතිවිය හැකි බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි. ඇතැම් ස්ථානවලට පස්වරු කාලයේදී තද වැසි තත්ත්වයක් වර්ධනය වීමේ හැකියාවක් පවතී.\n\nගිගුරුම් සහිත වැසි සමඟ ඇතිවිය හැකි තාවකාලික තද සුළං සහ අකුණු මඟින් සිදුවන අනතුරු අවම කර ගැනීමට අවශ්‍ය පූර්වාරක්ෂිත පියවර ගන්නා ලෙස කාලගුණ විද්‍යා දෙපාර්තමේන්තුව ජනතාවගෙන් ඉල්ලා සිටියි.\n\n#SriLankaWeather #WeatherUpdate #WeatherAlertLK #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/SriLankan_Airlines_4R-ALO_Airbus_A330-343_Melbourne_International_Airport_%28MEL_YMML%29_%2852253486478%29_%28cropped%29.jpg/1280px-SriLankan_Airlines_4R-ALO_Airbus_A330-343_Melbourne_International_Airport_%28MEL_YMML%29_%2852253486478%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -617,15 +615,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka Weather",
-      "unsplash_query": "rain clouds storm",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "017e0bff",
-      "created_at": "2026-12-18T07:10:44.054607+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1419,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBYtrJI8eCzB3ZMnMJNL2enXeE3MdAQACSRNrG53yKFU0-TcLNJMc7QEAAwIAA3cAAz0E",
-      "text_message_id": 1420
+      "unsplash_query": "rain clouds storm"
     },
     "e5dce8a0": {
       "page": "voj",
