@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4e19c4b1984d2f96",
-      "url": "https://hiru.lk/9JmVsw",
-      "title": "කෝටි 150ක ණයක් නිසා පරාටේ නීතියෙන් ගල්කිස්ස මහ හෝටලයත් වෙන්දේසියට සැරසෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T14:46:04.414297+05:30",
-      "card_headline": "රුපියල් කෝටි 150ක ණයක් හේතුවෙන් ගල්කිස්ස මහ හෝටලය පරාටේ නීතියෙන් වෙන්දේසියට"
-    },
-    {
-      "url_hash": "cc35d11d11ba0df8",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056695/gta-6-dominates-the-game-awards-2026",
-      "title": "GTA 6 dominates The Game Awards 2026",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T15:01:11.109909+05:30"
-    },
-    {
-      "url_hash": "b63de3f47a4de942",
-      "url": "https://dailynews.lk/2026/12/12/world/1056692/explosion-at-serbian-defence-facility-injures-700-several-feared-dead",
-      "title": "Explosion at Serbian defence facility injures 700, several feared dead",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T15:01:11.121572+05:30"
-    },
-    {
       "url_hash": "9075c4892551476d",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTUtWUd0NWpZUmx6ei1WTktiOTlDd0sxd0pXVi16djFyWFlhN2Myc0VPNFN4c0VQeXhzbGFTOThrTTBCZkRka1IzRWRRc3lnZlZqZDRCbHZTS2tNRUxjV1AzSklYS3ZjTmJRZjhxeklfbEtsTElNT0tLdTNRWkhfbHZ1a0pUeXJpR3dQSnJwQQ",
       "title": "Sri Lanka revokes blanket TIN registration requirement",
@@ -10966,6 +10944,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-18T16:10:06.275941+05:30",
       "card_headline": "ශ්‍රී ලංකාවට මේ වසරේ සංචාරක පැමිණීම් මිලියන 2.2ක් ඉක්මවා යයි"
+    },
+    {
+      "url_hash": "fd6e6e599ec0ff9c",
+      "url": "https://hiru.lk/a5L2w5",
+      "title": "කොටස් වෙළඳපොළේ අද සුළු පිම්මක් : සියලු කොටස් මිල දර්ශකය ඒකක 16.43කින් ඉහළට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T16:15:45.692172+05:30"
+    },
+    {
+      "url_hash": "03484a76392fdc80",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NZG1JenhTemxhaTI2aVpPNG5kVjgtOVVlNDZyeGRGcTlUaXN2Y0E2dUR1bmJUYUptWnlXc1JNSjZ3YjJYbVZF",
+      "title": "Airbus bribery case: Open warrants issued on Shamindra Rajapaksa & Priyanka Wijenayake",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T16:16:22.062239+05:30"
+    },
+    {
+      "url_hash": "9f2f8d408932ba47",
+      "url": "https://www.newswire.lk/2026/12/18/namals-bail-battle-inside-the-legal-arguments-that-failed-to-secure-his-release",
+      "title": "Namal’s bail battle: Inside the legal arguments that failed to secure his release",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T16:19:58.571752+05:30",
+      "card_headline": "නාමල් රාජපක්ෂගේ ඇප තර්ක ප්‍රතික්ෂේප වෙයි: දෙසැම්බර් 29 දක්වා යළි රක්ෂිත බන්ධනාගාරයට"
     }
   ]
 }
