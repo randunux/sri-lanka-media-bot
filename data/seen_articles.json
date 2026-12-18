@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e0ab650d0d51f281",
-      "url": "https://www.newswire.lk/2026/12/12/global-oil-prices-crash-to-lowest-level-since-august",
-      "title": "Global Oil prices crash to lowest level since August",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T08:46:06.694572+05:30"
-    },
-    {
-      "url_hash": "f7fceacb3c58ec6a",
-      "url": "http://island.lk/immigration-system-exposed-in-cyber-security-breach",
-      "title": "Immigration system exposed in cyber security breach",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T08:46:21.208542+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ ආගමන විගමන පද්ධතියේ දැවැන්ත දෝෂයකින් පුද්ගල දත්ත 40,000ක් අනතුරේ"
-    },
-    {
       "url_hash": "5abbcee5a7a950b9",
       "url": "http://island.lk/lanka-risks-becoming-scam-capital-of-world-harsha",
       "title": "Lanka risks becoming ‘scam capital of world’: Harsha",
@@ -10966,6 +10951,21 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-18T12:00:59.999627+05:30",
       "card_headline": "අත්‍යවශ්‍ය ආහාර ද්‍රව්‍යවල ආනයනික බදු සංශෝධනයට පාර්ලිමේන්තු මූල්‍ය කමිටුවේ අනුමැතිය"
+    },
+    {
+      "url_hash": "e5f605de261609f3",
+      "url": "https://www.newswire.lk/2026/12/18/medical-emergency-during-sri-lanka-australia-womens-cricket-match-in-dambulla",
+      "title": "Medical emergency during Sri Lanka-Australia women’s cricket match in Dambulla",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T12:16:03.248907+05:30"
+    },
+    {
+      "url_hash": "b7c72c6c32442b44",
+      "url": "https://www.newswire.lk/2026/12/18/krrish-case-namal-rajapaksa-remanded-until-december-29",
+      "title": "Krrish case: Namal Rajapaksa remanded until December 29",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T12:16:32.541186+05:30",
+      "card_headline": "කෘෂි ගනුදෙනු විමර්ශනයට අදාළව නාමල් රාජපක්ෂ දෙසැම්බර් 29 දක්වා රක්ෂිත බන්ධනාගාරගත කෙරේ"
     }
   ]
 }
