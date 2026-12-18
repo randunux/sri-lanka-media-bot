@@ -1,22 +1,5 @@
 {
   "drafts": {
-    "c14e9838": {
-      "draft_id": "c14e9838",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122116282965558064",
-      "title": "President meets government executive officers over 2027 Budget concerns",
-      "summary": "President meets government executive officers over 2027 Budget concerns Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "politics",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Old_Parliament_Building%2C_Colombo.JPG/1280px-Old_Parliament_Building%2C_Colombo.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://pixabay.com/get/g9eac14cd8ecede1d7fc59451cb4ff8657b7a24fddeee5174e4bd767069aea511c3bed6cd96079b40fdc02d4d46f88701cc990a941e13de4f09f337c99ee614c2_1280.jpg"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka Presidential Secretariat",
-      "unsplash_query": "government meeting discussion"
-    },
     "d1a11323": {
       "draft_id": "d1a11323",
       "page": "voj",
@@ -1361,6 +1344,33 @@
       "photo_message_id": 1507,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBeNrJNq0qN1Pn1Y35NcMVaTK81ES3gACCRRrG53yKFUKmtONo7tCrAEAAwIAA3cAAz0E",
       "text_message_id": 1508
+    },
+    "d2c5089b": {
+      "page": "voj",
+      "title": "Parliamentary committee examines tourism benefits of Rs. 104.6 million ABU conference sponsorship",
+      "summary": "Parliamentary committee examines tourism benefits of Rs. 104.6 million ABU conference sponsorship Newswire",
+      "source_name": "Newswire",
+      "category": "politics",
+      "color_preset": "default",
+      "card_headline": "රුපියල් මිලියන 104ක **ABU සම්මන්ත්‍රණ අනුග්‍රහයෙන්** ලැබුණු සංචාරක ප්‍රතිලාභ පාර්ලිමේන්තු කමිටුව විමසයි",
+      "facebook_post": "රුපියල් මිලියන 104.6ක දැවැන්ත මුදලක් වැය කරමින් ABU සම්මන්ත්‍රණය සඳහා ලබාදුන් අනුග්‍රාහකත්වය හරහා රටට ලැබුණු සංචාරක ප්‍රතිලාභ පිළිබඳව පාර්ලිමේන්තු කාරක සභාවක් විසින් දැඩි අවධානයක් යොමු කර තිබේ.\n\nමෙම මූල්‍ය ආයෝජනය රටේ ආර්ථිකයට සහ සංචාරක ප්‍රවර්ධනයට ලබා දුන් සැබෑ දායකත්වය කුමක්ද යන්න සම්බන්ධයෙන් මෙහිදී පුළුල් ලෙස විමර්ශනය කර ඇති අතර, අදාළ වියදම්වල විනිවිදභාවය සහ ප්‍රතිඵල පිළිබඳවද කමිටුව විසින් තවදුරටත් ප්‍රශ්න කර ඇත.",
+      "caption": "රුපියල් මිලියන 104.6ක දැවැන්ත මුදලක් වැය කරමින් ABU සම්මන්ත්‍රණය සඳහා ලබාදුන් අනුග්‍රාහකත්වය හරහා රටට ලැබුණු සංචාරක ප්‍රතිලාභ පිළිබඳව පාර්ලිමේන්තු කාරක සභාවක් විසින් දැඩි අවධානයක් යොමු කර තිබේ.\n\nමෙම මූල්‍ය ආයෝජනය රටේ ආර්ථිකයට සහ සංචාරක ප්‍රවර්ධනයට ලබා දුන් සැබෑ දායකත්වය කුමක්ද යන්න සම්බන්ධයෙන් මෙහිදී පුළුල් ලෙස විමර්ශනය කර ඇති අතර, අදාළ වියදම්වල විනිවිදභාවය සහ ප්‍රතිඵල පිළිබඳවද කමිටුව විසින් තවදුරටත් ප්‍රශ්න කර ඇත.\n\n#ABUConference #ParliamentLK #SriLankaTourism #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sri_Lanka_Parliament_2024.svg/1280px-Sri_Lanka_Parliament_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/New_Sri_Lankan_Parliament_in_Kotte.jpg/1280px-New_Sri_Lankan_Parliament_in_Kotte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Parliament of Sri Lanka",
+      "unsplash_query": "parliament building sri lanka",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "d2c5089b",
+      "created_at": "2026-12-18T12:46:41.385550+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1509,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBeVrJN3cz25Wryvdp32Na7Y7r6g9OgACFRRrG53yKFUG_VSg2WFtzwEAAwIAA3cAAz0E",
+      "text_message_id": 1510
     }
   }
 }

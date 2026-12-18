@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "deaf6ab74aec4617",
-      "url": "https://hiru.lk/XNXk46",
-      "title": "ටජ් මහලෙන් රැගෙන ගිය කිරිගරුඬ පුවරුවක් බ්‍රිතාන්‍යයේදී ඉන්දීය රුපියල් කෝටි 1.21කට අලෙවි වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T09:01:07.040428+05:30"
-    },
-    {
-      "url_hash": "12009bf2edf1f3cd",
-      "url": "https://www.newswire.lk/2026/12/12/a11-polonnaruwa-batticaloa-road-reopens-after-5-day-flood-closure",
-      "title": "A11 Polonnaruwa–Batticaloa road reopens after 5 day flood closure",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T09:01:07.051955+05:30"
-    },
-    {
-      "url_hash": "5b8d59520e6a57ea",
-      "url": "https://hiru.lk/DpMY6r",
-      "title": "මී වද කැඩීමට ගොස් සෝමාවතිය රක්ෂිතයේ ජල ගැලීම්වලට හසුවූ හත්දෙනෙකු බේරාගැනේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T09:01:07.063172+05:30"
-    },
-    {
-      "url_hash": "e6d1fac55c40e078",
-      "url": "https://www.newswire.lk/2026/12/12/seven-rescued-after-honey-collecting-trip-turns-into-flood-emergency",
-      "title": "Seven rescued after honey-collecting trip turns into flood emergency",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T09:01:07.074178+05:30"
-    },
-    {
       "url_hash": "c070020d5d9b0624",
       "url": "https://www.newswire.lk/2026/12/12/sri-lankas-workers-remittances-close-in-on-historic-us9-billion-milestone",
       "title": "Sri Lanka’s workers’ remittances close in on historic US$9 billion milestone",
@@ -10966,6 +10938,35 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-18T12:33:17.444721+05:30",
       "card_headline": "ජනපති සමඟ සාකච්ඡාවෙන් පසු GMOA හදිසි මධ්‍යම කමිටුවක් රැස්වීමට තීරණය කරයි"
+    },
+    {
+      "url_hash": "d57ec7faddc270ee",
+      "url": "https://www.newswire.lk/2026/12/18/eu-backed-project-saves-energy-equivalent-to-annual-use-of-97000-sri-lankan-homes",
+      "title": "EU-backed project saves energy equivalent to annual use of 97,000 Sri Lankan homes",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T12:46:33.951126+05:30"
+    },
+    {
+      "url_hash": "f8e42bfa05d0b4f5",
+      "url": "https://www.lankabusinessonline.com/2026/12/18/opinion-people-the-country-must-be-happy",
+      "title": "Opinion: People & The Country Must Be Happy",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-18T12:46:33.963588+05:30"
+    },
+    {
+      "url_hash": "b4f89c73ca9895b7",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdTM2SjdGbmF1Wl9HNy1ab1h5WGlwWXByUk5tOXp4aldwQ0gtQ1dsM1F3RHVTcDhSbk92cE51S3FsdTVhZU9vcXZHLWs2a1JRRENKM21Mbnk3SVBLU1I1Y1ctaHVEbUpoV19MNWdDLTJicUV6T25xdWk3dDFHZU5KRDZpUzJLTXdCR3lzTXJPcDVQYzZOWVJCSWtmekxiZDhqQUYwc2R2cG9DaERhTXJPM2lTUGp2Z3JyYWR4TDgwSXE4amxvQmtqU2FaNEw",
+      "title": "Parliamentary committee examines tourism benefits of Rs. 104.6 million ABU conference sponsorship",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-18T12:46:45.209208+05:30",
+      "card_headline": "රුපියල් මිලියන 104ක ABU සම්මන්ත්‍රණ අනුග්‍රහයෙන් ලැබුණු සංචාරක ප්‍රතිලාභ පාර්ලිමේන්තු කමිටුව විමසයි"
+    },
+    {
+      "url_hash": "62dc826aef67d1ae",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2lnQ2lWUGE5X3kxcEZfb0toQ0h2WTJJTldsc3JrcWwxYm1tdHRMeGVsNXBPOE1TaVZqZzNpRUdkTTh2Wk15SVRxVkk0OHA4VTI0UUlFd1VWZnFtMElpc2ZiTjQtaXBSTzdyWVpobmxOMVUxT3JkUWlTOW41Ml9GNzBueXpDNklSNFNIdnN6X0lYTDVMZFlUbklFVWIxTFI5R1FFY1IxdlNLTjFVTm55Qg",
+      "title": "Discussion on Implementing PUCSL Recommendations on Solar Power Curtailment",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-18T12:46:46.506331+05:30"
     }
   ]
 }
