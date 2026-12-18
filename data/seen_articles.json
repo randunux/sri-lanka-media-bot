@@ -1,51 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "27c01eb85b60271a",
-      "url": "https://hiru.lk/AXJSc1",
-      "title": "සයිබර් ප්‍රහාර අවදානමක් හේතුවෙන් නවසීලන්ත මහ බැංකුවේ වෙබ් අඩවිය අක්‍රිය කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-11T20:50:41.482753+05:30",
-      "card_headline": "සයිබර් ප්‍රහාර අවදානමක් හමුවේ නවසීලන්ත මහ බැංකුව වෙබ් අඩවිය අක්‍රිය කරයි"
-    },
-    {
-      "url_hash": "55a2714831fcf7c8",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWRveE5ZZVVSMVROZlpsRXJSRnQzTHdLb043M1NBcXM1d0RzZ0syc0R0amt5a2dpREpadzBiYjk0VmZ5NHBpYVM4MXE4RnBpanQ4bUtpaWdLVW1leGk0clZNck1fTGZxUXpzY2JDeXdVWHQ2TWdHYkNjX3RXcDdYd2oySE85bVFZS3J6WHBvZ1hpWHc4Y3hydlA0TTlMVzIx",
-      "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
-      "source_name": "pv magazine Global",
-      "seen_at": "2026-12-11T21:01:01.608869+05:30",
-      "card_headline": "විදුලි බලශක්ති සංචිතය ඉහළ නැංවීමට ශ්‍රී ලංකාවෙන් බැටරි මෙගාවොට් 1,200ක ව්‍යාපෘතියක්"
-    },
-    {
-      "url_hash": "a0156eb77344eaca",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMks0aXhKbWM0N0dpNG91X19sZ2ZoVkNDOWlYaXFfTHBFVzh0elAzSzQ0Rm94am5NQUZjYTV4dFctdjZBX2RVd1B4bXNYazloRXJpWXJ2bFVqNHRuT2hfMkJ4dTBzaHlpZFZqbXN2Y3kwQlFPTWttN24tVQ",
-      "title": "Harry and Meghan among millions whose passport data apparently hacked",
-      "source_name": "CBS News",
-      "seen_at": "2026-12-11T21:01:08.411340+05:30"
-    },
-    {
-      "url_hash": "1d4dc2fca564bf36",
-      "url": "https://dailynews.lk/2026/12/11/local/1056549/sri-lanka-to-host-asia-pacific-ict-alliance-awards-2027",
-      "title": "Sri Lanka to host Asia Pacific ICT Alliance Awards 2027",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-11T21:15:52.254109+05:30"
-    },
-    {
-      "url_hash": "d19ff1af80c415c5",
-      "url": "https://www.newswire.lk/2026/12/11/president-instructs-officials-to-increase-dry-ration-allowance-for-displaced-people",
-      "title": "President instructs officials to increase dry ration allowance for displaced people",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T21:18:12.894242+05:30"
-    },
-    {
-      "url_hash": "b0269ded1eb37aaf",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMYkFieTBqT0lyQUZZVnJuMjhtWmgtNWdSYlcwT1ZBSGVGOVU0VE5mQVlIWUF6cW5PNk5xR3lWS2lreVJzQ2hB",
-      "title": "Mandatory TIN registration rules revised through new gazette",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-11T21:18:30.104034+05:30",
-      "card_headline": "මගී සහ ව්‍යාපාරික කටයුතු සරල කරමින් TIN ලියාපදිංචි කිරීමේ රීති සංශෝධනය කරයි"
-    },
-    {
       "url_hash": "44cbd692635f5f98",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdllwbER3eF8yTUZ1RnYyczdBenFIeDZVc1k2ZWhSdy02QURoUmhYcUhxMjRZeGFZYW9SOVhVZWFyaDVPZ08xeEQtcGFoelktZ2ZqU3B2UlpLa2xXSjRrZWJEeDNrTUFfUTlDS01UZE5qUFMteGdNUGE1aVhRYm5ObV9XUGxGV3lmd1BYSXR5VVp5azBLYkUyYUFFNl95bW9oTEhxbFNVTHIyMG5JZHRNQUxYNFBmdTFlc2xJenFtdm1EOEFURWZmYW1iZkNoWjA",
       "title": "PropertyGuru Asia Property Awards 2026 champion excellence across Sri Lanka and the Middle East",
@@ -10953,6 +10908,51 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-18T07:10:47.415266+05:30",
       "card_headline": "පළාත් 4කට සහ පොළොන්නරුවට අද ගිගුරුම් සහිත වැසි ඇතිවන බවට නිවේදනයක්"
+    },
+    {
+      "url_hash": "72886263a232fac3",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaTcyTDZhX1lUZGJZa0YzNDF2VE1Fbnl0WHUxeUZ3NENXMUdSQmlYQWxZbGEyMGhmcjluUTJCVk1MV3R4ZmdGc2pERWdOa3lCUVBrRlZRRW90OU1id1lKT2xPM2drRmE3WHlaY0FWRzFBRk14V1hwTmRyLW9Jc1BVSU5ubUQ0elZBRUYwYVd6OVN4Ml9ieXdhbnZNR0VSVnpkb3pYaHE4aE5DUVltR3c",
+      "title": "Understanding ethnic conflict through Kowsalya’s statement - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-18T07:15:51.970163+05:30"
+    },
+    {
+      "url_hash": "d57bd374ae7e77a4",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcG9lcWh1VkdsQVk4MV9oOURXMXdCdlktY0R1ZnFmZ09sVWxlLWFCN3U1a2NNT0NhWU9rZEdmYTR4ckV0TER0Yk55eDhEYmNGMWdGVjMyckZ5Z1FNcDRDTklQZ0pzQUQ4RVhaUEIxNFJVQURjOHBKQkl2NnI2a3QwSUR0ek8yTHJESGFzWVQ1RmlKUklqcW1aTkJ6VkVPbW1ZTm9RMmFEd1FHUDE2eUFYb212THNnOWc",
+      "title": "Founding Director Shafik Kassim takes the helm at Aberdeen Holdings as Chairman",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-18T07:15:51.985314+05:30"
+    },
+    {
+      "url_hash": "ef828326879b15dd",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTdmRlM1ai1hRnRfeXV3X1JCX3JQOWw0alpkWmF1dk5UZlYxTUtrVDZqSVRoOTM4NXdPbHJTMXVCemEtcVJ4RXFGdmdpQTgyNTllTUlvRFkweGZCV0RqWlBPUFloWE1TazVqVkNKQmNPYzB2SldOY3pHZTc2OEpaVDBNbDF3cDI4RXN1OWE1c2toZ1B2bWRv0gGkAUFVX3lxTFBhUzN0UTdHUUNEdXM5dG1qLXdNZVAxUEhQTXVETWxUcWFLS2J2Y2tTV2x5R01Ya3JRbVpCWm9TY3J3aVdzN3NkTjN2MnhKTGU5SC1EUm96WkFrODY3U1doOThfLWN4MFZCWVdvaTBOTTVjX3NPdmRHb0hELXZKVXVmX3dQZ0poR2VvVnF0Njc3UmRjVzllcXl1c3BDVDVIT09QNjZV",
+      "title": "Mozambique's first frigate identified as ex-Chinese Type 053H3 during Sri Lanka port call",
+      "source_name": "Baird Maritime",
+      "seen_at": "2026-12-18T07:15:52.000161+05:30"
+    },
+    {
+      "url_hash": "9aa0f79482473c0b",
+      "url": "https://hiru.lk/5namhL",
+      "title": "දලවැල්ල මුහුදේ දියවැලකට හසු වූ ප්‍රංශ ජාතිකයෙක් මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T07:16:05.924185+05:30",
+      "card_headline": "දලවැල්ල මුහුදේ දියවැලකට හසු වී ප්‍රංශ ජාතිකයෙක් අවාසනාවන්ත ලෙස ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "26a669c7bd4fb2b4",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTU1HSTlyX2w5dUtjWURPdFdieUhDWHR6TGxER2stM09sb3dUZ216Y0ZEMWFCYUk5Ylo0d2gxcDk4Tkg1WUY4b1B6RTYyR2lLazczYlZucEx0Rm9aa01yNHVrdGhSNmRQNjlCTm5uNm5hcFlSZUE0WDkyMkxUUjZDVFlUUGt6Yk1JUi1Gb3Fub2JOZm53WS0yNEtMcVpFdG92ZktXWnUxMmVFSzV3eXRxTl9vZkdrSm11NlE",
+      "title": "Court of Appeal fixes date for case against sharing citizens’ data with Indian company",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-18T07:16:22.192342+05:30",
+      "card_headline": "පුරවැසි දත්ත ඉන්දියානු සමාගමකට ලබාදීමට එරෙහි නඩුව අපේ් අධිකරණයේදී කැඳවීමට දින නියම කෙරේ"
+    },
+    {
+      "url_hash": "ff82ee3e23909e1f",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBReW9FS0tuUXFFMV9GcUU2REJIdXVrNnpHLTFqWkdoODZGdWlsZkllNV9hY1lDMG5NVjZxQ2kxVXRsSG1jQ01fUjU5N2otZXNZaUNjU3haRWJIcDQzal9wa2Rnb2lNZG5BM1Z1V2VzV3lIbWR6dGpVLVQ5X1A",
+      "title": "Joint Press Release on the Inaugural China-Sri Lanka Dialogue on Maritime Cooperation",
+      "source_name": "中华人民共和国外交部",
+      "seen_at": "2026-12-18T07:16:35.138478+05:30",
+      "card_headline": "සමුද්‍රීය සහයෝගීතාව ශක්තිමත් කිරීමට චීන - ශ්‍රී ලංකා සාකච්ඡා ආරම්භ වෙයි"
     }
   ]
 }
