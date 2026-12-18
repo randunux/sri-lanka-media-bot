@@ -1,77 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e1da486472624497",
-      "url": "https://www.newswire.lk/2026/12/11/new-tin-rules-full-list-of-17-categories-required-to-obtain-a-tin",
-      "title": "New TIN rules: Full list of 17 categories required to obtain a TIN",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-11T21:52:14.999741+05:30"
-    },
-    {
-      "url_hash": "3e5f0387fb731603",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XS2VkSzBTZHRlZ3RvejJpTzhsdVFjOXhjTkRwUnNaOEF1bThySmRfdzk1U1lYV3JXYjg1dFU3ME5UQVFmOWlv",
-      "title": "NWSDB assures public of drinking water quality amid chemical concerns",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T00:00:53.186311+05:30"
-    },
-    {
-      "url_hash": "7b34c5af4fab890f",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWEJrUWxTNzhXcS01NDVwbmRwT0FuTWU0VmkxUnhZRm1pY1kxT21kRW41aV9UMGNQN0hQUzRmUkFNVy1OMEtzdTZweW9fRmNrenJmWGZIWnpnZzE0eS1FYjhIQnEzNS04eGRXcGlzbjRsZWx6czl2aXptdkNGOFl4Z3FiQVBCU05qdTRLRjVuZFo2WndheUw4WG1pSlVzMVM5SEt6NDNn",
-      "title": "YSALI Workshop Explores Digital Infrastructure and Technology",
-      "source_name": "University of Nebraska at Omaha",
-      "seen_at": "2026-12-12T00:00:53.197227+05:30"
-    },
-    {
-      "url_hash": "09bc0a179c9714ec",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNanYtS3lxRzl6b0k2aTBubUc0Tk95RFA5YkFYTUZPZ3NOckhLN1E4b21rb25pNmhkeGh3VXhfQ3EtNjE3OGx6eVFPRWdGUVhESzNnZzY3UlVJSURnLTFYU1BCZzYxZHV4Z056N2FaMHNhWEtxMkI0RGhsRjNfTjhNYnpkR0x4ekxibTJ1OEJzY3dOaHhkajYwdzJCMUVnTFB5MXZ6UkJReUU4dENCaG1SU0FRaWt0OENONlk2N0tJOA",
-      "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
-      "source_name": "The Washington Post",
-      "seen_at": "2026-12-12T00:00:53.208675+05:30"
-    },
-    {
-      "url_hash": "efe1e5ba0d562690",
-      "url": "https://hiru.lk/V1zCSw",
-      "title": "කොංගෝවේ ඉබෝලා ආසාදිතයින් සංඛ්‍යාව 13,000 ඉක්මවයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T00:00:53.219408+05:30"
-    },
-    {
-      "url_hash": "a713a6896ec786d3",
-      "url": "https://hiru.lk/f9CXHp",
-      "title": "කියෙව් අගනුවර බෝම්බ ප්‍රහාරයකින් යුක්‍රේනයේ ඉහළ පෙළේ හමුදා නිලධාරීන් තිදෙනෙක් ජීවිතක්ෂයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T00:00:53.230329+05:30"
-    },
-    {
-      "url_hash": "818987697c3e700c",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Fbkt6TU5Da0t4V3JodWVUdGZBRVprYkFfSm81cFhqU2tlWGdFaTFHUUdXQ1ZtMnl0aHRmWC1rNGxLX0QtdnZZ",
-      "title": "Rahul Gandhi warns of Nepal-Sri Lanka-style uprising in India’s Uttar Pradesh",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T00:00:53.241164+05:30"
-    },
-    {
-      "url_hash": "2a0369b8fd42ef3e",
-      "url": "https://hiru.lk/RYFDf6",
-      "title": "මේ අවුරුදු 2ට අමාත්‍යාංශය ගැන කවුරුත් මගෙන් ප්‍රශ්න අහලා නෑ  - විද්‍යා හා තාක්ෂණ ඇමති ක්‍රිෂාන්ත",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T00:00:53.251866+05:30"
-    },
-    {
-      "url_hash": "3f80d526e12dac7d",
-      "url": "https://hiru.lk/JCPhH5",
-      "title": "මහවැලි ගඟේ ගංවතුර ආරක්ෂක බැමි මතින් ජලය පිටාර ගලයි : මුතූර් සහ සේරුවිල පහත්බිම්වල ජනතාවට ගංවතුර රතු නිවේදන",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T00:01:42.763569+05:30",
-      "card_headline": "මහවැලි ගංවතුර ආරක්ෂක බැමි මතින් ජලය පිටාර ගැලීමෙන් මුතූර් සහ සේරුවිල පහත්බිම්වලට ගංවතුර රතු නිවේදන"
-    },
-    {
-      "url_hash": "1f31469f62b3da8c",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pLVVsZ1g1eEJNMENGMGR5SDVtckZONEJJRTFtbUd0LVNqSkZiQWJqQUd0d2M3Y2U0Ymprbm04SHJxV1ZyUHRF",
-      "title": "President reviews institutional-level measures to address adverse weather conditions across the country",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T01:00:46.803540+05:30"
-    },
-    {
       "url_hash": "d8a029ba6cf33b09",
       "url": "https://hiru.lk/LF6RyB",
       "title": "අයහපත් කාලගුණයෙන් පසු මාලදිවයිනේ සංචාරක කටයුතු යථා තත්ත්වයට",
@@ -10953,6 +10882,81 @@
       "title": "China, Sri Lanka agree to strengthen maritime ties",
       "source_name": "StreetInsider",
       "seen_at": "2026-12-18T07:33:37.260339+05:30"
+    },
+    {
+      "url_hash": "0ee1af0c35029c3e",
+      "url": "http://island.lk/landslide-in-perus-andean-region-kills-at-least-13",
+      "title": "Landslide in Peru’s Andean region kills at least 13",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T07:45:56.428056+05:30"
+    },
+    {
+      "url_hash": "ae03ab9acd2efc77",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQzBFdVJCZXhyYnNtYUNlTkd3aXFmMW5pal9XaWtDMEx2a0xGX2IwZDFSX2Y4dG1HWURnMTlZRzFSNUFpaWlDNHhCZ1hrMVNjRDNNTF93cTR2cFpQZzhUZHJVM013MXYzNTJBXzlFUURBNVd1c0JGbHlVSHk0bkwzYnpjTGU3VHRVUGZNTG56NjJPTXVOSDJjd3NqSmJ0RzIwam1sSU5UR1R3S2F5",
+      "title": "In conversation with Dr. Razeen Sally: The perils of a world turning inward",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-18T07:45:56.443235+05:30"
+    },
+    {
+      "url_hash": "ce45967243c89718",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T07:45:56.458301+05:30"
+    },
+    {
+      "url_hash": "05af99c3d8fa9a31",
+      "url": "https://hiru.lk/V6m1JJ",
+      "title": "යුද්ධය ඇරඹීමෙන් පසු එක් දිනකදී වැඩිම තෙල් නෞකා සංඛ්‍යාවකට ඉරානයෙන් ප්‍රහාර",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T07:45:56.473325+05:30"
+    },
+    {
+      "url_hash": "783c5546577789c9",
+      "url": "http://island.lk/new-climate-fund-approves-first-tranche-of-84m-for-five-countries",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T07:45:56.487955+05:30"
+    },
+    {
+      "url_hash": "1fd74ca0b91e9ef4",
+      "url": "http://island.lk/china-presses-sri-lanka-to-lift-curbs-on-research-ship-visits",
+      "title": "China presses Sri Lanka to lift curbs on research ship visits",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T07:46:10.425477+05:30",
+      "card_headline": "පර්යේෂණ නෞකා තහනම ඉවත් කරන ලෙස චීනය ශ්‍රී ලංකාවෙන් දැඩි ලෙස ඉල්ලා සිටියි"
+    },
+    {
+      "url_hash": "813451ae042d64e2",
+      "url": "http://island.lk/motorcycles-top-road-accidents-in-the-country-at-40-percent",
+      "title": "Motorcycles top road accidents in the country at 40 percent",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T07:46:33.515533+05:30",
+      "card_headline": "මහමඟ අනතුරුවලින් සියයට 40ක්ම මෝටර්සයිකල් වන බව සෞඛ්‍ය අමාත්‍යාංශය හෙළිකරයි"
+    },
+    {
+      "url_hash": "c4df94ce33d67a93",
+      "url": "http://island.lk/money-laundering-case-against-yoshitha-trial-fixed-for-march-2027",
+      "title": "Money laundering case against Yoshitha: Trial fixed for March 2027",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T07:46:43.995151+05:30",
+      "card_headline": "පර්යේෂණ නෞකා තහනම ඉවත් කරන ලෙස ඉල්ලා චීනය ශ්‍රී ලංකාවට බලපෑම් කරයි"
+    },
+    {
+      "url_hash": "c2066646acd398f3",
+      "url": "https://hiru.lk/Y21CrB",
+      "title": "ශ්‍රී ලංකා – ඔස්ට්‍රේලියා දෙවැනි කාන්තා එක්දින තරගය අද උදෑසන 10ට දඹුල්ලේදී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T07:46:56.973595+05:30",
+      "card_headline": "ශ්‍රී ලංකා – ඔස්ට්‍රේලියා දෙවැනි එක්දින තරගය අද දඹුල්ලේදී උදෑසන ආරම්භ වේ"
+    },
+    {
+      "url_hash": "17586fb9b89caabe",
+      "url": "http://island.lk/slpi-urges-rti-commission-to-remain-independent",
+      "title": "SLPI urges RTI Commission to remain independent",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T07:47:07.280374+05:30",
+      "card_headline": "තොරතුරු දැනගැනීමේ කොමිසමේ ස්වාධීනත්වයට බලපෑම් එල්ල කිරීමෙන් වළකින ලෙස ශ්‍රී ලංකා පුවත්පත් ආයතනය බල කරයි"
     }
   ]
 }
