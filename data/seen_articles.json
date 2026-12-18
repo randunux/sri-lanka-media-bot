@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5abbcee5a7a950b9",
-      "url": "http://island.lk/lanka-risks-becoming-scam-capital-of-world-harsha",
-      "title": "Lanka risks becoming ‘scam capital of world’: Harsha",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T08:46:34.089393+05:30",
-      "card_headline": "ලෝකයේ මංකොල්ලකාරී අගනගරයක් වීමේ අවදානමක ශ්‍රී ලංකාව පවතින බව පාර්ලිමේන්තුවේදී හෙළිවෙයි"
-    },
-    {
-      "url_hash": "66db69d7b95fc707",
-      "url": "http://island.lk/rdb-forced-to-provision-rs-784m-over-lanka-puthra-loan-irregularities",
-      "title": "RDB forced to provision Rs.784m over Lanka Puthra loan irregularities",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T08:46:35.348005+05:30"
-    },
-    {
-      "url_hash": "1b59f9752236615c",
-      "url": "http://island.lk/lanka-defends-abstention-on-un-resolution-on-colonialism",
-      "title": "Lanka defends abstention on UN resolution on colonialism",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T08:46:36.372055+05:30"
-    },
-    {
-      "url_hash": "0a6a940792e63ba2",
-      "url": "http://island.lk/president-orders-duty-free-release-of-quran-consignment-detained-at-colombo-port-for-over-two-years",
-      "title": "President orders duty-free release of Quran consignment detained at Colombo Port for over two years",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T08:46:48.076292+05:30",
-      "card_headline": "කොළඹ වරායේ වසර දෙකක් සිරවී තිබූ ශුද්ධ වූ කුරාන් පිටපත් නිදහස් කෙරේ"
-    },
-    {
       "url_hash": "deaf6ab74aec4617",
       "url": "https://hiru.lk/XNXk46",
       "title": "ටජ් මහලෙන් රැගෙන ගිය කිරිගරුඬ පුවරුවක් බ්‍රිතාන්‍යයේදී ඉන්දීය රුපියල් කෝටි 1.21කට අලෙවි වෙයි",
@@ -10966,6 +10936,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-18T12:16:32.541186+05:30",
       "card_headline": "කෘෂි ගනුදෙනු විමර්ශනයට අදාළව නාමල් රාජපක්ෂ දෙසැම්බර් 29 දක්වා රක්ෂිත බන්ධනාගාරගත කෙරේ"
+    },
+    {
+      "url_hash": "5390673f4d6935df",
+      "url": "https://hiru.lk/N5d1Mj",
+      "title": "හම්බන්තොටට ඔබ්බෙන් මුහුදේදී ගිනිගත් 'MT RAON TERESA' නෞකාවේ කාර්ය මණ්ඩලයේ 23 දෙනෙකු බේරාගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T12:31:31.478432+05:30"
+    },
+    {
+      "url_hash": "5dee341d08933b3b",
+      "url": "https://www.newswire.lk/2026/12/18/sri-lanka-makes-history-at-fapra-awards-with-cycle-pures-suwandaka-saviya",
+      "title": "Sri Lanka Makes History at FAPRA Awards with Cycle Pure’s Suwandaka Saviya",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T12:31:31.491831+05:30"
+    },
+    {
+      "url_hash": "2ae00f33322a302d",
+      "url": "https://www.newswire.lk/2026/12/18/sri-lanka-coordinates-rescue-of-23-foreign-crew-members-from-fire-hit-oil-tanker",
+      "title": "Sri Lanka coordinates rescue of 23 foreign crew members from fire-hit oil tanker",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T12:33:06.322640+05:30",
+      "card_headline": "ගිනිගත් තෙල් නැවක සිටි විදේශික නාවිකයින් 23 දෙනා නිරුපද්‍රිතව බේරාගනියි"
+    },
+    {
+      "url_hash": "76e122e9dd1f6385",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fb1I4a0ZhWnB1NjhqeEFsczQ1UjJVREduQXBGTjVWNEpIOVNUQVNyWWdBNFZFN2Rxb3l3QWIyemJmbkNzb0tJ",
+      "title": "GMOA to convene emergency central committee meeting after talks with President",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T12:33:17.444721+05:30",
+      "card_headline": "ජනපති සමඟ සාකච්ඡාවෙන් පසු GMOA හදිසි මධ්‍යම කමිටුවක් රැස්වීමට තීරණය කරයි"
     }
   ]
 }
