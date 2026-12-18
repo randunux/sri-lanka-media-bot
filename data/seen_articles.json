@@ -1,43 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ef83b124a85d7186",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tUkI3VFdUd2xneU5wdWRXbVlobElmSXp3MXJ2T0lkQkZ3Nlpna0hVRzQ4TjJxd04tVzA3eG1tY3FEaXpGbGdj",
-      "title": "Google Gemini's new AI models can transcribe audio, identify speakers in 93 languages",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T17:30:51.362318+05:30"
-    },
-    {
-      "url_hash": "7c1cd346a61a2de3",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMVMzYzVnc1JleUVKZ2xxa2d4amt1ZXpwZGNkNGVuUGphUmFmOHEtRWRuSXRDQ2Z0SGVreHRwSmRjWWRSSmRSX05GMlV3ZU5ycHcyMlNKX3djMzJ5WmRXV0E4SVFEWnRiVkN6S21wcElwUGVXbkFBS1MzOWNpMTA0cllfNXhqc2pudnJnT3lWWU9VWkpFLVJRcHRPbUVUU0Uw",
-      "title": "Cabinet approves 3,000 MT cashew imports as harvest falls 40%",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-12T17:31:43.040959+05:30",
-      "card_headline": "දේශීය අස්වැන්න 40%කින් පහතට: කජු මෙට්‍රික් ටොන් 3,000ක් ගෙන්වීමට කැබිනට් අනුමැතිය"
-    },
-    {
-      "url_hash": "c17bbe6d559220e2",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxaUxVcF96dXRUZDZXcnVpTzhKQUltcnNiZ1JYQWk3MFFDZWFHdnZ1bnlIc0ZvYmZDR1BGXzIxOUpCYjlPNUUw",
-      "title": "May have to wait until 2055 for 7% economic growth – Harsha",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T17:32:41.502336+05:30",
-      "card_headline": "ලංකාවට 7%ක ආර්ථික වර්ධනයක් ගැනීමට 2055 තෙක් බලාසිටීමට සිදුවන බව හර්ෂ කියයි"
-    },
-    {
-      "url_hash": "956a7e4c0b5e86e0",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056713/reid-hoffman-warns-of-ai-driven-cyber-hurricane-in-2027",
-      "title": "Reid Hoffman warns of AI-Driven ‘Cyber Hurricane’ in 2027",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T17:46:05.465408+05:30"
-    },
-    {
-      "url_hash": "bd04fd2b92918892",
-      "url": "https://www.newswire.lk/2026/12/12/india-extends-emergency-relief-to-flood-hit-communities-in-sri-lanka",
-      "title": "India extends emergency relief to flood-hit communities in Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T17:46:12.848770+05:30"
-    },
-    {
       "url_hash": "27a442283729f0aa",
       "url": "https://hiru.lk/8HLzmk",
       "title": "මන්නාරම නගර සභාවේ සභාපති ධුරයෙන් බ්ලෙන්ඩන් වසන්තන් ඉවත් කෙරේ",
@@ -10962,6 +10925,42 @@
       "source_name": "Developing Telecoms",
       "seen_at": "2026-12-18T18:18:31.651357+05:30",
       "card_headline": "ඩිජිටල් ආර්ථික පරිවර්තනය වෙනුවෙන් ඩොලර් මිලියන 98ක ADB ණයක් අනුමත වෙයි"
+    },
+    {
+      "url_hash": "41454bf7c0653f5a",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vUmU0em51aHFiQlhKdU90RDVQT3A4TktIVm5jR0JVT1pVc1RGc2kySmdBdFZKY2VqLTlXOHVWdXJDVm5lLV9N",
+      "title": "Article not found | Sri Lanka News | Ada Derana | Truth First",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T18:46:19.729703+05:30"
+    },
+    {
+      "url_hash": "e58d8608b7333f7d",
+      "url": "https://www.newswire.lk/2026/12/18/8-consecutive-series-without-a-win-in-2026-sri-lanka-eye-historic-turnaround-in-india",
+      "title": "8 consecutive series without a win in 2026: Sri Lanka eye historic turnaround in India",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T18:46:19.742464+05:30"
+    },
+    {
+      "url_hash": "3f20be1dc344e89b",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
+      "title": "Eight people die as floods hit Tanzanian capital",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T18:46:19.755004+05:30"
+    },
+    {
+      "url_hash": "359468f7c3a5563c",
+      "url": "https://hiru.lk/sqKX7f",
+      "title": "නාමල් රාජපක්ෂගේ එයාර්බස් නඩුවේ පූර්ව නඩු විභාග සම්මන්ත්‍රණය ලබන 11 වැනිදා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T18:46:19.767556+05:30"
+    },
+    {
+      "url_hash": "84bdab0f338c75af",
+      "url": "https://www.newswire.lk/2026/12/18/ex-unp-and-sjb-politicians-appointed-as-slpp-organisers-in-matale",
+      "title": "Ex-UNP and SJB politicians appointed as SLPP organisers in Matale",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T18:48:18.255373+05:30",
+      "card_headline": "මාතලේ SLPP සංවිධායකවරුන් ලෙස UNP සහ SJB හිටපු දේශපාලනඥයන් පත් කෙරේ"
     }
   ]
 }
