@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "fe0f36143171ab04",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTJiTHhudC10TFZoWkdjYTIzVV83SUdfdjJPNTQ0ZC1mN0ZpN09seXFGTGpYNEJOaWsxUllURXJQa3EzeUM0STVRZE5qWDVhSEx5cGxISVB5Y3dULTNHZjlWOEFwUlZzR0pWQnRzRGloTFdQeVNoZzBiR1VKck5Hc0JHRWNhVDd5Ymh0WHNsSFlwOXVKZVlYVndLZjVvQ1J0SGhYQzMzWUY4d1U",
-      "title": "Microfinance and Credit Regulatory Authority Act to be ammended in 2027",
-      "source_name": "Newsfirst.",
-      "seen_at": "2026-12-12T16:01:10.427555+05:30"
-    },
-    {
-      "url_hash": "aeb020ab2e760626",
-      "url": "https://hiru.lk/n63XXs",
-      "title": "ජනාධිපතිවරණය සහ මහ මැතිවරණය එකවර පැවැත්වීමට යෝජනාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T16:01:10.435681+05:30"
-    },
-    {
-      "url_hash": "4340fe0aff5b1707",
-      "url": "https://hiru.lk/wFZH2L",
-      "title": "හම්බන්තොට වරායේ ධාරිතාව දෙගුණ කිරීමට නව දොඹකර 22ක් දිවයිනට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T16:02:09.884915+05:30",
-      "card_headline": "හම්බන්තොට වරායේ ධාරිතාව දෙගුණ කිරීමට නව දොඹකර 22ක් දිවයිනට"
-    },
-    {
       "url_hash": "18babf0cc2bcfa5b",
       "url": "https://hiru.lk/Qz7SBm",
       "title": "වනාන්තරයකින් හමු වූ යුරෝ 28,500කට අධික රන් ආභරණ තොගයක් එය සොයාගත් දරුවන්ටම හිමිවෙයි",
@@ -10964,6 +10942,28 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-18T16:41:34.161429+05:30",
       "card_headline": "සුළු හා මධ්‍ය පරිමාණ ව්‍යාපාරවලට LankaQR දත්ත හරහා ණය පහසුකම් දීමට මහ බැංකුවෙන් පියවර"
+    },
+    {
+      "url_hash": "bd0e14c455e68c16",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZ0o0dURaZXJ6MjNWX2NPbUZKemduMWpFVjJiQW00SVRfS1l0Z3ByajI1MFhPTXdiYlk0",
+      "title": "DIMO and PETRONAS mark a new performance era for lubricants in Sri Lanka - Lanka Business News",
+      "source_name": "Howl.Link",
+      "seen_at": "2026-12-18T16:45:48.229099+05:30"
+    },
+    {
+      "url_hash": "b85eb878caffc506",
+      "url": "https://dailynews.lk/2026/12/18/local/1058100/police-warn-public-of-legal-consequences-for-sharing-obscene-content-online",
+      "title": "Police warn public of legal consequences for sharing obscene content online",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T16:45:50.047860+05:30"
+    },
+    {
+      "url_hash": "7fc8dc6b9f2b4212",
+      "url": "https://hiru.lk/HnFKn8",
+      "title": "බොරැල්ලේ ගෑස් නොදුන් ව්‍යාපාරිකයාට වැඩ වරදී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T16:46:00.422313+05:30",
+      "card_headline": "ොරැල්ලේ ගෑස් නොදුන් ව්‍යාපාරිකයාට එරෙහිව පාරිභෝගික අධිකාරියෙන් දැඩි පියවරක්"
     }
   ]
 }
