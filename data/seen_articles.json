@@ -1,51 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0e3e36a08195b7c5",
-      "url": "http://island.lk/rajagiriya-toastmasters-celebrates-ten-years-of-growing-communicators",
-      "title": "Rajagiriya Toastmasters celebrates ten years of growing communicators",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T06:01:07.092447+05:30"
-    },
-    {
-      "url_hash": "6005c8baf29c42ce",
-      "url": "http://island.lk/sunshine-holdings-acquires-75-effective-interest-in-japc",
-      "title": "Sunshine Holdings acquires 75% effective interest in JAPC",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T06:01:07.099218+05:30"
-    },
-    {
-      "url_hash": "e1a2313b1666caf3",
-      "url": "http://island.lk/the-magic-of-christmas-rolls-into-sri-lanka-with-coca-colas-iconic-christmas-truck",
-      "title": "The magic of Christmas rolls into Sri Lanka with Coca-Cola’s iconic Christmas Truck",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T06:01:07.106081+05:30"
-    },
-    {
-      "url_hash": "4bd40c261b1df236",
-      "url": "https://dailynews.lk/2026/12/12/local/1056658/resolve-outstanding-salary-anomalies-affecting-principals-teacher-advisors-mp-shanakyan",
-      "title": "Resolve outstanding salary anomalies affecting principals, teacher advisors – MP Shanakyan",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T06:02:01.541801+05:30",
-      "card_headline": "ගුරු උපදේශක සහ විදුහල්පති ඉතිරි වැටුප් විෂමතාව විසඳීමට ප්‍රතිපාදන වෙන්කළාදැයි ශානක්කියන් අසයි"
-    },
-    {
-      "url_hash": "ef323300c2988de3",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056650/nagoya-court-awards-damages-in-lawsuit-over-detained-sri-lankan-womans-death",
-      "title": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T06:02:12.922518+05:30",
-      "card_headline": "නාගෝසා අධිකරණයෙන් යෙන් මිලියන 26ක වන්දි නියෝගයක්: අත්අඩංගුවේදී මියගිය ශ්‍රී ලංකා කාන්තාවගේ පවුලට සාධාරණයක්"
-    },
-    {
-      "url_hash": "9fdfa57cebafd5a1",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056633/sri-lankas-inflation-driven-by-supply-global-shocks-cbsl-governor",
-      "title": "Sri Lanka’s inflation driven by supply, global shocks – CBSL Governor",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T06:02:23.679487+05:30",
-      "card_headline": "මහ බැංකු අධිපති කියයි: උද්ධමනය ඉහළ යාමට සැපයුම් බාධා සහ ගෝලීය බලපෑම් හේතුයි"
-    },
-    {
       "url_hash": "e9ed5ca8d6170953",
       "url": "http://island.lk/us-backs-lankas-digital-leap-with-15m",
       "title": "US backs Lanka’s digital leap with $15m",
@@ -10965,6 +10920,51 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-18T10:18:13.744136+05:30",
       "card_headline": "වාහන ලියාපදිංචි ලියකියවිලි සම්පූර්ණ කිරීමට මෝටර් රථ දෙපාර්තමේන්තුවෙන් විශේෂ ඒකකයක්"
+    },
+    {
+      "url_hash": "ea0f5d4b724810f8",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0RYRmNMTEpuUWQ4OXp3Njc2ai1vUUVoLUhycmR2bWNJeDZSUm03M0dNbXZ5V2RQQ253dGR5cVB2d1BRaTZ1TGNhMzZBSUx5Z2w3Rmo4a05ITXZfeFdPcklVN0pjMjhvLVZ5V3NwQjBUaUpDOFZ1dzJIY1kwYW9nczBIeHB1eEhHRjZyRnJvei1HQQ",
+      "title": "Sri Lanka-based photo editor for Australian stone importer was a contractor, not an employee",
+      "source_name": "onnotice.com.au",
+      "seen_at": "2026-12-18T10:30:55.691279+05:30"
+    },
+    {
+      "url_hash": "eabf59428307ff47",
+      "url": "https://hiru.lk/TJqJ6p",
+      "title": "අධිකරණ නියෝග නොතැකූ විජේගේ රජයට අනතුරු ඇඟවීමක් - තමිල්නාඩුවට ජනපති පාලනය පැනවීමේ අවදානමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T10:30:55.710300+05:30"
+    },
+    {
+      "url_hash": "a55063cd3637e519",
+      "url": "https://hiru.lk/hmm5T5",
+      "title": "දක්ෂිණ ධ්‍රැවයට ළඟා වූ පළමු ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසගත වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T10:30:55.729346+05:30"
+    },
+    {
+      "url_hash": "2d6ff0de73e85788",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGktbUZpZ2hSUUlIa2NKTE5vQnRFaVoxWlVja2MzdExKS1ktdEgtbDhCZ2ZuMGkxWmFBN3NUclhKd0EyQklRQUNXa1UxeHpmR3ZPdDYxdUw4eWlBdmRRcWs5YmxDbXZrckVzTkFoeU1Jb21GU2lXR3Z3WkdWM2lmc1YyU3htQ1NhQzlBeVF1QUgzVnltNGRDN1I4ZlZ6UDNmUF85MG00NWFCR3FNUjRQbmRVcw",
+      "title": "Former Siriliya Saviya Treasurer remanded over Rs.10 million CT scanner funds",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-18T10:31:10.669000+05:30",
+      "card_headline": "රුපියල් මිලියන 10ක සීටී ස්කෑන් අරමුදල් සාවද්‍ය ලෙස පරිහරණය කිරීමේ චෝදනාවට සිරිලිය සවිය භාණ්ඩාගාරික රක්ෂිතයේ"
+    },
+    {
+      "url_hash": "21fd71162d7afc85",
+      "url": "https://hiru.lk/1M6LWw",
+      "title": "රුපියල් බිලියන 5.5ක වන්දි නොගෙවීම ගැන පුනර්ජනනීය බලශක්ති සංවර්ධකයින් නීතිමය ක්‍රියාමාර්ග ගැනීමට සැරසෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T10:31:25.136712+05:30",
+      "card_headline": "රුපියල් බිලියන 5.5ක වන්දි ඉල්ලා පුනර්ජනනීය බලශක්ති සංවර්ධකයින් නීතිමය ක්‍රියාමාර්ගවලට"
+    },
+    {
+      "url_hash": "9f7be910c0e744cd",
+      "url": "https://www.newswire.lk/2026/12/18/johann-peiris-makes-history-as-first-sri-lankan-to-ski-the-last-degree-to-the-south-pole",
+      "title": "Johann Peiris makes history as first Sri Lankan to ski the last degree to the South Pole",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T10:31:40.412360+05:30",
+      "card_headline": "දකුණු මැරැඹට ස්කී කළ පළමු ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසයට"
     }
   ]
 }
