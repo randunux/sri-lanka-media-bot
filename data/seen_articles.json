@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c465981c1d2c9d73",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtczdBSjd0UGNrR3IzSnNhcWdMZUFWVGJsMjV0RTdsekNKdjFIQnZTRmVTbTBfTEd5NzZ3RTdDaXpQM3pEWF93",
-      "title": "Namal Rajapaksa produced before court over Airbus Case",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T10:31:46.954339+05:30",
-      "card_headline": "එයාර්බස් ගනුදෙනු නඩුව සම්බන්ධයෙන් නාමල් රාජපක්ෂ අධිකරණය හමුවට ඉදිරිපත් කෙරේ"
-    },
-    {
-      "url_hash": "728b84ba7952ff6f",
-      "url": "https://dailynews.lk/2026/12/12/world/1056680/taj-mahal-marble-panel-fetches-rs-1-23-crore-at-london-auction",
-      "title": "Taj Mahal marble panel fetches Rs 1.23 crore at London auction",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T10:46:04.721449+05:30"
-    },
-    {
-      "url_hash": "f3ab738dc73fdeb0",
-      "url": "https://hiru.lk/1XZ1zw",
-      "title": "ඊශ්‍රායල ආරක්ෂක හමුදාව ශක්තිමත් කරනවා - ගාසා යුද්ධයෙන් මියගිය පුතු සිහි කරමින් ඊශ්‍රායල නව අගමැතිගෙන් ප්‍රතිඥාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T10:46:16.615899+05:30",
-      "card_headline": "ගාසා යුද්ධයෙන් මියගිය පුතු සිහි කරමින් ඊශ්‍රායල නව අගමැති හමුදාව ශක්තිමත් කිරීමට ප්‍රතිඥා දෙයි"
-    },
-    {
       "url_hash": "4f36e642fa94f924",
       "url": "https://www.newswire.lk/2026/12/12/massive-turnout-in-canada-as-pm-modi-addresses-indian-community",
       "title": "Massive turnout in Canada as PM Modi addresses Indian community",
@@ -10971,6 +10948,29 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-18T13:52:39.913854+05:30",
       "card_headline": "Hamilton Bank ණය නඩුව ගැන දැනුම් දීමට ජනවාරි 11 දක්වා ශ්‍රී ලංකාවට කාලය"
+    },
+    {
+      "url_hash": "1a0b620933d1e85f",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWRUSFU5T2c3NkhxNnM0WF9zMWdMRk5YS1FkSjg1M0Z4RkZYZC1UeXpRdzBxeE41SGozOFg3LWNBRldKVlFzTWVsNWxBN0dkVFgzdnVxLW5OM09tNG5kS0liaUoyazlUWEl2STYtcHpXTXpoOEFVM2EzOVkxQVRIMF9YNVFOTDJIelNMYk5B",
+      "title": "The Kingsbury unwraps ’Gift of Christmas’ for 2026",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-18T14:00:46.817691+05:30"
+    },
+    {
+      "url_hash": "2d26f8b16d3f13f3",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T14:01:18.543256+05:30",
+      "card_headline": "රුසියාව සහ ක්‍රිමියාව යා කරන ක්‍රිමියානු පාලමට යුක්‍රේනයෙන් නැවතත් ප්‍රහාරයක්"
+    },
+    {
+      "url_hash": "db550b633bfc581c",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-18T14:04:52.489174+05:30",
+      "card_headline": "සාක්ෂි සැඟවූ බවට පැමිණිල්ලට චෝදනා කරමින් Elizabeth Holmes නැවත අධිකරණය හමුවට"
     }
   ]
 }
