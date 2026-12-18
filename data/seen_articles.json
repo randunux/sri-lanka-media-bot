@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b246a054a6997001",
-      "url": "http://island.lk/jaw-jaw-not-war-war",
-      "title": "Jaw-jaw, not war-war",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T06:01:07.065188+05:30"
-    },
-    {
-      "url_hash": "d63eb66d8812d806",
-      "url": "http://island.lk/unbeaten-george-steuart-health-clash-with-dialog-axiata-in-final-on-sunday",
-      "title": "Unbeaten George Steuart Health clash with Dialog Axiata in final on Sunday",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T06:01:07.072040+05:30"
-    },
-    {
       "url_hash": "d7259a2d36ec1883",
       "url": "http://island.lk/microfinance-debt-linked-to-family-break-ups-suicides",
       "title": "Microfinance debt linked to family break-ups, suicides",
@@ -10963,6 +10949,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-18T09:52:31.993235+05:30",
       "card_headline": "අඩ නිරුවතින් TikTok වීඩියෝ කළ නිරූපිකාව ඇතුළු තිදෙනෙකු ගැන පොලිස් විමර්ශන"
+    },
+    {
+      "url_hash": "42690999870aba4d",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1xWUdzckl0T1Jma0t2eHY1SzdJTjM4X3NxRGNmYzBpek5mTEVLdXdWdkFhOExrekFmeWFJ",
+      "title": "Irish Village opens in Kottawa, bringing rainforest dining concept to Sri Lanka",
+      "source_name": "Howl.Link",
+      "seen_at": "2026-12-18T10:01:05.408927+05:30"
+    },
+    {
+      "url_hash": "7d154847ec367fbd",
+      "url": "https://www.newswire.lk/2026/12/18/scientists-invent-gadget-worn-inside-the-mouth-that-lets-you-talk-to-ai-silently",
+      "title": "Scientists invent gadget worn inside the mouth that lets you talk to AI silently",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T10:01:17.829616+05:30",
+      "card_headline": "කතා නොකර AI සමඟ රහසිගතව සංවාද කළ හැකි නව මුඛ උපාංගයක් නිපදවයි"
     }
   ]
 }
