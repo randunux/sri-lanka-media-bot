@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "18babf0cc2bcfa5b",
-      "url": "https://hiru.lk/Qz7SBm",
-      "title": "වනාන්තරයකින් හමු වූ යුරෝ 28,500කට අධික රන් ආභරණ තොගයක් එය සොයාගත් දරුවන්ටම හිමිවෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T16:15:39.238936+05:30"
-    },
-    {
-      "url_hash": "07e9fa3430922c5a",
-      "url": "https://www.newswire.lk/2026/12/12/multi-day-boats-urged-to-stay-vigilant-as-winds-reach-60-km-h-in-arabian-sea",
-      "title": "Multi-day boats urged to stay vigilant as winds reach 60 km/h in Arabian Sea",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T16:16:30.092594+05:30",
-      "card_headline": "අරාබි මුහුදේ සුළං වේගය ඉහළට: බහුදින ධීවර යාත්‍රාවලට විශේෂ විමසිලිමත් නිවේදනයක්"
-    },
-    {
-      "url_hash": "55940ce621b19472",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BQ3I0ZjdrdFFkb2lQcWdrQU0xckY0cjhOYl9vZUpESlpwcjhWRk1pa0RBZjNtVlllWkRTOVJwVTdrVnJGbGpXeHF0LUljb08waHNNc3MyUnQ2b3JqdVUtS2EwbndXY3k2eGI3Q2lFOUROMmdlTEE",
-      "title": "Kandy Esala Perahera",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T16:30:45.901672+05:30"
-    },
-    {
       "url_hash": "a986d1fafcbfb9ab",
       "url": "https://www.newswire.lk/2026/12/12/microfinance-law-amendments-to-boost-borrower-protection-expected-by-february",
       "title": "Microfinance law amendments to boost borrower protection expected by February",
@@ -10964,6 +10942,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-18T16:46:00.422313+05:30",
       "card_headline": "ොරැල්ලේ ගෑස් නොදුන් ව්‍යාපාරිකයාට එරෙහිව පාරිභෝගික අධිකාරියෙන් දැඩි පියවරක්"
+    },
+    {
+      "url_hash": "1e975efa71969501",
+      "url": "https://www.newswire.lk/2026/12/18/airbus-case-open-arrest-warrants-issued-for-two-accused-trial-proceeds-in-their-absence",
+      "title": "Airbus case: Open arrest warrants issued for two accused; trial proceeds in their absence",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T17:00:50.176010+05:30"
+    },
+    {
+      "url_hash": "d16945e97927f122",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSeFRaaVRvb2Rpc2U0Q3BSeFdjS0luRmdTOTFLSGliaG9CX3ZLaGh1a0VwdVFlTVNXWXNYVlV0TE9fN1JxYVYw",
+      "title": "Facebook-owner Meta's legal challenge against UK media regulator fails",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T17:00:50.194346+05:30"
+    },
+    {
+      "url_hash": "b470f946e774c39c",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS25BdjNEd1FSV09kd1JJejNzQm5CXzNGcVg5UnM3dFdTM3hMb3d1NnVkczB3dEoxd0xKU3MtaEVNcWkxMG5hano5WklDN0ZDTU1ZQUpCT0ZtMG1KbkxLeWY0emxobFRRU0VGdUhPRVBYQm1ZWFJqR2N1eUJVN25Udy1DcUVRbklLVzFjbDFkTmJqY09zT1VoUk9EcjRSOXNKRDNpdVlKNjlodElWYTlzc0pOaXIwQ3dMLVNwalVPYkoyYVljUGJJeWNJSEdfV0tiOFFrYy1kSXFZNHRYYm9YeWxVZ0NRQQ",
+      "title": "Former MP Buddhika Pathirana and Nine Others Further Remanded Until January 1 Over Matara Cooperative Society Fraud",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-18T17:01:27.764936+05:30",
+      "card_headline": "මාතර සමූපකාර වංචා නඩුව: හිටපු මන්ත්‍රී බුද්ධික පතිරණ ඇතුළු 10 දෙනෙක් යළි රක්ෂිත බන්ධනාගාරයට"
     }
   ]
 }
