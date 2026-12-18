@@ -391,15 +391,13 @@
       "created_at": "2026-12-17T16:47:27.804435+05:30"
     },
     "b69dc9d2": {
+      "draft_id": "b69dc9d2",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122116540833558064",
       "title": "32 major reservoirs and over 29 medium-sized reservoirs continue to spill – Irrigation Dept.",
       "summary": "32 major reservoirs and over 29 medium-sized reservoirs continue to spill – Irrigation Dept. Ada Derana",
       "source_name": "Ada Derana",
       "category": "weather",
-      "color_preset": "default",
-      "card_headline": "**ප්‍රධාන ජලාශ 32ක්** සහ මධ්‍යම ප්‍රමාණයේ ජලාශ 29ක් තවදුරටත් වාන් දමයි",
-      "facebook_post": "දිවයින පුරා පවතින වැසි සහිත කාලගුණ තත්ත්වය හේතුවෙන් වාරිමාර්ග දෙපාර්තමේන්තුව යටතේ පවතින ප්‍රධාන ජලාශ 32ක් සහ මධ්‍යම ප්‍රමාණයේ ජලාශ 29කට අධික ප්‍රමාණයක් මේ වන විටත් වාන් දමමින් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව නිවේදනය කරයි.\n\nඅධික වර්ෂාපතනය හේතුවෙන් ඉහළ ධාරා ප්‍රදේශවලින් ජලාශ වෙත ලැබෙන ජල ධාරිතාව සීඝ්‍රයෙන් ඉහළ ගොස් ඇති අතර, මේ නිසා ජලාශවල වාන් දොරටු හරහා ජලය පහළ නිම්න වෙත මුදාහැරීමට පියවර ගෙන තිබේ. මේ හේතුවෙන් අදාළ ජලාශවල පහළ නිම්න ප්‍රදේශවල වෙසෙන ජනතාවට සහ ඒ අසල මාර්ග භාවිත කරන රියදුරන්ට ඉදිරි පැය කිහිපයේදී දැඩි විමසිල්ලෙන් පසුවන ලෙස ආපදා කළමනාකරණ අංශ වැඩිදුරටත් දැනුම් දෙයි.",
-      "caption": "දිවයින පුරා පවතින වැසි සහිත කාලගුණ තත්ත්වය හේතුවෙන් වාරිමාර්ග දෙපාර්තමේන්තුව යටතේ පවතින ප්‍රධාන ජලාශ 32ක් සහ මධ්‍යම ප්‍රමාණයේ ජලාශ 29කට අධික ප්‍රමාණයක් මේ වන විටත් වාන් දමමින් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව නිවේදනය කරයි.\n\nඅධික වර්ෂාපතනය හේතුවෙන් ඉහළ ධාරා ප්‍රදේශවලින් ජලාශ වෙත ලැබෙන ජල ධාරිතාව සීඝ්‍රයෙන් ඉහළ ගොස් ඇති අතර, මේ නිසා ජලාශවල වාන් දොරටු හරහා ජලය පහළ නිම්න වෙත මුදාහැරීමට පියවර ගෙන තිබේ. මේ හේතුවෙන් අදාළ ජලාශවල පහළ නිම්න ප්‍රදේශවල වෙසෙන ජනතාවට සහ ඒ අසල මාර්ග භාවිත කරන රියදුරන්ට ඉදිරි පැය කිහිපයේදී දැඩි විමසිල්ලෙන් පසුවන ලෙස ආපදා කළමනාකරණ අංශ වැඩිදුරටත් දැනුම් දෙයි.\n\n#ReservoirSpill #SriLankaWeather #IrrigationLK #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://upload.wikimedia.org/wikipedia/commons/b/b8/Electricity_sector_in_Sri_Lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -407,15 +405,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka Reservoirs",
-      "unsplash_query": "reservoir dam overflow",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "ගංවතුර සහ ජලාශ වාන් දැමීම හේතුවෙන් පහළ නිම්නවල ජීවත්වන ජනතාව මුහුණදෙන අවදානම සහ ආරක්ෂිත පියවර පිළිබඳව ජනතාව දැනුවත් කිරීම.",
-      "draft_id": "b69dc9d2",
-      "created_at": "2026-12-18T01:02:43.246572+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1395,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBXNrJDje916sG9X93fQogSZJ3TqolAACOBVrG53yIFX6KxoXyYJkywEAAwIAA3cAAz0E",
-      "text_message_id": 1396
+      "unsplash_query": "reservoir dam overflow"
     },
     "cdf047b8": {
       "page": "voj",
