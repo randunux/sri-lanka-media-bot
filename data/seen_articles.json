@@ -1,99 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d8a029ba6cf33b09",
-      "url": "https://hiru.lk/LF6RyB",
-      "title": "අයහපත් කාලගුණයෙන් පසු මාලදිවයිනේ සංචාරක කටයුතු යථා තත්ත්වයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T01:00:46.811874+05:30"
-    },
-    {
-      "url_hash": "44dd13fb00039c3a",
-      "url": "https://hiru.lk/Zx3h7f",
-      "title": "නත්තල සහ නව වසර වෙනුවෙන් රුසියා - යුක්‍රේන සටන් විරාමයකට පුටින් එකඟ වූ බව ට්‍රම්ප් කියයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T01:00:46.819772+05:30"
-    },
-    {
-      "url_hash": "71529e3c069c0aa1",
-      "url": "https://hiru.lk/A4Xy62",
-      "title": "පාකිස්තානයේ කරච්චි නුවරට ත්‍රස්ත ප්‍රහාර අවදානමක් : අමෙරිකාවෙන් අනතුරු ඇඟවීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T01:00:46.827466+05:30"
-    },
-    {
-      "url_hash": "2794bff3d2e92b8a",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5OUVU4bF9RLW9wMmlKWFYtV1V0T1FObDNMX25NWUVzUVFnY3NYdjNuYUF5ZTZYdHI1c2tPM2NLYmU3RWJkOGdn",
-      "title": "Sri Lanka thrash Chinese Taipei 64-19 in U19 Asia Rugby Championship opener",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T02:00:48.812264+05:30"
-    },
-    {
-      "url_hash": "4a4c42f47f784868",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGxGVVVfSGlXaVlVN2JZN1NXOTUtZjRnY2NfbENjOW1wY21aZUN3a3p0WmRuMmtnaEJBaW16UFNGRGY3bW05Yl9Nai1oQm9xRTVNYVc4VEtoSGtoQXM1SDAyb0dfc0dabmpmTUNfT0Q4ZVMyRkJQWTU2emExVUNGMjVKOG5kamJuQllLNXJ5TXFkUmNSSnc4dWFiSnhFcEhiZXdiNlRSc24zNmlnSGl2TmgwTdIBuAFBVV95cUxPVThSZy0yS1Blb3VyLXRxT3cyN2NMakQybWRQdzRvdTlrbldGTmpCc19UREJ5WDVicmF0QURQakVzaF9XMTIzdVB5WkloWFRpaFRQVVRsQ2EwTmVXVURBM2ZHTGR1MTNhSk1lbi1aMzA5YjBTUjF2Qnpta2hfNklBYThVdDB4YndrMWFHSFZnREFaOGhhWFJzUXRnQzdMc1pUZEg1WGRick1TMkxhc2VDMXdyVzdXQTJO",
-      "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
-      "source_name": "Al Jazeera",
-      "seen_at": "2026-12-12T02:00:48.822162+05:30"
-    },
-    {
-      "url_hash": "14e48a52dc122bfc",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056644/passports-of-world-leaders-and-royals-exposed-in-immigration-breach-involving-sri-lanka",
-      "title": "Passports of world leaders and royals exposed in immigration breach involving Sri Lanka",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T02:00:48.831569+05:30"
-    },
-    {
-      "url_hash": "6604961f4b96bbe0",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yU2haM2s4UGRpazY4T2piSHRBY3lsU0FhZVlCdExhVnYtd2xQTlctZmFDYVRCaDNCTXJXYVFKMkF4TFlJejd1c1dVN05XYnpRc3c",
-      "title": "UNICEF@80:",
-      "source_name": "Unicef",
-      "seen_at": "2026-12-12T02:00:48.840995+05:30"
-    },
-    {
-      "url_hash": "53982f13b68edf32",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056631/immigration-slcert-probing-incident",
-      "title": "Immigration, SLCERT probing incident",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T02:00:48.853213+05:30"
-    },
-    {
-      "url_hash": "c0f5e63d059bd13b",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056646/strict-measures-to-ensure-food-security-control-prices-of-essentials-minister",
-      "title": "Strict measures to ensure food security, control prices of essentials – Minister",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T02:00:48.862393+05:30"
-    },
-    {
-      "url_hash": "78e7054fc3c3d0ee",
-      "url": "https://dailynews.lk/2026/12/12/general-opinion/1056596/is-this-the-end-of-netanyahus-political-career",
-      "title": "Is this the end of Netanyahu’s political career?",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T02:00:48.871617+05:30"
-    },
-    {
-      "url_hash": "4012d5ad52ea1328",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056652/major-drug-trafficker-running-laundry-in-dubai-deported-after-accident-there",
-      "title": "Major drug trafficker running laundry in Dubai deported after accident there",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T02:01:00.599204+05:30",
-      "card_headline": "ඩුබායි හිදී අනතුරකට ලක්වූ මහා පරිමාණ මත්ද්‍රව්‍ය ජාවාරම්කරු ශ්‍රී ලංකාවට පිටුවහල් කෙරේ"
-    },
-    {
-      "url_hash": "ca07be1d6b537eeb",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056648/mp-chamara-sampath-released-on-bail-with-travel-ban",
-      "title": "MP Chamara Sampath released on bail with travel ban",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T03:01:24.453779+05:30",
-      "card_headline": "අල්ලස් නඩුවේ සැකකාර මන්ත්‍රී චාමර සම්පත්ට ඇප: අධිකරණයෙන් විදේශ ගමන් තහනමක්"
-    },
-    {
-      "url_hash": "3f89ca0b189ee463",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTmJaU2NEczFVNEZia0VTSVJmYnYtTkdVcW5KVHlqc0RRNzFSWlJVdk5kaEtPZ1BMVE5ZVDlwS2h2N0VZQmFNaVhpUE9mOGVEbHdXd29nUlNqN2hUSWJ5UmNrMm5Sa1FhZVlTNnUxSWZjVzludXVpSmZWWHhycTdoZktHeGEwQQ",
-      "title": "CSE down 0.66% during week, ends on the up",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-12T04:00:55.295098+05:30"
-    },
-    {
       "url_hash": "f5b209a1b2f8d404",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2hBN2RtZlgzaTZnX1lnSUVxTHJWU0ppa2lGM2U2dkdYeHlaa1Z6dWtrQTlCdWluZDk4WEZlVF85ZmlmTlpyNW9DUS1SMTZMRzY4VWtCQ0pkeXFiRjV4MGV5NHNxLUxlYzBqbURnSnp0VXpRb3ZZQ1RacS04aXV1WE0yZXFSNXl3S0NJZGhvWkQ0Mlo3TnowTFF1Z2V3MERDMGxv",
       "title": "Legal Cigs Bring in $545M, Impact 81,000 Jobs in Sri Lanka: Study",
@@ -10957,6 +10864,100 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-18T07:47:07.280374+05:30",
       "card_headline": "තොරතුරු දැනගැනීමේ කොමිසමේ ස්වාධීනත්වයට බලපෑම් එල්ල කිරීමෙන් වළකින ලෙස ශ්‍රී ලංකා පුවත්පත් ආයතනය බල කරයි"
+    },
+    {
+      "url_hash": "29361e0e738dac1b",
+      "url": "https://www.newswire.lk/2026/12/18/sri-lankan-fish-festival-2026-kicks-off-at-diyatha-uyana-today",
+      "title": "Sri Lankan Fish Festival 2026 kicks off at Diyatha Uyana today",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T09:15:53.041275+05:30"
+    },
+    {
+      "url_hash": "f6a9cb9118547ce7",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTM4dmlKX2dUNUpRdURuMDlsNGk5ZE1OVkhSWnVhT1piREctMDEyUTVKeld3b0FSeGwwQTRLeC14Y1doelo0bU1jZWJGUzkxQjhUX2hzbXM3M0V3YmR0dllKaGs5X3BFRXFWVTZjcnhtbWVjLUJuVnpJTWxvNzBvR2dVWkNGYnVINlBFSUNkSFVFYW9wQWYwSk00MmtWNmM",
+      "title": "Not free money: Why Sri Lanka’s development spending falls short",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-18T09:15:53.059670+05:30"
+    },
+    {
+      "url_hash": "4cd680bfe9d21493",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uYkpocDZ6NVQ4TjBYUWYtOURZMzMxcWJLS09XTXFOdk5Eemx3U1BJSEhvcWtkMEdDVDJKMnNmMjFHR29TeFF3",
+      "title": "Two fishermen rescued after boat engine fails off Nilaveli coast",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T09:15:53.077230+05:30"
+    },
+    {
+      "url_hash": "3a7d7241a7f4cc2d",
+      "url": "https://www.newswire.lk/2026/12/18/two-chinese-tourists-rescued-from-drowning-in-hikkaduwa",
+      "title": "Two Chinese tourists rescued from drowning in Hikkaduwa",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T09:15:53.094653+05:30"
+    },
+    {
+      "url_hash": "9847a7bb45399057",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfOUZFblRiM3VDRjZDR1FmRlk0c19Zb1Q1cXBrelREc3o5d1J3dUxBakUybXZEZHB2OWRhWF85VFd3VVJaZFR5TE9tRW5LSENGWFRyX3ZHaTBEY3poeTdINXBNSVJVbE1QTXByX0lTQUpxbGRSS2lN",
+      "title": "Our slow, steady march to unwisdom",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-18T09:15:53.112223+05:30"
+    },
+    {
+      "url_hash": "7da00f6c90884903",
+      "url": "https://hiru.lk/MDfaW9",
+      "title": "ලෝක වෙළඳපොළේ බොරතෙල් මිල තවදුරටත් ඉහළට;බ්‍රෙන්ට් බොරතෙල් බැරලයක් ඇ.ඩො.89.43 ලෙස සහ WTI බැරලයක් ඇ.ඩො. 81.40ක් ලෙස සටහන් වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T09:15:53.129619+05:30"
+    },
+    {
+      "url_hash": "bdbfe8abf109635c",
+      "url": "https://www.newswire.lk/2026/12/18/india-opens-rare-earth-magnet-facility-why-that-matters",
+      "title": "India opens rare-earth magnet facility: Why that matters",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T09:15:53.147099+05:30"
+    },
+    {
+      "url_hash": "ee31bab65fbd7f31",
+      "url": "https://hiru.lk/5XvQ9G",
+      "title": "ශ්‍රී ලංකා යොවුන් කාන්තා ක්‍රිකට් කණ්ඩායම අපරාජිතව අද පළමු අවසන් පූර්ව තරගයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T09:15:53.174042+05:30"
+    },
+    {
+      "url_hash": "247ea7bfdebdd951",
+      "url": "https://hiru.lk/wx7J94",
+      "title": "සිසිලි දූපතේ රැඳී සිටින තරුණ තරුණියන්ට මසකට යුරෝ 500ක දීමනාවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T09:15:53.192171+05:30"
+    },
+    {
+      "url_hash": "ba4437e90f6e04d2",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb1VTWElQZXNxaFRtNlEwMEsyVC1XNmNsUUZ6SHB1WWJQR0RCbTI5U2hRcU1nMEpQVzFGNFdfRWV3WDgxaGNHazA5b1FCWURNb0JzR0tITlJ4aDV0N0hTMGljOTV4dFZnN0RJZEFSdFdNdWJxTGFEMnBMMkxOZExzdHc5Vlc2dXM",
+      "title": "Sri Lanka loses $370mn bond default case in New York",
+      "source_name": "IntelliNews",
+      "seen_at": "2026-12-18T09:16:04.187429+05:30",
+      "card_headline": "නිව්යෝක් අධිකරණයෙන් ශ්‍රී ලංකාවට එරෙහිව ඩොලර් මිලියන 370ක බැඳුම්කර නඩුවක තීන්දුවක්"
+    },
+    {
+      "url_hash": "e46e1eb368d2c834",
+      "url": "http://island.lk/igp-orders-action-against-firearm-owners-who-fail-to-renew-licences",
+      "title": "IGP orders action against firearm owners who fail to renew licences",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T09:16:05.462626+05:30"
+    },
+    {
+      "url_hash": "103f170b06f75d8c",
+      "url": "https://hiru.lk/89cMLq",
+      "title": "පොහොර හිඟයෙන් මෙරට තේ නිෂ්පාදනයට බලපෑම් – මුදල් සහනාධාරය වෙනුවට QR ක්‍රමයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T09:16:17.285363+05:30",
+      "card_headline": "පොහොර හිඟය තේ නිෂ්පාදනයට බලපායි: මුදල් සහනාධාරය වෙනුවට නව QR ක්‍රමයක් හඳුන්වා දෙයි"
+    },
+    {
+      "url_hash": "15ff2223c3d5500a",
+      "url": "https://www.newswire.lk/2026/12/18/caa-highlights-rs-10-million-vehicle-compensation-case-urges-consumers-to-know-their-rights",
+      "title": "CAA highlights Rs. 10 million vehicle compensation case, urges consumers to know their rights",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T09:16:32.773916+05:30",
+      "card_headline": "දෝෂ සහිත වාහනයකට රුපියල් මිලියන 10ක වන්දි ලබාදුන් බව පාරිභෝගික අධිකාරිය කියයි"
     }
   ]
 }
