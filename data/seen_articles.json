@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f54855ddb53dff33",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-13T06:01:07.483032+05:30"
-    },
-    {
-      "url_hash": "12641b16cf0e7031",
-      "url": "http://island.lk/women-led-businesses-explore-capital-market-routes-with-the-cse",
-      "title": "Women-Led Businesses Explore Capital Market Routes with the CSE",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:01:07.491584+05:30"
-    },
-    {
-      "url_hash": "c6138b3843fce61d",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTncyUW1CTE84SmNtUWtFbDFoZDRuMzVCSDFxcndidUpGblBwMWk2U2NIN0VIWHlUWEVXb09nX3d1cjRwMVUtQXRyek9KV1NYeEV6ZFlzQk8zMTcxVGgxanBIVFdfMThkQ3lDMmhHQmtzaXBrbFdZYUhDY0tKSExnZDVfYzQ2ZFVkYmpCejQyS2dOTGVWQWdLbTk1aV9OZUtsdV84MXpkUQ",
-      "title": "BIA taxi operators claim not consulted over vacation of counters",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T06:01:07.499998+05:30"
-    },
-    {
-      "url_hash": "987900269d091ccc",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-13T06:01:07.508409+05:30"
-    },
-    {
       "url_hash": "a933382f741b6378",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEZUdmhCZ1VRbUFwcXZMb2FER0NCdGtaQWJrZWhiZVVFVEpXcXJCZXhCQ1UydzlxVkt2c2lZRGZCZTZKb2ZoUlVDMGd5dTZpZmxjNWhDcTFFSDRGWUZnVG1scXNsT1F1SVFCRlVKVm5VT2FkRURMMjBFQVJuYVdwM0hCaWZaX0htN1YtNzhJS1IyakJFb0RpWlU5N1d5SklkSUxIaHEwWlByRUU",
       "title": "First BSW Qualifying Course concludes on successful note",
@@ -10947,6 +10919,36 @@
       "title": "SL-Australia second Women’s ODI ends in no result",
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-19T02:01:03.988146+05:30"
+    },
+    {
+      "url_hash": "70a3a9cbdfff9150",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoYmp3ay1vX05RTEJFVWJHZEgtMDNiUmNWTTBzU3FzZEJFVGFqSmE0R2RpQ3BGWTE0NDAwMW5LQTNlRk13bVlN",
+      "title": "Former State Minister Diana Gamage sentenced to one year rigorous imprisonment",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T03:00:48.103483+05:30"
+    },
+    {
+      "url_hash": "fc5f5b1dbf1fea2d",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-19T03:00:48.114808+05:30"
+    },
+    {
+      "url_hash": "a82a82eb3bd4fa52",
+      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058237/diana-gets-one-years-ri-fine-for-forgery",
+      "title": "Diana gets one years’ RI, fine for forgery",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T03:02:03.222095+05:30",
+      "card_headline": "ව්‍යාජ උප්පැන්න සහතිකයකින් හැඳුනුම්පත් හැදූ ඩයනා ගමගේට වසරක බරපතළ වැඩසහිත සිරදඬුවමක්"
+    },
+    {
+      "url_hash": "8ebf4c09eaeec698",
+      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058233/open-warrant-against-shamindra-neomal-in-airbus-case",
+      "title": "Open warrant against Shamindra, Neomal in Airbus case",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T03:03:23.343054+05:30",
+      "card_headline": "Airbus ගනුදෙනු නඩුවට අදාළව ෂමීන්ද්‍ර සහ නියෝමාලිට විවෘත වරෙන්තු නිකුත් කෙරේ"
     }
   ]
 }
