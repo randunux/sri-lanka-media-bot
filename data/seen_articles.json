@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f5b209a1b2f8d404",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2hBN2RtZlgzaTZnX1lnSUVxTHJWU0ppa2lGM2U2dkdYeHlaa1Z6dWtrQTlCdWluZDk4WEZlVF85ZmlmTlpyNW9DUS1SMTZMRzY4VWtCQ0pkeXFiRjV4MGV5NHNxLUxlYzBqbURnSnp0VXpRb3ZZQ1RacS04aXV1WE0yZXFSNXl3S0NJZGhvWkQ0Mlo3TnowTFF1Z2V3MERDMGxv",
-      "title": "Legal Cigs Bring in $545M, Impact 81,000 Jobs in Sri Lanka: Study",
-      "source_name": "Tobacco Reporter",
-      "seen_at": "2026-12-12T04:00:55.303945+05:30"
-    },
-    {
-      "url_hash": "822cfb47eae4dcd4",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1lOM2lOQ0IzU0VNTllqZ3BjWktxdl9iTlBOdVlyMVNSY0g1cU9GNzhCdlFncGFYNy03V0lzYkxxWEpySkZ3aXo1SVJmc3FFWUc2aU1RQy11aUZqX1hGSjFmTU95bVBfRnJmU0pISWJ4Q1NnTV9TRTBBcWxNd3ZiZlJQaVZRVDhDaUhfVGtqMGhQZw",
-      "title": "French – Sri Lankan RCMS a ‘flagship’ of cooperation: Richou",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-12T05:00:48.636887+05:30"
-    },
-    {
-      "url_hash": "9f2d3ae432d496c4",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-12T05:00:48.647703+05:30"
-    },
-    {
-      "url_hash": "e92652994766b307",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORXlSbTFvQnphdDV1OHR3ZlFDZmxiZ2hvdEtKWjFla3RZR3ZoQU9LU3pHTUhzR1V4ckpQMlJBYllSTVp2b0Z0Z1lFX0E0X20yUi1pT2MxZ1BlTE9SNWpyWFVXcVVzOHRlVUhWVUdQb0Q0NHoxT0FPdTdqX2U0MmdxSFFnRXFqS0k",
-      "title": "Bar releases AI guidelines for legal profession",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-12T05:00:48.658307+05:30"
-    },
-    {
-      "url_hash": "7b73ad73c6f63f7d",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qYXN2V0M4Y281VVNsOVZYTEhqcE9yWlExUGVyQm9UdENmUFBpejkwRnBiZXVhaTR5VkdMc0x4MmhpbVNhSGxj",
-      "title": "Flood warning issued for lower Mahaweli River valley; Residents in Muttur and Seruwila urged to remain alert",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T05:00:50.537689+05:30"
-    },
-    {
       "url_hash": "e39628d63328c180",
       "url": "https://www.newswire.lk/2026/12/12/minister-bimal-quotes-holy-quran-in-response-to-opposition-criticism-video",
       "title": "Minister Bimal quotes Holy Quran in response to opposition criticism (Video)",
@@ -10958,6 +10923,44 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-18T09:16:32.773916+05:30",
       "card_headline": "දෝෂ සහිත වාහනයකට රුපියල් මිලියන 10ක වන්දි ලබාදුන් බව පාරිභෝගික අධිකාරිය කියයි"
+    },
+    {
+      "url_hash": "b88db9c27cb549e0",
+      "url": "https://www.newswire.lk/2026/12/18/indian-auto-parts-maker-motherson-buys-japanese-philippine-firms",
+      "title": "Indian auto parts maker Motherson buys Japanese, Philippine firms",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T09:30:53.304449+05:30"
+    },
+    {
+      "url_hash": "1dcc6e8ef22869ca",
+      "url": "https://dailynews.lk/2026/12/18/local/1058052/hansagiri-group-donates-rs-10m-to-heart-to-heart-trust-fund",
+      "title": "Hansagiri Group donates Rs 10m to Heart to Heart Trust Fund",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T09:30:53.319335+05:30"
+    },
+    {
+      "url_hash": "4d500bbfdb1a487d",
+      "url": "https://dailynews.lk/2026/12/18/local/1058055/kumana-national-park-to-reopen-for-visitors-on-december-21",
+      "title": "Kumana National Park to reopen for visitors on December 21",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T09:31:23.040687+05:30",
+      "card_headline": "අයහපත් කාලගුණයෙන් වැසුණු කුමන ජාතික වනෝද්‍යානය දෙසැම්බර් 21 යළි විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "9245f90df1f401c3",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0pzMWhCalU2YjUycFdWM2dGdEdhR1dSRjd6Tl9OeUtocVFVdWFJR2l3TU5qbGRzWEk5ZlVDeWlmcWk1ZUV0V0NBZlExZ2FMVzlNalFGOXprSktQSnkxUk51eDNvZlZnRFVJZU9oYloxb3dwRjl1NkZYbEdpdGYtemxtcnVfYnYxbUx2OFFpWkw5cFpCaklpN0JxdEF0Zjk1QnJicmVWY3E5bnkyOTJ4WkRiTENENElTRjVsd1F4ejVBMjJ0YkRDTUJUMA",
+      "title": "Foreign Minister Vijitha Herath Holds Talks with State Duma Committee Chairman Petr Tolstoy",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-18T09:32:05.595329+05:30",
+      "card_headline": "විදේශ ඇමති විජිත හේරත් සහ රුසියානු State Duma සභාපති අතර සාකච්ඡාවක්"
+    },
+    {
+      "url_hash": "97281c9400a673e1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44UVp6cV9HcmhzVUo1VVdSdGRpVnN4X3hZdmd6Q2hvOG5iLTlNRjBUTkI5OVIyNkUxa2d0Y2puTjBjNExrM0Qw",
+      "title": "Govt taking gradual steps to increase R&D funding in Sri Lanka - PM",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T09:36:51.187893+05:30",
+      "card_headline": "R&D පර්යේෂණ ප්‍රතිපාදන ක්‍රමයෙන් ඉහළ නැංවීමට රජය පියවර ගන්නා බව අගමැතිනිය පවසයි"
     }
   ]
 }
