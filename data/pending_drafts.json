@@ -662,15 +662,13 @@
       "text_message_id": 1424
     },
     "0ab44391": {
+      "draft_id": "0ab44391",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122116541949558064",
       "title": "Joint Press Release on the Inaugural China-Sri Lanka Dialogue on Maritime Cooperation",
       "summary": "Joint Press Release on the Inaugural China-Sri Lanka Dialogue on Maritime Cooperation 中华人民共和国外交部",
       "source_name": "中华人民共和国外交部",
       "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "සමුද්‍රීය සහයෝගීතාව ශක්තිමත් කිරීමට **චීන - ශ්‍රී ලංකා** සාකච්ඡා ආරම්භ වෙයි",
-      "facebook_post": "ශ්‍රී ලංකාව සහ චීනය අතර සමුද්‍රීය සහයෝගීතාව තවදුරටත් පුළුල් කරගැනීමේ අරමුණින් පළමු **චීන - ශ්‍රී ලංකා** සමුද්‍රීය සහයෝගීතා සංවාදය නිල වශයෙන් ආරම්භ කර තිබේ. දෙරට අතර සමුද්‍රීය කලාපයේ ආරක්ෂාව, වෙළෙඳාම සහ අන්‍යෝන්‍ය අවබෝධය වර්ධනය කර ගැනීම සඳහා මෙම සුවිශේෂී රාජ්‍යතාන්ත්‍රික සංවාදය වේදිකාවක් වනු ඇතැයි විදේශ කටයුතු අමාත්‍යාංශ ආරංචි මාර්ග පෙන්වා දෙයි.\n\nමෙම ආරම්භක සාකච්ඡා හරහා ඉන්දීය සාගර කලාපයේ ස්ථාවරත්වය තහවුරු කරගැනීමටත්, සාගර සම්පත් තිරසාර ලෙස කළමනාකරණය කර ගැනීමටත් අදාළ වැදගත් ද්විපාර්ශ්වික එකඟතාවන්ට එළඹීමට අපේක්ෂිතය. කලාපීය භූ-දේශපාලනික තත්ත්වයන් දැඩි අවධානයට ලක්ව ඇති මෙවැනි පසුබිමක, මෙම සංවාදය දෙරටේ සමුද්‍රීය සබඳතා නව දිශානතියකට යොමු කරනු ඇති බවට විද්වතුන් විශ්වාසය පළ කරති.",
-      "caption": "ශ්‍රී ලංකාව සහ චීනය අතර සමුද්‍රීය සහයෝගීතාව තවදුරටත් පුළුල් කරගැනීමේ අරමුණින් පළමු **චීන - ශ්‍රී ලංකා** සමුද්‍රීය සහයෝගීතා සංවාදය නිල වශයෙන් ආරම්භ කර තිබේ. දෙරට අතර සමුද්‍රීය කලාපයේ ආරක්ෂාව, වෙළෙඳාම සහ අන්‍යෝන්‍ය අවබෝධය වර්ධනය කර ගැනීම සඳහා මෙම සුවිශේෂී රාජ්‍යතාන්ත්‍රික සංවාදය වේදිකාවක් වනු ඇතැයි විදේශ කටයුතු අමාත්‍යාංශ ආරංචි මාර්ග පෙන්වා දෙයි.\n\nමෙම ආරම්භක සාකච්ඡා හරහා ඉන්දීය සාගර කලාපයේ ස්ථාවරත්වය තහවුරු කරගැනීමටත්, සාගර සම්පත් තිරසාර ලෙස කළමනාකරණය කර ගැනීමටත් අදාළ වැදගත් ද්විපාර්ශ්වික එකඟතාවන්ට එළඹීමට අපේක්ෂිතය. කලාපීය භූ-දේශපාලනික තත්ත්වයන් දැඩි අවධානයට ලක්ව ඇති මෙවැනි පසුබිමක, මෙම සංවාදය දෙරටේ සමුද්‍රීය සබඳතා නව දිශානතියකට යොමු කරනු ඇති බවට විද්වතුන් විශ්වාසය පළ කරති.\n\n#ChinaSriLanka #MaritimeCooperation #VoiceOfJustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/China_Sri_Lanka_Locator.svg/1280px-China_Sri_Lanka_Locator.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ambassador_of_Sri_Lanka_visiting_the_EIB.jpg/1280px-Ambassador_of_Sri_Lanka_visiting_the_EIB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -678,15 +676,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka China relations",
-      "unsplash_query": "cargo ship ocean",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "0ab44391",
-      "created_at": "2026-12-18T07:16:32.868380+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1425,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBZFrJJB6NVO4_MAaczZUsrfk6RRY6AACThNrG53yKFUAARgQOTgPJq4BAAMCAAN3AAM9BA",
-      "text_message_id": 1426
+      "unsplash_query": "cargo ship ocean"
     },
     "7feb7127": {
       "page": "voj",
