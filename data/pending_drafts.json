@@ -1,56 +1,5 @@
 {
   "drafts": {
-    "d1a11323": {
-      "draft_id": "d1a11323",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122116283085558064",
-      "title": "Tatarstan agrees to provide 500 new job opportunities for Sri Lankan workers",
-      "summary": "Tatarstan agrees to provide 500 new job opportunities for Sri Lankan workers Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "business",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2026-01-01_Sri_Lanka_Foreign_Minister_Vijitha_Herath_and_Professor_Muhammad_Yunus_meeting_in_Dhaka.jpg/1280px-2026-01-01_Sri_Lanka_Foreign_Minister_Vijitha_Herath_and_Professor_Muhammad_Yunus_meeting_in_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2026-01-01_Sri_Lankan_Minister_Vijitha_Herath_and_Muhammad_Yunus_meeting%2C_Jamuna%2C_Dhaka.jpg/1280px-2026-01-01_Sri_Lankan_Minister_Vijitha_Herath_and_Muhammad_Yunus_meeting%2C_Jamuna%2C_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2026-01-01_Vijitha_Herath_meets_Muhammad_Yunus_at_State_Guest_House_Jamuna%2C_Dhaka.jpg/1280px-2026-01-01_Vijitha_Herath_meets_Muhammad_Yunus_at_State_Guest_House_Jamuna%2C_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Foreign Employment Sri Lanka",
-      "unsplash_query": "airplane travel passport"
-    },
-    "251df171": {
-      "draft_id": "251df171",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122116283205558064",
-      "title": "Three nabbed over abduction and assault of 16-year-old boy",
-      "summary": "Keselwatta Police have arrested three suspects over the abduction and assault of a 16-year-old child at around 9:00 pm on Continue Reading The post Three nabbed over abduction and assault of 16-year-old boy appeared first on Newswire .",
-      "source_name": "NewsWire (Local)",
-      "category": "law",
-      "photo_candidates": [
-        "https://www.newswire.lk/wp-content/uploads/2026/12/Images-79.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/d/de/Pol.sri_lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/The_Kingsbury_Hotel.JPG/1280px-The_Kingsbury_Hotel.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka Police",
-      "unsplash_query": "police investigation"
-    },
-    "9a2c39cc": {
-      "draft_id": "9a2c39cc",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122116283355558064",
-      "title": "Appeals Court to hear revision petition of Ravi Karunanayake, Arjun Aloysius tomorrow",
-      "summary": "Appeals Court to hear revision petition of Ravi Karunanayake, Arjun Aloysius tomorrow Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "law",
-      "photo_candidates": [
-        "https://upload.wikimedia.org/wikipedia/commons/9/98/Ravi_Karunanayake_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://pixabay.com/get/gfb6d8a1fc4205d1222a7a2f6f17fa6264755e953b8ef941099d70225ff10fde70baecc3bf0a173e12e20880576d47e81214a17f4b5e9b7c8da3076c8f43e68b4_1280.jpg",
-        "https://pixabay.com/get/ge2fcd5d79bec96364b705917e8a31cfd4bdfe915dd8c15314e3b1e6d1f584bef42ff291dfb6fa9d1ec42c21dbaba0663abfff3a9934fcbe34d0740397cc383b4_1280.jpg"
-      ],
-      "person_query": "Ravi Karunanayake",
-      "topic_query": "Court of Appeal Sri Lanka",
-      "unsplash_query": "court gavel justice"
-    },
     "70c12d68": {
       "draft_id": "70c12d68",
       "page": "voj",
@@ -1371,6 +1320,87 @@
       "photo_message_id": 1509,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBeVrJN3cz25Wryvdp32Na7Y7r6g9OgACFRRrG53yKFUG_VSg2WFtzwEAAwIAA3cAAz0E",
       "text_message_id": 1510
+    },
+    "4ea1310e": {
+      "page": "voj",
+      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "breaking",
+      "card_headline": "පිලිපීන උප ජනාධිපති ස ඩුටර්ටේ **දූෂණ චෝදනාවකට වැරදිකරු** වී ධුරයෙන් පහ කෙරේ",
+      "facebook_post": "පිලිපීන උප ජනාධිපති සාරා ඩුටර්ටේ ධුරයෙන් ඉවත් කරමින් සිනෙට් දෝෂාභියෝග අධිකරණය විසින් දැඩි තීන්දුවක් ලබා දී තිබේ. මූල්‍ය අක්‍රමිකතා සහ පැහැදිලි කළ නොහැකි ධනයක් රැස්කිරීමේ චෝදනාවලට ඇය වරදකරු වීම හේතුවෙන් මෙම තීරණය ගෙන ඇති අතර, ඒ අනුව ඇයට ජීවිත කාලය සඳහාම රාජ්‍ය තේරී පත්වීම් දැරීම තහනම් කර ඇත.\n\nමෙම තීන්දුවත් සමඟ ජනාධිපති Ferdinand Marcos Jr. සමඟ පැවති දිගුකාලීන දේශපාලන අරගලයේ තීරණාත්මක ජයක් ඔහුට හිමිවී තිබේ. 2028 ජනාධිපතිවරණයේ ප්‍රධාන අපේක්ෂකයෙකු ලෙස අපේක්ෂා කළ සාරා ඩුටර්ටේගේ දේශපාලන අනාගතය මේ හරහා සම්පූර්ණයෙන්ම අශ්චිත වී ඇති අතර, ඉදිරියේදී පිලිපීන දේශපාලන සන්ධානවල විශාල වෙනස්කම් සිදුවනු ඇති බව විදෙස් වාර්තා පෙන්වා දෙයි.",
+      "caption": "පිලිපීන උප ජනාධිපති සාරා ඩුටර්ටේ ධුරයෙන් ඉවත් කරමින් සිනෙට් දෝෂාභියෝග අධිකරණය විසින් දැඩි තීන්දුවක් ලබා දී තිබේ. මූල්‍ය අක්‍රමිකතා සහ පැහැදිලි කළ නොහැකි ධනයක් රැස්කිරීමේ චෝදනාවලට ඇය වරදකරු වීම හේතුවෙන් මෙම තීරණය ගෙන ඇති අතර, ඒ අනුව ඇයට ජීවිත කාලය සඳහාම රාජ්‍ය තේරී පත්වීම් දැරීම තහනම් කර ඇත.\n\nමෙම තීන්දුවත් සමඟ ජනාධිපති Ferdinand Marcos Jr. සමඟ පැවති දිගුකාලීන දේශපාලන අරගලයේ තීරණාත්මක ජයක් ඔහුට හිමිවී තිබේ. 2028 ජනාධිපතිවරණයේ ප්‍රධාන අපේක්ෂකයෙකු ලෙස අපේක්ෂා කළ සාරා ඩුටර්ටේගේ දේශපාලන අනාගතය මේ හරහා සම්පූර්ණයෙන්ම අශ්චිත වී ඇති අතර, ඉදිරියේදී පිලිපීන දේශපාලන සන්ධානවල විශාල වෙනස්කම් සිදුවනු ඇති බව විදෙස් වාර්තා පෙන්වා දෙයි.\n\n#SaraDuterte #PhilippinesNews #WorldNews #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/51/Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vice_President_Sara_Duterte%27s_oath_at_Senate.jpg/1280px-Vice_President_Sara_Duterte%27s_oath_at_Senate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Sara Duterte",
+      "topic_query": "Manila Philippines Senate",
+      "unsplash_query": "court gavel politics",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "4ea1310e",
+      "created_at": "2026-12-18T13:01:21.295721+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1511,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBedrJOFLYS32T1QyqZcUjBsxPvwY_wACGRRrG53yKFXSG5_falDp-wEAAwIAA3cAAz0E",
+      "text_message_id": 1512
+    },
+    "971428de": {
+      "page": "voj",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "default",
+      "card_headline": "ප්‍රතිපෝෂණ හා තවත් නිර්දේශ 74ක් සමඟ **බොන්ඩි ප්‍රහාරක වාර්තාව** ඕස්ට්‍රේලියාවට",
+      "facebook_post": "ඕස්ට්‍රේලියාවේ බොන්ඩි බීච් හි සිදු වූ මාරාන්තික වෙඩි තැබීම සහ යුදෙව් විරෝධී ප්‍රහාර සම්බන්ධයෙන් පත් කරන ලද රාජකීය කොමිෂන් සභාවේ අවසන් වාර්තාව එළිදක්වා තිබේ. හිටපු ශ්‍රේෂ්ඨාධිකරණ විනිසුරු Virginia Bell විසින් සකස් කරන ලද පිටු 1,000කට අධික මෙම වාර්තාව මඟින් බුද්ධි අංශ, නීතිය ක්‍රියාත්මක කිරීමේ ආයතන සහ තුවක්කු නීති සම්බන්ධයෙන් නිර්දේශ 74ක් ඉදිරිපත් කර ඇත.\n\nඅතිරේක ප්‍රතිත්‍රස්ත සම්පත් යොදාගැනීමෙන් පමණක් මෙම ප්‍රහාරය වැළැක්විය හැකි වූ බවට සාධාරණ පදනමක් නොමැති බව වාර්තාව පෙන්වා දෙයි. එහෙත් අවි බලපත්‍ර නිකුත් කිරීමේ ක්‍රමවේදය සංශෝධනය කිරීම, විශ්වවිද්‍යාලවල මණ්ඩප තුළ විරෝධතා කඳවුරු තහනම් කිරීම ඇතුළු තීරණාත්මක පියවර රැසක් එහි නිර්දේශ කර ඇත. අග්‍රාමාත්‍ය Anthony Albanese ප්‍රකාශ කළේ යුදෙව් ප්‍රජාවගේ ආරක්ෂාව තහවුරු කිරීම සඳහා මෙම වාර්තාවේ සියලු නිර්දේශ මූලධර්මානුකූලව පිළිගන්නා බවයි.",
+      "caption": "ඕස්ට්‍රේලියාවේ බොන්ඩි බීච් හි සිදු වූ මාරාන්තික වෙඩි තැබීම සහ යුදෙව් විරෝධී ප්‍රහාර සම්බන්ධයෙන් පත් කරන ලද රාජකීය කොමිෂන් සභාවේ අවසන් වාර්තාව එළිදක්වා තිබේ. හිටපු ශ්‍රේෂ්ඨාධිකරණ විනිසුරු Virginia Bell විසින් සකස් කරන ලද පිටු 1,000කට අධික මෙම වාර්තාව මඟින් බුද්ධි අංශ, නීතිය ක්‍රියාත්මක කිරීමේ ආයතන සහ තුවක්කු නීති සම්බන්ධයෙන් නිර්දේශ 74ක් ඉදිරිපත් කර ඇත.\n\nඅතිරේක ප්‍රතිත්‍රස්ත සම්පත් යොදාගැනීමෙන් පමණක් මෙම ප්‍රහාරය වැළැක්විය හැකි වූ බවට සාධාරණ පදනමක් නොමැති බව වාර්තාව පෙන්වා දෙයි. එහෙත් අවි බලපත්‍ර නිකුත් කිරීමේ ක්‍රමවේදය සංශෝධනය කිරීම, විශ්වවිද්‍යාලවල මණ්ඩප තුළ විරෝධතා කඳවුරු තහනම් කිරීම ඇතුළු තීරණාත්මක පියවර රැසක් එහි නිර්දේශ කර ඇත. අග්‍රාමාත්‍ය Anthony Albanese ප්‍රකාශ කළේ යුදෙව් ප්‍රජාවගේ ආරක්ෂාව තහවුරු කිරීම සඳහා මෙම වාර්තාවේ සියලු නිර්දේශ මූලධර්මානුකූලව පිළිගන්නා බවයි.\n\n#BondiAttack #AustraliaNews #WorldNews #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/1280px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/a/ad/Anthony_Albanese_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      ],
+      "person_query": "Anthony Albanese",
+      "topic_query": "Bondi Beach Sydney",
+      "unsplash_query": "police patrol australia",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "971428de",
+      "created_at": "2026-12-18T13:01:31.120280+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1513,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBelrJOFU_e40M_t1G1MYkPbd8plr7QACGhRrG53yKFWmv6_xUfzy0gEAAwIAA3cAAz0E",
+      "text_message_id": 1514
+    },
+    "d3e31886": {
+      "page": "voj",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "source_name": "BBC World News",
+      "category": "tech",
+      "color_preset": "tech",
+      "card_headline": "විද්‍යාත්මක සොයාගැනීම් සිය ගණනක් එළිදක්වමින් **Claude AI** මානව ඉතිහාසයේ නව පෙරළියක්",
+      "facebook_post": "කෘත්‍රිම බුද්ධිය (AI) ආධාරයෙන් ජනනය කරන ලද විභව විද්‍යාත්මක සොයාගැනීම් සිය ගණනක් ප්‍රසිද්ධ කරමින් Anthropic සමාගම විද්‍යා ලෝකයේ දැවැන්ත පෙරළියක් සිදු කර ඇත. Claude නම් ඔවුන්ගේ AI ආකෘතිය භාවිතයෙන් මාස දෙකක් තුළ ප්‍රසිද්ධ ජෙනෝම දත්ත විශ්ලේෂණය කර ඇති අතර, එයින් ජීවීන් DNA භාවිත කරන අපූරු ක්‍රමවේද ඇතුළු විස්මිත සොයාගැනීම් රැසක් අනාවරණය වී තිබේ.\n\nමෙම සොයාගැනීම් අතර මිනිස් මොළයේ ක්‍රියාකාරී අලුත්ම ජීනයක් මෙන්ම මෝරුන්ගේ සුවිශේෂී ආඝ්‍රාණ ශක්තිය පැහැදිලි කළ හැකි ජීන ද වෙයි. විද්‍යාත්මක පර්යේෂණ සඳහා AI ආකෘතිවලට සාර්ථක දායකත්වයක් ලබා දිය හැකි බව මේ හරහා තහවුරු වන බව Anthropic ප්‍රධානී Dario Amodei පවසයි. ජාත්‍යන්තර පර්යේෂකයන්ට මෙම සොයාගැනීම් තවදුරටත් විමර්ශනය කිරීම සඳහා මූල්‍ය ආධාර ලබා දීමට ද එම සමාගම දැන් පියවර ගෙන ඇත.",
+      "caption": "කෘත්‍රිම බුද්ධිය (AI) ආධාරයෙන් ජනනය කරන ලද විභව විද්‍යාත්මක සොයාගැනීම් සිය ගණනක් ප්‍රසිද්ධ කරමින් Anthropic සමාගම විද්‍යා ලෝකයේ දැවැන්ත පෙරළියක් සිදු කර ඇත. Claude නම් ඔවුන්ගේ AI ආකෘතිය භාවිතයෙන් මාස දෙකක් තුළ ප්‍රසිද්ධ ජෙනෝම දත්ත විශ්ලේෂණය කර ඇති අතර, එයින් ජීවීන් DNA භාවිත කරන අපූරු ක්‍රමවේද ඇතුළු විස්මිත සොයාගැනීම් රැසක් අනාවරණය වී තිබේ.\n\nමෙම සොයාගැනීම් අතර මිනිස් මොළයේ ක්‍රියාකාරී අලුත්ම ජීනයක් මෙන්ම මෝරුන්ගේ සුවිශේෂී ආඝ්‍රාණ ශක්තිය පැහැදිලි කළ හැකි ජීන ද වෙයි. විද්‍යාත්මක පර්යේෂණ සඳහා AI ආකෘතිවලට සාර්ථක දායකත්වයක් ලබා දිය හැකි බව මේ හරහා තහවුරු වන බව Anthropic ප්‍රධානී Dario Amodei පවසයි. ජාත්‍යන්තර පර්යේෂකයන්ට මෙම සොයාගැනීම් තවදුරටත් විමර්ශනය කිරීම සඳහා මූල්‍ය ආධාර ලබා දීමට ද එම සමාගම දැන් පියවර ගෙන ඇත.\n\n#Anthropic #ClaudeAI #TechNews #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/1280px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "Dario Amodei",
+      "topic_query": "Anthropic Claude AI",
+      "unsplash_query": "artificial intelligence technology",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "d3e31886",
+      "created_at": "2026-12-18T13:01:39.786652+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1515,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBetrJOFcg480mLc_nTBlaBWEIC6EjAACGxRrG53yKFXsdEwRm7JKcQEAAwIAA3cAAz0E",
+      "text_message_id": 1516
     }
   }
 }
