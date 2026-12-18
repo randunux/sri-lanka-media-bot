@@ -1,110 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "176bcd67202ab7de",
-      "url": "https://hiru.lk/Gdf96k",
-      "title": "බස් රථයක් පාරෙන් ඉවතට පැන වෙල්යායක නවතී – බැලුම්මහරදී විශාල අනතුරක් නූලෙන් වැළකෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T12:30:49.460902+05:30"
-    },
-    {
-      "url_hash": "1bef13a201bef0b3",
-      "url": "https://dailynews.lk/2026/12/12/local/1056686/deputy-minister-visits-flood-hit-families-in-seruwila",
-      "title": "Deputy Minister visits flood-hit families in Seruwila",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T12:31:01.177780+05:30",
-      "card_headline": "සේරුවිල ගංවතුර විපතට පත් පවුල්වල තත්ත්වය නිරීක්ෂණයට නියෝජ්‍ය ඇමතිවරයෙක් එක්වෙයි"
-    },
-    {
-      "url_hash": "7ccd257c04843d45",
-      "url": "https://hiru.lk/GmXT62",
-      "title": "ප්‍රවීණ මාධ්‍යවේදී හඩ්සන් සමරසිංහගේ අවසන් කටයුතු අද",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T12:31:12.266949+05:30",
-      "card_headline": "ප්‍රවීණ මාධ්‍යවේදී හඩ්සන් සමරසිංහගේ අවසන් කටයුතු අද දිවයිනේදී සිදුකෙරේ"
-    },
-    {
-      "url_hash": "60949167a0b7515c",
-      "url": "https://dailynews.lk/2026/12/12/local/1056689/rs-280-mn-cocaine-and-ecstasy-seized-at-colombo-airport",
-      "title": "Rs. 280 Mn Cocaine and Ecstasy seized at Colombo airport",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T12:45:57.327385+05:30"
-    },
-    {
-      "url_hash": "9fe07ec458c22d8a",
-      "url": "https://hiru.lk/Vw59tA",
-      "title": "දිස්ත්‍රික්ක 06කට ප්‍රබල අකුණු පිළිබඳ විශේෂ අනතුරු ඇඟවීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T13:01:07.848612+05:30",
-      "card_headline": "දිස්ත්‍රික්ක 6කට අකුණු පිළිබඳ කාලගුණ දෙපාර්තමේන්තුවෙන් රතු නිවේදනයක්"
-    },
-    {
-      "url_hash": "3c06241a04ffdde6",
-      "url": "https://www.newswire.lk/2026/12/12/increased-rainfall-expected-across-sri-lanka-from-december-18",
-      "title": "Increased rainfall expected across Sri Lanka from December 18",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T13:01:19.596729+05:30",
-      "card_headline": "දෙසැම්බර් 18 වැනිදා සිට දිවයින පුරා වැසි තත්ත්වය යළිත් වර්ධනය වන ලකුණු"
-    },
-    {
-      "url_hash": "78c7a3864e0e768f",
-      "url": "https://hiru.lk/z974pF",
-      "title": "හිටපු නාවික හමුදාපති අද්මිරාල් පියල් ද සිල්වාගේ අවසන් කටයුතු අද",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T13:01:32.033306+05:30",
-      "card_headline": "හිටපු නාවික හමුදාපති අද්මිරාල් පියල් ද සිල්වාගේ අවසන් කටයුතු අද"
-    },
-    {
-      "url_hash": "09ab03ac3d6d0483",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GcC15VFloQ0ZfRGlKNnBCTnlBUlJyaTEzMjNwU0hodlhnb1BWb1dQVDdVQTlwVXhzQmlVMkpjU1BRZmwtT2RV",
-      "title": "Low-pressure system may develop southeast of Sri Lanka around Dec. 19 – Met Dept.",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T13:45:55.915388+05:30"
-    },
-    {
-      "url_hash": "348b571a5f401048",
-      "url": "https://hiru.lk/Vjc1k3",
-      "title": "සර්බියාවේ පුපුරණ ද්‍රව්‍ය කර්මාන්තශාලාවේ පිපිරීමෙන් 300කට පමණ තුවාල",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T13:45:55.922451+05:30"
-    },
-    {
-      "url_hash": "40b3dcd55b7f7465",
-      "url": "https://hiru.lk/5F97jk",
-      "title": "නකල්ස් කඳුවැටිය විනාශ වන බවට පරිසර යුක්ති කේන්ද්‍රයෙන් අනතුරු ඇඟවීම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T13:46:22.686239+05:30",
-      "card_headline": "නකල්ස් කඳුවැටිය විනාශ වන බවට පරිසර යුක්ති කේන්ද්‍රයෙන් දැඩි අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "32cf8301da738c55",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-12T14:15:52.902657+05:30"
-    },
-    {
-      "url_hash": "2b202cbe0c1405b7",
-      "url": "https://hiru.lk/2KF3fa",
-      "title": "2026 මුල් මාස 11 තුළ විදෙස් ශ්‍රමික ප්‍රේෂණ ඩොලර් බිලියන 8.28 දක්වා ඉහළට; පසුගිය වසරේ වාර්තාවත් බිඳ දමයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T14:15:52.910334+05:30"
-    },
-    {
-      "url_hash": "1c8afee68b7300c8",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-12T14:15:52.917890+05:30"
-    },
-    {
-      "url_hash": "6008aeca72263cef",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o",
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-12T14:15:52.925419+05:30"
-    },
-    {
       "url_hash": "0ec8689846d082cc",
       "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o",
       "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
@@ -10968,6 +10864,108 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-18T15:23:23.922321+05:30",
       "card_headline": "නිලාවැලි මුහුදේ කාර්මික දෝෂයකට ලක්වූ ඩිංගි යාත්‍රාවක ධීවරයින් පිරිසක් මුදාගනියි"
+    },
+    {
+      "url_hash": "d0fadac29aba1c69",
+      "url": "https://www.newswire.lk/2026/12/18/bangladesh-government-moves-to-block-shakib-from-overseas-t20-leagues",
+      "title": "Bangladesh government moves to block Shakib from overseas T20 leagues",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T15:43:40.162079+05:30"
+    },
+    {
+      "url_hash": "1f5b312973dd19e5",
+      "url": "https://dailynews.lk/2026/12/18/world/1058093/trump-faces-bipartisan-congressional-opposition-over-epstein-files-veto",
+      "title": "Trump faces bipartisan congressional opposition over Epstein files veto",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T15:43:40.200259+05:30"
+    },
+    {
+      "url_hash": "a643a24c3ee3217e",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObk43WV8wWkRpVWZFSWNzaUxDcG4tbXBockZ0SjVONS0xNDljM25WUlVmdUp6LXBSRzhQNUE0RXlHNS1lc1VHRFgyM3JXTHNKMFlhWWtUWERWbmNPSFZhUGFsU0cxSktBeUxrZ010dllUVXhWcDd6TVM1VlphbGtHYTRhMU9kb25sa0gyV2NQOXJXSWdVa2Y5SkxoTC1td2dpNXlyU2RMaHVfZ1NMSkhMS051anRQdFh1ZHhiOEhpQWlOZ3lTdllUMm0yOERnSU9LTHkxWllB",
+      "title": "House of JC Opens at Jetwing Blue, Negombo: Celebrating 25 Years of Artistry and Excellence",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-18T15:43:40.243459+05:30"
+    },
+    {
+      "url_hash": "23efacdf433b2042",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdTVDb3lySEJzaDVGOVBUdk1jUjdCZ2QxSDU2SFJIcWZwV083aC1TTWVESkgzaERuMWxzX2dmMWhHNXN0XzYxWThNcjZvWXZzNV9aNlJpZjN2Qzd5ZnF3WVNsWWQ5XzBKWmhkSWNyS2J3d2lsNDJlRGdxZER4ZmgyRjlZbmJWX0ZLbzBiYWpLOU4xVHRadEJkNk10cmRYUmYxWDVyQkV4SE9WZ2xNQ09YSFZHWTNKOWotUWlR",
+      "title": "China quietly presses Sri Lanka to let its research ships back",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-18T15:43:40.263483+05:30"
+    },
+    {
+      "url_hash": "f6fe8d707a0ce287",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XaGRoeVhuamNzS3lPSklIcnRrWmhSeUN5NzRva0xmQ2lKeHJMWHZBbUpiOWR1a05YR2dfS3V0YlN1SWRQZzcw",
+      "title": "2026 capital expenditure utilization at just 38.1% to date – CoPF",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T15:43:40.292535+05:30"
+    },
+    {
+      "url_hash": "5c99614c910e9e68",
+      "url": "https://dailynews.lk/2026/12/18/local/1058090/avengers-doomsday-earns-101-3m-on-opening-day-overseas",
+      "title": "Avengers: Doomsday earns $101.3m on opening day overseas",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T15:43:40.321105+05:30"
+    },
+    {
+      "url_hash": "49b91f9f7e36158e",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0xMX2Ewb21admQ4UUVpa1lLWkNoTGZKeXl6M1JteGV4ZC1kdGdMT2NJSEFWVkpoNjlfSlBnLVJmM1VMOEZTTktwck9tdXp5Q2RycHVQNGZlQ3hoaklLRHRrNllVVWp6aXEtQ1duVHFpT29fcHM1VHliTV95cmdEeDZHYXNzMjFtQlY5cHFLVDRuSHdHaXQ0WHNYU3o3VldFMGRLb0duUVlaMWZUaXAzUS13",
+      "title": "Feature - Christmas: Finding Our Place in God’s Extraordinary Story",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-18T15:43:40.343716+05:30"
+    },
+    {
+      "url_hash": "e5eeafc672355f40",
+      "url": "https://hiru.lk/5ry0QM",
+      "title": "ලොව ප්‍රථම වරට චිම්පන්සියෙකුට හෘද ස්පන්දන පාලන උපකරණයක් සවි කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T15:43:40.372628+05:30"
+    },
+    {
+      "url_hash": "337e14cb1b65e7a8",
+      "url": "https://www.newswire.lk/2026/12/18/police-warn-against-obscene-social-media-content-amid-semi-nude-tiktok-probe",
+      "title": "Police warn against obscene social media content amid semi-nude TikTok probe",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T15:43:40.404693+05:30"
+    },
+    {
+      "url_hash": "c970d6fae9dd5a99",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80STFSdl9uUklaeldLTWNRd0pGV3N0c0IzUGRST3o3eTNyMG5kU0l6blNzeHpyNndyQmFiWHpkRE95R1JDQWxr",
+      "title": "Heavy rainfall of around 100 mm expected in several areas",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T15:44:27.910851+05:30",
+      "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට මිලිමීටර් 100ක තද වැසි ඇතිවන බවට කාලගුණ අනාවැකි"
+    },
+    {
+      "url_hash": "b209ad8708d64896",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR092N0hBUVU0U2UyOWs2SkN1cGxVZUlMRGxtMFUtM1JRRktKdkprREUtTk0wcDNRUTM2MG53MmxHWlkwNm12YlM3a21lR0tpN0JoM2hBZE96dGZLYWpZY0o4TEtNMWhUSlFFOTRLM2EwSkktQjYwS2VpZHRwaGhka3pVQ2NZMjRzUkh1MWxnY1g4NmhQalRKdm54cTF6eUJZNlE",
+      "title": "Diana Gamage gets one-year rigorous imprisonment - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-18T15:46:53.869959+05:30",
+      "card_headline": "හිටපු රාජ්‍ය අමාත්‍ය ඩයනා ගමගේට වසරක බරපතළ වැඩසහිත සිරදඬුවමක්"
+    },
+    {
+      "url_hash": "21a7f151134c1a87",
+      "url": "https://hiru.lk/Yt8Sp5",
+      "title": "ගංවතුරෙන් හානිවුණ කුඹුරු හෙක්ටයාරයකට  ලක්ෂයක වන්දියක් දෙනවා - ඇමති ලාල්කාන්ත",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T15:49:02.664637+05:30",
+      "card_headline": "ගංවතුරෙන් හානිවූ කුඹුරු හෙක්ටයාරයකට රුපියල් ලක්ෂයක වන්දියක් දෙන බව ඇමති කියයි"
+    },
+    {
+      "url_hash": "f01fac09490645df",
+      "url": "https://www.newswire.lk/2026/12/18/10000-of-sri-lankas-68000-police-officers-on-desk-duty-due-to-medical-reasons-president-reveals",
+      "title": "10,000 of Sri Lanka’s 68,000 police officers on desk duty due to medical reasons, President reveals",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T15:52:53.205706+05:30",
+      "card_headline": "පොලිසියේ 68,000න් 10,000ක් සෞඛ්‍ය හේතු මත මේස රාජකාරිවල බව ජනපති කියයි"
+    },
+    {
+      "url_hash": "2bdfc07cb65b28eb",
+      "url": "https://www.newswire.lk/2026/12/18/atmospheric-disturbance-located-southeast-of-sri-lanka-weather-update",
+      "title": "Atmospheric disturbance located southeast of Sri Lanka : Weather update",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T15:52:58.865100+05:30"
     }
   ]
 }
