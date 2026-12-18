@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7c11be301ecd45c3",
-      "url": "https://hiru.lk/9ZZn3v",
-      "title": "අමෙරිකානු ජනාධිපතිවරුන් 21 දෙනෙකුගේ පාලනය අත්විඳි 116 හැවිරිදි වයිට්හෙඩ් ලොව වයස්ගතම කෙනාවෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T08:15:54.215272+05:30"
-    },
-    {
-      "url_hash": "179d5bb7db8c7cc5",
-      "url": "https://hiru.lk/rC34wr",
-      "title": "කොළඹ වරාය නගරයේ පැවති සාදයකින් පසු මුහුදට ඇද වැටුණු පුද්ගලයෙකු ජීවිතක්ෂයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T08:16:08.409185+05:30",
-      "card_headline": "කොළඹ වරාය නගරයේ සාදයකින් පසු මුහුදට ඇද වැටී පුද්ගලයෙකු මරුට"
-    },
-    {
-      "url_hash": "5b848e4906ca5614",
-      "url": "https://www.newswire.lk/2026/12/12/port-city-tragedy-man-dies-after-attending-party",
-      "title": "Port City tragedy: Man dies after attending party",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T08:46:06.656412+05:30"
-    },
-    {
       "url_hash": "004b08c640c27d8a",
       "url": "http://island.lk/showers-in-the-central-uva-southern-and-eastern-provinces-and-in-anuradhapura-polonnaruwa-and-mulativu-districts",
       "title": "Showers in the Central, Uva, Southern and Eastern provinces and in Anuradhapura, Polonnaruwa and Mulativu districts",
@@ -10963,6 +10941,30 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-18T11:31:02.714215+05:30",
       "card_headline": "ගුවන්තොටුපොළ ටැක්සි ප්‍රතිසංස්කරණවලදී රියැදුරන්ගේ රැකියා අහිමි නොවන බවට නියෝජ්‍ය ඇමතිගෙන් සහතිකයක්"
+    },
+    {
+      "url_hash": "f578cbd1850cdd65",
+      "url": "https://www.newswire.lk/2026/12/18/chilli-powder-labelling-scam-busted-in-balangoda-98-kg-seized",
+      "title": "Chilli powder labelling scam busted in Balangoda; 98 kg seized",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T11:46:44.486688+05:30",
+      "card_headline": "බලංගොඩින් ව්‍යාජ ලිපිනයන් යටතේ අළෙවි කළ මිරිස් කුඩු කිලෝග්‍රෑම් 98ක් පාරිභෝගික අධිකාරිය භාරයට"
+    },
+    {
+      "url_hash": "5804edcb93f20f93",
+      "url": "https://www.newswire.lk/2026/12/18/sri-lankan-troops-honoured-for-bravery-during-operation-lions-claw-in-haiti",
+      "title": "Sri Lankan troops honoured for bravery during Operation Lion’s Claw in Haiti",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T11:46:56.728867+05:30",
+      "card_headline": "හයිටි රාජකාරියේදී දැක්වූ වීරත්වයට ශ්‍රී ලංකා හමුදා සාමාජිකයින්ට ජාත්‍යන්තර සම්මාන"
+    },
+    {
+      "url_hash": "8724b2831d8be700",
+      "url": "https://hiru.lk/ftsT3b",
+      "title": "මෙම වසරේ අවසානය ළං වෙද්දී සංචාරක පැමිණීම ලක්ෂ 22ක පනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T11:47:06.908669+05:30",
+      "card_headline": "මෙම වසරේ සංචාරක පැමිණීම ලක්ෂ 22ක සීමාව ඉක්මවා යයි"
     }
   ]
 }
