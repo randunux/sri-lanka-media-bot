@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7dacc3c692eb84e9",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kM3JRRk5Zd0lYTmpJMHB2dlU3VTFZampISTZkTkJraDdVRGlHOHJRYUlKWldBZVJjNmRTTE9QMzFFQ0Qza0lF",
-      "title": "‘Red’ landslide warnings lifted for Kandy and Nuwara Eliya districts",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-11T19:51:18.922528+05:30",
-      "card_headline": "මහනුවර සහ නුවරඑළිය දිස්ත්‍රික්කවලට පැනවූ Red Alert අනතුරු ඇඟවීම් ඉවත් කෙරේ"
-    },
-    {
       "url_hash": "6e574805e88824f6",
       "url": "https://www.newswire.lk/2026/12/11/sri-lanka-police-announces-special-festive-season-security-programme",
       "title": "Sri Lanka Police announces special festive season security programme",
@@ -10959,6 +10951,13 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-18T06:04:55.987305+05:30",
       "card_headline": "ආදර සම්බන්ධතාවක් මත 16 හැවිරිදි පාසල් සිසුවකු පැහැරගෙන ගොස් පහරදුන් සැකකරුවන් තිදෙනෙක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "5cc9b10ed22393b5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWTZVcVBQTXM5Yl9NYzBqZnFqWEVYR3RSYk1TWmtyRXpNQ3QxMW16TmplaTg4RUdELXVIOEd3LWpmRUxLanhMYTBObmdUUnJmUTBzRUFqc081ZktTbF9tX3lmVF82R2JSVnI0R2ZGUThvN2l4bG03akVxYWpBclcxcXV0OHFCZEk0Q2c1NkFUQW1heWVmMFhScTQweU00NUpz",
+      "title": "Christmas begins at Courtyard by Marriott Colombo",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-18T06:15:47.989967+05:30"
     }
   ]
 }
