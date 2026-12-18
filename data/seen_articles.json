@@ -1,44 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9075c4892551476d",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTUtWUd0NWpZUmx6ei1WTktiOTlDd0sxd0pXVi16djFyWFlhN2Myc0VPNFN4c0VQeXhzbGFTOThrTTBCZkRka1IzRWRRc3lnZlZqZDRCbHZTS2tNRUxjV1AzSklYS3ZjTmJRZjhxeklfbEtsTElNT0tLdTNRWkhfbHZ1a0pUeXJpR3dQSnJwQQ",
-      "title": "Sri Lanka revokes blanket TIN registration requirement",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-12T15:01:32.727350+05:30",
-      "card_headline": "සෑම පුරවැසියෙකුටම TIN අංකය අනිවාර්ය කිරීමේ රෙගුලාසිය රජය අහෝසි කරයි"
-    },
-    {
-      "url_hash": "3ab18715fdcc8c54",
-      "url": "https://hiru.lk/LGgBq6",
-      "title": "සර්බියාවේ පුපුරණ ද්‍රව්‍ය කර්මාන්තශාලාවේ පිපිරීමෙන් තුවාල ලැබූ සංඛ්‍යාව 700 ඉක්මවයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-12T15:16:03.634771+05:30"
-    },
-    {
-      "url_hash": "7eb373865217d926",
-      "url": "https://www.newswire.lk/2026/12/12/526-jaffna-university-students-receive-free-spectacles-via-presidents-fund",
-      "title": "526 Jaffna University students receive free spectacles via president’s fund",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-12T15:30:52.919296+05:30"
-    },
-    {
-      "url_hash": "b970ac97fbf71fd1",
-      "url": "https://dailynews.lk/2026/12/12/breaking-news/1056698/man-dies-after-falling-into-sea-at-port-city",
-      "title": "Man dies after falling into sea at Port city",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-12T15:31:50.707677+05:30",
-      "card_headline": "කොළඹ Port City මුහුදට වැටී 60 හැවිරිදි පුද්ගලයෙක් ජීවිතක්ෂයට"
-    },
-    {
-      "url_hash": "7e8aa12968ad46ef",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TU3A5djV2cG9xcFoyRjhkdloxUVVRUTJaS1RuLXNvdkpXZjNvZnF0dFRmQ2lpVjk3aXNQaVBlSmJHSWVGZDQ0",
-      "title": "Amendments to Microfinance and Credit Regulatory Authority Act expected in Feb. next year",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T15:46:10.938864+05:30",
-      "card_headline": "Microfinance සහ ණය නියාමන පනතේ සංශෝධන ලබන පෙබරවාරියේදී පාර්ලිමේන්තුවට"
-    },
-    {
       "url_hash": "fe0f36143171ab04",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTJiTHhudC10TFZoWkdjYTIzVV83SUdfdjJPNTQ0ZC1mN0ZpN09seXFGTGpYNEJOaWsxUllURXJQa3EzeUM0STVRZE5qWDVhSEx5cGxISVB5Y3dULTNHZjlWOEFwUlZzR0pWQnRzRGloTFdQeVNoZzBiR1VKck5Hc0JHRWNhVDd5Ymh0WHNsSFlwOXVKZVlYVndLZjVvQ1J0SGhYQzMzWUY4d1U",
       "title": "Microfinance and Credit Regulatory Authority Act to be ammended in 2027",
@@ -10966,6 +10928,42 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-18T16:19:58.571752+05:30",
       "card_headline": "නාමල් රාජපක්ෂගේ ඇප තර්ක ප්‍රතික්ෂේප වෙයි: දෙසැම්බර් 29 දක්වා යළි රක්ෂිත බන්ධනාගාරයට"
+    },
+    {
+      "url_hash": "6b39de8005d06e8f",
+      "url": "https://www.newswire.lk/2026/12/18/sri-lanka-explores-qr-based-lending-to-smes",
+      "title": "Sri Lanka explores QR-based lending to SMEs",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T16:30:56.732940+05:30"
+    },
+    {
+      "url_hash": "56bacc73b912d3f9",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc2QyTnFtM09OSWFzOVFmTDBuSXpiTHdWZk5vbXdOMmNiQk81MnpZeXlwaWxRTHB0T2ZuTGZSdEZHTDBwX2hiQVp5dUxuVEJ6Q2lUU1dEOWxSWmtqVTI4cGZ4N19CRVVWTWJCM1hCb3pOMnZ6SFI3NjRIU2NUdFNrbER1LUY4YTlibEl3TG5ZZllhc0Y4QTFoSTI5MVRpUG5SMHR2OUNkZ0ROd25TRnhSR0dOWQ",
+      "title": "EXPLAINED | China and Sri Lanka are getting closer at sea. Should India be worried?",
+      "source_name": "Open Magazine",
+      "seen_at": "2026-12-18T16:30:56.753317+05:30"
+    },
+    {
+      "url_hash": "3b0f87390cd913ee",
+      "url": "https://hiru.lk/8sG10p",
+      "title": "එයාර් බස් නඩුවේ අනෙක් සැකකරුවන් වන ප්‍රියංකා නයෝමාලි සහ ශමීන්ද්‍ර රාජපක්ෂට විවෘත වරෙන්තු",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T16:30:56.771321+05:30"
+    },
+    {
+      "url_hash": "0f63b9c57dab050f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OWmo3bUs0Qi1UU0w0YUNHSURFb2dDVl9VajVDM0wxSGZzMTNlR1M4QVBocHQyM0dpRE9WcWtGRTkzMUtxeHJn",
+      "title": "Namal Rajapaksa's Airbus bribery case set for further hearing on Jan. 11",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-18T16:34:05.343657+05:30"
+    },
+    {
+      "url_hash": "a4559bc9826ff794",
+      "url": "https://dailynews.lk/2026/12/18/local/1058096/lankaqr-data-to-be-used-to-expand-credit-facilities-for-smes",
+      "title": "LankaQR data to be used to expand credit facilities for SMEs",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-18T16:41:34.161429+05:30",
+      "card_headline": "සුළු හා මධ්‍ය පරිමාණ ව්‍යාපාරවලට LankaQR දත්ත හරහා ණය පහසුකම් දීමට මහ බැංකුවෙන් පියවර"
     }
   ]
 }
