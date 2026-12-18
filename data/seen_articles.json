@@ -1,66 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e9ed5ca8d6170953",
-      "url": "http://island.lk/us-backs-lankas-digital-leap-with-15m",
-      "title": "US backs Lanka’s digital leap with $15m",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T06:02:35.376161+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ ඩිජිටල් පරිවර්තනයට ඩොලර් මිලියන 15ක ඇමරිකානු ආධාරයක්"
-    },
-    {
-      "url_hash": "b222f223b45c5258",
-      "url": "http://island.lk/environmental-losses-triggered-by-cyclone-ditwah-placed-at-rs-65-bn",
-      "title": "Environmental losses triggered by Cyclone Ditwah placed at Rs 65 bn",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-12T06:02:46.779985+05:30",
-      "card_headline": "පරිසරයට සිදුවූ විනාශය රුපියල් බිලියන 65ක්: දිත්වහ් සුළි කුණාටුවෙන් සිදු වූ හානි ඇස්තමේන්තුව එළියට"
-    },
-    {
-      "url_hash": "980ea7ba054f827a",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaFVPcXZ3dS1JY2I2bDI0aUVpTXc1cnFfQXZTN2FLQ3NuejNSdkVBd3ItQWdsVGtwVDkzSDZ4cEIxaEI5eWZnQ0pqcUJ3UUVYbm9SRHZiNkVFOGNGdzVNSWVsUWstR2ZTenJucE9ZY1AtVlNpT0R1dUdPWkk3ZkxWQWgxQVNJOTA2dHNpWnlreGJJY0RkOFNlWnVIdTJBWGVKekhmeS1CVkxmZ2ot",
-      "title": "Old Trinitians and Old Thomians to tee off for Lakshman Kadirgamar Trophy",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-12T06:15:49.040558+05:30"
-    },
-    {
-      "url_hash": "bba42cd43b33ea3c",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-12T06:15:49.050742+05:30"
-    },
-    {
-      "url_hash": "35a9344940c0c6e4",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FTVIzaHFOYTZheEo4WjlRYkw3dlJPZ2JHRDdqNW16U0pUaG53akZOZTBvWWlMYUJEb184SzE0YmdyNFdxRUZZ",
-      "title": "Showers expected in several provinces after 2pm today",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-12T06:15:49.060742+05:30"
-    },
-    {
-      "url_hash": "f74ee566cf6bab4c",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVklNR0NaY1ROMGJwWlBlR0JpOGY3UzltSmRhU3lrTnJtcDg3VFl2bkFwSmFfMEtBWEtER3dCdlNicS04T2dDUGFsSW9XcmJGZU5qMnFYZEstSzNBandmbXdKeHlBMU41NzdhNVV4Qm5oM1F0eDJKTm5kcVlObDFiOHAyZUxJLXNfS1F2YXFIaDBHT2paRUpzOXpXYXZWQW43MEVWc01fdU1WY2dubXVTSzhlQ3p0U0VjMVpaeV9qMF9MajhIWU1VNXp0Yw",
-      "title": "Soundarie David Rodrigo and Soul Sounds’ Moods of Christmas at Cinnamon Grand Colombo on 20 Dec.",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-12T06:15:49.070667+05:30"
-    },
-    {
-      "url_hash": "95e7ad10d53b9933",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeG1vV2h4b3pibi1xYW5JOW9zNlVoYTlmQmlZU292UTBkLWoyb2doSmFUZUliTFRjSWhxODJDOERuYTRVejlIUGxXYkJ1Z29PYjlpcGltTFdKam1BX2M3WWYwN0JTQzVTekZiSzhLN2dhY0ZIWXQxclBadGNTcTMzdk1UdU5VY3d3bWZmM0pPU1ZURWpFNVRXWmp0VkZ4bEVkZFV3dFFwdGFiSG1UQTNEVGJ2ZDFoXzJNVWN3c21CSGNpblkt",
-      "title": "TIN no longer mandatory for all adults: new gazette lists who must register - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-12T06:15:59.234363+05:30",
-      "card_headline": "සියලු පුරවැසියන්ට TIN අංකය අනිවාර්ය නොවේ: ලියාපදිංචිය අවශ්‍ය අය නව ගැසට් පත්‍රයකින් නම් කෙරේ"
-    },
-    {
-      "url_hash": "091d4d53173739bf",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWVN1R0NXSDJyZUVtbDMxTGpxNTh6T0luS2xqOGpubVRXSE9BMm5jaWZweVp5Q2EydnFkZnZYclAtMnJIc1ZFSVZuV2VObXlqRURuaHEyNUtVbzJtb2psU0VodV92N3VfVUQ0M29tSFBCTzFJQ3BHd2FyWGhnQnVWMmhXYjJaLWRQLS1HUlhpWGFFcjhHeFNfSWJHVXBZc20yU2RBMUROMA",
-      "title": "BOI union urges Govt. consider IMF exit over FDI incentives curbs",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-12T06:16:09.543195+05:30",
-      "card_headline": "IMF කොන්දේසි නිසා FDI දිරිගැන්වීම් කප්පාදුවට එරෙහිව BOI වෘත්තීය සමිති රජයට බලපෑම්"
-    },
-    {
       "url_hash": "6e4ea3d94a618903",
       "url": "https://hiru.lk/R50a6V",
       "title": "මධ්‍යම, ඌව සහ නැගෙනහිර පළාත්වලට අද විටින් විට වැසි",
@@ -10965,6 +10905,65 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-18T10:31:40.412360+05:30",
       "card_headline": "දකුණු මැරැඹට ස්කී කළ පළමු ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසයට"
+    },
+    {
+      "url_hash": "82d074acb9a57ac6",
+      "url": "http://island.lk/sangakkara-jaiswal-wanted-to-explore-some-options-but-is-fully-committed-to-rajasthan-royals",
+      "title": "Sangakkara: Jaiswal ‘wanted to explore some options’ but is ‘fully committed’ to Rajasthan Royals",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T10:45:50.785254+05:30"
+    },
+    {
+      "url_hash": "bc2b13c8d8c81ade",
+      "url": "https://hiru.lk/ndFN7x",
+      "title": "කූඨ ලේඛන ඉදිරිපත් කර ජාතික හැඳුනුම්පතක් සකස් කළ ඩයනා ගමගේට වසර දෙකක සිර දඬුවම්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T10:45:50.799118+05:30"
+    },
+    {
+      "url_hash": "1291a2d282597ee2",
+      "url": "http://island.lk/ireland-name-squad-for-historic-pakistan-tour-ahead-of-cwc27-qualifier",
+      "title": "Ireland name squad for historic Pakistan tour ahead of CWC27 Qualifier",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T10:45:50.817240+05:30"
+    },
+    {
+      "url_hash": "818607c9c875d180",
+      "url": "https://hiru.lk/1dNvHp",
+      "title": "පේරු රාජ්‍යයේ දරුණු නායයෑමක් - පුද්ගලයින් 13ක් මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-18T10:45:50.830065+05:30"
+    },
+    {
+      "url_hash": "9f2180fa0d1b7fa4",
+      "url": "http://island.lk/anrich-nortje-busts-a-gut-to-turn-opening-day-south-africas-way",
+      "title": "Anrich Nortje busts a gut to turn opening day South Africa’s way",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T10:45:50.842907+05:30"
+    },
+    {
+      "url_hash": "99cfaca8ed1d8b17",
+      "url": "https://www.newswire.lk/2026/12/18/former-state-minister-diana-gamage-sentenced-to-two-years-in-prison",
+      "title": "Former State Minister Diana Gamage sentenced to two years in prison",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T10:47:25.482840+05:30",
+      "card_headline": "ව්‍යාජ ලේඛන මඟින් හැඳුනුම්පතක් ගත් ඩයනා ගමගේට වසර 2ක සිරදඬුවමක්"
+    },
+    {
+      "url_hash": "ad11bc9ba725c146",
+      "url": "http://island.lk/minister-of-foreign-affairs-of-sri-lanka-holds-bilateral-discussions-with-foreign-minister-of-the-russian-federation",
+      "title": "Minister of Foreign Affairs of Sri Lanka holds bilateral discussions with Foreign Minister of the Russian Federation",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-18T10:47:42.353166+05:30",
+      "card_headline": "රුසියාව සමඟ ද්විපාර්ශ්වික සබඳතා ශක්තිමත් කිරීමට විදේශ ඇමති විජිත හේරත් මොස්කව් නුවරදී සාකච්ඡා කරයි"
+    },
+    {
+      "url_hash": "16574d1a7d7197f2",
+      "url": "https://www.newswire.lk/2026/12/18/french-tourist-drowns-in-habaraduwa-five-foreigners-rescued-in-hikkaduwa",
+      "title": "French tourist drowns in Habaraduwa, five foreigners rescued in Hikkaduwa",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-18T10:47:54.105282+05:30",
+      "card_headline": "හබරාදුව මුහුදේ ගිලී ප්‍රංශ සංචාරකයෙක් මරුට: හික්කඩුවේදී විදේශිකයන් 5ක් බේරාගනියි"
     }
   ]
 }
