@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a933382f741b6378",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEZUdmhCZ1VRbUFwcXZMb2FER0NCdGtaQWJrZWhiZVVFVEpXcXJCZXhCQ1UydzlxVkt2c2lZRGZCZTZKb2ZoUlVDMGd5dTZpZmxjNWhDcTFFSDRGWUZnVG1scXNsT1F1SVFCRlVKVm5VT2FkRURMMjBFQVJuYVdwM0hCaWZaX0htN1YtNzhJS1IyakJFb0RpWlU5N1d5SklkSUxIaHEwWlByRUU",
-      "title": "First BSW Qualifying Course concludes on successful note",
-      "source_name": "Sri Lanka Navy",
-      "seen_at": "2026-12-13T06:01:07.516801+05:30"
-    },
-    {
-      "url_hash": "b8e9026e79ae1827",
-      "url": "http://island.lk/colombo-glitters-in-festive-splendour",
-      "title": "Colombo glitters in festive splendour",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:01:07.525209+05:30"
-    },
-    {
-      "url_hash": "767100efa3f11ae4",
-      "url": "http://island.lk/capt-hiranjan-upendra-bibile-21-april-1947-18-nov-2026-flies-west",
-      "title": "Capt. Hiranjan Upendra Bibile (21 April 1947 – 18 Nov., 2026) ‘Flies West’",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:01:07.533639+05:30"
-    },
-    {
       "url_hash": "87c09584b5ed2cd0",
       "url": "http://island.lk/scientific-prophet-born-110-years-ago",
       "title": "Scientific prophet born 110 years ago",
@@ -10949,6 +10928,27 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-19T03:03:23.343054+05:30",
       "card_headline": "Airbus ගනුදෙනු නඩුවට අදාළව ෂමීන්ද්‍ර සහ නියෝමාලිට විවෘත වරෙන්තු නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "b4ba238a0b3cf769",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHdTdFJ5NGN0WjZ6bTB6dEIwX3hfYl9qZ2VhY3dhakNXcVhwV3o4T3luTjMxUm1wc0g5ZHZzMmdaSVFkM3N1eko2LWxwWUZRWE53QWdCbUZWRnZtU3Nhdk43a3dBRTk3OW05ZUh1cnJobVBRWm5hNFFpTnhvbTRDalFtUW4zelMzY1NLdExfQW5OT2YyMmdmS19iNXQ",
+      "title": "District Results - Jaffna",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T05:00:58.088451+05:30"
+    },
+    {
+      "url_hash": "5ed5bc84d5fa8ebe",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-19T05:00:58.103786+05:30"
+    },
+    {
+      "url_hash": "f3ff40ae8bd43905",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-19T05:00:58.346546+05:30"
     }
   ]
 }
