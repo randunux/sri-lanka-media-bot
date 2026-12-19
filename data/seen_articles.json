@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6e97f2f631efe255",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WcjVRVWltdmttdlBmRmxJRnhNZ0VrOV9PZ09jazdqck5VRFFqYnJNYTJzN0JrQXFlbkR2c0M0WHM0YlZZTWZn",
-      "title": "Anunayake of Malwathu Chapter inspects damage to Deegawapi Stupa",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T17:02:07.726247+05:30",
-      "card_headline": "දීඝවාපී මහා චෛත්‍යයේ හානි වූ ප්‍රදේශ මල්වතු අනුනායක හිමියන්ගේ නිරීක්ෂණයට"
-    },
-    {
-      "url_hash": "e4bc4923ac37c7b6",
-      "url": "https://www.newswire.lk/2026/12/13/rohit-sharma-breaks-sanath-jayasuriyas-17-year-old-odi-record",
-      "title": "Rohit Sharma breaks Sanath Jayasuriya’s 17-year-old ODI record",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T17:17:20.544833+05:30",
-      "card_headline": "සනත්ගේ වසර 17ක වාර්තාව බිඳිමින් රෝහිත් ෂර්මා වැඩිමහල්ම ශතකලාභියා වෙයි"
-    },
-    {
       "url_hash": "b1394ad10021c8fc",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5PWkJMUFRsQmgzd25iVW9XQUs3X2N3djdCaUFMTldpVzd0amdxVnl4T0U4WTBVaW43X3JKMnVFZE1vSXJsb3pv",
       "title": "Geminids meteor shower visible in Sri Lanka from 9pm tonight",
@@ -10951,6 +10935,21 @@
       "title": "Robert Pattinson will be 'a rock star James Bond', director says",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-19T18:30:49.806253+05:30"
+    },
+    {
+      "url_hash": "4ee8268777641cae",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aUkFQVjYtMmxLSG9VeEREZUtnRmtZSzVkTXVxZWxoWTBQMkNhZ1NCY3ZBdVpBejBORjFoQXZjbjg5b1RWSUFv",
+      "title": "India watchdog proposes social media curbs, not ban, for children",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T19:00:54.249655+05:30"
+    },
+    {
+      "url_hash": "cc99b13bca5c9dc6",
+      "url": "https://www.newswire.lk/2026/12/19/traffic-alert-temporary-road-closure-in-wellawatte-from-tonight",
+      "title": "Traffic alert: Temporary road closure in Wellawatte from tonight",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T19:02:25.152577+05:30",
+      "card_headline": "හදිසි කැනීම් නිසා වැල්ලවත්ත ගාලු පාරේ කොළඹ දෙසට මංතීරුව තාවකාලිකව වසයි"
     }
   ]
 }
