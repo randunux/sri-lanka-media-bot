@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "67b98d84d1523f75",
-      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo",
-      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-13T12:00:56.943405+05:30"
-    },
-    {
       "url_hash": "98708cae6211fbfe",
       "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
       "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
@@ -10949,6 +10942,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-19T11:16:15.095225+05:30",
       "card_headline": "ප්‍රතිස්ථාපිත ත්‍රිකුණාමලය වරාය ආදායම රුපියල් බිලියන 3.28ක් ඉක්මවා යයි"
+    },
+    {
+      "url_hash": "a3f3a6e16516d0a3",
+      "url": "https://hiru.lk/pXNbJ5",
+      "title": "දකුණු මුහුදේදී ඇල්ලූ බහුදින ධීවර යාත්‍රාවේ රු. බිලියන 2ක් පමණ වටිනා මත්ද්‍රව්‍ය කිලෝ 100කට ආසන්න ප්‍රමාණයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T11:31:32.288630+05:30",
+      "card_headline": "දකුණු මුහුදේදී අත්අඩංගුවට ගත් බහුදින යාත්‍රාවෙන් මත්ද්‍රව්‍ය කිලෝ 100ක් සොයාගනී"
     }
   ]
 }
