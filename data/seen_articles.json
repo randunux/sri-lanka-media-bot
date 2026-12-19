@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d67621e9fee5ef60",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVpFMEVmNTZ4Ti1HRDJwZ0tSOTNHdWVBdUZZa3F4WTVMNlRaYmNHUlJFblY2LWxuQWNzdmxVbl9zWEdobDd3eUd5S2o1VGhBbWc1eTNqTVlaTUZKN2xBOVVSbzFrVmx0ZDNwLXhBX0R1UkswWGdZZTBzWTdxUWxnVzkxVkkzbmlwTGVkbG5fcWx0c1lYQTU4XzF1cjl6Z1dZYTYzWHdRX0FHbFE",
-      "title": "Seven months in battle with an arrogant foreign media",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T08:00:41.964868+05:30"
-    },
-    {
-      "url_hash": "a40d119d25d33d87",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yVzZnd0RmamkyTm1IRTY0ODFycndWaXYzeFBPNnJ4RFZUc3lhYlJvT2FKOElsMjB4WmlXbWdaY195UXc3clNZ",
-      "title": "Fairly heavy rainfall expected in parts of the island today",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T08:01:32.459981+05:30"
-    },
-    {
       "url_hash": "8146f255dec41fbf",
       "url": "https://dailynews.lk/2026/12/13/features/1056718/hilton-colombo-residences-lights-up-the-festive-season-with-a-nutcracker-christmas-tale",
       "title": "Hilton Colombo Residences Lights Up the Festive Season with a Nutcracker Christmas Tale",
@@ -10951,6 +10937,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-19T07:31:24.835794+05:30",
       "card_headline": "Lanka IOC බදු අභියාචනා නඩුවෙන් දේශීය ආදායම් දෙපාර්තමේන්තුවට අභියාචනාධිකරණයෙන් විශිෂ්ට ජයක්"
+    },
+    {
+      "url_hash": "eba12e7aa8bac3dc",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nSEFGRTRmYndUNF9wd1NPa3VBZ3FTclU3aWdDMnVIb0Q5YmY3UEhBSHlIUXNlSTlPT3ZnSTVHWlBXNVlJRzM1bGhleDFpQQ",
+      "title": "UN Deputy Emergency Relief official rushes to Sri Lanka",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-19T07:46:26.697095+05:30",
+      "card_headline": "UN හදිසි සහන නියෝජ්‍ය ප්‍රධානියා හදිසියේම ශ්‍රී ලංකාවට පැමිණෙයි"
+    },
+    {
+      "url_hash": "f2fd6815281373d3",
+      "url": "https://hiru.lk/BfLv3n",
+      "title": "එට්කා ගිවිසුම ගැන ශ්‍රී ලංකාව සහ ඉන්දියාව අතර යළි සාකච්ඡා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T07:46:29.932286+05:30"
     }
   ]
 }
