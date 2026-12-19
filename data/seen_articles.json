@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "737124150a07b606",
-      "url": "https://hiru.lk/aJ2sS0",
-      "title": "දින 180 සම්පූර්ණ කළ තාවකාලික රාජ්‍ය සේවකයින්ට ස්ථිර පත්වීම් – සුදුසුකම් නැති අයගේ සේවය අවසන්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T14:31:17.847833+05:30",
-      "card_headline": "දින 180 සම්පූර්ණ කළ තාවකාලික රාජ්‍ය සේවකයන් ස්ථිර කිරීමට රජයෙන් තීරණයක්"
-    },
-    {
-      "url_hash": "6bbb4f4b228ac5af",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UaHNmdkRYRzJlRXQxb3BRcXJvSG5ubk53MUNTREZMVnBsYVpDNmFYUVBiMnA5ZzZMcXR0d2Jmek9TeGRVRkVZ",
-      "title": "Proposal to begin new academic year at all state universities in September under discussion",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T14:31:47.395118+05:30",
-      "card_headline": "සියලුම රජයේ විශ්වවිද්‍යාලවල අලුත් අධ්‍යයන වර්ෂය සැප්තැම්බර් මාසයේදී ඇරඹීමට සාකච්ඡා"
-    },
-    {
       "url_hash": "831537966dc7acbe",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVmFTOUtfbEM2aHU1UzRieEVkM1hzVDI5TkVrMmZwT2JRYm5qY3l1S19sQTVYZFhOT1NmdWxmLW9HdmRoRjYwN1JTaVNHTC01dEZlUENJWTkxdHJwWXpNX284WThMWEJuVzVEVUIyODNoVnVseTdmV0VWbUV5aWpwdHh6T2E4TlJJOVozdUtkUldxS2l0WVVzVUttRVR5ajBoaklZ",
       "title": "District Results - Trincomalee",
@@ -10950,6 +10934,21 @@
       "title": "විදුලිය නොමැතිව අඳුරේ දිලිසෙන දැව වර්ගයක් නිපදවයි",
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T14:15:53.857515+05:30"
+    },
+    {
+      "url_hash": "6383a48925a3dfce",
+      "url": "https://www.cricinfo.com/ci/content/story/1566812.html",
+      "title": "Sri Lanka bowl; India pick Jadeja, Reddy and Kuldeep",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-19T14:33:00.459389+05:30"
+    },
+    {
+      "url_hash": "bf737760ef388f39",
+      "url": "https://www.newswire.lk/2026/12/19/right-to-film-police-viral-video-of-police-assault-raises-fresh-concerns",
+      "title": "Right to film police: Viral video of police assault raises fresh concerns",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T14:38:36.326620+05:30",
+      "card_headline": "මාරවිලදී රාජකාරිය වීඩියෝ කළ යතුරුපැදිකරුවකුට පොලිස් නිලධාරියෙකු පහරදුන් බවට චෝදනා"
     }
   ]
 }
