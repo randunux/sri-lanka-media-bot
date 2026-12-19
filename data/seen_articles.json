@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "23bbe76dd7ebe67d",
-      "url": "https://hiru.lk/X7JMgm",
-      "title": "ප්‍රතිසංස්කරණයට සූදානම් කර තිබූ උපුල්වෙහෙර මහා සෑය නිධන් හොරුන්ගේ ග්‍රහණයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T09:46:13.407061+05:30",
-      "card_headline": "ප්‍රතිසංස්කරණයට සූදානම් කළ උපුල්වෙහෙර මහා සෑය නිධන් හොරුන්ගේ ග්‍රහණයට"
-    },
-    {
-      "url_hash": "f2952320ebf2ac2b",
-      "url": "https://www.newswire.lk/2026/12/13/japanese-national-arrested-over-unruly-behaviour-at-katunayake-airport",
-      "title": "Japanese national arrested over unruly behaviour at Katunayake Airport",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T09:46:25.220783+05:30",
-      "card_headline": "කටුනායක ගුවන්තොටුපළේදී නොමඟින් හැසිරුණු ජපන් ජාතිකයෙක් රක්ෂිත බන්ධනාගාරගත කෙරේ"
-    },
-    {
-      "url_hash": "6d17dce20c3efafb",
-      "url": "https://hiru.lk/A087xW",
-      "title": "දැදුරු ඔය ජලාශයෙන් මුදාහරින ජල ප්‍රමාණය ඉහළට – ජනතාවට විශේෂ අවධානයෙන් පසුවන්නැයි දැනුම්දීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T10:01:40.465760+05:30",
-      "card_headline": "දැදුරු ඔය ජලාශයෙන් මුදාහරින ජල ප්‍රමාණය ඉහළට: පහත්බිම් වැසියන්ට අවධානයෙන් පසුවන්නැයි දැනුම්දෙයි"
-    },
-    {
       "url_hash": "38365e01fb63d4fc",
       "url": "https://www.newswire.lk/2026/12/13/suv-transporting-ice-intercepted-in-kottawa",
       "title": "SUV transporting Ice intercepted in Kottawa",
@@ -10953,6 +10929,28 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-19T09:01:18.477870+05:30",
       "card_headline": "සුළු හා මධ්‍ය පරිමාණ ව්‍යාපාර නංවන්න QR පාදක ණය ක්‍රමයක් හඳුන්වා දීමට රජයේ අවධානය"
+    },
+    {
+      "url_hash": "68aaa648a80984f2",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43OWdid2pIZlQ1V1BQX1gweEswQWxqXzB6R0FaNll2czFQRnR4ajdwaHV0LUJnVjJHLUctSmZSTzM0OGdHVFZfeHFKdFJZd09lRUppamlHSjFvaVZVQzUxRG5tcWc2Y2JlSGc",
+      "title": "Sri Lanka’s Trade Balance with China",
+      "source_name": "The China-Global South Project",
+      "seen_at": "2026-12-19T09:15:47.135984+05:30"
+    },
+    {
+      "url_hash": "a8cb170827171e01",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWs5Z0ZMS2VrRFBZRC03ajlISHlNbnhMUzZrcmRXQ1l6WTM1WEZPR1dsQkgtaW8yUlVWQ1REcEoxcW9PNWg0VzVBdUg0VmVGSHcwRHZSR0pwNm9DNWcwSXVMUXhRUURUbkpqaTY0RjY2ZFdWdmk2RmJiQS1IWWZXUk5QQjJCbE9sSjYtRWZrclN4QjNzUWV0Q3dTamhqLUJPOXlB",
+      "title": "Sri Lanka and China deepen maritime ties with new bilateral dialogue",
+      "source_name": "Maritime Gateway",
+      "seen_at": "2026-12-19T09:15:47.155262+05:30"
+    },
+    {
+      "url_hash": "baeb56cd93515be7",
+      "url": "https://www.newswire.lk/2026/12/19/health-officer-dies-of-electrocution-during-dengue-inspection-in-kalmunai",
+      "title": "Health officer dies of electrocution during dengue inspection in Kalmunai",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T09:18:14.997728+05:30",
+      "card_headline": "කල්මුණේ ඩෙංගු මර්දන මෙහෙයුමකදී අධිවෝල්ටීයතා රැහැනක ගැටී සෞඛ්‍ය නිලධාරියෙක් ජීවිතක්ෂයට"
     }
   ]
 }
