@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "38365e01fb63d4fc",
-      "url": "https://www.newswire.lk/2026/12/13/suv-transporting-ice-intercepted-in-kottawa",
-      "title": "SUV transporting Ice intercepted in Kottawa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T10:02:37.530788+05:30",
-      "card_headline": "කොට්ටාවේදී SUV රථයකින් ප්‍රවාහනය කළ Ice මත්ද්‍රව්‍ය ග්‍රෑම් 252ක් පොලිස් භාරයට"
-    },
-    {
-      "url_hash": "c3011919fe887fdf",
-      "url": "https://www.newswire.lk/2026/12/13/water-board-says-drinking-water-meets-who-guidelines-and-local-standards",
-      "title": "Water Board says drinking water meets WHO guidelines and local standards",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T10:02:49.731549+05:30",
-      "card_headline": "ජාතික ජල සම්පාදන මණ්ඩලය කියයි: නල ජලය WHO ප්‍රමිතීන්ට අනුව ආරක්ෂිතයි"
-    },
-    {
-      "url_hash": "9505a903bd17b305",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UM0xRYWFpTVlQU2JWdFVpbnJ3WlRZSE80Nkd6ZHk0eV9GT0xHNmdFbG5BYXlYc1ZlSTNmeG04V2ltSjVPazFn",
-      "title": "Mahaweli River flood embankment breaches; residents evacuated",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T10:15:44.086406+05:30"
-    },
-    {
       "url_hash": "20380c68cc509583",
       "url": "https://hiru.lk/0qZRJd",
       "title": "උඩුපුස්සැල්ලාව – වැලිමඩ මාර්ගය ගිලා බැසීමේ අවදානමක - 17 වැනි කිලෝමීටර් කණුව ආශ්‍රිත ප්‍රදේශය අවදානම්",
@@ -10951,6 +10928,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-19T09:18:14.997728+05:30",
       "card_headline": "කල්මුණේ ඩෙංගු මර්දන මෙහෙයුමකදී අධිවෝල්ටීයතා රැහැනක ගැටී සෞඛ්‍ය නිලධාරියෙක් ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "6e0e36be660eebe3",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oektLcVJXczYyR2UwWGtmSDJQVktpVDlKLWdleV9FWm1XUGhXVElkbkEwaTlidEtzTU5ZY2F3bldGdFZGVjZB",
+      "title": "Sri Lanka and Russia explore closer parliamentary ties and political cooperation",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T09:31:27.326744+05:30"
+    },
+    {
+      "url_hash": "e2ee0d4c40b51f02",
+      "url": "https://www.newswire.lk/2026/12/19/43-year-old-dies-in-house-fire-in-kochchikade",
+      "title": "43-year-old dies in house fire in Kochchikade",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T09:31:43.473673+05:30",
+      "card_headline": "කොච්චිකඩේ කුරුඳුවත්ත ප්‍රදේශයේ නිවෙසක හදිසි ගින්නකින් 43 හැවිරිදි පුද්ගලයෙක් ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "0e972f736d9c5dee",
+      "url": "https://www.newswire.lk/2026/12/19/navy-seizes-suspected-drug-smuggling-trawler-off-dondra",
+      "title": "Navy seizes suspected drug smuggling trawler off Dondra",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T09:31:45.035055+05:30"
     }
   ]
 }
