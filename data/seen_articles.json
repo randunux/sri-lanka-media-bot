@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5dfa26faf4937cd4",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qR3JoYXY4ZUotV0twdzVGSlJBS0ZZZjhmRV93cTRVUmltaGQ0dVFBTjBnRHlNbnZCcFNJU05ITTF6U25YZlRJ",
-      "title": "Police rescue three foreign nationals from drowning in separate incidents",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T09:31:10.154987+05:30",
-      "card_headline": "වෙන වෙනම සිදු වූ අනතුරුවලදී විදේශීය සංචාරකයින් තිදෙනෙකු බේරාගත් බව පොලිසිය කියයි"
-    },
-    {
-      "url_hash": "0a0d8437d1607d96",
-      "url": "https://www.newswire.lk/2026/12/13/3-foreign-nationals-rescued-from-drowning-in-sri-lanka-in-a-single-day",
-      "title": "3 foreign nationals rescued from drowning in Sri Lanka in a single day",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T09:45:44.778150+05:30"
-    },
-    {
-      "url_hash": "eda359744cfb6fa1",
-      "url": "https://www.newswire.lk/2026/12/13/motorcycle-carrying-over-10-kg-of-heroin-and-ice-intercepted-in-homagama",
-      "title": "Motorcycle carrying over 10 kg of heroin and Ice intercepted in Homagama",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T09:46:02.573353+05:30",
-      "card_headline": "හෝමාගමදී මත්ද්‍රව්‍ය කිලෝ 10කට අධික තොගයක් සමඟ සැකකරුවන් දෙදෙනෙක් අත්අඩංගුවට"
-    },
-    {
       "url_hash": "23bbe76dd7ebe67d",
       "url": "https://hiru.lk/X7JMgm",
       "title": "ප්‍රතිසංස්කරණයට සූදානම් කර තිබූ උපුල්වෙහෙර මහා සෑය නිධන් හොරුන්ගේ ග්‍රහණයට",
@@ -10952,6 +10929,30 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T08:47:31.325008+05:30",
       "card_headline": "අන්තර්ජාල ආරක්ෂණ නීතියට එරෙහි මෙටා සමාගමේ අභියෝගය ලන්ඩන් මහාධිකරණය ප්‍රතික්ෂේප කරයි"
+    },
+    {
+      "url_hash": "f76447edce4aef3d",
+      "url": "http://island.lk/barely-38-of-2026-capital-budget-spent-so-far",
+      "title": "Barely 38% of 2026 capital budget spent so far",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T09:00:54.918996+05:30",
+      "card_headline": "මහජන මුදල් වියදම් කිරීමේදී බරපතළ ප්‍රමාදයක්: 2026 ප්‍රාග්ධන අයවැයෙන් වියදම් කර ඇත්තේ 38%ක් පමණයි"
+    },
+    {
+      "url_hash": "a1e4187bc5aa217a",
+      "url": "https://www.newswire.lk/2026/12/19/sri-lankas-apparel-manufacturing-output-drops-by-12-4-in-october",
+      "title": "Sri Lanka’s apparel manufacturing output drops by 12.4% in October",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T09:01:07.797837+05:30",
+      "card_headline": "මහ බැංකු වාර්තාවෙන් හෙළිවෙයි: ඔක්තෝබර් මස ඇගලුම් නිෂ්පාදන ධාරිතාව 12.4%කින් පහළට"
+    },
+    {
+      "url_hash": "a3ce0a54fcafee53",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSm9Td0xKZ19zQkwxczR0Tk9UblZqckxXUVhKSzkwaUJqU1NNcEtyRUhmZWthWnE1TncwcVFpRGtBdF9RNk4wU1ZOV2R5SFo1NkEyNXVxRUI5SWhDaDA0emV6Rm1sQ2hrdHRGSGU4Tk4tdzNZVWlTN0VlUzhmMERNcmNEaw",
+      "title": "Govt. plans QR-based SME lending pilot",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-19T09:01:18.477870+05:30",
+      "card_headline": "සුළු හා මධ්‍ය පරිමාණ ව්‍යාපාර නංවන්න QR පාදක ණය ක්‍රමයක් හඳුන්වා දීමට රජයේ අවධානය"
     }
   ]
 }
