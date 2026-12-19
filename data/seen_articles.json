@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5ecb0cd0ccab0e68",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2cDVSTUZPbVRiY1ZrU1M4OGl3dDM0SUVfcHZsdy1JSy1xaVQ3cTI1RzVYbDN0MWNzOFlRWDJHcWtmRy1XU044",
-      "title": "Sri Lanka’s gold reserves increase by 33.3% in November – CBSL",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T12:46:10.188819+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ රන් සංචිතය 33.3% කින් නොවැම්බර් මාසයේදී ඉහළට"
-    },
-    {
       "url_hash": "37e9ad65a0c557c9",
       "url": "https://hiru.lk/8F3AGn",
       "title": "පැයකට උල්කාපාත 150ක්! වසරේ විශාලතම උල්කාපාත වර්ෂාව අද රාත්‍රියේ",
@@ -10952,6 +10944,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T13:03:23.536130+05:30",
       "card_headline": "උත්සව සමයේදී මිල ඉහළ නොයවා කුකුළු මස් සහ බිත්තර පාරිභෝගිකයන්ට ලබාදීමට තීරණය"
+    },
+    {
+      "url_hash": "95553ce1a36608c0",
+      "url": "https://www.newswire.lk/2026/12/19/what-did-the-chinese-president-tell-president-akd-about-chinas-success",
+      "title": "What did the Chinese President tell President AKD about China’s success?",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T13:17:56.730758+05:30",
+      "card_headline": "චීන සංවර්ධනයේ රහස පරම්පරා ගණනාවක කැපකිරීම් බව Xi Jinping ජනපතිට කියයි"
     }
   ]
 }
