@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3587f22de5e6f79c",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTlBBR0xVOW4yT1VJSlpBYXRYZDhZeGtIa0QyNVdjX3FHRk40UUdHd29EcmhWLTl1V0M4T2JtQUp3WXJSMEw1OHpFN3FCc0k0alIyc1BBMUhhZnpFUktqY1o1dTNUbHRtV3FXMzRfdW1tazlBQkVBR010cnY3S3NMWURwNlU3Ul9SclVHdkVRVW5CdkE",
-      "title": "Sri Lanka upgrades SPC’s Jeewani production facility",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T17:00:51.174261+05:30"
-    },
-    {
       "url_hash": "c60885a7434d884c",
       "url": "https://hiru.lk/4VJsP4",
       "title": "හානියට පත් දීඝවාපි චෛත්‍යය නිරීක්ෂණයට මල්වතු අනුනාහිමියන්",
@@ -10951,6 +10944,13 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-19T17:33:29.344140+05:30",
       "card_headline": "යෝජිත ත්‍රස්ත විරෝධී පනත් ගැන ITAK පක්ෂය EU බලධාරීන්ට කරුණු දක්වයි"
+    },
+    {
+      "url_hash": "1ad095491dfad82b",
+      "url": "https://hiru.lk/CkNH63",
+      "title": "කුසල් මෙන්ඩිස්ගෙන් 09 වැනි එක්දින ශතකය",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T18:15:50.197484+05:30"
     }
   ]
 }
