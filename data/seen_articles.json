@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "768456e53d6d27aa",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdEptOEJTVkx0OVhKcW8xNms5VVpoLTd2SjVVR2lsVjQ1d0lCUndIMC0xSERIZjBodVZMVlA0TGxjU3RLNVJGQ1JhQ1B5SkxXUnc4aGhMSmNLTHlBMWM5c0RPamY4dGlJZVhhX0x3VGpzbWpxZ3VveVMycDlOQVYzOFY0R3Q4eEFZbkdrMVlPa190MGJ5VTMzc1J1R25LLUNWLXpuWks5YndZM05MOGF0OGZTeDVmT2VUejI0ZVVjcGZXR3k3amlJZ2xqSERTU0NmYWZHRi1KRQ",
-      "title": "Malaysian woman held in Sri Lanka over drugs hidden in chocolate, coffee packets",
-      "source_name": "Free Malaysia Today",
-      "seen_at": "2026-12-13T15:03:23.361783+05:30",
-      "card_headline": "චොකලට් සහ කෝපි පැකට්වල හැංගූ මත්ද්‍රව්‍ය සමඟ මැලේසියානු කාන්තාවක් ශ්‍රී ලංකාවේදී අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "a49002795a311fa4",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWFscFFHUEFZWEhyVTJjOXpyeUVrV1dRLTBBUkg1VlRkejUtR0hNRVBHdUlFLWRSVGR3ZEhLTnFEVlZYNHBYREF5c2xnU3BxLUxGWm1aRlBMYmRyNkJ1LXpVRHl5d3NZSHc3N2ZEUGstdnZ5ZFp6cU5SaXBKa0N0cTN6bXNQa0VYelkwbEo4emRsVi0z",
-      "title": "NPP government turns the PTA on YouTube remarks despite repeal pledge",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-13T15:04:56.276994+05:30",
-      "card_headline": "PTA අහෝසි කිරීමේ පොරොන්දුව කඩකරමින් YouTube අදහස් දැක්වීමකට PTA බලතල යොදාගනී"
-    },
-    {
       "url_hash": "8352766846983772",
       "url": "https://hiru.lk/w2mLw3",
       "title": "හෙට ප්‍රදේශ රැසකට වැසි: අළුයම මීදුම් තත්ත්වයක්",
@@ -10950,6 +10934,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T14:50:11.935106+05:30",
       "card_headline": "රථවාහන දඩ ගෙවීමට එන ව්‍යාජ SMS පණිවිඩ ගැන පොලිසියෙන් අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "732a29f319447a26",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWmhVWXkyNk1rSHdsUHJPVHlnaFd6V0UyeW85bkNkVjVWdjYyTGVlMDh0bVNiNW5acDk3NlFMbEJPV09YbldDTlZVeW9MWGcydnJHMUJxQUhfZDNCQ2x0N2E2cmhaUHhMaHp4QkxJWm5OZ01MRFFCUFBIOE5iMHNKU0ZZaUc4eFU",
+      "title": "23 Seafarers Rescued After Engine Room Fire Aboard Oil Tanker In Indian Ocean",
+      "source_name": "Marine Insight",
+      "seen_at": "2026-12-19T15:00:42.274507+05:30"
+    },
+    {
+      "url_hash": "dcfcbd5f03a1aca9",
+      "url": "https://www.newswire.lk/2026/12/19/dramatic-cctv-footage-emerges-of-galle-restaurant-shooting",
+      "title": "Dramatic CCTV footage emerges of Galle restaurant shooting",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T15:01:34.017412+05:30"
     }
   ]
 }
