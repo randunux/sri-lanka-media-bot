@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d3f1e601be2ee6e2",
-      "url": "https://hiru.lk/Rh3YWS",
-      "title": "ලියෝ පාප්වහන්සේ සිය පළමු කාදිනල්වරුන් කණ්ඩායම නම් කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T00:01:02.573769+05:30"
-    },
-    {
-      "url_hash": "8e148aaacb00fa9b",
-      "url": "https://www.newswire.lk/2026/12/13/two-men-electrocuted-in-paddy-field-in-mahawa",
-      "title": "Two men electrocuted in paddy field in Mahawa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T00:01:30.165859+05:30",
-      "card_headline": "මහව වෙල්යායක සවි කළ නීතිවිරෝධී විදුලි රැහැනකින් පුද්ගලයින් දෙදෙනෙකු ජීවිතක්ෂයට"
-    },
-    {
       "url_hash": "6cc9e525101e65c3",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUlrb3lKdlRaMmNwTURKRXpsR3pLSUtmZ0ZFdk9Ycms4VlpfZnd3bFBlczNWcGhYY0ZRQ1ZFNGg4MjdSOHBhdFhaWWNOdXRQdEZZUDd6ay12b2NrTXBGSURQT1J5RlJmVk84X0RfQVM1bU8xZm9WSGJrMTVwdml0X2t5Mks4MURUSG5FVmRNSE5kMlpUQjFtckJWelA1MDkwanhGM1FaV3o5T0h3Q3ctWURHaDRWdDRj",
       "title": "As Treasury moves in opposite direction, CBSL should expand monetary policy arsenal",
@@ -10945,6 +10930,21 @@
       "title": "100kg of heroin seized from fishing boat intercepted off southern coast - Navy",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-20T03:01:30.860378+05:30"
+    },
+    {
+      "url_hash": "c7067d2b9ef0a1d8",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90Z0NMVm5JS2haem5ybTZIbldjN2VNUUd2RzJhTTB3OU1obXVVeXVXYVF4TGszOExoTlZMbnFJVVhEZ0lCcS1VUjF3",
+      "title": "Sri Lanka’s alternatives abroad",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T04:00:47.371370+05:30"
+    },
+    {
+      "url_hash": "630e742a1a0e7ca1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83ZXVFeHZyS2MzQ3Q3WElyVmhmVExpY2FrWmVaRUVFeldaSnpkWFRDTnJEQVJ1RTlPbFREUzF5Ujh5RDBIZmNN",
+      "title": "Narcotics worth nearly Rs 121 billion seized under 'A Nation United’ operation: Navy Chief",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T04:01:53.735544+05:30",
+      "card_headline": "'A Nation United' මෙහෙයුමෙන් රුපියල් බිලියන 121ක මත්ද්‍රව්‍ය නාවික හමුදා භාරයට"
     }
   ]
 }
