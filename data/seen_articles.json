@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4badc600b989bc9f",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd2JZdmI2ZERiVFZKQ0dNQ1p3a21YUS1raG42OUdCRDY2aEFmWmJtWWJvbHJSQWl2RkEwUUVxS01TMDU0Q2ZSdHVZcmJMM3ZGUGN1TVhnZGNnUHBEbEt0Zk02M1RYd25uUG9aQWl1Sm45by1QWTlRVVBwRVZqMVppbHNaZ0I3ZDVzcXlIaUtMVll0TjZXaExMbnVlSHplWDg",
-      "title": "District Results - Vavuniya",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T14:16:12.586681+05:30"
-    },
-    {
-      "url_hash": "c4b09a7ebf643619",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jT21BZ0ZWYzVCXzhlLWFTLTdoS1kyekZVREFVaDRPNTUtbTAzenJEWjRraGpPQzZ2RHNDNWwxSDlvLWV6TFRVcGRnbGhkUXctQTM2eEcwZVBsV3FNWHJ4WEhLN211a2NOWElHbXZfSzh2RHVTcWc",
-      "title": "Anguruwatota Elders’ Home Fire",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T14:16:38.028466+05:30",
-      "card_headline": "අඟුරුවාතොට ප්‍රදේශයේ පිහිටි වැඩිහිටි නිවාසයක හදිසි ගින්නක් හටගනී"
-    },
-    {
-      "url_hash": "6383a48925a3dfce",
-      "url": "https://www.cricinfo.com/ci/content/story/1566812.html",
-      "title": "Sri Lanka bowl; India pick Jadeja, Reddy and Kuldeep",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-13T14:16:42.494822+05:30"
-    },
-    {
       "url_hash": "737124150a07b606",
       "url": "https://hiru.lk/aJ2sS0",
       "title": "දින 180 සම්පූර්ණ කළ තාවකාලික රාජ්‍ය සේවකයින්ට ස්ථිර පත්වීම් – සුදුසුකම් නැති අයගේ සේවය අවසන්",
@@ -10951,6 +10929,27 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-19T14:03:15.517901+05:30",
       "card_headline": "Social Media ඔස්සේ අසැබි දර්ශන හුවමාරු කිරීම ගැන පොලිසියෙන් දැඩි අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "ce2db14f42b17314",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBeU00WW1wU0VnSnZVeEVMcGZ6LWJqUXY1dVUzUlhaUU1ieWlENXI5YUJ6TFNxX2dEdEZzV1Jvb2w1djJGa2NF",
+      "title": "Two escape using bedsheets in new Belgian jailbreak",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T14:15:53.818023+05:30"
+    },
+    {
+      "url_hash": "524df03d5ea2ab43",
+      "url": "https://hiru.lk/JArxW7",
+      "title": "අමෙරිකාවෙන් ඊශ්‍රායලයට ඩොලර් බිලියන 7ක අවි පැකේජයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T14:15:53.837689+05:30"
+    },
+    {
+      "url_hash": "7a19fc8e62e4e222",
+      "url": "https://hiru.lk/gaS6pZ",
+      "title": "විදුලිය නොමැතිව අඳුරේ දිලිසෙන දැව වර්ගයක් නිපදවයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T14:15:53.857515+05:30"
     }
   ]
 }
