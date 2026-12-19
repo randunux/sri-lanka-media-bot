@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "19dadcb91d3b67c8",
-      "url": "https://dailynews.lk/2026/12/13/breaking-news/1056754/sl-air-force-commander-attends-indian-air-force-graduation-parade-as-chief-guest",
-      "title": "SL Air Force Commander Attends Indian Air Force Graduation Parade as Chief Guest",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T16:39:17.478765+05:30",
-      "card_headline": "ඉන්දියානු ගුවන් හමුදා විසිරයාමේ පෙළපාලියට ප්‍රධාන ආරාධිතයා ලෙස SLAF Commander එක්වෙයි"
-    },
-    {
-      "url_hash": "443356f45a23b392",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZndMRmNwUndSb1J5MWtwckVYOGlqUVJqVF90aXVxM2k2OGROM2NCNDhId0dvQlVCNUp1bjNOZ3gyRHRVOWRaT0cyVVdKRHdtZklwcGZuQXp6M3VFMmVuMWdjb3Ewb2tRSVRtYmh6cVJzMW9uVXZPYW1rd01vTWF2LXl2YThYMlYzRF9CRUFDelhHMEdBTU1keW4zWkpOVG8",
-      "title": "District Results - Puttalam",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T16:45:44.082698+05:30"
-    },
-    {
-      "url_hash": "542fda684d365401",
-      "url": "https://dailynews.lk/2026/12/13/breaking-news/1056757/rs-50-5m-allocated-for-christ-the-king-college-sports-ground-development",
-      "title": "Rs. 50.5M Allocated for Christ the King College Sports Ground Development",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T16:45:44.094764+05:30"
-    },
-    {
       "url_hash": "816bf6349bcbab31",
       "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
       "title": "Smoke rises from site of Serbia blast as cause remains unclear",
@@ -10949,6 +10927,29 @@
       "title": "Capital Metals Reports Unaudited Interim Results for Six Months Ended 30 September 2026",
       "source_name": "The Globe and Mail",
       "seen_at": "2026-12-19T16:45:49.921744+05:30"
+    },
+    {
+      "url_hash": "9b02a1b2c3ca10a6",
+      "url": "https://www.newswire.lk/2026/12/19/ai-is-going-too-fast-senior-google-ai-researcher-resigns-over-safety-concerns",
+      "title": "“AI is going too fast”: Senior Google AI researcher resigns over safety concerns",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T17:00:47.051900+05:30"
+    },
+    {
+      "url_hash": "cb4b4ceef778dc33",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNXJYQzA0eVdXMFI5Q2pUTFhsclJyNjd1TzN1WElGbVROLTlaOTl0Ri1uUzBhaVRYWFVLSGxTNlhIQldFakg4bzJ2SXVFOFREWVVHQ2pZRmxFSGYxd0xtcWJnUmtLVkZmRHRxeE04QkUtVlpDNFdiRTZNdnBDZkFvTjEzRUJXT3dkd2ZVamgwQ3FXUGNaZE1KVWRKY2M0N0FrdUczbW1sRVh6a2JMRFltVmp0QlRkdUZzN3d1eS1HcmZpeTE3bVFGdXpYc1BEX2dCS1pF",
+      "title": "Court Allows Airbus Deal to Proceed Against Namal Rajapaksa Alone; Open Warrants Issued for Co-Accused",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-19T17:02:37.429188+05:30",
+      "card_headline": "Airbus ගනුදෙනු නඩුව නාමල් රාජපක්ෂට පමණක් එරෙහිව ඉදිරියට ගෙනයාමට අධිකරණ අවසරය"
+    },
+    {
+      "url_hash": "5e7111349ba19d91",
+      "url": "https://hiru.lk/Y41kTw",
+      "title": "ගාල්ල දුම්රිය ස්ථානයේ ඝාතනයට සම්බන්ධ බවට සැක යතුරුපැදියක් සහ මෝටර් රථයක් සොයාගැනේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T17:02:55.491380+05:30",
+      "card_headline": "ගාල්ල දුම්රියපොළ ඝාතනයට සම්බන්ධ මෝටර් රථයක් සහ යතුරුපැදියක් පොලිස් භාරයට"
     }
   ]
 }
