@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6cc9e525101e65c3",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUlrb3lKdlRaMmNwTURKRXpsR3pLSUtmZ0ZFdk9Ycms4VlpfZnd3bFBlczNWcGhYY0ZRQ1ZFNGg4MjdSOHBhdFhaWWNOdXRQdEZZUDd6ay12b2NrTXBGSURQT1J5RlJmVk84X0RfQVM1bU8xZm9WSGJrMTVwdml0X2t5Mks4MURUSG5FVmRNSE5kMlpUQjFtckJWelA1MDkwanhGM1FaV3o5T0h3Q3ctWURHaDRWdDRj",
-      "title": "As Treasury moves in opposite direction, CBSL should expand monetary policy arsenal",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.271251+05:30"
-    },
-    {
-      "url_hash": "6cb7bec9ca6911e1",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xMGlTMVY0ZDZTbHBWWnZUQmdXaWdJMmVkSjNGVzRFb0NDeHdJeXFON1h2dHYzOEJZb3AtVVdUbzVzWFRNa1AySGVfWE5yd1ZtZHlv",
-      "title": "Sri Lanka President Invited... !",
-      "source_name": "Erithazhal News",
-      "seen_at": "2026-12-14T01:01:41.280473+05:30"
-    },
-    {
       "url_hash": "a9cd9e5e23ce61a3",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2d4OEJGamNrSWM4TkJScldSdEZFSFpRTklBbEQ3eGVUM3UwSWJOLVRWckM5emFMaGIySnpLaTdFaG1obThoZm4xc04yeUZTbmhVUlp0NEpDUHFVR2V6aFpBaTBnZUhZR05VWmRmNXRGMi16NGNOYmtzaWFmZHQ0Tk9DekJTb3hkYldZYzlXZEloZGRiQVpBVmFHVG9hYXJsS1RTcGVEbUI3Y0JsUHdtNkVEbjUyazRqTlVIVWtCREM",
       "title": "Playing a straight bat: Can Sri Lanka Cricket reconcile State oversight with ICC autonomy?",
@@ -10945,6 +10931,20 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-20T04:01:53.735544+05:30",
       "card_headline": "'A Nation United' මෙහෙයුමෙන් රුපියල් බිලියන 121ක මත්ද්‍රව්‍ය නාවික හමුදා භාරයට"
+    },
+    {
+      "url_hash": "ac959d7f7a797eb2",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1reDNZbXBPdk40UVQwd3lzbHItODdQLUE4YXhwN3REQVk3NXNDbHhCUUtHdW5oNjB2OEVSLV95dGNDUTlR",
+      "title": "The war on Iran: A stress test for Sri Lanka’s tourism model",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T05:00:48.978850+05:30"
+    },
+    {
+      "url_hash": "4b8e18f689e9bb86",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5EUUxMMjA0d1FfWXRWa0l5NmNMM1JlbEYxRW5rZjFxRGZwb0c1eTdDNGpaRjhFcTlUSjFuWmtmeEhoMHBKblE",
+      "title": "Sri Lanka’s iconic civil servant",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T05:00:48.995586+05:30"
     }
   ]
 }
