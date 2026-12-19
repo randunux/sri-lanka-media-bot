@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
-  "calls": 82,
+  "calls": 84,
   "by_model": {
-    "gemini-3.5-flash-lite": 74,
+    "gemini-3.5-flash-lite": 76,
     "gemini-3.6-flash": 6,
     "gemini-3.8-flash": 2
   }

@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "adca4b5c2ef46664",
-      "url": "https://dailynews.lk/2026/12/13/breaking-news/1056731/foreigner-arrested-for-disorderly-conduct",
-      "title": "Foreigner Arrested for Disorderly Conduct",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T12:01:52.886165+05:30"
-    },
-    {
-      "url_hash": "a88a7996192b885d",
-      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-13T12:01:54.240978+05:30"
-    },
-    {
-      "url_hash": "629883e51446d47d",
-      "url": "https://www.newswire.lk/2026/12/13/4000-runners-celebrate-india-sri-lanka-friendship-at-colombo-marathon",
-      "title": "4,000 runners celebrate India–Sri Lanka friendship at Colombo marathon",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T12:15:57.522215+05:30"
-    },
-    {
       "url_hash": "76c1d86dbfc2fe4e",
       "url": "https://hiru.lk/h5tbgM",
       "title": "කටුනායක ගුවන්තොටුපොළේ කලහකාරී ලෙස හැසිරුණු ජපන් ජාතිකයෙකු රිමාන්ඩ්",
@@ -10952,6 +10931,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-19T11:46:12.344708+05:30",
       "card_headline": "ජනාධිපතිවරයා සමඟ පැවති සාකච්ඡාව ධනාත්මකයි — GMOA මධ්‍යම කාරක සභාවෙන් අවසන් තීරණයක්"
+    },
+    {
+      "url_hash": "56833f2825e4f13c",
+      "url": "https://hiru.lk/wVF4jM",
+      "title": "කාන්තා පාපන්දු ලෝක කුසලානයේ ප්‍රවේශ පත්‍ර අලෙවිය ලක්ෂ 10 ඉක්මවයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T12:00:46.578230+05:30"
+    },
+    {
+      "url_hash": "0fb3e55ace0d7a21",
+      "url": "https://hiru.lk/mmHk2f",
+      "title": "ප්‍රබල භූ කම්පනයක් ඇතිවීමේ අවදානමක් ගැන ජපානයෙන් අනතුරු ඇඟවීමක් : පානීය ජලය හා ආහාර සූදානම් කර තබාගන්නැයි උපදෙස්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T12:00:46.595876+05:30"
+    },
+    {
+      "url_hash": "38e303ce29ac833c",
+      "url": "https://www.newswire.lk/2026/12/19/heavy-rain-warning-low-pressure-area-remains-southeast-of-sri-lanka",
+      "title": "Heavy rain warning: Low-pressure area remains southeast of Sri Lanka",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T12:00:59.852131+05:30",
+      "card_headline": "ප්‍රදේශ රැසකට මිලිමීටර් 100ක වැසි: කාලගුණ විද්‍යා දෙපාර්තමේන්තුවෙන් හදිසි Yellow අනතුරු ඇඟවීමක්"
     }
   ]
 }
