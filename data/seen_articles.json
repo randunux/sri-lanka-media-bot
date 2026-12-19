@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "74cb03d08561488b",
-      "url": "https://dailynews.lk/2026/12/13/breaking-news/1056742/35-major-reservoirs-and-over-31-medium-reservoirs-spill-across-sri-lanka",
-      "title": "35 Major Reservoirs and Over 31 Medium Reservoirs Spill Across Sri Lanka",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T12:30:54.061531+05:30",
-      "card_headline": "ප්‍රධාන ජලාශ 35ක් සහ මධ්‍යම ජලාශ 31කට අධික ප්‍රමාණයක් වාන් දමයි"
-    },
-    {
-      "url_hash": "bf041f495b825f88",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdndZU3FzZVotd0ZWUmlhSGVnYkZUTUU0OWJiNEdvU01PRk5ZN211M1hYMGQxZnVnV0NhNTZjLUxOSXBrUkQyVEw0ckxWVnA1VzYzUi1QRUJfaFUtajgzLWtvRXlYYUx3TWpUd05MOWF0QmJiclhsTEcxUkx5UXlxd29tVzFvNFRWY21LSWNQeGpPYzJ4c0lzTnRDb1JJZnhYOW5hX1hrZE1IVXV5eDFHTHgyQVYzMmNJbWc",
-      "title": "AG seeks 3-judge High Court Trial-at-Bar to hear X-Press Pearl case",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T12:31:12.963722+05:30",
-      "card_headline": "X-Press Pearl නඩුව විභාග කිරීමට ත්‍රිපුද්ගල විශේෂ මහාධිකරණයක් නීතිපතිවරයා ඉල්ලයි"
-    },
-    {
       "url_hash": "be5f91b89d6d4504",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVnQwX2JxcU92ZW4xaVljMXowUzdrQW00b0ktdllTV2RsWGNwT2RZOVAwTWc0eDlSNWVVNE9NTFd0dmJ4eTNlUTNyU3V6TVJ1UlozUTBpd0pJdVVEN1drLVhvaTlOenJrT3dwQkRzaWdROTZqa1BtaVdPQ0Y5ZS12UlVHdDVBYnNNWWZKNUlZajdlcXNrbXBvNEF4V0dPQk9YZnNKVFRzb3NGSjNiNW9oVHBabUN5V2dNbFNyYw",
       "title": "Airlines face litigation in unpaid Sri Lankan airport taxes",
@@ -10952,6 +10936,21 @@
       "title": "ලොව වැඩිම හඬින් මියෑව් කියන බළලා ගිනස් පොතට",
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T12:30:50.899630+05:30"
+    },
+    {
+      "url_hash": "e7aa61b23e777ca6",
+      "url": "http://island.lk/royal-fleet-auxiliary-lyme-bay-sets-sail-from-sri-lanka",
+      "title": "Royal Fleet Auxiliary Lyme Bay sets sail from Sri Lanka",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T12:45:56.733227+05:30"
+    },
+    {
+      "url_hash": "62575ad25ca93707",
+      "url": "https://www.newswire.lk/2026/12/19/galle-railway-station-shooting-injured-man-succumbs-to-injuries",
+      "title": "Galle Railway Station shooting: Injured man succumbs to injuries",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T12:46:09.676022+05:30",
+      "card_headline": "ගාල්ල දුම්රිය ස්ථානයේ ආපන ශාලාවේ වෙඩි ප්‍රහාරයෙන් තුවාල ලැබූ පුද්ගලයා ජීවිතක්ෂයට"
     }
   ]
 }
