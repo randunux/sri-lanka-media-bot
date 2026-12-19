@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f87931b50011f96e",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wU1NRakhWR3E0SHdRMnFZa0FDaU1LMllOalFLbHd1UUJWTGhHSEV1MWpIOU0zazgyNWdhM0xmX3JsdW42Q213",
-      "title": "Amber warning issued for severe lightning across several districts",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T16:00:53.535250+05:30"
-    },
-    {
-      "url_hash": "165aa5b0a20b9d49",
-      "url": "https://www.newswire.lk/2026/12/13/geminids-meteor-shower-expected-to-light-up-sri-lankan-skies-tonight",
-      "title": "Geminids meteor shower expected to light up Sri Lankan skies tonight",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T16:00:53.579484+05:30"
-    },
-    {
       "url_hash": "e820d08684b65402",
       "url": "https://www.newswire.lk/2026/12/13/how-did-premalal-jayasekara-flee-sri-lanka-probe-underway",
       "title": "How did Premalal Jayasekara flee Sri Lanka? Probe underway",
@@ -10950,6 +10936,21 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-19T16:20:35.546683+05:30",
       "card_headline": "සංවර්ධිත රටවල් අභිබවා ලෝක AI භාවිතයේ පෙරමුණ ගැනීමට ඉන්දියාව සමත් වෙයි"
+    },
+    {
+      "url_hash": "906d9f9ab726877e",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDNaa1BfMGZnbnpIS1g0UVpJREZKS29UY1A4bHdUWXpCeWpZalU2Zld6SzNRemZIOFJ0VjhqSXJOd0VMVzZZRjVaeWhJWjJCSlhLYVZpaFA5akd6V3k1QldJczd0X1N2UmFZUHhCR1RYUW5Fa2NnSVNab0FYaFJrX3pDTnhaUVdQZVFtSy1TbVk0NmhRbExCNFFRclJOVm9lLVhRbHJUMUEzcXFSLTQyc3hydlkwUXZxMGpBTy1LYUk",
+      "title": "Improving Sri Lanka eye major scalp of under-pressure India | Hindustan Times Mumbai - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-19T16:30:56.183851+05:30"
+    },
+    {
+      "url_hash": "2c6de9482c974460",
+      "url": "https://hiru.lk/0b5N5Q",
+      "title": "අධිවේගී යතුරුපැදි ධාවන තරගයක නිරත වූ තරුණයින් තිදෙනෙකු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T16:32:49.727236+05:30",
+      "card_headline": "අධිවේගී යතුරුපැදි ධාවන තරගයක නිරත වූ තරුණයින් තිදෙනෙකු පොලිස් අත්අඩංගුවට"
     }
   ]
 }
