@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8352766846983772",
-      "url": "https://hiru.lk/w2mLw3",
-      "title": "හෙට ප්‍රදේශ රැසකට වැසි: අළුයම මීදුම් තත්ත්වයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T15:15:58.168753+05:30"
-    },
-    {
-      "url_hash": "7b4c3d8077c18db7",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0ZuOUNzcE1QU3FmajRFNzk4M2FmaVM5NTYyTkJacUpaYUhrS0JzOFMyRkhvamtQdWVuQm0xc2xmX0kzQjUyaFcyei1JS2JKWk9LSDQ5QUYyMVpUb2djVS11QXkxMG91azcxLV9sZGZvTGVra1gwdDFRS096Qmw3WTdyNjM0aDU2MVZGb1hscWNsQVpYUTBoV0MyOEtWM3lYdGdF",
-      "title": "Local Authority - Talawakele-Lindula Urban Council",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T15:30:49.248865+05:30"
-    },
-    {
-      "url_hash": "1ea6bf2ab105a8b6",
-      "url": "https://www.newswire.lk/2026/12/13/misty-weather-expected-in-several-parts-of-sri-lanka-on-monday",
-      "title": "Misty weather expected in several parts of Sri Lanka on Monday",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T15:36:56.802130+05:30"
-    },
-    {
-      "url_hash": "bd7456384f8813c8",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaFUtMUo4TmJWTFRiYVhJTlFxYjdmMm8zbVVKTzN0ZWZ6eHJZZGNIbENMd1JlSWZMYTJoc2g1eGFQMXQ2UDNILWFnX1BHY0FvdkF1Y2pkZG5JMEgwdkVaVFZUb0RqcGtCcTNBampNTE9ESlk3ZUpnVGxNc1l3RlR5QTh1aGo5aXhjYWp2OGxySUhvZw",
-      "title": "Sri Lanka deports 190 Bangladeshis in a year",
-      "source_name": "The Financial Express",
-      "seen_at": "2026-12-13T15:45:45.237396+05:30"
-    },
-    {
-      "url_hash": "5b1f52553b4dab92",
-      "url": "https://hiru.lk/j64MyD",
-      "title": "ත්‍රිකුණාමලයේ ගංවතුරෙන් පුද්ගලයින් 13,000කට අධික පිරිසක් පීඩාවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T15:45:45.249420+05:30"
-    },
-    {
       "url_hash": "3ed3597df300284a",
       "url": "https://www.newswire.lk/2026/12/13/sri-lanka-risks-losing-gsp-over-repressive-laws-sajith-warns",
       "title": "Sri Lanka risks losing GSP+ over repressive laws, Sajith warns",
@@ -10948,6 +10913,42 @@
       "title": "Dramatic CCTV footage emerges of Galle restaurant shooting",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-19T15:01:34.017412+05:30"
+    },
+    {
+      "url_hash": "3ddede06dfddf783",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FVnVYN1lSdHowTVpHeHRBSXA4OTR2SVJHSlhhSlM1eVV6dGZQbG1jS1VsMDRwdTVvVHQtNUpKQUQ4QnR4cWNz",
+      "title": "Japan warns of risk of further quakes after magnitude 7.2 tremor",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T15:30:47.200053+05:30"
+    },
+    {
+      "url_hash": "d45e6cc815977d3f",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2x0TDJmZFhLQks2NVgxU25CNlN4dHpYaEtJWTg2NW9LZmVObmNLYUwwRlFjSVBVMTQtY0o5b3A5YlRNdUFjMWRWS0J3MEdEVUFGTUxRcy1HRi1NaXFIajFWbFNmckNWV2NRZ1cxa1kxclJBUlZyQzQ4aFZpc0JLLXYwYXlUNHhBdDd2b3VaS0hoU1ZzekV4YlYxcUh1VXhmQmxjeDZUQ1N4R1hBV1ZFZA",
+      "title": "What led to the conflict between Tamil militants and the Sri Lankan government?",
+      "source_name": "Britannica",
+      "seen_at": "2026-12-19T15:30:47.211875+05:30"
+    },
+    {
+      "url_hash": "b76023f82ada61f8",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQkdNNGpKZXV0aUVyV1lUWUxtNlBqbTQ3a25Xd3h0WXowUWJpZ2FOeXRvZG5TcjZ5OHJCeXViNkIyclJRdVVCaS1LRGlFM3QzdDU3aXZVU0VjNl8zRnFwNzVRRDlENk5ZN2h6YjFfVjRsaFVoZHQ1WlN3a0I0TEtwZ1FBRFpweldLcWt3emQzLURHbUphdzZLUE9WWWc5b2FzZ0VhalRtdXl5MkZRcUpMUg",
+      "title": "India vs Sri Lanka Third ODI: How to Watch the Series Decider in Ahmedabad",
+      "source_name": "Around Prague",
+      "seen_at": "2026-12-19T15:30:47.223514+05:30"
+    },
+    {
+      "url_hash": "ec07aea1d236daa1",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YbGh1Mkp1YmxWU3VDa3pIQ2Rocm10UUE5VXRydGM2Z3VlMGJTaFJPRlRkYWhFd09YdlVBYi1KcTZUQ29oUEtacEpNNWJXM3VzQzFGUGdGSGRzTFozbEZpRFZyMnlEcjNZM0pKT0MtTkliM1dNbE5vZnBUQlFydw",
+      "title": "Sri Lanka arrests six suspects in major drug seizure",
+      "source_name": "Latest news from Azerbaijan",
+      "seen_at": "2026-12-19T15:31:22.264684+05:30"
+    },
+    {
+      "url_hash": "8c87315fcb6163ff",
+      "url": "https://www.newswire.lk/2026/12/19/sri-lanka-air-force-drops-seed-balls-from-the-sky-to-restore-forests",
+      "title": "Sri Lanka Air Force drops seed balls from the sky to restore forests",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T15:32:35.246832+05:30",
+      "card_headline": "වනාන්තර ප්‍රතිසංස්කරණය වෙනුවෙන් ගුවන් හමුදාවෙන් ශාක විශේෂ 8ක බීජ අහසින් හෙළයි"
     }
   ]
 }
