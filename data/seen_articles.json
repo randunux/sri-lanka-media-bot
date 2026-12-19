@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "22032066044eb936",
-      "url": "http://island.lk/ciaboc-probes-rs-10m-cheques-in-siriliya-saviya-case",
-      "title": "CIABOC probes Rs. 10m cheques in Siriliya Saviya case",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T07:47:05.188591+05:30",
-      "card_headline": "සිරිලිය සවිය මූල්‍ය අක්‍රමිකතා නඩුව: රුපියල් මිලියන 10ක චෙක්පත් සම්බන්ධයෙන් අල්ලස් කොමිසමට නියෝගයක්"
-    },
-    {
-      "url_hash": "dffc8ac636914f28",
-      "url": "http://island.lk/ect-delays-could-cost-127m-next-year-sajith",
-      "title": "ECT delays could cost $127m next year: Sajith",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T07:47:19.716569+05:30",
-      "card_headline": "කොළඹ වරායේ ECT ප්‍රමාදය නිසා ඇමරිකානු ඩොලර් මිලියන 126ක පාඩුවක් වන බවට විපක්ෂ නායකගෙන් අනාවරණයක්"
-    },
-    {
       "url_hash": "020ae4df85c46c7c",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUHNlNldqRVlEZ25DOGNabUdiZ2oxbXNybGljbmVINW9XXzItX2hXM0dkRlh5S3RNOHFjbGZUcDc0LTlxdzdlemNGeDlzNVZKbTVJcGFaTVd0YVh3N01EcW1WQTk5bXNxVExFYlM2Q2JUclRTdDZDTXdEQlBycVc2ZTVaU0U5djVaTndqYXJnRW4zLVJZbnBadkQ5NXREdF9LTExGbVYtRkp2YjZ6YkFpNXNlSGRuTWs",
       "title": "NMRA tenders for new IT system five years after massive data loss",
@@ -10949,6 +10933,21 @@
       "source_name": "South China Morning Post",
       "seen_at": "2026-12-19T06:46:36.964212+05:30",
       "card_headline": "ශ්‍රී ලංකාවේ මිනිසුන් සහ ඇතින්නන් අතර පවතින මාරාන්තික ගැටුම අනතුරක"
+    },
+    {
+      "url_hash": "160427eee5fc17c2",
+      "url": "https://hiru.lk/754anN",
+      "title": "කියුබාව සම්බන්ධයෙන් අමෙරිකානු හමුදා මෙහෙයුමක් ගැන රහස් සාකච්ඡා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T07:00:43.028613+05:30"
+    },
+    {
+      "url_hash": "186d374e02bf0ed9",
+      "url": "https://hiru.lk/d5wxCX",
+      "title": "ගනේමුල්ල සංජීවගේ ප්‍රධාන ගෝලයෙකු බව කියන S.F. ජගත් මෙරටට රැගෙන එයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T07:00:56.219269+05:30",
+      "card_headline": "ගනේමුල්ල සංජීවගේ ප්‍රධාන ගෝලයා S.F. ජගත් මෙරටට රැගෙන එයි"
     }
   ]
 }
