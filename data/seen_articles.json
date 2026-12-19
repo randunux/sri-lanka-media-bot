@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1409b522171b333a",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFlEZlZUVUxIaFZNMF9neDZLcHlpcWstVnFjaF9EY1BUa3NIeFpFYnJRTVR3UFZjUTk1eUZkNmpERjJBbExIeXJySVg2UXh2dDJVMktwZnQxNXY2U21ETDNKcndsUmM1X1V0b1B3QjVrdDVFcnhCS056UXlyUWlSd3lEdy1YLWRRaWxrWUlraGk2eW0wZXdObDYyUzg4YW9u",
-      "title": "Sri Lanka Reaffirms Support for Maldives Amid Cyclone Kaani",
-      "source_name": "Newsfirst.",
-      "seen_at": "2026-12-13T07:45:54.356043+05:30"
-    },
-    {
-      "url_hash": "58fed5ce655eb0d1",
-      "url": "http://island.lk/lankan-passport-data-exposed-in-cyber-flaw",
-      "title": "Lankan passport data exposed in cyber flaw",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T07:46:55.489018+05:30",
-      "card_headline": "ලංකාවේ ආගමන විගමන පද්ධතියේ තොරතුරු 40,000ක් අනාරක්ෂිත කළ Cyber දෝෂයක් හෙළිවෙයි"
-    },
-    {
       "url_hash": "22032066044eb936",
       "url": "http://island.lk/ciaboc-probes-rs-10m-cheques-in-siriliya-saviya-case",
       "title": "CIABOC probes Rs. 10m cheques in Siriliya Saviya case",
@@ -10949,6 +10934,21 @@
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-19T06:31:01.154740+05:30",
       "card_headline": "ලන්ඩන් නුවර ශ්‍රී ලංකා දූත මණ්ඩලයට පවුම් මිලියන 1ක ගෙ නොමැති වාහන ගාස්තු බරක්"
+    },
+    {
+      "url_hash": "a2d2e8ee037f2233",
+      "url": "https://hiru.lk/Hxc93w",
+      "title": "UnitedHealthcare ප්‍රධාන විධායක නිලධාරියාගේ ඝාතනයට ලුයිජි මැන්ජියෝනිට වසර 35ක සිරදඬුවමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T06:46:17.724659+05:30"
+    },
+    {
+      "url_hash": "1b6b489126372e53",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWRpaS1zLXZneDUyOTBYRlZKRWJIZXQydGw1OV9NN2JEbTQ5YU53Y0tUTUxCc3p1Q2k2b2Jkc3BqNHhTTzUtZEVFX1lYdm1DNDEzMGpkT2hpU3BWa2VnazhQRFdPNG5XTzBGYldTTDNSOEZzQU9DT09acXoxVG41UnNMLU5zNEs4d25pTlZtSWNvSU5qX2pSQlVR",
+      "title": "In Sri Lanka, humans and elephants are locked in a deadly stand-off",
+      "source_name": "South China Morning Post",
+      "seen_at": "2026-12-19T06:46:36.964212+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ මිනිසුන් සහ ඇතින්නන් අතර පවතින මාරාන්තික ගැටුම අනතුරක"
     }
   ]
 }
