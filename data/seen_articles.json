@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "799843a50186dc4c",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDZBb2xyU1I0V09CLVhwRFo0czlPQ2JubHVSYWZKdGhUOFZFNGZvWHBjNC0wQmdnVUdmazBvRmt1ZWlGSTJZVzZ3RXg0WDdvLVFwakt5dEYzeEt5eFJKeENKUm5DY3lBRnNuRjROMFRsNXQ3Tk8xaWFhV0praTFHdnZ1bUNkZXZQZHVWSDNRYmNyUlQyTXQ5MkVaVmdzQ1JQbVFKMWcyaGRFSk12",
-      "title": "Taking Sri Lanka’s craft and culture to a broader platform",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T11:45:43.992015+05:30"
-    },
-    {
-      "url_hash": "6ddbd03797add05e",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR1lfZ3FOdjJyZDhwbzJfTkNFV1ZTUnRlVmRTb25Ka3luMVBQUnNmWUlRZVBNakhTWUtuMUJrd2ltc0d2VVpiWEhpMUFZYzZJMHB0dF9sczVtdVMyT0JRSWEzLWkwNXZkaUFhcGRyTnpiOUpZQXJuUHVUUHhCZlZoNjNyTVhyNEFmdVNrMEVRaGc2ZWtOSFFvNjlIZ0YtU2xWSnptNGpSbG5NWGJwQl9nQVd4cjZKeGRyZDhvbkFWem1nWGdK0gHKAUFVX3lxTFBuLVB5czFkWjUyU2xFc05heENmczNzOWhQdlBJckRJMUh1NkljdFduQzBmdWx5ZXVGTzEyb3Awb2ZMcko0SER2NEJxWGJIREZFVDJ6U3RsczdCTU5JaDY3Z2hWdmF3dzRielZrR3U3WHZXNHk5eHBHTzFVVzJzcVFQVkN1aC1aemNMVTFoSzV1NkFTYjQzaW5IVFVVQ3ZRMk9mYmpFU1I0REhRc1VSdkwzcEIyYmRRTE43SGF1X2dIcGpGcTE3R3kxUmc",
-      "title": "Sri Lanka President Dissanayake to be chief guest at India's 78th Republic Day",
-      "source_name": "Greater Kashmir",
-      "seen_at": "2026-12-13T11:45:44.005629+05:30"
-    },
-    {
       "url_hash": "9ce1d31f0033a5a6",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1F2NUFxWFdpbGhmd296VnBtelJYZWdyU2UwdUVvVHBTSnJKYnd6NjdrMnJQdVlnZ0JIcEp3Yi1RVHdpYTZ2cTcyQkE3TzNUamxPdWJMRW54eEM0Z0lMQzdVaU5OUk1OWkNmUWNUZ3hldFpHWnNsWjB5OXlpdWVrVlJDZzBDV1JaQzBXa2xWLTk4NlYza0RTd3JZZUxhdFpnc0E",
       "title": "Ranil case: Magistrate pulls up AG’s Dept. for delay",
@@ -10948,6 +10934,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T10:46:39.849152+05:30",
       "card_headline": "හොරණ පාන් කඩේ හන්දියෙන් හිසේ තුවාල සහිත මළ සිරුරක් හමුවෙයි"
+    },
+    {
+      "url_hash": "0699c39450ff1ff6",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXJVU1k4MzlkX3oyTGlOdzRLVlh3SjIzUDVYTVMzdWZ3R1JkdTVZY0lwdjZkSk01WUZPXzEzOGtFNjR2RkhwT2IyUUF1NklMX3RVSHJPRHdIdzN3ZjBuS1NZY3lYRzd5RkVjWGFUR09JaTA2VGJsUTJpYkM5VkdqcE9OcmdrSlVSN0FpNnU3OFFCMDdFV1VUVGFuVzgwbV80QUlaWkZR",
+      "title": "Local Authority - Eravur Pattu PS",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T11:01:21.237015+05:30"
+    },
+    {
+      "url_hash": "5cda787ee4b7d494",
+      "url": "https://hiru.lk/7VSmT5",
+      "title": "බන්ධනාගාර බස් රථයක් සහ වෑන් රථයක් ගැටී 4ක් රෝහලේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T11:02:41.790585+05:30",
+      "card_headline": "බන්ධනාගාර බස් රථයක් වෑන් රථයක ගැටී පුද්ගලයින් 4 දෙනෙකු රෝහල්ගත කෙරේ"
     }
   ]
 }
