@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "be5f91b89d6d4504",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVnQwX2JxcU92ZW4xaVljMXowUzdrQW00b0ktdllTV2RsWGNwT2RZOVAwTWc0eDlSNWVVNE9NTFd0dmJ4eTNlUTNyU3V6TVJ1UlozUTBpd0pJdVVEN1drLVhvaTlOenJrT3dwQkRzaWdROTZqa1BtaVdPQ0Y5ZS12UlVHdDVBYnNNWWZKNUlZajdlcXNrbXBvNEF4V0dPQk9YZnNKVFRzb3NGSjNiNW9oVHBabUN5V2dNbFNyYw",
-      "title": "Airlines face litigation in unpaid Sri Lankan airport taxes",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T12:31:23.423657+05:30",
-      "card_headline": "ගුවන් සේවා සමාගම්වලට එරෙහිව නීතිමය පියවර: ගෙවා නොමැති බදු අය කර ගැනීමට අධිකරණයට"
-    },
-    {
-      "url_hash": "1abc8a5a0ff095f0",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjSVFSajhaQWhIclNRRVpUTmJjRFJweGJiZ3NLbUhKRmFwMWx2b0wtSlBGenc2TUZ4alpTS01uRVF6NTFEaUwzRFNtaEc2cVRtdEphTmhLYzRMRllv",
-      "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-13T12:45:46.626124+05:30"
-    },
-    {
-      "url_hash": "37e7c332b77c322d",
-      "url": "https://dailynews.lk/2026/12/13/breaking-news/1056751/sports-minister-participates-in-ica-international-half-marathon",
-      "title": "Sports Minister Participates in ICA International Half Marathon",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T12:45:46.637727+05:30"
-    },
-    {
-      "url_hash": "5c350bfab71362e8",
-      "url": "https://dailynews.lk/2026/12/13/breaking-news/1056748/g-c-e-a-l-examination-results-expected-within-two-weeks",
-      "title": "G.C.E. A/L Examination Results Expected Within Two Weeks",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T12:45:59.400677+05:30",
-      "card_headline": "ඉදිරි සති දෙක ඇතුළත අධ්‍යයන පොදු සහතික පත්‍ර උසස් පෙළ ප්‍රතිඵල නිකුත් කරන බව කොමසාරිස් කියයි"
-    },
-    {
       "url_hash": "5ecb0cd0ccab0e68",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2cDVSTUZPbVRiY1ZrU1M4OGl3dDM0SUVfcHZsdy1JSy1xaVQ3cTI1RzVYbDN0MWNzOFlRWDJHcWtmRy1XU044",
       "title": "Sri Lanka’s gold reserves increase by 33.3% in November – CBSL",
@@ -10951,6 +10921,37 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-19T12:46:09.676022+05:30",
       "card_headline": "ගාල්ල දුම්රිය ස්ථානයේ ආපන ශාලාවේ වෙඩි ප්‍රහාරයෙන් තුවාල ලැබූ පුද්ගලයා ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "d199de1f1fee2390",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWlNSWNDTDZQMnFvWGM5MEVmTnMxZHltQkJzT3oxM3ZmRjRZQ0pyaFlUNTRLcE1FemViM1lfUTdta1dvNlNFX0xKa21pN2p2SlpzOUwxYUZxNm9YbmI4NDFBU3hGMTQ2aGlJRGNJc2FILUppc3JsVnJkaEU5VUhQUGxjZndYOXgzSkV3eUVabDUxZ182ZDdabnlVSWVFemwzWV96NQ",
+      "title": "Sri Lanka Youth aim for win against Hong Kong China | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-19T13:00:43.111687+05:30"
+    },
+    {
+      "url_hash": "8fe1ba17026410f4",
+      "url": "https://www.newswire.lk/2026/12/19/sri-lankas-outstanding-credit-card-debt-rises-to-rs-217-billion",
+      "title": "Sri Lanka’s outstanding credit card debt rises to Rs. 217 billion",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T13:02:59.498757+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ Credit Card ණය රුපියල් බිලියන 217 දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "014746c795a97de2",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0trZGtXNmt5TUpnSzZ3MVZOYXMwdlozTkRJVlBpWWx0dVpEdjFxSkUxcXAwa3FWNkF6b3ZrTXBTSk9lMEhoUTNQdFVDLUk1bTNLQ3IzZ3pldUdUekpLckNvR0w4RkkxSDRkSERwR29lQVd2WXVrdEhieHpIVEV5OFBwaDZ6RW90OW9MeHl6Zm9tN0JLNzJlLVc0b2ptb2VPakVnSQ",
+      "title": "India and Sri Lanka Resume Talks on Economic Cooperation Agreement Indo-SL 5",
+      "source_name": "Revoi.in",
+      "seen_at": "2026-12-19T13:03:08.681995+05:30",
+      "card_headline": "ආර්ථික සහයෝගීතා ගිවිසුම වෙනුවෙන් ඉන්දියාව සහ ශ්‍රී ලංකාව යළි සාකච්ඡා අරඹයි"
+    },
+    {
+      "url_hash": "e2d91e1115d1ef76",
+      "url": "https://hiru.lk/y3FDmL",
+      "title": "උත්සව සමයේදී මිල වැඩිවීමකින් තොරව කුකුළු මස් හා බිත්තර පාරිභෝගිකයන්ට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T13:03:23.536130+05:30",
+      "card_headline": "උත්සව සමයේදී මිල ඉහළ නොයවා කුකුළු මස් සහ බිත්තර පාරිභෝගිකයන්ට ලබාදීමට තීරණය"
     }
   ]
 }
