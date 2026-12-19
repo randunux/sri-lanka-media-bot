@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "98708cae6211fbfe",
-      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
-      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-13T12:00:56.961243+05:30"
-    },
-    {
-      "url_hash": "0a47e4651d9771e7",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tNXN2cUc2dHRrbEJMRDJ0TFFxcG90UFlsNzlMYTNOR1FiamgzVVo2VklfcGhFNnB1YzZENUtRMjJoTEloV053",
-      "title": "400 inmates transferred from Galle Prison to Boossa Prison amid overcrowding",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T12:01:02.480483+05:30"
-    },
-    {
-      "url_hash": "227e74688f98a2bc",
-      "url": "https://dailynews.lk/2026/12/13/breaking-news/1056727/opening-of-spill-gates-at-the-daduru-oya",
-      "title": "Opening of Spill Gates at the Daduru Oya",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T12:01:50.827557+05:30"
-    },
-    {
       "url_hash": "adca4b5c2ef46664",
       "url": "https://dailynews.lk/2026/12/13/breaking-news/1056731/foreigner-arrested-for-disorderly-conduct",
       "title": "Foreigner Arrested for Disorderly Conduct",
@@ -10950,6 +10929,29 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T11:31:32.288630+05:30",
       "card_headline": "දකුණු මුහුදේදී අත්අඩංගුවට ගත් බහුදින යාත්‍රාවෙන් මත්ද්‍රව්‍ය කිලෝ 100ක් සොයාගනී"
+    },
+    {
+      "url_hash": "db08f0aa720ca2c4",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2x6RGhydWdIZG8wNDV5TWhtTy1WeXdJbDRUOGhWMjQtYUNETGc5VkxjNlFFaTA5bnF0UXh6OTl1M3p1QnBxOGFYcE1rczBXUFd4MTZwdUl3bkFJd2p5dVBZSHIwczVuNnQ0S1ZqcGdzOTQxdmNxQ0lRQTIxVEdUTlNRSFFYU2NMeU5YdFJFMnZFbzNIb1lSQkowanZ6M2pObnRJLVM3RHBpQ2xjb2RNOWJ1Zw",
+      "title": "On the Line: Three Factory Fires in Five Days Leave Four Garment Workers Dead in India",
+      "source_name": "WWD",
+      "seen_at": "2026-12-19T11:45:45.591000+05:30"
+    },
+    {
+      "url_hash": "afca5f4549f55685",
+      "url": "https://www.newswire.lk/2026/12/19/red-notice-suspect-linked-to-multiple-shootings-brought-back-from-dubai",
+      "title": "Red Notice suspect linked to multiple shootings brought back from Dubai",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T11:45:59.967060+05:30",
+      "card_headline": "ඩුබායි සිට රැගෙන ආ රතු නිවේදන ලාභී පාතාල වෙඩික්කරු සීඅයිඩී භාරයට"
+    },
+    {
+      "url_hash": "cf308ce37da6e02e",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaV0o4RTNMVzI1MVhyZjVVWGNpUEUyRzEzMzBNdVAySXRkcTIzdjk1MVNCWFh6VVZPbHFJYnR2OXd5cnVaM2pR",
+      "title": "GMOA says talks with President 'positive', central committee to make final decision",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T11:46:12.344708+05:30",
+      "card_headline": "ජනාධිපතිවරයා සමඟ පැවති සාකච්ඡාව ධනාත්මකයි — GMOA මධ්‍යම කාරක සභාවෙන් අවසන් තීරණයක්"
     }
   ]
 }
