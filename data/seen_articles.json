@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "56ec9d2d9c70ae86",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ3MtVEoyMTFVNFhsYjZSQWFfWldwVVNyUzZtZUJLZFQ2d2tzOTd0UjY3MktoZWV6U3k0WjZVd0lscUhGX1RNT0VKVTRFc1NJM0hOOUZOamhoaGNlMGpxWDNiXzFjZ0E5Zlp4c3BSY3Z3MlBwV1NMWGN0TV9FU0xBWHlGbTlwd0dWVjd1eW5nalAtSFNqRXBZSzluSUVSYnBucHRHY0ZuNWJ3ZXFCWkVRbjZTY3FUMjhvOVE",
-      "title": "Attracting Singapore investments to the Port City Colombo",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T16:49:27.485652+05:30",
-      "card_headline": "කොළඹ Port City වෙත Singapore ආයෝජන ආකර්ෂණය කර ගැනීමට පියවර"
-    },
-    {
-      "url_hash": "f23fbb97d5e4b0a3",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-13T16:50:17.412807+05:30",
-      "card_headline": "භාණ්ඩවලින් 95%ක බදු කපාහරිමින් කැනඩාව සහ ඉන්දියාව ඓතිහාසික වෙළෙඳ ගිවිසුමකට එළඹෙයි"
-    },
-    {
-      "url_hash": "24b0f9ee78dac2b6",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1kX3RUNGRCZ1NUMnEwUTFaM1F5OF8yei1mbWN6Vk9rY2FubHNjLUNSMGtzYkUycklYTTJpVzVxcmZzTmdnU2Ew",
-      "title": "Government’s proposed laws could jeopardise Sri Lanka’s GSP+ benefits - Sajith",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-13T17:00:51.157141+05:30"
-    },
-    {
       "url_hash": "3587f22de5e6f79c",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTlBBR0xVOW4yT1VJSlpBYXRYZDhZeGtIa0QyNVdjX3FHRk40UUdHd29EcmhWLTl1V0M4T2JtQUp3WXJSMEw1OHpFN3FCc0k0alIyc1BBMUhhZnpFUktqY1o1dTNUbHRtV3FXMzRfdW1tazlBQkVBR010cnY3S3NMWURwNlU3Ul9SclVHdkVRVW5CdkE",
       "title": "Sri Lanka upgrades SPC’s Jeewani production facility",
@@ -10951,6 +10928,29 @@
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-19T17:20:28.322826+05:30",
       "card_headline": "PTA වෙනුවට ගෙනෙන නව පනත් කෙටුම්පත හමුදාව සහ පොලිසිය පාර්ලිමේන්තුවේදී සාධාරණීකරණය කරයි"
+    },
+    {
+      "url_hash": "186c8e8badbf406a",
+      "url": "https://hiru.lk/HJtvK2",
+      "title": "\"AI තාක්ෂණයෙන් මහා ව්‍යසනයක් අතළඟ\" - Google ප්‍රධාන පර්යේෂකයෙකු ඉල්ලා අස්වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T17:30:57.531977+05:30"
+    },
+    {
+      "url_hash": "de86e62c69bd8c36",
+      "url": "https://www.newswire.lk/2026/12/19/festive-season-crackdown-66-supermarket-raids-in-a-single-day",
+      "title": "Festive season crackdown: 66 supermarket raids in a single day",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T17:31:42.940073+05:30",
+      "card_headline": "උත්සව සමයේ පාරිභෝගික සුරාකෑමට එරෙහිව Supermarket 66ක් එකවර වටලයි"
+    },
+    {
+      "url_hash": "99ca7bf07a5c9747",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRcWtLSXJwRm1iNlZrazdKSC1xaFFUbGhyT1BvRExROGstZEdfbW05YW5XV3lLX2ZfN0x1X3g3aGd6UHlUQzFF",
+      "title": "ITAK raises concerns over proposed anti-terrorism & organised crime bills during EU visit",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T17:33:29.344140+05:30",
+      "card_headline": "යෝජිත ත්‍රස්ත විරෝධී පනත් ගැන ITAK පක්ෂය EU බලධාරීන්ට කරුණු දක්වයි"
     }
   ]
 }
