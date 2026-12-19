@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "020ae4df85c46c7c",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUHNlNldqRVlEZ25DOGNabUdiZ2oxbXNybGljbmVINW9XXzItX2hXM0dkRlh5S3RNOHFjbGZUcDc0LTlxdzdlemNGeDlzNVZKbTVJcGFaTVd0YVh3N01EcW1WQTk5bXNxVExFYlM2Q2JUclRTdDZDTXdEQlBycVc2ZTVaU0U5djVaTndqYXJnRW4zLVJZbnBadkQ5NXREdF9LTExGbVYtRkp2YjZ6YkFpNXNlSGRuTWs",
-      "title": "NMRA tenders for new IT system five years after massive data loss",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T07:47:29.181786+05:30",
-      "card_headline": "මහ දත්ත හානියකින් වසර 5කට පසු NMRA නව IT පද්ධතියක් සඳහා ටෙන්ඩර් කැඳවයි"
-    },
-    {
-      "url_hash": "1894f85fe5fe77a8",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qZ2cyVEdNMFRWUGc3SkRUWmlBR0I4R25TU1JKMnBNNW83RE13enJtcVVLc0NfeTNSbS1TdzJKbl9PNzlTT3hJVVZidXFTQXUzdjNLNmVta1YyOThtTUtrTmZGQkxVSWpUdGtSTg",
-      "title": "ONLINE Young dancers on stage",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T08:00:41.928851+05:30"
-    },
-    {
       "url_hash": "223e801b4a467651",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wQVI3ZUkzeWd4X1RxRVlzUzQ5WTRQcW5vWVhsaDBHdFptX0d0RnRyVHdwaUc4ZWU0RjB6cER4WlNJaDhDSDNmSnZucUpUc2EwZjZZdml1N2dVb3JDOVZpQWZlWm5lQmtTbkpFNEJRa2k",
       "title": "‘Oh, my God’",
@@ -10948,6 +10933,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T07:00:56.219269+05:30",
       "card_headline": "ගනේමුල්ල සංජීවගේ ප්‍රධාන ගෝලයා S.F. ජගත් මෙරටට රැගෙන එයි"
+    },
+    {
+      "url_hash": "091a2e6f590398f3",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE01V1c0ZmY2a2lNYkZVM2FLMWpwbDQ3WkhXcmk1LTg0YTRjUjQ4Q3VDNFZNTEZJSXd0UmZXNDdVN1JBTWhzamc",
+      "title": "Good morning Sri Lanka!",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-19T07:15:58.803074+05:30"
+    },
+    {
+      "url_hash": "ef07b70883d0d869",
+      "url": "https://hiru.lk/P2p2af",
+      "title": "ශ්‍රී ලංකාව සහ රුසියාව අතර පාර්ලිමේන්තු සබඳතා ශක්තිමත් කිරීමට අවධානය",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T07:16:34.757792+05:30",
+      "card_headline": "ශ්‍රී ලංකාව සහ රුසියාව අතර පාර්ලිමේන්තු සබඳතා තවදුරටත් ශක්තිමත් කිරීමට අවධානය"
     }
   ]
 }

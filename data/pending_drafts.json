@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "d3e31886": {
-      "page": "voj",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "source_name": "BBC World News",
-      "category": "tech",
-      "color_preset": "tech",
-      "card_headline": "විද්‍යාත්මක සොයාගැනීම් සිය ගණනක් එළිදක්වමින් **Claude AI** මානව ඉතිහාසයේ නව පෙරළියක්",
-      "facebook_post": "කෘත්‍රිම බුද්ධිය (AI) ආධාරයෙන් ජනනය කරන ලද විභව විද්‍යාත්මක සොයාගැනීම් සිය ගණනක් ප්‍රසිද්ධ කරමින් Anthropic සමාගම විද්‍යා ලෝකයේ දැවැන්ත පෙරළියක් සිදු කර ඇත. Claude නම් ඔවුන්ගේ AI ආකෘතිය භාවිතයෙන් මාස දෙකක් තුළ ප්‍රසිද්ධ ජෙනෝම දත්ත විශ්ලේෂණය කර ඇති අතර, එයින් ජීවීන් DNA භාවිත කරන අපූරු ක්‍රමවේද ඇතුළු විස්මිත සොයාගැනීම් රැසක් අනාවරණය වී තිබේ.\n\nමෙම සොයාගැනීම් අතර මිනිස් මොළයේ ක්‍රියාකාරී අලුත්ම ජීනයක් මෙන්ම මෝරුන්ගේ සුවිශේෂී ආඝ්‍රාණ ශක්තිය පැහැදිලි කළ හැකි ජීන ද වෙයි. විද්‍යාත්මක පර්යේෂණ සඳහා AI ආකෘතිවලට සාර්ථක දායකත්වයක් ලබා දිය හැකි බව මේ හරහා තහවුරු වන බව Anthropic ප්‍රධානී Dario Amodei පවසයි. ජාත්‍යන්තර පර්යේෂකයන්ට මෙම සොයාගැනීම් තවදුරටත් විමර්ශනය කිරීම සඳහා මූල්‍ය ආධාර ලබා දීමට ද එම සමාගම දැන් පියවර ගෙන ඇත.",
-      "caption": "කෘත්‍රිම බුද්ධිය (AI) ආධාරයෙන් ජනනය කරන ලද විභව විද්‍යාත්මක සොයාගැනීම් සිය ගණනක් ප්‍රසිද්ධ කරමින් Anthropic සමාගම විද්‍යා ලෝකයේ දැවැන්ත පෙරළියක් සිදු කර ඇත. Claude නම් ඔවුන්ගේ AI ආකෘතිය භාවිතයෙන් මාස දෙකක් තුළ ප්‍රසිද්ධ ජෙනෝම දත්ත විශ්ලේෂණය කර ඇති අතර, එයින් ජීවීන් DNA භාවිත කරන අපූරු ක්‍රමවේද ඇතුළු විස්මිත සොයාගැනීම් රැසක් අනාවරණය වී තිබේ.\n\nමෙම සොයාගැනීම් අතර මිනිස් මොළයේ ක්‍රියාකාරී අලුත්ම ජීනයක් මෙන්ම මෝරුන්ගේ සුවිශේෂී ආඝ්‍රාණ ශක්තිය පැහැදිලි කළ හැකි ජීන ද වෙයි. විද්‍යාත්මක පර්යේෂණ සඳහා AI ආකෘතිවලට සාර්ථක දායකත්වයක් ලබා දිය හැකි බව මේ හරහා තහවුරු වන බව Anthropic ප්‍රධානී Dario Amodei පවසයි. ජාත්‍යන්තර පර්යේෂකයන්ට මෙම සොයාගැනීම් තවදුරටත් විමර්ශනය කිරීම සඳහා මූල්‍ය ආධාර ලබා දීමට ද එම සමාගම දැන් පියවර ගෙන ඇත.\n\n#Anthropic #ClaudeAI #TechNews #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/1280px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "Dario Amodei",
-      "topic_query": "Anthropic Claude AI",
-      "unsplash_query": "artificial intelligence technology",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "d3e31886",
-      "created_at": "2026-12-18T13:01:39.786652+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1515,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBetrJOFcg480mLc_nTBlaBWEIC6EjAACGxRrG53yKFXsdEwRm7JKcQEAAwIAA3cAAz0E",
-      "text_message_id": 1516
-    },
     "a9c78f8c": {
       "page": "voj",
       "title": "Rs. 300 million fraud case: Buddhika Pathirana further remanded",
@@ -1601,6 +1574,33 @@
       "photo_message_id": 1671,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBodrJd5Pe5ZvHcVZTJvOLt1upa42bQACKhNrG53yMFViA5IsihmTWgEAAwIAA3cAAz0E",
       "text_message_id": 1672
+    },
+    "412fb660": {
+      "page": "voj",
+      "title": "ශ්‍රී ලංකාව සහ රුසියාව අතර පාර්ලිමේන්තු සබඳතා ශක්තිමත් කිරීමට අවධානය",
+      "summary": "ශ්‍රී ලංකාව සහ රුසියාව අතර පාර්ලිමේන්තු සබඳතා ශක්තිමත් කිරීමට අවධානය Read more>>> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
+      "source_name": "Hiru News",
+      "category": "politics",
+      "color_preset": "default",
+      "card_headline": "ශ්‍රී ලංකාව සහ රුසියාව අතර **පාර්ලිමේන්තු සබඳතා** තවදුරටත් ශක්තිමත් කිරීමට අවධානය",
+      "facebook_post": "ශ්‍රී ලංකාව සහ රුසියාව අතර පවතින ද්විපාර්ශ්වික මිත්‍රත්වය සහ පාර්ලිමේන්තු සහයෝගීතාව ඉදිරියට තවදුරටත් ශක්තිමත් කර ගැනීම කෙරෙහි දෙරටේම විශේෂ අවධානය යොමුව තිබේ. දෙරට අතර ඓතිහාසිකව ගොඩනැඟී ඇති රාජ්‍ය තාන්ත්‍රික සබඳතා තවදුරටත් ඉදිරියට ගෙන යමින් පාර්ලිමේන්තු මට්ටමේ ක්‍රියාකාරී සහයෝගීතාව ඉහළ නැංවීම මෙහි ප්‍රධාන අපේක්ෂාව වී ඇත.\n\nවිශේෂයෙන්ම දෙරටේ පාර්ලිමේන්තු නියෝජිතයින් සහ ව්‍යවස්ථාදායක ආයතන අතර අත්දැකීම් හුවමාරු කර ගැනීමත්, ජාත්‍යන්තර වේදිකාවන්හි සහයෝගීතාව තහවුරු කර ගැනීමත් පිළිබඳව මෙහිදී සාකච්ඡා වී තිබේ. දෙරටේ ජනතාව අතර පවතින සබඳතා ශක්තිමත් කිරීම උදෙසා මෙවැනි ව්‍යවස්ථාදායක මට්ටමේ සම්බන්ධතා තීරණාත්මක කාර්යභාරයක් ඉටු කරන බව වැඩිදුරටත් අවධාරණය කෙරේ.",
+      "caption": "ශ්‍රී ලංකාව සහ රුසියාව අතර පවතින ද්විපාර්ශ්වික මිත්‍රත්වය සහ පාර්ලිමේන්තු සහයෝගීතාව ඉදිරියට තවදුරටත් ශක්තිමත් කර ගැනීම කෙරෙහි දෙරටේම විශේෂ අවධානය යොමුව තිබේ. දෙරට අතර ඓතිහාසිකව ගොඩනැඟී ඇති රාජ්‍ය තාන්ත්‍රික සබඳතා තවදුරටත් ඉදිරියට ගෙන යමින් පාර්ලිමේන්තු මට්ටමේ ක්‍රියාකාරී සහයෝගීතාව ඉහළ නැංවීම මෙහි ප්‍රධාන අපේක්ෂාව වී ඇත.\n\nවිශේෂයෙන්ම දෙරටේ පාර්ලිමේන්තු නියෝජිතයින් සහ ව්‍යවස්ථාදායක ආයතන අතර අත්දැකීම් හුවමාරු කර ගැනීමත්, ජාත්‍යන්තර වේදිකාවන්හි සහයෝගීතාව තහවුරු කර ගැනීමත් පිළිබඳව මෙහිදී සාකච්ඡා වී තිබේ. දෙරටේ ජනතාව අතර පවතින සබඳතා ශක්තිමත් කිරීම උදෙසා මෙවැනි ව්‍යවස්ථාදායක මට්ටමේ සම්බන්ධතා තීරණාත්මක කාර්යභාරයක් ඉටු කරන බව වැඩිදුරටත් අවධාරණය කෙරේ.\n\n#SriLankaRussia #ParliamentLK #DiplomacyLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sri_Lanka_Parliament_2024.svg/1280px-Sri_Lanka_Parliament_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/New_Sri_Lankan_Parliament_in_Kotte.jpg/1280px-New_Sri_Lankan_Parliament_in_Kotte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Parliament",
+      "unsplash_query": "parliament diplomacy",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "412fb660",
+      "created_at": "2026-12-19T07:16:30.864686+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1673,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBolrJeH5qyMLJLi6rTwWiK1-yZ1FogACMRNrG53yMFUYbsIsysvp1QEAAwIAA3cAAz0E",
+      "text_message_id": 1674
     }
   }
 }
