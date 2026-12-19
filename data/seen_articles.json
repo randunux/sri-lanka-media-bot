@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ae26b572ba4d1cd1",
-      "url": "https://hiru.lk/cs8rxK",
-      "title": "බිත්තර දාන්න හදන කිකිලි පැටව් බලන්න ඇමති ලාල් මාරවිලට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T00:01:02.514796+05:30"
-    },
-    {
-      "url_hash": "a0a3f6de8ed89d61",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkbFdRUjJwMWNMcGdHdnRTclBCcmh2Q29lN1Z0UkdUT0xEemgtTXlkcjRhdk56TjJvQVp5ZGdScFMxcDFkaTZz",
-      "title": "Pavan Rathnayake slams fourth ODI century during series opener against India",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T00:01:02.524626+05:30"
-    },
-    {
-      "url_hash": "e4405d9e3169ea8a",
-      "url": "https://www.newswire.lk/2026/12/13/ravi-karunanayake-proposes-people-led-national-policy-framework-for-sri-lanka",
-      "title": "Ravi Karunanayake proposes people-led national policy framework for Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T00:01:02.534452+05:30"
-    },
-    {
-      "url_hash": "c100ba79282028a5",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEdHZ2o0Y0tCcG05RTQ3QlFoR1ZsbFNod0RhRUlrWFU4QlUtN1F6dnVlYzFIbGMwdEtiampRbE43a25YdnpoRGI2Q013N1NlbVZKUDFlTmxRMG4wUkdjaVFRNXgtVUs0eG02ZFRaaTBOQjh4ZkE2dlFsZElMZHdNaE1BUUxrTGNsVDlWajUzRS01bHJnYlJ0T1JwY0RGN01BQmdiV040ZFZQUUEzdWc",
-      "title": "Sri Lanka seek Rawalpindi miracle at Visakhapatnam today",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-14T00:01:02.544278+05:30"
-    },
-    {
-      "url_hash": "1be63e23d7b315a0",
-      "url": "https://hiru.lk/NHsHV7",
-      "title": "2025/2026 ආදායම් බදු වාර්තා ගොනු කිරීමට දුන් සහන කාලය හෙටින් අවසන්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T00:01:02.553886+05:30"
-    },
-    {
-      "url_hash": "68b9a6a273903e71",
-      "url": "https://hiru.lk/bcJMM5",
-      "title": "පොළොන්නරුව - මඩකලපුව මාර්ගයේ මනම්පිටිය හා ගල්ලෑල්ල අතර වාහන ගමනාගමනය හෙට උදෑසන තෙක් සීමා කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T00:01:02.563822+05:30"
-    },
-    {
       "url_hash": "d3f1e601be2ee6e2",
       "url": "https://hiru.lk/Rh3YWS",
       "title": "ලියෝ පාප්වහන්සේ සිය පළමු කාදිනල්වරුන් කණ්ඩායම නම් කරයි",
@@ -10945,6 +10903,48 @@
       "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
       "source_name": "BBC World News",
       "seen_at": "2026-12-20T02:00:38.571238+05:30"
+    },
+    {
+      "url_hash": "3a57852af4591507",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ09GVTZlUmp0YnJ2RjRFckx1RllyUGE2MmNuRFg3anhiZ3p5OXFBQ1FaM1hVSWhMUEtLTTlZVTlNeTBzTjh1NXZva21JUWp3MlhuTjdWbV9RclVXQXpNdVRXQTE5b0F4eG9nLWg0cHo0dU1odlQxMlNoXzFFNFFoUDBSQ0h0RF9VWnQ3R1F3",
+      "title": "Park Seo-jin Faces Crisis in Sri Lanka as Janggu Is Left Behind",
+      "source_name": "조선일보",
+      "seen_at": "2026-12-20T03:00:45.397575+05:30"
+    },
+    {
+      "url_hash": "ca1bb0eb06ce59a3",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T03:00:45.412064+05:30"
+    },
+    {
+      "url_hash": "bbdede7bf9cde424",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVFIMS1VVFRLS0p4c0NLN25WcV9XNm9sNzl3c0JYTDJMN3RfbzV2ckwtVW9Nb0gtYkxqcmhIc3NrempVZzVRbDBVS3dBWHJYR21idUtmMnZ0dHVPNFZrTkdpWXEzanRNWXRRWGtFU3BmTlgyYnRoWjloVElydUZBWlpQSkJsSmJqZmpOcnpEcWJVeTVSNVY3a0hfaklHRGotSWtFTGR6UnNDVUlTV1E1TWJTVFVhUQ",
+      "title": "Rotary renews focus on youth, peace building and global humanitarian mission",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T03:00:45.425814+05:30"
+    },
+    {
+      "url_hash": "5147802b60a99f23",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONXdhMnhqdFhoODVFTGp6TjltTnBHVkliWmg4eHhBR2N1cm90RmgtaDJfcmFxWmc5THFVa1VNX3JudDE4SWp3T0F3Njd4TmY2YUdQTUl2eFpCeV9jcVA4MjBVVVVjQlJPOFpzaUxTdUd5V2hWYkhac0xWbUhoTnZvTGtaRVpDWWJ0",
+      "title": "Aidan Perera",
+      "source_name": "Transfermarkt",
+      "seen_at": "2026-12-20T03:00:45.440060+05:30"
+    },
+    {
+      "url_hash": "0132644470ecef82",
+      "url": "https://www.cricinfo.com/ci/content/story/1566894.html",
+      "title": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-20T03:00:45.454528+05:30"
+    },
+    {
+      "url_hash": "692a2665c5b10b53",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44aGQ5clF5RVRtWnN5M0FEMUFQX2VKYkVQRm9wX3ZLaEZYcWhCaFlYV1NUUVdVZjJTeThNNHFPYzRicmttQjJN",
+      "title": "100kg of heroin seized from fishing boat intercepted off southern coast - Navy",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T03:01:30.860378+05:30"
     }
   ]
 }
