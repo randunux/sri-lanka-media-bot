@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "148c08417d87e68f",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEt2M3Z4NXRNYXE2UV96aHY3SVBuVmFKRTRpZWZDOTF2WkhlYS0tUDg4aXZNbGc4OHI2MEtHNFlXWm9sQ19tRjRFbUxuSUpEUGF6akgzb2NsaWE5emY0bnVvWXJTdGNrRW92RGN1R2s4emVuMmNIcnBXdlNzQk54R1B3bjR5UExadEpmeTNRWVJJQTJfUDhaUmI5TUZ4M3M",
-      "title": "Japan vs Sri Lanka - Hockey Men's",
-      "source_name": "TOD",
-      "seen_at": "2026-12-13T11:45:43.950934+05:30"
-    },
-    {
-      "url_hash": "11ec83990bb78aaf",
-      "url": "https://hiru.lk/fnA86b",
-      "title": "WHO සහ SLS ප්‍රමිතීන්ට අනුකූලව පානීය ජලය සපයන බව ජල සම්පාදන මණ්ඩලය අවධාරණය කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T11:45:43.964544+05:30"
-    },
-    {
-      "url_hash": "01e58e9a1b432a38",
-      "url": "https://dailynews.lk/2026/12/13/breaking-news/1056721/akd-invited-as-the-chief-guest-for-2027-indian-republic-day-celebrations",
-      "title": "AKD invited as the Chief Guest for 2027 Indian Republic Day celebrations",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T11:45:43.978196+05:30"
-    },
-    {
       "url_hash": "799843a50186dc4c",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDZBb2xyU1I0V09CLVhwRFo0czlPQ2JubHVSYWZKdGhUOFZFNGZvWHBjNC0wQmdnVUdmazBvRmt1ZWlGSTJZVzZ3RXg0WDdvLVFwakt5dEYzeEt5eFJKeENKUm5DY3lBRnNuRjROMFRsNXQ3Tk8xaWFhV0praTFHdnZ1bUNkZXZQZHVWSDNRYmNyUlQyTXQ5MkVaVmdzQ1JQbVFKMWcyaGRFSk12",
       "title": "Taking Sri Lanka’s craft and culture to a broader platform",
@@ -10947,6 +10926,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-19T10:31:26.516475+05:30",
       "card_headline": "දඹුල්ලේදී හදිසි හෘදයාබාධයකට ලක් වූ ක්‍රීඩාංගණ සේවකයෙකුගේ ජීවිතය බේරාගත් ඕස්ට්‍රේලියානු වෛද්‍ය කණ්ඩායමට SLC ස්තූතිය"
+    },
+    {
+      "url_hash": "6b62666dea45849f",
+      "url": "https://www.newswire.lk/2026/12/19/taking-christmas-to-the-people-colombo-mayor-announces-festive-initiative",
+      "title": "Taking Christmas to the people: Colombo Mayor announces festive initiative",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T10:45:45.792612+05:30"
+    },
+    {
+      "url_hash": "3c30291f8a96c515",
+      "url": "https://hiru.lk/6F4baw",
+      "title": "ඉන්දීය මහ කොමසාරිස්වරයාගේ සමුගැනීමේ උත්සවයට සජිත් ප්‍රේමදාස එක්වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T10:45:45.805345+05:30"
+    },
+    {
+      "url_hash": "b81e4999a2bdeab3",
+      "url": "https://hiru.lk/x7Qy7S",
+      "title": "හොරණ පාන් කඩේ හන්දියෙන් හිසේ තුවාල සහිත මළ සිරුරක්: අනතුරක් ද අපරාධයක් දැයි විමර්ශන",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T10:46:39.849152+05:30",
+      "card_headline": "හොරණ පාන් කඩේ හන්දියෙන් හිසේ තුවාල සහිත මළ සිරුරක් හමුවෙයි"
     }
   ]
 }
