@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8146f255dec41fbf",
-      "url": "https://dailynews.lk/2026/12/13/features/1056718/hilton-colombo-residences-lights-up-the-festive-season-with-a-nutcracker-christmas-tale",
-      "title": "Hilton Colombo Residences Lights Up the Festive Season with a Nutcracker Christmas Tale",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T08:15:51.018142+05:30"
-    },
-    {
-      "url_hash": "29c23f99c95080f6",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1VCbE1ZalBUT0k4VWlpMG1WbmRHWHJBZ1dUcEdIUG5uazF1SmRUOENLV00zWnYwNnRWbVZ3SVF2RXZ3QUp5T0d0ck5ZQ1FzR2lCSjVlQVNZVGg3dExPeWpHbjVidVBZUnRWU1BmdWJXWWhSY1RJRHEyR3h6QVFsRFl3",
-      "title": "Whose city are we planning?",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T08:15:51.031395+05:30"
-    },
-    {
-      "url_hash": "e03b1613a6383861",
-      "url": "https://hiru.lk/S5MnDr",
-      "title": "සැමියා ඝාතනය කර වසර 30ක සිරදඬුවම් විඳි හිටපු මනෝ වෛද්‍යවරිය දියණිය මෙන් වෙස්වළාගෙන සිරගෙදරින් පනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T08:16:35.486745+05:30",
-      "card_headline": "වසර 30ක සිරදඬුවම් විඳි හිටපු මනෝ වෛද්‍යවරිය දියණිය මෙන් වෙස්වළාගෙන සිරගෙදරින් පනී"
-    },
-    {
       "url_hash": "82281f33aec65089",
       "url": "https://hiru.lk/4gWaL5",
       "title": "මහවැලි ගඟේ ජල මට්ටම තවදුරටත් ඉහළට: මූතූර් සහ සේරුවිල ජනතාව තවදුරටත් ආරක්ෂිත ස්ථානවල",
@@ -10952,6 +10930,27 @@
       "title": "එට්කා ගිවිසුම ගැන ශ්‍රී ලංකාව සහ ඉන්දියාව අතර යළි සාකච්ඡා",
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T07:46:29.932286+05:30"
+    },
+    {
+      "url_hash": "7e670b4558db237c",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNME13dDZ2UHhRZC0teUxJU0JqQ1JhV2N0WV84NnBqVzhpTExYM1NjSF9sRkZqRmpQbkVlN0NWZnV5MWRVRXowbGJ0eXpZeUw1TEhXa29aVDVPNmRiZVVtcEtMNEFRV0hsVV9FMTQ1cF9ST1drTUZSMk9QcUdZUFIyLUVhQ29vd3QwQ3NuaDNiRGQ3ZHJKQVVTekhlRXp2bDNHTWhyLWFGN3V1dWhwYm9aQzJuVmxCbGlVVElObmxrM3loSkdWTWc",
+      "title": "Not all oral products are equal: Why science must guide conversation on tobacco and nicotine",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-19T08:00:45.543871+05:30"
+    },
+    {
+      "url_hash": "020c6e9915a44257",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcE5BbE9HaWZ2MXNXaVNETmxwWVhLWVpGWGdGUkNPa2R6aUIzTTZBRTVGbUZSTmx3OENiV1ZlSDY2RjN3VVM5bW5QQjBGNXk0QkFVbXZkbDdlOHhMLVpRRnZfaS1fem1OOFZKZE5icEFvSHJmTTVUNTh0QVBDeE1iUVRMQVdRNlNtQW5HYnE4Y3BTMkFsaG5JbTllMHFpcXlmTzhUZTdubHM5WE94bnB1TEV4SWFzRlRQSnVtYmdVdGcwZnR3RF9LQS1tczNQb2FfcVNmcEZNaVNOajlOSUlnZnoxMEJ6T0xKSVl1U256cVl1MXZuRE1mMzFzOTJZcVotbkE",
+      "title": "Sri Lanka Contract Canning Line Opens to Beverage Brands, With Runs From 10,000 Cans per Flavor",
+      "source_name": "Specialty Food Association",
+      "seen_at": "2026-12-19T08:00:45.558314+05:30"
+    },
+    {
+      "url_hash": "390e75405004b200",
+      "url": "https://hiru.lk/Fxdq5y",
+      "title": "සෝමාලියානු සරණාගතයින් දහස් ගණනක් අමෙරිකාවෙන් පිටුවහල් කිරීමට ට්‍රම්ප් සැරසෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T08:00:45.572475+05:30"
     }
   ]
 }
