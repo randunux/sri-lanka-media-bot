@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7ab195d33a43f1f8",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-13T17:31:08.729418+05:30"
-    },
-    {
-      "url_hash": "04308d6731b85399",
-      "url": "https://www.newswire.lk/2026/12/13/icc-world-test-championship-2025-2027-points-table-team-standings-10",
-      "title": "ICC World Test Championship 2025-2027 Points Table & Team Standings",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T17:45:43.701770+05:30"
-    },
-    {
-      "url_hash": "41544e1acedcdd54",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2dKeGZBTGY4U2dFNGxUX0swMk5OSUpHNDh2Zm50ZlZaLVJKRG16bXpNMlAwZU9RbG5ESjFPV2NFR0x3aUxNRTdiVk1QNHA4Yld6eFBhZ0RGblVWWEFYTDQzdkJiZzBzdDFBMk1RZ2dwQ1VBN05Kd2E2aTN3dkxJM3BmNlR6VHRnSklQVmU1Y3RRcjB5NlBDOUZfSk5pTzFKWWFsclM1Z1owYkNwSTN1UTRtNVBmRGZ5amNPOFVCQQ",
-      "title": "Sri Lanka gears up for major international IODA Optimist Championship",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T17:45:43.711640+05:30"
-    },
-    {
-      "url_hash": "3231a04ab4d2e336",
-      "url": "https://hiru.lk/1mqJGW",
-      "title": "රජයේ මර්ධනකාරී පනත් නිසා GSP+ සහනයත් අහිමිවන ලකුණු - විපක්ෂ නායක සජිත්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T17:45:43.721710+05:30"
-    },
-    {
       "url_hash": "eee9948fc5812939",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOFRLS051REppTzIwdUNrNWF1Z2NLS3Z2RkFEbERreVNiR0d0WEhpTEIyeHg4V1dxdFhNSThwV0RKcXBhemkxVGdrbUl5a3RPUXhLd2pJb3ZTRFNvdk5aWE9iQzhhY2piNWJOcEhZZXNoSVV4Q3hBTTY4R0FvcFl2YjhGQTdoa25nclNZZTNWOGh0bEJCU3ZDNnROLTNEMF9Oek1fT0huNGlNT1poQUwzc3RwVjVGMk5CaDFxTDYwVWhBQQ",
       "title": "Dian Gomes wins IBA re-election with overwhelming backing of 86 nations",
@@ -10950,6 +10922,35 @@
       "title": "Sri Lanka win historic first Asian U19 Rugby Championship",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-19T19:16:36.284485+05:30"
+    },
+    {
+      "url_hash": "ac1aea9a16fd3a77",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HYmxDZmQ4WURjZ01BQmVQbFYtSVdDamFYR2N4X3Rqb1pobGhEVkk4eHNGMERIemw0SVhpV3lCS0VLeEtMcDlZ",
+      "title": "Kusal Mendis scores 9th ODI hundred",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T19:30:49.432617+05:30"
+    },
+    {
+      "url_hash": "e491d0367566d951",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQclYwbkZBVjF4VFgwU256VVFhZnZPOExzMnNEdTZ1MmVSMmhXT2xDY2ZwWkZLdDlfLUZwYXQyQXd3WWg0a1NJNjhWZDlUc1NXaExTeldvbGJNaEVzaEQ2NGZOUUwzRjNremZicGp3TktmYVI0OUF0WFlUMlFncG5DdjF0aTJYN2tSV0paa2Vya2I5UTgtTThxckR6UVk0Wm85aVl1dktBRXUtVWZON1k5cm1FZm05TVo2OFZfdlhEU3BlZ2hWb19zX3dhdHQwNzlRNm1RRlVMUURZVUFxS1JyeVBjZG83dw",
+      "title": "Mendis 108 and Shanaka 79* Power Sri Lanka to 311/5 Against India in Ahmedabad ODI Decider",
+      "source_name": "Gujarat Samachar",
+      "seen_at": "2026-12-19T19:30:49.451297+05:30"
+    },
+    {
+      "url_hash": "01d29a40e4682eca",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLdDdEaWdFVU5LRWhKbjBTVktRSDBlZE4tLVdjXzFNT1BDRlJXdnJybzNGVFZEck9vczFFaTV0VFBuV3h6Sktj",
+      "title": "Sri Lanka crowned Asia Rugby Men’s U19 champions for first time",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T19:30:49.469756+05:30"
+    },
+    {
+      "url_hash": "4ffe37864b33361c",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpREdGa3YtdnRBS1FVdzhtOG9ac3FQZ003T0lUVjBlTEhOZGVYOXg3eDNaUzNoSmdSMFVQRXFwbVF5a2xhSkt3",
+      "title": "Fishing vessel carrying suspected narcotics brought to Galle Harbour",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T19:35:45.206634+05:30",
+      "card_headline": "සැකසහිත මත්ද්‍රව්‍ය තොගයක් රැගත් බහුදින ධීවර යාත්‍රාවක් ගාල්ල වරායට රැගෙන එයි"
     }
   ]
 }
