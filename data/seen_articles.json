@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "223e801b4a467651",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wQVI3ZUkzeWd4X1RxRVlzUzQ5WTRQcW5vWVhsaDBHdFptX0d0RnRyVHdwaUc4ZWU0RjB6cER4WlNJaDhDSDNmSnZucUpUc2EwZjZZdml1N2dVb3JDOVZpQWZlWm5lQmtTbkpFNEJRa2k",
-      "title": "‘Oh, my God’",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T08:00:41.938865+05:30"
-    },
-    {
-      "url_hash": "406b67b9de7f0d63",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZwTzR0bFo5V2g3eWdta3JrSksxWmNOZjdEZEw3V1gtYmJyc2ZkXzBBa3JBdDB3bTlWdWZ0cWNEcTJTXzBoeUtyZWoxM25JVklDU1VIbmNPTjVWdnZBRldJRDU1cXk4MS1oN1kwU1BsR3Z3UEJxVjI2TzZhTVFTbkhxLS1td2RFNzM2V1NOVTRyUXU1RmpudGFVU2ZMdmgteDlicTlmYUVxZjlTTFFLMg",
-      "title": "Heart-stopping moments give new lease of life to 14-year-old",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T08:00:41.947892+05:30"
-    },
-    {
-      "url_hash": "d088f20734fbd3d5",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNnlSb01IYWZoUzQwaWsxSTU4MUtyTGRaRnFMYkQ2eVVxTm9ocmFaaG9wQ0dOMnBYYTZ5UjQ0UjZZdDlRb1pZX1RYMUdIYjNMTnlVam1xTlhyeVdRc0l4WEhjam84TmdEWVFlNmkxemhhdUVhb3pBeEk1UGFULWZGNGNsZ2hpTENPODZLMkx0QzVYb3BzRnpNak8wUDdUSmxnZ2tjZnB0RTE3Zw",
-      "title": "Balanced approach needed to address workers’ issues",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T08:00:41.956323+05:30"
-    },
-    {
       "url_hash": "d67621e9fee5ef60",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVpFMEVmNTZ4Ti1HRDJwZ0tSOTNHdWVBdUZZa3F4WTVMNlRaYmNHUlJFblY2LWxuQWNzdmxVbl9zWEdobDd3eUd5S2o1VGhBbWc1eTNqTVlaTUZKN2xBOVVSbzFrVmx0ZDNwLXhBX0R1UkswWGdZZTBzWTdxUWxnVzkxVkkzbmlwTGVkbG5fcWx0c1lYQTU4XzF1cjl6Z1dZYTYzWHdRX0FHbFE",
       "title": "Seven months in battle with an arrogant foreign media",
@@ -10948,6 +10927,30 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T07:16:34.757792+05:30",
       "card_headline": "ශ්‍රී ලංකාව සහ රුසියාව අතර පාර්ලිමේන්තු සබඳතා තවදුරටත් ශක්තිමත් කිරීමට අවධානය"
+    },
+    {
+      "url_hash": "529af8a6715ea87c",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOazliY1k4VjR0TWRlTnprVkdmNk5wUVFub095X2l1N0RadnNjTldNX2FreTRidjloSWRQM2NMQV9MM3NKOFRxRi1pQ3h0cUVqMjgxMXZwdVVvdk9hOGhQOWdMRUVPRmRnNXcyUmplbGg3dTNTeTVBdkJzOVluUlVTWUY5Vy1uZVRZWm9fVnl5NlNwUmtrZjVtWDlOWGVvbjRnQklTSFZnTUJXR3hySmdkdVhhbWNjQQ",
+      "title": "Chief suspect in Araliya Uyana shooting arrested in Piliyandala",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-19T07:31:03.978673+05:30",
+      "card_headline": "අරලිය උයන වෙඩි තැබීමේ ප්‍රධාන සැකකරු පිළියන්දනදී පොලිස් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "c916f39fa21748dd",
+      "url": "https://hiru.lk/Y0MZdj",
+      "title": "දෙවුන්දරට ඔබ්බෙන් මුහුදේදී මත්ද්‍රව්‍ය ඇතැයි සැක උර හතරක් රැගත් බහුදින යාත්‍රාවක් නාවික හමුදා භාරයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T07:31:13.349769+05:30",
+      "card_headline": "දෙවුන්දරට ඔබ්බෙන් මුහුදේදී මත්ද්‍රව්‍ය උර හතරක් රැගත් බහුදින යාත්‍රාවක් නාවික හමුදා භාරයට"
+    },
+    {
+      "url_hash": "261e77395d7e520d",
+      "url": "https://www.newswire.lk/2026/12/19/court-of-appeal-rules-in-favour-of-inland-revenue-in-six-lanka-ioc-tax-appeals",
+      "title": "Court of Appeal rules in favour of Inland Revenue in six Lanka IOC tax appeals",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T07:31:24.835794+05:30",
+      "card_headline": "Lanka IOC බදු අභියාචනා නඩුවෙන් දේශීය ආදායම් දෙපාර්තමේන්තුවට අභියාචනාධිකරණයෙන් විශිෂ්ට ජයක්"
     }
   ]
 }
