@@ -1,149 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "87c09584b5ed2cd0",
-      "url": "http://island.lk/scientific-prophet-born-110-years-ago",
-      "title": "Scientific prophet born 110 years ago",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:01:07.542054+05:30"
-    },
-    {
-      "url_hash": "ed642f6f181e6db9",
-      "url": "http://island.lk/a-science-establishment",
-      "title": "A science establishment",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:01:07.550481+05:30"
-    },
-    {
-      "url_hash": "acd201d91ceb30f1",
-      "url": "http://island.lk/pathfinder-foundation-and-u-s-embassy-host-third-founding-fathers-lecture-on-alexander-hamilton",
-      "title": "Pathfinder Foundation and U.S. Embassy host third Founding Fathers Lecture on Alexander Hamilton",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:01:07.558940+05:30"
-    },
-    {
-      "url_hash": "b05d11eebd1d1efd",
-      "url": "http://island.lk/lanka-faces-risk-of-prolonged-dry-spell-from-february-agri-expert-warns",
-      "title": "Lanka faces risk of prolonged dry spell from February, agri expert warns",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:02:06.472780+05:30",
-      "card_headline": "පෙබරවාරි සිට ලංකාවට දීර්ඝ වියළි කාලගුණයක්: මහාචාර්ය බුද්ධි මාරඹේ අනතුරු අඟවයි"
-    },
-    {
-      "url_hash": "0f33e9d5c8d6d0c0",
-      "url": "https://hiru.lk/Cy61TW",
-      "title": "කැළණිය කුඩු බංකරේ සුලමුල එළියට : දකුණෙන් කොළඹට කුඩු අදින්න දෙහිබාලේ ලක්ෂ 30ක් ගෙවලා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T06:02:19.442765+05:30",
-      "card_headline": "කැළණිය කුඩු බංකරේ ජාවාරම හෙළිවෙයි: දකුණේ සිට කොළඹට මත්ද්‍රව්‍ය ප්‍රවාහනයට ලක්ෂ 30ක් දීලා"
-    },
-    {
-      "url_hash": "260118355d337e89",
-      "url": "http://island.lk/sgbv-survivors-face-threats-after-seeking-justice",
-      "title": "SGBV survivors face threats after seeking justice",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:02:31.407180+05:30",
-      "card_headline": "ලිංගික හිංසන නඩු අවසන් වීමට වසර 8.4ක් ගත වන බව නව අධ්‍යයනයකින් හෙළිවෙයි"
-    },
-    {
-      "url_hash": "4001a9c019212b27",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbGpYZWdlX3ZzcWJTYlNuYjRHWEticmU4czJSQ290akRuSHdQRXo2cWtlYTEwRkxveTY5SXI5OFBYQjRha3BUOGNTSUxzWS1pQXItSFpmU3ZCV3hZRkI1MkRCX2tqcWRfeUFoUHhFcXVIamFKWmhVSVBDX1N4cW56VloxOHdLbHJiV1BBZTVKYjNIUDF6OE82MUdRX1EtN2ZCUnNhNWd2d0FUZGhicU1Z",
-      "title": "Sri Lanka eyes record tourist year as early December arrivals surge 33%",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T06:02:44.702434+05:30",
-      "card_headline": "සංචාරක පැමිණීම 33% කින් ඉහළට: ශ්‍රී ලංකාව වාර්තාගත වසරකට සූදානම්"
-    },
-    {
-      "url_hash": "15e03969d57a5467",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYWpKUFk3S0UzcElFdWpZQXF1bl9lWGRZVmZDTFVIY2FnMjYtOGNSQ1Jic0N4WHNyaHROVjJtOHJYcXJYalF3eXAtdmlyTFFuQWNOeVdGVjE4bHQyWlhXLW84Qy1KdzczTkJZTV9NMjRRV1gyV2RONS1tMG5RMkszNWpJbnI1RnVaVzE5Vi02S3JFbDcxRlhYbExqOGxQNkZLR2xaZW5VRmRMbGsxZGpJZFdKcHlNUWNKaWl0bEFNOV9MZ1Bpdnc",
-      "title": "Sri Lanka invites Indian investors to partner in affordable housing and water infrastructure projects",
-      "source_name": "News On AIR",
-      "seen_at": "2026-12-13T06:02:54.937455+05:30",
-      "card_headline": "ප්‍රවේශගත නිවාස සහ ජල ව්‍යාපෘති සඳහා ඉන්දීය ආයෝජකයින්ට ශ්‍රී ලංකාවේදී ආරාධනා"
-    },
-    {
-      "url_hash": "88c8cedc355a0ef8",
-      "url": "http://island.lk/corruption-president-talks-the-talk",
-      "title": "Corruption: President talks the talk",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T06:03:06.847653+05:30",
-      "card_headline": "ජනපති අනුර කුමාරගේ දූෂණ විරෝධී හයිඩ්‍රා උපමාව පිටුපස ඇති සැබෑ යථාර්ථය කුමක්ද?"
-    },
-    {
-      "url_hash": "79d7bdad63be8ccb",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10bWNpWkk5TnZGb0ZNUUJNZjA0a3B4anBoSFdjQm9oNlBUWlE2OHA2SXBWS1VFQ2lKcWw0eXNEVG50d2RPWFRvSFlWQ052Zw",
-      "title": "Sri Lanka debuts its largest intl. theme park ‘Fantasy Island’ with iconic Ferris wheel",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T06:15:42.680199+05:30"
-    },
-    {
-      "url_hash": "477be707bebe650a",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VaXltTEV4YjVlZ1RXUFFEblpVWFZwTGtDd0FpZExqbzZXVHBHR1BEWkt0TmpuNUhEWmdUaUpWYWZYQXBI",
-      "title": "Bharti Airtel to acquire Tata’s mobile business for free",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T06:15:42.693016+05:30"
-    },
-    {
-      "url_hash": "74a81d228605121f",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPRUpzNnhLX1g2enR6S003WVVCd0R2Yk0xTFhyX0ZKZmVpWTRkTTRaM2d4WUIzMzVIMG4yS1VhQXYyckRfTm5nN0txRjlzQ2Zkb0E",
-      "title": "Sri Lanka’s economy is recovering, but its households are not",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-13T06:16:15.578168+05:30",
-      "card_headline": "ආර්ථිකය යථා තත්ත්වයට ආවත් සාමාන්‍ය ජනතාවගේ ජීවන මට්ටම තවමත් පහතින් පවතින්නේ ඇයි?"
-    },
-    {
-      "url_hash": "a39ec46449cf38f8",
-      "url": "https://www.newswire.lk/2026/12/13/sunday-weather-rainfall-above-50mm-likely-in-3-provinces",
-      "title": "Sunday Weather: Rainfall above 50mm likely in 3 provinces",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T06:31:19.784627+05:30",
-      "card_headline": "බස්නාහිර, සබරගමුව සහ වයඹට සවස් කාලයේදී මිලිමීටර් 50 ඉක්මවූ වැසි"
-    },
-    {
-      "url_hash": "9407e0bfd8698a93",
-      "url": "https://www.newswire.lk/2026/12/13/serbia-declares-three-days-of-mourning-after-factory-explosions-kill-11-injure-over-1700",
-      "title": "Serbia declares three days of mourning after factory explosions kill 11, injure over 1,700",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T06:45:37.968036+05:30"
-    },
-    {
-      "url_hash": "25573addec62d409",
-      "url": "https://hiru.lk/K2ahxA",
-      "title": "පළාත් කිහිපයකට අදත් වැසි – ඇතැම් ප්‍රදේශවලට මිලිමීටර් 50 ඉක්මවූ වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T06:45:37.975946+05:30"
-    },
-    {
-      "url_hash": "e15ce69b7d98b727",
-      "url": "https://hiru.lk/3aCjRy",
-      "title": "සෞදි අරාබියේ ජෙඩා වරායට සහ තෙල් නළ පද්ධතියකට හූති කැරලිකරුවන්ගෙන් ප්‍රහාර",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T06:46:21.524711+05:30",
-      "card_headline": "සෞදි අරාබියේ ජෙඩා වරාය සහ තෙල් නළ පද්ධතියට හූති කැරලිකරුවන්ගෙන් ප්‍රහාරයක්"
-    },
-    {
-      "url_hash": "9a06b243db74edab",
-      "url": "https://hiru.lk/hJzz9M",
-      "title": "දිස්ත්‍රික්ක 23ක පුද්ගලයින් 90,000කට අධික පිරිසක් ආපදාවට - මහවැලි ගඟේ පහළ නිම්නයට රතු නිවේදන",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T07:01:03.261568+05:30",
-      "card_headline": "දිස්ත්‍රික්ක 23ක 90,000කට වැඩි පිරිසක් ආපදාවට: මහවැලි පහළ නිම්නයට රතු නිවේදනයක්"
-    },
-    {
-      "url_hash": "4d95daf61ac58d08",
-      "url": "https://hiru.lk/KQCc7q",
-      "title": "ශ්‍රී ලංකා - ඉන්දීය එක්දින ක්‍රිකට් තරගාවලියේ පළමු තරගය අද",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T07:15:37.115739+05:30"
-    },
-    {
-      "url_hash": "f0b038b8aa8d145c",
-      "url": "https://hiru.lk/qP6Z6c",
-      "title": "අයවැය අර්බුදය හමුවේ බෙල්ජියමේ අගමැති ධුරයෙන් ඉල්ලා අස්වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T07:30:42.998898+05:30"
-    },
-    {
       "url_hash": "f68437068877709a",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80bzNidkRtSXNVdXFVOFN2ZTRidHNzMm1pVXNzb2oxT2oybHJTQnFqNU13eFZ5NUVWbE9pRk8yYUJkUEMtQ0RqRHZ5dklIaWhEOEVuNnlYUjNRYXUxSTRFdjlseXNWZXVxRVUwZmRCcXN3TEpIQUNXNEhxcE0",
       "title": "US, Lanka step up fight against maritime drug networks",
@@ -10949,6 +10806,149 @@
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "source_name": "BBC World News",
       "seen_at": "2026-12-19T05:00:58.346546+05:30"
+    },
+    {
+      "url_hash": "2c71cc668089d8e5",
+      "url": "http://island.lk/colombos-luxury-residential-boom-brings-road-capacity-into-focus",
+      "title": "Colombo’s luxury residential boom brings road capacity into focus",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T06:16:07.381696+05:30"
+    },
+    {
+      "url_hash": "1bac87c3b3f4dba4",
+      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058224/soc-to-consult-tu-reps-on-psta",
+      "title": "SOC to consult TU reps on PSTA",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T06:16:07.400166+05:30"
+    },
+    {
+      "url_hash": "bc1b335f855ca3a7",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-19T06:16:07.418590+05:30"
+    },
+    {
+      "url_hash": "c41aef37e96f8a5c",
+      "url": "http://island.lk/cost-of-belligerence",
+      "title": "Cost of belligerence",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T06:16:07.436833+05:30"
+    },
+    {
+      "url_hash": "5bb114c50e7a8568",
+      "url": "http://island.lk/srilankan-aviation-college-launches-airline-readiness-programme-to-strengthen-the-future-of-sri-lankas-aviation-industry",
+      "title": "SriLankan Aviation College launches ‘Airline Readiness’ Programme to strengthen the future of Sri Lanka’s aviation industry",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T06:16:07.455006+05:30"
+    },
+    {
+      "url_hash": "63685449912bcb42",
+      "url": "http://island.lk/tropic-of-linen-champions-the-return-to-slow-gifting-with-new-collection-of-timeless-linens",
+      "title": "Tropic Of Linen champions the return to ‘slow gifting’ with new collection of timeless linens",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T06:16:07.473187+05:30"
+    },
+    {
+      "url_hash": "2572ba691ad87f65",
+      "url": "http://island.lk/kavindus-five-wicket-haul-rattles-seba",
+      "title": "Kavindu’s five-wicket haul rattles Seba",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T06:16:07.491307+05:30"
+    },
+    {
+      "url_hash": "64e892d505260ed8",
+      "url": "http://island.lk/renewable-energy-road-map-puts-billions-in-savings-and-investment-opportunities-in-focus",
+      "title": "Renewable energy road map puts billions in savings and investment opportunities in focus",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T06:16:07.509594+05:30"
+    },
+    {
+      "url_hash": "f531945d12bbdcfd",
+      "url": "http://island.lk/former-mp-buddhika-pathirana-further-remanded-over-rs-300m-co-op-bank-fraud",
+      "title": "Former MP Buddhika Pathirana further remanded over Rs. 300m co-op bank fraud",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T06:16:22.911541+05:30",
+      "card_headline": "රුපියල් මිලියන 300ක බැ වංචාවක්: හිටපු මන්ත්‍රී බුද්ධික පතිරණ තවදුරටත් රක්ෂිත බන්ධනාගාරයට"
+    },
+    {
+      "url_hash": "608bf4365a229b2e",
+      "url": "https://www.newswire.lk/2026/12/18/gmoa-meeting-president-explains-constraints-on-increasing-doctors-allowances",
+      "title": "GMOA meeting: President explains constraints on increasing doctors’ allowances",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T06:16:25.404930+05:30"
+    },
+    {
+      "url_hash": "7fd616bdc8d4f788",
+      "url": "https://www.newswire.lk/2026/12/18/vehicle-prices-and-taxes-deputy-finance-minister-reveals-govts-position",
+      "title": "Vehicle prices and taxes: Deputy Finance Minister reveals Govt’s position",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T06:16:37.426489+05:30",
+      "card_headline": "වාහන ආනයන බදු අභිරහස: වාහන බදු බර ඉවත් කිරීම ගැන අවසාන තීරණයක් නැතැයි නියෝජ්‍ය ඇමති කියයි"
+    },
+    {
+      "url_hash": "b3291314fc586b18",
+      "url": "https://www.newswire.lk/2026/12/19/government-may-be-forced-to-dissolve-parliament-next-year-marikkar",
+      "title": "Government may be forced to dissolve Parliament next year – Marikkar",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T06:16:50.222281+05:30",
+      "card_headline": "ආර්ථික අර්බුදය නොවිසඳුවහොත් ලබන වසරේදී පාර්ලිමේන්තුව විසුරුවන්නට සිදුවේවි — මරික්කාර් කියයි"
+    },
+    {
+      "url_hash": "2b5b71919f243ef7",
+      "url": "https://www.newswire.lk/2026/12/18/sri-lanka-cert-and-unodc-push-cross-border-cybercrime-pact-at-colombo-summit",
+      "title": "Sri Lanka CERT and UNODC push cross-border cybercrime pact at Colombo summit",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T06:17:01.767917+05:30",
+      "card_headline": "සයිබර් අපරාධ මැඩලීමට කොළඹදී ජාත්‍යන්තර සමුළුවක් ශ්‍රී ලංකා CERT සහ UNODC මැදිහත්වීමෙන්"
+    },
+    {
+      "url_hash": "16658cbd8baf3ecf",
+      "url": "https://www.newswire.lk/2026/12/18/16-year-old-rape-case-court-of-appeal-acquits-man-sentenced-to-10-years-in-prison",
+      "title": "16-year-old rape case: Court of Appeal acquits man sentenced to 10 years in prison",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T06:17:15.825428+05:30",
+      "card_headline": "ඩීඑන්ඒ සාක්ෂිවල බරපතළ අඩුපාඩු: වසර 10ක සිරදඬුවම් ලැබූ පුද්ගලයෙක් අභියාචනාධිකරණයෙන් නිදහස්"
+    },
+    {
+      "url_hash": "9f816b3ae4f15a41",
+      "url": "http://island.lk/solar-power-curtailment-hits-producers",
+      "title": "Solar power curtailment hits producers",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T06:17:33.391753+05:30",
+      "card_headline": "ජාතික ජාලයට සූර්ය බලශක්තිය සීමා කිරීම නිසා නිෂ්පාදකයින් දැඩි මූලික අර්බුදයක"
+    },
+    {
+      "url_hash": "0e0caf455c53c11f",
+      "url": "https://www.newswire.lk/2026/12/18/itak-presses-eu-in-brussels-over-gsp-and-security-laws",
+      "title": "ITAK presses EU in Brussels over GSP+ and security laws",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T06:17:45.996502+05:30",
+      "card_headline": "GSP+ සහ නව ආරක්ෂක නීති ගැන බ්‍රසල්ස් නුවරදී යුරෝපා සංගමය දැනුවත් කළ ITAK නියෝජිතයෝ"
+    },
+    {
+      "url_hash": "8e4422b8333d4464",
+      "url": "https://www.newswire.lk/2026/12/19/gce-a-l-results-2026-doenets-lk-department-of-examination-2",
+      "title": "GCE A/L Results 2026 – Doenets.lk Department of Examination",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T06:17:57.422443+05:30",
+      "card_headline": "මෙම මස 2026 A/L ප්‍රතිඵල නිකුත් කරන බව විභාග දෙපාර්තමේන්තුව කියයි"
+    },
+    {
+      "url_hash": "9621c5e008011ff5",
+      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058227/ven-omalpe-sobitha-thera-appointed-anunayake",
+      "title": "Ven.Omalpe Sobitha Thera appointed Anunayake",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T06:18:11.940767+05:30",
+      "card_headline": "ශ්‍රී ලංකා රම්‍ය මහා නිකායේ අනුනායක පදවියට ඕමල්පේ සෝභිත හිමි පත්වෙයි"
+    },
+    {
+      "url_hash": "6c358bc1d3c1723c",
+      "url": "http://island.lk/lankan-troops-in-haiti-receive-commendations-for-bravery",
+      "title": "Lankan troops in Haiti receive commendations for bravery",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-19T06:18:23.561674+05:30",
+      "card_headline": "හයිටි හිදී වීරකම් පෑ ශ්‍රී ලංකා සාමසාධක හමුදාවට පදක්කම් සහ ප්‍රණාමය හිමිවෙයි"
     }
   ]
 }
