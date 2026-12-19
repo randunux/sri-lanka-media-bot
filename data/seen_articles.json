@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "76c1d86dbfc2fe4e",
-      "url": "https://hiru.lk/h5tbgM",
-      "title": "කටුනායක ගුවන්තොටුපොළේ කලහකාරී ලෙස හැසිරුණු ජපන් ජාතිකයෙකු රිමාන්ඩ්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T12:15:57.536405+05:30"
-    },
-    {
-      "url_hash": "52243c820034ba2a",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXdyUHB4NF8wX0pMTGlUZV9IMTlBdFZvYzBaQ0p6QlBCRU14SGpDWW9GckFmUi04ekw3aUZaRzZpZUpKNldwX0Y4WkVjdlMzaVF1dlhSd2o5a0lITTg2eDhOcXoxRm0tTWRmZW5FNU9paW9mMEZPVUJuRzdPUkJ3bDhPQUpWU3p5bmlQeUVfajA3ZEtla003X21ycDh6MDZ0TnB6WjVEN1UzTm9UMThr",
-      "title": "78,000 affected by adverse weather; landslide alerts continue",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T12:16:11.468503+05:30",
-      "card_headline": "ප්‍රචණ්ඩ කාලගුණයෙන් පුද්ගලයින් 78,000ක් පීඩාවට: නායයෑම් අනතුරු ඇඟවීම් තවදුරටත් ක්‍රියාත්මකයි"
-    },
-    {
       "url_hash": "3d9512e18464812c",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekd4cFI1V0VpaDVFSjItMnNpSkgtbjRMYXJMMHhCQnZzNjdlSXlUdlZJcEJoWl9sM3JuWUJOZjljZUpFVDVYa2VmQWNORHNzM2RTdlZFeHE0ZFZlVzljSjc0cnpJLWVrM2RFZ0V3U3JwM200a3JreFlZbUVIN2xPaGtRQk05UkU2Qkc1UWctM3ZEZjlGRG1LYmczck9zV01HMWJKVHZPMWdsS3VnLUNqbFU2UjVndGc",
       "title": "Top Chinese delegation to visit Lanka for talks on key agreements",
@@ -10953,6 +10938,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-19T12:00:59.852131+05:30",
       "card_headline": "ප්‍රදේශ රැසකට මිලිමීටර් 100ක වැසි: කාලගුණ විද්‍යා දෙපාර්තමේන්තුවෙන් හදිසි Yellow අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "0f62ebdd7676ab7d",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU21PUkhDX1UxYTkzOUJqekdHWmxHNXdYTjhVRGFzV29pa0hfUVJPcTg1YzhXTUFHV2FRYTBXaU1EUVpnM05GQUo0NUFKQWRUdEYzSXRRNEN5UkIwVnJhTW1EWllkRXZXRGI2MTZMcTc4WXBKYmtiVjNMV05mRl9DSE94YldabWFscDl3eWhCSmo3bFE1eE5VcVRBWm9pMElLYVIzSlRURHE5eFUxMy1BYWVSTEdNRnBGcllTd0xQT09VSWx3bS12ck1OZnIzUGtYdTZKOW44R0hZeHMzT2JtUk9fd0JRdHl6T3ZHWWRR",
+      "title": "Sri Lanka Takes Centre Stage at Miss Polski 2026: A Landmark Tourism Promotion Captivating Poland and Europe",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-19T12:16:20.662150+05:30"
+    },
+    {
+      "url_hash": "31aa07d820b01334",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVdGU0Frd3kzZ2RsUTl0UXZaRE95ZjFvdWNnSUh1TjJqb2tPanFyT29DTnM4ZElpNXBQRElxOTBsaUxOLUhEOUcwc0dfMG4yOEo3b2Y3S0ppbU93ZS1CNTVMWEExQXpzdERtSHZQdms1OXUtM2JlVnljWENoV3B0X2JnYkNnalJiUW9EZDBsYWIzTVM3RHNYZUNOMnptNXRMZk1SYW5hem15OTBzX1oydW9PcHJWaEd6cC14eW1pYw",
+      "title": "Sri Lanka puts Central Bank Act changes on hold, defends independence as ‘pillar of strength’",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-19T12:16:31.883811+05:30",
+      "card_headline": "මධ්‍යම බැංකු පනතේ සංශෝධන කල් දමයි: එහි ස්වාධීනත්වය ශක්තිමත් කුණුනක් ලෙස රකින බව රජය කියයි"
     }
   ]
 }
