@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "eee9948fc5812939",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOFRLS051REppTzIwdUNrNWF1Z2NLS3Z2RkFEbERreVNiR0d0WEhpTEIyeHg4V1dxdFhNSThwV0RKcXBhemkxVGdrbUl5a3RPUXhLd2pJb3ZTRFNvdk5aWE9iQzhhY2piNWJOcEhZZXNoSVV4Q3hBTTY4R0FvcFl2YjhGQTdoa25nclNZZTNWOGh0bEJCU3ZDNnROLTNEMF9Oek1fT0huNGlNT1poQUwzc3RwVjVGMk5CaDFxTDYwVWhBQQ",
-      "title": "Dian Gomes wins IBA re-election with overwhelming backing of 86 nations",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T17:45:43.731769+05:30"
-    },
-    {
-      "url_hash": "1ee25482df0cc8cd",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0p6SVNaUjRRcFdsb2ZkQXNJcHUwTFl1XzY2R092bjlXelkwcjE5aXhJbGxIRGFPbC1yUlROOGpKSDNBdjIzelZRV2VIOTJtZXppMmhPR0N1NFZuVWFMTGUyMTNvX01fZXJhTWNjUlhoanJJMElza1I3UFpOYm5icWRaVXhqZTBrcW94akNwYjBxeDYzRlpaSU03SEZpb0NOOVRjQmNCZHpfdGI0ZUFnTF9n",
-      "title": "Bluck goes faster than Abeysinghe, scores higher than Peiris",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T17:45:43.741617+05:30"
-    },
-    {
       "url_hash": "3d40ff12fa0f5627",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDQmJocnVhcmhEdHNVZ2F0Q0x6QzNRWTlvalAyQnh6YjB1LXdNa3B5UEVLOHh2N1drUjB6QU5MZ0ZwN0RVVXVB",
       "title": "440 families face possible evacuation following Mahaweli River bund breach in Serunuwara",
@@ -10951,6 +10937,22 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-19T19:35:45.206634+05:30",
       "card_headline": "සැකසහිත මත්ද්‍රව්‍ය තොගයක් රැගත් බහුදින ධීවර යාත්‍රාවක් ගාල්ල වරායට රැගෙන එයි"
+    },
+    {
+      "url_hash": "2e6a43a1ffe10b48",
+      "url": "https://hiru.lk/sPt6T3",
+      "title": "බීමත්ව කලහකාරී ලෙස හැසිරුණු පාසල් සිසුන් සිව්දෙනෙකු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T19:49:05.514077+05:30",
+      "card_headline": "බීමත්ව මහජනතාවට පීඩා වන ලෙස හැසිරුණු පාසල් සිසුන් 4දෙනෙකු අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "072988b2b32c4b20",
+      "url": "https://www.tiktok.com/@hirunews",
+      "title": "සෞදි අරාබියේ විදුලි බලාගාර තුනකට හූති කැරලිකරුවන්ගෙන් ප්‍රහාර",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T19:49:35.557620+05:30",
+      "card_headline": "සෞදි අරාබියේ විදුලි බලාගාර තුනකට හූති කැරලිකරුවන්ගෙන් ප්‍රහාරයක් එල්ල වෙයි"
     }
   ]
 }
