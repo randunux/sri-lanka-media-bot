@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3d9512e18464812c",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekd4cFI1V0VpaDVFSjItMnNpSkgtbjRMYXJMMHhCQnZzNjdlSXlUdlZJcEJoWl9sM3JuWUJOZjljZUpFVDVYa2VmQWNORHNzM2RTdlZFeHE0ZFZlVzljSjc0cnpJLWVrM2RFZ0V3U3JwM200a3JreFlZbUVIN2xPaGtRQk05UkU2Qkc1UWctM3ZEZjlGRG1LYmczck9zV01HMWJKVHZPMWdsS3VnLUNqbFU2UjVndGc",
-      "title": "Top Chinese delegation to visit Lanka for talks on key agreements",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-13T12:16:12.901229+05:30"
-    },
-    {
-      "url_hash": "cde4d15a2dff8d5e",
-      "url": "https://dailynews.lk/2026/12/13/breaking-news/1056734/sl-and-indonesian-navies-hold-inaugural-staff-talks-in-jakarta",
-      "title": "SL and Indonesian navies hold inaugural staff talks in Jakarta",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-13T12:16:25.972990+05:30",
-      "card_headline": "ජටා නුවරදී ශ්‍රී ලංකා සහ ඉන්දීය නාවික හමුදා අතර පළමු කාර්ය මණ්ඩල සාකච්ඡා ඇරඹේ"
-    },
-    {
-      "url_hash": "0625619cccebad6a",
-      "url": "https://hiru.lk/d6qbSJ",
-      "title": "එක්සත් අරාබි එමීර් රාජ්‍යයට සිදුකරන ඉන්දීය ඉලෙක්ට්‍රොනික අපනයන ඩොලර් බිලියන 5.28 දක්වා ඉහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T12:30:43.296254+05:30"
-    },
-    {
       "url_hash": "74cb03d08561488b",
       "url": "https://dailynews.lk/2026/12/13/breaking-news/1056742/35-major-reservoirs-and-over-31-medium-reservoirs-spill-across-sri-lanka",
       "title": "35 Major Reservoirs and Over 31 Medium Reservoirs Spill Across Sri Lanka",
@@ -10953,6 +10931,27 @@
       "source_name": "EconomyNext",
       "seen_at": "2026-12-19T12:16:31.883811+05:30",
       "card_headline": "මධ්‍යම බැංකු පනතේ සංශෝධන කල් දමයි: එහි ස්වාධීනත්වය ශක්තිමත් කුණුනක් ලෙස රකින බව රජය කියයි"
+    },
+    {
+      "url_hash": "69446cfc196b08ec",
+      "url": "https://www.newswire.lk/2026/12/19/navy-seizes-over-100-kg-of-heroin-worth-rs-2-billion-from-fishing-trawler-off-dondra",
+      "title": "Navy seizes over 100 kg of heroin worth Rs. 2 billion from fishing trawler off Dondra",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T12:30:50.861060+05:30"
+    },
+    {
+      "url_hash": "f2c52409bed65c89",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQm0tQVpNdW9hZEtYbmtoZU5TM0JGT2VuWk1xODQ0Z3lNdmw4dEFNczBrVi1vZy1JdlBaM0VueVNYMy14eGFORVgtSTdvYUhRbEpDN19zRmh3MUhoOFRmX2Q3MVY2YTBuYWNlTk5IUXN0Z0JESW1lcEM2VG42M0lRLTFINDFPNkdLbXdEU2J5N0dWSUNJYlc0dndQdjZIUQ",
+      "title": "Historic Rest House opens a new chapter as EKHO",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-19T12:30:50.880406+05:30"
+    },
+    {
+      "url_hash": "0b06f0ad9b23433b",
+      "url": "https://hiru.lk/1yXh38",
+      "title": "ලොව වැඩිම හඬින් මියෑව් කියන බළලා ගිනස් පොතට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T12:30:50.899630+05:30"
     }
   ]
 }
