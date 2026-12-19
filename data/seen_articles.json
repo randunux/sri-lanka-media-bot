@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2892dfd959e9c693",
-      "url": "http://island.lk/a-woman-who-killed-her-husband-escaped-jail-by-impersonating-her-daughter-then-she-vanished",
-      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-13T10:45:41.443820+05:30"
-    },
-    {
-      "url_hash": "ce9a2ab0de8dc6f8",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOV9tdU1Cc2xZTXNVbUtrTGtDSjdDdUxXUHFiQUlWcE9ZLUJycG1FZEtkX2dxYzJrc2JTM1RucnQwdjFRUVlpdmVaRWUyZi1EaXR4ZGdld2FTV2R5cXlmc0lfUkpYLXlHS0hBUnBoM0QwS2FRWks3UEVjVWlYOTVTcmpFVnAzc2l0NnZPTQ",
-      "title": "Iran war plunges Sri Lanka tea industry into crisis",
-      "source_name": "DW.com",
-      "seen_at": "2026-12-13T10:46:02.737809+05:30",
-      "card_headline": "මැදපෙරදිග අර්බුදය නිසා ශ්‍රී ලංකා තේ කර්මාන්තය දැඩි අවදානමක"
-    },
-    {
-      "url_hash": "e1129eabed6758f3",
-      "url": "https://hiru.lk/HYpJ3k",
-      "title": "අනතුරු බහුල හැටන් - ශ්‍රී පාද මාර්ගයට ආරක්ෂිත වැටක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T10:46:17.546225+05:30",
-      "card_headline": "අනතුරු බහුල හැටන් - ශ්‍රී පාද මාර්ගයේ ආරක්ෂිත වැටක් ඉදිකිරීමට පියවර"
-    },
-    {
-      "url_hash": "440436141b06eb25",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2NKVDVBZ3R1YjRPSExOLWNWVVM4OFlQVTkyc3d2WllrckMwUm9XU01KY3hpcWNESXlGUFY2NW1FcndGX05wZnhLTW1Od2tCOGVzV2MzSnFUS3lIbTl0aHpwVFJNbWFxQVU0U0F2eWhFR3lGT0FOTUZmZlR3bGNjY1hnOEZ2aWthOUFCeS1qX3BKWlk2",
-      "title": "Sri Lanka’s Soul Sounds to stage ‘Moods of Christmas’ concert",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-13T11:00:48.387978+05:30"
-    },
-    {
       "url_hash": "e4dd03841b00cbca",
       "url": "https://hiru.lk/7qgS2D",
       "title": "යුක්‍රේනයේ බස් රථ දෙකකට රුසියානු ප්‍රහාර – මරණ සංඛ්‍යාව 27 දක්වා ඉහළට",
@@ -10950,6 +10920,35 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-19T09:47:09.470939+05:30",
       "card_headline": "කලාපීය ආරක්ෂක අර්බුදය හමුවේ ජපානය ආරක්ෂක වියදම් ඩොලර් බිලියන 321 දක්වා ඉහළ නංවයි"
+    },
+    {
+      "url_hash": "598640d83a98a65b",
+      "url": "https://hiru.lk/Y5Yyhf",
+      "title": "බ්‍රිතාන්‍යයේ ‘RFA LYME BAY’ නෞකාව දිවයිනෙන් පිටත්ව යයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T10:01:09.934107+05:30"
+    },
+    {
+      "url_hash": "0b9958d85845a243",
+      "url": "https://www.newswire.lk/business/hbo-max-launches-on-dialog-play-expanding-access-to-world-class-entertainment",
+      "title": "HBO Max Launches on Dialog Play, Expanding Access to World-Class Entertainment",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T10:01:09.946822+05:30"
+    },
+    {
+      "url_hash": "d4e854495a81b8e0",
+      "url": "https://hiru.lk/mj9dSP",
+      "title": "කළු මුහුදේ රුමේනියාවට අයත් සීමාව ආසන්නයේදී වෙළෙඳ නෞකා තුනකට ප්‍රහාර",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-19T10:01:09.959276+05:30"
+    },
+    {
+      "url_hash": "5719915e3f9786cf",
+      "url": "https://www.newswire.lk/2026/12/19/many-government-ministers-unprepared-when-speaking-to-media-mahinda-deshapriya",
+      "title": "Many government ministers unprepared when speaking to media – Mahinda Deshapriya",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-19T10:01:23.986006+05:30",
+      "card_headline": "මාධ්‍ය හමුවේ අමාත්‍යවරුන්ගේ සුදුසුකම් හා සූදානම මදි — මහින්ද දේශප්‍රියගෙන් දැඩි විවේචනයක්"
     }
   ]
 }
