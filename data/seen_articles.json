@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0132644470ecef82",
-      "url": "https://www.cricinfo.com/ci/content/story/1566894.html",
-      "title": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-14T00:01:02.504995+05:30"
-    },
-    {
       "url_hash": "ae26b572ba4d1cd1",
       "url": "https://hiru.lk/cs8rxK",
       "title": "බිත්තර දාන්න හදන කිකිලි පැටව් බලන්න ඇමති ලාල් මාරවිලට",
@@ -10945,6 +10938,13 @@
       "title": "CUBA urges Govt. to support local industry, SMEs",
       "source_name": "Daily FT",
       "seen_at": "2026-12-20T01:00:44.895261+05:30"
+    },
+    {
+      "url_hash": "2415afff5550951c",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T02:00:38.571238+05:30"
     }
   ]
 }
