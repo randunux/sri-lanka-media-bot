@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3e611701bb55cc8e",
-      "url": "https://www.newswire.lk/2026/12/13/100-days-behind-bars-i-see-myself-in-namal-mahinda-writes",
-      "title": "100 days behind bars: “I see myself in Namal,” Mahinda writes",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-13T16:00:53.521899+05:30"
-    },
-    {
       "url_hash": "f87931b50011f96e",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wU1NRakhWR3E0SHdRMnFZa0FDaU1LMllOalFLbHd1UUJWTGhHSEV1MWpIOU0zazgyNWdhM0xmX3JsdW42Q213",
       "title": "Amber warning issued for severe lightning across several districts",
@@ -10949,6 +10942,14 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-19T16:06:46.046478+05:30",
       "card_headline": "දීඝවාපී මහා සෑයේ ප්‍රතිසංස්කරණ කඩිනම් කිරීමට ජනපතිගෙන් විශේෂ උපදෙස්"
+    },
+    {
+      "url_hash": "54255c84d8290fbe",
+      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058261/india-tops-global-ai-adoption-in-2026",
+      "title": "India Tops Global AI Adoption in 2026",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-19T16:20:35.546683+05:30",
+      "card_headline": "සංවර්ධිත රටවල් අභිබවා ලෝක AI භාවිතයේ පෙරමුණ ගැනීමට ඉන්දියාව සමත් වෙයි"
     }
   ]
 }
