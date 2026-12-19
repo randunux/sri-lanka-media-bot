@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c60885a7434d884c",
-      "url": "https://hiru.lk/4VJsP4",
-      "title": "හානියට පත් දීඝවාපි චෛත්‍යය නිරීක්ෂණයට මල්වතු අනුනාහිමියන්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-13T17:00:51.189149+05:30"
-    },
-    {
       "url_hash": "6e97f2f631efe255",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WcjVRVWltdmttdlBmRmxJRnhNZ0VrOV9PZ09jazdqck5VRFFqYnJNYTJzN0JrQXFlbkR2c0M0WHM0YlZZTWZn",
       "title": "Anunayake of Malwathu Chapter inspects damage to Deegawapi Stupa",
@@ -10951,6 +10944,13 @@
       "title": "කුසල් මෙන්ඩිස්ගෙන් 09 වැනි එක්දින ශතකය",
       "source_name": "Hiru News",
       "seen_at": "2026-12-19T18:15:50.197484+05:30"
+    },
+    {
+      "url_hash": "3fa9a1c35b80e31e",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtc2xxSjRWWEpIWmRIY3RTUlFkNkx6MWtOVE1NY29lcjY0VHhVOTNHNm0xcjk1aDZNdmVSZG5VVUYwbHhJVmZZ",
+      "title": "Robert Pattinson will be 'a rock star James Bond', director says",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-19T18:30:49.806253+05:30"
     }
   ]
 }
