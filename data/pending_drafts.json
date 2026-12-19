@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "d2c5089b": {
-      "page": "voj",
-      "title": "Parliamentary committee examines tourism benefits of Rs. 104.6 million ABU conference sponsorship",
-      "summary": "Parliamentary committee examines tourism benefits of Rs. 104.6 million ABU conference sponsorship Newswire",
-      "source_name": "Newswire",
-      "category": "politics",
-      "color_preset": "default",
-      "card_headline": "රුපියල් මිලියන 104ක **ABU සම්මන්ත්‍රණ අනුග්‍රහයෙන්** ලැබුණු සංචාරක ප්‍රතිලාභ පාර්ලිමේන්තු කමිටුව විමසයි",
-      "facebook_post": "රුපියල් මිලියන 104.6ක දැවැන්ත මුදලක් වැය කරමින් ABU සම්මන්ත්‍රණය සඳහා ලබාදුන් අනුග්‍රාහකත්වය හරහා රටට ලැබුණු සංචාරක ප්‍රතිලාභ පිළිබඳව පාර්ලිමේන්තු කාරක සභාවක් විසින් දැඩි අවධානයක් යොමු කර තිබේ.\n\nමෙම මූල්‍ය ආයෝජනය රටේ ආර්ථිකයට සහ සංචාරක ප්‍රවර්ධනයට ලබා දුන් සැබෑ දායකත්වය කුමක්ද යන්න සම්බන්ධයෙන් මෙහිදී පුළුල් ලෙස විමර්ශනය කර ඇති අතර, අදාළ වියදම්වල විනිවිදභාවය සහ ප්‍රතිඵල පිළිබඳවද කමිටුව විසින් තවදුරටත් ප්‍රශ්න කර ඇත.",
-      "caption": "රුපියල් මිලියන 104.6ක දැවැන්ත මුදලක් වැය කරමින් ABU සම්මන්ත්‍රණය සඳහා ලබාදුන් අනුග්‍රාහකත්වය හරහා රටට ලැබුණු සංචාරක ප්‍රතිලාභ පිළිබඳව පාර්ලිමේන්තු කාරක සභාවක් විසින් දැඩි අවධානයක් යොමු කර තිබේ.\n\nමෙම මූල්‍ය ආයෝජනය රටේ ආර්ථිකයට සහ සංචාරක ප්‍රවර්ධනයට ලබා දුන් සැබෑ දායකත්වය කුමක්ද යන්න සම්බන්ධයෙන් මෙහිදී පුළුල් ලෙස විමර්ශනය කර ඇති අතර, අදාළ වියදම්වල විනිවිදභාවය සහ ප්‍රතිඵල පිළිබඳවද කමිටුව විසින් තවදුරටත් ප්‍රශ්න කර ඇත.\n\n#ABUConference #ParliamentLK #SriLankaTourism #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sri_Lanka_Parliament_2024.svg/1280px-Sri_Lanka_Parliament_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/New_Sri_Lankan_Parliament_in_Kotte.jpg/1280px-New_Sri_Lankan_Parliament_in_Kotte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Parliament of Sri Lanka",
-      "unsplash_query": "parliament building sri lanka",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "d2c5089b",
-      "created_at": "2026-12-18T12:46:41.385550+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1509,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBeVrJN3cz25Wryvdp32Na7Y7r6g9OgACFRRrG53yKFUG_VSg2WFtzwEAAwIAA3cAAz0E",
-      "text_message_id": 1510
-    },
     "4ea1310e": {
       "page": "voj",
       "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
@@ -1601,6 +1574,33 @@
       "photo_message_id": 1665,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBoFrJdRWiM8DAtQ5DTNz0_nQO3HAEwACIRNrG53yMFXuJ1kjBostTAEAAwIAA3cAAz0E",
       "text_message_id": 1666
+    },
+    "0e00aee8": {
+      "page": "voj",
+      "title": "Sri Lanka's London mission racks up £1 million in unpaid congestion charges",
+      "summary": "Sri Lanka's London mission racks up £1 million in unpaid congestion charges Tamil Guardian",
+      "source_name": "Tamil Guardian",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "ලන්ඩන් නුවර ශ්‍රී ලංකා දූත මණ්ඩලයට **පවුම් මිලියන 1ක** ගෙ නොමැති වාහන ගාස්තු බරක්",
+      "facebook_post": "ලන්ඩන් නුවර පිහිටි ශ්‍රී ලංකා මහ කොමසාරිස් කාර්යාලයට අයත් වාහන සඳහා මෙතෙක් ගෙවා නොමැති වාහන තදබද ගාස්තු (Congestion Charges - ලන්ඩන් නගර මධ්‍යයට ඇතුළු වන වාහනවලින් අය කරන විශේෂ නගර ප්‍රවේශ බද්ද) සහ දඩ මුදල් හේතුවෙන් පවුම් මිලියන 1 ඉක්ම වූ දැවැන්ත මුදලක් එකතු වී ඇති බව බ්‍රිතාන්‍ය මාධ්‍ය වාර්තා කරයි. එරට බලධාරීන් පෙන්වා දෙන පරිදි විදේශීය තානාපති කාර්යාල කිහිපයක්ම මෙම නගර ප්‍රවේශ ගාස්තු ගෙවීම පැහැර හැර ඇති අතර, ඒ අතරින් ශ්‍රී ලංකා දූත මණ්ඩලය ප්‍රමුඛ ස්ථානයක් ගෙන තිබේ.\n\nරාජ්‍යතාන්ත්‍රික මුක්තිය (Diplomatic Immunity - නීතිමය ක්‍රියාමාර්ගවලින් තානාපතිවරුන්ට සහ දූත මණ්ඩලවලට හිමිවන විශේෂ ආරක්ෂාව) හේතුවෙන් අදාළ දඩ මුදල් අය කරගැනීමේදී බ්‍රිතාන්‍ය රජයට යම් යම් බාධා මතුවී ඇතත්, මෙම බරපතළ මූල්‍ය arrears තත්ත්වය එරට දේශපාලන හා මාධ්‍ය අවධානයට ලක්ව තිබේ. මෙරට ආර්ථික අර්බුදයකින් පසුවෙමින් පවතින මොහොතක විදේශගත දූත මණ්ඩලයකින් මෙමණ විශාල මුදලක් ගෙවා නොමැති වීම සම්බන්ධයෙන් මෙරට බලධාරීන්ගේ දැඩි අවධානය යොමු විය යුතු බව විචාරකයෝ පෙන්වා දෙති.",
+      "caption": "ලන්ඩන් නුවර පිහිටි ශ්‍රී ලංකා මහ කොමසාරිස් කාර්යාලයට අයත් වාහන සඳහා මෙතෙක් ගෙවා නොමැති වාහන තදබද ගාස්තු (Congestion Charges - ලන්ඩන් නගර මධ්‍යයට ඇතුළු වන වාහනවලින් අය කරන විශේෂ නගර ප්‍රවේශ බද්ද) සහ දඩ මුදල් හේතුවෙන් පවුම් මිලියන 1 ඉක්ම වූ දැවැන්ත මුදලක් එකතු වී ඇති බව බ්‍රිතාන්‍ය මාධ්‍ය වාර්තා කරයි. එරට බලධාරීන් පෙන්වා දෙන පරිදි විදේශීය තානාපති කාර්යාල කිහිපයක්ම මෙම නගර ප්‍රවේශ ගාස්තු ගෙවීම පැහැර හැර ඇති අතර, ඒ අතරින් ශ්‍රී ලංකා දූත මණ්ඩලය ප්‍රමුඛ ස්ථානයක් ගෙන තිබේ.\n\nරාජ්‍යතාන්ත්‍රික මුක්තිය (Diplomatic Immunity - නීතිමය ක්‍රියාමාර්ගවලින් තානාපතිවරුන්ට සහ දූත මණ්ඩලවලට හිමිවන විශේෂ ආරක්ෂාව) හේතුවෙන් අදාළ දඩ මුදල් අය කරගැනීමේදී බ්‍රිතාන්‍ය රජයට යම් යම් බාධා මතුවී ඇතත්, මෙම බරපතළ මූල්‍ය arrears තත්ත්වය එරට දේශපාලන හා මාධ්‍ය අවධානයට ලක්ව තිබේ. මෙරට ආර්ථික අර්බුදයකින් පසුවෙමින් පවතින මොහොතක විදේශගත දූත මණ්ඩලයකින් මෙමණ විශාල මුදලක් ගෙවා නොමැති වීම සම්බන්ධයෙන් මෙරට බලධාරීන්ගේ දැඩි අවධානය යොමු විය යුතු බව විචාරකයෝ පෙන්වා දෙති.\n\n#SriLanka #LondonMission #DiplomaticNews #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/High_Commission_of_Sri_Lanka_in_London_1.jpg/1280px-High_Commission_of_Sri_Lanka_in_London_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ambassador_of_Sri_Lanka_visiting_the_EIB.jpg/1280px-Ambassador_of_Sri_Lanka_visiting_the_EIB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sri_Lanka_North_Eastern_Province_locator_map.svg/1280px-Sri_Lanka_North_Eastern_Province_locator_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "London Sri Lanka High Commission",
+      "unsplash_query": "london city street traffic",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "0e00aee8",
+      "created_at": "2026-12-19T06:30:58.133097+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1667,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBoNrJddMtAnr-RMbhTbUVvLiKwvjIwACIxNrG53yMFU_0w94ykzihgEAAwIAA3cAAz0E",
+      "text_message_id": 1668
     }
   }
 }

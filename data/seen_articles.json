@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f68437068877709a",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80bzNidkRtSXNVdXFVOFN2ZTRidHNzMm1pVXNzb2oxT2oybHJTQnFqNU13eFZ5NUVWbE9pRk8yYUJkUEMtQ0RqRHZ5dklIaWhEOEVuNnlYUjNRYXUxSTRFdjlseXNWZXVxRVUwZmRCcXN3TEpIQUNXNEhxcE0",
-      "title": "US, Lanka step up fight against maritime drug networks",
-      "source_name": "Island.lk",
-      "seen_at": "2026-12-13T07:31:26.833117+05:30",
-      "card_headline": "මුහුදු මාර්ගයෙන් සිදුවන මත්ද්‍රව්‍ය ජාවාරම් මැඩලීමට ඇමෙරිකාව සහ ශ්‍රී ලංකාව එක්වෙයි"
-    },
-    {
       "url_hash": "1409b522171b333a",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFlEZlZUVUxIaFZNMF9neDZLcHlpcWstVnFjaF9EY1BUa3NIeFpFYnJRTVR3UFZjUTk1eUZkNmpERjJBbExIeXJySVg2UXh2dDJVMktwZnQxNXY2U21ETDNKcndsUmM1X1V0b1B3QjVrdDVFcnhCS056UXlyUWlSd3lEdy1YLWRRaWxrWUlraGk2eW0wZXdObDYyUzg4YW9u",
       "title": "Sri Lanka Reaffirms Support for Maldives Amid Cyclone Kaani",
@@ -10949,6 +10941,14 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-19T06:18:23.561674+05:30",
       "card_headline": "හයිටි හිදී වීරකම් පෑ ශ්‍රී ලංකා සාමසාධක හමුදාවට පදක්කම් සහ ප්‍රණාමය හිමිවෙයි"
+    },
+    {
+      "url_hash": "21b692ebc46c93b6",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWF6Slh0UHNlTElrOHZmTmVXZ2NWajhRQlZXMndaZVdTd215Q2p6UnFGM2NRRFROZ2IyWTZCbzhvSWt6VWNpYnFDSXdwZW9KZ2RpeUR2blRYMVZYWmM4d2ZPMHdTVk1BN2pjTm51bUxpVWF0OGxBbktyYkpjdVFFUXBia0VkeEMyNUZ6WmpXR3NBS3paVUx6UDBhYmJqX1NxbTRkWFk4U0NpS0E",
+      "title": "Sri Lanka's London mission racks up £1 million in unpaid congestion charges",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-19T06:31:01.154740+05:30",
+      "card_headline": "ලන්ඩන් නුවර ශ්‍රී ලංකා දූත මණ්ඩලයට පවුම් මිලියන 1ක ගෙ නොමැති වාහන ගාස්තු බරක්"
     }
   ]
 }
