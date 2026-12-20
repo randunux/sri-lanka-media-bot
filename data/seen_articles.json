@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "adf1e2f269aed23f",
-      "url": "http://island.lk/rs-25bn-udi-project-ex-mp-slams-govt-and-opposition-cites-us-action-against-indian-firm",
-      "title": "Rs. 25bn UDI project: Ex-MP slams govt. and Opposition, cites US action against Indian firm",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-14T06:04:11.619568+05:30",
-      "card_headline": "රුපියල් බිලියන 25ක ඩිජිටල් හැඳුනුම්පත ඉන්දීය සමාගමකට දීම ගැන මධුරගෙන් චෝදනා"
-    },
-    {
       "url_hash": "11b891b928d6cf2c",
       "url": "http://island.lk/unions-turn-up-pressure-as-budget-fails-to-resolve-pay-grievances",
       "title": "Unions turn up pressure as Budget fails to resolve pay grievances",
@@ -10959,6 +10951,13 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T08:46:12.029550+05:30",
       "card_headline": "හොරොව්පොතාන අක්කර 132ක වනාන්තර සංරක්ෂණයට දේශීය බීජ 75,000ක් ගුවනින් වපුරයි"
+    },
+    {
+      "url_hash": "814bac41fcaa8add",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSclJzOE1VX0kwVFhuaktqelhTNm5fR0UwVlZVbzJyaGpYTkUzbHV4cWU4RnhFRGpJQnNJbjhGOWtmanY1NW1Oc2M4VQ",
+      "title": "Sri Lanka’s Sampath Ama D Amarasekaralage",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T09:00:53.220699+05:30"
     }
   ]
 }
