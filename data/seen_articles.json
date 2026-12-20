@@ -1,37 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7857e507f07e1a2f",
-      "url": "https://www.newswire.lk/2026/12/14/man-run-over-by-concrete-mixer-truck-during-attempted-assault-on-driver",
-      "title": "Man run over by concrete mixer truck during attempted assault on driver",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T09:01:24.370327+05:30",
-      "card_headline": "මිදිගමදී කොන්ක්‍රීට් මික්සර් රියදුරුට පහරදීමට ගිය 38 හැවිරිදි පුද්ගලයෙකු රියට යටවී මරුට"
-    },
-    {
-      "url_hash": "ba76e162e300bb78",
-      "url": "https://www.newswire.lk/2026/12/14/two-russian-nationals-rescued-from-drowning-in-hikkaduwa",
-      "title": "Two Russian nationals rescued from drowning in Hikkaduwa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T09:01:36.851133+05:30",
-      "card_headline": "හික්කඩුව මුහුදේ ගිලෙමින් සිටි රුසියානු ජාතිකයින් දෙදෙනෙකු සංචාරක පොලිස් ජීවිතාරක්ෂක නිලධාරීන් විසින් බේරා ගනී"
-    },
-    {
-      "url_hash": "21072d6a08e878fb",
-      "url": "https://www.newswire.lk/2026/12/14/watched-virat-matched-virat-pavan-rathnayakes-dream-day-in-india",
-      "title": "Watched Virat, Matched Virat: Pavan Rathnayake’s dream day in India",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T09:16:10.617234+05:30"
-    },
-    {
-      "url_hash": "647611c83616e2e9",
-      "url": "https://www.newswire.lk/2026/12/14/atmospheric-disturbance-likely-to-form-over-southern-andaman-sea-today",
-      "title": "Atmospheric disturbance likely to form over southern Andaman Sea today",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T09:16:41.962635+05:30",
-      "card_headline": "අන්දමන් මුහුදේ හටගන්නා අඩු පීඩන කලාපය නිසා දකුණු මුහුදේ ධීවරයින්ට අනතුරු ඇඟවීමක්"
-    },
-    {
       "url_hash": "4070e750e992a298",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVlqaXRhVllTS0kyY1ZvRXRvRmpvWWdsV2xFcGdZRzFNeEp4NThCdFBabHUwNURjNmtBZzRZcEUyQWl5ZlFXcTZGb0l1M3FmQzRjbzg4OV9JNGgxbFdKQjYxQnhuNm1EVHByQzdjcVJVMHgyZWxKRjZrSzFUMEhXd2dlanp0VnpCY2FJTlh1dms2VzZ5ZXpaNHEyMEk2RkloOERlUjhQU28yaFkybHNhbEpNZmo",
       "title": "President relaxes TIN rules, limits mandatory registration to 17 categories",
@@ -10952,6 +10921,34 @@
       "source_name": "South China Morning Post",
       "seen_at": "2026-12-20T10:46:58.160531+05:30",
       "card_headline": "ඉන්දීය හමුදා සංචාරක ආරාධනාවෙන් ශ්‍රී ලංකා-ඉන්දියා සබඳතාවල නව මානයක් හෙළිවෙයි"
+    },
+    {
+      "url_hash": "fb9174fb02721cfe",
+      "url": "https://hiru.lk/v3K9pG",
+      "title": "හොරෙන් පොල් කැඩීමට ගිය බවට සැක කරන පුද්ගලයෙකු ගසෙන් වැටී ජීවිතක්ෂයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T11:00:52.677734+05:30"
+    },
+    {
+      "url_hash": "44705d057dd93c1c",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T11:00:52.696197+05:30"
+    },
+    {
+      "url_hash": "51712db92c1c178e",
+      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T11:00:52.714494+05:30"
+    },
+    {
+      "url_hash": "79827c71d6b766c7",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T11:00:54.748588+05:30"
     }
   ]
 }
