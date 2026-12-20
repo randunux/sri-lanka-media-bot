@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "47506291409e79e4",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3VJZTdJRlBvajBoNDRTRFRpQUZxZjItQkEzbm1QdUJHUkNmVU1uRTZMVzEyYzFOZHNkTHhKWFc3eFBjLWdkcUtnSXpZWlNWRUZDb2xCRWFVdzZkWDBqMG1Dc09TUHdJUlE0SkxWNVJtN3Bwc1pYd1NnMVcxdGFYTGF5TUE4ZDlsU1AyeUZlcUVGeVhQVzcxZWxUVTduUnA1SEdOUmVlSVZudw",
-      "title": "India – Sri Lanka friendship run: 4,000 participants join International Half Marthon",
-      "source_name": "DD News",
-      "seen_at": "2026-12-14T15:52:59.891268+05:30"
-    },
-    {
       "url_hash": "683d0259b900d3c4",
       "url": "https://www.newswire.lk/2026/12/14/national-museum-announces-year-long-programme-to-mark-150th-anniversary",
       "title": "National Museum announces year-long programme to mark 150th anniversary",
@@ -10956,6 +10949,13 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-20T19:46:21.361595+05:30",
       "card_headline": "රජරට විශ්වවිද්‍යාලයේදී රූපලාවන්‍ය ආරම්භක ව්‍යාපාර නගාසිටුවීමට CareSphere රසායනාගාරයක් විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "2be8d27d4fce0983",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSE9aLW5lUDVnLWZzdWVUMlBBZGNvYmFma1RKWW9vOFdEeDJoLTRnWjZJQ0NPZC1tWW5ZVWpydDBuVW11eWJYaTVoTUM2R0pab0hlcUlLa0xvel8ySlllVDU4OGsxLWFTN1dCOHlVVU5DMXA4V2hTQ25Ec01yWXpnUw",
+      "title": "Letters to the Editor",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T20:00:56.486078+05:30"
     }
   ]
 }
