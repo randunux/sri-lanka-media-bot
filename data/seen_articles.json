@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "78a82fcf6f113e84",
-      "url": "http://island.lk/economy-hardest-part-of-journey-still-ahead",
-      "title": "Economy: Hardest part of journey still ahead",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-14T05:00:54.607275+05:30"
-    },
-    {
-      "url_hash": "3181a439e8a7d75f",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ0NyQ2lidnpDUWI2b0RnU1VZdTV3UTVRLXI3N3R5VzFQVXMzcjZWWEl4WVR6ZnFHNVN5eFVMNzFwc09abzI4UXkyeEhDTHJEcTVuQVlFaS1GNC1paXlKVWxQTGpfbFp2Rlgtbmt0NWRqMjJDRFMwUzFQWHM0SUtLbF9DNlZaa0xEa1B3R19yNmdTWlZwNFRYSzRLblhyZHhDcERueXZsUVJXN0dEczhybWV2ekM2cWZtSkw5NnJ1OExlMFZnamVMQld3b3pCVUdHRFpR",
-      "title": "Cricket overtakes soccer as local brands drive APAC non-alcoholic sports beverage sponsorship surge",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T05:00:54.622164+05:30"
-    },
-    {
-      "url_hash": "10f32610af26f777",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMF9ZRjlmRUQxUjFxcnR4Y2Q0YkRkNGM1VEVxeENZem4wOHU1c3BpbUczanhaNkxJRnlaQkUzQ1lieTZ5OEV4NVNGMjlEcXdSUHhkQndheldiaHFLeDA2ZGdHaC1sN3YyQVJKMC14WDNwd0d3amdkeDZ1TU9GS1lVNnNjUmJRNEwwTWZBbjItM3hzcDFTSDdTMndLWQ",
-      "title": "Rumesh Jayasekara named among Asia’s 40 Under 40 for 2026",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T05:00:54.633897+05:30"
-    },
-    {
-      "url_hash": "ffa29038c03aa626",
-      "url": "http://island.lk/the-paradoxes-of-sri-lankas-foreign-policy-in-the-21st-century-part-i",
-      "title": "The Paradoxes of Sri Lanka’s Foreign Policy in the 21st Century – Part I",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-14T05:00:54.645523+05:30"
-    },
-    {
       "url_hash": "9b2be0224ae7ef30",
       "url": "http://island.lk/when-a-hit-squad-flies-in-port-city-and-national-security-test",
       "title": "When a hit squad flies in: Port City and national security test",
@@ -10954,6 +10926,36 @@
       "title": "Rs 137 mn in unpaid police reward money written off",
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-20T08:02:07.736480+05:30"
+    },
+    {
+      "url_hash": "e4e987657be867dd",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1BSQkVfN29ZVmFxYXBISWY3LXdpYVd4bjlhUDFKeGFZWndLSlI3ZXk4bmk5bUFUYjZrWE1ubjYzUjFhUFBUblZ1ckx0T29CNER2blZvVGJGamNtRHJCTEdqWmNBYmdUX29nakxucmlsRE1SOEJ3eG9iaVdLOERpdElhcHdmTjJnbThWT1F4LU4xemxpWkVqU3lTdHhwTHF2TTFIVHlRZ2lhaE1KLXl4dw",
+      "title": "Gill, Kohli tons fire India to ODI series win over Sri Lanka - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-20T08:16:18.211094+05:30"
+    },
+    {
+      "url_hash": "3878a1ee18de4224",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XdXprSktuWHl6UUh6RVMyTjFYZHF4Rm1fbGFBQnctTlZ3OWZveGQxSF9xSnBlZDdrWUdCSlBFZjQyMGNxd1E",
+      "title": "Lanka's progress so far needs to be recognised – Buhne",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T08:16:18.228458+05:30"
+    },
+    {
+      "url_hash": "3830730c5b49e40b",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBUFQyZkY3SHJfVnYyZzFrYjBRNjM3LUlTeXJoX2hLY1Z2Q29RNUE3c2ZHa2M4bUZiOG1IZXhmQ2lYQmNIYTkyY1ZvSnZ3UQ",
+      "title": "India, Sri Lanka plan underwater power line",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T08:16:37.278690+05:30",
+      "card_headline": "ඉන්දියාව සමඟ විදුලිබල සබඳතා ශක්තිමත් කිරීමට ජලජගත විදුලි රැහැන් ව්‍යාපෘතියක්"
+    },
+    {
+      "url_hash": "0dfe871183359d89",
+      "url": "https://hiru.lk/H0C2pq",
+      "title": "විදේශ කටයුතු අමාත්‍ය විජිත හේරත් රුවන්ඩාවේ නිල සංචාරයකට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T08:16:46.952249+05:30",
+      "card_headline": "විදේශ කටයුතු අමාත්‍ය විජිත හේරත් රුවන්ඩාවේ නිල සංචාරයකට"
     }
   ]
 }
