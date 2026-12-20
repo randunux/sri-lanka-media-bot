@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9e5b96d9602eafd6",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWnJNYWQ3djd3LTRJLURaUXRjellhRk1KWXVXcHFhdFRIbHFKbDZfdHRFY0dTWFJvbDRNTHpRQzFiOG91NVJ4dTNMZWZyUGp0UDB4NkRRNWtmZGxRblAzSUJkUGlRREowV2lRa0ZJNVdVLTJKcnhlRkVYVTRpbkZzQQ",
-      "title": "Letters to the Editor",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-14T15:52:59.825201+05:30"
-    },
-    {
-      "url_hash": "2db7898f9f8d0588",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1J6UVhnNlJSYkN5RlE4dUFRblZOUS10bU5UZWdKVFJNZ3I2czFkOC1rMVdmNk1YY0dSSXJOQXQ5Z2FHOXdtWTBnZ3FZN2ZmSXdLMjl2SW5ZRll3cXVSenc3eWwwMGoyTGZZa3RnZElsek43OXRHT29NMGt6QW5tX2NBQzZBYXk4Mkpual9vT1UycHpkamgteW1rUjFFM3hFZEVuWG5ZSkg5c01rOUE",
-      "title": "Assam delegation travels to Sri Lanka to explore links between wages, productivity and value creation in tea",
-      "source_name": "International Labour Organization",
-      "seen_at": "2026-12-14T15:52:59.841430+05:30"
-    },
-    {
-      "url_hash": "4e9cdb128dd43ecd",
-      "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
-      "title": "Scores killed as earthquake strikes mountainous Chinese region",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-14T15:52:59.858576+05:30"
-    },
-    {
-      "url_hash": "9c49eb422bc1cd3d",
-      "url": "https://hiru.lk/PDTy9W",
-      "title": "2027 පාසල් නිල ඇඳුම් සඳහා අවශ්‍ය රෙදි චීන රජයෙන් ප්‍රදානය කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T15:52:59.874652+05:30"
-    },
-    {
       "url_hash": "47506291409e79e4",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3VJZTdJRlBvajBoNDRTRFRpQUZxZjItQkEzbm1QdUJHUkNmVU1uRTZMVzEyYzFOZHNkTHhKWFc3eFBjLWdkcUtnSXpZWlNWRUZDb2xCRWFVdzZkWDBqMG1Dc09TUHdJUlE0SkxWNVJtN3Bwc1pYd1NnMVcxdGFYTGF5TUE4ZDlsU1AyeUZlcUVGeVhQVzcxZWxUVTduUnA1SEdOUmVlSVZudw",
       "title": "India – Sri Lanka friendship run: 4,000 participants join International Half Marthon",
@@ -10955,6 +10927,35 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T19:32:31.417641+05:30",
       "card_headline": "උඩවලව ෆේස්බුක් සාදයේ සැකකරුවන්ට අධිකරණයෙන් ඇප හිමිවේ"
+    },
+    {
+      "url_hash": "fd4189521fcf2a97",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUzJKbmRkUmg2RHAxZk5oU2w3TEw5cjc2RWlqMnBuV3NFdUU1clpVWFBiSWZCWlUxUEZWWmFLQnJVYXNiSGhhMmpYclRsbUFSdEs1M3Iwd3VnREFHSUc5SVdBUzV2S0FpZ1R6WWU1ejRWdExrTk55azNqMzN5NmVMVXVhYS1ET1NkTlFDSGt5SU9lc0dhcmxyaWpTdzN4TnRCbnUzUm9qM0d2RWozLTJ2ZmMwNFpYTHJRRGVGRHZ4X3I3Y1lD",
+      "title": "Forget Diamonds! THIS Place In Sri Lanka Is Attracting Couples For Unique Gemstone Wedding Rings",
+      "source_name": "curlytales.com",
+      "seen_at": "2026-12-20T19:45:53.607493+05:30"
+    },
+    {
+      "url_hash": "2ad6f939aac832fc",
+      "url": "https://www.newswire.lk/2026/12/20/foreign-minister-holds-talks-in-addis-ababa-en-route-to-rwanda",
+      "title": "Foreign Minister holds talks in Addis Ababa en route to Rwanda",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T19:45:53.623085+05:30"
+    },
+    {
+      "url_hash": "d3f838c8be880252",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVZfUXM3cGVEdm5wQkZHUlZpTnhwMFVoWVAzY0ZzZ0RVN3BoT1JFWWlQVWFpYnFxQXNjLThPazBLMDM3Q3F3NkhBVlgyQXRJdGpZekRGcjJDVGRfSDBQSks3UDVfdjlsUW10ZHRvUVVGWGRsSW1GbjQyc3BSLUVRSzVUTnVzZ3otZHJYNDlTYVAzR3V5MlFVMFVNbFkzZGpCd1hQT3VXMVBSa0tieG1zdTNmU0dwTC04bkE",
+      "title": "Vijitha Herath Discusses Strengthening Sri Lanka-Ethiopia Ties During Transit Stop",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-20T19:46:04.307851+05:30"
+    },
+    {
+      "url_hash": "f956af95d503473e",
+      "url": "https://www.newswire.lk/2026/12/20/rajarata-university-backed-initiative-to-empower-sri-lankas-cosmetics-startups",
+      "title": "Rajarata University-backed initiative to empower Sri Lanka’s cosmetics startups",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T19:46:21.361595+05:30",
+      "card_headline": "රජරට විශ්වවිද්‍යාලයේදී රූපලාවන්‍ය ආරම්භක ව්‍යාපාර නගාසිටුවීමට CareSphere රසායනාගාරයක් විවෘත කෙරේ"
     }
   ]
 }
