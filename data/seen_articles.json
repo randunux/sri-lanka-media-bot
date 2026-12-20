@@ -1,72 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b6a5490b8fb6a29f",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnJqRmNmS3ZFTllCTkEwUW9yeUdvR0doRks4NV9WR0Jvb05pSzUzN1JiRmtsWm81WFdqcVRaOUQxS0ROLWVUZVRFRUMtUUtmRG93RVBKN3JKV09nelJWeVpEd1A3cWJaS0pXZXcyYlpvcVFhT1JUTW9VRDFoa1RVTFVRd3B1UWhjbEs2ZTFQTEpTQjRTaWVZ",
-      "title": "One Year On: Sri Lanka Cyclone Ditwah 2025 Donor Report",
-      "source_name": "www.redcross.sg",
-      "seen_at": "2026-12-14T14:00:47.017900+05:30"
-    },
-    {
-      "url_hash": "eb6a4c433907e17c",
-      "url": "https://www.newswire.lk/2026/12/14/another-australian-star-opts-out-of-ipl-2027-to-join-psl",
-      "title": "Another Australian star opts out of IPL 2027 to join PSL",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T14:00:47.027332+05:30"
-    },
-    {
-      "url_hash": "b5a48b4e8bb05c42",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tVmNYUVh4ZjhYd0R5UjctLU9CMzUzU0wyTkZFQmdjR1NiSkVWUUE0X1FXaF9OUXBBX1lWbFN1ZXhOclBFVlIw",
-      "title": "Political parties present proposals on Provincial Council election system",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T14:01:04.612116+05:30",
-      "card_headline": "පළාත් සභා මැතිවරණ ක්‍රමය ගැන දේශපාලන පක්ෂවලින් අලුත් යෝජනා මාලාවක්"
-    },
-    {
-      "url_hash": "722ab06bfdaf34d9",
-      "url": "https://srilankacricket.lk/2026/12/sri-lanka-tour-of-india-2026-tour-schedule",
-      "title": "Sri Lanka Tour of India 2026 – Tour Schedule",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-14T14:02:21.889751+05:30",
-      "card_headline": "ශ්‍රී ලංකා කණ්ඩායමේ 2026 ඉන්දීය තරග සංචාරයේ නිල කාලසටහන නිකුත් කෙරේ"
-    },
-    {
-      "url_hash": "33542e40549e833d",
-      "url": "https://hiru.lk/H9sSC4",
-      "title": "චීනයේ භූ කම්පනයෙන් මියගිය සංඛ්‍යාව 61 දක්වා ඉහළට – සුන්බුන් අතර සිරවූවන් සොයා මෙහෙයුම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T14:03:08.357691+05:30",
-      "card_headline": "චීනයේ සිදුවූ ප්‍රබල භූකම්පනයෙන් මියගිය සංඛ්‍යාව 61 දක්වා ඉහළට"
-    },
-    {
-      "url_hash": "6d7cd0e9455a6412",
-      "url": "https://www.newswire.lk/2026/12/14/sri-lanka-partners-with-undp-and-coca-cola-foundation-to-tackle-plastic-pollution",
-      "title": "Sri Lanka partners with UNDP and Coca-Cola Foundation to tackle plastic pollution",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T14:15:47.824413+05:30"
-    },
-    {
-      "url_hash": "e896b7a0950a8469",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQUVYY1NRdW5TaVVCZm13M2p5Tl9rRmlRRExUUkh3SGZJRUdMQ2NnSHhfYmxXQUN3R1JhNDV1bFdVQkZyeDBhMXAzcF93aDFQUFRoQnp0UjV0cFRkYWhYMnNJdmlfeFh5aWwyRXh1T3NXWHE3WEx1VU5PcHlOcVNHREtOMGVvTzIyUHg5QldURjhwQXc0SWlnbG55Q1gzY2xjSnpldy1fOFgxMElMT2hPMUR0ellRTEU5TUNMdnZWdmY5dw",
-      "title": "PMK urges Union govt not to invite Sri Lankan President as Republic Day chief guest",
-      "source_name": "The News Minute",
-      "seen_at": "2026-12-14T14:15:47.837734+05:30"
-    },
-    {
-      "url_hash": "89b512e2c7915944",
-      "url": "https://www.cricinfo.com/ci/content/story/1565715.html",
-      "title": "Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-14T14:15:47.850953+05:30"
-    },
-    {
-      "url_hash": "b6dc26df776693e9",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
-      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-14T14:15:47.864058+05:30"
-    },
-    {
       "url_hash": "4ff6fb3d49111f02",
       "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do",
       "title": "Somalia's national airline takes off again after 35 years on the ground",
@@ -10953,6 +10887,72 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T16:33:17.017325+05:30",
       "card_headline": "ගාල්ල වෙඩිතැබීමේ සැකකරු හඳුනා ගැනීමට පොලිසිය මහජන සහය පතයි"
+    },
+    {
+      "url_hash": "9f5135d63e47fc77",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90eWNzekVBa0xYY2tIWDBkNFNlWUZWTHFXQlR0bUc1cE94Y2lUVFZnZ0Y0bHdtTVBBbGFMaTR1Sy1IV09VdmItcHUyMA",
+      "title": "Dilshan’s double strike puts Sri Lanka on top",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T16:45:54.123082+05:30"
+    },
+    {
+      "url_hash": "5e1a8a6dfe5b38f5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc",
+      "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News",
+      "source_name": "Breaking News, Latest News and Videos",
+      "seen_at": "2026-12-20T16:45:54.141660+05:30"
+    },
+    {
+      "url_hash": "9b9e130d9ae79754",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+      "title": "Jordan executes three men over deadly church shooting",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T16:45:54.160545+05:30"
+    },
+    {
+      "url_hash": "1cfc43c5f497e175",
+      "url": "https://hiru.lk/pFVY7F",
+      "title": "පාස්කු විමර්ශන අවසන් වනතුරු නියෝජ්‍ය ආරක්ෂක ඇමති ධුරයෙන් ඉවත් කරන්නැයි රොහාන් සිල්වා පියතුමාගෙන් ඉල්ලීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T16:45:54.178770+05:30"
+    },
+    {
+      "url_hash": "0d78d7b0128e5018",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbjdtNVV3V1JhZWo1V05kdm15ejlhZXg4N3EyS2h5b1ZGS3drNGNVSGdnOHF3S3prYlM2REk4dlQzZ1kxVV9LUU40ckJoZEZWTnNNaXBxeW1kNnFpYTQzUDRVZHNScHlkWnNmVk96R3JHdHVqcmtnem9kT0Fsc2RMNkRNVEFZaUhFbl9nNHdOaXBFdVk4NTNheHBjZk1LVmtLR09ub1RRNA",
+      "title": "Sri Lankan army officer armed Easter Sunday bombers, police allege",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-20T16:45:54.196918+05:30"
+    },
+    {
+      "url_hash": "361fa5ef25122d7d",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcERjNnJUdWZYOHZtSWh0dkNLOGt6N3c2LV9mb2lnOVRrcS1fY2RIcldGdDQ2YS13eVJWWGxWaWc5SWxEMTVKcXhtZVpJcmNrZnBkbER2WU9STXNHelp3X1NjWW1fUTlDMDUyb3dPQmtEa21Na2lTU1ZnZDM1eHUwUlFNdmtsVk5nWEFyandjeUNxSmFPQkxZRkc4aWNJMDIyTzBfcVZRZ2VmM2vSAa8BQVVfeXFMT1ZtWjQ0RjRWU05nN21kWEU0S2E2Wks3bncteTA2ZklNSUctZGRQN3QtQ21IVmtNN2FWM0NjRHBlc19OUDc2MzdqYVhWSHBnalVkRGdVSXN3TDhrS3QzOTRSVmQ3U2JNejFVbjhQNnl1U0hXNUhia2x5X1dyYm5QcTBxU2JoV0NMVVdGNy1EVEZQMUg0QXMwMktrMWFQelYwTWhXOF9XbkV6WXgtSmJJSQ",
+      "title": "Lanka Army official arrested in connection with 2019 Easter Sunday bombings",
+      "source_name": "Daily Excelsior",
+      "seen_at": "2026-12-20T16:47:07.499639+05:30"
+    },
+    {
+      "url_hash": "db0d5d3bcc0ba9b2",
+      "url": "https://www.newswire.lk/2026/12/20/french-bee-launches-direct-flights-between-paris-and-colombo",
+      "title": "French bee launches direct flights between Paris and Colombo",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T16:47:45.803358+05:30",
+      "card_headline": "පැරිස් සහ කොළඹ අතර සෘජු ගුවන් ගමන් ප්‍රංශයේ French bee ආරම්භ කරයි"
+    },
+    {
+      "url_hash": "20a0654dd9c6d616",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CcWRVTktBYkJ3aDRjbVItR2FZMmxpdDh3Y1NXUTYxZ2k3eTlSMExIVFFHZnJtenpwZm9JdHNWM1lBMFRZcmVMam9UQnJFVWhNLW1F",
+      "title": "Sri Lanka re-elected to UNESCAP’s ICT Committee chairmanship",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T16:49:01.083042+05:30",
+      "card_headline": "UNESCAP සංවිධානයේ ICT කමිටු සභාපති ධුරයට ශ්‍රී ලංකාව යළිත් තේරී පත්වෙයි"
+    },
+    {
+      "url_hash": "2b5d356f560d8a9c",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5PV2p2QktaZEduQmx6bVNRTEZqVFU1dW9KT25EdlBJVHFpbmVGYmVXcjdXZFVzUTA4cUJISmV4VzR6T192blE",
+      "title": "President opens Upper Kotmale project",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T16:51:01.612449+05:30",
+      "card_headline": "ඉහළ කොත්මලේ ව්‍යාපෘතිය ජනාධිපතිවරයා අතින් නිල වශයෙන් ජනතා අයිතියට"
     }
   ]
 }
