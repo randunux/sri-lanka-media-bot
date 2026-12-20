@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c2840f05eeb7f8b7",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWRReTlSZlBpcE1ralpLek9rWG8yUG9jVW8zSTliYXcyZE9jZEhJVFFsaUQyRWg0b0xXbVZHLXRISS1ta3BnTW0zXzRSX0tjRzBObzdBZ19fZ2ptWHh1N1FXUm9tc29FdEZBUG1RTWZFZjB1dThpajA0Q0pOdnFCM05VOTRYNFZubTRTSmtKSzBHdERkc2JjYTN1OVZtYXZTRlJz",
-      "title": "The Vote for the Third Reading of 2027 Budget Scheduled For Today",
-      "source_name": "Newsfirst.",
-      "seen_at": "2026-12-14T08:02:00.833248+05:30"
-    },
-    {
-      "url_hash": "aab63b03578bed92",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU5ydV8yNDR3ZlJvbk9NVHJlYjAzYmFVM1cwTVE1aG1zRXd3MG9EWlJsWUVpRExrSFNweEJRX3lDeWFOcVJzYnc2TFVaTzhtUmFKdkgzUHZkd1hMRFVDS1BjemdFNDBYRkxrRXI1SG41SjF2NDJPOHhzRkZDVjB4MmNCNlRHbW1aczJlQ3VSa0xSSk5XQlVXZzFHR0hmQXFCa1NFUDFoYjdjckpubUVRV3VR",
-      "title": "Asia Asset Finance allots 75% of senior debentures preferentially",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T08:15:48.566782+05:30"
-    },
-    {
-      "url_hash": "2867c8fd8e892141",
-      "url": "https://hiru.lk/340wT1",
-      "title": "පියා ඝාතනය කර සිරුර වළ දැමූ බවට සැකපිට 16 හැවිරිදි පුත්‍රයා අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T08:16:08.635427+05:30",
-      "card_headline": "පියා ඝාතනය කර සිරුර වළ දැමූ 16 හැවිරිදි පුත්‍රයා අත්අඩංගුවට"
-    },
-    {
       "url_hash": "1f6b57269ad58a89",
       "url": "http://island.lk/showers-will-occur-at-times-in-the-uva-and-eastern-provinces-and-in-matale-polonnaruwa-and-mullaitivu-districts",
       "title": "Showers will occur at times in the Uva and Eastern provinces and in Matale, Polonnaruwa and Mullaitivu districts",
@@ -10954,6 +10932,28 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-20T10:01:17.724997+05:30",
       "card_headline": "බෙංගාල බොක්කේ පීඩන අවපාතය නිසා දිවයිනට වැසි වැඩි වන ලකුණු"
+    },
+    {
+      "url_hash": "7878f058c2bf0606",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaTNOWGtlWXBvclRYVjQzbDNZSlc3Sjg5UVJaWDhCRENoS3pmWEtveTIzYmpwWE9kcUNhYXc5SUVDSVFuNTY5dWI0LWF2bGtqY3NBTF9tb2FEaWhLeDZEM2RCVm9DdHNRNndYYWFaY25rZ2g3dWRpS0ZUT3d1ZmtQZzhJMlpMcXBPODUtbjhLT3ZEeHQ4dDRMNUxVYXRxNlhKaDd5QV93",
+      "title": "240 Outstanding A/L Students Honoured In North Central Province",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-20T10:15:59.430020+05:30"
+    },
+    {
+      "url_hash": "a74ce65a93d6e662",
+      "url": "https://www.newswire.lk/2026/12/20/icc-odi-rankings-new-update-sees-change-in-top-10",
+      "title": "ICC ODI rankings: New update sees change in top 10",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T10:15:59.449143+05:30"
+    },
+    {
+      "url_hash": "e3fe149e0a44d62f",
+      "url": "https://hiru.lk/mw9QRV",
+      "title": "හම්බන්තොට වරායේ බහාලුම් ධාරිතාව වසරකට TEU මිලියන 2ක් දක්වා ඉහළ නැංවීමට සැලසුම්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T10:16:28.573422+05:30",
+      "card_headline": "හම්බන්තොට වරායේ බහාලුම් ධාරිතාව TEU මිලියන 2කට ඉහළ නැංවීමට නව සැලසුම්"
     }
   ]
 }
