@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "eb0679134aead9d1",
-      "url": "https://dailynews.lk/2026/12/14/business/1056796/samson-international-most-outstanding-exporter-of-the-year-2026-alumex-runner-up",
-      "title": "Samson International Most Outstanding Exporter of the Year 2026, Alumex Runner-Up",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-14T02:01:15.435643+05:30"
-    },
-    {
-      "url_hash": "86b599f1f91c12b2",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjJ2Y1NoT3M1emU0d3k2SzFUVTFGbmhKN3NZTW96a3FVSUZsN0NCUlpNVWd2X1B0VDJPa3J1VDNGLWJQc0YtaEx5Tjl2R0VmZGM3My1Pb0JOYm4yaE9KRS0tNUMzcFVKY3BFRTBNNVkxcUVucE5EUDg3dUVDVml4c3IwS1B2RTgxcFJ5cUFBYjcweHU1d19ZZHJBZU9CTC1OVGc0",
-      "title": "Tourism earnings rise 8% in November despite cumulative decline",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T02:01:15.447993+05:30"
-    },
-    {
-      "url_hash": "12d3eabd0df2534a",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUp4TjZtM0piZXhJcWVRbEY1bzRFZ08tSUpVMHY1Y19lZ0VwbVhWb0E1V3RnZ3pGUnJIemtmMFdVTkc5SXVWOXdreGVDcjlmRzFTYTN1RURZcVpjUjR2dVNaeF9VTmZ5cXVpc3NtcjVRd1BjaUoxdm9sWm14MlRJVENoVkt3VjJVcmQ4VTB1b0MycXJkZXoyZHRR",
-      "title": "From tourist destination to luxury brands and experiences",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T02:01:15.495686+05:30"
-    },
-    {
       "url_hash": "4ce3690a6666e6f1",
       "url": "https://dailynews.lk/2026/12/14/sports/1056936/hasmeer-double-sparks-sea-hawks-fightback-to-crush-renown-4-1",
       "title": "Hasmeer double sparks Sea Hawks fightback to crush Renown 4-1",
@@ -10950,6 +10929,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T07:17:36.283095+05:30",
       "card_headline": "ලංකා මුහුදු සීමාව උල්ලංඝනය කළ ඉන්දීය ධීවරයින් 7ක් නාවික හමුදා භාරයට"
+    },
+    {
+      "url_hash": "5aeb7f9488dda5ac",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40ck9nNGZxcnF4eDJWQm1aME4xeXdCbk8tWWxHSHY4bWx0Vncya2RZRFV4WWlFZ19sUWgtSkV5bl9XZzdkbG5pSEpPMlEyUQ",
+      "title": "HNB wins Best Retail Bank in Sri Lanka four years in a row",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T07:30:43.429622+05:30"
+    },
+    {
+      "url_hash": "0f6cea8edc52a3b2",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OeGdrODd2T1V3eHFoMWZVUThOb1dzN1lGUy1ORFBJakdCV3ZrZmpCalo0RmtqeFVOdGFBdEpnWlBxczdVWFVV",
+      "title": "Colombo-bound lane on Galle Road in Wellawatte temporarily closed",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T07:30:54.029121+05:30"
+    },
+    {
+      "url_hash": "bb2c1f356857e97d",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9idmQwWjgweWttWXVOT1hOa3dhUnBLcjg1aDdZWlRjQV83QVlfVTVGa1ZpRjJua1gwM1g1SU5rdDdibU9uazJ0U2l6RQ",
+      "title": "Sri Lanka to obtain Wikileaks contents",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T07:32:15.506806+05:30",
+      "card_headline": "ශ්‍රී ලංකාවට අදාළ Wikileaks රහස් ලේඛන ලබාගැනීමට රජය පියවර ගනියි"
     }
   ]
 }
