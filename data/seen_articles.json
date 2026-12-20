@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b7098673aa65e5fe",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVjNtYkdxY0hHV2JRdEYwcVdoU3FZa2dBVTJVY1V5MHhtSnMweG9EUlRKNm1LZnVXdE1oVGlTR2E1ZU8yaEpYc00zeFNfMDh0d3VESlBieGNnYkk0MS13ejhxVGQ4a09OWTJJV1J5ZGFLYnA3cFRVSTJ4MDZ4YURJRG52RU55UHBfbFZfU3RzM29zb1lkVHVOTDZCOVdqVzJ5X3l1d1lyT3JseGE5N0xlVDJTTjhCUQ",
-      "title": "97 years of service above self and now pinnacle: Rotary Institute 2026 in Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T02:01:15.399351+05:30"
-    },
-    {
-      "url_hash": "8a3de7fa3e67693b",
-      "url": "https://dailynews.lk/2026/12/14/sports/1056926/sri-lanka-beat-bangladesh-in-opener",
-      "title": "Sri Lanka beat Bangladesh in Opener",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-14T02:01:15.411140+05:30"
-    },
-    {
       "url_hash": "28e447d023f745a4",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXhaOFdfcmI2Q0t4UzRMOUxWaEJ5d2ZETC1wejM3NjRNcVRzRTF4d0tvYnNQTlM3QjhqRlhBWEc0TERSRXZkSnZFLWFqZXlvZGdCTENLb1Y0UV9UY2dWRHJoNWxkSE9Ld1EwWnpXMmQ4YjhBakR0VnpZRGNiZHRIVEFiU3JyLU5uSW5tMDZPU3R0ekVTTHBQeWlaMjltRTdQRGM2Q1lyaUUwOFNaYm5EOUdNQm9sV0FRYmpaM2diQTVBUVh3Wm5oay1CNms",
       "title": "OPA examines National Budget 2027: Path from economic stabilisation to structural transformation",
@@ -10949,6 +10935,20 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-20T06:31:54.423296+05:30",
       "card_headline": "ශ්‍රී ලංකා - රුසියානු Intergovernmental Commission හමුව ඉක්මන් කිරීමට Herath සහ Lavrov එකඟයි"
+    },
+    {
+      "url_hash": "6367863096b16e1b",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3T1dVYWlKcFRVQk1LMzRpb1RVZVlTeUxHN2JtY3pSSVJrYUpMVXRya3pKOF9sNDIwRW5za2ZTY2JmQlljTElRZkVn",
+      "title": "Sri Lanka’s moral policing",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T07:00:45.517284+05:30"
+    },
+    {
+      "url_hash": "8e44b80e924ef9ed",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11V0p6NjZ5eWp1N2RpLWRjTW5wTTk1U2pIYjQxek5Ha1Mya2FleVFhRXpMNGxhcHk3VDIzYmZNWkJJMGkyRzFkbm4ybHg5QQ",
+      "title": "Sri Lanka autorickshaw drivers say no to Nano",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T07:00:47.062513+05:30"
     }
   ]
 }
