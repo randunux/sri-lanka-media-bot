@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bb37231a60b451d7",
-      "url": "https://www.newswire.lk/2026/12/14/amber-thunderstorm-warning-issued-for-13-districts",
-      "title": "Amber thunderstorm warning issued for 13 districts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T13:48:16.033938+05:30",
-      "card_headline": "දිස්ත්‍රික්ක 13ක් වෙනුවෙන් තද අකුණු සහ වැසි පිළිබඳ Amber අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "ddf5a16db418dc7c",
-      "url": "https://hiru.lk/1zhL74",
-      "title": "අංගොඩදී මත්ද්‍රව්‍ය කිලෝවකට අධික ප්‍රමාණයක් සමග තරුණයෙකු අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T13:50:11.344614+05:30",
-      "card_headline": "අංගොඩදී මත්ද්‍රව්‍ය කිලෝවකට අධික තොගයක් සමඟ තරුණයෙකු පොලිස් භාරයට"
-    },
-    {
-      "url_hash": "f23e24cb518e4564",
-      "url": "https://www.newswire.lk/2026/12/14/imported-prawns-exported-as-sri-lankan-products-concerns-raised",
-      "title": "Imported prawns exported as Sri Lankan products? Concerns raised",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T13:51:03.683993+05:30",
-      "card_headline": "ඉන්දියානු ඉස්සන් ලංකාවේ නමින් ප්‍රතිඅපනයනය කරන බවට වසන්ත මුදලිගේගෙන් චෝදනාවක්"
-    },
-    {
       "url_hash": "743d2d3fde205efc",
       "url": "https://www.newswire.lk/2026/12/14/reprimand-gambhir-publicly-manjrekar-slams-bccis-new-media-restrictions",
       "title": "“Reprimand Gambhir publicly”: Manjrekar slams BCCI’s new media restrictions",
@@ -10954,6 +10930,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T16:03:54.936549+05:30",
       "card_headline": "මන්ත්‍රීවරුන්ටත් නැති සීමා සාම විනිසුරුවන්ට පනවා ඇති බව විපක්ෂ නායක කියයි"
+    },
+    {
+      "url_hash": "f9b8bb2e69c8cf6f",
+      "url": "https://www.newswire.lk/2026/12/20/travis-head-offered-record-15-million-deal-by-psls-multan-sultans",
+      "title": "Travis Head offered record $15 million deal by PSL’s Multan Sultans",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T16:15:59.678871+05:30"
+    },
+    {
+      "url_hash": "1271c46eb16f6d32",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1lejJXYkNvZzhDd0ZyUFlJeFJpUTBmaTVWZ3RBTFZPejFjeWpMWFAwTmw4Tm9tcHJSMWE3M3BUcUd1NjhNN2c",
+      "title": "Why Sri Lankan entrepreneurs should join CIM Toastmasters",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T16:15:59.699286+05:30"
+    },
+    {
+      "url_hash": "133b66618268f1d2",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UTE5Bam4wQ3AxTmRndzYwWl9zZmUwMHFqa0p4TE5YQTlzbWlybjhaWFNuZFRqd0ZpTVR2ZlB3VFh4M3g4ZTVF",
+      "title": "Fishermen urged to refrain from venturing into sea areas from Batticaloa to Pottuvil",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T16:16:26.948714+05:30",
+      "card_headline": "මඩකලපුවේ සිට පොතුවිල් දක්වා මුහුදු යාමෙන් වළකින්නැයි ධීවරයන්ට හදිසි දැනුම්දීමක්"
     }
   ]
 }
