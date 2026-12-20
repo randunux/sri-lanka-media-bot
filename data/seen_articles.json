@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e5f93c1345a8ab6c",
-      "url": "https://www.newswire.lk/2026/12/14/man-trapped-in-water-board-operated-well-dies-after-army-rescue",
-      "title": "Man trapped in Water Board-operated well dies after Army rescue",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T14:59:25.120303+05:30",
-      "card_headline": "ගලිගමුව ජල මණ්ඩල ළිඳක සිරවී මුදාගත් පුද්ගලයා රෝහලේදී ජීවිතක්ෂයට පත්වෙයි"
-    },
-    {
       "url_hash": "f8abd8e66736e8e2",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1ZVV3Z2TVYweVl2ZGp4WWxTeXF4bjBYQ0J3LWw4MVpMaFBMbzhibWdLR0U3eEhBTU9KdnlBWWRlcTNVczNXcnFkc0d3eXZhWTZuVktIWWxId2VqaXMtZHdnTU1uVklsYUxxQnVfYXdJUUp4TnlhdHJlUTNZeDE1dWpHYkptTXJjQkZteGxzc0JfRVpWbDBMbDVSZk5XMWQyN1E",
       "title": "District Results - Kurunegala",
@@ -10953,6 +10945,13 @@
       "source_name": "igihe",
       "seen_at": "2026-12-20T17:17:36.663613+05:30",
       "card_headline": "ශ්‍රී ලංකා විදේශ අමාත්‍යවරයාගේ පළමු අප්‍රිකානු සංචාරය රුවන්ඩාව කේන්ද්‍ර කරගනිමින් ඇරඹෙයි"
+    },
+    {
+      "url_hash": "5d92ee971e14d5cb",
+      "url": "https://www.newswire.lk/2026/12/20/galle-fatal-shooting-police-seek-public-help-to-identify-gunman",
+      "title": "Galle fatal shooting: Police seek public help to identify gunman",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T17:31:17.429269+05:30"
     }
   ]
 }
