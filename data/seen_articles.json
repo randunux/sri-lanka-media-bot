@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1f6b57269ad58a89",
-      "url": "http://island.lk/showers-will-occur-at-times-in-the-uva-and-eastern-provinces-and-in-matale-polonnaruwa-and-mullaitivu-districts",
-      "title": "Showers will occur at times in the Uva and Eastern provinces and in Matale, Polonnaruwa and Mullaitivu districts",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-14T08:30:56.264796+05:30"
-    },
-    {
-      "url_hash": "5e2febf84736747c",
-      "url": "https://hiru.lk/4H1MPb",
-      "title": "අයවැයට එරෙහිව සියලු වෘත්තීය සමිති එක්ව අද සිට විරෝධතා සතියක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T08:31:23.241688+05:30",
-      "card_headline": "අයවැයට එරෙහිව සියලු වෘත්තීය සමිති එක්ව විරෝධතා සතියක් අද ආරම්භ කරයි"
-    },
-    {
-      "url_hash": "7d456535e7da91b6",
-      "url": "https://www.newswire.lk/2026/12/14/fairly-heavy-rainfall-above-50-mm-expected-in-several-areas-today",
-      "title": "Fairly heavy rainfall above 50 mm expected in several areas today",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T08:32:24.492190+05:30",
-      "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට අද පස්වරුවේ මිලිමීටර් 50 ඉක්මවන වැසි"
-    },
-    {
       "url_hash": "17e8df5abdc714e6",
       "url": "https://www.newswire.lk/2026/12/14/at-least-37-dead-and-over-80-injured-after-earthquake-hits-china",
       "title": "At least 37 dead and over 80 injured after earthquake hits China",
@@ -10954,6 +10931,27 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T10:16:28.573422+05:30",
       "card_headline": "හම්බන්තොට වරායේ බහාලුම් ධාරිතාව TEU මිලියන 2කට ඉහළ නැංවීමට නව සැලසුම්"
+    },
+    {
+      "url_hash": "7677479a9618b8da",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1R2xJcVFRTkJ0ZG9rLTFZNk9URGZWRDVOVmpqcGs2YTlXREQxRy1vMHI2Ymkxa3RuTE8yanF4YVJCVXJnd0JJVER1b2ZnZw",
+      "title": "Sri Lanka to see seven stars soon",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T10:31:14.359303+05:30"
+    },
+    {
+      "url_hash": "c89f8f08f97fb961",
+      "url": "https://hiru.lk/vQ5dBL",
+      "title": "උතුරු අයර්ලන්තයේ නිවසක ඇතිවූ ගින්නකින් තිදෙනෙකු මියයයි – දෙදෙනෙකු රෝහලේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T10:31:14.371788+05:30"
+    },
+    {
+      "url_hash": "b89c33eb9539a587",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VTTBwaUFUWU5qMklfNmFFNTczakRCd3BoNjcwcGRJeVU5amhHX3B2N0dweWNlOHJfV2VHcWowckp1YkF0VWozSVhfRQ",
+      "title": "Sri Lanka-India Society",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T10:31:14.384063+05:30"
     }
   ]
 }
