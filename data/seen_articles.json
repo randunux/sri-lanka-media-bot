@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2fb7a7d047ce4299",
-      "url": "https://www.newswire.lk/2026/12/14/i-resigned-18-months-before-the-tender-deputy-minister-reveals-story-behind-metro-bus-digital-controversy",
-      "title": "“I resigned 18 months before the tender”: Deputy Minister reveals story behind Metro Bus Digital controversy",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T13:31:08.996060+05:30",
-      "card_headline": "Metro Bus ටෙන්ඩර් චෝදනා ප්‍රතික්ෂේප කරමින් නියෝජ්‍ය ඇමති එරංගගෙන් අභියෝගයක්"
-    },
-    {
-      "url_hash": "cddd163f63528a14",
-      "url": "https://hiru.lk/tk8dhX",
-      "title": "මහවැලියේ බැම්ම හදන්න යුද හමුදාවෙන් 100 ක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T13:31:28.850167+05:30",
-      "card_headline": "මහවැලි ගඟේ බැම්ම පිළිසකර කිරීම සඳහා යුද හමුදා භටයින් 100ක් යොදවයි"
-    },
-    {
-      "url_hash": "7829072974f9c20b",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS1g5S3F1bTNQMzlab3phVDlLX2g0TjdGWVY5OHBub1hZdlFOaDV1dVRncHM5YmNDeDdZRDFmcDdPYkJsUHR3UGdfREQxX2VsUEgtYVp4bGYtU2ZNYlRlVF8wZWlFaEt5MzFMOHdReUE0Q0xMWVVnTV92UGRLdFNTZXFtbTNER3NoVXkzMlVRb2ExSWZCMlJDdVRnaGdWQVFzSlAxbV9oZnhPQV95bzRHMWRndy1JOHEwQlpXV0VqU2h3eXNDSXhJMGd0clZ0QUNNSnpyNmpQSkVCVVJUSHAwQkJ2SjdpTzBHV0E",
-      "title": "Sri Lanka Showcases the Transformative Power of Meditation at First-Ever World Meditation Day Commemoration at UNESCO",
-      "source_name": "Colombo Gazette",
-      "seen_at": "2026-12-14T13:46:09.893261+05:30"
-    },
-    {
       "url_hash": "bb37231a60b451d7",
       "url": "https://www.newswire.lk/2026/12/14/amber-thunderstorm-warning-issued-for-13-districts",
       "title": "Amber thunderstorm warning issued for 13 districts",
@@ -10954,6 +10931,29 @@
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-20T15:46:45.341607+05:30",
       "card_headline": "කඳුකර ප්‍රදේශවල සුළු භූ චලන හේතුවෙන් නායයෑම් අවදානමක් මතුවිය හැකි බවට අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "1e5851613c320ac5",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jX3VXV3pfNld0UnZzaGlKbThxR0JLdnkwdVhPQjZxU0hJR3FWT2VvN2tkZS1VSnZBZUo2a0hjYURDWUljVmhR",
+      "title": "Low-pressure area Southeast of Sri Lanka to intensify into depression within 24 hours",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T16:02:55.926904+05:30"
+    },
+    {
+      "url_hash": "88d961f7cd993b76",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeUdjcWRFTTNzM0JwdUp6c1N4TlFrR1BneE9QaUUwdGY0RTV2Rm5Qd1BEOGg1TUlRUVZRVXY1OWVpeTRqX0hzZjROU0tBTHZwejcwVXc0YzRZVVQzaWVJSS1vb0ZHRklJUWVwQUVMT2JVdElwT285TW9sVlNJRjBTckF6YlRTRWhWM2d1ZFZVYmNWQWxvbWhLaGtlSkxscjhna2pnUzVZUkk3aU95cmt6THY0Z3BKMW5FZ2oxa2lBTlhkRmhNZjJQbXFjRGRNN2sxWEVTaHRB",
+      "title": "Navy drug seizures top Rs 81 billion this year after Rs 2bn worth heroin raid off Dondra",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T16:03:23.965466+05:30",
+      "card_headline": "දෙවිනුවරදී රුපියල් කෝටි 200ක හෙරොයින් අල්ලයි: නාවික හමුදා වැටලීම් කෝටි 8,100 පනී"
+    },
+    {
+      "url_hash": "94b932ddc743a1ea",
+      "url": "https://hiru.lk/CV5Rfs",
+      "title": "මන්ත්‍රීවරුන්ටවත් නොමැති සීමා බන්ධන රැසකට සාම විනිසුරුවන් ලක් කරලා - විපක්ෂ නායක සජිත්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T16:03:54.936549+05:30",
+      "card_headline": "මන්ත්‍රීවරුන්ටත් නැති සීමා සාම විනිසුරුවන්ට පනවා ඇති බව විපක්ෂ නායක කියයි"
     }
   ]
 }
