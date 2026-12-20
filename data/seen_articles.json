@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c96c035e2427ada8",
-      "url": "https://www.cricinfo.com/ci/content/story/1565921.html",
-      "title": "Change on the cards at Sri Lanka Cricket after national Cricket Bill is passed",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-14T13:01:10.138916+05:30",
-      "card_headline": "ශ්‍රී ලංකා ක්‍රිකට් පාලක මණ්ඩලය වෙනස් කරමින් නව ක්‍රිකට් පනතක් පාර්ලිමේන්තුවට"
-    },
-    {
-      "url_hash": "8a5ef8486d736d5b",
-      "url": "https://www.newswire.lk/2026/12/14/namal-rajapaksas-bail-petition-to-be-heard-on-january-20",
-      "title": "Namal Rajapaksa’s bail petition to be heard on January 20",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T13:01:22.911435+05:30",
-      "card_headline": "ඇප ඉල්ලා Namal Rajapaksa ගොනු කළ සංශෝධන පෙම ජනවාරි 20 වැනිදා කැඳවීමට නියෝග"
-    },
-    {
       "url_hash": "b83081d286424b40",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RZ1FBTlNwVXlKOEFuR2pLVUdpdnhqOTBhWk9ZYnZVOW1GQVh5bEtXNVJBQV9iYWU3S19GSnBtellIQy1pd0N3",
       "title": "Krrish Case: HC orders notices on Namal Rajapaksa’s bail revision petition",
@@ -10951,6 +10935,21 @@
       "title": "19 youths arrested at social media-organised ‘drug party’ in Udawalawe",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-20T14:32:01.057654+05:30"
+    },
+    {
+      "url_hash": "f47e486b69aef817",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSHlNck5qcTJtMnNlOVJ0aVltdUl6cWJhaTJMbGRNWVhMc2VjQzFGb1pPeUc2YzJuSWZQSEpQaXdZTUN2TE1WSGJpdmVDb3ZsbDRlOXpaZEdLdWwzeUdzQnEwSzNxclpmY0tMNDlNd3FSR25KMUw0WG05eW4zemVQSzc4RVZkNWJYMVVtbG1Icnc3NkxhdjBYSm5tRWxLVXl3NDZwY0dLUWo3cGRaX3hMSVRIa29EblJER2lxaG1iVmJQQ1hJcmQ0",
+      "title": "Nia Sharma shares glimpses of her workcation in Sri Lanka, says she is 'not a usual vacay girl'",
+      "source_name": "Cityairnews",
+      "seen_at": "2026-12-20T14:45:56.692818+05:30"
+    },
+    {
+      "url_hash": "ec5034ed9b7a28c8",
+      "url": "https://hiru.lk/zLHq8B",
+      "title": "මහාරාෂ්ට්‍ර බැංකුවේ OTP පද්ධතියට සයිබර් ප්‍රහාරයක් – ඉන්දීය රුපියල් කෝටි 92කට වැඩි මුදලක් හරවා යවලා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T14:46:37.466370+05:30",
+      "card_headline": "මහාරාෂ්ට්‍ර බැංකුවේ OTP පද්ධතිය බිඳහෙළා ඉන්දීය රුපියල් කෝටි 92ක් වෙනත් ගිණුම්වලට යවයි"
     }
   ]
 }
