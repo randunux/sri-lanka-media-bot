@@ -1,49 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6b3559fb60f13b49",
-      "url": "https://www.newswire.lk/2026/12/14/iran-says-it-destroyed-us-drone-communications-center-at-kuwaiti-air-base",
-      "title": "Iran says it destroyed US drone communications center at Kuwaiti air base",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T11:00:42.263858+05:30"
-    },
-    {
-      "url_hash": "00cc678c75242d27",
-      "url": "https://www.newswire.lk/2026/12/14/indias-indigo-airlines-cancels-hundreds-of-flights-amid-global-microsoft-outage",
-      "title": "India’s Indigo airlines cancels hundreds of flights amid global Microsoft outage",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T11:01:10.546408+05:30",
-      "card_headline": "Microsoft Azure බිඳ වැටීමෙන් IndiGo ගුවන් ගමන් 250කට වැඩි ප්‍රමාණයක් අවලංගුයි"
-    },
-    {
-      "url_hash": "e9cdcec91b2bf37a",
-      "url": "https://www.newswire.lk/2026/12/14/google-looks-to-deepen-ai-partnership-with-india",
-      "title": "Google looks to deepen AI partnership with India",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T11:31:02.219094+05:30"
-    },
-    {
-      "url_hash": "4124a19553656b9e",
-      "url": "https://www.lankabusinessonline.com/2026/12/14/the-coca-cola-foundation-delegation-visits-ongoing-plastics-circularity-project-and-reaffirms-commitment",
-      "title": "“The Coca-Cola Foundation” delegation visits ongoing plastics circularity project and reaffirms commitment",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-14T11:31:02.235498+05:30"
-    },
-    {
-      "url_hash": "93144ad2c85f1775",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVWFZuU25KNFJkTXpvTFFfVEwxTS1jUE96LXNiZnFzY3dEZTB2b2l1ZnpUd2JGb2p4Y3VFaDJYb294bHBXSXM0UURPNzVudTl0Tjc1VXdma1JLRmlOS1U1NkJxczJCVFpVUFpqT3hPcDY0RXVESEFsS3lmbw",
-      "title": "Sri Lanka beat India despite Kohli, Rohit tons",
-      "source_name": "Nagaland Post",
-      "seen_at": "2026-12-14T11:31:02.250048+05:30"
-    },
-    {
-      "url_hash": "2a8bf6506397c470",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY3lqY0dycXBvZTBnYXluNlg2ZUFJeEc3SFcxZnJBX0xGU0QxVVdHclFjOWlfbUItcHpfMnNLSUFuXzNqelUyQnZZMjlMN21ud2Y0cGtHcnJodWtzUV8weDRvTVZDcTEyVHJLa3pFcjV6U2dldG1wTk5lSEZUSFUydEVIR2hpUUtxQkhuMnl1dHc5NG5nRGpZR1c0ZWJZUWNDcnJiSm9xWTNKc1BaMEF0MlpteGp6QlJWWEJadkxfMW1fRU9yVU16d1RyWWpVNUxNR2lvZldLTHp4QQ",
-      "title": "Sri Lanka - India Academic Cooperation Advances Geospatial Technology and Urban Sustainability at IIT Patna",
-      "source_name": "Colombo Gazette",
-      "seen_at": "2026-12-14T11:31:02.264443+05:30"
-    },
-    {
       "url_hash": "e29c3261c7dfeaec",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pOFpkSUp2dHZMQmtsRlBfZ2d0dkZnNWtyaWRpVnQzUkc2VkJmei0wWFpiY184YXZQS0xN",
       "title": "Sri Lanka and India forecast fresh weather disturbance over the Indian Ocean",
@@ -10947,6 +10904,52 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-20T12:30:58.763668+05:30",
       "card_headline": "රුපියල් මිලියන 577ක ටෙන්ඩර් මතභේදය තම සමාගම් කොටස් විකුණු බව පවසමින් නියෝජ්‍ය ඇමති පැහැදිලි කරයි"
+    },
+    {
+      "url_hash": "37a077068f23322f",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEFwTlZpWG9FQVhWSTlwc0NHZWtrSmU5a2tqcGxTVGRnMkRYS050WHpXWE1URWFZeWJWZTJGUVVkRFdET3RaMGpFV0NYTWRfSGRzaG1VNm9mMW01LXJzQ3Vud2VzeGxTS3JPRVM2VE9QNndYeHlzbDZJeTlmeHdYUUVYNXVJRGVmZndoeWN2UDlRa2lGS3lXZ0ZtbWFZLWhUMksw",
+      "title": "Local Authority - Palindanuwara Pradeshiya Sabha",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T12:45:47.895094+05:30"
+    },
+    {
+      "url_hash": "ab7aeab1fa87aaf5",
+      "url": "https://www.newswire.lk/2026/12/20/nepal-demands-independent-inquiry-after-israeli-strike-kills-four-un-peacekeepers",
+      "title": "Nepal demands independent inquiry after Israeli strike kills four UN peacekeepers",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T12:45:47.909862+05:30"
+    },
+    {
+      "url_hash": "024651b5e11d63a4",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV19WWE9iOG1XNnRFYWNSdl9la1JxZm94NFNKV1djWEZhZXphc3hDenFMbm1nbU1BRTlzSjRXNDJ6R0E0ODNOMHFhZ1FYRDktTk5Zdk1kQmVROHY0eWI2X0J6cU9uSFo0cGY1V0lfQ3gwVFZFaUowVGlkeXdNNGxaNDM2RHhsZUtEVWlvRg",
+      "title": "Sri Lanka Hikes Fuel Prices by 24-30% Amid Global Oil Surge",
+      "source_name": "News On AIR",
+      "seen_at": "2026-12-20T12:45:59.949648+05:30",
+      "card_headline": "ගෝලීය තෙල් අර්බුදය හමුවේ ශ්‍රී ලංකාවේ ඉන්ධන මිල 24%-30%කින් ඉහළට"
+    },
+    {
+      "url_hash": "642ace5aad114e92",
+      "url": "https://hiru.lk/S0kYbz",
+      "title": "හෙට පෙරවරුව දක්වා ප්‍රදේශ රැසකට අධික වැසි – කාලගුණයෙන් අනතුරු ඇඟවීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T12:46:10.842254+05:30",
+      "card_headline": "හෙට පෙරවරුව දක්වා දිවයිනේ ප්‍රදේශ රැසකට වැසි සහ සුළං තත්ත්වයේ වර්ධනයක්"
+    },
+    {
+      "url_hash": "d8502eaed8f9f84f",
+      "url": "https://www.newswire.lk/2026/12/20/unlabelled-cosmetics-misleading-prices-caa-inspects-fort-shops-video",
+      "title": "Unlabelled cosmetics & misleading prices: CAA inspects Fort shops (Video)",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T12:46:21.481963+05:30",
+      "card_headline": "නිසි ලේබල් නොමැතිව අලෙවි කළ විදේශීය ආලේපන තොගයක් කොළඹ කොටුවේදී වටලයි"
+    },
+    {
+      "url_hash": "d4f4b99a61d22ba4",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93NEpCZERQcVp1a0lNSUFPZmxwanFTcnRFNGphaGNnQkowLWVJaXRLNDBFNjdsU1VHdUZ1Y2JSTkRaTW5CTC1V",
+      "title": "Police introduce major parking facilities to help ease traffic congestion in Colombo",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T12:46:33.026428+05:30",
+      "card_headline": "කොළඹ පුරවරයේ රථවාහන තදබදය පාලනය කිරීමට නව රෝහල් සහ වාහන නැවැත්වීමේ පහසුකම් හඳුන්වා දෙයි"
     }
   ]
 }
