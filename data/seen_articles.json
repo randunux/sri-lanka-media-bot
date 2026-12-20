@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f8abd8e66736e8e2",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1ZVV3Z2TVYweVl2ZGp4WWxTeXF4bjBYQ0J3LWw4MVpMaFBMbzhibWdLR0U3eEhBTU9KdnlBWWRlcTNVczNXcnFkc0d3eXZhWTZuVktIWWxId2VqaXMtZHdnTU1uVklsYUxxQnVfYXdJUUp4TnlhdHJlUTNZeDE1dWpHYkptTXJjQkZteGxzc0JfRVpWbDBMbDVSZk5XMWQyN1E",
-      "title": "District Results - Kurunegala",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T15:00:55.110316+05:30"
-    },
-    {
-      "url_hash": "c2e4415c3fd61e45",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGNYNVZaelJPaGJzSXFiRnc3WGhrM003bHRlcDF1UnE4Q29jZWxublJGcE9wM0JqVG9ES184U0ExX0diX1ViMlpSSDN3MVlaVWZSb0xEcUdQbGVBOGJwMzEyUk83ZU9BLVBMcFdRazJudklsNG52bEVxV25XdGU1UFROemQtNXZUSWpsakRJX3NhbTI0T2UwcjNGTjhuZFU",
-      "title": "How did Dutch trade monopolies affect Sri Lanka’s trade with India?",
-      "source_name": "Britannica",
-      "seen_at": "2026-12-14T15:00:55.128711+05:30"
-    },
-    {
       "url_hash": "915e60268eb2c06e",
       "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
       "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
@@ -10952,6 +10938,21 @@
       "title": "Galle fatal shooting: Police seek public help to identify gunman",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-20T17:31:17.429269+05:30"
+    },
+    {
+      "url_hash": "98d0c3e1ce1f1820",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCYk02dnpFZjhwMGY0bGlzdHBmc19xcThNaVREdnJUaEN6SEkyZ3BCQnlyX1JVaEY3aTZZWlh1dTRYR1VCTTR4VFNxVmJzQ3I3REl1d0VGX19KSnZTN2EwaDdDdGFYTEgzeTBPT1F1bkpXdDY4N3c",
+      "title": "2027 Budget",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T17:45:47.483153+05:30"
+    },
+    {
+      "url_hash": "2fe867d133d9ad77",
+      "url": "https://www.newswire.lk/2026/12/20/ipl-vs-psl-slc-reveals-new-rules-for-sri-lankan-cricketers",
+      "title": "IPL vs PSL: SLC reveals new rules for Sri Lankan cricketers",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T17:47:32.981739+05:30",
+      "card_headline": "විදෙස් ක්‍රිකට් ලීග් සඳහා SLC වෙතින් නව රීති: NOC ලබාගැනීමට පූර්ව අනුමැතිය"
     }
   ]
 }
