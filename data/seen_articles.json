@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "218404b350094251",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-14T15:04:26.466714+05:30",
-      "card_headline": "ඉන්දියාවේ බටහිර බෙංගාලයේ ගල්අඟුරු පතලක පිපුරුමකින් කම්කරුවන් 50කට වැඩිපිරිසක් සිරවෙයි"
-    },
-    {
-      "url_hash": "234d5cde2fa651fc",
-      "url": "https://www.newswire.lk/2026/12/14/applications-open-for-higher-education-and-employment-opportunities-in-south-korea",
-      "title": "Applications open for higher education and employment opportunities in South Korea",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T15:15:53.922280+05:30",
-      "card_headline": "දකුණු කොරියාවේ උසස් අධ්‍යාපනයට සහ රැකියාවලට 50%ක ශිෂ්‍යත්ව සමඟ අයදුම්පත් කැඳවයි"
-    },
-    {
-      "url_hash": "0b7ed18bc43fea2e",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DcDNrUlBTRDRwYU83bUpQRV91OU9oODNLUy1Ydk1RVmtmVjhqMHh5WXQ3c1FZckp1RnpGaVRUZEFZRmhjNElr",
-      "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T15:52:59.710652+05:30"
-    },
-    {
-      "url_hash": "5aa018489873fe2e",
-      "url": "https://www.newswire.lk/2026/12/14/several-tamil-nadu-politicians-oppose-president-akds-republic-day-invitation-threaten-protests",
-      "title": "Several Tamil Nadu politicians oppose President AKD’s Republic Day invitation, threaten protests",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T15:52:59.726997+05:30"
-    },
-    {
       "url_hash": "f1da5ec35da1bc49",
       "url": "https://dailynews.lk/2026/12/14/breaking-news/1056961/hamas-chief-says-predictions-of-downfall-of-gaza-have-failed",
       "title": "Hamas Chief Says Predictions of downfall of Gaza Have Failed",
@@ -10953,6 +10923,36 @@
       "title": "Effective human capital management for business sustainability",
       "source_name": "Daily FT",
       "seen_at": "2026-12-20T18:45:47.464536+05:30"
+    },
+    {
+      "url_hash": "a7255a209c72a097",
+      "url": "https://www.cricinfo.com/ci/content/story/1567817.html",
+      "title": "Perry becomes Australia's most prolific scorer with series-clinching ton",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-20T19:00:43.655561+05:30"
+    },
+    {
+      "url_hash": "569c014d0dbcd880",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T19:00:43.668911+05:30"
+    },
+    {
+      "url_hash": "3e0e00f179e5f907",
+      "url": "https://www.newswire.lk/2026/12/20/3-women-killed-after-being-hit-by-train-in-mount-lavinia",
+      "title": "3 women killed after being hit by train in Mount Lavinia",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T19:03:41.005792+05:30",
+      "card_headline": "ගල්කිස්ස දුම්රිය ස්ථානය අසලදී දුම්රියක ගැටී කාන්තාවන් තිදෙනෙකු ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "b0c015d128b248c4",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WTHdyV001T1NYTFJWeW5oaElObE9QNHd3TVRrMEVKNFl4UlEwd1hfNFZMWmpmWEVaOXoyTWlVLXllZHVqTHEw",
+      "title": "GMOA reveals results of discussion held with President",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T19:04:48.583778+05:30",
+      "card_headline": "ජනපති සමඟ පැවති සාකච්ඡාවේ ප්‍රතිඵල ගැන GMOA විශේෂ හෙළිදරව්වක් කරයි"
     }
   ]
 }
