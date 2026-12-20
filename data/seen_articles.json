@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "aad79198c30244cb",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU3FDUkdTY0I4VDhYbmlqaF9QZlQ0dzRraGpvaHpoNWJHakZKa3NMNzNZdm0tTWVXQmVkNWRGQlBvbFVMQVg2MHBWS1BmUWs3VXBhUVRiOUxiVGpXb2ctbWpfSnowWmFQZmNOd1M1Q19IcjdpWEdVdDYxcExzemFjU0kxdUxrM2k5ZG93NGZqMk9reU9ScEdfd0UzelZYQUV5cVhreWl0TUY5a3FHcXQzLVdSdEpKbGNIOVZ3UjkzdzBEY0E",
-      "title": "Mendis, Rathnayake centuries power Sri Lanka to record chase against India - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-14T09:45:49.804613+05:30"
-    },
-    {
-      "url_hash": "f494ff0ce7894a34",
-      "url": "https://www.newswire.lk/2026/12/14/missing-father-found-buried-on-property-teenage-son-arrested",
-      "title": "Missing father found buried on property; teenage son arrested",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T09:45:49.820907+05:30"
-    },
-    {
       "url_hash": "a8b8c6987a21ab41",
       "url": "https://dailynews.lk/2026/12/14/breaking-news/1056946/strong-earthquake-in-northwest-china-kills-at-least-39",
       "title": "Strong earthquake in northwest China kills at least 39",
@@ -10947,6 +10933,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T11:31:06.023335+05:30",
       "card_headline": "ඇඹිලිපිටිය තරු හෝටලයක ෆේස්බුක් සාදයක් වටලා මත්ද්‍රව්‍ය සමඟ 19ක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "8e770a828ddf0752",
+      "url": "http://island.lk/minister-herath-meets-sri-lankan-community-in-the-russian-federation",
+      "title": "Minister Herath meets Sri Lankan community in the Russian Federation",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-20T11:46:18.553916+05:30"
+    },
+    {
+      "url_hash": "cb6fcb209ce8db16",
+      "url": "https://hiru.lk/taHbL7",
+      "title": "මත්ද්‍රව්‍ය තොගයක් සමග මුල්ලේරියාවේදී සැකකරුවෙකු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T11:46:34.486737+05:30",
+      "card_headline": "මුල්ලේරියාව ප්‍රදේශයේදී මත්ද්‍රව්‍ය තොගයක් සමඟ සැකකරුවෙකු පොලිස් අත්අඩංගුවට"
     }
   ]
 }
