@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a8b8c6987a21ab41",
-      "url": "https://dailynews.lk/2026/12/14/breaking-news/1056946/strong-earthquake-in-northwest-china-kills-at-least-39",
-      "title": "Strong earthquake in northwest China kills at least 39",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-14T09:45:49.837138+05:30"
-    },
-    {
-      "url_hash": "cadbc49675b51ad5",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdVptYkVuSThGQ0JGMjByakl6S0ZMeXJTWnNYLTVScFRBeWo3TnB0b05DMVdhXzZBTXY5Q2ZsZTFFSEhfQTA2T1BfMmt4c2gwYkh3dTFqTWx2ZUdWd0Y0WjI3d1JvdHhha3B3dXBGMld3YWZmeEdhMXI2d0N3dzh2d01GalNRYkJ6Z2pXQlNtWWVZdUVHcl9RWnlHTWItV0hkdVA5ZU9jMW5nWVlLZEJBM3ZPTnNzd0lkbTlMbllRdzEyNDk1cjhUSDRhTF9vcnRPRXJwODcxbkFLOVlKNlMxWWNn",
-      "title": "Sri Lanka: Bunker supplier Serdaka Global marks company milestone with first marine refuelling bunker tanker ‘ELBE’",
-      "source_name": "Manifold Times",
-      "seen_at": "2026-12-14T09:45:49.853261+05:30"
-    },
-    {
-      "url_hash": "12917c115c41fc1c",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aZWVqbl9GUU9KTVVqNWZvekRObnhWdk8tMFlHZkZlYkV1QmR1VzRDbEVBbGZEZEVSNFIxdndoaEYzTmRKd2pj",
-      "title": "Only four foreign nationals without Sri Lankan ancestry granted citizenship in country's history",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T09:46:03.480374+05:30",
-      "card_headline": "ශ්‍රී ලංකා වංශකතාවේ මෙතෙක් පුරවැසිභාවය ලබා දී ඇත්තේ විදේශිකයන් 4 දෙනෙකුට පමණයි"
-    },
-    {
       "url_hash": "6d3b385d3564043f",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQWN0SHBpdkxEN0ZaeV9KOWwzMTc5YjU5dmxaU19CYTNHendWYWswZWg3VEc3MUx0MkpqWlhYNFIyT09oZnhvbFNMaV9RNlRldExpTUkxUDdiME9hbnBGckRPTEhqczdHOHBCUW1hOFZKaVRqUHZPeDBHVWtBQkU1TXRkNHRPSEx4TjNGZVJMeVhHb1A1WEtwNg",
       "title": "Cyclone Kaani: Maldives Downgrades National Disaster as Sri Lanka Flooding Toll Rises",
@@ -10948,6 +10926,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T11:46:34.486737+05:30",
       "card_headline": "මුල්ලේරියාව ප්‍රදේශයේදී මත්ද්‍රව්‍ය තොගයක් සමඟ සැකකරුවෙකු පොලිස් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "40dc9ed7edbccc0e",
+      "url": "https://dailynews.lk/2026/12/20/breaking-news/1058272/sri-lanka-air-force-launches-ninth-phase-of-aerial-seed-dropping-project",
+      "title": "Sri Lanka Air Force Launches Ninth Phase of Aerial Seed-Dropping Project",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-20T12:01:07.324873+05:30"
+    },
+    {
+      "url_hash": "60dae9f57ac14298",
+      "url": "https://hiru.lk/f6gDVJ",
+      "title": "කොළඹ වරාය මුහුදු තීරයේ ගල්වැටි අතරින් නාඳුනන මළ සිරුරක් හමුවෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T12:01:07.337226+05:30"
+    },
+    {
+      "url_hash": "36ae1c95fb3be29e",
+      "url": "https://www.newswire.lk/2026/12/20/unidentified-body-recovered-from-sea-near-colombo-port",
+      "title": "Unidentified body recovered from sea near Colombo Port",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T12:01:22.699657+05:30",
+      "card_headline": "කොළඹ වරාය ආසන්න මුහුදෙන් පුද්ගල මළ සිරුරක් සොයාගනී"
     }
   ]
 }
