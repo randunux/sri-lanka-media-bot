@@ -1,51 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0e436db84fa4c1ad",
-      "url": "https://www.cricinfo.com/ci/content/story/1564893.html",
-      "title": "WTC final scenarios: Race heats up between India, Australia and New Zealand",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-14T14:30:46.911703+05:30"
-    },
-    {
-      "url_hash": "8904b7ff68fa0b5c",
-      "url": "https://www.newswire.lk/2026/12/14/over-400-kg-of-explosives-go-missing-from-police-supervised-storage-facility",
-      "title": "Over 400 kg of explosives go missing from Police-supervised storage facility",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T14:31:09.427735+05:30",
-      "card_headline": "හුංගම පොලිස් ආරක්ෂාව යටතේ තිබූ පුපුරන ද්‍රව්‍ය කිලෝ 400ක් අතුරුදහන්"
-    },
-    {
-      "url_hash": "8e7151d21dc084b9",
-      "url": "https://www.cricinfo.com/ci/content/story/1565569.html",
-      "title": "Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-14T14:31:27.376284+05:30",
-      "card_headline": "ඉන්දීය ODI තරගාවලියට පැතුම් සහ හසරංග නැවතත් ශ්‍රී ලංකා සංචිතයට"
-    },
-    {
-      "url_hash": "ab4c91034c19d9d1",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORllOWlpyZFBBSFVPMVdNTkJCYVoxQVVpT0NhZk1zem1UdlpjLXpsNDVxYWxVNU1YRnBRbDlMUHdLV19oZEFaZk5NRU1kVm9CVUpLSGF0VVAzVXlfM2dPTWl3V1Vtd01XZzJGei1uQWhHakxWSE11TUR5WHBCWGx2Rm9zdjUzN19Ka0gzVHBVUUF6VTQ",
-      "title": "Pre-match Sri Lanka U20 vs Maldivas U20, AFC Asian Cup U20 Round 2",
-      "source_name": "BeSoccer Livescore",
-      "seen_at": "2026-12-14T14:45:43.540814+05:30"
-    },
-    {
-      "url_hash": "d66c06530463ef68",
-      "url": "https://hiru.lk/xCRh9d",
-      "title": "අර්ජුන් ඇලෝසියස් අල්ලස් කොමිසමෙන් අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T14:45:43.550006+05:30"
-    },
-    {
-      "url_hash": "60aa9b54fcdbd365",
-      "url": "https://www.newswire.lk/2026/12/14/arjun-aloysius-arrested-by-bribery-commission",
-      "title": "Arjun Aloysius arrested by Bribery Commission",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T14:47:50.937515+05:30",
-      "card_headline": "Perpetual Treasuries හිමිකරු Arjun Aloysius අල්ලස් කොමිසම මගින් අත්අඩංගුවට ගැනේ"
-    },
-    {
       "url_hash": "e5f93c1345a8ab6c",
       "url": "https://www.newswire.lk/2026/12/14/man-trapped-in-water-board-operated-well-dies-after-army-rescue",
       "title": "Man trapped in Water Board-operated well dies after Army rescue",
@@ -10953,6 +10908,51 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-20T17:01:26.545170+05:30",
       "card_headline": "වාහනවල අවසර නැති නත්තල් සැරසිලි කළොත් නීතිමය පියවර ගන්නා බවට පොලිසිය කියයි"
+    },
+    {
+      "url_hash": "1e13c4b7dd6f251f",
+      "url": "https://www.newswire.lk/2026/12/20/original-prices-erased-higher-prices-marked-two-businesses-fined",
+      "title": "Original prices erased, higher prices marked: Two businesses fined",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T17:15:41.624747+05:30"
+    },
+    {
+      "url_hash": "9a004fe16b0280a9",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16cWxsWXVvb3JLcXAycFBqWXhEV3JlX1pqUFU3TlVHeEhlTGhaVEZqeDZqWlNFOUtiQ2VmaHdsT2EwTHhhcHExUGN1T0hwVUhTQ1VJ",
+      "title": "Nihal Sri writes to President’s Office on SEC",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T17:15:41.635829+05:30"
+    },
+    {
+      "url_hash": "45394a902df21055",
+      "url": "https://hiru.lk/w36G3V",
+      "title": "පැරිස් සහ කටුනායක අතර නව ගුවන් සේවාවක් අරඹමින් French Bee මංගල ගුවන් යානය දිවයිනට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T17:15:41.646777+05:30"
+    },
+    {
+      "url_hash": "c2da4e613ddc9c21",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1kNmxQUzItbEY2ZnlKbTlGYks3Rmh3U094X2JFbk1HNWZxQ3BlamlVdjdRd2R0aVlxcXl5N0V1UEMwYl8zUkhj",
+      "title": "Mahaweli reservoirs at 94% capacity as spill gates opened at several reservoirs across the country",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T17:16:04.283352+05:30",
+      "card_headline": "මහවැලි ජලාශවල ධාරිතාව 94% දක්වා ඉහළට: වාන් දොරටු රැසක් විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "be2e8fe070f5b0ec",
+      "url": "https://dailynews.lk/2026/12/20/breaking-news/1058300/3-companies-fined-rs-500000-over-plastic-water-bottle-violations",
+      "title": "3 companies fined Rs. 500,000 over plastic water bottle violations",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-20T17:17:04.578718+05:30",
+      "card_headline": "බණ්ඩාරවෙලදී ප්‍රමිතියෙන් තොර ප්ලාස්ටික් බෝතල් විකිණූ සමාගම් 3කට ලක්ෂ 5ක දඩ"
+    },
+    {
+      "url_hash": "43cd1a7a3d86eaa4",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVNVLWlmSUluY0xJZEg3aWN6RXVfOTAwRlFkNXNPNGJDem5Cc2g3VFUtcUZzQXVFa0ZURHhjdnhaelBTVU5FRzZBVEdIbkpLYU1xUzVlZDNkbm5xeGN4OVVlR2hjMHFIeGJqTzJtaGRCOGlBYjdWTkVvUkVIb0ExZE5keUM3dGhMS0psSHZubzJXREVyQ3NxbEJJY2JPSjA",
+      "title": "Sri Lanka's foreign minister to visit Rwanda on first Africa trip",
+      "source_name": "igihe",
+      "seen_at": "2026-12-20T17:17:36.663613+05:30",
+      "card_headline": "ශ්‍රී ලංකා විදේශ අමාත්‍යවරයාගේ පළමු අප්‍රිකානු සංචාරය රුවන්ඩාව කේන්ද්‍ර කරගනිමින් ඇරඹෙයි"
     }
   ]
 }
