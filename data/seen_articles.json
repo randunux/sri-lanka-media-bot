@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dd3f0f037031e4ec",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEZQWVlkY3E2cV9CS0MzaDY2U1BIZEYyYmlweExyRTQwS0FselR0UGN5YkxuNGpmT3hncFZQNWtNZzZfdTJPQmZZN0xjYlM4QzB4RnZNSWxRQ25lRzZvVDNybEpmSGRVZ1ZhQlF3LXRDaHRBcUxTYmtFUG1Fa1Q2b3Fza2xsdUdQQ01VSXcxekxFeGEwVDRHem9jMWlXTmpZMl9ZeUd5WDJaemtYRU0zSDFIX0E4cjdhc0o3bA",
-      "title": "Afficacy Growth Lab partners with PR Wire to elevate InfluencerEffect Content Edge",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T06:01:02.920774+05:30"
-    },
-    {
-      "url_hash": "3f14e1f12b630c7c",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb2tGajRnMlB4SEtBSFVFTGhUdEplUFp5RS1XTnB1ZlpER05PQlY3YTl4SnBCdk9KVkw4UnJSR3hncVRRNWVFWXd2QTV1N3pJX2dMVTJfcHFmb1psSlhKM0JCc0dRNW5zUWdUWDh3bU8zRVZjTHpndGNJUWZEdW5faGk3cDY5OHFsRkZsdjNhd0JPWHdmNTVFVGt0a0x4dG5PUG1pNXJITllVazVBMlRqZg",
-      "title": "Sri Lions International aims to take Sri Lankan sporting talent to the world",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T06:01:02.931199+05:30"
-    },
-    {
-      "url_hash": "f14fdbbb0cc81298",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE10UVJ0RFBGMFVRclFNMUtzeVJjQk92VmxvZGFGX3NTRWlxb1pLQkpvMkNKTURmclBQdFhfN1JudHczUUFBNTlLdksxRHVUNDBGdGNwWmt0UHNQTko3LTFpV3JZRWdfcGNqMEhCOVQyWktDaTN2aDhjSFZsd1NGR0lZRDQ4OEN5R2NHQ2Q5cnRjSmFTbzdWQmNHSFBNVnYy",
-      "title": "Reserves rise to $ 7.3 b, but $ 5.8 b in drains due within a year",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T06:02:19.336417+05:30",
-      "card_headline": "විදේශ සංචිත ඩොලර් බිලියන 7.3ට නැගුණත් ඩොලර් බිලියන 5.8ක බැඳීම් ඉදිරියේදී"
-    },
-    {
-      "url_hash": "dee73e08888625b1",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzBXaUlCWTZOY0tOV05YM0N3dUwzMlloNGxyWENIR2JEUVVrNWlFUHR0MGI0SmZoZEhDVlNwNkF1cGJSYXdQQjFEVElFM3A3cFU3Vm9PcWc0dHBMMi1WdE1sSU4yUlpFTWJ1Z0lHSWN5bDRmblctcmlhWWR6blU3WkpGMWxuQmJnd3l1cUdQb3JuMDJ1Ym5HZHl6LW9neGlyX0I3R0tn",
-      "title": "Harsha demands credible growth plan amid Treasury-CBSL tug-of-war",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T06:02:53.426016+05:30",
-      "card_headline": "මහා භාණ්ඩාගාරය සහ CBSL ගැටුම මැද විශ්වාසනීය ආර්ථික සැලැස්මක් හර්ෂ ඉල්ලයි"
-    },
-    {
       "url_hash": "adf1e2f269aed23f",
       "url": "http://island.lk/rs-25bn-udi-project-ex-mp-slams-govt-and-opposition-cites-us-action-against-indian-firm",
       "title": "Rs. 25bn UDI project: Ex-MP slams govt. and Opposition, cites US action against Indian firm",
@@ -10959,6 +10929,36 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-20T08:31:36.182324+05:30",
       "card_headline": "පළාත් සභා ආදායම් උත්පාදනය අඩාලයි: මූල්‍ය කොමිසමේ නිර්දේශ රුපියල් බිලියන 660ක ප්‍රතිපාදන සමඟ පාර්ලිමේන්තුවට"
+    },
+    {
+      "url_hash": "f94ac379888b031f",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU0xFbGh4b293YWI1QTA2MExEdGM0ckUtNEw3NzNMaExWRkdzZERRenBMdlJNUndPUUZpMi1OR3JYOXhEZ0c4SjdsY25FNVhYMGlFempjMjlES0U4TlhURU9zdVpIQW5KLXZvaEJVb3Q3bkQtNEhKUTI5NG1YZ20zV01RUkJjazBSdzdqU2NhQ1NEYllsRzdCR0VCemlKcVJoTzUwWFA3bTRSZE1RVDNPR2tlZF9CcDQ",
+      "title": "Bouquets, not batons: Disciplined uni protestors win over police",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T08:45:50.002197+05:30"
+    },
+    {
+      "url_hash": "cc7cb4d03f55b806",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdEZlekdJZ3FrcWpmVWxiS2hpdmRxT3QzN1dwN1lVeGVwcmVySFRKYXhHOXdIMzByMjJzblVZQ0lrbV85M1hhZTU0VWpUZnVwRU9JWGtUVXd2VVJfLWpoS0tNczY1WG83YVFEMlZmQ1AzU0RXMmVMdE9Lejlfa01YLUZn",
+      "title": "Glorious uncertainties",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T08:45:50.065469+05:30"
+    },
+    {
+      "url_hash": "16ff44f969c18e14",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tMjZRNWl5S0otUDhjQjQ4SUxCZ1piMGVLWTdRVzVaVGdrOTVmNkVwM1NMU1VUandpTndpR2NYaXdIamF0M1Jr",
+      "title": "Restoration of breached Mahaweli River flood protection embankment continues",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T08:46:01.121251+05:30",
+      "card_headline": "මහවැලි ගඟේ කැඩී ගිය ගංවතුර ආරක්ෂක බැම්ම ප්‍රතිසංස්කරණය කිරීමේ කටයුතු අඛණ්ඩව"
+    },
+    {
+      "url_hash": "d2426f09cd5494c5",
+      "url": "https://hiru.lk/DqYwG4",
+      "title": "හොරොව්පොතානේ අක්කර 132කට ගුවනින් දේශීය බීජ 75,000ක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T08:46:12.029550+05:30",
+      "card_headline": "හොරොව්පොතාන අක්කර 132ක වනාන්තර සංරක්ෂණයට දේශීය බීජ 75,000ක් ගුවනින් වපුරයි"
     }
   ]
 }
