@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "96554d0efa5b0c91",
-      "url": "https://www.newswire.lk/2026/12/14/whatsapp-facebook-and-instagram-largely-restored-after-global-outage",
-      "title": "WhatsApp, Facebook and Instagram largely restored after global outage",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T12:16:02.743208+05:30"
-    },
-    {
-      "url_hash": "bd14460f72bcbfce",
-      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-14T12:31:05.454413+05:30"
-    },
-    {
-      "url_hash": "24e7afa1ae8960cf",
-      "url": "https://www.lankabusinessonline.com/2026/12/14/new-cranes-at-hambantota-strengthen-sri-lankas-transhipment-hub-ambitions",
-      "title": "New cranes at Hambantota strengthen Sri Lanka’s transhipment hub ambitions",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-14T12:32:01.264814+05:30",
-      "card_headline": "හම්බන්තොට වරායේ ධාරිතාව නංවමින් නව Cranes 9ක් මෙරටට ළඟා වෙයි"
-    },
-    {
-      "url_hash": "de6007354b7d13b0",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdFNSSjRscDVyVEV0OEg4bUU3SWxzQ1dvMktzRi04U2N2Z0hRRC1neUlBbVFwR0JnZS04QUVudDdCdlloNElVYkY0Q0pRT0Z6ZENqLTR6SGh2NGNmSmpsMzBLWmcyMUFxVWxGZ1k5ODV0Q08wQTdld0NuZlI1dUU5ZXFUd1FGelI4YjFvU3BMb2xQeVVXNHA3eDBpOWFvMVR3WnZTOXRITDR5QTBoekpDQTZpbl82Yjh1UnFYOGRUUUtyY3NLNjBJLW9B0gHXAUFVX3lxTE5CQm1sR0tlREQwaEpzaW80VE15Q0s4TE9teWxNVDg3YUhzdnY0RVMzNlEwWUxiTXlTZ2pTaUVLQWVpenZwd0pnODB5Q1R3cEpFblhZOXJoZEFNRFJhR2FCLVhuaWhFVTBJV3dPUE9WMzJpYnJPM0FXTUNDMkQwVk5oYWxDb001WlpncVN1MVdWei1wQy1hVHUyUkw1NndKay15M0dhcEU5M2pENnA2NjB1UUkzTDdjaFNQX29tU2RIcGZUSGpGTkpUOHZPSkJ2ZnFueWpUdjVn",
-      "title": "1st ODI: Mendis, Rathnayake tons power Sri Lanka to record chase, six-wicket win over India - The Sentinel",
-      "source_name": "of this Land, for its People",
-      "seen_at": "2026-12-14T12:46:03.731081+05:30"
-    },
-    {
       "url_hash": "35b9aa9ddd256d51",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDdETVNfQzR0S2NsTmNNaWhGZ21rVEszV3lublZNRXVYSU5WQlZqaTVUemM2V2UtVVZTbDhZSlcwXzUtWjRDc0pCMWhQZmtGUHB4Q1VRUGI1VlVIcFV3b1ZQWHp1VUxDY0lfVmpWblgzRjRsZmUwMjdjcUFVWjRnWFd0QUdNZw",
       "title": "Xi Jinping in Florida for G20 Summit",
@@ -10952,6 +10923,36 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T13:46:27.769466+05:30",
       "card_headline": "ඉන්දියානු තරගාවලි පරාජයෙන් පසු ශ්‍රී ලංකාව එක්දින ශ්‍රේණිගත කිරීම්වල පහළට"
+    },
+    {
+      "url_hash": "00d85bbc5d1404ce",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbl82NXdOZUhxcDZKSjBqTnpXZ0dHYVEtMWNhOE1TMDNlWlZvLTdGTFRXTzRldW0yWXVQTGMzdEFuWlJrV0tCaXd4U25aeS1XQTk5Vy1leWhhQ3JuWVJVeHZhV04wRmJha0hUb3A1N2t2Ykx3ajFxeGUzSm0tTWlvWWd1eUw0Umpt",
+      "title": "Kohli and Gill, seal the kill",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T14:01:19.012465+05:30"
+    },
+    {
+      "url_hash": "2d1303dd851fc722",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90WlFYak0tZ2JZYUIxbnJSaEwzbjFhbEhVSXlicjI3dGFhclE1eEtoMDhGUk1vZzVmdTQyYkFIMGJ5U2VaUWJB",
+      "title": "Sri Lanka U19 Women win toss, elect to bowl against India in Asia Cup final",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T14:01:45.544832+05:30",
+      "card_headline": "Asia Cup අවසන් සටන: ශ්‍රී ලංකා U19 පිල පළමුව පන්දු රකියි"
+    },
+    {
+      "url_hash": "36515d35161c7c03",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY1J6MUtQNkJXMjZjeUZFbEd5bmtZbUlsZHpuV0thSlZlX3dwUTI5TzJaRTBwVjRkZFVjbG1YZE9HcDl5bEhIVi1BNUFfd3RIalY4eDBFWWZaSHkzTmttVk4tbnZWSmp1YVlsWmg1NllvRVZmSG43MXlnWUMzcXhjZjJpMVNwTHhHTDBBem1JVXlQbXQ5MmRqQWdLb1hNY1NKSGw5UF9mU21tYzR4dHpWV1BrQjRpbkFmNmVmX192Z3FYaVNscFBvdDVXWWViNUp2aVRELU1FME9ES0FGQXVMVklFaTd0TElUbXduc0dsd2lXWUhHRHJFemhweTlUQ0gxLXQ2dWMwZGJ2c2c",
+      "title": "Principle of cost reflectivity for electricity bills and fuel prices but not for economic consequences of tobacco and alcohol",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T14:02:16.449480+05:30",
+      "card_headline": "විදුලියට සහ ඉන්ධනවලට පනවන Cost Reflectivity පදනම දුම්වැටි හා මත්පැන්වලට නැත්තේ ඇයි?"
+    },
+    {
+      "url_hash": "c204d942554dbb74",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0szcm9DNDBjY014djdMRUVQNnRhSjM1c004OUlJNlhmdkY0VVd0bnpqeVhmbzNYMzlkdW03TDhHX2w1RVdrQ2dvdld6Ti11ejhRak1qUHNSeGs4eC1IUi1oX0cxRjc5MFZSX3AzZEJLYXI5Y2s5X2Q5d2hGQkZUY3NMTjJOWU53R3FNYktpMUpqTExTQjY4VGdEaW45cFZwMi1FVC1ybzU0RXpxTUlTSm5uR25VS1M3amc",
+      "title": "A promise of impact, equity and quality for those living with cancer",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T14:02:49.803845+05:30"
     }
   ]
 }
