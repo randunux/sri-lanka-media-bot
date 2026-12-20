@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4070e750e992a298",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVlqaXRhVllTS0kyY1ZvRXRvRmpvWWdsV2xFcGdZRzFNeEp4NThCdFBabHUwNURjNmtBZzRZcEUyQWl5ZlFXcTZGb0l1M3FmQzRjbzg4OV9JNGgxbFdKQjYxQnhuNm1EVHByQzdjcVJVMHgyZWxKRjZrSzFUMEhXd2dlanp0VnpCY2FJTlh1dms2VzZ5ZXpaNHEyMEk2RkloOERlUjhQU28yaFkybHNhbEpNZmo",
-      "title": "President relaxes TIN rules, limits mandatory registration to 17 categories",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T09:31:24.846619+05:30",
-      "card_headline": "TIN රෙගුලාසි ලිහිල් කරයි: අනිවාර්ය ලියාපදිංචිය ප්‍රවර්ග 17කට පමණක් සීමා කෙරේ"
-    },
-    {
       "url_hash": "b700b009021ece08",
       "url": "https://hiru.lk/qn1Px4",
       "title": "ගුවන්තොටුපොළ බදු ගෙවීම පැහැර හැරි ශ්‍රීලංකන් ඇතුළු ගුවන් සමාගම් 5කට නීතිමය පියවර ගැනීමට සූදානම්",
@@ -10949,6 +10941,13 @@
       "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
       "source_name": "BBC World News",
       "seen_at": "2026-12-20T11:00:54.748588+05:30"
+    },
+    {
+      "url_hash": "e51109afb4abd9e9",
+      "url": "https://hiru.lk/b9sh5H",
+      "title": "පාස්කු ඉරිදා ප්‍රහාරය සම්බන්ධයෙන් මඩකලපුවේදී ලුතිනන් කර්නල්වරයෙකු අත්අඩංගුවට – රැඳවුම් නියෝග මත ප්‍රශ්න කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T11:15:47.972259+05:30"
     }
   ]
 }
