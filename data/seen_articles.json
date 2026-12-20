@@ -1,98 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a9cd9e5e23ce61a3",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2d4OEJGamNrSWM4TkJScldSdEZFSFpRTklBbEQ3eGVUM3UwSWJOLVRWckM5emFMaGIySnpLaTdFaG1obThoZm4xc04yeUZTbmhVUlp0NEpDUHFVR2V6aFpBaTBnZUhZR05VWmRmNXRGMi16NGNOYmtzaWFmZHQ0Tk9DekJTb3hkYldZYzlXZEloZGRiQVpBVmFHVG9hYXJsS1RTcGVEbUI3Y0JsUHdtNkVEbjUyazRqTlVIVWtCREM",
-      "title": "Playing a straight bat: Can Sri Lanka Cricket reconcile State oversight with ICC autonomy?",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.289408+05:30"
-    },
-    {
-      "url_hash": "a294db3893887c97",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGlyOVNtbVlLa2x5ejBWb3NGU0d2ZTdJZVZGejVYZHM3SmQtS2RZd2NjaUE1TjY5a1JsOFFpOUd1Qld5WTV6ME1IdUItOEkxbkpub2hGMDNhTXJ4T0JRS1RqdVFOLUdyUDJOLW01ZlZkLWRwZ0RnWUZfOWRobDM0ZEkxZmFnYnkxRWxMaG1mR0ZJTzc5NUVlZ002Ni16bkVMVW1udDJfQk5xQ1dBZUJrVXBCMFQ3Nms2RlRv",
-      "title": "From third world to first world: Man with vision, pragmatism and open, competitive mind",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.298808+05:30"
-    },
-    {
-      "url_hash": "c09bdefffa98a6c6",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWXNXbmg0SVQ4dXJHdmFIb3o5S2pCTmljcERFcXNiOEQzWVBfTTd4ZFFBclkwcDBpbHpFRk1xdjhIYldWM3A4eklLLU9haG1ldGthMjd5MHpJREN5dGg3Y0FVS29jR1h4Y1ZXWjlzMnNqZXZmemRLV3d6aFo0ZS03TUZWMVZ3QlJCNHo4bVNDUGhyQjMwZWZaS0JxemI3UWozUmNnVmJ2TUFFekRSWHpN",
-      "title": "Revisiting abortion laws, protecting women’s reproductive rights",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.308122+05:30"
-    },
-    {
-      "url_hash": "8d8dc3d0eb46774d",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1B6dmJ5ajBOdlFMNTFjRE80bkRxczVpTU9aWnJDdkU5YzVqMXhFcHUwajJhcjlMbnhxVGxINmk2TDBZTzlobXptYkdGVnVPemtSalBYNE9teDlza0EtOTlXT1I1WUwxTE1oSEZtaE82Zkp2dldaRHhoamNneXFadWt6a1lYdzAwcWl4am9wdXRZRXcxUDU1UXVxRWMydDZy",
-      "title": "Power sector reforms: Did Sri Lanka put structure before strategy?",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.317407+05:30"
-    },
-    {
-      "url_hash": "1a9d43618107989e",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM00wU3NIbUp6Z1o1MVF4WlhxT2U3emVVdUVkMF9GRktubElMSEdGQWVGNkkxYVJKRzN3ZzlCejRQN1VaQ3lPOEduMkFjQlVVaXgzMXFoQlF6RDVvSjhuaHFBbHgwdGlRcG9vT0ZVMi0xeXRncFV6OF9nWW5EQ1pRdU84UTEwQQ",
-      "title": "Sri Lanka should seek IMF support once again",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.326211+05:30"
-    },
-    {
-      "url_hash": "12563b22f20a770c",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrNFZKLTFnMUNqZ01iSnBURjlvX3J3dWtWZVdVQlhkQjB6X25ZUElub2UtRGJGM19CYmRrU3B4WG8yMEE5ODVRZ01UUTdYS0JfWjBiMTdFU0NZZzFmeG1nRjBLZzFaZ2R3",
-      "title": "Cartoon 14.12.2026",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.335783+05:30"
-    },
-    {
-      "url_hash": "c933bf2932c84e44",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa3d5WVBtQnBOWkdwa1drSVRLSXZnOVRCUWlKRS1sZWhDb3psT0lHdGlHdGo0eXpnRWlheEdTMUs5aHBTNWc2bzNDVEVaWVJ0ajZjSmRIOW1ENG9mYlpDNHBISkJkNDZXLThfdnJwTTZVOWVDZnloQ1NVUmNxajVUZVNXWUhPSmM5ZHJrcV9BMA",
-      "title": "Lakshman Balasuriya and voids that never get filled",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.345051+05:30"
-    },
-    {
-      "url_hash": "69d73c7444c741f5",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU2puZXZRMV9GTExwdjJPQ0t3V0o4NjZrbDlfMkxfVnVFY1VLelJpTjZzWnpPZkxnMnRvdGplX2ZYUjVPc0pjZkMwZ2M4RFppSTJBRjdiemhYbDBlUWR0Y19uak9FQ09pVGRRSENiWjFVN0ZtMjYzZXNkQWxmTHY3aVp5cmQ4QzhkMUc0dkxHb1AtV0diWWs0NUtOQzIwYTJWdkRubmh0VjFxczZwX3Z0ZGc0UHJKaS1vZzZFS1cyZm5tTG5ZdTdlZU5OQWlxR1lYbkx2OURNRlVLTENkV0Rn",
-      "title": "Sri Lanka still rated ‘repressed’ as activists, protesters detained and expression restricted across Asia in 2026",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.354235+05:30"
-    },
-    {
-      "url_hash": "27bc9ffc76aa3097",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONkJ1eUtGeC03QUhGc0o5Vm9OQ3ZBTl94S0Ezc1d0LW9LZ2h5UGFxaVV0dmdiVHZjT29CQUJIdGp0b3dsOUdKQjJZVHBKZDB3dXlLY1k2aTVMemFPVVFjYTVCSWJLZFV2dWxQRlFTclB5ejFLOTFLdmlzemc0WVNHVGN4ZmdUNDlXX3E0c1BZd0tVMWQxM2dHcDUxdjl2TFllYVp0eEtVLXdpWHdMR2k1ejRiNWhaQjRwdjZKVnJB",
-      "title": "Credible fiscal adjustment can bring down rates; delay invites market-imposed pain: IMF",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T01:01:41.363414+05:30"
-    },
-    {
-      "url_hash": "643903e7d4d9ee85",
-      "url": "https://hiru.lk/jXy1WH",
-      "title": "පහළ නිම්නයේ ගංවතුර ආරක්ෂක බැමි බිඳී යාමේ බරපතල අවදානමක්: මහවැලි ගඟ ද්‍රෝණියේ ගංවතුර අනතුරු ඇඟවීම ඉදිරි පැය 48 සඳහා දීර්ඝ කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T01:02:08.741652+05:30",
-      "card_headline": "මහවැලි ගං ද්‍රෝණියේ ගංවතුර අනතුරු ඇඟවීම ඉදිරි පැය 48 දක්වා දීර්ඝ කෙරේ"
-    },
-    {
-      "url_hash": "264a52b291dd5f27",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xNjFFSEtuWTA2LTFKWGFVaWVQajBtN2lXbWIxMWlaWWhBNVJKQlM1THAwUnFuQVZjSTlHVWJqTkx5ampmeXhR",
-      "title": "Traffic restrictions imposed on Manampitiya-Gallella road until tomorrow morning",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T01:02:34.838576+05:30"
-    },
-    {
-      "url_hash": "7e657427e71d1e6c",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2VvSkwwdEVBLUttWnVSa2FuLWNvVVlfSnJoaXJXS1N2bUFsamZqOGdrRUM5TlpKSXJmYmYtVHkwczFWUThoV0hPM3Y2aFJnaHd1ZEg3QzkwTlZ0UHI1SGNzazMtR0VHaS1rSUd6OEVhbUFVd1R0NUVkN3FlOUE0TGpoNWxqcVVxckNiX1plR2FwbU5JYWtocHdCaXR2N2pvMWlhNm5meDZYQldGQjF6WFcwRWNNSk9Y",
-      "title": "Imprisonment cannot break political leader’s backbone, says Mahinda - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-14T02:01:15.290997+05:30"
-    },
-    {
-      "url_hash": "241f3da7a2a1867c",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2NqTmljWWxqX2xFeDk4amY5bG1vT2x6T2Z3S05YUlMwc2ViTkNKSmhUbmVXV3hBY0ZjUFg5MEp2bHd1WFBiRXZzbndvWmEwNnc1clI2aWZVVy1icU9oZ25RNjQyU2hBdVA0NGV3bWRDZERIYTh2S0FkM3I5cE9KbWdDRkNyUWZjWHV6M0gtUjlwUFA1dE9DVXcwZE0",
-      "title": "How banks can shape future of Sri Lanka’s financial ecosystem",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T02:01:15.306899+05:30"
-    },
-    {
       "url_hash": "f7e0c6c002ad97d7",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
@@ -10945,6 +10853,101 @@
       "title": "Sri Lanka’s iconic civil servant",
       "source_name": "Daily FT",
       "seen_at": "2026-12-20T05:00:48.995586+05:30"
+    },
+    {
+      "url_hash": "3a6b6fa6efd3a471",
+      "url": "http://island.lk/problem-of-being-donald-trump",
+      "title": "Problem of being Donald Trump",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-20T06:00:52.230820+05:30"
+    },
+    {
+      "url_hash": "578e52e14e64646b",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRzJiY1lGMmhrR3NNdHdKdU9zWmlPZ08tQ0laR1h3ai1PUENDNTJ5YTV2U2F5T0hzVWEwOVpFNjJXNm8wWlpnYzVoUEl0Z1luWUtfcF9WZzVXbDllM2RVV1dYOG9tT3JuSFlCcXJXVEU3cDFUREltZGtfc08wM0FlbklDNUVaZXVhUjBSTTNmOHotNmtVdWg5NTlET01aZjZPTW9V",
+      "title": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
+      "source_name": "Nikkei Asia",
+      "seen_at": "2026-12-20T06:00:52.249283+05:30"
+    },
+    {
+      "url_hash": "e10493bf0b5be16d",
+      "url": "https://www.cricinfo.com/ci/content/story/1566176.html",
+      "title": "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-20T06:00:52.267495+05:30"
+    },
+    {
+      "url_hash": "e8aa851b6c54b09a",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb05CR1ZYbWxrbnE1M1RFdEZsVUhETXNCUkFyYlV3Q1hkYngzSTZua1pkZ3BpNlBFTEh5MWU5c1RVSmU0VTZ4b1ZZaGljcktjRXh0bGpNb1hjTnVCY21XejJvLURUcGFHcG54a29YWUpBS1oyaG5kQ3llV29KV2pWOFllZE81OE1Z0gGcAUFVX3lxTE1wQTh2cTVmeUVRdFVYYVpNWjJadDZrVUxTY2NvbUlUVTk2RmlGa3gxdm5PenZnY29EdTFNazJWWDBxbWUydlEtUFQyUFRsQlYxaWtadnRVb3BTMERpOFFSeklFc3dTLWJvTEM3SGItZGZoa0JjSHVZaWIxbXN1UVhwR01EVzlJcmpicVpVRFJzbm5lYzE4WjVTWXI1Qg",
+      "title": "Park Seo-jin overcomes janggu mishap to deliver flawless Sri Lanka performance",
+      "source_name": "Chosunbiz",
+      "seen_at": "2026-12-20T06:00:52.285640+05:30"
+    },
+    {
+      "url_hash": "5273b1f857c57bd8",
+      "url": "http://island.lk/when-christmas-sparkles-in-blue-at-kosgoda-marriott",
+      "title": "When christmas sparkles in blue at Kosgoda Marriott",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-20T06:00:52.303834+05:30"
+    },
+    {
+      "url_hash": "f53ae4c0594b1998",
+      "url": "http://island.lk/a-m-a-azeez-architect-and-founder-of-the-the-ceylon-muslim-scholarship-fund",
+      "title": "A.M.A. AZEEZ, ARCHITECT AND FOUNDER OF THE THE CEYLON MUSLIM SCHOLARSHIP FUND",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-20T06:00:52.321932+05:30"
+    },
+    {
+      "url_hash": "d00ee63d86452b67",
+      "url": "http://island.lk/manmohan-singh-on-what-india-lost-and-gained-from-british-colonialism",
+      "title": "Manmohan Singh on what India lost and gained from British colonialism",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-20T06:00:52.340027+05:30"
+    },
+    {
+      "url_hash": "035d3221ba3e06b0",
+      "url": "http://island.lk/emirates-takes-top-three-honours",
+      "title": "Emirates takes top three honours",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-20T06:00:52.358111+05:30"
+    },
+    {
+      "url_hash": "c7bc1e1490f74ab5",
+      "url": "http://island.lk/the-enigma-of-a-kandyan-cloth",
+      "title": "The Enigma of a Kandyan Cloth",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-20T06:00:52.376620+05:30"
+    },
+    {
+      "url_hash": "c4009063730c6d9f",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ES1M4SDkwaE02bF9EU1pSYmtLcGg4X0lSTE04cnpIbmhYOE02UnVIRUpXQm1qQk1pMTQwSy1QcU50UFZRWkFhZHJJMVJ1Mmg4MmMyazVR",
+      "title": "Agreement Signed with Infosys for Master System Integration of Sri Lanka’s Unique Digital Identity Programme",
+      "source_name": "Ada Derana Biz English",
+      "seen_at": "2026-12-20T06:04:36.819876+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ ඩිජිටල් අනන්‍යතා ව්‍යාපෘතිය භාර දෙමින් Infosys සමඟ ගිවිසුම් අත්සන් තබයි"
+    },
+    {
+      "url_hash": "bb1b05b637290f40",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3NDUkdBREEwU19FZlhiQ0lIWmlLUHpOSTdZRGswdVU3RG9CRGJrRXptdFBkM09XREhZWmJDWk5BNVJDNnBZNC1QME1DeDdIYWctVVBHNGlmVHdQSld6V3VITGNtaVE1bF9VQzVyV2Zyd1padUdXWkxIQ0ZKX2VMTXJGV1ZtWkRJRXdyS0FKckxuRDFFclA4eVpsdEgxMFFnaGgxcUF0SFVBTXp2aXFfdGVma3dKeWcz",
+      "title": "Govt. extends Mannar oil exploration licencing bid deadline, eases fiscal terms",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T06:05:04.995716+05:30",
+      "card_headline": "මන්නාරමේ තෙල් ගවේෂණ ලංසු කැඳවීමේ කාලසීමාව සහන කොන්දේසි සමඟ දීර්ඝ කෙරේ"
+    },
+    {
+      "url_hash": "ea111ef94b5a4318",
+      "url": "http://island.lk/politics-within-borders-kowsalyas-maiden-outburst-and-thondamans-seasoned-savvy",
+      "title": "Politics Within Borders: Kowsalya’s Maiden Outburst and Thondaman’s Seasoned Savvy",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-20T06:05:28.189040+05:30",
+      "card_headline": "පාර්ලිමේන්තුවේදී ප්‍රභාකරන් සැමරූ කෞෂල්‍යා නරේන්ද්‍රන් NPP අයවැයට පක්ෂව ඡන්දය දෙයි"
+    },
+    {
+      "url_hash": "89771981c49d15ef",
+      "url": "http://island.lk/from-conflict-to-coexistence-experts-call-for-a-radical-rethink-of-sri-lankas-elephant-management-strategy",
+      "title": "From conflict to coexistence: Experts call for a radical rethink of Sri Lanka’s elephant management strategy",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-20T06:05:52.180224+05:30",
+      "card_headline": "ලංකාවේ අලි-මිනිස් ගැටුම විසඳීමට ගත් වසර 60ක උත්සාහය අසාර්ථක වූ බවට හෙළිදරව්වක්"
     }
   ]
 }
