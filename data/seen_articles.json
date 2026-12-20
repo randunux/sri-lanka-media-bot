@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2818ad7c22dc5e86",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11M2JsRjZNUTBmSDQ0cGtjWUxNN0lPMHFmV1NxRWNnNEVkSHllMUdCMTZlcHJOWWNWS0RzTDllWld5VkZBNzZB",
-      "title": "State university employees stage black-clad protest today",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T13:15:43.105202+05:30"
-    },
-    {
-      "url_hash": "1ef049208af464e5",
-      "url": "https://www.newswire.lk/2026/12/14/ganemulla-sanjeewa-murder-earlier-plot-at-attanagalla-court-revealed",
-      "title": "Ganemulla Sanjeewa murder: Earlier plot at Attanagalla court revealed",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T13:16:04.681674+05:30",
-      "card_headline": "ගණේමුල්ල සංජීව ඝාතනයට අත්තනගල්ල අධිකරණයේදීත් කුමන්ත්‍රණයක් කළ බව CCDය හෙළි කරයි"
-    },
-    {
       "url_hash": "098e7ae9a5807211",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWnVXWnZJVmVPSjE2VENPVElLRE5zSS1xODR3UGtwbjZiaEIwYVhlNWo5X21GaXhvZFU1elFhT1YyVDlLNWxkZ25fUjVQdnlKRTJiejBzYldxYzZiTV90Rkk5U1M0Mm5uemN0Tmtva1dtMXZ3SGdvUFFzVzRNLVNLeDlyMDlLdXoxMmhzalhpLTlydklXcEs0bWFfZVJ0Zjd4bUppVFpQMGQ4QXFaTERFOXFiTUxUTE0",
       "title": "Kilinochchi protest targets Sri Lanka's new terror bill and anti-worker laws",
@@ -10952,6 +10937,21 @@
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-20T15:02:34.950558+05:30",
       "card_headline": "දේශීය නාද රටා ලෝකයට ගෙන යන සංගීතවේදිනී තන්‍යා ඒකනායකගේ අසිරිමත් නිර්මාණ මෙහෙවර"
+    },
+    {
+      "url_hash": "032833e56b1c681a",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQlg3aXc4UWR3MUlSOWRyUS1KUXVtRThMNnE4bTBnSDU4TjhXTm5kQnI2ejZINzVzOUt5VGFscGg1MjVxNE9EaFdHZkEyckNUd0s0X25KbEpQRjdWVHphVWprYUlHTkQxWDVyTlhjWmd2WXZkbEl6S1NtZkxlbWw2VFlDUG9Ybkp3dkNEeENoTVhkRXNVRHRfRFoteGkzNjBQM2dndHFSd2NaeGhUMkFqcWFjYXZENjd4cTExN0FaZ2x6VUI5QlE",
+      "title": "Sunday Times report brings clean water to villagers in Wilgamuwa Ladiyangala",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T15:16:13.583601+05:30"
+    },
+    {
+      "url_hash": "e845eefc1ba8492b",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T15:23:10.319340+05:30",
+      "card_headline": "GTA 6 පරිගණක ක්‍රීඩාව ප්‍රචණ්ඩත්වය සහ නිරුවත නිසා ඉරානය තුළ තහනම් කෙරේ"
     }
   ]
 }
