@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "28e447d023f745a4",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXhaOFdfcmI2Q0t4UzRMOUxWaEJ5d2ZETC1wejM3NjRNcVRzRTF4d0tvYnNQTlM3QjhqRlhBWEc0TERSRXZkSnZFLWFqZXlvZGdCTENLb1Y0UV9UY2dWRHJoNWxkSE9Ld1EwWnpXMmQ4YjhBakR0VnpZRGNiZHRIVEFiU3JyLU5uSW5tMDZPU3R0ekVTTHBQeWlaMjltRTdQRGM2Q1lyaUUwOFNaYm5EOUdNQm9sV0FRYmpaM2diQTVBUVh3Wm5oay1CNms",
-      "title": "OPA examines National Budget 2027: Path from economic stabilisation to structural transformation",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T02:01:15.423464+05:30"
-    },
-    {
       "url_hash": "eb0679134aead9d1",
       "url": "https://dailynews.lk/2026/12/14/business/1056796/samson-international-most-outstanding-exporter-of-the-year-2026-alumex-runner-up",
       "title": "Samson International Most Outstanding Exporter of the Year 2026, Alumex Runner-Up",
@@ -10949,6 +10942,14 @@
       "title": "Sri Lanka autorickshaw drivers say no to Nano",
       "source_name": "Daily FT",
       "seen_at": "2026-12-20T07:00:47.062513+05:30"
+    },
+    {
+      "url_hash": "b2e76891ba413865",
+      "url": "https://hiru.lk/Cb5qBY",
+      "title": "මෙරට මුහුදු සීමාවේ නීතිවිරෝධී ධීවර කටයුතුවල නිරත වූ ඉන්දීය ධීවරයින් 07ක් අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T07:17:36.283095+05:30",
+      "card_headline": "ලංකා මුහුදු සීමාව උල්ලංඝනය කළ ඉන්දීය ධීවරයින් 7ක් නාවික හමුදා භාරයට"
     }
   ]
 }
