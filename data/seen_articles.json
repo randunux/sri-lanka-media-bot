@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4ff6fb3d49111f02",
-      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do",
-      "title": "Somalia's national airline takes off again after 35 years on the ground",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-14T14:15:47.877291+05:30"
-    },
-    {
-      "url_hash": "82f529e7577515d2",
-      "url": "https://www.newswire.lk/2026/12/14/cbsl-rates-today-rupee-appreciates-slightly-against-us-dollar-2",
-      "title": "CBSL rates today: Rupee appreciates slightly against US Dollar",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T14:16:35.512757+05:30",
-      "card_headline": "ඇමෙරිකානු US Dollar හමුවේ ශ්‍රී ලංකා රුපියල සුළු වශයෙන් ශක්තිමත් වෙයි"
-    },
-    {
-      "url_hash": "b3739083a25e4d5e",
-      "url": "https://hiru.lk/AsR4YP",
-      "title": "පළාත් සභා ඡන්දය පවත්වන ක්‍රමය ගැන පක්ෂ 4කින් විශේෂ කාරක සභාවට යෝජනා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T14:30:46.895352+05:30"
-    },
-    {
       "url_hash": "0e436db84fa4c1ad",
       "url": "https://www.cricinfo.com/ci/content/story/1564893.html",
       "title": "WTC final scenarios: Race heats up between India, Australia and New Zealand",
@@ -10953,6 +10931,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-20T16:51:01.612449+05:30",
       "card_headline": "ඉහළ කොත්මලේ ව්‍යාපෘතිය ජනාධිපතිවරයා අතින් නිල වශයෙන් ජනතා අයිතියට"
+    },
+    {
+      "url_hash": "722ab06bfdaf34d9",
+      "url": "https://srilankacricket.lk/2026/12/sri-lanka-tour-of-india-2026-tour-schedule",
+      "title": "Sri Lanka Tour of India 2026 – Tour Schedule",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-20T17:00:48.890865+05:30"
+    },
+    {
+      "url_hash": "b16a67038beaf8df",
+      "url": "https://hiru.lk/1VvSfj",
+      "title": "හර්ෂිතා සමරවික්‍රමගෙන් තෙවැනි එක්දින ශතකය",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T17:00:48.910211+05:30"
+    },
+    {
+      "url_hash": "87fb6b31cb59fc13",
+      "url": "https://www.newswire.lk/2026/12/20/festive-car-decorations-could-violate-traffic-laws-police-warn",
+      "title": "Festive car decorations could violate traffic laws, Police warn",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T17:01:26.545170+05:30",
+      "card_headline": "වාහනවල අවසර නැති නත්තල් සැරසිලි කළොත් නීතිමය පියවර ගන්නා බවට පොලිසිය කියයි"
     }
   ]
 }
