@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6ef78034c6ec89d9",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oa3ljVHRTVWEyRVI4ci0wclpBdzF1eUxya0VDWWI3WmhhVENJRENLX01hd2ZhelhIM2Fid1B0TU1uSkpRM1B3",
-      "title": "Sri Lanka records over USD 8.2 billion in workers’ remittances in 11 months",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T12:02:16.318872+05:30",
-      "card_headline": "ගෙවුණු මාස 11 තුළ USD බිලියන 8.2ක විදෙස් ප්‍රේෂණ මෙරටට"
-    },
-    {
-      "url_hash": "c07799cdf164c2fb",
-      "url": "https://dailynews.lk/2026/12/14/local/1056955/china-funds-sri-lankas-entire-school-uniform-material-requirement-for-2027",
-      "title": "China funds Sri Lanka’s entire school uniform material requirement for 2027",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-14T12:02:29.626530+05:30",
-      "card_headline": "2027 පාසල් නිල ඇඳුම් සඳහා චීන රජයෙන් සම්පූර්ණ රෙදි තොගයක් පරිත්‍යාග කෙරේ"
-    },
-    {
       "url_hash": "c66dfab61253dea6",
       "url": "https://hiru.lk/FB2ka5",
       "title": "Facebook, WhatsApp සහ Instagram සේවාවල බිඳවැටීමක්",
@@ -10952,6 +10936,22 @@
       "source_name": "EconomyNext",
       "seen_at": "2026-12-20T13:16:19.091885+05:30",
       "card_headline": "දිගින් දිගටම රුපියල් බැඳුම්කරවලින් විදෙස් ප්‍රාග්ධන ඉවතට ගලායාම් නවවන සතියටත්"
+    },
+    {
+      "url_hash": "283bde9c16af862f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxSUNTV1R0dkVJNEVZX3Z0VXk3UEFpMGJnWWlNR2dSZDJrWmt6MUtwbk1SRFNTNFA4Mm05YTRMVWk3MXJ5OVVn",
+      "title": "'Angoda Bawantha' arrested with over 200g of heroin in Nugegoda",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T13:33:47.869839+05:30",
+      "card_headline": "නුගේගොඩදී හෙරොයින් ග්‍රෑම් 200ක් සමඟ සංවිධානාත්මක ජාවාරම්කාර 'අංගොඩ බාවන්ත' අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "bd329d233f49e2c2",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VUjdXdkhscFdFNVRvMTMzdk8zcFhHTkxkWUFkWmh3aDlVRHJRX2RnX1BVVmlVLWo3VlFhbDMtMmgtbWhaSFJF",
+      "title": "Heavy rainfall above 100 mm expected in parts of the island",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T13:34:10.795172+05:30",
+      "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට මිලිමීටර් 100 ඉක්මන් වැසි සහ තද සුළං"
     }
   ]
 }
