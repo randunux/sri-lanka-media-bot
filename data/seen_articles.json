@@ -1,44 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f64499d43a703017",
-      "url": "https://hiru.lk/PYr4Dj",
-      "title": "මුහුදු ප්‍රදේශවලට ගිගුරුම් සහිත වැසි සහ තද සුළං",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T06:31:32.371799+05:30",
-      "card_headline": "දිවයින වටා මුහුදු ප්‍රදේශවලට ගිගුරුම් සහිත වැසි සහ තද සුළං"
-    },
-    {
-      "url_hash": "c59123a4b59cd7d5",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHQ2WGpRTk1jVU16M1FkS01mWHA5dW9WZ1kydTdxbHVpSHZiUEdEUGc0UlpoRlB3cndkaDhGbnpDdHE2QjJkbFFmYWw3VlZGNmNYTS1lbXhYVkpwX2I5NHNpLThNcDlnZHVzOTJzcTl3cXF0bGliSy02eUJIRFptYTBGVC1qU0Z3bHZMM21ReVd5MkxxdjlhVG5zOWU2OVQzTjd2ZGYxdFgyUkZuQkV6UGlKYkdwdFZX",
-      "title": "Cardinal calls for halt to Katunayake cement factory construction - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-14T06:31:50.658172+05:30",
-      "card_headline": "කටුනායක සිමෙන්ති කර්මාන්තශාලා ඉදිකිරීම වහාම නතර කරන්නැයි කාදිනල් හිමි ඉල්ලයි"
-    },
-    {
-      "url_hash": "e76d349a729a2a80",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wU05vXzZpekhoY2F6NE85aU5paVFkUGRLenhvMlR2MjRDcWxDcmY2VkZrWDJDTFlFSWlIRk5lQy1ZaUY2V09n",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T07:31:13.112992+05:30"
-    },
-    {
-      "url_hash": "30a6ebd7811deefc",
-      "url": "https://hiru.lk/aj5hJF",
-      "title": "වයඹදිග චීනයේ ගන්සු පළාතට භූ කම්පනයක්: 14ක් ජීවිතක්ෂයට, 60කට වැඩි පිරිසකට තුවාල",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T07:31:13.128641+05:30"
-    },
-    {
-      "url_hash": "10f1d1a31561337e",
-      "url": "https://hiru.lk/0gJr1y",
-      "title": "ආදායම් බදු වාර්තා ඉදිරිපත් කිරීමේ කාලසීමාව අදින් අවසන් – යළි කල් දීමක් නැහැ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T07:32:07.592089+05:30",
-      "card_headline": "ආදායම් බදු වාර්තා භාරදීම අදින් අවසන්: යළි කල් නොදෙන බව IRD කියයි"
-    },
-    {
       "url_hash": "3b8a4affad3f6ce0",
       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
       "title": "16 dead in earthquake in north-west China - state media",
@@ -10956,6 +10918,41 @@
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-20T09:31:19.891971+05:30",
       "card_headline": "ආර්ථික සීමාවන් නිසා වෘත්තීය සමිති ඉල්ලීම් ලබාදීමේ අභියෝග පවතින බව ජනාධිපති පෙන්වා දෙයි"
+    },
+    {
+      "url_hash": "69f63245b7ae5df2",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T09:45:59.651452+05:30"
+    },
+    {
+      "url_hash": "a510134df5d0d57a",
+      "url": "https://hiru.lk/2pJZQg",
+      "title": "එප්ස්ටීන් ලේඛන පිළිබඳ චෝදනා අසත්‍යයි – මෙලනියා ට්‍රම්ප්ගෙන් කොංග්‍රස් සභික තෝමස් මැසීට චෝදනා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T09:45:59.666799+05:30"
+    },
+    {
+      "url_hash": "bf32f940a055fd3a",
+      "url": "https://www.newswire.lk/2026/12/20/north-central-province-a-l-top-performers-receive-presidential-fund-awards",
+      "title": "North Central Province A/L top performers receive Presidential Fund awards",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T09:45:59.681888+05:30"
+    },
+    {
+      "url_hash": "15308f248eb3d69c",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T09:45:59.696867+05:30"
+    },
+    {
+      "url_hash": "8eb1c6d31a08b51d",
+      "url": "https://www.newswire.lk/2026/12/20/army-lieutenant-colonel-arrested-over-easter-sunday-attacks",
+      "title": "Army Lieutenant Colonel arrested over Easter Sunday attacks",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T09:48:08.062261+05:30"
     }
   ]
 }
