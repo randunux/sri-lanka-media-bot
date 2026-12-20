@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "92d102de16cbdf0b",
-      "url": "https://dailynews.lk/2026/12/14/breaking-news/1056958/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-14T13:00:46.802485+05:30"
-    },
-    {
-      "url_hash": "54e4b5b7728bad14",
-      "url": "https://www.newswire.lk/2026/12/14/income-tax-alert-notice-for-taxpayers",
-      "title": "Income tax alert: Notice for Taxpayers",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T13:01:02.168297+05:30",
-      "card_headline": "ආදායම් බදු වාර්තා භාර දීමේ අවසාන දිනය අදයි: දඩවලින් බේරීමට වහාම ක්‍රියාත්මක වන්න"
-    },
-    {
       "url_hash": "c96c035e2427ada8",
       "url": "https://www.cricinfo.com/ci/content/story/1565921.html",
       "title": "Change on the cards at Sri Lanka Cricket after national Cricket Bill is passed",
@@ -10952,6 +10937,20 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-20T14:16:12.242816+05:30",
       "card_headline": "Colombo Dockyard ප්‍රංශ සමාගමකට දෙවන කේබල් එළීමේ නැව තැනීම අරඹයි"
+    },
+    {
+      "url_hash": "3988f430cc0ab40f",
+      "url": "https://hiru.lk/AmpN5f",
+      "title": "යුද ස්මාරක විකෘති කිරීමට යුක්රේන තරුණයින්ට රුසියාවෙන් මුදල්: පෝලන්ත බුද්ධි අංශ හෙළි කරයි\"",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T14:31:16.600979+05:30"
+    },
+    {
+      "url_hash": "b292abaaf97a3034",
+      "url": "https://www.newswire.lk/2026/12/20/19-youths-arrested-at-social-media-organised-drug-party-in-udawalawe",
+      "title": "19 youths arrested at social media-organised ‘drug party’ in Udawalawe",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T14:32:01.057654+05:30"
     }
   ]
 }
