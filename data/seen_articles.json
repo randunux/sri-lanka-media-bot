@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4a1e8de632745ee1",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMjNHMVhBT2xwTUxGcnB3ZlppZGowRTkyV2xFQi1haXNqcnphSEZoLWtlVDVzN1oycHFtdkI0ckpVMUtILVpIYnQ0b212VktsWVdUNTRZQWpBNERqVXdQZFVOeUZxVndZWTJGS2FtWFEtVlpqQVJWdDl0b1dKTWhIV2NxVUE2c2d5cnlobWY0bGV0R05tYWlMSzhub3l5RGgxa1JF",
-      "title": "Local Authority - Kotmale Pradeshiya Sabha",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T11:00:42.253071+05:30"
-    },
-    {
       "url_hash": "6b3559fb60f13b49",
       "url": "https://www.newswire.lk/2026/12/14/iran-says-it-destroyed-us-drone-communications-center-at-kuwaiti-air-base",
       "title": "Iran says it destroyed US drone communications center at Kuwaiti air base",
@@ -10946,6 +10939,14 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-20T12:16:36.068535+05:30",
       "card_headline": "දින 12කට පසු සෝමාවතිය සු්ගාවිල මාර්ගය බර වාහන සඳහා විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "ce331eae2f9673d8",
+      "url": "https://www.newswire.lk/2026/12/20/shares-were-sold-by-december-2025-deputy-minister-explains-rs-577-million-tender-controversy",
+      "title": "“Shares were sold by December 2025” : Deputy Minister explains Rs. 577 million tender controversy",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T12:30:58.763668+05:30",
+      "card_headline": "රුපියල් මිලියන 577ක ටෙන්ඩර් මතභේදය තම සමාගම් කොටස් විකුණු බව පවසමින් නියෝජ්‍ය ඇමති පැහැදිලි කරයි"
     }
   ]
 }
