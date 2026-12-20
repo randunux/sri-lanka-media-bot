@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "683d0259b900d3c4",
-      "url": "https://www.newswire.lk/2026/12/14/national-museum-announces-year-long-programme-to-mark-150th-anniversary",
-      "title": "National Museum announces year-long programme to mark 150th anniversary",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T15:52:59.907437+05:30"
-    },
-    {
-      "url_hash": "edb26a7e2dd64504",
-      "url": "https://www.newswire.lk/2026/12/14/chinese-institute-accused-of-spy-links-funded-research-across-us-and-europe-reuters",
-      "title": "Chinese institute accused of spy links funded research across US and Europe: Reuters",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T15:52:59.923656+05:30"
-    },
-    {
-      "url_hash": "7d79dcf037cfa16a",
-      "url": "https://www.newswire.lk/2026/12/14/hrw-raises-concerns-over-treatment-of-garment-workers-in-bangladesh",
-      "title": "HRW raises concerns over treatment of garment workers in Bangladesh",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T15:52:59.940694+05:30"
-    },
-    {
       "url_hash": "e04211de8cdb56c5",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWFUyc000VDFlNXBiMFFIS1RTcVFLU3NoLVVfWEh6bk5zX29KQXBMU0F4XzY4UVA3MU51T01oV0E0aktjMC1pNnBPcm1hLWRGZjN1VEx5Qi1BV1dNM2FwdTFocmpRV3VIWlVrVHBBWE5vd2lOaTRuTlpucWpPNTBxYldHeDRqYkJvbXBKMWxmOTQ4bEUxN1ZaOW9PR1daMWk0UjFFRlZHVzc0ekRXVEtjaw",
       "title": "Sri Lanka will take until 2055 to reach developed status at current pace: Harsha",
@@ -10956,6 +10935,29 @@
       "title": "Letters to the Editor",
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-20T20:00:56.486078+05:30"
+    },
+    {
+      "url_hash": "d11b8634503ffbe3",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T20:15:53.389588+05:30"
+    },
+    {
+      "url_hash": "125fc273fce0c89e",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm45QVdfWjRJc1FyTDN6cXdOdTJicXRYR3dXSjFPU2s2WElldWE0Y0NiN0RPUThKX1pxMXl2NjBUMkhVakQ5Y1lHN3hiRzZ0eE40WGkwWGJNQWRIb1ludDBvZWRWVTBST0JvMXlQOTVmOWYxWEJCMG5vdURjdkdTc1FDWnNrLXBKQUVIMGJzTUVmc05mS1pQLVRGYnlZeHdsbHdZQmhjU1NiZ9IBrwFBVV95cUxPSDFJeER4QjdpWlpFNTNRUmhYREhlWXpjbFNKemZpSlFuTF9UZjdWYm5sTnVveDA0Ym8zY1BDQlRTMnRIT2lFYXVfMng2eEI0Mzh1QTYtYnFUN0F3bEFPUWloRTk3S05teGswd29DME82VW9RMjNoYmdiVmVzQ1dJSHc0M25Ld1IzOTJOMlI1VURVTXc5VUFjQkxPenNEQ0I1Wk81d3hIZlpiTE1vLWw0",
+      "title": "U-19 Women’s Asia Cup: India colts beat Sri Lanka by 65 runs to win title",
+      "source_name": "ThePrint",
+      "seen_at": "2026-12-20T20:16:50.517896+05:30",
+      "card_headline": "ශ්‍රී ලංකාව පරදා U-19 කාන්තා ආසියානු ක්‍රිකට් ශූරතාව ලකුණු 65කින් ඉන්දියාවට"
+    },
+    {
+      "url_hash": "47f6e141c0d80837",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-20T20:17:02.285941+05:30",
+      "card_headline": "රුසියාව සහ ක්‍රිමියාව යා කරන කර්ච් පාලම මතට ඩ්‍රෝන ප්‍රහාර: දුම්රිය ගමනාගමනය සම්පූර්ණයෙන්ම ඇනහිටියි"
     }
   ]
 }
