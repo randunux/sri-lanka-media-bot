@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b83081d286424b40",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RZ1FBTlNwVXlKOEFuR2pLVUdpdnhqOTBhWk9ZYnZVOW1GQVh5bEtXNVJBQV9iYWU3S19GSnBtellIQy1pd0N3",
-      "title": "Krrish Case: HC orders notices on Namal Rajapaksa’s bail revision petition",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T13:15:43.073151+05:30"
-    },
-    {
-      "url_hash": "a0bbe49b8e110804",
-      "url": "https://www.lankabusinessonline.com/2026/12/14/opinion-when-cyberattacks-become-an-economic-risk",
-      "title": "Opinion: When Cyberattacks Become an Economic Risk",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-14T13:15:43.084167+05:30"
-    },
-    {
-      "url_hash": "be2870b7b151b7fd",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5UZGxDcjFxRjJNTmd6UHFNOUdCN1dmQTB4M1VpMExqVUtRTkxjRnE0TEtZeldKa3pFUGYzbTRhSUZiUjZMRVRB",
-      "title": "IndiGo cancels over 260 flights across India after Microsoft Azure outage disrupts operations",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-14T13:15:43.094752+05:30"
-    },
-    {
       "url_hash": "2818ad7c22dc5e86",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11M2JsRjZNUTBmSDQ0cGtjWUxNN0lPMHFmV1NxRWNnNEVkSHllMUdCMTZlcHJOWWNWS0RzTDllWld5VkZBNzZB",
       "title": "State university employees stage black-clad protest today",
@@ -10950,6 +10929,29 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T14:46:37.466370+05:30",
       "card_headline": "මහාරාෂ්ට්‍ර බැංකුවේ OTP පද්ධතිය බිඳහෙළා ඉන්දීය රුපියල් කෝටි 92ක් වෙනත් ගිණුම්වලට යවයි"
+    },
+    {
+      "url_hash": "37bc0bbeceb33175",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaelY1NlgxemlhUlZLSWl4RUwzb2V0Sm8xNWRvVnlzN3RYUHltdGR4NmdIUTZKQzJRMGtWSHlLeVNMOTFXWDZF",
+      "title": "SLAF conducts ninth phase of aerial seed-dropping project to enhance forest cover",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T15:01:22.525086+05:30"
+    },
+    {
+      "url_hash": "ac23df962f173a5f",
+      "url": "https://www.newswire.lk/business/nsbm-green-university-pioneers-sri-lankas-first-community-based-air-quality-citizen-observatory",
+      "title": "NSBM Green University Pioneers Sri Lanka’s First Community-Based Air Quality Citizen Observatory",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T15:01:57.675299+05:30",
+      "card_headline": "NSBM Green University වායු තත්ත්ව නිරීක්ෂණාගාරයක් ශ්‍රී ලංකාවට හඳුන්වා දෙයි"
+    },
+    {
+      "url_hash": "bffcce9d299d0fc1",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEpaZ2JLNmtQQ28wRGszN1Etbm45MGlDZ01nVi16Y2N3SlR4VlU0cEVCS3pCM1g5bXdHMTVUTkVlMTBrV0g2SkZBNXpqRjBReUVWaVAyRWtTSUFPT1h5UkN5bG83dWc2azlKLWVTRmVFTzlEOEFCTXJ4ZkVXT3A1czAteFFnSG5XUXVNalVwOTlhSkdBa25fZlhCZ3pEMXBKYWM5OUY2Zk9Mdw",
+      "title": "Tanya Ekanayaka’s homage to Sri Lanka, one isle at a time",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T15:02:34.950558+05:30",
+      "card_headline": "දේශීය නාද රටා ලෝකයට ගෙන යන සංගීතවේදිනී තන්‍යා ඒකනායකගේ අසිරිමත් නිර්මාණ මෙහෙවර"
     }
   ]
 }
