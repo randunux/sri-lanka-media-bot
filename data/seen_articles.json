@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4675bd35aebe60d3",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQVpESHMzQVk4T004NmJLQlJJWWtoQnUzVFJnenQtdUpaQVZWT2YwMndfX043Um9oOW12bDd4dXBaalUyeUVRZjRnQ3p3U2Z4aEJjeU11Y3B0SGNYeWtZaHZwSHRYS0hMR0kteWJRQjF1WEZzN1N4Z0Q5MUlFZ01mdTNmb3VzT0d5VkxodEt5SmpYN2k5WHB1SXVEXzN2ckdLMk5VQjBfeVk0OVViT1o5bU45WTBMVU1pYmdMZi11MUdMVXpyQUE1ekd3WQ",
-      "title": "From a seed in heart to a coffee revolution: A mission to put Sri Lankan coffee on world map",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-14T06:30:59.414913+05:30"
-    },
-    {
-      "url_hash": "f8bd85d0c795d492",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTE5aUHB6eFN3dXhaN2VrcUhQS2lzbXhLNHZRSVNfbFh0ck5uZG1DNU1LRXdLZGFRNzVYeGhMYVBPVDFLSnZza0lmY3R0OWxsVXVvOF94UldScFZKRVhJQzVJQnhaekVzeGxPN19yR2FKdmZIN3JCNTlxU3pSbm81ekZYT241TWMycV9jTWxHNktUN3BXQ3ZfZmJFYw",
-      "title": "Industry leaders champion career readiness to keep young talent in Sri Lanka",
-      "source_name": "Island.lk",
-      "seen_at": "2026-12-14T06:30:59.430813+05:30"
-    },
-    {
-      "url_hash": "4ec5e8eca314f3ec",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkdna0VDeUFodFJScnNnVExQLU1HT0E3a0FLY3l1aVRfcjRUelRIWXRVcWp2bDIyWVJTdUF4X1NRbUNvbThtSkpNNnRuU3lMY3ZCNWYycE5kTHJuMXZ5UlI1enFsd3ZoYWVJTDVRVnJyMkgyZ3JOMnU2cGRfcEVxRGJjODRaSndNaWlLRHFyaE5kcVo0bGRJelF2VVQxX0xuajNPQUdselVPUmFRX1l0Q1c4cw",
-      "title": "Kusal Mendis withdraws from IPL auction after record PSL deal - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-14T06:30:59.446590+05:30"
-    },
-    {
-      "url_hash": "3462296355e1aa15",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYlpvTmE2dW5fanJTSEJpcTRvRkJNeXNLd3NTT0ZZb0tXd3dLSy1XYXdpbVludEE2WjFrU0JneUJOeDNwRnFnci1iLXdmMlhTRHV0R3JzMi15RjYyandOaHRzUUI1MVFWRW1JUFBkUUlxUmpWcmJCTDhZb3NzY3dTd2xwVTRVR0VqVU1WM2RxN2xTczJ0MlZvZlBXOFNmdjBPZHVmZzlXRXBtS0pyd0VsVDJfMG16eGF3aG50Nm4zVmE",
-      "title": "Entire US police department quits after officer tases 70-year-old woman - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-14T06:30:59.462462+05:30"
-    },
-    {
       "url_hash": "f64499d43a703017",
       "url": "https://hiru.lk/PYr4Dj",
       "title": "මුහුදු ප්‍රදේශවලට ගිගුරුම් සහිත වැසි සහ තද සුළං",
@@ -10955,6 +10927,35 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-20T09:16:30.047126+05:30",
       "card_headline": "එරාවුර්හිදී අත්අඩංගුවට ගත් යුද හමුදා ලුතිනන් කර්නල් වැඩිදුර විමර්ශන සඳහා කොළඹට"
+    },
+    {
+      "url_hash": "4ca3193d34e66df0",
+      "url": "https://www.newswire.lk/2026/12/20/national-sathosa-opens-second-wholesale-centre-in-kurunegala",
+      "title": "National Sathosa opens second wholesale centre in Kurunegala",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T09:30:58.108791+05:30"
+    },
+    {
+      "url_hash": "3a7fa584a3320fa2",
+      "url": "https://www.newswire.lk/2026/12/20/sunday-weather-heavy-rain-above-100mm-expected-in-several-areas",
+      "title": "Sunday weather: Heavy rain above 100mm expected in several areas",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T09:31:00.596353+05:30"
+    },
+    {
+      "url_hash": "09f2b9361f915c97",
+      "url": "https://hiru.lk/fxASd4",
+      "title": "මුහුදු ප්‍රදේශ ඉතා රළු වෙයි – ධීවර සහ නාවික ප්‍රජාවට අනතුරු ඇඟවීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T09:31:09.936577+05:30"
+    },
+    {
+      "url_hash": "79c2ee6bf36509b9",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTVRZkZQUkNFV0JHM0hnZkNPZXlHMzBhNWpPanJ0eWt6UU9ucl9NOXA3eHU3V3Z1UnFlanI3dTFTei1zbmVWUkJMcG5UcHJTZ1VyMmtNVUJpNnZXQ19wLWRxcEVjc0NvU3VfOHFFZ2F4LXkxaXREeEhtenhjSkhrSEw4ZEU5S2JfV2VmMWtISk1zYWJVMmVfM1drc2Jmbkhpa3NZaW4zZEFRYUc0Rkw5ak9naDVxbngzcHRtUWJCTExzMmw1Ymc",
+      "title": "It’s the economy, unions: President explains constraints on providing relief",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-20T09:31:19.891971+05:30",
+      "card_headline": "ආර්ථික සීමාවන් නිසා වෘත්තීය සමිති ඉල්ලීම් ලබාදීමේ අභියෝග පවතින බව ජනාධිපති පෙන්වා දෙයි"
     }
   ]
 }

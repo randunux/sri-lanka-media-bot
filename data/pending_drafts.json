@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "75fa75fd": {
-      "page": "voj",
-      "title": "One injured in shooting near Galle Railway Station",
-      "summary": "By Newswire Editorial One person has been injured in a shooting incident at a restaurant near the Galle Railway Station, Continue Reading The post One injured in shooting near Galle Railway Station appeared first on Newswire .",
-      "source_name": "NewsWire (Local)",
-      "category": "local_news",
-      "color_preset": "breaking",
-      "card_headline": "ගාල්ල දුම්රිය ස්ථානය අසල ආපන ශාලාවක වෙඩි තැබීමකින් **එක් අයෙක් තුවාල** ලබා රෝහලේ",
-      "facebook_post": "ගාල්ල දුම්රිය ස්ථානය අසල පිහිටි ආපන ශාලාවක සිදු වූ වෙඩි තැබීමේ සිද්ධියකින් පුද්ගලයෙකු තුවාල ලබා ඇති බව පොලිසිය පවසයි. පොලිස් ප්‍රකාශක ජ්‍යෙෂ්ඨ පොලිස් අධිකාරී එ. යූ. වුට්ලර් මහතා සඳහන් කළේ, වෙඩි ප්‍රහාරයට ලක් වූ තුවාලකරු මේ වන විට වැඩිදුර ප්‍රතිකාර සඳහා කරාපිටිය ශික්ෂණ රෝහල වෙත ඇතුළත් කර ඇති බවයි.\n\nසිද්ධිය සම්බන්ධයෙන් Galle Police විසින් පුළුල් විමර්ශන මාලාවක් ආරම්භ කර ඇති අතර, වෙඩි තැබීමට හේතුව සහ සැකකරුවන් හඳුනා ගැනීම සඳහා අසල ඇති CCTV දර්ශන පරීක්ෂා කරමින් පවතී. ආරක්ෂක අංශ විසින් ප්‍රදේශයේ ආරක්ෂාව තර කර ඇත.",
-      "caption": "ගාල්ල දුම්රිය ස්ථානය අසල පිහිටි ආපන ශාලාවක සිදු වූ වෙඩි තැබීමේ සිද්ධියකින් පුද්ගලයෙකු තුවාල ලබා ඇති බව පොලිසිය පවසයි. පොලිස් ප්‍රකාශක ජ්‍යෙෂ්ඨ පොලිස් අධිකාරී එ. යූ. වුට්ලර් මහතා සඳහන් කළේ, වෙඩි ප්‍රහාරයට ලක් වූ තුවාලකරු මේ වන විට වැඩිදුර ප්‍රතිකාර සඳහා කරාපිටිය ශික්ෂණ රෝහල වෙත ඇතුළත් කර ඇති බවයි.\n\nසිද්ධිය සම්බන්ධයෙන් Galle Police විසින් පුළුල් විමර්ශන මාලාවක් ආරම්භ කර ඇති අතර, වෙඩි තැබීමට හේතුව සහ සැකකරුවන් හඳුනා ගැනීම සඳහා අසල ඇති CCTV දර්ශන පරීක්ෂා කරමින් පවතී. ආරක්ෂක අංශ විසින් ප්‍රදේශයේ ආරක්ෂාව තර කර ඇත.\n\n#Galle #GalleShooting #SriLankaNews #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/GALLE_RAILWAY_STATION_SRI_LANKA_JAN_2013_%288553460957%29.jpg/1280px-GALLE_RAILWAY_STATION_SRI_LANKA_JAN_2013_%288553460957%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Galle_Fort.jpg/1280px-Galle_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Colombo_Fort_Railway_Station_4.JPG/1280px-Colombo_Fort_Railway_Station_4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Galle Railway Station",
-      "unsplash_query": "police crime scene sri lanka",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "75fa75fd",
-      "created_at": "2026-12-19T11:15:58.444048+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1721,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBrlrJhoZxZk9Yeq0qqKEraweUvsj2gAC0hVrGzajMVWZw-pUNsSFmAEAAwIAA3cAAz0E",
-      "text_message_id": 1722
-    },
     "ed621372": {
       "page": "voj",
       "title": "Trincomalee Port revenue hits Rs. 3.28 billion, surpasses 2025 earnings by 25.7%",
@@ -1611,6 +1584,33 @@
       "aththa_katha_reason": "",
       "draft_id": "73ab7574",
       "created_at": "2026-12-20T09:16:39.397157+05:30"
+    },
+    "f6f2b834": {
+      "page": "voj",
+      "title": "It’s the economy, unions: President explains constraints on providing relief",
+      "summary": "It’s the economy, unions: President explains constraints on providing relief The Sunday Times, Sri Lanka",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "category": "politics",
+      "color_preset": "business",
+      "card_headline": "ආර්ථික සීමාවන් නිසා වෘත්තීය සමිති ඉල්ලීම් ලබාදීමේ අභියෝග පවතින බව **ජනාධිපති පෙන්වා දෙයි**",
+      "facebook_post": "රටේ පවතින ආර්ථික යථාර්ථය සහ මූල්‍යමය සීමාවන් හමුවේ වෘත්තීය සමිති ඉල්ලන ආකාරයට ක්ෂණිකව සහන සැපයීම අභියෝගයක් වී ඇති බව ජනාධිපතිවරයා අවධාරණය කර තිබේ. the sunday times වාර්තා කරන පරිදි, වෘත්තීය සමිති නියෝජිතයන් සමඟ පැවති සාකච්ඡාවකදී ඔහු මේ බව පෙන්වා දී ඇත්තේ රටේ මූල්‍ය ස්ථායීතාව ආරක්ෂා කර ගනිමින් ඉදිරියට යාමේ අවශ්‍යතාව පෙන්වා දෙමිනි.\n\nවත්මන් ආර්ථික ප්‍රතිසංස්කරණ ක්‍රියාවලිය තුළ රාජ්‍ය මුදල් කළමනාකරණය කරගැනීමේ වැදගත්කම මෙන්ම, ජාත්‍යන්තර මූල්‍ය අරමුදලේ (IMF) කොන්දේසිවලට යටත්ව කටයුතු කිරීමේදී රජය මුහුණපාන සීමාවන් පිළිබඳව ද මෙහිදී දීර්ඝ වශයෙන් සාකච්ඡා වී ඇත. ආර්ථිකය ගොඩනැගීමේ අරමුණින් ගන්නා දුෂ්කර තීන්දු හමුවේ සියලු පාර්ශ්වයන්ගේ සහයෝගය අපේක්ෂා කරන බව ද ජනාධිපතිවරයා පවසා තිබේ.",
+      "caption": "රටේ පවතින ආර්ථික යථාර්ථය සහ මූල්‍යමය සීමාවන් හමුවේ වෘත්තීය සමිති ඉල්ලන ආකාරයට ක්ෂණිකව සහන සැපයීම අභියෝගයක් වී ඇති බව ජනාධිපතිවරයා අවධාරණය කර තිබේ. the sunday times වාර්තා කරන පරිදි, වෘත්තීය සමිති නියෝජිතයන් සමඟ පැවති සාකච්ඡාවකදී ඔහු මේ බව පෙන්වා දී ඇත්තේ රටේ මූල්‍ය ස්ථායීතාව ආරක්ෂා කර ගනිමින් ඉදිරියට යාමේ අවශ්‍යතාව පෙන්වා දෙමිනි.\n\nවත්මන් ආර්ථික ප්‍රතිසංස්කරණ ක්‍රියාවලිය තුළ රාජ්‍ය මුදල් කළමනාකරණය කරගැනීමේ වැදගත්කම මෙන්ම, ජාත්‍යන්තර මූල්‍ය අරමුදලේ (IMF) කොන්දේසිවලට යටත්ව කටයුතු කිරීමේදී රජය මුහුණපාන සීමාවන් පිළිබඳව ද මෙහිදී දීර්ඝ වශයෙන් සාකච්ඡා වී ඇත. ආර්ථිකය ගොඩනැගීමේ අරමුණින් ගන්නා දුෂ්කර තීන්දු හමුවේ සියලු පාර්ශ්වයන්ගේ සහයෝගය අපේක්ෂා කරන බව ද ජනාධිපතිවරයා පවසා තිබේ.\n\n#SriLankaEconomy #PresidentLK #TradeUnions #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://upload.wikimedia.org/wikipedia/commons/c/cb/JFKWHP-AR6771-B_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://pixabay.com/get/gb64317473dd3b319b2fe406cc0243e9d9224d9a07fe3f40ea1b5274fd60af5ffec2b8a09e0a29fdf56465355dadacc2c51a4ec8b25b4fb722dbdd66743657464_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "President of Sri Lanka",
+      "unsplash_query": "sri lanka economy",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "ආර්ථික අර්බුදය හමුවේ වෘත්තීය සමිති ඉල්ලීම් සහ රජයේ මූල්‍ය සීමාවන් අතර පවතින ගැටුම සාමාන්‍ය ජනතාවට සහ සේවකයන්ට සෘජුවම බලපාන කරුණකි.",
+      "draft_id": "f6f2b834",
+      "created_at": "2026-12-20T09:31:17.094891+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 1837,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACBy1rJ1MPNZKSWQWU6z57b4L7S3wTAgACVh1rGzajQVXIke5qkHA5UAEAAwIAA3cAAz0E",
+      "text_message_id": 1838
     }
   }
 }
