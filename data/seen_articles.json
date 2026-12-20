@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c66dfab61253dea6",
-      "url": "https://hiru.lk/FB2ka5",
-      "title": "Facebook, WhatsApp සහ Instagram සේවාවල බිඳවැටීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T12:15:45.787573+05:30"
-    },
-    {
-      "url_hash": "d0fa1601b1f9fbfa",
-      "url": "https://hiru.lk/sNAq8T",
-      "title": "රාජ්‍ය දැව සංස්ථාවේ හිටපු සභාපති සිරිපාල අමරසිංහ අල්ලස් කොමිසමේ අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T12:15:45.800976+05:30"
-    },
-    {
-      "url_hash": "d8a008df2f7aa162",
-      "url": "https://www.newswire.lk/2026/12/14/former-state-timber-corporation-chairman-arrested-by-bribery-commission",
-      "title": "Former State Timber Corporation Chairman arrested by Bribery Commission",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T12:16:01.165438+05:30",
-      "card_headline": "රුපියල් මිලියන 1.2ක මූල්‍ය වංචාවකට සිරිපාල අමරසිංහ අල්ලස් කොමිසමෙන් අත්අඩංගුවට"
-    },
-    {
       "url_hash": "96554d0efa5b0c91",
       "url": "https://www.newswire.lk/2026/12/14/whatsapp-facebook-and-instagram-largely-restored-after-global-outage",
       "title": "WhatsApp, Facebook and Instagram largely restored after global outage",
@@ -10952,6 +10930,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-20T13:34:10.795172+05:30",
       "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට මිලිමීටර් 100 ඉක්මන් වැසි සහ තද සුළං"
+    },
+    {
+      "url_hash": "fca7fe886e537951",
+      "url": "https://www.lankabusinessonline.com/2026/12/20/msc-backs-hambantotas-container-expansion-as-port-marks-teu-milestone",
+      "title": "MSC backs Hambantota’s container expansion as port marks TEU milestone",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-20T13:45:59.654922+05:30"
+    },
+    {
+      "url_hash": "dad5f02778395f7e",
+      "url": "https://www.lankabusinessonline.com/2026/12/20/advocata-welcomes-cess-reductions-on-construction-materials-calls-for-pal-relief",
+      "title": "Advocata Welcomes CESS Reductions on Construction Materials, Calls for PAL Relief",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-20T13:45:59.666375+05:30"
+    },
+    {
+      "url_hash": "5e1e3622bcf38b28",
+      "url": "https://hiru.lk/d67G1n",
+      "title": "ඉන්දියාව හමුවේ ලැබූ පරාජයෙන් පසු ශ්‍රී ලංකාව එක්දින ශ්‍රේණිගත කිරීම්වල පහළට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T13:46:27.769466+05:30",
+      "card_headline": "ඉන්දියානු තරගාවලි පරාජයෙන් පසු ශ්‍රී ලංකාව එක්දින ශ්‍රේණිගත කිරීම්වල පහළට"
     }
   ]
 }
