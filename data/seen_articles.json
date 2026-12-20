@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ee177d59c0598cc9",
-      "url": "https://www.newswire.lk/2026/12/14/sri-lankan-embassy-in-saudi-arabia-recovers-record-rs-241-million-in-compensation-and-benefits",
-      "title": "Sri Lankan Embassy in Saudi Arabia recovers record Rs. 241 million in compensation and benefits",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T15:02:48.273336+05:30",
-      "card_headline": "සෞදියේ ලාංකිකයින්ට හිමි රුපියල් මිලියන 241ක හිඟ වන්දි තානාපති කාර්යාලය අයකරගනියි"
-    },
-    {
       "url_hash": "218404b350094251",
       "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
       "title": "Race to find survivors as dozens feared trapped in India coal mine",
@@ -10954,6 +10946,13 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-20T18:17:05.206552+05:30",
       "card_headline": "Litro ගෑස් නෞකාවක් දිවයිනට: බෙදා හැරීමේ කටයුතු හෙට සිට ඇරඹේ"
+    },
+    {
+      "url_hash": "5a569f13892b2f64",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fTGFWUXdkemtPMElWdll1S25NZ0JOUmtiNnpma2tMdWhiS1N0a2FRdU5hY08zWVY4STlyUmgxREJHQUVCbUVIZHBxREs",
+      "title": "Effective human capital management for business sustainability",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-20T18:45:47.464536+05:30"
     }
   ]
 }
