@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "915e60268eb2c06e",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-14T15:00:55.144527+05:30"
-    },
-    {
-      "url_hash": "5de92664eda34af1",
-      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo",
-      "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-14T15:00:55.161285+05:30"
-    },
-    {
       "url_hash": "ee177d59c0598cc9",
       "url": "https://www.newswire.lk/2026/12/14/sri-lankan-embassy-in-saudi-arabia-recovers-record-rs-241-million-in-compensation-and-benefits",
       "title": "Sri Lankan Embassy in Saudi Arabia recovers record Rs. 241 million in compensation and benefits",
@@ -10953,6 +10939,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-20T17:47:32.981739+05:30",
       "card_headline": "විදෙස් ක්‍රිකට් ලීග් සඳහා SLC වෙතින් නව රීති: NOC ලබාගැනීමට පූර්ව අනුමැතිය"
+    },
+    {
+      "url_hash": "2d1be5d43038ccce",
+      "url": "https://hiru.lk/zj7hCh",
+      "title": "පීඩන අවපාතයක් වර්ධනය වන ලකුණු:  ප්‍රදේශ කිහිපයකට තද වැසි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T18:16:09.111819+05:30"
+    },
+    {
+      "url_hash": "e5ccb3cb7a248c0c",
+      "url": "https://www.newswire.lk/2026/12/20/gas-supply-litro-chairman-gives-update",
+      "title": "Gas supply : Litro Chairman gives update",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T18:17:05.206552+05:30",
+      "card_headline": "Litro ගෑස් නෞකාවක් දිවයිනට: බෙදා හැරීමේ කටයුතු හෙට සිට ඇරඹේ"
     }
   ]
 }
