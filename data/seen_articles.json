@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "17e8df5abdc714e6",
-      "url": "https://www.newswire.lk/2026/12/14/at-least-37-dead-and-over-80-injured-after-earthquake-hits-china",
-      "title": "At least 37 dead and over 80 injured after earthquake hits China",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-14T08:45:50.525765+05:30"
-    },
-    {
-      "url_hash": "bb1863b071f435a5",
-      "url": "https://hiru.lk/2Fm4kX",
-      "title": "චීනයේ භූකම්පනයෙන් මියගිය ගණන 39 දක්වා ඉහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-14T08:46:13.734652+05:30",
-      "card_headline": "චීනයේ සිදුවූ ප්‍රබල භූකම්පනයෙන් මියගිය ගණන 39 දක්වා ඉහළට"
-    },
-    {
-      "url_hash": "712a80af7efc7ec7",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFJWMmdsUERHZ0s2MjBJdzFrV015REtpdGgyX25PN3FtQkFFRk1NU2s2azg0N1Y1Rkd0eDFveGFsOUJzaEdidG4xaUFkajhjZk56TE1XX2RaQk5qQS0yUXVIaVExanZ5S3o1YXJkZGNpc1h6QS1RQ3NNU0lQLTBROGx5SjAtMmFKZHF2c05ZMV9maVZVY0xVNDI5cWVveVM0RmtLcHp5Vk81YTB6QVktTDVPZmxuQnNCeUNRUmthcTl4STA",
-      "title": "India and Sri Lanka poised to gain bunker demand in 2027 as ships diversify refuelling stops",
-      "source_name": "Maritime Gateway",
-      "seen_at": "2026-12-14T09:00:47.526739+05:30"
-    },
-    {
       "url_hash": "7857e507f07e1a2f",
       "url": "https://www.newswire.lk/2026/12/14/man-run-over-by-concrete-mixer-truck-during-attempted-assault-on-driver",
       "title": "Man run over by concrete mixer truck during attempted assault on driver",
@@ -10952,6 +10930,28 @@
       "title": "Sri Lanka-India Society",
       "source_name": "Daily FT",
       "seen_at": "2026-12-20T10:31:14.384063+05:30"
+    },
+    {
+      "url_hash": "a76de8584a691466",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0ZTUkVYNlQ4enVkUVItWG8tSkxaYU8yS3NVS1FIY1JRRTNXeDNfX0hxU1phS3BhZWlEdUJFNm9LWWtmLTNQRXczY2VWUFpzY1MtYUxSUGctSmtYLU5QSHV6ZUhZakRwWjh2bUdjMTR2QmZycTBINFhRMGRKUWlXSnFvb2tlSUlLZlhKRFRfU0djVlQtc2hQM1BndHpncXpoMlE",
+      "title": "District Results - Moneragala",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T10:46:24.753361+05:30"
+    },
+    {
+      "url_hash": "4b39c82532a6f4f4",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9yMmU2SDRQNUhBdFFOV3A4c2tVT1BobXZSY0x2WTRONG9RbDJrUU0xT2FrajRiMGtiRVR6MjNONHhrbi0yUjg4",
+      "title": "Cyberattack hits online services at Australia’s Home Affairs Department",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-20T10:46:24.765619+05:30"
+    },
+    {
+      "url_hash": "22e2930745d23160",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmt3dlluOFFHeHd6VTdEeWFUNklUWTh4dmtXeWM0bkhLTGMyMFpCRVlUcGFCNDE0aUlwZnBLZ3YyX0hHSC10WVhLNDJXUlhITzhrdm9uZ2pVT2xYYnVvZnRhRlFicnpBS2p5eUNKVThPZTFyckQyd1lMbjhTWVBUaFU5TVYxaTBuZU1mR2V6cnFfbmNNRzh4bWlraUlKR1pDRWRYOGtzQVhlMWtoUjNwdEJUS0LSAbQBQVVfeXFMTWZBbHFsTWFCblV0N3Vob0V3Q0Q3YXVXN1F2cEVQLVhxMTMyTWlMRXd6X3NfOUdxOUpNQXNlbGhTdDZ2Y0RMWHFNd096Sy1yTndhY0QtUFpCVzA3NlNIek51UkJoWU9CdHZkdDhiSU9nNVhkRWhqekFiT3R0bWFsVVlVVEIyeno0SjJpOGpvN0FYUHZMbTNnc0pOUFhIN1B1NkdMb2t4RlJxRzZPWFczWnBtaklI",
+      "title": "What a rare parade invite reveals about India-Sri Lanka ties",
+      "source_name": "South China Morning Post",
+      "seen_at": "2026-12-20T10:46:58.160531+05:30",
+      "card_headline": "ඉන්දීය හමුදා සංචාරක ආරාධනාවෙන් ශ්‍රී ලංකා-ඉන්දියා සබඳතාවල නව මානයක් හෙළිවෙයි"
     }
   ]
 }
