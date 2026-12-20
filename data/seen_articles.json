@@ -1,38 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "11b891b928d6cf2c",
-      "url": "http://island.lk/unions-turn-up-pressure-as-budget-fails-to-resolve-pay-grievances",
-      "title": "Unions turn up pressure as Budget fails to resolve pay grievances",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-14T06:04:50.252561+05:30",
-      "card_headline": "Budget එකෙන් විසඳුම් නැතිවීමෙන් වෘත්තීය සමිති රැසක් දැවැන්ත විරෝධතාවලට සැරසෙයි"
-    },
-    {
-      "url_hash": "0506fdb879ad1980",
-      "url": "http://island.lk/probe-into-how-premalal-jayasekara-allegedly-fled-after-selling-property",
-      "title": "Probe into how Premalal Jayasekara allegedly fled after selling property",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-14T06:05:45.359384+05:30",
-      "card_headline": "ප්‍රේමලාල් ජයසේකර දේපළ විකුණා රටින් පැනගිය ආකාරය ගැන පුළුල් පරීක්ෂණයක් අරඹයි"
-    },
-    {
-      "url_hash": "c48a3c389b15988f",
-      "url": "https://dailynews.lk/2026/12/14/breaking-news/1056860/new-regulations-on-permanency-of-work-for-employees",
-      "title": "New regulations on permanency of work for employees",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-14T06:06:18.731803+05:30",
-      "card_headline": "රාජ්‍ය සේවයේ අනියම් සහ කොන්ත්‍රාත් සේවකයින් ස්ථිර කිරීමට නව චක්‍රලේඛයක්"
-    },
-    {
-      "url_hash": "0af8195789dbbc62",
-      "url": "https://dailynews.lk/2026/12/14/breaking-news/1056848/measures-pursued-to-secure-gsp-tariff-concessions-minister",
-      "title": "Measures pursued to secure GSP tariff concessions – Minister",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-14T06:07:05.103359+05:30",
-      "card_headline": "ඉන්ධන සහ විදුලි ගාස්තුවල ඉක්මන් සංශෝධනයක් සිදුවන බව නියෝජ්‍ය ඇමති කියයි"
-    },
-    {
       "url_hash": "4675bd35aebe60d3",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQVpESHMzQVk4T004NmJLQlJJWWtoQnUzVFJnenQtdUpaQVZWT2YwMndfX043Um9oOW12bDd4dXBaalUyeUVRZjRnQ3p3U2Z4aEJjeU11Y3B0SGNYeWtZaHZwSHRYS0hMR0kteWJRQjF1WEZzN1N4Z0Q5MUlFZ01mdTNmb3VzT0d5VkxodEt5SmpYN2k5WHB1SXVEXzN2ckdLMk5VQjBfeVk0OVViT1o5bU45WTBMVU1pYmdMZi11MUdMVXpyQUE1ekd3WQ",
       "title": "From a seed in heart to a coffee revolution: A mission to put Sri Lankan coffee on world map",
@@ -10958,6 +10926,35 @@
       "title": "Sri Lanka’s Sampath Ama D Amarasekaralage",
       "source_name": "Daily FT",
       "seen_at": "2026-12-20T09:00:53.220699+05:30"
+    },
+    {
+      "url_hash": "39e96e77b7cb9265",
+      "url": "https://www.newswire.lk/2026/12/20/sri-lanka-military-academy-commissions-133-officer-cadets",
+      "title": "Sri Lanka Military Academy commissions 133 officer cadets",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T09:16:11.394247+05:30"
+    },
+    {
+      "url_hash": "7f6eae86918240db",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmViUXZhYXRRN3BydElESGRBbldYMFVTWVdEaVlIVlVJRmxqZzhjWjRvcXdGblk4VkNrNU9RdmkyMUFJQmx6SFlvOEZDUExDSEhUelI2NVF1d3R4N2tuZ3lwQlJPeXBvTlI1TVl3NklYUkVDSlBabmt1NnNxSXlRRnZuSTNBV1QzMmxsSDBya2R0czhHVGxkNkxoNmQ4MmM2bmc3MFBRbXFnYkNHTDBlNTVKaHdTbWwzZWhTR3Z0cWdsRTVueGxoWjcxQjg0N2Jh",
+      "title": "Unbeaten centuries from Gill and Kohli fire India to ODI series win over Sri Lanka | Gulf Today - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-20T09:16:11.407229+05:30"
+    },
+    {
+      "url_hash": "be39c8eecdbccb09",
+      "url": "https://www.newswire.lk/2026/12/20/foreign-minister-meets-sri-lankan-community-in-russia",
+      "title": "Foreign Minister meets Sri Lankan community in Russia",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-20T09:16:11.420758+05:30"
+    },
+    {
+      "url_hash": "dd91b1ff607913fa",
+      "url": "https://hiru.lk/6rBwj4",
+      "title": "එරාවුර්හිදී යුද හමුදා ලුතිනන් කර්නල්වරයෙකු CID අත්අඩංගුවට : වැඩිදුර විමර්ශන සඳහා කොළඹට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-20T09:16:30.047126+05:30",
+      "card_headline": "එරාවුර්හිදී අත්අඩංගුවට ගත් යුද හමුදා ලුතිනන් කර්නල් වැඩිදුර විමර්ශන සඳහා කොළඹට"
     }
   ]
 }
