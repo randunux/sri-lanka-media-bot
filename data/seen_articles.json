@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3232fb78245f630c",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOW5fQmxPWHFaZWlXSHhGb2dVdzFoUGN1RmxZLXlaMDdjTFpJN0JCeTZsQ091bXczSUl1X3FSRHRGQVhQRTdERGhDU19vYTVFbFF0YU54NlFjQVN0TEpkZlZwUlY3Xy00b08wOUNxOGU2UmFla3B3cnVmUXVuWVByNGZSS1ZkS2gtVGJ4d3dRMFRFXzZ6YW9ZeXNnR0FPUjlhMjd5SUFpOXRsNFMzbkNHNWlyQ1A2NkQyT1VCYUVYNjJ2S2M",
-      "title": "Strengthening political stability: Building trust, good governance and sustainable democracy",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T06:01:11.308609+05:30"
-    },
-    {
-      "url_hash": "c9746ddae18a174f",
-      "url": "http://island.lk/softlogic-takes-integrated-retail-healthcare-and-lifestyle-experience-to-grandpass",
-      "title": "Softlogic takes integrated retail, healthcare and lifestyle experience to Grandpass",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T06:01:11.330706+05:30"
-    },
-    {
-      "url_hash": "a152fd0cb7e910f5",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96YkozR3l6VWF1Y0tBLTB1eHpkWTJZM3JkY3YzOGN1S1Nud1Y1UC1aUGxwdTZxcE4tOEpMV2pVODRRN19KMHdGZVVjQ2FPblhXVmFCX3p5bU5jd3RzTzhTYUFJNA",
-      "title": "Power of a receipt",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T06:01:11.356613+05:30"
-    },
-    {
-      "url_hash": "038a7779d69bf524",
-      "url": "http://island.lk/neither-overreaction-nor-denial",
-      "title": "Neither overreaction nor denial",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T06:01:11.382888+05:30"
-    },
-    {
-      "url_hash": "2dfb00a1b10acca5",
-      "url": "http://island.lk/the-king-and-ai-machina-carta",
-      "title": "The King and AI: Machina Carta",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T06:01:11.410203+05:30"
-    },
-    {
       "url_hash": "b6d4f71261684560",
       "url": "http://island.lk/hypocrisy-and-shamelessness-undermining-franchise",
       "title": "Hypocrisy and shamelessness undermining franchise",
@@ -10967,6 +10932,42 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T12:01:20.467233+05:30",
       "card_headline": "ජපාන අධිරාජ්‍යවාදී බෞද්ධ දූත පිරිසක් සහ වසාන්ත සමරසිංහ අතර සංස්කෘතික සාකච්ඡාවක්"
+    },
+    {
+      "url_hash": "ba0acc8d9bc0208d",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFpxOEd1bC1FMzVraEJmbkwwc08tR2tQdThmOHJYSnZEZjhJR3FVX2FFVGEyR01rX05iV1lZZnhYUXVOdWFfNlRKNUp2TnV5aXhCdTBzQXUtai1vMXlrS1ZJT0RFZ1ZYT3RXRkdqTVpHZkMwNkdrcG9zSjMxNkJKZlA3MXlRTlV4YW1DekdmejRfTjRtUWNzTFgyMDgyYkNlOXdj",
+      "title": "Local Authority - Gampola Urban Council",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T12:15:57.374807+05:30"
+    },
+    {
+      "url_hash": "5aee91fae094330b",
+      "url": "https://www.newswire.lk/2026/12/21/rhythm-of-lanka-festival-reconnects-overseas-sri-lankan-youth-with-cultural-roots",
+      "title": "‘Rhythm of Lanka’ festival reconnects overseas Sri Lankan youth with cultural roots",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T12:15:57.393498+05:30"
+    },
+    {
+      "url_hash": "329806116a5f7243",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSXZSbmZ1ZmltZl9TUzQyU01BYlNWQXVLVDZSVFJIblVSbjJxZzZkZFhzWi1fcHQtLTM1b0RRVThJejJoc1BkZlJBOGQ3ZzYxb0QybS00akIwVUVyLXFMRTFyc0hrYU1VSHdXazUtZk5kZXJHZVB2M2ZLR21iS3gxa0g3eXBZeXVoUzBXcHU4RWg3ODdBdzE0UXJ5WUt3RzBDNHN5Ry1QVHF0ZDZ5OHlia0FjVHB4aGxzUXF3cGRiLVo2WkxvVVBFdkxRWC15ams5aVlVb2hrX2hLdWxiNWc",
+      "title": "Web3Interactive Transforms Global Investor Engagement with Immersive Port City Colombo Platform",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-21T12:15:57.412235+05:30"
+    },
+    {
+      "url_hash": "3b30fe4de6b9b0f0",
+      "url": "https://srilankacricket.lk/2026/12/slc-begins-distribution-of-cricket-equipment-bags-to-schools",
+      "title": "SLC Begins Distribution of Cricket Equipment Bags to Schools",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-21T12:15:57.430793+05:30"
+    },
+    {
+      "url_hash": "0d4d012031a3f7be",
+      "url": "https://www.newswire.lk/2026/12/21/japan-job-opportunities-for-sri-lankans-recruitment-programme-announced",
+      "title": "Japan job opportunities for Sri Lankans: Recruitment programme announced",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T12:19:30.210431+05:30",
+      "card_headline": "ජපානයේ ඉදිකිරීම් සහ සාත්තු සේවා රැකියා සඳහා SLBFE බඳවා ගැනීම් අරඹයි"
     }
   ]
 }
