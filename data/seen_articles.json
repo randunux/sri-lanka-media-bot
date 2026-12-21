@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "506f01ec124ce46b",
-      "url": "http://island.lk/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon",
-      "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T08:30:49.623950+05:30"
-    },
-    {
-      "url_hash": "369aee6a370e9874",
-      "url": "http://island.lk/us-and-india-announce-trade-deal-at-g20-summit",
-      "title": "US and India announce trade deal at G20 summit",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T08:30:49.639150+05:30"
-    },
-    {
       "url_hash": "5000fa084421083f",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdG4wWjRFQ3pJc1VOa25xNlBKX29hOFhqVTlnWjFKWG5lZkVMZ043ay1FUHRWWTUyTXQ0VXNHaDVsOHNxd3d0U3VoaFlTOXZ6bDlVaEhCQXNnSU5iMC01RzZsNzRYU0ZYOFBLVUdDb1JQY2NzVEEwelBtV3B4QUhZX2Jna0hsMXQxclRkWUhzMUFpTEx5T0ZIS1k1YWZOMHVScWtN",
       "title": "Budget third reading approved by 99-vote majority - Daily Mirror",
@@ -10966,6 +10952,21 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-21T14:17:58.765590+05:30",
       "card_headline": "අම්බලන්ගොඩ Mask and Tide හෝටලය Jetwing Hotels වෙතින් විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "fd3c43288895eee5",
+      "url": "https://www.newswire.lk/2026/12/21/malaysian-pm-extends-good-wishes-to-president-anura-kumara-dissanayake",
+      "title": "Malaysian PM extends good wishes to President Anura Kumara Dissanayake",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T14:30:45.435567+05:30"
+    },
+    {
+      "url_hash": "6b64a025b3fe28d2",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNEU2Yjl2dUJrdlhIUTF2WkRYRExHTHdkWUc1WkJsUG0wOGxTc2dyQXVEWlpfVVhvUi1UdWtDVk14Y2VBZTlQczZYWVYzSk0zMlRyTWNjWHFpMHpwcHZpbVpCMGtCOGZPRXhCOEJxNHhJTXc2NnBmdWx2TjJOUHczc2ltWFFGRGtubElmbEdaRDdlM1N4WTdqMEp4WUpzOUxvbWppeHJZZHdyZTFSTEVrak1YbS12eVhobXVNRUJvVy1tQXNUNmp5MQ",
+      "title": "Sri Lanka strengthens tourism partnerships with Türkiye through Istanbul Roadshow",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-21T14:32:52.022900+05:30",
+      "card_headline": "ර්කි රාජ්‍යය සමඟ සංචාරක සබඳතා ශක්තිමත් කරමින් ඉස්තාන්බුල් නුවරදී සංචාරක ප්‍රවර්ධන වැඩසටහනක් සාර්ථකව පවත්වයි"
     }
   ]
 }
