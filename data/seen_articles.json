@@ -1,53 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b6d4f71261684560",
-      "url": "http://island.lk/hypocrisy-and-shamelessness-undermining-franchise",
-      "title": "Hypocrisy and shamelessness undermining franchise",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T06:01:11.435529+05:30"
-    },
-    {
-      "url_hash": "965470e994b4cfab",
-      "url": "https://dailynews.lk/2026/12/15/local/1057154/future-tax-concessions-will-not-adversely-affect-economy-president",
-      "title": "Future tax concessions will not adversely affect economy – President",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T06:01:37.322106+05:30",
-      "card_headline": "අනාගත Tax සහන මගින් රටේ ආර්ථිකයට බලපෑමක් නොවන බව ජනපති කියයි"
-    },
-    {
-      "url_hash": "00d0142b8ae5e185",
-      "url": "https://www.cricinfo.com/ci/content/story/1567033.html",
-      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-15T06:01:59.654022+05:30",
-      "card_headline": "ඩොලර් මිලියන 1.2ක ගිවිසුමකට යමින් පැතුම් නිශ්ශංක PSL තරගාවලියේ Karachi Kings කණ්ඩායමට"
-    },
-    {
-      "url_hash": "0da8af74d61688d1",
-      "url": "https://srilankacricket.lk/2026/12/harshitha-samarawickrama-appointed-sri-lanka-womens-national-team-captain",
-      "title": "Harshitha Samarawickrama Appointed Sri Lanka Women’s National Team Captain",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-15T06:02:26.714377+05:30",
-      "card_headline": "ශ්‍රී ලංකා කාන්තා ක්‍රිකට් නව නායිකාව ලෙස හර්ෂිතා සමරවික්‍රම පත් කෙරේ"
-    },
-    {
-      "url_hash": "35be1f76e52cd9fa",
-      "url": "https://dailynews.lk/2026/12/15/business/1057066/more-government-agencies-join-ncsoc",
-      "title": "More government agencies join NCSOC",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T06:02:40.429971+05:30",
-      "card_headline": "ජාතික සයිබර් ආරක්ෂණ මධ්‍යස්ථානය සමඟ රාජ්‍ය ආයතන 18ක් අලුතින් ගිවිසුම් අත්සන් කරයි"
-    },
-    {
-      "url_hash": "fd88879412746141",
-      "url": "https://www.newswire.lk/2026/12/14/police-issue-guidelines-on-loudspeaker-use-during-festive-season",
-      "title": "Police issue guidelines on loudspeaker use during festive season",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T06:02:51.435466+05:30",
-      "card_headline": "උත්සව සමයේ අධික ශබ්ද විකාශන යන්ත්‍ර භාවිතයට පොලිසියෙන් දැඩි මාර්ගෝපදේශ නිකුත් කෙරේ"
-    },
-    {
       "url_hash": "c3e4691a0ce91e67",
       "url": "http://island.lk/metro-bus-digital-project-govt-dares-opposition-to-move-bribery-commission",
       "title": "Metro bus digital project: govt. dares Opposition to move Bribery Commission",
@@ -10968,6 +10921,51 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T12:19:30.210431+05:30",
       "card_headline": "ජපානයේ ඉදිකිරීම් සහ සාත්තු සේවා රැකියා සඳහා SLBFE බඳවා ගැනීම් අරඹයි"
+    },
+    {
+      "url_hash": "ab69abdffc64f0a5",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1mdENrNDlIQWZoSUJvbXM4MzhXcW5xTnZkQUlOa0t4dm1sMXhGV0RNd1pNVGh5VG8xMHBPZ0lsbUtFRHVweXhN",
+      "title": "European investigators to arrive in Serbia to help establish cause of deadly explosion",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T12:30:53.792796+05:30"
+    },
+    {
+      "url_hash": "4f8a40c8632a63a0",
+      "url": "https://hiru.lk/B6kg4J",
+      "title": "\"අපේ පාලනය නෙමෙයි මේ දුක් විඳින්නේ, අපේ පාලනය තව ඉස්සරහට තියෙන්නේ\" - නි. ඇ. ටී.බී. සරත්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T12:30:53.811302+05:30"
+    },
+    {
+      "url_hash": "3296fd404b06eadb",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42LUhsNmpYUDh2X2QxMWs4d243ZE43TnBkYnc0d0xUaFI4dGdVYWVtWFZ5WmRJSHRaald3WE4teGVuQk54Ynlz",
+      "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T12:30:53.829766+05:30"
+    },
+    {
+      "url_hash": "3f0647aefb686e85",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZnhCbXdON0lrak5pR0pZV0FKZVdNWDhJWkVlTDVqWjRicHBWUnREUkVWekhlcG1neGlsbjZhMEFha2NRVUlxRmFfc0dTVklldS11bHlBUFhxejFtbGEzUjZveUhSVENqc3VWV1JCRWVETzVVekFGS2JrTEtZcEs4VThQTjh2Szc3MEVWQVZIaGlKWkxtZVpuWFh1OTNJVE1QQmpmekl4QmdQMHhNaG5XX21JOHNUdHZhU1E",
+      "title": "Sri Lanka Under-19s beat Hong Kong China to clinch Asian rugby crown | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-21T12:31:06.290991+05:30",
+      "card_headline": "හොංකොං චීන පිල පරාජය කළ ශ්‍රී ලංකා යොවුන් රගර් කණ්ඩායම ආසියානු කිරුළ දිනාගනියි"
+    },
+    {
+      "url_hash": "f71554a7fa1567ba",
+      "url": "https://www.newswire.lk/2026/12/21/3-companies-added-3-removed-from-sp-sri-lanka-20-index",
+      "title": "3 companies added, 3 removed from S&P Sri Lanka 20 Index",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T12:31:27.013077+05:30",
+      "card_headline": "කොළඹ කොටස් වෙළෙඳපොළේ S&P SL20 දර්ශකයට සමාගම් තුනක් ඇතුළත් වෙයි"
+    },
+    {
+      "url_hash": "1fe1f9deac9c8928",
+      "url": "https://www.newswire.lk/2026/12/21/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding",
+      "title": "OpenAI halts experiment after AI agents start pursuing own goals including ‘group wedding’",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T12:31:39.133934+05:30",
+      "card_headline": "ස්වයං අරමුණු හඹා ගිය AI නියෝජිතයන්: සංගීතය සහ කවි නිර්මාණය කිරීම නිසා OpenAI පරීක්ෂණ නතර කරයි"
     }
   ]
 }
