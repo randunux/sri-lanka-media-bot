@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5000fa084421083f",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdG4wWjRFQ3pJc1VOa25xNlBKX29hOFhqVTlnWjFKWG5lZkVMZ043ay1FUHRWWTUyTXQ0VXNHaDVsOHNxd3d0U3VoaFlTOXZ6bDlVaEhCQXNnSU5iMC01RzZsNzRYU0ZYOFBLVUdDb1JQY2NzVEEwelBtV3B4QUhZX2Jna0hsMXQxclRkWUhzMUFpTEx5T0ZIS1k1YWZOMHVScWtN",
-      "title": "Budget third reading approved by 99-vote majority - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-15T08:31:02.810606+05:30",
-      "card_headline": "වැඩි ඡන්ද 99කින් ට් තෙවැනි කියවීම පාර්ලිමේන්තුවේදී වැඩිමහල් අනුමැතියකින් සම්මත වෙයි"
-    },
-    {
-      "url_hash": "29587d9a57ba2220",
-      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057172/malaysian-woman-arrested-at-bia-with-cannabis-worth-rs-174m",
-      "title": "Malaysian Woman Arrested at BIA with Cannabis Worth Rs.174M",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T08:31:07.795150+05:30"
-    },
-    {
-      "url_hash": "b9ddaa8ec75816fe",
-      "url": "https://www.newswire.lk/2026/12/15/heavy-showers-above-50-mm-expected-in-several-areas-marine-advisory-remains-in-effect",
-      "title": "Heavy showers above 50 mm expected in several areas; marine advisory remains in effect",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T08:45:51.878842+05:30"
-    },
-    {
       "url_hash": "bf5f36a7bff2d072",
       "url": "https://dailynews.lk/2026/12/15/breaking-news/1057181/ferrari-announces-resignation-of-fred-vasseur-as-team-principal",
       "title": "Ferrari announces resignation of Fred Vasseur as Team Principal",
@@ -10967,6 +10945,27 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-21T14:32:52.022900+05:30",
       "card_headline": "ර්කි රාජ්‍යය සමඟ සංචාරක සබඳතා ශක්තිමත් කරමින් ඉස්තාන්බුල් නුවරදී සංචාරක ප්‍රවර්ධන වැඩසටහනක් සාර්ථකව පවත්වයි"
+    },
+    {
+      "url_hash": "e14933a81c4fdf93",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaDdpWmhQQ1owMTFGNzhOZlUwRGtab2dqVUtYOUFWaWFRRFpjbTFrb2E1LWRrenZNeUhoNDhKdDBSSDZST0o3REkyTEhibnNwTTVEWVdZLW5YNzg4MEJ3cmJmdG9UY25FbzBHQVZ0WHpmZWdwRnlhMEtzUWhuVFA2S0sxLXNQYUw2WkdjOC1MRDVUNmc0dmJYclVabFBnaFc5VkNHTA",
+      "title": "Key Bloc in Malaysia's Ruling Alliance Pulls Support from PM Anwar",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-21T14:45:52.373845+05:30"
+    },
+    {
+      "url_hash": "4badc600b989bc9f",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd2JZdmI2ZERiVFZKQ0dNQ1p3a21YUS1raG42OUdCRDY2aEFmWmJtWWJvbHJSQWl2RkEwUUVxS01TMDU0Q2ZSdHVZcmJMM3ZGUGN1TVhnZGNnUHBEbEt0Zk02M1RYd25uUG9aQWl1Sm45by1QWTlRVVBwRVZqMVppbHNaZ0I3ZDVzcXlIaUtMVll0TjZXaExMbnVlSHplWDg",
+      "title": "District Results - Vavuniya",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T14:45:52.391814+05:30"
+    },
+    {
+      "url_hash": "7f80d399584397cc",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTXlmNFFGN1lxV3RlQWlDSVlwb1o4YjNfelczWHplNHFlTGFzblhqZzBIT3Ffb1JjaEhtX1BNQ29ObklZMzloVkhNZ3dYRFNBX19GRDlyVG51bklVQ25uMW9qczgta2V0TG9iS3hqSmVGZXRTdXNRMVZyLWdvZlprZUZB",
+      "title": "Supermoon in Sri Lanka After Eight Years",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-21T14:46:47.027632+05:30"
     }
   ]
 }
