@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d71e6bca08e360da",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN0o3d1pLMlJBckM4eVFnMTNRQ0ROV1k0aDBmbXIzWUJSUmNZR3JtOGZ1MnhQMi1HTV8xVDh0TW9sUEE0ZTlWcmlmSEhqcWh4T0RNQlNFdzlWYk1FNXpMbnlqaFRfTzNFMEl3WmUxYjEzODZ6d3FzWXBpV05Zdk5ZbXRJekZMZmlITlZ0M3V6OEpNb0RnMUNxSFlHZXBCTW8tQ0d2VFc2dnBacmZPemxOYmdIZkR3Zmp6WFRtOA",
-      "title": "HelpAge celebrates X’ mas tree lighting ceremony with elders",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-15T11:45:46.972748+05:30"
-    },
-    {
-      "url_hash": "e7fbd241b8e54d34",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeC1rSkVUbWp6ZEI5ckRzTm9BcWJlMmNvdGtFc3pTMGpDcHN6dXQxMS1veTBlVVhVc19wZ0MtUHhjNjVJTkg3eXFfaF95XzEyWUdaclVrTVJTOUd3Y0d2eXV5Nk1XdXd2bFdJLUNfbmxKRFYwNXVfQ3daWUFRTlFlZ3FjRXBXcTNzckUtMGk1NjR6c091NnQ2V1dKNWdLMFp4el9fYmJnSlpfWmlhWjVXeko0cFkxRmc",
-      "title": "Beyond managing people: A Practical perspective from RDB bank",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-15T11:45:46.986597+05:30"
-    },
-    {
-      "url_hash": "98700d928641a608",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGFwZXZlRlZtLWNFVmkxX09IWjBuWTBzMGMyUHVUeW5YSVZIZWU2TDVMSzN0RExvSUljMTFOcXN5QUZlUnBMS1JPWnpsQXBZN2Rmd3NHd3VLbThzRGZoUjNtSmhLeTFHNHVoM2JkV0dkbk5wN3dXbjN4VUtBMWd6RXRRSHllZkd0ZURwak9QVDBpaXlUNGdhTXhtZDBGV3ZQVWV4azAxSEphUQ",
-      "title": "Gateway Kandy set off to flying start in U-17 Cricket",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-15T11:45:47.000350+05:30"
-    },
-    {
-      "url_hash": "fa60955672584899",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdjlrQjBMend0TUdJZ2JPTWZ0OUppNnlXRlZLOHUzME91SFpqZmZ3LUhnMHVVWFBXT3ZLNng0SGo4M2daQjhLQzlYMkdYbTNseFJXS2VFUy1LZy03NlNJY0R5akpFU3RkSkRYTURpaVF0blpoUl84THBMWHJiV1FvMjVNWlJuaDc4bmtLS1otSUU4M2Y0N0JGaFFxdDVVV29BUW8zTWdQSHhnNzJiLUd5eEpfT1A",
-      "title": "Sri Lanka President backs Central Bank’s independence citing political interference",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-15T11:46:03.041616+05:30",
-      "card_headline": "දේශපාලන බලපෑම්වලින් ආරක්ෂා වීමට Central Bank ස්වාධීනත්වය අත්‍යවශ්‍යයි කියා ජනපති පවසයි"
-    },
-    {
       "url_hash": "a188bcef54e3a415",
       "url": "https://www.newswire.lk/business/prime-lands-residencies-plc-sets-the-gold-standard-at-tags-2026",
       "title": "Prime Lands Residencies PLC Sets the Gold Standard at TAGS 2026",
@@ -10963,6 +10934,35 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T18:53:12.664536+05:30",
       "card_headline": "පැල්මඩුල්ල මිතුරු මිතුරෝ මධ්‍යස්ථානයට ගිය ජනපති පුනරුත්ථාපන තරුණයන් හමුවෙයි"
+    },
+    {
+      "url_hash": "65dcd0ffc9ef989b",
+      "url": "https://www.newswire.lk/2026/12/21/special-train-services-announced-for-christmas-and-year-end-holidays",
+      "title": "Special train services announced for Christmas and year-end holidays",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T19:00:52.263069+05:30"
+    },
+    {
+      "url_hash": "3dd15391d55c88f7",
+      "url": "https://hiru.lk/H260fQ",
+      "title": "අමෙරිකාවේ නව AI චිප් සීමාවලට එරෙහිව දැඩි පියවර ගන්නා බවට චීනයෙන් අනතුරු ඇඟවීම්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T19:00:52.273764+05:30"
+    },
+    {
+      "url_hash": "331f6226f60203ed",
+      "url": "https://hiru.lk/84GmPT",
+      "title": "සාජාහි මාරක රිය අනතුරක් – 12ක් මරුට, 31කට තුවාල",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T19:00:52.284378+05:30"
+    },
+    {
+      "url_hash": "597b7199f88c142e",
+      "url": "https://www.newswire.lk/2026/12/21/pavan-rathnayake-receives-special-gift-from-childhood-idol-virat-kohli",
+      "title": "Pavan Rathnayake receives special gift from childhood idol Virat Kohli",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T19:01:16.241366+05:30",
+      "card_headline": "විශාලතම විරයාගෙන් පවනට ලැබුණු අගනා තෑග්ග: අත්සන් කළ ජර්සියක් සමඟ විශේෂ පණිවිඩයක්"
     }
   ]
 }
