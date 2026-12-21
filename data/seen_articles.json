@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "151df5916f27d43e",
-      "url": "https://dailynews.lk/2026/12/15/business/1057070/call-for-stronger-trust-sustainability-reporting-to-support-sls-economic-progress",
-      "title": "Call for stronger trust, sustainability reporting to support SL’s economic progress",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T02:00:53.216164+05:30"
-    },
-    {
-      "url_hash": "be4c896801c7fd59",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbDdaQVI3LUpLLWdMUnUxWDNnSFFpM2I5czBKMjY5S1ZONm1SWkFQVGhJdWVFd0Ftb0c5Y09BNVR3YXhRZUw3U0xPbUFNOG5tRWtXQ0ZrSVZzTkRDZ3NDY3NLQk82NkxUN3hMRTBnRU1jaDRCZGRqY05sS0huR1J3eU5vMUxhcUZGRnhyR0N5SkZaeERMSk9F",
-      "title": "Kusal, Pavan outshine Rohit, Kohli in famous Sri Lankan win",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T03:00:50.724911+05:30"
-    },
-    {
       "url_hash": "651b7fbb9276680e",
       "url": "https://www.cricinfo.com/ci/content/story/1563717.html",
       "title": "Fernando, Wanuja help SL A stay unbeaten",
@@ -10956,6 +10942,20 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T10:16:09.910399+05:30",
       "card_headline": "ලංකාවේ ප්‍රදේශ රැසක වාතයේ ගුණාත්මකභාවය පහළට: මධ්‍යම පරිසර අධිකාරියෙන් විශේෂ නිවේදනයක්"
+    },
+    {
+      "url_hash": "c7ef0653cb7df63a",
+      "url": "https://www.newswire.lk/2026/12/21/second-and-third-generation-sri-lankan-youth-living-overseas-meet-pm",
+      "title": "Second- and third-generation Sri Lankan youth living overseas meet PM",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T10:30:48.754902+05:30"
+    },
+    {
+      "url_hash": "e96df3635e7f830f",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMlpERUxYeTFURHhEdlVncXFrVkZkQzFLMXV4OF8yNFlSVkpnQ2N3NjA5aFl2b0pmcVVENzBGdTNUcng5RGVtdkdua0xTWkRkanNwRW5aSW44aGh5WmliTXJzaDR4X1hSZXB1OHplazlJR1E2WEtPZnItQzlIZVFoWWRXYldfN20zMVdRWXpoNjZzR3VZMUlhVXUtYTJHeThNd3pCOFl5WUpLaEtSZjhtOUZSMDdEcUVtTXlnakN1UGtNQUVZV2ZKS245RzQ4cmdKTDN4UjlfVFVnTG9CVFBLcVZyd3kyMzRLZG9SM0NxV3VlU1MzMWliUWRqbmxyNmZGR0JZZC1YYnFtblBl",
+      "title": "Sri Lanka: Assessment of Flooded Areas in the Villu System Using Drone-Based Data for Flood Mitigation Planning and Solutions - Technical Report (December 2026)",
+      "source_name": "ReliefWeb",
+      "seen_at": "2026-12-21T10:30:58.066798+05:30"
     }
   ]
 }
