@@ -1,72 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f2fa8db285da1a8b",
-      "url": "https://hiru.lk/JS59Tr",
-      "title": "වැඩ තහනම් PC, IPට ඇඳ හෙට්ටිවීදියේ රන් භාණ්ඩ නිශ්පාදනාගාරයකට ඇතුළු වී පවුම් 70ක් කොල්ලකයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T08:46:12.587655+05:30",
-      "card_headline": "IP ලෙස වෙස්ගත් වැඩතහනම් PC හෙට්ටිවීදියේ රන් පවුම් 70ක් කොල්ලකයි"
-    },
-    {
-      "url_hash": "b38bb67fb31730dc",
-      "url": "https://hiru.lk/njd7S2",
-      "title": "මිරිස් සහ කහ කුඩු මිල තවත් ඉහළට - ඇතැම් වෙළෙඳුන්ගෙන් කූට ජාවාරමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T08:46:17.830910+05:30"
-    },
-    {
-      "url_hash": "9d5bb0ec2d1ed601",
-      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057175/matara-life-cities-development-programme-to-launch-today",
-      "title": "Matara ‘LIFE Cities’ Development Programme to Launch Today",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T08:46:27.352988+05:30",
-      "card_headline": "මාතර නගරය නවීකරණය කරන 'LIFE Cities' සංවර්ධන ව්‍යාපෘතිය අද සිට ක්‍රියාත්මකයි"
-    },
-    {
-      "url_hash": "b1c9235f9fa7b98f",
-      "url": "https://hiru.lk/c0Qyb8",
-      "title": "ගෝලීය පාලනයේදී සාමුහිකව කටයුතු කිරීම වැදගත් - G20 නායක සමුළුවේදී චීන ජනපති",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T09:00:48.661110+05:30"
-    },
-    {
-      "url_hash": "4c1e35c1cc136324",
-      "url": "https://www.newswire.lk/2026/12/15/unidentified-womans-body-found-in-mahaweli-river",
-      "title": "Unidentified woman’s body found in Mahaweli River",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T09:01:40.138413+05:30",
-      "card_headline": "පල්ලෙකැලේ නත්තාරම්පොත මහවැලි ගඟේ තිබී හඳුනානොගත් කාන්තා මළසිරුරක් හමුවෙයි"
-    },
-    {
-      "url_hash": "4d58b7c9d8deb4d8",
-      "url": "https://www.newswire.lk/2026/12/15/over-17-kg-of-kush-seized-at-bia-malaysian-woman-arrested",
-      "title": "Over 17 kg of Kush seized at BIA, Malaysian woman arrested",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T09:01:42.199926+05:30"
-    },
-    {
-      "url_hash": "a1aaecc73fa3c2a6",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEVSdURha25tZ2VoTFJkeDFFZVlkMDhWTzFFenlzUURlTVJPTlRnTnZSQkV5UGxLXy1zT1YtMmN2Z0N2LVVaMUhrT0RSMnZMYnNWRUdyMEFkZkJWRkZ3XzNqTmUxaXRlbnprZXgwazdHRGF5MUVGUnRVc20wWVpwUHJnTDU1YmVqWVVDRkxvWG02cTRWT3VIZzZuUktQY2wx",
-      "title": "District Results - Ratnapura",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T09:15:49.755559+05:30"
-    },
-    {
-      "url_hash": "dd45177cadd9967a",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaZkZMVmd5SEwyMHlIOTJJcUp1ZmVDRHdiMzR5YnBjei1NeDA0aUZ2aFFWVDFYSEJtQkxoMWk3aXBjWkRBd1ZR",
-      "title": "Sri Lanka Sinhala Breaking News Headlines Current Political News Sri lanka",
-      "source_name": "Ada.lk",
-      "seen_at": "2026-12-15T09:15:49.771054+05:30"
-    },
-    {
-      "url_hash": "575090406b3432de",
-      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057183/mitchell-marsh-becomes-the-highest-paid-player-in-psl-history",
-      "title": "Mitchell Marsh becomes the highest paid player in PSL history",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T09:15:49.786059+05:30"
-    },
-    {
       "url_hash": "3c2f9c8f91e6a5f2",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU25sNkxzQjJDNFdNdzJTWTNhell0Y0hEUWs0dlZXd0Nlc0xPOE5xMGxKR3FQWmF2aFFPaUlNcGhjYW9IXy1kd0VqNXZmdHVSbkdxV05EaFU0NkxILWdUVzdsNm9UWjZ1S24weWVGR1YtdTV3dlRsZkIzSk83cmgtX3p2VV93QUpjcDd0MlFraWJGUU1sVFM2WFplTHhnWVdSYXA4R1l0ZXFrWndCcXZSN2ZvZ3A1ODVTNFoycFUzU3FxNXVHTFZSVEpPbUdDTTZtb3FaeXB5V0RtcGNyajZvNQ",
       "title": "Sri Lanka Promotes Ceylon Tea and Sri Lanka Expo 2027 at Ethiopia Investment and Business Forum in Addis Ababa",
@@ -10967,6 +10901,72 @@
       "source_name": "TradingView",
       "seen_at": "2026-12-21T15:08:16.103295+05:30",
       "card_headline": "නොවැම්බර් මාසයේදී ශ්‍රී ලංකාවේ පාරිභෝගික මිල උද්ධමනය 9.8% දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "a62e2ef5ae3a1593",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5ejRPMVZSUGY4MWNEV08xTzVuUTNnSlRBb0NDSW5Md3U4ZGxXWWh4Vm95QUJJQmRLWTRKcHFJbUNhazZJNUpj",
+      "title": "Sri Lanka’s inflation surges to 9.8% in November",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T15:45:50.657928+05:30"
+    },
+    {
+      "url_hash": "4095157aefb58a7a",
+      "url": "https://www.newswire.lk/2026/12/21/sajith-meets-singapores-ex-foreign-minister-on-foreign-policy-and-growth",
+      "title": "Sajith meets Singapore’s Ex Foreign Minister on foreign policy and growth",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T15:45:50.689287+05:30"
+    },
+    {
+      "url_hash": "5344e18f946b4813",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORkVnY3ZPc2pqZnBWRkhOMTNIWjdUMFd2WTRDOEowY0lrR0xUalBHY21mTlRpVjBaY0dmYmpDSXhJaEd6bTQtN0tycEtpdk5paVpfX0Q1ZlZQaGFDOG5Ic1VPUGs1RWVscXRKWlA5NEZ4VUZWY2Rka0tJWmdHazhPbjhtRnAyb1JrUkd3NTRKSDlXUkJoeUNGRQ",
+      "title": "Secondary Bond market yields drop week on week",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-21T15:45:50.706265+05:30"
+    },
+    {
+      "url_hash": "b934645a46cf09c3",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGR1SEFyQ2xydU1yeHFKRTgxWGVobU4xSElEc0xEUERSMnZPMTdma0lpb01OZm9GTkZ2NzRfWEhKeDdIQUhJczhKbG9yM29sMG1XVUhlRG85NnZWYVBVMU92RkNaS3p3WG5ETTVFMUxzQW5Mb3EzbnJjMFQ3V0FQeDhiOVBxRGJsdDl5OUVPRU1kck91WGZ3UkZ6eVhTbkNaRkJVWFFKSnNvNWxUTWl0RktoWmFDTlloVVA4dmhSMkFVdw",
+      "title": "UNICEF India Ambassador Ayushmann Khurrana Speaks for Every Child at Rotary Institute South Asia '26",
+      "source_name": "Unicef",
+      "seen_at": "2026-12-21T15:45:50.723006+05:30"
+    },
+    {
+      "url_hash": "37578eeb99cc7ff4",
+      "url": "https://www.newswire.lk/2026/12/21/emotional-courtroom-moment-as-man-freed-after-16-years-for-a-crime-he-did-not-commit",
+      "title": "Emotional courtroom moment as man freed after 16 years for a crime he did not commit",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T15:45:50.739513+05:30"
+    },
+    {
+      "url_hash": "6f12a005f623f9cc",
+      "url": "https://www.newswire.lk/2026/12/21/sri-lankas-oldest-degree-awarded-after-eight-year-gap",
+      "title": "Sri Lanka’s oldest degree awarded after eight-year gap",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T15:45:50.779201+05:30"
+    },
+    {
+      "url_hash": "ce3de085e36b6598",
+      "url": "https://hiru.lk/d9rAjS",
+      "title": "බෙංගාල බොක්කේ අඩු පීඩන කලාපය ඉදිරි පැය 24 තුළ පීඩන අවපාතයක් දක්වා වර්ධනය වන ලකුණු",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T15:54:34.056053+05:30",
+      "card_headline": "බෙංගාල බොක්කේ අඩු පීඩන කලාපය ඉදිරි පැය 24 තුළ පීඩන අවපාතයක් බවට පත්වෙයි"
+    },
+    {
+      "url_hash": "bbe9dd7c399a8378",
+      "url": "https://www.newswire.lk/2026/12/21/etc-service-expanded-to-kadawatha-interchange-to-ease-traffic",
+      "title": "ETC service expanded to Kadawatha Interchange to ease traffic",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T15:57:29.730497+05:30",
+      "card_headline": "අධිවේගී රථවාහන තදබදය අවම කිරීමට ETC ගෙවීම් පහසුකම කඩවත අන්තර් හුවමාරුවටත්"
+    },
+    {
+      "url_hash": "02b9caa04ed4701f",
+      "url": "https://dailynews.lk/2026/12/21/local/1058489/oriental-pandit-degrees-awarded-after-eight-year-gap",
+      "title": "Oriental Pandit degrees awarded after eight-year gap",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-21T16:00:27.641178+05:30",
+      "card_headline": "වසර 8කට පසු ප්‍රාචීන පණ්ඩිත උපාධි ප්‍රදානය ජනපති ප්‍රධානත්වයෙන් BMICH හිදී"
     }
   ]
 }
