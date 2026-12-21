@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "63cf061fe60f74a7",
-      "url": "https://hiru.lk/t7bRRM",
-      "title": "කෘත්‍රිම බුද්ධි මාදිලි ක්‍රියාත්මක වන ආකාරය අපිත් සම්පූර්ණයෙන් දන්නේ නැහැ – Anthropic ප්‍රධානියා කියයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T12:15:47.183567+05:30"
-    },
-    {
-      "url_hash": "32514f4d75be036a",
-      "url": "https://hiru.lk/bZ4vLT",
-      "title": "පැතුම් නිස්සංකට ඩොලර් මිලියන 1.2ක PSL ගිවිසුමක් – IPL වෙන්දේසියටත් එක්වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T12:31:09.569208+05:30"
-    },
-    {
-      "url_hash": "8bbe7c3dfc1e4026",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzhMb3BXYVd1UW9sYy1zSWJvZ2w1a1daSVpYMFJqMlZOcm9NeTVzT3RHQnJvN1l2U0d2RXgtQzZ3TW10SUtOVFAxZVd0czJxSGk3dnpVdzFtLUlZS0ttYjU2V3hVczY2VlczdlFqNDZ5TjFBcHhfTFdfN3B6MzY4RnlQcVFfVDM4YlROQkhBWFhpNEZDcTJ0YktMY0lMTm1jb0ZkNDhHYTJrQ0RENnlEWU9iV0NOZw",
-      "title": "Beyond price: Building global trust in Sri Lankan rubber products | Daily FT - newspaper",
-      "source_name": "Magzter",
-      "seen_at": "2026-12-15T12:45:44.129416+05:30"
-    },
-    {
-      "url_hash": "070168c856a705bb",
-      "url": "https://hiru.lk/Md5Ws9",
-      "title": "මිචෙල් මාෂ්ට PSL ඉතිහාසයේ වාර්තාගත ඩොලර් මිලියන 8.4ක ගිවිසුමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T12:45:44.203492+05:30"
-    },
-    {
       "url_hash": "f0619a36fa7e87f7",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04Zy1kZUxPVEQ5VnpDLThFYW1qS1JkRHEySWVJTm1jTjJORFNyUXpmWlhFY3dUMVkxdHc1S1dYVHRoU3Jmdl9N",
       "title": "Krrish Case: Namal Rajapaksa and Janaki Siriwardena further remanded",
@@ -10966,6 +10938,35 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-21T19:47:26.401883+05:30",
       "card_headline": "වාහනවල නත්තල් සැරසිලි සවිකිරීමෙන් රිය අනතුරු වැඩිවිය හැකි බවට පොලිසියෙන් දැඩි අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "250980fb322ca145",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
+      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T20:16:19.524803+05:30"
+    },
+    {
+      "url_hash": "b39c4578237f4ba3",
+      "url": "https://www.newswire.lk/2026/12/21/india-offers-free-30-day-tourist-visas-to-all-11-asean-countries",
+      "title": "India offers free 30-day tourist visas to all 11 ASEAN countries",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T20:16:19.537119+05:30"
+    },
+    {
+      "url_hash": "c972806a41dcd722",
+      "url": "https://www.newswire.lk/2026/12/21/major-storm-threatens-christmas-travel-across-us",
+      "title": "Major storm threatens Christmas travel across US",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T20:16:19.549533+05:30"
+    },
+    {
+      "url_hash": "cb2bbf6013a7234f",
+      "url": "https://hiru.lk/0Pq3zS",
+      "title": "ත්‍රිකුණාමල වරායේ ආදායම රුපියල් මිලියන 3,280 දක්වා ඉහළට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T20:22:34.094988+05:30",
+      "card_headline": "ප්‍රවාහන වර්ධනයත් සමඟ ත්‍රිකුණාමල වරායේ ආදායම රුපියල් මිලියන 3,280 දක්වා ඉහළට"
     }
   ]
 }
