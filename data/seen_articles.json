@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b82b9528a5d5be93",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbTdMd3VRYXk1djByS2V6R3hnTENobzN0X3cxS2Iwbk1jcTIyNVEyUGl3akNNX1hHclM2OXJGSnFlZ25nVl8wX0FGMUQ4c21DeWhmYkM0eW1obFFueFNDRnhWWUhOaG9BMTQyanF0ZlozcTR6bEllb2c4ZEJDNXRTSHY4d3VDSTJtUFJHYnp0TExLekNzM3V6bmIxQVIzSVNfVExmWEs5UkNScGN4X3c",
-      "title": "Softlogic Life’s breast cancer awareness campaign",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-15T12:00:46.617872+05:30"
-    },
-    {
       "url_hash": "de0ab19c4e1e261b",
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5qZG9mME04V2NkOHZYekhFYmdEWWQ0UXRRdW5ydWtVWFNqcWdTSmQwTzRmbUNfVVFjaUdHMWMwbw",
       "title": "Daily FT",
@@ -10964,6 +10957,13 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-21T19:16:24.135600+05:30",
       "card_headline": "පැල්මඩුල්ල පුනරුත්ථාපන මධ්‍යස්ථානයේ සංචාරයකින් පසු තරුණයින් 125ක් හමුවෙයි"
+    },
+    {
+      "url_hash": "cadf30748596fce0",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnFnNk5GTVJObXpMMWRUUUV0eTBiV1pKQlhIazdWN1g5ODloOVYxRmhEYV9xWnBRZ2VaX09pbmJ4YlJXU2UtRDJXYWdhSC1UYTlTMko2NGpuMDZVbXJLSzBFWjVyMjQ0NUNOb1JvQmNtNnRhVnBMVG9iRUhZT1o3ME4wSTFNaERLc2g2OWFfbVdfWmVOYS1nSA",
+      "title": "Brit trapped in Sri Lanka after sharing videos speaks from 'hiding'",
+      "source_name": "Daily Mail",
+      "seen_at": "2026-12-21T19:30:51.847540+05:30"
     }
   ]
 }
