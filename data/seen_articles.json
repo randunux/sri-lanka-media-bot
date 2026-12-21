@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a7ea6d2b52515f2e",
-      "url": "https://hiru.lk/Rn3KqS",
-      "title": "වොරන් බෆට්ගේ අවසන් කැමැත්ත හෙළිවෙයි – බිරිඳට ඩොලර් මිලියන 100ක්, දරුවන්ට මිලියන 20 බැගින්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T06:45:52.761578+05:30"
-    },
-    {
-      "url_hash": "e0d11eba696fabf6",
-      "url": "https://www.newswire.lk/2026/12/15/thai-national-killed-after-being-hit-by-train-near-wellawatte",
-      "title": "Thai national killed after being hit by train near Wellawatte",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T06:46:03.835381+05:30",
-      "card_headline": "වැල්ලවත්ත දුම්රියපළ අසලදී දුම්රියට යට වී තායි ජාතිකයෙකු ජීවිතක්ෂයට"
-    },
-    {
-      "url_hash": "f02e66a9cac5933a",
-      "url": "https://hiru.lk/G6McJ0",
-      "title": "රු. මි. 170ක් වටිනා මත්ද්‍රව්‍ය කිලෝ 17ක් අඩංගු පැකට් 30ක් සමග මැලේසියානු තරුණියක් කටුනායක ගුවන් තොටුපළේදී අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T07:01:35.910077+05:30",
-      "card_headline": "රුපියල් මිලියන 170ක මත්ද්‍රව්‍ය සමඟ මැලේසියානු තරුණියක් කටුනායකදී අත්අඩංගුවට"
-    },
-    {
       "url_hash": "c951c8b6ac4031be",
       "url": "https://hiru.lk/1BRBmK",
       "title": "G20 සමුළුවේදී අමෙරිකාව සහ ඉන්දියාව අතර වෙළෙඳ ගිවිසුමක් – ඩොලර් බිලියන 500ක භාණ්ඩ මිලදී ගැනීමට ඉන්දියාව එකඟ වෙයි",
@@ -10967,6 +10944,28 @@
       "source_name": "Lanka Business Online (Business)",
       "seen_at": "2026-12-21T13:16:18.339605+05:30",
       "card_headline": "මහජන පෞද්ගලික හවුල්කාරිත්ව පනත් කෙටුම්පතට එරෙහිව TISL ආයතනය ශ්‍රේෂ්ඨාධිකරණයට"
+    },
+    {
+      "url_hash": "6b681afeffdab2ff",
+      "url": "https://www.newswire.lk/2026/12/21/cbsl-rates-today-rupee-steady-against-us-dollar",
+      "title": "CBSL rates today: Rupee steady against US Dollar",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T13:30:44.842208+05:30"
+    },
+    {
+      "url_hash": "2d3ca1f8e31ff465",
+      "url": "https://www.newswire.lk/business/munchee-surprises-over-1000-families-by-paying-their-festive-shopping-bills",
+      "title": "Munchee surprises over 1,000 families by paying their festive shopping bills",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T13:30:44.854428+05:30"
+    },
+    {
+      "url_hash": "25a7e89d27fe939a",
+      "url": "https://dailynews.lk/2026/12/21/breaking-news/1058485/media-groups-urge-full-probe-into-armed-attack-on-senior-journalist-hana-ibrahims-home",
+      "title": "Media groups urge full probe into armed attack on senior journalist Hana Ibrahim’s home",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-21T13:31:16.406501+05:30",
+      "card_headline": "ජ්‍යෙෂ්ඨ මාධ්‍යවේදී හනා ඉබ්‍රාහිම්ගේ නිවසට එල්ල වූ සන්නද්ධ ප්‍රහාරය ගැන විමර්ශනයක් ඉල්ලයි"
     }
   ]
 }
