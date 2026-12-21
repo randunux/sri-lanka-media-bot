@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "17fcd492d89367c6",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORUt1T3NielQyMHNTSk82WVl4Q3RKNVUza2t3U0ROemlDdXFKSExhdzRQZ1RKUEFHWFJlek8wMzJZTnFScVZaaElhSFFSWWo0ZVBaZkJpQ3pBem5hNm9SdmZGSlFTMnVMSnB1YlhCRWVVZVhGMWtsMTh0bHB4Q0FpMHJkd096NXhPX1BLM2Q4ZjU5ekhTRklFVi02bDlEbTkzOFVHNUhvNkJaMWhMTjVZ",
-      "title": "Malaysian woman’s missing iPhone 16 Pro Max turns up in Sri Lanka",
-      "source_name": "The Vibes",
-      "seen_at": "2026-12-15T14:00:46.960274+05:30"
-    },
-    {
       "url_hash": "30e03f0cae0abe97",
       "url": "https://www.cricinfo.com/ci/content/story/1567068.html",
       "title": "India look to restore normalcy as Sri Lanka eye milestone win",
@@ -10966,6 +10959,14 @@
       "title": "පුනරුත්ථාපනය ලබන තරුණයින් හමුවීමට ජනපති පැල්මඩුල්ලට",
       "source_name": "Hiru News",
       "seen_at": "2026-12-21T23:01:25.288353+05:30"
+    },
+    {
+      "url_hash": "0843887d4b11314e",
+      "url": "https://hiru.lk/Thps18",
+      "title": "වසර 13ක් පුරා බිරිඳට සිදුකළ බිහිසුණු අපරාධය – සැමියාට ජීවිතාන්ත සිරදඬුවම්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T00:01:11.393785+05:30",
+      "card_headline": "වසර 13ක් බිරිඳට වධ දුන් සැමියාට ජීවිතාන්ත සිරදඬුවම් හිමිවේ"
     }
   ]
 }
