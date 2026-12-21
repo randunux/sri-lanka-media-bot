@@ -1,59 +1,5 @@
 {
   "drafts": {
-    "3316a1f6": {
-      "page": "voj",
-      "title": "'Angoda Bawantha' arrested with over 200g of heroin in Nugegoda",
-      "summary": "'Angoda Bawantha' arrested with over 200g of heroin in Nugegoda Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "law",
-      "color_preset": "default",
-      "card_headline": "නුගේගොඩදී **හෙරොයින් ග්‍රෑම් 200ක්** සමඟ සංවිධානාත්මක ජාවාරම්කාර 'අංගොඩ බාවන්ත' අත්අඩංගුවට",
-      "facebook_post": "නුගේගොඩ ප්‍රදේශයේදී සිදුකළ විශේෂ වැටලීමකදී හෙරොයින් ග්‍රෑම් 200කට අධික ප්‍රමාණයක් සමඟ 'අංගොඩ බාවන්ත' නමැති සංවිධානාත්මක අපරාධකරු පොලිස් අත්අඩංගුවට ගෙන තිබේ. බස්නාහිර පළාත් දකුණු දිසාව භාර දූෂණ මර්දන ඒකකයේ නිලධාරීන්ට ලැබුණු විශේෂ තොරතුරකට අනුව මෙම වැටලීම සිදු කර ඇත.\n\nඅත්අඩංගුවට ගන්නා අවස්ථාවේදී සැකකරු ළඟ තිබී සොයාගත් හෙරොයින් තොගයේ වටිනාකම රුපියල් ලක්ෂ ගණනක් වන බව පොලිසිය පවසයි. සිද්ධිය සම්බන්ධයෙන් අදාළ සැකකරුගෙන් වැඩිදුර ප්‍රශ්න කිරීම් සිදුකරන අතර, ඔහු නුගේගොඩ මහේස්ත්‍රාත් අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිතය.",
-      "caption": "නුගේගොඩ ප්‍රදේශයේදී සිදුකළ විශේෂ වැටලීමකදී හෙරොයින් ග්‍රෑම් 200කට අධික ප්‍රමාණයක් සමඟ 'අංගොඩ බාවන්ත' නමැති සංවිධානාත්මක අපරාධකරු පොලිස් අත්අඩංගුවට ගෙන තිබේ. බස්නාහිර පළාත් දකුණු දිසාව භාර දූෂණ මර්දන ඒකකයේ නිලධාරීන්ට ලැබුණු විශේෂ තොරතුරකට අනුව මෙම වැටලීම සිදු කර ඇත.\n\nඅත්අඩංගුවට ගන්නා අවස්ථාවේදී සැකකරු ළඟ තිබී සොයාගත් හෙරොයින් තොගයේ වටිනාකම රුපියල් ලක්ෂ ගණනක් වන බව පොලිසිය පවසයි. සිද්ධිය සම්බන්ධයෙන් අදාළ සැකකරුගෙන් වැඩිදුර ප්‍රශ්න කිරීම් සිදුකරන අතර, ඔහු නුගේගොඩ මහේස්ත්‍රාත් අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිතය.\n\n#AngodaBawantha #DrugRaidLK #NugegodaPolice #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://upload.wikimedia.org/wikipedia/commons/d/de/Pol.sri_lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/The_Kingsbury_Hotel.JPG/1280px-The_Kingsbury_Hotel.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kurunduwatta%2C_Colombo%2C_Sri_Lanka_-_panoramio_%289%29.jpg/1280px-Kurunduwatta%2C_Colombo%2C_Sri_Lanka_-_panoramio_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka Police",
-      "unsplash_query": "police arrest drugs",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "3316a1f6",
-      "created_at": "2026-12-20T13:33:44.569755+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1875,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACB1NrJ4vicpPZMdByylqk3FQig59NjQAC9R1rGzajQVUvWg1g9J5oEgEAAwIAA3cAAz0E",
-      "text_message_id": 1876
-    },
-    "8bbc0b20": {
-      "page": "voj",
-      "title": "Heavy rainfall above 100 mm expected in parts of the island",
-      "summary": "Heavy rainfall above 100 mm expected in parts of the island Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "weather",
-      "color_preset": "breaking",
-      "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට මිලිමීටර් **100 ඉක්මන් වැසි** සහ තද සුළං",
-      "facebook_post": "දිවයිනේ ප්‍රදේශ රැසකට මිලිමීටර් 100 ඉක්මවූ තද වැසි සහ තද සුළං තත්ත්වයක් අපේක්ෂා කරන බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි. පවතින වැසි සහිත කාලගුණ තත්ත්වය හේතුවෙන් පහත් බිම් ප්‍රදේශවල ජනතාවට සහ ගමනාගමන කටයුතුවල නිරත වන රියදුරන්ට අවධානයෙන් පසුවන ලෙස බලධාරීන් දැනුම් දී සිටී.\n\nඇතැම් ප්‍රදේශවලට හදිසි ගංවතුර තත්ත්වයන් ඇති විය හැකි බැවින් ජල ධාරා අසල සහ කඳුකර ප්‍රදේශවල ජීවත් වන ජනතාව දැඩි විමසිල්ලෙන් සිටිය යුතු බව ආපදා කළමනාකරණ මධ්‍යස්ථානය අවධාරණය කරයි.",
-      "caption": "දිවයිනේ ප්‍රදේශ රැසකට මිලිමීටර් 100 ඉක්මවූ තද වැසි සහ තද සුළං තත්ත්වයක් අපේක්ෂා කරන බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි. පවතින වැසි සහිත කාලගුණ තත්ත්වය හේතුවෙන් පහත් බිම් ප්‍රදේශවල ජනතාවට සහ ගමනාගමන කටයුතුවල නිරත වන රියදුරන්ට අවධානයෙන් පසුවන ලෙස බලධාරීන් දැනුම් දී සිටී.\n\nඇතැම් ප්‍රදේශවලට හදිසි ගංවතුර තත්ත්වයන් ඇති විය හැකි බැවින් ජල ධාරා අසල සහ කඳුකර ප්‍රදේශවල ජීවත් වන ජනතාව දැඩි විමසිල්ලෙන් සිටිය යුතු බව ආපදා කළමනාකරණ මධ්‍යස්ථානය අවධාරණය කරයි.\n\n#SriLankaWeather #HeavyRain #RedAlert #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tamil_Nadu_from_Space_%28Courtesy-_NASA%29.jpg/1280px-Tamil_Nadu_from_Space_%28Courtesy-_NASA%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/COWVR%2C_TEMPEST_Track_Tropical_Cyclone_Mandous_%28PIA25565%29.jpg/1280px-COWVR%2C_TEMPEST_Track_Tropical_Cyclone_Mandous_%28PIA25565%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka rain weather",
-      "unsplash_query": "heavy rain storm",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "අධික වර්ෂාව සහ ආපදා අවදානම හේතුවෙන් දෛනික ජීවිතයට සහ ආරක්ෂාවට සිදුවන බලපෑම.",
-      "draft_id": "8bbc0b20",
-      "created_at": "2026-12-20T13:34:08.686335+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 1877,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACB1VrJ4v5rk5PHM9Fm_btk9tz5CSBdwAC9h1rGzajQVVUlF15OPkxKwEAAwIAA3cAAz0E",
-      "text_message_id": 1878
-    },
     "e685833d": {
       "page": "voj",
       "title": "ඉන්දියාව හමුවේ ලැබූ පරාජයෙන් පසු ශ්‍රී ලංකාව එක්දින ශ්‍රේණිගත කිරීම්වල පහළට",
@@ -1615,6 +1561,60 @@
       "photo_message_id": 2005,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACB9VrKLnbwgE4IslRID5R9Y_M0mYfnwAC1RNrGzOFSFUj2Vfwilw19gEAAwIAA3cAAz0E",
       "text_message_id": 2006
+    },
+    "7ec44ace": {
+      "page": "voj",
+      "title": "British woman trapped in Sri Lanka since 2022 Aragalaya protests could return home within days",
+      "summary": "By Newswire Editorial British national Kayleigh Fraser, who has spent four years in hiding in Sri Lanka after documenting the Continue Reading The post British woman trapped in Sri Lanka since 2022 Aragalaya protests could return home within days appeared first on Newswire .",
+      "source_name": "NewsWire (Local)",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "අරගලය වාර්තා කළ බ්‍රිතාන්‍ය ජාතික තරුණියට **රුපියල් 900,000ක දඩයක්** සමඟ රටින් යාමට මඟපෑදේ",
+      "facebook_post": "පසුගිය 2022 අරගල සමයේදී විරෝධතා වීඩියෝ ගත කරමින් මීට වසර හතරකට ආසන්න කාලයක් ශ්‍රී ලංකාව තුළ සැඟවී ජීවත් වූ බ්‍රිතාන්‍ය ජාතික කේලී ෆ්‍රේසර් මහත්මියට යළි සිය රට බලා යාම සඳහා අවස්ථාව උදා වී තිබේ. අධිකරණ ඇමති හරීන් ප්‍රනාන්දු මහතාගේ මැදිහත්වීම මත මෙම යහපත් ප්‍රගතිය අත්ව ඇති බව Daily Mail වාර්තා කරයි.\n\nමෙම වසරේ අගෝස්තු මාසයේදී වීසා බලපත්‍ර අවලංගු වීමෙන් පසු හිස් ආවරණ සහ සැඟවී සිටි 38 හැවිරිදි ෆ්‍රේසර් මහත්මිය, ශ්‍රී ලංකාවෙන් පිටත්ව යාම සඳහා පනවා ඇති රුපියල් 900,000ක අධිකරණ දඩ මුදල ගෙවීමෙන් අනතුරුව අවශ්‍ය ලියකියවිලි සකස් කර දෙන බවට ඇමතිවරයා පොරොන්දු වී ඇති බව සඳහන් කරයි. බ්‍රිතාන්‍ය විදේශ අමාත්‍යාංශයේ සහ නීතිඥ නාගානන්ද කොඩිතුවක්කු මහතාගේ මැදිහත්වීමෙන් සිදුවන මෙම නීතිමය ක්‍රියාවලිය හරහා ඇය නුදුරේදීම ස්කොට්ලන්තය වෙත යාමට අපේක්ෂාවෙන් පසුවෙයි.",
+      "caption": "පසුගිය 2022 අරගල සමයේදී විරෝධතා වීඩියෝ ගත කරමින් මීට වසර හතරකට ආසන්න කාලයක් ශ්‍රී ලංකාව තුළ සැඟවී ජීවත් වූ බ්‍රිතාන්‍ය ජාතික කේලී ෆ්‍රේසර් මහත්මියට යළි සිය රට බලා යාම සඳහා අවස්ථාව උදා වී තිබේ. අධිකරණ ඇමති හරීන් ප්‍රනාන්දු මහතාගේ මැදිහත්වීම මත මෙම යහපත් ප්‍රගතිය අත්ව ඇති බව Daily Mail වාර්තා කරයි.\n\nමෙම වසරේ අගෝස්තු මාසයේදී වීසා බලපත්‍ර අවලංගු වීමෙන් පසු හිස් ආවරණ සහ සැඟවී සිටි 38 හැවිරිදි ෆ්‍රේසර් මහත්මිය, ශ්‍රී ලංකාවෙන් පිටත්ව යාම සඳහා පනවා ඇති රුපියල් 900,000ක අධිකරණ දඩ මුදල ගෙවීමෙන් අනතුරුව අවශ්‍ය ලියකියවිලි සකස් කර දෙන බවට ඇමතිවරයා පොරොන්දු වී ඇති බව සඳහන් කරයි. බ්‍රිතාන්‍ය විදේශ අමාත්‍යාංශයේ සහ නීතිඥ නාගානන්ද කොඩිතුවක්කු මහතාගේ මැදිහත්වීමෙන් සිදුවන මෙම නීතිමය ක්‍රියාවලිය හරහා ඇය නුදුරේදීම ස්කොට්ලන්තය වෙත යාමට අපේක්ෂාවෙන් පසුවෙයි.\n\n#KayleighFraser #AragalayaLK #JusticeMinistryLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://www.newswire.lk/wp-content/uploads/2026/12/Kayleigh-Fraser.jpg",
+        "https://pixabay.com/get/g1f0c71f83fcbfc21a36ccb601838cbc70698f95a4db6f6a2ff9b8c45e586c32f4e9c41c6bf3514516c3410d38f7ea699fa78ab3b8819cdf84aa4c377ca9d2bcb_1280.jpg",
+        "https://pixabay.com/get/g6dfee18449e84383b6c8d04e8c44f23ce39c8c3543abf2c3e139e721a2d3bb14a0b92c87bf5e8f32588ed542d9153897976cfdbfbdadeae1f22b802b3434539e_1280.jpg"
+      ],
+      "person_query": "Harshana Nanayakkara",
+      "topic_query": "Sri Lanka Justice Ministry",
+      "unsplash_query": "passport travel departure airport",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "වසර හතරක් තිස්සේ මෙරට සිරවී සිටි විදේශීය ජාතිකයෙකුගේ මානව හිමිකම් සහ නීතිමය අරගලය පිළිබඳ සංවේදී පුවතකි.",
+      "draft_id": "7ec44ace",
+      "created_at": "2026-12-21T11:16:39.923990+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 2007,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACB9drKL1C_xvO5ZmuEmHQdA7kll8XAgAC3RNrGzOFSFXAp__B0EChAwEAAwIAA3cAAz0E",
+      "text_message_id": 2008
+    },
+    "b4daa4d6": {
+      "page": "voj",
+      "title": "Rohitha Abeygunawardena’s daughter appears before Bribery Commission - Daily Mirror",
+      "summary": "Rohitha Abeygunawardena’s daughter appears before Bribery Commission Daily Mirror - Sri Lanka",
+      "source_name": "Sri Lanka",
+      "category": "politics",
+      "color_preset": "default",
+      "card_headline": "ප්‍රශ්න කිරීම් සඳහා **රෝහිත අබේගුණවර්ධනගේ දියණිය** අල්ලස් කොමිසමට පැමිණෙයි",
+      "facebook_post": "හිටපු අමාත්‍ය රෝහිත අබේගුණවර්ධන මහතාගේ දියණිය විසින් සිදු කරන ලදැයි කියන මූල්‍ය අක්‍රමිකතා සහ වත්කම් සෙවීමේ විමර්ශනයකට අදාළව ඇය අද (19) දින අල්ලස් හෝ දූෂණ චෝදනා විමර්ශන කොමිෂන් සභාව (CIABOC) වෙත පැමිණියාය.\n\nමෙම කැඳවීම සම්බන්ධයෙන් කොමිෂන් සභා ආරංචි මාර්ග සඳහන් කරන්නේ ඇයගේ වත්කම් සහ බැරකම් මෙන්ම ප්‍රකාශිත ආදායම් මාර්ග පිළිබඳව පුළුල් ලෙස ප්‍රශ්න කර ප්‍රකාශ සටහන් කරගැනීම සඳහා මෙම කැඳවීම සිදු කළ බවයි. විමර්ශන කටයුතු අවසන් වීමෙන් අනතුරුව ඉදිරි නීතිමය පියවර ගන්නා බවද එම ආරංචි මාර්ග තහවුරු කළේය.",
+      "caption": "හිටපු අමාත්‍ය රෝහිත අබේගුණවර්ධන මහතාගේ දියණිය විසින් සිදු කරන ලදැයි කියන මූල්‍ය අක්‍රමිකතා සහ වත්කම් සෙවීමේ විමර්ශනයකට අදාළව ඇය අද (19) දින අල්ලස් හෝ දූෂණ චෝදනා විමර්ශන කොමිෂන් සභාව (CIABOC) වෙත පැමිණියාය.\n\nමෙම කැඳවීම සම්බන්ධයෙන් කොමිෂන් සභා ආරංචි මාර්ග සඳහන් කරන්නේ ඇයගේ වත්කම් සහ බැරකම් මෙන්ම ප්‍රකාශිත ආදායම් මාර්ග පිළිබඳව පුළුල් ලෙස ප්‍රශ්න කර ප්‍රකාශ සටහන් කරගැනීම සඳහා මෙම කැඳවීම සිදු කළ බවයි. විමර්ශන කටයුතු අවසන් වීමෙන් අනතුරුව ඉදිරි නීතිමය පියවර ගන්නා බවද එම ආරංචි මාර්ග තහවුරු කළේය.\n\n#RohithaAbeygunawardena #CIABOC #SriLankaPolitics #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://pixabay.com/get/g92ec7272a0e1b7a535ca6fdda0b26bd45e65c8be768e56b9e00d2365bb2b054be39bd7cf2faf5df42593c536789fc50e77ef84a7eacd48fd514ebd1349661c36_1280.jpg",
+        "https://pixabay.com/get/geabbeb8156095a54822c3cdf5a975461c5eae9c88e670f56a6542f3102a5eefdd4c6c2948ec1622b74c0183c2e83c574ad4e5aaa698051f5302c7cbd89724296_1280.png",
+        "https://pixabay.com/get/ga693bf68e54d779bd7fc2f77666213aac7bb36db30fb66b7ee169e2794495554f4bbe09393dd6827f4aeb79d1cf842b0bf749ec1c624d272cf553b6289158234_1280.jpg"
+      ],
+      "person_query": "Rohitha Abeygunawardena",
+      "topic_query": "Bribery Commission Sri Lanka",
+      "unsplash_query": "investigation corruption law",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "b4daa4d6",
+      "created_at": "2026-12-21T11:16:52.025434+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 2009,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACB9lrKL1NjMnQManJ6EkVY5qIdhXHqwAC3hNrGzOFSFW8z_GqjcXqFAEAAwIAA3cAAz0E",
+      "text_message_id": 2010
     }
   }
 }
