@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c951c8b6ac4031be",
-      "url": "https://hiru.lk/1BRBmK",
-      "title": "G20 සමුළුවේදී අමෙරිකාව සහ ඉන්දියාව අතර වෙළෙඳ ගිවිසුමක් – ඩොලර් බිලියන 500ක භාණ්ඩ මිලදී ගැනීමට ඉන්දියාව එකඟ වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T07:30:53.948070+05:30"
-    },
-    {
-      "url_hash": "5acbef604d343af6",
-      "url": "https://hiru.lk/5J8gBN",
-      "title": "අමෙරිකාව සහ වියට්නාමය G20 සමුළුවේදී වෙළෙඳ ගිවිසුමකට අත්සන් තබයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T07:30:53.964470+05:30"
-    },
-    {
-      "url_hash": "0999810e657c6273",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzlQc2RrMENJaTdtMXlRVnVzOENWeW1tVmNTeVA4REkxMkhOZDdUQTVTWGtvbUVBWEZ2VWlsU0gxTURBSExDby1PQ0thSFFHU3NlZFRJMGM1OHdxUkExbFRBWGk0eE1EU1pCZ2l0TFhwZ0I4SGgybmhXV3QzWF82S1UyT1dDQVlOUFlqUXR3Wlg0S2pteEVZcUE3ZXB3Xy1NcTA5Y0QxeWV4SGs4WW40ZjRFdTVrdGo3",
-      "title": "WealthTrust public holding rises to 22.87% after Iconic Trust sell-down",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T07:31:15.968092+05:30",
-      "card_headline": "Iconic Trust කොටස් විකිණීමත් සමඟ WealthTrust මහජන කොටස් ප්‍රමාණය 22.87% දක්වා ඉහළට"
-    },
-    {
-      "url_hash": "503c8be2b3f6abb1",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HV3ZHVTRVRjRHOVRsci1NSkNnUWpFaTM0SGNLTl9SMkVyeDA2VUlkNW85Rk1Vcm1Md2o3ZGItcGNaa1dNQXhaaDNVUDFLRkp1VVE",
-      "title": "Times online - Latest news and headlines from Sri Lanka and the world",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-15T07:45:56.805038+05:30"
-    },
-    {
       "url_hash": "6ef47278619c3297",
       "url": "https://hiru.lk/N5nykH",
       "title": "ගිනස් සිහිනය බිඳ වැටුණත්, සමාජ මතය වෙනස් කළ අප්‍රිකාවේ සුරතල් සැණකෙළිය",
@@ -10966,6 +10937,35 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-21T13:31:16.406501+05:30",
       "card_headline": "ජ්‍යෙෂ්ඨ මාධ්‍යවේදී හනා ඉබ්‍රාහිම්ගේ නිවසට එල්ල වූ සන්නද්ධ ප්‍රහාරය ගැන විමර්ශනයක් ඉල්ලයි"
+    },
+    {
+      "url_hash": "4dc9bf9f20eff9ee",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45QVZGMTY3Y2dVSFZ5RXYzRjl5SlhzM05VS1pVWjBGSlJUWVBmVVdfTlNKRGw3SmlCeE9iYUFFdk9BWkcxc01R",
+      "title": "Ukraine stages new attack on Crimea bridge",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T13:45:55.064445+05:30"
+    },
+    {
+      "url_hash": "0214a1bcad9171d9",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKRmFPTjdLUjFVeWVqNkxmOURGVnRnNGswczU3NjJjVTdVdi1lRTI0dk1KYlRZdFk5YzF3",
+      "title": "Minisitiri wa Sri Lanka yatangiye uruzinduko mu Rwanda",
+      "source_name": "Howl.link",
+      "seen_at": "2026-12-21T13:45:55.080183+05:30"
+    },
+    {
+      "url_hash": "b039eb57db7d2f70",
+      "url": "https://hiru.lk/Tfhpq5",
+      "title": "ලංගම සේවකයින්ට සුබ ආරංචියක් – ඉතිහාසයේ ඉහළම ප්‍රසාද දීමනාව මෙවර",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T13:45:55.095149+05:30"
+    },
+    {
+      "url_hash": "2c313a51d03f50f8",
+      "url": "https://www.newswire.lk/2026/12/21/fake-trading-apps-police-warn-of-new-financial-scam-targeting-the-elderly",
+      "title": "Fake trading apps: Police warn of new financial scam targeting the elderly",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T13:46:34.318124+05:30",
+      "card_headline": "ව්‍යාජ Trading Apps හරහා වැඩිහිටියන් රවටන මූල්‍ය ජාවාරමක් ගැන පොලිසියෙන් අනතුරු ඇඟවීමක්"
     }
   ]
 }
