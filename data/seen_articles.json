@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7cac568e2c4fc9d9",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQUdlTGRjNXl5UHdfczZYMzhrMTZKOWRQbHF4aGZBWWNtVUdhTnlhOTQ0TUhrRmJNM3BsSmV5TDFHMlhFU2tNeE5YVmFqc2FndkQxOTFrdVEzVEE5NGRnM1ktZ2VYVVhJeW11TFkzR0FQUk1qZm94TG5YbGl1Ukl4aEt5Sk9JVVMyMHVyemJGR29JMWNj",
-      "title": "Ravi K flags beneficial ownership bottleneck at ROC",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T05:00:45.062449+05:30"
-    },
-    {
-      "url_hash": "380a52e6536dfc1b",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUNnRl8wR3FObEMtMHNnemtGUThYZ1lDNkJqTm5MaUF4Sm5kdkhsd0U0OHZETDlJMXdId0FzYW5zcTc5dFRmOXJpNmxOaDA0NHQybS1ndnZTS1Y0TUNrTEJmOGVGaERGcFRhRVU2N1gwTzNhMW1SUXZXMXVYa3lHX3JDZVhMME1rY3ZfTkRpeXRFY3RC",
-      "title": "Sri Lanka Ports Authority launches newsletter",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T05:00:45.072603+05:30"
-    },
-    {
       "url_hash": "4fc43682eabb4861",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05OXRsQmJrbzlSQmxHYldTSGxpaHVYYXBwMkk2WHFqZzN5c2xWM1IwdUhwUjF1blBTSzNLTmE5dElESDhqelBUcg",
       "title": "Has plutocracy invaded democracy in Sri Lanka?",
@@ -10963,6 +10949,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T11:33:33.065204+05:30",
       "card_headline": "ශ්‍රී ලංකාවට 2026 වසරේ කෙටිම දවස සහ දිගම රාත්‍රිය අදින් උදාවෙයි"
+    },
+    {
+      "url_hash": "7d162ef5dff79f7b",
+      "url": "https://srilankacricket.lk/2026/12/prima-u15-slyl-points-table",
+      "title": "Prima U15 SLYL | Points Table",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-21T11:46:19.920086+05:30"
+    },
+    {
+      "url_hash": "547a85e52bf9e662",
+      "url": "https://hiru.lk/a2AN83",
+      "title": "මෙවර ශ්‍රී පාද වන්දනා සමය අනිද්දා ඇරඹෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T11:46:44.988841+05:30",
+      "card_headline": "ලක්ෂ සංඛ්‍යාත යින්ගේ සහභාගීත්වයෙන් ශ්‍රී පාද වන්දනා සමය අනිද්දා උදාවෙයි"
     }
   ]
 }
