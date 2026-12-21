@@ -1,51 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c3e4691a0ce91e67",
-      "url": "http://island.lk/metro-bus-digital-project-govt-dares-opposition-to-move-bribery-commission",
-      "title": "Metro bus digital project: govt. dares Opposition to move Bribery Commission",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T06:03:03.650652+05:30",
-      "card_headline": "මෙට්‍රෝ බස් ඩිජිටල් ව්‍යාපෘතිය: අල්ලස් කොමිසමට පැමිණිලි කරන ලෙස විපක්ෂයට නියෝජ්‍ය ඇමති අභියෝගයක්"
-    },
-    {
-      "url_hash": "af9b7c0d7a5922ba",
-      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057162/risk-of-external-financing-gap-emerging-in-2028-dilith",
-      "title": "Risk of external financing gap emerging in 2028 – Dilith",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T06:03:13.711881+05:30",
-      "card_headline": "2028 වසර වන විට බාහිර මූල්‍ය පරතරයක් මතුවීමේ අවදානමක් පවතින බව දිලිත් පාර්ලිමේන්තුවේදී කියයි"
-    },
-    {
-      "url_hash": "67b01bd3bdba2896",
-      "url": "http://island.lk/ex-jvp-lawmaker-arrested-on-corruption-accusations-granted-bail",
-      "title": "Ex-JVP lawmaker arrested on corruption accusations, granted bail",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T06:03:24.540979+05:30",
-      "card_headline": "දූෂණ චෝදනා මත අත්අඩංගුවට ගත් සිරිපාල අමරසිංහට ඇප"
-    },
-    {
-      "url_hash": "33ff1b1c7317e736",
-      "url": "https://srilankacricket.lk/2026/11/prima-under-15-slyl-2026-squads",
-      "title": "Prima Under 15 SLYL 2026 | Squads",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-15T06:15:55.878697+05:30"
-    },
-    {
-      "url_hash": "f25274d0b52c4ece",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T06:15:55.892649+05:30"
-    },
-    {
-      "url_hash": "29f344ccfa326ea5",
-      "url": "https://srilankacricket.lk/2026/11/mcc-laws-of-cricket-introduced-in-sinhala-and-tamil",
-      "title": "MCC Laws of Cricket Introduced in Sinhala and Tamil!",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-15T06:15:55.906391+05:30"
-    },
-    {
       "url_hash": "c6470f5f8d58c161",
       "url": "http://island.lk/foreign-prawns-local-labels-export-racket-threatens-industry-fsp",
       "title": "Foreign prawns, local labels: Export racket threatens industry: FSP",
@@ -10966,6 +10921,52 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T12:31:39.133934+05:30",
       "card_headline": "ස්වයං අරමුණු හඹා ගිය AI නියෝජිතයන්: සංගීතය සහ කවි නිර්මාණය කිරීම නිසා OpenAI පරීක්ෂණ නතර කරයි"
+    },
+    {
+      "url_hash": "260755c595e1e334",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb3dMTGwzazhXd29aamFqZE1GV2Z3RDFIcVhpaDA3N1hodllEaEtCUzliR0NCRjNTRk5GQmZrejlBYWhiSWlYeE14UGx3NlNmZ25RY1k5ZjlTVmZtcjJ6NkM1eWtmdGIxTDktZ1Fjb3lDZDVVOHJXX1ZJX1lBM0xQbGQtbGlOaENFTmFfaFlsQ2tIVFhUTFVCNGJwN0FMWnpXb1lTUmY5Yw",
+      "title": "INEW Sri Lanka builds global business links for women | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-21T12:45:59.967951+05:30"
+    },
+    {
+      "url_hash": "80900274e6a092bd",
+      "url": "https://www.newswire.lk/2026/12/21/china-investigates-unexplained-mers-infections-after-one-death-who",
+      "title": "China investigates unexplained MERS infections after one death – WHO",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T12:45:59.983000+05:30"
+    },
+    {
+      "url_hash": "f4fe9138fe995203",
+      "url": "https://hiru.lk/yF5gTk",
+      "title": "ගෑස් මෙට්‍රික් ටොන් 3,900ක් රැගත් නෞකාවක් දිවයිනට - අද සිට බෙදාහැරීම ඇරඹෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T12:46:14.836189+05:30",
+      "card_headline": "ගෑස් මෙට්‍රික් ටොන් 3,900ක් රැගත් නෞකාවක් දිවයිනට පැමිණේ: අද සිට බෙදාහැරීම ඇරඹේ"
+    },
+    {
+      "url_hash": "db3d09254d1a8540",
+      "url": "https://www.newswire.lk/2026/12/21/jaffna-based-jekhan-aruliah-receives-mbe-from-king-charles-iii-for-services-to-sri-lanka",
+      "title": "Jaffna-based Jekhan Aruliah receives MBE from King Charles III for services to Sri Lanka",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T12:46:38.642104+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ සංවර්ධනයට කළ සේවය වෙනුවෙන් ජෙකාන් අරුලියාට මහා බ්‍රිතාන්‍යයේ MBE සම්මානය"
+    },
+    {
+      "url_hash": "00d0142b8ae5e185",
+      "url": "https://www.cricinfo.com/ci/content/story/1567033.html",
+      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-21T12:46:53.293260+05:30",
+      "card_headline": "පීඑස්එල් (PSL) තරගාවලියට එක්වන ප නිස්සංක සමඟ ඇමරිකානු ඩොලර් මිලියන 1.2ක ගිවිසුමක්"
+    },
+    {
+      "url_hash": "0da8af74d61688d1",
+      "url": "https://srilankacricket.lk/2026/12/harshitha-samarawickrama-appointed-sri-lanka-womens-national-team-captain",
+      "title": "Harshitha Samarawickrama Appointed Sri Lanka Women’s National Team Captain",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-21T12:47:23.423514+05:30",
+      "card_headline": "ශ්‍රී ලංකා කාන්තා ක්‍රිකට් නව නායිකාව ලෙස හර්ෂිතා සමරවික්‍රම පත් කෙරේ"
     }
   ]
 }
