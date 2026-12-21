@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "faf5554f10962096",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmU1lmU05CcXVmcEw5cXdYR0JuZV9QNUJPZ3g5YXd6aWh0em56V0UzMDhWTjdlM3BlTDIyRGpoTzl5a0lhUU9wUUxlaGxGS1lQNmI3SFR0NHZRb2FwempMemVEMko3c0R2d0VHczNPcnFzMXNSdDEw",
-      "title": "Sri Lanka 'Risks Civil War' - Islam web - English",
-      "source_name": "إسلام ويب",
-      "seen_at": "2026-12-15T02:00:53.134076+05:30"
-    },
-    {
-      "url_hash": "9d05ebcec3cc1ee3",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T02:00:53.150251+05:30"
-    },
-    {
       "url_hash": "2d9f8614a8b00fc7",
       "url": "https://dailynews.lk/2026/12/15/general-opinion/1057103/resurgence-of-buddhism-in-anuradhapura-at-the-turn-of-the-19th-century-and-the-proposed-new-developments-in-the-sacred-city",
       "title": "Resurgence of Buddhism in Anuradhapura at the turn of the 19th Century and the proposed new developments in the Sacred City",
@@ -10954,6 +10940,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T09:46:21.306366+05:30",
       "card_headline": "ඊශ්‍රායල න් ගනුදෙනුවට එරෙහිව කොළඹ කොටුව දුම්රියපොළ ඉදිරිපිට අද විරෝධතාවක්"
+    },
+    {
+      "url_hash": "e1e269b9401e8c50",
+      "url": "https://www.newswire.lk/2026/12/21/%e2%82%b992-54-crore-stolen-in-major-indian-bank-cyberattack-bcci-account-also-hit",
+      "title": "₹92.54 crore stolen in major Indian bank cyberattack; BCCI account also hit",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T10:00:51.865119+05:30"
+    },
+    {
+      "url_hash": "880d5ccff804999d",
+      "url": "https://www.newswire.lk/2026/12/21/sltb-deploys-80-additional-buses-for-festive-season-travel",
+      "title": "SLTB deploys 80 additional buses for festive season travel",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T10:01:03.778693+05:30",
+      "card_headline": "උත්සව සමයේ ගමන් පහසුවට අතිරේක බස් 80ක් සහ ධාවන වාර වැඩි කරයි"
     }
   ]
 }
