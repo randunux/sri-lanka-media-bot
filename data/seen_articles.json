@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bc1d54413578c99a",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEtkU05RZ08xc0NKcktlWmdLOHg5MzFkU3plNnhJS0FYTGxUWF9qYTVfbm9sdm00T1Fmcjl2cFAyYmljOHI5aWUtNGxyWHpyWmJfRHZhMGZNdmtYQXYwdnI4QVR1RVBaTnAxeUNCYlo4WXhUMlNEd3FXTnJhNERJMVNVWnktQWZHTWh2cjh2dDNsZTNqazZ4ZHVkQS1Vdll3c3hoekVVcmFPMjlqMl9EUEdyZ0xBekE1dURXZWxwNzA",
-      "title": "18th IMF Bailout or Economic Independence? Sri Lanka President Sets 14-Day Countdown",
-      "source_name": "Newsfirst.",
-      "seen_at": "2026-12-15T13:18:14.560202+05:30",
-      "card_headline": "18 වැනි IMF සහනයද ආර්ථික නිදහසද තෝරාගැනීමට ජනපතිගෙන් දින 14ක කාලයක්"
-    },
-    {
       "url_hash": "e3779d8ecf1c67b1",
       "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
       "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
@@ -10966,6 +10958,13 @@
       "source_name": "TheCommuneMag",
       "seen_at": "2026-12-21T20:46:20.675738+05:30",
       "card_headline": "දෙමළ නාඩු වෙරළට ඔබ්බෙන් මෙරටට රැගත් මත්ද්‍රව්‍ය කිලෝ 18ක් සමඟ තිදෙනෙක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "a633ffdf0f9d253f",
+      "url": "https://www.newswire.lk/2026/12/21/sri-lankan-arrested-in-chennai-for-fraudulently-obtaining-indian-passport",
+      "title": "Sri Lankan arrested in Chennai for fraudulently obtaining Indian passport",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T21:00:59.692638+05:30"
     }
   ]
 }
