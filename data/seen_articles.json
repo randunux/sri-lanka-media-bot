@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "cad61657863608a9",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHYtU2FkNXhPb2RnMmxRWU9FbW5wWXZmUzRIakphcm9BYmxtUm94SU1jWUN6MHVWXy1nYVhGb1ZZbXBGZU4xckpWMGVCeGItOEkwS1VMcGs4VUpvZkRZTm42b2RRVllvRnd1VHNLc0pZcXB1TEhON1o5TGtoRlpqWlptcy1mSDRIY3ZWWlNxZ0dYdm9rTWFuX2dOMmppUFdRSk05UXVhSDEwUnNlT2g3MDdkSGRfUkE4UHlDd1F4WmRDZw",
-      "title": "Laugfs Supermarkets opens second outlet in Kottawa, strengthening growing retail network",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T06:31:01.607565+05:30"
-    },
-    {
-      "url_hash": "3da07274f397cd0a",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMkU5Vk9DQTlZd0M4c2V2VktCUEttUGE0emFqcjhSaUljckFVN3htUXA1RFViQ3JsNDVLNnFSOWE3VlB3Zld5TFZjT0lIa3U0dndhM2ItRUVsMVNJS19VNXdXYkNJSmJ4VV9OUmU4UzVWWXNqLTdyeGhvaGhxM0RUdEtpSW5ncndkbWNadmJCQTZTb2ZVc3ExcWd2WWI4WmVSSUV0YnRKLWR6V19xVlFzdnU1X2M",
-      "title": "CIABOC arrests Aloysius over alleged Rs. 21 m bribe to cut W.M. Mendis tax bill",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T06:31:21.365425+05:30",
-      "card_headline": "ඩී. මෙන්ඩිස් බදු බ එක කපන්න රුපියල් මිලියන 21ක අල්ලසක් දුන් අලෝෂියස් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "5ca528bb13338d2d",
-      "url": "https://hiru.lk/XShM3g",
-      "title": "අදත් ප්‍රදේශ රැසකට වැසි – ඇතැම් ස්ථානවලට මිලිමීටර් 50 ඉක්මවූ වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T06:31:28.222017+05:30"
-    },
-    {
       "url_hash": "a7ea6d2b52515f2e",
       "url": "https://hiru.lk/Rn3KqS",
       "title": "වොරන් බෆට්ගේ අවසන් කැමැත්ත හෙළිවෙයි – බිරිඳට ඩොලර් මිලියන 100ක්, දරුවන්ට මිලියන 20 බැගින්",
@@ -10967,6 +10945,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T13:01:17.391348+05:30",
       "card_headline": "ශ්‍රී ලංකාවේ ප්‍රථම වතාවට නිලාවේලි හි කොරල් පර්යේෂණාගාරයක් හෙට විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "53c551f52bff92e1",
+      "url": "https://www.newswire.lk/2026/12/21/9-injured-after-private-bus-veers-off-road-in-maskeliya",
+      "title": "9 injured after private bus veers off road in Maskeliya",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T13:15:53.486349+05:30"
+    },
+    {
+      "url_hash": "ffda331f77c2eac2",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHQ1RUZoWlExTmpqOGhDQ01aNDllVnFQRl9JVjlLWTg0bjJhV0J4VHZYcExvNUR1YWx6a0o4ODE0LXNxZG40ZEdfZDgtVmJZMFZsMHVsZUtubWRRektXOFotRmtUdG13ZDhLUFlKZG8yM0Z3ellsTGRCZEp5MlNzelk1QUVSRFVhWTNSUTRTSWhsWkFGcUF1MnFTT2I4TWp5aTFHWEFWeUtYczMzcDBEMWVldFlVR3R3QW45UDdDb01vQmc",
+      "title": "Beyond economic recovery - Can Sri Lanka deliver better life for all in 2027? | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-21T13:15:53.504617+05:30"
+    },
+    {
+      "url_hash": "0f49a5d0ed2de419",
+      "url": "https://www.lankabusinessonline.com/2026/12/21/transparency-international-sri-lanka-challenges-the-public-private-partnership-bill-2026",
+      "title": "Transparency International Sri Lanka Challenges the Public Private Partnership Bill 2026",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-21T13:16:18.339605+05:30",
+      "card_headline": "මහජන පෞද්ගලික හවුල්කාරිත්ව පනත් කෙටුම්පතට එරෙහිව TISL ආයතනය ශ්‍රේෂ්ඨාධිකරණයට"
     }
   ]
 }
