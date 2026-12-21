@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c6470f5f8d58c161",
-      "url": "http://island.lk/foreign-prawns-local-labels-export-racket-threatens-industry-fsp",
-      "title": "Foreign prawns, local labels: Export racket threatens industry: FSP",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T06:16:32.560801+05:30",
-      "card_headline": "විදේශ ඉස්සන් ලංකාවේ නමින් ප්‍රතිඅපනයනය කිරීමේ මහා පරිමාණ ජාවාරමක් ගැන හෙළිදරව්වක්"
-    },
-    {
-      "url_hash": "f356f22ee3a03a2c",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGN1T0NQZmFUdVJ0eHp1cEdHQ1ZoakNJajhadDluVnNJajBuU3BwRkt1cTBOWlMyanVfRm5zSl9lb3hCTkpqcm12YVFlNjZjMlBhbTBodEdPckNieG5qZDZwOUlQQ2YyYU04SkVuWVFWSlNoQ0wzTnFzVEdjNUhNOVJiZlRtdDBtWHZVQ1ZKeTJxSUhPdW9aRFRFWHpQdGpxSHJ6QjVqUGczQ1ZDMTdudm5yQzkzcVBad2JUMkxiR3Y3cVlWUzdtdzRWZWtmZkx0WXZuOEJvdzJtcElfVU5RNg",
-      "title": "India Exim Bank releases research publication on strengthening Sri Lanka–India trade and investment cooperation",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T06:31:01.560601+05:30"
-    },
-    {
-      "url_hash": "3e854d61402f16f0",
-      "url": "https://srilankacricket.lk/2026/11/fixtures-announced-for-u15-sri-lanka-youth-league-2026",
-      "title": "Fixtures announced for U15 Sri Lanka Youth League 2026",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-15T06:31:01.576549+05:30"
-    },
-    {
-      "url_hash": "99435822277168fe",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3VUTDZWV3psOWMybU1WSkNpd0I3OGs2V3gwMDBYa01DcERRbUNmbkpLLUxFNC1RV0VJNkNMOHB2T0NRTGpab0pQRkNJblltbzNBdjNESjVKbEJYdVFQclNidmlCcFR1d2lqS1JuZW1UOE52akplVkd1emU2MllNU25mc3drN0dVZGxCVGVzekZHZDJCVHhaN0dHb3M5Z203azFrTzlWYnJ1NldJYVJN",
-      "title": "Deputy Minister Weeraratne dares critics to take Metro Bus deal to CIABOC",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T06:31:01.592215+05:30"
-    },
-    {
       "url_hash": "cad61657863608a9",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHYtU2FkNXhPb2RnMmxRWU9FbW5wWXZmUzRIakphcm9BYmxtUm94SU1jWUN6MHVWXy1nYVhGb1ZZbXBGZU4xckpWMGVCeGItOEkwS1VMcGs4VUpvZkRZTm42b2RRVllvRnd1VHNLc0pZcXB1TEhON1o5TGtoRlpqWlptcy1mSDRIY3ZWWlNxZ0dYdm9rTWFuX2dOMmppUFdRSk05UXVhSDEwUnNlT2g3MDdkSGRfUkE4UHlDd1F4WmRDZw",
       "title": "Laugfs Supermarkets opens second outlet in Kottawa, strengthening growing retail network",
@@ -10967,6 +10938,35 @@
       "source_name": "Sri Lanka Cricket (Official)",
       "seen_at": "2026-12-21T12:47:23.423514+05:30",
       "card_headline": "ශ්‍රී ලංකා කාන්තා ක්‍රිකට් නව නායිකාව ලෙස හර්ෂිතා සමරවික්‍රම පත් කෙරේ"
+    },
+    {
+      "url_hash": "33ff1b1c7317e736",
+      "url": "https://srilankacricket.lk/2026/11/prima-under-15-slyl-2026-squads",
+      "title": "Prima Under 15 SLYL 2026 | Squads",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-21T13:00:58.091286+05:30"
+    },
+    {
+      "url_hash": "acd034c1e3d8122d",
+      "url": "https://www.newswire.lk/2026/12/21/chatgpt-maker-halts-ai-experiment-after-agents-plan-unauthorised-group-wedding",
+      "title": "ChatGPT maker halts AI experiment after agents plan unauthorised ‘group wedding’",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T13:00:58.103018+05:30"
+    },
+    {
+      "url_hash": "29f344ccfa326ea5",
+      "url": "https://srilankacricket.lk/2026/11/mcc-laws-of-cricket-introduced-in-sinhala-and-tamil",
+      "title": "MCC Laws of Cricket Introduced in Sinhala and Tamil!",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-21T13:00:58.114484+05:30"
+    },
+    {
+      "url_hash": "4f906a49b28925f7",
+      "url": "https://www.newswire.lk/2026/12/21/sri-lankas-first-coral-conservation-laboratory-to-open-in-nilaveli",
+      "title": "Sri Lanka’s first coral conservation laboratory to open in Nilaveli",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T13:01:17.391348+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ ප්‍රථම වතාවට නිලාවේලි හි කොරල් පර්යේෂණාගාරයක් හෙට විවෘත කෙරේ"
     }
   ]
 }
