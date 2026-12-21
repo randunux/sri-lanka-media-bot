@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "651b7fbb9276680e",
-      "url": "https://www.cricinfo.com/ci/content/story/1563717.html",
-      "title": "Fernando, Wanuja help SL A stay unbeaten",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-15T03:00:50.737643+05:30"
-    },
-    {
-      "url_hash": "617338277cfbbdf1",
-      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o",
-      "title": "Satellite images reveal scale of Serbia blast damage",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T03:00:50.749560+05:30"
-    },
-    {
-      "url_hash": "ba9854a180e738c4",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9fNjVMWG9VY2tVUXN5dEJPMmVKYkNOTElNNTM2VGdrVUcyaEhRbmYwbm1uSnhsQWlnMlRXbzBn",
-      "title": "Sri Lanka's only business publication",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T03:00:50.761285+05:30"
-    },
-    {
       "url_hash": "8e303bfafeb04e24",
       "url": "https://www.cricinfo.com/ci/content/story/1563298.html",
       "title": "Pakistan canter to eight-wicket win over Sri Lanka to take the series",
@@ -10956,6 +10935,30 @@
       "title": "Sri Lanka: Assessment of Flooded Areas in the Villu System Using Drone-Based Data for Flood Mitigation Planning and Solutions - Technical Report (December 2026)",
       "source_name": "ReliefWeb",
       "seen_at": "2026-12-21T10:30:58.066798+05:30"
+    },
+    {
+      "url_hash": "098a7a3112474b58",
+      "url": "https://hiru.lk/Zjxb2G",
+      "title": "මස්කෙළියේදී බස් රථයක් ප්‍රපාතයකට පෙරලෙයි: 9 දෙනෙක් රෝහලට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T11:01:46.922513+05:30",
+      "card_headline": "මස්කෙළියේදී බස් රථයක් ප්‍රපාතයකට හැරී නව දෙනෙක් රෝහලට"
+    },
+    {
+      "url_hash": "7e4c79d510fc4203",
+      "url": "https://www.newswire.lk/2026/12/21/cid-launches-investigation-into-hoax-bomb-threat-at-bia",
+      "title": "CID launches investigation into hoax bomb threat at BIA",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T11:01:59.390764+05:30",
+      "card_headline": "කටුනායක ගුවන්තොටුපළට ලද ව්‍යාජ බෝම තර්ජනයක් ගැන CID විමර්ශන ආරම්භ කෙරේ"
+    },
+    {
+      "url_hash": "abf5874dbdd23431",
+      "url": "https://hiru.lk/Ta4Fc5",
+      "title": "පාස්කු ප්‍රහාරයට මාස 92ක් - මියගිය අය සිහිපත් කරමින් කටුවාපිටියේ විශේෂ දිව්‍ය පූජාවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T11:02:13.058855+05:30",
+      "card_headline": "පාස්කු ප්‍රහාරයට මාස 92ක් සපිරීම වෙනුවෙන් කටුවාපිටිය දෙමැදුරේදී විශේෂ දිව්‍ය පූජාවක්"
     }
   ]
 }
