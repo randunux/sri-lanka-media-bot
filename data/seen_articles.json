@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "de0ab19c4e1e261b",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5qZG9mME04V2NkOHZYekhFYmdEWWQ0UXRRdW5ydWtVWFNqcWdTSmQwTzRmbUNfVVFjaUdHMWMwbw",
-      "title": "Daily FT",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T12:00:46.634338+05:30"
-    },
-    {
-      "url_hash": "8225c3cd04e56e57",
-      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o",
-      "title": "Judge throws out classified leak case against former FBI boss James Comey",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T12:00:46.650569+05:30"
-    },
-    {
-      "url_hash": "0133734abea48581",
-      "url": "https://hiru.lk/gAn7Np",
-      "title": "දෙමළ පක්ෂ නියෝජිතයින් ජනාධිපති ලේකම් කාර්යාලය ඉදිරිපිට විරෝධතාවක",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T12:00:46.666853+05:30"
-    },
-    {
-      "url_hash": "d58a08c1eb1534af",
-      "url": "https://www.newswire.lk/2026/12/15/parliaments-sporting-showdown-full-list-of-winners",
-      "title": "Parliament’s sporting showdown: Full list of winners",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T12:00:46.683219+05:30"
-    },
-    {
-      "url_hash": "848488ef6ec65758",
-      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057192/first-parliamentary-sitting-of-the-new-year-on-january-5",
-      "title": "First Parliamentary Sitting of the New Year on January 5",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T12:00:48.553942+05:30"
-    },
-    {
-      "url_hash": "a15c7f5f78a944f6",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHROcFlRSDZ2czFYXzdhby1Oa0p4S3FQeW1zN1otcXhnWDdyWUJWeUtMUUxHNi1DQWhGek9hV01hRVh6Z29NejBDblVIRHM4RGZvNDNDNER4LWF4SjVfWTJSRGZ4UDMzZlJvbHV4RGVtdXRIbnlMaFNQZ2wzRTZTdWVralc4MWI5ZHl5d0lR",
-      "title": "48th edition of JXG-MHA 7s today",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-15T12:15:47.168565+05:30"
-    },
-    {
       "url_hash": "63cf061fe60f74a7",
       "url": "https://hiru.lk/t7bRRM",
       "title": "කෘත්‍රිම බුද්ධි මාදිලි ක්‍රියාත්මක වන ආකාරය අපිත් සම්පූර්ණයෙන් දන්නේ නැහැ – Anthropic ප්‍රධානියා කියයි",
@@ -10964,6 +10922,50 @@
       "title": "Brit trapped in Sri Lanka after sharing videos speaks from 'hiding'",
       "source_name": "Daily Mail",
       "seen_at": "2026-12-21T19:30:51.847540+05:30"
+    },
+    {
+      "url_hash": "16a34b91c891750b",
+      "url": "https://www.newswire.lk/2026/12/21/kkr-set-to-make-big-announcement-on-ben-stokes",
+      "title": "KKR set to make big announcement on Ben Stokes",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T19:45:54.028177+05:30"
+    },
+    {
+      "url_hash": "7ffb5c3185ab4dc3",
+      "url": "https://www.cricinfo.com/ci/content/story/1567920.html",
+      "title": "India and Sri Lanka meet in Rajkot mismatch",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-21T19:45:54.049904+05:30"
+    },
+    {
+      "url_hash": "1e812c2b6f64a136",
+      "url": "https://hiru.lk/V2Db5f",
+      "title": "විවාහ මංගල උත්සවයකට ගාල්ලට පැමිණි තරුණයෙකු මුහුදේ අතුරුදන්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T19:46:34.947295+05:30"
+    },
+    {
+      "url_hash": "bfde345b25b12a27",
+      "url": "https://www.newswire.lk/2026/12/21/sl-cert-warns-of-fake-rs-10000-christmas-gift-claim-using-presidents-name",
+      "title": "SL CERT warns of fake Rs. 10,000 Christmas gift claim using President’s name",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T19:46:50.933611+05:30",
+      "card_headline": "ජනපතිගේ නමින් සංසරණය වන රුපියල් 10,000ක නත්තල් ත්‍යාගය මුල් කරගත් ව්‍යාජ පණිවිඩයක් ගැන අවධානයෙන්"
+    },
+    {
+      "url_hash": "a8754a3824611fae",
+      "url": "https://hiru.lk/7q1yL6",
+      "title": "ගාලු පාරේ රථවාහන තදබදයක් - විකල්ප මාර්ග භාවිත කරන ලෙස උපදෙස්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T19:46:52.462591+05:30"
+    },
+    {
+      "url_hash": "5b66366bc768c1fe",
+      "url": "https://hiru.lk/RkZb07",
+      "title": "වාහනවල නත්තල් සැරසිලි සවිකරන්නන්ට පොලිසියෙන් අනතුරු ඇඟවීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T19:47:26.401883+05:30",
+      "card_headline": "වාහනවල නත්තල් සැරසිලි සවිකිරීමෙන් රිය අනතුරු වැඩිවිය හැකි බවට පොලිසියෙන් දැඩි අනතුරු ඇඟවීමක්"
     }
   ]
 }
