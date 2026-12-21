@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7629ac9bc6f8a541",
-      "url": "https://www.newswire.lk/2026/12/15/sri-lankan-troops-honoured-for-successful-anti-gang-operation-in-haiti",
-      "title": "Sri Lankan troops honoured for successful anti-gang operation in Haiti",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T11:45:46.917226+05:30"
-    },
-    {
-      "url_hash": "94bd158c2215b908",
-      "url": "http://island.lk/china-earthquake-kills-61-as-rescuers-search-for-survivors-in-freezing-weather",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T11:45:46.931192+05:30"
-    },
-    {
-      "url_hash": "e695043e22eb907d",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82VHhQd2dYMFVrLTdrM3RCZmZBY3V5eEl4V3c3SF93WTE1b3VDaW1laFFMeWR3TGNxQmlJVHBRMUZHb2VhOTQ3V2lzTWdKNU9kbDI4YWh4REZBMWpoM2VkS1Nn",
-      "title": "5th Column",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-15T11:45:46.945106+05:30"
-    },
-    {
-      "url_hash": "daa35d74f24392ac",
-      "url": "https://hiru.lk/TfxL1X",
-      "title": "බැංකු හා තාක්ෂණ කොටස් පසුබෑමෙන් Dow දර්ශකය ඒකක 494කින් පහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T11:45:46.958973+05:30"
-    },
-    {
       "url_hash": "d71e6bca08e360da",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN0o3d1pLMlJBckM4eVFnMTNRQ0ROV1k0aDBmbXIzWUJSUmNZR3JtOGZ1MnhQMi1HTV8xVDh0TW9sUEE0ZTlWcmlmSEhqcWh4T0RNQlNFdzlWYk1FNXpMbnlqaFRfTzNFMEl3WmUxYjEzODZ6d3FzWXBpV05Zdk5ZbXRJekZMZmlITlZ0M3V6OEpNb0RnMUNxSFlHZXBCTW8tQ0d2VFc2dnBacmZPemxOYmdIZkR3Zmp6WFRtOA",
       "title": "HelpAge celebrates X’ mas tree lighting ceremony with elders",
@@ -10961,6 +10933,36 @@
       "title": "මෙරට උද්ධමනය යළිත් ඉහළ යයි – නොවැම්බරයේදී 9.8%යි",
       "source_name": "Hiru News",
       "seen_at": "2026-12-21T18:31:05.535687+05:30"
+    },
+    {
+      "url_hash": "9e28fee0c0fb6f2f",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T18:46:00.910567+05:30"
+    },
+    {
+      "url_hash": "a1c69adc0373d6e6",
+      "url": "https://hiru.lk/Zk3b1k",
+      "title": "විවාහ වෙන්න හැදූ AI බොට්ලා - OpenAI වැඩේ නවත්වයි!",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T18:46:00.928006+05:30"
+    },
+    {
+      "url_hash": "8d9afaed55b31aec",
+      "url": "https://www.newswire.lk/2026/12/21/wedding-trip-turns-tragic-as-young-man-goes-missing-at-galle-sea",
+      "title": "Wedding trip turns tragic as young man goes missing at Galle sea",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T18:52:52.227333+05:30",
+      "card_headline": "මහමොඩර මුහුදේ දිය නෑමට ගිය තරුණයා මුහුදට ගසාගෙන ගොස් අතුරුදන්"
+    },
+    {
+      "url_hash": "ceb385dc8b5345d0",
+      "url": "https://www.newswire.lk/2026/12/21/fight-against-drugs-president-meets-youth-undergoing-rehabilitation",
+      "title": "Fight against drugs: President meets youth undergoing rehabilitation",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T18:53:12.664536+05:30",
+      "card_headline": "පැල්මඩුල්ල මිතුරු මිතුරෝ මධ්‍යස්ථානයට ගිය ජනපති පුනරුත්ථාපන තරුණයන් හමුවෙයි"
     }
   ]
 }
