@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "eddd8d7c0bf1b3cf",
-      "url": "https://hiru.lk/M5A5vx",
-      "title": "ආසියානු කොටස් වෙළෙඳපොළ පසුබෑමක - අමෙරිකානු කොටස් වෙළෙඳපොළේ සුළු වර්ධනයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T10:15:50.290899+05:30"
-    },
-    {
-      "url_hash": "73f4e61827c9852a",
-      "url": "https://www.newswire.lk/2026/12/15/former-state-minister-nalaka-godahewa-arrives-at-bribery-commission",
-      "title": "Former State Minister Nalaka Godahewa arrives at Bribery Commission",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T10:15:55.045943+05:30"
-    },
-    {
       "url_hash": "b000775acbe76873",
       "url": "https://hiru.lk/46tdSj",
       "title": "පක්ෂ විපක්ෂ භේදයෙන් තොරව රටේ ව්‍යවසායකත්වය දිරිගන්වන්න සහයෝගය ලබා දිය යුතුයි - විපක්ෂ නායක සජිත්",
@@ -10966,6 +10952,20 @@
       "source_name": "Lanka Business Online (Business)",
       "seen_at": "2026-12-21T17:16:40.321241+05:30",
       "card_headline": "විදේශ අමාත්‍ය විජිත හේරත් අප්‍රිකානු කලාපයේ රුසියාවට සහ රුවන්ඩාවට නිල සංචාරයක"
+    },
+    {
+      "url_hash": "5ac694639c52a3c6",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWc0eGk4QUR3RU5CcHhNTTl0Z2R0bGp2X2t4SHpOb2ZjU3pPbnRkb25ZNGlMUjlwQV9tS0JNRndvc3JaN3o2WWVmMEdzS3ZZdXcza3owbzY3WFZfeTRqVjVSaHR1cXJOX0diTDh0X0RVM0RnUnpUUExoTDJRanM2dmh1WE90Z3MyWTFXYXlIOFVOWGpjQURmNGZ1ZThsU3J1VUFwNkNPYWt4QUtlVGc",
+      "title": "Which cities serve as Sri Lanka’s executive, judicial, and legislative capitals?",
+      "source_name": "Britannica",
+      "seen_at": "2026-12-21T17:30:46.280603+05:30"
+    },
+    {
+      "url_hash": "5d91c768e51ae6b5",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBleERMZ0QtTVlHZnFtelJvZnlEd0t2SmZlVTBpclVrVlRVanNyMmI0b29oYkhuWlJsd3lKQmlidG1VZ3VKWnJR",
+      "title": "WHO-funded Rs. 40 million initiative to strengthen disease surveillance in Sri Lanka",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T17:30:54.467797+05:30"
     }
   ]
 }
