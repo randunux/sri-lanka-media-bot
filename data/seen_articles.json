@@ -1,125 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0424e9e414bcbc46",
-      "url": "https://hiru.lk/6ARztS",
-      "title": "GMOA වැඩවර්ජනය කල් දමයි - ජනපති එක්ක 18 වැනිදා සාකච්ඡාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T14:07:16.372983+05:30",
-      "card_headline": "ජනපති සමඟ සාකච්ඡාවකට එකඟ වෙමින් GMOA වර්ජනය තාවකාලිකව කල් දමයි"
-    },
-    {
-      "url_hash": "a94253b5c5c6e94e",
-      "url": "https://www.newswire.lk/2026/12/15/over-1200-sri-lankans-aged-above-100-receive-government-pensions",
-      "title": "Over 1,200 Sri Lankans aged above 100 receive government pensions",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T14:16:08.636063+05:30"
-    },
-    {
-      "url_hash": "9ba682607c8e203d",
-      "url": "https://www.newswire.lk/2026/12/15/open-court-apology-bribery-commission-agrees-to-withdraw-charges-against-dr-maheshis-daughter",
-      "title": "Open court apology: Bribery Commission agrees to withdraw charges against Dr. Maheshi’s daughter",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T14:16:40.972893+05:30",
-      "card_headline": "අල්ලස් නිලධාරීන්ට බැණවැදුණු විශේෂඥ වෛද්‍යවරියගේ දියණිය ප්‍රසිද්ධියේ සමාව ගැනීමේ කොන්දේසියට යටත් වෙයි"
-    },
-    {
-      "url_hash": "afe5a82b220ac642",
-      "url": "https://www.newswire.lk/2026/12/15/namal-gets-relief-in-airbus-case-but-remains-in-remand",
-      "title": "Namal gets relief in Airbus case, but remains in remand",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T14:45:50.623374+05:30"
-    },
-    {
-      "url_hash": "0a69df3007573684",
-      "url": "https://www.newswire.lk/2026/12/15/sri-lanka-to-conduct-islandwide-preschool-census-in-2027",
-      "title": "Sri Lanka to conduct islandwide preschool census in 2027",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T14:45:50.636872+05:30"
-    },
-    {
-      "url_hash": "d0196c4c285aa101",
-      "url": "https://www.newswire.lk/2026/12/15/if-you-run-in-2029-ill-endorse-you-president-trump-tells-pm-modi",
-      "title": "‘If you run in 2029, I’ll endorse you’: President Trump tells PM Modi",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T14:45:50.650355+05:30"
-    },
-    {
-      "url_hash": "ed319aedbf251638",
-      "url": "https://hiru.lk/BP9Mt6",
-      "title": "ආබාධ සහිත සහ වකුගඩු ආධාර ලබන අස්වැසුම ප්‍රතිලාභීන්ගේ මාසික දීමනාව රුපියල් 12,500 දක්වා ඉහළ නැංවීමට කැබිනට් අනුමැතිය",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T14:46:18.021047+05:30",
-      "card_headline": "ආබාධිත සහ වකුගඩු ආධාර ලබන අස්වැසුම මාසික දීමනාව 12,500 දක්වා ඉහළට"
-    },
-    {
-      "url_hash": "aeddd023ba878f69",
-      "url": "https://hiru.lk/GxW1cN",
-      "title": "කැළණියේ පෞද්ගලික රෝහලක් වටලා මත්කරල් සහ මත්පෙති 11,000ක් සහ කල් ඉකුත් වූ ඖෂධ සමග හෙදියක් අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T14:47:09.993238+05:30",
-      "card_headline": "කැළණියේ පෞද්ගලික රෝහලක් වටලා මත්පෙති 11,000ක් සමඟ හෙදියක් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "7f4c116075626dfc",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oNDd0b1hSRVNIY0FjclVZWWY2eEEyT3dIN2YwQTgyb1R5bVFVUU5SNkpRMy05ZElCNVNKenVMdHg5VjhQRWww",
-      "title": "MP Namal Rajapaksa granted bail in Airbus aircraft case",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T14:47:45.561220+05:30",
-      "card_headline": "Airbus ගුවන්යානා නඩුවේ සැකකාර පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂට ඇප හිමි වෙයි"
-    },
-    {
-      "url_hash": "4f9efab113a490c0",
-      "url": "http://island.lk/political-parties-views-sought-on-electoral-system-for-provincial-council-elections",
-      "title": "Political parties’ views Sought on Electoral System for Provincial Council Elections",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T14:48:31.307622+05:30",
-      "card_headline": "ඉන්දියානු ඉස්සන් ශ්‍රී ලංකා Label යටතේ යවන ජාවාරමක් FSP හෙළි කරයි"
-    },
-    {
-      "url_hash": "d30718dc12f1adad",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RYmZYMmF2WGxhZVdhUlpGeFJ1ZWxadm5xY1d6Uy1zSjlUbUtWeGhKZERWdnRxTzdJNVljS1NxVks3eER3b0RZ",
-      "title": "GMOA to decide on future trade union action over unresolved issues today",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T15:00:55.277313+05:30"
-    },
-    {
-      "url_hash": "0f8768c511f17f23",
-      "url": "https://www.lankabusinessonline.com/2026/12/15/opinion-sri-lanka-needs-coordination-not-another-monetary-policy-prescription",
-      "title": "Opinion: Sri Lanka Needs Coordination, Not Another Monetary Policy Prescription",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-15T15:00:55.291222+05:30"
-    },
-    {
-      "url_hash": "4978db8a0281f091",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMmhWQnBfYlotcC1mOGZJX01FdDdkSXhwQUV6MzVMeVlBNHZOZXY5N3ZBcGU2RnNYanRzMUNfUXpnY0lzQzhqS0tGd0lteWFQdzM0dkIya2JyZUxOVzdYV0tnLWY4elFGT3BNdE82M0IzQnYyMENkTk1CVkVabVFJbE9neWF5WGFYY281MEIxMkV0M0VPM05hM1lxMjRkNjQ",
-      "title": "Chatham Luxury and IWC Schaffhausen host watchmaking workshop",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T15:00:55.304752+05:30"
-    },
-    {
-      "url_hash": "2c7f519da08b18c8",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEhDQW01cm5nYVNib1FMUEp3MnhKSmRVeFcyVkhGbUlZWVc1UG53TTgzWVpFTXpOdDltVEgwTXp4X2NFZ21jMUhxNTcyMVFyZVZKSHhRdVBvR1l0TzZYdi1CTkxtZzdYUXI0cjlkUFU0eDdvUXRqUlFjR3lObTAwODdNdXFYN2hzcUhkN0gtclh6QUh4ZFVwWVMxamc0TmtyVS1kR2tqdVA2blhoemZXOFU0UWZnTzdlNmZTSmRRdGEydlBvd2RCQU1hNNIB0AFBVV95cUxNMzF3QzFRV1pqRGtSQnk5OWMwd0pOMUVJUHVpV29oNVYwZlFuaVlpY0NvLUNYeWNNUHcteXZMVGFHNmM3U0ZLUExTTm9uaWFDLWdNNHp2QUZFQXlCYXdhbmhUYktvaGtYMk1zNll1YVlTZkw3OHF1SXJiTzZ3dUFBNFljSFB2Zm5ydkFUbFV2bFFkMlI2bjRKOEJEZl90WU5BQXpRa0pRZTl6Y3lsRk00dUFVV2gtdl9PbzBOZXFOSlZjMEFUSkYzOHhoeFlIQjls",
-      "title": "Assam Studies Sri Lanka’s Tea Auctions for Clues to Better Pay for 684,000 Workers",
-      "source_name": "Devdiscourse",
-      "seen_at": "2026-12-15T15:00:55.318384+05:30"
-    },
-    {
-      "url_hash": "9ed38b872e16bc32",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ3FLelZVNXRiSGUwYy1TUS00QjhIamNMeFlwUTZhaWhXT2JiZGNpajhwa3BVdWE4ZVRvbXhuQjYtakwtd05mM3hyQ05hWXVSTElwZDFmRnJYalJpOGVWWlVyY2h1ZW1MRUM0aEtDOUxsQ3NwRktVVnZHWWlzb0dvUFpJQ2hia09KNnRjdnlUREhldHJrbUl1VGV1NGV6YW94WFpZVkZteDlXNWlpTENUaEJPeVJUbzctd1E",
-      "title": "BOC brings Visa Corporate Credit Card to Sri Lanka’s business community",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T15:00:55.331789+05:30"
-    },
-    {
-      "url_hash": "a843d36199ac6b6a",
-      "url": "https://www.newswire.lk/2026/12/15/army-colonel-recalled-from-overseas-over-viral-audio-recordings",
-      "title": "Army Colonel recalled from overseas over viral audio recordings",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T15:01:26.709020+05:30",
-      "card_headline": "සෙබළෙකුට බැණවැදුණු හඬපටයක් නිසා යුද හමුදා කනල්වරයෙකු විදේශයන්හි සිට ආපසු කැඳවයි"
-    },
-    {
       "url_hash": "dc00344b0caa522a",
       "url": "https://www.newswire.lk/2026/12/15/lpboa-to-launch-conductor-less-metro-style-bus-service-within-a-month",
       "title": "Private bus owners to launch conductor-less, metro style bus service",
@@ -10967,6 +10848,119 @@
       "title": "රෝගී ඌරන් මස් වෙළෙඳපොළට යැවූ චීනයේ මහා ජාවාරමක් – 60ක් රඳවාගෙන ප්‍රශ්න කරයි",
       "source_name": "Hiru News",
       "seen_at": "2026-12-22T01:00:49.382688+05:30"
+    },
+    {
+      "url_hash": "ba3ad4e82200525a",
+      "url": "https://www.newswire.lk/2026/12/22/india-continues-to-push-for-30-km-bridge-connecting-sri-lanka",
+      "title": "India continues to push for 30 km bridge connecting Sri Lanka",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T02:00:47.265332+05:30"
+    },
+    {
+      "url_hash": "e3ffeb414f484ed0",
+      "url": "http://island.lk/sudan-gold-mine-collapse-kills-at-least-30-people",
+      "title": "Sudan gold mine collapse kills at least 30 people",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T02:00:47.277116+05:30"
+    },
+    {
+      "url_hash": "35f6bc72b96fc69f",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONnVkcVdZbXZQZWdFMmlERC16NVRiazRlc2NVVEhlQUJobFlfUVdUcFZYOHVoQTBxNXYwXzZWdXZrRU1NZUU5UnZlbEQ5RmFCdTJCaE1qU1Z2QnhFVEtoNXdaRHBnU2pOMkljTFd6UVpUVzRCVjhZeFBBSU5CTVd0NU5NR1I4bU9JbTUyMVhfTXhTaWw2X3FhVWY4R2ZGU200TmxVX0hrNUVuU2U3V0l5YTNCRWg",
+      "title": "Strengthening export readiness of women-led businesses in Northern Sri Lanka",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T02:00:47.289053+05:30"
+    },
+    {
+      "url_hash": "30e03f0cae0abe97",
+      "url": "https://www.cricinfo.com/ci/content/story/1567068.html",
+      "title": "India look to restore normalcy as Sri Lanka eye milestone win",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-22T02:00:47.300759+05:30"
+    },
+    {
+      "url_hash": "aba7081814afbbf5",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T02:00:47.312668+05:30"
+    },
+    {
+      "url_hash": "8e6c1d736a39dc78",
+      "url": "https://hiru.lk/0yKqz6",
+      "title": "එලොව ගිහින් මෙලොව එන්න හිතෙන ගාස්තු! - මරණයේ බර දරාගත නොහැකිව ජනතාව අසීරුවේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T02:00:47.325735+05:30"
+    },
+    {
+      "url_hash": "48c4a708bbb0d11b",
+      "url": "https://dailynews.lk/2026/12/22/sports/1058613/sl-out-to-end-17-year-t-20-series-victory-drought-in-india",
+      "title": "SL out to end 17-year T-20 Series victory drought in India",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T02:00:47.338866+05:30"
+    },
+    {
+      "url_hash": "4225acd89ed0be56",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T02:00:47.351063+05:30"
+    },
+    {
+      "url_hash": "b8c4b22bcd08c7e2",
+      "url": "https://dailynews.lk/2026/12/22/business/1058587/disrupt-asia-returns-in-march-2027-to-boost-lankas-startup-ecosystem",
+      "title": "Disrupt Asia returns in March 2027 to boost Lanka’s startup ecosystem",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T02:00:47.362760+05:30"
+    },
+    {
+      "url_hash": "84ac32bd9aa33357",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T02:00:47.374400+05:30"
+    },
+    {
+      "url_hash": "05a5b5727ff35191",
+      "url": "https://dailynews.lk/2026/12/22/sports/1058615/panadura-sumangala-thrashes-strong-thomians-by-innings-and-61-runs",
+      "title": "Panadura Sumangala thrashes strong Thomians by innings and 61 runs",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T02:00:47.385922+05:30"
+    },
+    {
+      "url_hash": "8cd86e16ce051b02",
+      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058686/trincomalee-port-revenue-reaches-rs-3-28-bn-under-npp-reform-drive",
+      "title": "Trincomalee Port revenue reaches Rs. 3.28 Bn under NPP reform drive",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T02:00:47.397347+05:30"
+    },
+    {
+      "url_hash": "3a05d8bf506a9b76",
+      "url": "https://dailynews.lk/2026/12/22/business/1058595/optimism-over-revival-of-sri-lanka-pakistan-free-trade-agreement",
+      "title": "Optimism over revival of Sri Lanka–Pakistan Free Trade Agreement",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T02:00:47.408762+05:30"
+    },
+    {
+      "url_hash": "e81df6db3b5a16f4",
+      "url": "https://dailynews.lk/2026/12/22/sports/1058622/maduwanthi-strikes-twice-as-blue-eagles-thrash-defenders-4-0",
+      "title": "Maduwanthi strikes twice as Blue Eagles thrash Defenders 4-0",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T02:00:47.420351+05:30"
+    },
+    {
+      "url_hash": "839382fc0fe7c1a7",
+      "url": "https://dailynews.lk/2026/12/22/sports/1058623/bowling-failure-cost-lankan-women-3rd-odi-against-australia",
+      "title": "Bowling failure cost Lankan Women 3rd ODI against Australia",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T02:00:47.431890+05:30"
+    },
+    {
+      "url_hash": "698ab5060c33569c",
+      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058688/depression-over-bay-of-bengal-likely-today",
+      "title": "Depression over Bay of Bengal likely today",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T02:01:03.483062+05:30",
+      "card_headline": "බෙංගාල බොක්කේ පීඩන අවපාතය ප්‍රබල අවපාතයක් දක්වා වර්ධනය වීමේ අවදානමක්"
     }
   ]
 }
