@@ -1,90 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c90c26a38cc3ba88",
-      "url": "https://www.newswire.lk/2026/12/14/sikandar-raza-turns-down-bcci-request-to-enter-ipl-2027-auction",
-      "title": "Sikandar Raza turns down BCCI request to enter IPL 2027 auction",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T00:01:06.823102+05:30"
-    },
-    {
-      "url_hash": "c300ab6967b74aca",
-      "url": "https://hiru.lk/6TxmXp",
-      "title": "AI මඟපෙන්වීම් ඔස්සේ කඳු නැග්ග පිරිසකට වුණු අකරතැබ්බය - පාර වැරදී ජීවිත අනතුරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T00:01:06.837719+05:30"
-    },
-    {
-      "url_hash": "087ae029531f0f92",
-      "url": "https://hiru.lk/n1FjRD",
-      "title": "අවසන් තීරණයක් ගන්න වෛද්‍ය සංගමය හෙට රැස්වේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T00:01:06.850845+05:30"
-    },
-    {
-      "url_hash": "a4c6b305d0b5c680",
-      "url": "https://hiru.lk/H4LDqw",
-      "title": "පැය 42කින් ලොව පුරා අන්තර්ජාලය බිඳවැටෙන බවට සමාජ මාධ්‍ය ඔස්සේ ප්‍රචාරයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T00:01:06.877226+05:30"
-    },
-    {
-      "url_hash": "216f1fa5c106ff25",
-      "url": "https://hiru.lk/YKqy7z",
-      "title": "චීනයේ ‘අයිස් නගරයට’ දැවැන්ත හිම මිනිසෙක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T00:01:06.920091+05:30"
-    },
-    {
-      "url_hash": "ef8f7bd75941be4a",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HdmhBbENXbVNkb3ZLNEpLZkY1dU5XdzNyTFo2aFZTcFNTSzFoU1YtZE15UWZBcUhFZEhQLS1QU2VMVVhZb3I0",
-      "title": "Parliamentary Caucus discusses greater political representation for persons with disabilities",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T01:04:12.540614+05:30"
-    },
-    {
-      "url_hash": "44aa0686ba4d683d",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZXhULTBNODVfWnlWLVFHWG50UWw2T0NqbzVQZ05zWGNGRmEtRzZfd3ZKTVpVcWxwQmhpRVpxTWNxQWtBSzhjNWFtYXNBZ3FGeVMtUkhWMXhmUllQMlJXZVpsRHpuQlowenFseUN2UTM1WkpTR3I1LW1LYTFDdEh1dkROVk1nQzktQkJLbENxZWpsX2RMOW0wWmpJRnRHOHJjZ3AweGZuMDRZVWt5cWZJRG9YV3laZW50aHFnS2xyYUR1b1Q0LWxCT2xnZkViMXVpYUdLLWpWTW1ud1lqVFBmS0ZjREU2NWJ0RzgzeFFxMXFWQXRUTVc5U0FmZG9OS0dBQ1VreTI0NUpIZS1UZFMzNQ",
-      "title": "Sri Lanka – The General Councillor for Social Communication leads the “Salesian Leadership and Communication for the Mission” programme - ANS",
-      "source_name": "Agenzia iNfo Salesiana",
-      "seen_at": "2026-12-15T01:04:12.556818+05:30"
-    },
-    {
-      "url_hash": "9ea22d558a57e75a",
-      "url": "https://srilankacricket.lk/2026/12/nominees-for-icc-womens-player-of-the-month-for-november-2026",
-      "title": "Nominees for ICC Women’s Player of the Month for November 2026",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-15T01:04:12.573051+05:30"
-    },
-    {
-      "url_hash": "1d0708be4c71251f",
-      "url": "https://hiru.lk/SR3sx8",
-      "title": "\"අනුර පොඩි මිනිහෙක්.. ඒක තේරුම් ගන්නවත් බැරි තරමටම පොඩියි\"' - ප්‍රසාද් සිරිවර්ධන",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T01:04:12.589342+05:30"
-    },
-    {
-      "url_hash": "2566e43de19ed35a",
-      "url": "https://www.newswire.lk/2026/12/15/a-strong-sri-lankan-cricket-team-is-good-for-india-too-ashwin-names-5-players-who-give-him-hope",
-      "title": "“A strong Sri Lankan cricket team is good for India too” Ashwin names 5 players who give him hope",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T01:04:12.605848+05:30"
-    },
-    {
-      "url_hash": "b2710671f674f57b",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVG5TRGZKbHFHV3FBaElULVZnYk5iU3g0bG9RSGdVaDhSb0QySUphcEZQMUVfSTBwUUQ5dksxc2VoSzJKVnBHRWxuR2NGd2R4WnA2N3JZMFVaeVBnUTcwbWdZQ2J1U1doZm01TmZrY2ZoaHBuT3UzbDZMNmE2MTRDWWIxNk12UjNCcnBrZnRGZkZrbGJTMkZ4YWtKSmY1dFBoR3ZoR3Y3QWhVNzJ5aUJOb1FuTnY",
-      "title": "Convenient logistics and European menu: Sri Lanka is actively adapting to the needs of Belarusian tourists",
-      "source_name": "eia.media",
-      "seen_at": "2026-12-15T01:04:12.622301+05:30"
-    },
-    {
-      "url_hash": "25c26403fb6b74be",
-      "url": "https://www.cricinfo.com/ci/content/story/1563363.html",
-      "title": "Babar after SL series win: 'We have achieved nothing yet'",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-15T01:04:12.638544+05:30"
-    },
-    {
       "url_hash": "d2e361905390516d",
       "url": "https://srilankacricket.lk/2026/12/vida-partners-with-sri-lankan-national-cricket-team-as-principal-sponsor-ahead-of-market-launch",
       "title": "VIDA Partners with Sri Lankan National Cricket Team as Principal Sponsor Ahead of Market Launch",
@@ -10949,6 +10865,92 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-21T09:02:02.720256+05:30",
       "card_headline": "ශ්‍රී ලංකාවට Euro මිලියන 10ක මානුෂීය ආධාර European Commission වෙතින්"
+    },
+    {
+      "url_hash": "b43ac2299ea02614",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HZ0VFNWgtV21aNzRXY2NKWmJ0VjRhU0FUaWVNMzhONFQ5Y1p3LWdLZTVodDk1aTluQ05EQ2JMYmp6LU5zOTlV",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T09:16:01.452464+05:30"
+    },
+    {
+      "url_hash": "4f47519e21c605de",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11dkJEQ1NQR2VyNm42bzI3RE9oVkhvYWVQazFSUTdlOVNJWGVmTUVFS3c4QXFoaWN4Nzg2MENEdXNDSk42LTN6aFlWemZjZw",
+      "title": "Cooler climes all over Sri Lanka",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-21T09:16:01.467299+05:30"
+    },
+    {
+      "url_hash": "2ed893f8fd79d91a",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T09:16:01.481816+05:30"
+    },
+    {
+      "url_hash": "268de0a8e174c5fa",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2MUhTRndKbHZ2dHRGek1Za0lrMnBjQW84bnpJWmEyTGd1VDJfVzVBa3FIWktweXFFdDE2X2dUYlk0cFFZZmZV",
+      "title": "Veterans’ service does not end with retirement: Navy Commander",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T09:16:01.496279+05:30"
+    },
+    {
+      "url_hash": "440ab19cc45ad6fb",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T09:16:01.517053+05:30"
+    },
+    {
+      "url_hash": "743f98ac6bb78e1b",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T09:16:01.531483+05:30"
+    },
+    {
+      "url_hash": "33e004ebbf1cc152",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
+      "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T09:16:01.550601+05:30"
+    },
+    {
+      "url_hash": "d86efac8a6097b03",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T09:16:01.565590+05:30"
+    },
+    {
+      "url_hash": "e45ea491fd5f8eda",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T09:16:01.620146+05:30"
+    },
+    {
+      "url_hash": "fe205cfc068569a4",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T09:16:01.634943+05:30"
+    },
+    {
+      "url_hash": "dbe887604b85ea3c",
+      "url": "https://www.newswire.lk/2026/12/21/sri-lankan-singer-reported-missing-in-israel-found-by-police",
+      "title": "Sri Lankan singer reported missing in Israel found by Police",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T09:16:17.716368+05:30",
+      "card_headline": "ඊශ්‍රායලයේදී අතුරුදන් වූ යශිත් Kelambiarachchi සොයා ඊශ්‍රායල පොලිසිය සමත් වෙයි"
+    },
+    {
+      "url_hash": "e856120011f3de34",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92cm9GU3V2WWVGSjJqNU5nQXE4di11RFJwWU1KTFcyVnd2cnpiNXo0MlFZU3VKQlVmc0NsWVJyUXZvdEpzaV84",
+      "title": "Parents warned of increased risk of accidents involving children during festive season",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T09:16:31.062003+05:30",
+      "card_headline": "සව සමයේ දරුවන් අනතුරුවලට ලක්වීමේ වැඩි අවදානමක් පවතින බවට දෙමාපියන්ට දැඩි අවවාදයක්"
     }
   ]
 }
