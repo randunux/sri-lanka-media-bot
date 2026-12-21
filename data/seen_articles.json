@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bf5f36a7bff2d072",
-      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057181/ferrari-announces-resignation-of-fred-vasseur-as-team-principal",
-      "title": "Ferrari announces resignation of Fred Vasseur as Team Principal",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T08:45:51.895392+05:30"
-    },
-    {
-      "url_hash": "01564d7b43ba1ddf",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1U1a1daZ2I5UENqUXNjVGV5NUtLRmhNN2NxTW04Q09WNWg5ajg2YmxDMDB6ZEJaNEhFUFJzazRUZ1AteWFZUm53QTF3TFVCTVp4dG04ckswQUl6YzFXdVJ6eWp5SzVCeGZ2NDdCeHhSMGRLVVN1cmp2YjlmLWdlNk56MFJCNTlVelFoM0U4aXU3RXZoTHM0eGNkc1ZyUFZMcUNKR2dxN2pqbm52OXlkLWlOVG8xaHVt",
-      "title": "MCA Cricket: McLarens, Asia Asset, Maliban, Hirdaramani in Division 'E' semis",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-15T08:45:51.911878+05:30"
-    },
-    {
-      "url_hash": "2a7bd4ee7b237f4f",
-      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo",
-      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T08:45:51.928424+05:30"
-    },
-    {
-      "url_hash": "bd94ebfe34e3bae3",
-      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o",
-      "title": "First major redesign of Euro banknotes revealed",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T08:45:51.944905+05:30"
-    },
-    {
       "url_hash": "f2fa8db285da1a8b",
       "url": "https://hiru.lk/JS59Tr",
       "title": "වැඩ තහනම් PC, IPට ඇඳ හෙට්ටිවීදියේ රන් භාණ්ඩ නිශ්පාදනාගාරයකට ඇතුළු වී පවුම් 70ක් කොල්ලකයි",
@@ -10966,6 +10938,35 @@
       "title": "Supermoon in Sri Lanka After Eight Years",
       "source_name": "Newsfirst",
       "seen_at": "2026-12-21T14:46:47.027632+05:30"
+    },
+    {
+      "url_hash": "7d7b6b68833d4d1e",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA",
+      "title": "Print Edition - The Sunday Times, Sri Lanka",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-21T15:00:47.691880+05:30"
+    },
+    {
+      "url_hash": "305b8f89dcfd1a71",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnp0QmlSM0NGOFhYV1I5QW9VRHkxdTl1ZC15dXZXY05vSzVvR3p0X1BOX2pBQ24tZ0hmczNfMmdOVzFTbm53OGF0TVRWTVFLNGRhYjVsdm9RREt6RUtNQUNydWMtcVdaTk8tU0RQMjNXd2hVTFB5MzU3T1F1YjB1RDg4eEprdjhEb0ZoNG5PQ0Q",
+      "title": "Mariners hold Joint Annual Christmas Party",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-21T15:00:47.710104+05:30"
+    },
+    {
+      "url_hash": "fbe13b4b43fb695f",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0pTU3g5cXAzOUwwaW5STndad3dIcjBYMWlweWpJTVFybEREUnFSaVZzMUk1c3VsVnR1eGw2aGtWMDhBUDI4UkdtMVNxWi1wWFdwN0RVQlBpUHZVSkdybTVJWUFHTWlvay1hUXBtdVBLWmRadXFfSjRtVGpoOGdBUnpyNDNWcDl3Q0QxXzBobFpJVUhYYi1pQnRKYTE4ME9LQ0VVWEx0bw",
+      "title": "Sri Lanka inflation rises to 9.8% in November By Investing.com",
+      "source_name": "Investing.com Nigeria",
+      "seen_at": "2026-12-21T15:00:47.728048+05:30"
+    },
+    {
+      "url_hash": "68d311397082a71f",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeVc0Tm9aYjJUeG42bXZ6S3poVGc1dW9YRXdoXzZtVzdMdk9DT1pVVDVaVTJtV2dPNGxWUEs3aHRwYWc2dnFkaktOWkRpQWVmR1ZqLTZpekJFTE9BS2NMbDJWUFY0d0VsOHlac0NEX1pNS2M4N1RxS2VYNndrclE0RWZqaEJVT2tfV0k4eWh6QWQzanBoN3FPNzNYTUhvNVl6V3FQYW41VGNuT3lBdDIxTlMyMEY2UXlQZVZzVGd3bU1kczZqcHNfcTZQMA",
+      "title": "Sri Lanka's consumer prices rise 9.8% year-on-year in November",
+      "source_name": "TradingView",
+      "seen_at": "2026-12-21T15:08:16.103295+05:30",
+      "card_headline": "නොවැම්බර් මාසයේදී ශ්‍රී ලංකාවේ පාරිභෝගික මිල උද්ධමනය 9.8% දක්වා ඉහළට"
     }
   ]
 }
