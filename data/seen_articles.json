@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e3779d8ecf1c67b1",
-      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T13:18:26.814249+05:30",
-      "card_headline": "අප්‍රිකාවේ දැඩි නීති ගෙන එන LGBT විරෝධී පනත ජනපති අනුමැතියට"
-    },
-    {
-      "url_hash": "b5f2a23157d2104d",
-      "url": "https://www.newswire.lk/2026/12/15/suspected-treasure-hunters-damage-ancient-buddha-statue-in-horana",
-      "title": "Suspected treasure hunters damage ancient Buddha statue in Horana",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T13:30:57.263823+05:30"
-    },
-    {
-      "url_hash": "b956cb704180f155",
-      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057198/us-towns-entire-police-force-resigns-after-70-year-old-woman-tasered-in-traffic-stop",
-      "title": "US town’s entire police force resigns after 70-year-old woman tasered in traffic stop",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T13:30:57.279798+05:30"
-    },
-    {
       "url_hash": "f0c1d4bc585f6883",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcS1HdVM1R2VCOHNMdGFoRVpVV2xZSXZvTWRWNmt5cXVSUWVlYzM0Y1VnRnU3MFl0OHg1XzcxQzVfVGM1ZEI0NThrWTNIZDBiN2VPMi1SZGJIVlVWazhUMksxcjNRclRsdEViSVhHQ09nYXBQemh0VVVTSU1rZEoxdnJkd3pjdG1Gd3JUQnZXaWZXMnV2Z3c0MVRJeWpoRXN2bVFwNzI4VGtsRlFiS2RkeDNSYXNwWXA1",
       "title": "M W Institute of Culinary Art bridges education, global hospitality careers",
@@ -10965,6 +10943,28 @@
       "title": "Sri Lankan arrested in Chennai for fraudulently obtaining Indian passport",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T21:00:59.692638+05:30"
+    },
+    {
+      "url_hash": "5679e20cb4af7f76",
+      "url": "https://www.newswire.lk/2026/12/21/presidents-fund-awards-scholarships-to-87-children-of-lottery-sellers",
+      "title": "President’s Fund awards scholarships to 87 children of lottery sellers",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T21:16:15.532166+05:30"
+    },
+    {
+      "url_hash": "a97cb17f5da93d23",
+      "url": "https://hiru.lk/tXZ9t3",
+      "title": "ෂෙයික් හසීනාගේ යළි පැමිණීමේ සැලසුමත් සමඟ බංග්ලාදේශයේ ආරක්ෂාව දැඩි කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T21:16:15.547347+05:30"
+    },
+    {
+      "url_hash": "59908c1068957938",
+      "url": "https://www.newswire.lk/2026/12/21/water-board-pays-rs-2-5-billion-dividend-to-treasury",
+      "title": "Water Board pays Rs. 2.5 billion dividend to Treasury",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T21:19:59.226098+05:30",
+      "card_headline": "ජල සම්පාදන මණ්ඩලයේ ලාභයෙන් රුපියල් බිලියන 2.5ක් මහා භාණ්ඩාගාරයට පිරිනමයි"
     }
   ]
 }
