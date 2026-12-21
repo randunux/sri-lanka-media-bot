@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f6e69556cdbb6741",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHRFc2ZDRmJ0NU9hcHA5V1VYREN0eWZiYTlxc0hzT2V2RnhkUDhMbzJLbjU5VDloWTV5VWZTaHVOX3RPeWlFM2tsQXVYM2QwYXJwQlA2WFlaczJvLW1LbU9DT1hvTkhvcDEyVlRMeHRPWWpfVGNKVkN3bHI1bzh3SEdTOW0yRWlqY21EWVhOUEJteDBGUEo1M3JrWHRaZXlNMFhIb2VpemdOQXhGZ2g5TWhDVjVuQXFRbzg2dmMzWG13TzBFRWIzeC1TVTFjWmV2dXNidEx4QQ",
-      "title": "Ministry of Crab and UNDP Sri Lanka renew commitment to mangrove restoration and coastal conservation",
-      "source_name": "United Nations Development Programme",
-      "seen_at": "2026-12-15T15:16:02.910981+05:30"
-    },
-    {
-      "url_hash": "85faa26d6428bcd4",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFpiWURTcTFRUXdUU1A0dnZfS2p5SnM0TUw4dEthbGdOaEhoOVhwWjBqVkp3bDhUcUJNcDZMMzJYM19NUFloOU5NMEFxdEU0VWhPaUtfZlJzZXhPWnpKRHctYmRKZG5nMUV3V1JCUk9JTUxpZnFjLTBmSk9ZWjlxVS05Qm03UlVmY3hvdUpR",
-      "title": "New Sri Lankan Scorpion Species Found in Lowland Rainforests",
-      "source_name": "Bioengineer.org",
-      "seen_at": "2026-12-15T15:16:24.899480+05:30",
-      "card_headline": "ලංකාවේ පහතරට තෙත් වනාන්තරවලින් අලුත් ගෝනුස්සන් විශේෂයක් විද්‍යාඥයින් සොයාගනියි"
-    },
-    {
-      "url_hash": "a1ea110de062bf22",
-      "url": "https://www.newswire.lk/2026/12/15/talks-held-to-boost-korean-language-in-sri-lankan-schools",
-      "title": "Talks held to boost Korean language in Sri Lankan schools",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T15:30:53.119927+05:30"
-    },
-    {
       "url_hash": "59b04e46b7212ca9",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1cjhJdm9uV21SNlhoQllWakxPazluaUhZVWxIZG9vcVZKdWRETzhaOE83RzhVNU9Xa1hlSkl6ZVRoMzdIN19yR01LTl9jdTdFVVVIR2ZDMEFWS0dzU3QwUzVVQ1B3MzZMaC1TQS0yaXJKc01aeW5TUjNib2U",
       "title": "China donates school uniform fabric to Sri Lanka for 2027",
@@ -10957,6 +10935,27 @@
       "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
       "source_name": "BBC World News",
       "seen_at": "2026-12-22T04:00:49.112511+05:30"
+    },
+    {
+      "url_hash": "006afcbd922e565a",
+      "url": "http://island.lk/lal-kanthas-blunt-talk-food-for-thought",
+      "title": "Lal Kantha’s blunt talk: Food for thought",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T05:01:07.490571+05:30"
+    },
+    {
+      "url_hash": "4a8b052bf6b25549",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T05:01:07.505326+05:30"
+    },
+    {
+      "url_hash": "b64a8f822b023913",
+      "url": "http://island.lk/prime-minister-meets-second-and-third-generation-young-sri-lankans-living-overseas",
+      "title": "Prime Minister Meets Second- and Third-Generation Young Sri Lankans Living Overseas",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T05:01:07.519969+05:30"
     }
   ]
 }
