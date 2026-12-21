@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "18deb994b3d7acc5",
-      "url": "https://hiru.lk/9dZ5Jk",
-      "title": "සිදුකෙරෙන විමර්ශනයකට අදාළව ප්‍රකාශයක් ලබා දීමට හිටපු රාජ්‍ය අමාත්‍ය ආචාර්ය නාලක ගොඩහේවා අල්ලස් කොමිසමට පැමිණෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T10:01:24.903924+05:30",
-      "card_headline": "විමර්ශනයකට අදාළව ප්‍රකාශයක් ලබා දීමට ආචාර්ය නාලක ගොඩහේවා අල්ලස් කොමිසමට පැමිණෙයි"
-    },
-    {
-      "url_hash": "a8354ec47bc7ef94",
-      "url": "https://hiru.lk/p3TS4M",
-      "title": "ක්‍රිෂ් සහ එයාර්බස් නඩු වෙනුවෙන් නාමල් රාජපක්ෂ අද අධිකරණයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T10:01:37.789526+05:30",
-      "card_headline": "ක්‍රිෂ් සහ එයාර්බස් නඩු විභාගය සඳහා නාමල් රාජපක්ෂ අද අධිකරණයට"
-    },
-    {
-      "url_hash": "2e6833bb37c90434",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiQnpvWjBvbEZ3eWhpMnVmZlRJYXhELWxqUHZfdEhyQURGd3pYVXpObUM0OFBfLTZQdFFHdC1Zak51VjV1T09Z",
-      "title": "Anojan Sivarasa expresses gratitude to legal team following release in Saudi Arabia",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T10:15:50.274194+05:30"
-    },
-    {
       "url_hash": "eddd8d7c0bf1b3cf",
       "url": "https://hiru.lk/M5A5vx",
       "title": "ආසියානු කොටස් වෙළෙඳපොළ පසුබෑමක - අමෙරිකානු කොටස් වෙළෙඳපොළේ සුළු වර්ධනයක්",
@@ -10967,6 +10944,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T17:01:48.058565+05:30",
       "card_headline": "රෝහල්වල දත්ත පද්ධති ශක්තිමත් කිරීමට WHO වෙතින් රුපියල් මිලියන 40ක මූල්‍ය ආධාරයක්"
+    },
+    {
+      "url_hash": "f1973c8f5b66d8c8",
+      "url": "https://www.newswire.lk/2026/12/21/rainfall-of-around-50mm-expected-in-several-parts-of-sri-lanka-over-next-36-hours",
+      "title": "Rainfall of around 50mm expected in several parts of Sri Lanka over next 36 hours",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T17:16:19.765074+05:30"
+    },
+    {
+      "url_hash": "8ac40b43eca00a9b",
+      "url": "https://hiru.lk/Y33sNk",
+      "title": "ජනපති පැල්මඩුල්ල ගල්පොත්තාවල රජමහා විහාරස්ථානයේ ආගමික වතාවත්වලට එක් වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T17:16:19.777784+05:30"
+    },
+    {
+      "url_hash": "50b495a685cbf983",
+      "url": "https://www.lankabusinessonline.com/2026/12/19/foreign-minister-vijitha-herath-to-undertake-an-official-visit-to-rwanda",
+      "title": "Foreign Minister Vijitha Herath to Undertake an Official Visit to Rwanda",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-21T17:16:40.321241+05:30",
+      "card_headline": "විදේශ අමාත්‍ය විජිත හේරත් අප්‍රිකානු කලාපයේ රුසියාවට සහ රුවන්ඩාවට නිල සංචාරයක"
     }
   ]
 }
