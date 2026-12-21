@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dc00344b0caa522a",
-      "url": "https://www.newswire.lk/2026/12/15/lpboa-to-launch-conductor-less-metro-style-bus-service-within-a-month",
-      "title": "Private bus owners to launch conductor-less, metro style bus service",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T15:02:13.720046+05:30",
-      "card_headline": "කොන්දොස්තරලා නැති cashless බස් සේවාවක් මසක් ඇතුළත ඇරඹීමට පෞද්ගලික බස් සංගමයෙන් යෝජනාවක්"
-    },
-    {
-      "url_hash": "569b104ad1aa1eab",
-      "url": "https://www.newswire.lk/2026/12/15/united-motors-awarded-rs-2-billion-contact-to-supply-50-low-floor-bus",
-      "title": "United motors awarded Rs. 2 billion contact to supply 50 low- floor bus",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T15:03:05.001113+05:30",
-      "card_headline": "නාගරික ප්‍රවාහනයට low-floor බස් 50ක් සැපයීමට United Motors සමාගමට රුපියල් බිලියන 2.06ක කොන්ත්‍රාත්තුවක්"
-    },
-    {
       "url_hash": "676cf002331f2752",
       "url": "https://www.newswire.lk/2026/12/15/three-young-heroes-save-o-l-student-from-drowning-in-galle",
       "title": "Three young heroes save O/L student from drowning in Galle",
@@ -10961,6 +10945,20 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-22T02:01:03.483062+05:30",
       "card_headline": "බෙංගාල බොක්කේ පීඩන අවපාතය ප්‍රබල අවපාතයක් දක්වා වර්ධනය වීමේ අවදානමක්"
+    },
+    {
+      "url_hash": "821ab0a47ac011e3",
+      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058676/talks-on-indo-lanka-investment-treaty",
+      "title": "Talks on Indo-Lanka Investment Treaty",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T03:00:55.708190+05:30"
+    },
+    {
+      "url_hash": "ef9da8ffd1ae3783",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZWpNTzM4N2VRbXhHUTAzSmRMNTh2MWlYN3dzQ0FkZUZ5YnA5WkJaNnEwU3ZUazVwaDVIWmpMLVNNWmFod1A4alE0UUEtd3FrdFF6ak9meFFYVkdUdlpaTEFpS1ZrR3lOWEpoZ3pvWktMTENacmJJVVl3V2NhRU9BQzZ4TmNQQQ",
+      "title": "Has Government abolished wrong tourism levy?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T03:00:55.721514+05:30"
     }
   ]
 }
