@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "30e03f0cae0abe97",
-      "url": "https://www.cricinfo.com/ci/content/story/1567068.html",
-      "title": "India look to restore normalcy as Sri Lanka eye milestone win",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-15T14:00:46.972836+05:30"
-    },
-    {
-      "url_hash": "3b4612b2ccf799c4",
-      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o",
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T14:00:46.985482+05:30"
-    },
-    {
       "url_hash": "0424e9e414bcbc46",
       "url": "https://hiru.lk/6ARztS",
       "title": "GMOA වැඩවර්ජනය කල් දමයි - ජනපති එක්ක 18 වැනිදා සාකච්ඡාවක්",
@@ -10967,6 +10953,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-22T00:01:11.393785+05:30",
       "card_headline": "වසර 13ක් බිරිඳට වධ දුන් සැමියාට ජීවිතාන්ත සිරදඬුවම් හිමිවේ"
+    },
+    {
+      "url_hash": "391f18ebc0945d25",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHlMdDludVRNU0lUNl91MEFfa1otS3JBaXdGWkp0T21hemtINlpKWFc5cVhNbkdxQTRCZ29uOXZOY0J1Vm5jaHFMQmFzYUdxZ0MtaGdIRkwxanl3MlFSanVFVy0xaFBkQjl5MzNXN080cjNRQUdHckx0RDh4WS13R1VCZzJlQQ",
+      "title": "Semester at Sea: Savoring Sri Lanka",
+      "source_name": "The Pacifican",
+      "seen_at": "2026-12-22T01:00:49.369614+05:30"
+    },
+    {
+      "url_hash": "a0a53d71142ef735",
+      "url": "https://hiru.lk/P5Sz2h",
+      "title": "රෝගී ඌරන් මස් වෙළෙඳපොළට යැවූ චීනයේ මහා ජාවාරමක් – 60ක් රඳවාගෙන ප්‍රශ්න කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T01:00:49.382688+05:30"
     }
   ]
 }
