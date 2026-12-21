@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "676cf002331f2752",
-      "url": "https://www.newswire.lk/2026/12/15/three-young-heroes-save-o-l-student-from-drowning-in-galle",
-      "title": "Three young heroes save O/L student from drowning in Galle",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T15:03:28.197583+05:30",
-      "card_headline": "ගාල්ල කොටුවේදී ගිලෙමින් සිටි O/L සිසුවා බේරාගත් වීර පාසල් සිසුන් 3දෙනා"
-    },
-    {
-      "url_hash": "fe3151ef4078172d",
-      "url": "https://www.newswire.lk/2026/12/15/sri-lanka-seeks-chinas-support-to-modernise-water-supply-sector",
-      "title": "Sri Lanka seeks China’s support to modernise water supply sector",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T15:04:11.373929+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ ජල සම්පාදන ක්ෂේත්‍රය නවීකරණයට චීනයේ තාක්ෂණික සහාය ඉල්ලයි"
-    },
-    {
-      "url_hash": "8c9903cc99cde47e",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6S0FvRnE3cFhTSWVHNl9jWFU2R3gxVzNkcnhPX3J2QnU3bjhmZjIxZk9Qb3NjZ2Y0ZEw2UmxWYWVGbl9fVDJr",
-      "title": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T15:16:02.894135+05:30"
-    },
-    {
       "url_hash": "f6e69556cdbb6741",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHRFc2ZDRmJ0NU9hcHA5V1VYREN0eWZiYTlxc0hzT2V2RnhkUDhMbzJLbjU5VDloWTV5VWZTaHVOX3RPeWlFM2tsQXVYM2QwYXJwQlA2WFlaczJvLW1LbU9DT1hvTkhvcDEyVlRMeHRPWWpfVGNKVkN3bHI1bzh3SEdTOW0yRWlqY21EWVhOUEJteDBGUEo1M3JrWHRaZXlNMFhIb2VpemdOQXhGZ2g5TWhDVjVuQXFRbzg2dmMzWG13TzBFRWIzeC1TVTFjWmV2dXNidEx4QQ",
       "title": "Ministry of Crab and UNDP Sri Lanka renew commitment to mangrove restoration and coastal conservation",
@@ -10959,6 +10936,27 @@
       "title": "Has Government abolished wrong tourism levy?",
       "source_name": "Daily FT",
       "seen_at": "2026-12-22T03:00:55.721514+05:30"
+    },
+    {
+      "url_hash": "9a9f5e4003ce4f39",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnM1aVlFMmpLODhJYi1RVzdoa1hBVXdOWVV6SkZPQkpuejBLZGZUVHNnQUJxZTFOS0h5U2RBU004bExDTGJBWkp4VFgzUldxLUxNTUlQdkI1NGFPTmdqOEdPSEUtMW9rNUxHNi10eGljSzBMU21Ub0lhZEdZQjRDQnRlSHBIUkVRLU56M05SZVQ0dWlVcGZoWENSOGlhd19DWFFR",
+      "title": "District Results - Polonnaruwa",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T04:00:49.082332+05:30"
+    },
+    {
+      "url_hash": "65b982e417e36bd5",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T04:00:49.096661+05:30"
+    },
+    {
+      "url_hash": "e56339df4f7c82bd",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T04:00:49.112511+05:30"
     }
   ]
 }
