@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0d2e06ead9846d79",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX043MjNBY01VT0d1UDhYQklOUElCWXg2WGV2MXFjNkp2OXVUcXNmcngzd3preHpCN09ieVB4enliRkJPNjF3V05hMGJYWEEtRzkySlNMMTlfSElOeU1oNEFXblFIR2N2ZmRFMVhyeEt0YkZYN3RDMFBuNE95b3BCS1VsSG4yN2pTREJFMzRHalFyUGNnemx6NGdDUTVaLWlwc3RSRUU0OWFsLVRROWF3dlJsWnk",
-      "title": "Colombo Shopping Festival 2026 kicks off in grand style at BMICH",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-15T14:00:46.947745+05:30"
-    },
-    {
       "url_hash": "17fcd492d89367c6",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORUt1T3NielQyMHNTSk82WVl4Q3RKNVUza2t3U0ROemlDdXFKSExhdzRQZ1RKUEFHWFJlek8wMzJZTnFScVZaaElhSFFSWWo0ZVBaZkJpQ3pBem5hNm9SdmZGSlFTMnVMSnB1YlhCRWVVZVhGMWtsMTh0bHB4Q0FpMHJkd096NXhPX1BLM2Q4ZjU5ekhTRklFVi02bDlEbTkzOFVHNUhvNkJaMWhMTjVZ",
       "title": "Malaysian woman’s missing iPhone 16 Pro Max turns up in Sri Lanka",
@@ -10966,6 +10959,13 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-21T22:32:12.026427+05:30",
       "card_headline": "අමෙරිකානු හමුදා අත්අඩංගුවට ගැනීම වැළැක්වීමට ආරක්ෂක සැලසුම් කළ බව ග්‍රීන්ලන්ත අගමැති හෙළිකරයි"
+    },
+    {
+      "url_hash": "5e93bd0051ac06c5",
+      "url": "https://hiru.lk/2XDrSb",
+      "title": "පුනරුත්ථාපනය ලබන තරුණයින් හමුවීමට ජනපති පැල්මඩුල්ලට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T23:01:25.288353+05:30"
     }
   ]
 }
