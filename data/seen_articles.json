@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7eb4487b3bff454b",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BakRMVDJFRktyX0dxV0dLdllNZS15M1JEN1VJVjg5OW1sMElTbUM1N0ZjenU2cHh6ZENwa2UwSm5vc3gzOUZz",
-      "title": "Pope Leo XIV names his first 7 cardinals, including the archbishops of New York, Paris, Addis Ababa",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T00:01:06.761309+05:30"
-    },
-    {
-      "url_hash": "85cf0045d9886411",
-      "url": "https://www.newswire.lk/2026/12/14/dont-expect-npp-to-split-or-govt-to-collapse-president-tells-opposition",
-      "title": "Don’t expect NPP to split or Govt to collapse: President tells Opposition",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T00:01:06.776912+05:30"
-    },
-    {
-      "url_hash": "ca2682b21cf6ae66",
-      "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
-      "title": "Japanese choose 'storm' as nation's word of the year",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T00:01:06.791328+05:30"
-    },
-    {
-      "url_hash": "97d16260bed92564",
-      "url": "https://hiru.lk/74kBWp",
-      "title": "සුඩානයේ කාර්ටූම් නුවර ඩ්‍රෝන ප්‍රහාරයකින් කාන්තාවක් මරුට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T00:01:06.807529+05:30"
-    },
-    {
       "url_hash": "c90c26a38cc3ba88",
       "url": "https://www.newswire.lk/2026/12/14/sikandar-raza-turns-down-bcci-request-to-enter-ipl-2027-auction",
       "title": "Sikandar Raza turns down BCCI request to enter IPL 2027 auction",
@@ -10947,6 +10919,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T08:45:58.617393+05:30",
       "card_headline": "රුසියාවේ S7 Airlines ගුවන් සේවය කොළඹට මංගල ගුවන් ගමන් ආරම්භ කරයි"
+    },
+    {
+      "url_hash": "f8a174b645a89bea",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTB6M3ctbzEyRG5NSnFGcGZrRDR0NW5pTFFZQTdiQWdHSXdhNHhsa01HV0hsa1JDOUJ0VDIxTC1RR0lCX29icUlGNjZHLU5uWWVPT0otSFU4b2V0bWVsYkdnOXBELVBaRVFTRzNFc2w3R3BSTjlQS0lQanB2Z3lwM0VyRXRWNDROdUt1OHRqOFh6dVBDQVJINU85M254dzZWdUpOUTd3ZTIzZw",
+      "title": "High Commissioner of Sri Lanka to Canada presents Letters of Credence",
+      "source_name": "Colombo Gazette",
+      "seen_at": "2026-12-21T09:00:49.974398+05:30"
+    },
+    {
+      "url_hash": "84a9e7d57932996d",
+      "url": "https://www.newswire.lk/2026/12/21/recreational-trip-ends-in-tragedy-as-man-dies-after-falling-from-bus",
+      "title": "Recreational trip ends in tragedy as man dies after falling from bus",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T09:00:49.992895+05:30"
+    },
+    {
+      "url_hash": "6f7971c2a4efc312",
+      "url": "https://www.newswire.lk/2026/12/21/low-pressure-area-red-warning-issued-for-naval-and-fishing-communities",
+      "title": "Low-pressure area: Red warning issued for naval and fishing communities",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-21T09:01:37.284019+05:30",
+      "card_headline": "හම්බන්තොට ආසන්නයේ අඩු පීඩන කලාපයක්: ධීවර හා නාවික ප්‍රජාවට රතු නිවේදනයක්"
+    },
+    {
+      "url_hash": "3d036325da22a7b0",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsTEx5R3ZRcWgtNDY0RFVDQjg3SHB0QTUxdEtVTVJQWnBaMW8tVmpiOGVzZmdfV1pvelBObEVwdk5JeDlMSFE",
+      "title": "European Commission grants 10 million Euros humanitarian aid to Sri Lanka",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-21T09:02:02.720256+05:30",
+      "card_headline": "ශ්‍රී ලංකාවට Euro මිලියන 10ක මානුෂීය ආධාර European Commission වෙතින්"
     }
   ]
 }
