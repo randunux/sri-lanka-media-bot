@@ -1,37 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e0190537d9b2b111",
-      "url": "https://www.newswire.lk/2026/12/15/itak-protests-against-pta-and-proposed-anti-terrorism-law-outside-presidents-office",
-      "title": "ITAK protests against PTA and proposed anti-terrorism law outside President’s Office",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T11:18:52.014230+05:30",
-      "card_headline": "ප්‍රතිරෝධක පනතට එරෙහිව ජනාධිපති ලේකම් කාර්යාලය ඉදිරිපිටදී ITAK විරෝධතාවක්"
-    },
-    {
-      "url_hash": "7398d08b0cc862e2",
-      "url": "https://hiru.lk/48HcA6",
-      "title": "හිටපු විභාග කොමසාරිස් ජනරාල් අනුර එදිරිසිංහ අභාවප්‍රාප්ත වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T11:19:05.511359+05:30",
-      "card_headline": "හිටපු විභාග කොමසාරිස් ජනරාල් අනුර එදිරිසිංහ අභාවප්‍රාප්ත වෙයි"
-    },
-    {
-      "url_hash": "3c2938f7e9071d42",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54WlRMSU1ySVBOd1RJMVc4S2dvbVVLckRrUVdBeVZsU280aXgyVjE5T1ZDWmhOUjVBaUdsVndyeTVpakwxb1dENlFlbFp0RHJjb1FCVVQ4V3B6TXdJblc4eFZyNVBkRFRq",
-      "title": "Comprehensive Economic Partnership Agreement between India and Sri Lanka",
-      "source_name": "Ministry of External Affairs",
-      "seen_at": "2026-12-15T11:30:50.371291+05:30"
-    },
-    {
-      "url_hash": "7632dcef8c3d96ab",
-      "url": "https://hiru.lk/GZjZT0",
-      "title": "හොරණ රජමහා විහාරස්ථානයේ සැතපෙන බුද්ධ ප්‍රතිමාවකට නිධන් හොරුන්ගෙන් හානි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T11:35:58.053820+05:30",
-      "card_headline": "හොරණ රජමහා විහාරස්ථානයේ සැතපෙන බුද්ධ ප්‍රතිමාවකට නිධන් හොරුන්ගෙන් දැඩි හානි"
-    },
-    {
       "url_hash": "7629ac9bc6f8a541",
       "url": "https://www.newswire.lk/2026/12/15/sri-lankan-troops-honoured-for-successful-anti-gang-operation-in-haiti",
       "title": "Sri Lankan troops honoured for successful anti-gang operation in Haiti",
@@ -10964,6 +10933,34 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-21T18:18:43.300058+05:30",
       "card_headline": "UN රෙගුලාසි යටතේ නම් කළ පුද්ගලයන්ගේ සියලු මූල්‍ය වත්කම් තහනම් කිරීමට නියෝග"
+    },
+    {
+      "url_hash": "5c701a5625edddb6",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NR3BuN29hRlp0WjJQRkNSUFhYdUMydE9lOEVpZzd0TldfVEEtMzVKYW9LMkpZT2NtLTdlLTNXbExldUplUXlB",
+      "title": "Myanmar sentences 18 Thai nationals to 27 years in prison over scams",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-21T18:31:05.481259+05:30"
+    },
+    {
+      "url_hash": "54f11b6c686d5cbd",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOamFhMjZuYUQta3VFMzdHUng5dlpQY2hGNVhQdklDOERHX1hnTnpTUjNRdlpMck5jY0c2cVdld19qbzRkUEdmVUdHay1RYmlNaXQxeU1icmRaU3k2ZmNWSUZ2a3BMWW9vanBaTEk3VTFjeEc4M044eHVUOWV1d1dNdjkxMTBRam5MazM5d2hfQV95bFlOWVJmX0tJSVVQUjdoaXpab0VR0gGrAUFVX3lxTE03ZnBjdExTdEhsRVVEQ0ZNeTJlS2d6aFpFaDE0MWFJSU9TN2QzVGs0Z1NJcnZBZjcydmVOOUZfbm9JaVg5VUktNmRfZnZvTHZxUGlxcTBiNzBRVVJfWXZCWEVsckVPQlA2elJLOE5YQ3FYTXdKYkVQQkxtQWMtNG50eVAzQXU3dE5Ld0dJa0o2MXRZMGFuZXF3QlRpZDJzYUJqTndydXEySDdSTQ",
+      "title": "Colombo calling: Shweta Kapur takes 431-88 to Sri Lanka",
+      "source_name": "Lifestyle Asia Hong Kong",
+      "seen_at": "2026-12-21T18:31:05.498588+05:30"
+    },
+    {
+      "url_hash": "3f269e27a17fcffa",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-21T18:31:05.518206+05:30"
+    },
+    {
+      "url_hash": "94deb87d46efdb55",
+      "url": "https://hiru.lk/MP4gzc",
+      "title": "මෙරට උද්ධමනය යළිත් ඉහළ යයි – නොවැම්බරයේදී 9.8%යි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-21T18:31:05.535687+05:30"
     }
   ]
 }
