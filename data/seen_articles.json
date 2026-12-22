@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "04e0ba11837fa20d",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRF9rekhCMkdrTGp0d0UzSmlkWGVROEdYWXhoamkycmFrdVAzTVQtWGhSczdTLXBHSm1LZWI0RnRIN0ZPd0hqZTZ6QU9ZWjlnb1dJYnIySjJ5RVh6MXBoZXM5ZGNjR1VZWXdhbFlYeTJ4alI1elVoUl9SZHQ2ZDA3dHB6MVNOb3lsM0FWZ2RrNDR0NzNOVzlZRlRJRkpVSy1fd0lqYWtxenF4MFd5bmVFX1Nua0Y",
-      "title": "Noted poet R. Cheran chronicled the ravages of Sri Lanka’s civil war",
-      "source_name": "The Globe and Mail",
-      "seen_at": "2026-12-16T01:00:56.519437+05:30"
-    },
-    {
       "url_hash": "d79b2b389f49355f",
       "url": "https://hiru.lk/5YgWQq",
       "title": "ඩුබායි හි ගුවන් ටැක්සි අත්හදා බැලීමේ පියාසැරිය සාර්ථකව අවසන් වෙයි",
@@ -10974,6 +10967,13 @@
       "source_name": "The Policy Edge",
       "seen_at": "2026-12-22T11:46:37.525324+05:30",
       "card_headline": "ඉන්දියාව සමඟ සාධාරණ වෙළඳපොළක් සහ සම්බන්ධතා ප්‍රගතිය ඉල්ලා පාර්ලිමේන්තු කමිටුවෙන් බලපෑම්"
+    },
+    {
+      "url_hash": "c65a45511766d4d6",
+      "url": "https://www.cricinfo.com/ci/content/story/1567150.html",
+      "title": "Ryan van Niekerk all praise for SL's 140 kph pace attack",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-22T12:01:00.015194+05:30"
     }
   ]
 }
