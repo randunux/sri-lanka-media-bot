@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ab3edf02c406821a",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:38:48.334041+05:30"
-    },
-    {
       "url_hash": "66b965410487e851",
       "url": "https://hiru.lk/73sC5H",
       "title": "බ්‍රිතාන්‍යයේ Sainsbury’s සුපිරි වෙළඳසැල් ජාලයට සයිබර් ප්‍රහාරයක්",
@@ -10967,6 +10960,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T09:31:08.986855+05:30",
       "card_headline": "ඉන්දියාව සමඟ ඇති ඇමරිකන් ඩොලර් බිලියන 3.29ක වෙළඳ හිඟය පියවීමට නව අපනයන උපායමාර්ග"
+    },
+    {
+      "url_hash": "38fa64c087f8e9cd",
+      "url": "https://www.newswire.lk/2026/12/22/editors-guild-urges-media-ministry-to-safeguard-independence-of-rti-commission",
+      "title": "Editors’ Guild urges Media Ministry to safeguard independence of RTI Commission",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T09:46:45.927147+05:30",
+      "card_headline": "තොරතුරු දැනගැනීමේ කොමිසමේ ස්වාධීනත්වය ආරක්ෂා කරන්නැයි සංස්කාරක සංගමය බලකරයි"
     }
   ]
 }
