@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "afea96b501e28028",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPMzBzZEg1VVAydDVxUjRoV3dtb3lMU0tTUHhaMFI0MWJHbElOSnlnalZZWkhaU3lOa3ZqandZQnd3bmRQbmJXQ3Yzdi1jUndXUzd4VklJSzJxRENuUmRrNU5mN2hqa0F6V0l4ZmJPSUdBWmZMMjZFUGpVR1otSFpSQld1OVlBcnU0TDEyQUV4RE53dk5QN3B2aDVuZ3QyWjJGRVV1eWgydUdBVlh3VWdvcTRTa3V5dUNyb2E3V0doMFoxQjdiejNaU3dHb3hBdjJTc0poSVNuTkN1S2pjQ1k1WGZjN3Boa2dCamJqOTAwYXB4Nm9jeGlneTVrU2x1b0pqWUJmbE5jWjkyLWM3Rkd3cmszVWNsZk1TTzN6VXk3X3piVU5L",
-      "title": "Hamilton Reserve Bank Wins US$370 Million New York Court Summary Judgment Against Sri Lanka",
-      "source_name": "News-Press NOW",
-      "seen_at": "2026-12-16T06:03:16.484780+05:30",
-      "card_headline": "New York අධිකරණයේ US$ මිලියන 370ක නඩුවෙන් Hamilton Reserve Bank එකට ජය"
-    },
-    {
       "url_hash": "f2056e3ca64cd0b7",
       "url": "http://island.lk/nr-granted-bail-in-airbus-case-re-remanded-over-pending-krrish-allegations",
       "title": "NR granted bail in airbus case; re-remanded over pending Krrish allegations",
@@ -10980,6 +10972,14 @@
       "title": "අයිස්ලන්තයට පැමිණි දුර්ලබ හිම වලසුන් දෙදෙනෙකු ඝාතනය කෙරේ",
       "source_name": "Hiru News",
       "seen_at": "2026-12-22T14:01:17.108048+05:30"
+    },
+    {
+      "url_hash": "e0876d72253a863f",
+      "url": "https://www.newswire.lk/2026/12/22/dickoya-hospital-employee-arrested-over-alleged-sexual-abuse-of-15-year-old-girl",
+      "title": "Dickoya Hospital employee arrested over alleged sexual abuse of 15-year-old girl",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T14:17:34.864405+05:30",
+      "card_headline": "ඩිකොය ආරෝග්‍යශාලාවේ සේවකයෙක් 15 හැවිරිදි දැරියකට අතවර කිරීමෙන් අත්අඩංගුවට"
     }
   ]
 }
