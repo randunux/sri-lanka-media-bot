@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d3d4bea6917af07c",
-      "url": "https://www.newswire.lk/2026/12/15/slc-tells-contracted-players-not-to-withdraw-from-ipl-auction",
-      "title": "SLC tells contracted players not to withdraw from IPL auction",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T22:45:54.707634+05:30"
-    },
-    {
-      "url_hash": "a144fd956cbc1839",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:45:54.725319+05:30"
-    },
-    {
-      "url_hash": "8cde67793d27f174",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCUWlCbUt4RGlTZmRMUXVCZUtab0VNTU11cmszRDlzTk1lOHd2QXk3WGRRMENyT1JUMGdqR3NEZFo4Z2lhYUdv",
-      "title": "EU lawmakers criminalise designing AI that produces child sex abuse content",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T22:45:54.742578+05:30"
-    },
-    {
-      "url_hash": "4607e1ff88d8db69",
-      "url": "https://hiru.lk/3c6MNQ",
-      "title": "2026 වසරේ 03 වන කාර්තුව සඳහා දළ දේශීය නිෂ්පාදිතයේ වර්ධන වේගය 2.6% ක් ලෙස, ඇස්තමේන්තු කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T22:45:54.759793+05:30"
-    },
-    {
       "url_hash": "79f48a3fec596547",
       "url": "https://www.newswire.lk/2026/12/15/aswesuma-allowances-for-persons-with-disabilities-and-kidney-patients-to-increase-to-rs-12500",
       "title": "Aswesuma allowances for persons with disabilities and kidney patients to increase to Rs. 12,500",
@@ -10973,6 +10945,34 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-22T11:16:37.049300+05:30",
       "card_headline": "වායු ගුණාත්මක දර්ශකය අදත් ඉහළට: ශරීරයට අහිතකර මට්ටමක පවතින බවට අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "89ee880e78838885",
+      "url": "https://www.newswire.lk/2026/12/22/china-cancels-dune-part-three-premiere-amid-dalai-lama-controversy",
+      "title": "China cancels Dune: Part Three premiere amid Dalai Lama controversy",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T11:30:56.285484+05:30"
+    },
+    {
+      "url_hash": "44f7edb1ddcfbee2",
+      "url": "http://island.lk/un-security-council-recommends-catherine-pollard-as-interim-chief",
+      "title": "UN Security Council recommends Catherine Pollard as interim chief",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T11:30:56.297523+05:30"
+    },
+    {
+      "url_hash": "e1d683d469f96207",
+      "url": "https://www.newswire.lk/2026/12/22/british-high-commissioner-goes-christmas-shopping-in-pettah-video",
+      "title": "British High Commissioner goes Christmas shopping in Pettah (Video)",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T11:30:56.309300+05:30"
+    },
+    {
+      "url_hash": "66b895a48c20b0bf",
+      "url": "http://island.lk/santner-joins-new-zealand-squad-for-melbourne-patel-heads-to-super-smash",
+      "title": "Santner joins New Zealand squad for Melbourne, Patel heads to Super Smash",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T11:30:56.321217+05:30"
     }
   ]
 }
