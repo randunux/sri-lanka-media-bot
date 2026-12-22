@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "89a5fffad440d092",
-      "url": "https://hiru.lk/B64gF4",
-      "title": "විදෙස් රැකියා සිහින මවමින් ලක්ෂ ගණන් ගැරූ වෙන්නප්පුවේ ජාවාරම හිරු CIA හෙළි කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T02:01:19.110761+05:30"
-    },
-    {
-      "url_hash": "167b4209c13d989e",
-      "url": "https://dailynews.lk/2026/12/16/general-opinion/1057353/wasted-watts-to-clean-fuel",
-      "title": "Wasted watts to clean fuel",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T02:01:19.229466+05:30"
-    },
-    {
       "url_hash": "8b0f432b7c8f51b6",
       "url": "https://dailynews.lk/2026/12/16/features/1057363/lost-promise-of-post-war-reconciliation",
       "title": "Lost promise of post-war reconciliation",
@@ -10977,6 +10963,22 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T12:17:03.430203+05:30",
       "card_headline": "කල්පිටිය සංචාරක ප්‍රවර්ධනයට පලවියියා - කඳකු අතර නව බස් සේවයක් සමඟ බෝට්ටුස්ථානයක් ආරම්භ කෙරේ"
+    },
+    {
+      "url_hash": "0651c492e086ed81",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZNUhoaDVXYkFTMGpaLTBLNDFkSy12VnJfTHBWekpLOGdjNTBSdVJ3Y2RuZ0tqTGg1SkhZSlc5OU1GUWZQcjIw",
+      "title": "India-Sri Lanka partnership to provide permanent homes for 41 disaster-affected families",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T12:31:29.029748+05:30",
+      "card_headline": "ආපදා විපතට පත්වූ පවුල් 41කට ස්ථිර නිවාස ඉන්දීය-ශ්‍රී ලංකා හවුල්කාරීත්වයෙන් ඉදිකර දෙයි"
+    },
+    {
+      "url_hash": "6690556ed8e0cd07",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUhoZjJnR1JKZ0lIdlU3QTF3enRtSGN3MHdqbnF5UmxId1ZsUE05ZkRENlhmYmZlNUJMZnljNi1vQTViSzBjMWZfSTdiVHNOek44bjZGelhKV3QwNEVrWDRYWWFUSHZ3MlZGSzcyRk1HZjdTU0VYMENRbVlpNy1SQm0tc1Q4MW1ST1YxRHpTbThzRTZtYW9LY2diOE5BWWwyUl9ENEZ0Qm93eXdKNlkw",
+      "title": "Who is Arindam Bagchi, India’s next high commissioner to Sri Lanka?",
+      "source_name": "India Sentinels",
+      "seen_at": "2026-12-22T12:31:42.472986+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ නව ඉන්දීය මහ කොමසාරිස් ලෙස Arindam Bagchi පත්වීමට සූදානම්"
     }
   ]
 }
