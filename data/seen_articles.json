@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "00ce3a7c303ef06d",
-      "url": "https://www.newswire.lk/2026/12/15/sri-lankas-economic-growth-slows-to-2-6-in-third-quarter",
-      "title": "Sri Lanka’s economic growth slows to 2.6% in third quarter",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T22:38:48.225972+05:30"
-    },
-    {
-      "url_hash": "96e3bdc8276981ac",
-      "url": "http://island.lk/aswasuma-welfare-payment-scheme-to-be-revised",
-      "title": "Aswasuma Welfare Payment Scheme to be revised",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T22:38:48.239559+05:30"
-    },
-    {
-      "url_hash": "9cee58471d6e11e5",
-      "url": "https://dailynews.lk/2026/12/15/local/1057380/government-websites-to-get-ai-powered-information-service",
-      "title": "Government websites to get AI-powered information service",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T22:38:48.253306+05:30"
-    },
-    {
-      "url_hash": "e6a7cdb9313b3586",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:38:48.266831+05:30"
-    },
-    {
       "url_hash": "c9e441924b7c57ed",
       "url": "https://hiru.lk/qk1GA0",
       "title": "ප්‍රකෝටිපති වොරන් බෆට්ගේ අවසන් කැමති පත්‍රය අධිකරණයට – ඔහුගේ  දිගුකාලීන සේවකයන්ට ඩොලර් මිලියන ගණනක් වෙන් කරයි",
@@ -10965,6 +10937,35 @@
       "title": "Sri Lanka, Rwanda explore opportunities to boost trade, investment and tourism",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T09:00:58.159285+05:30"
+    },
+    {
+      "url_hash": "6cb3c90577d25b8b",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lN19xQS1ZLTFlMmdYWWN1RnMxWE42elZIWkZIWTZCT283UUQxa2hEcURXc25RSGFjUmxXdkZwdmhWeTlWWFdqWmVadHpfc2RsS2NaV0hTQXBSMm0zWHkxMUdn",
+      "title": "5th Column",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-22T09:15:52.335818+05:30"
+    },
+    {
+      "url_hash": "d9419a9b1f711f95",
+      "url": "https://hiru.lk/yD8Q1D",
+      "title": "කොළඹ මියුසියස් විද්‍යාලයේ කෙනුලි රිහන්සා රත්නායක සහ කොළඹ දේවි බාලිකා විද්‍යාලයේ ආදිත්‍යා බිනරමලී වික්‍රමසිංහ කලා අංශයෙන් සහ ඉංජිනේරු තාක්ෂණවේදයෙන් දිවයිනේ ප්‍රථම ස්ථාන හිමිකර ගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T09:15:52.355661+05:30"
+    },
+    {
+      "url_hash": "00fb57f61c034e7b",
+      "url": "https://www.newswire.lk/2026/12/22/yathra-mobile-app-launched-for-railway-passengers",
+      "title": "‘Yathra’ mobile app launched for railway passengers",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T09:15:52.375550+05:30"
+    },
+    {
+      "url_hash": "bd48219f6dde1270",
+      "url": "https://www.newswire.lk/2026/12/22/2026-a-l-results-over-184000-qualify-for-university-admission-island-toppers-announced",
+      "title": "2026 A/L results: Over 184,000 qualify for university admission, island toppers announced",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T09:16:13.957141+05:30",
+      "card_headline": "2026 A/L විභාග ප්‍රතිඵල නිකුත් වෙයි: සිසුන් 184,148ක් විශ්වවිද්‍යාල ප්‍රවේශයට සුදුසුකම් ලබයි"
     }
   ]
 }
