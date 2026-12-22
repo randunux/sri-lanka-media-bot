@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3146555255a15fd6",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:40:41.626870+05:30",
-      "card_headline": "දේශපාලන විරෝධතා හේතුවෙන් අත්අඩංගුවට ගත් වැඩබැලූ ජනාධිපතිනිය පුද්ගලයන් 1,000කට අධික පිරිසකට සමාව දෙයි"
-    },
-    {
-      "url_hash": "a612c4e72a7402c6",
-      "url": "https://www.newswire.lk/2026/12/15/beira-lake-railway-bridge-to-undergo-rs-795-million-rehabilitation",
-      "title": "Beira Lake railway bridge to undergo Rs. 795 million rehabilitation",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T22:42:03.184486+05:30",
-      "card_headline": "කොම්පඤ්ඤවීදියේ බෙයිරා වැව් දුම්රිය පාලම රුපියල් මිලියන 795ක් වැය කරමින් ප්‍රතිසංස්කරණයට"
-    },
-    {
       "url_hash": "c9688abeabc89f09",
       "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
       "title": "AfD premier plans office to organise 'remigration' from eastern German state",
@@ -10972,6 +10956,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-22T10:46:39.285612+05:30",
       "card_headline": "වයඹ පළාතේ ලොතරැයි අලෙවිකරුවන්ගේ දරුවන්ට ජනාධිපති අරමුදලින් ශිෂ්‍යත්ව ප්‍රදානය කෙරේ"
+    },
+    {
+      "url_hash": "0e3efaea79a2dba2",
+      "url": "https://www.newswire.lk/2026/12/22/dollar-rate-today-sri-lankan-rupee-depreciates-slightly-against-usd-11",
+      "title": "Dollar Rate today: Sri Lankan Rupee depreciates slightly against USD",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T11:00:47.408837+05:30"
+    },
+    {
+      "url_hash": "f7066074083aa77d",
+      "url": "https://hiru.lk/HKjG4Q",
+      "title": "ජල සම්පාදන මණ්ඩලයෙන් රුපියල් මිලියන 2,500ක් භාණ්ඩාගාරයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T11:01:09.375440+05:30",
+      "card_headline": "මහ භාණ්ඩාගාරයට රුපියල් මිලියන 2,500ක් ලබා දීමට ජල සම්පාදන මණ්ඩලය පියවර ගනියි"
     }
   ]
 }
