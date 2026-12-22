@@ -1,50 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "cffd1e2ec4978110",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRUhBd3Z5bWxicTJWcjFCZ05qeFpzVDRvd3BodXpac1JyRHgyRlJVb045TU9WZXlWWFQ1TmthTlZUeUxyRllKNUNBZVhSVTFXZ3NGVlJuTHhQRkQ1WUdfS3N6dnlaWnVGX202OHpyc0hLS0ZBWERsRzhCTDljenBJb1dpcGZ6U2pSVC00eUh3MEtucmNHX0NFZTM2bjBxTDJkR2l0Rlo1VGljZw",
-      "title": "Algama fires superb 67 to seize Gold Division lead at Prima Junior Open",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T07:00:52.443063+05:30"
-    },
-    {
-      "url_hash": "de3a297a08f37aee",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjljSDZzNV93bjdoTWI4TnhLNTg5bVBpSXdtaDFsMTM0NHBnVGFKN1VBczlSNDcwN3NSVUhIQ2txd3hseHNqOWR2cVZpdVlOQW5GeG84dDE3OHVINmlkNV9RbndZR1JWMnBPVkF0TUdiV3MtRWIwa1FEZ3NEUmdPYlFsSnd1YWMwcHRaR3FLNlowQmNnUWxtTU5qWQ",
-      "title": "Namal gets bail in Airbus case, stays remanded over Krrish deal",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T07:00:52.460601+05:30"
-    },
-    {
-      "url_hash": "528c29225e615f13",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXFnRTdKZVhkM1BSU25QVXdkenRBU2JLMnpZVXhQak9tWnlwbUVtN0VMQ0xwOGJYSjBwcmg0Z1M1enVZY2ZpbFR4enBtZzNNVlBFYVJ6dVZ0UVZlVW5WdjBKbTBORHVBVzgyenBmcU1PM29CMFVoaHRRQmhzZGM4SG10YkszLWxadDJGR0Rab0xTTmZNWldFX3RybUR3anluV0dFS1hmUQ",
-      "title": "SriLankan to lean on State funds till 2030 despite expansion plan",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T07:01:13.200746+05:30",
-      "card_headline": "ව්‍යාප්ත කෙරුණද SriLankan Airlines 2030 දක්වාම රජයේ මුදල් මත යැපෙයි"
-    },
-    {
-      "url_hash": "79ace6a546b307ef",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUM1YjBPa1lramg3OTJaOThHLXV5Skh5NVlDRVNTSzFaU21KX0NBM1VCUDdHOWR3MHJLdG9KUEU3NTJGZXVWQUtmd0tPNGNGQ25wVVJQUVhYT05RcmgyVzNRdEJqd29mQmVXZ2JJeWpZbmhCUWZVVlFJdWQ5MFZTMVV3dWFGN1lrUXBJUllhMHIxOVlRekNNd0pldTVaQlZvdDk0UTU0MGc0a1JuT2xZXzFZXzlpcUVET1E",
-      "title": "EDB targets $ 2.5 b coconut exports by 2030 amid raw material supply constraints",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T07:01:24.975162+05:30",
-      "card_headline": "පොල් අපනයන ආදායම 2030 වන විට ඩොලර් බිලියන 2.5ක් දක්වා ඉහළ නැංවීමට EDB ඉලක්කයක්"
-    },
-    {
-      "url_hash": "82e0bcb64419ffd7",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1TUhIT3U1bkM0TWNEcHhRQWNJOVFEVTgzZHpkR0Y0R3JxZ2M5cGVSaXFEQzF3OW5fRjFFLWNPYVpPZXFWclBv",
-      "title": "Pathum Nissanka signs three-year PSL deal with Karachi Kings",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T07:16:17.459856+05:30"
-    },
-    {
-      "url_hash": "70833719da61f458",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T07:31:25.535793+05:30"
-    },
-    {
       "url_hash": "0f186aa9e69895b6",
       "url": "https://hiru.lk/CmMKz6",
       "title": "තමන් මියගිය බවට ව්‍යාජ මරණ සහතිකයක් සැකසූ පුද්ගලයෙකු අත්අඩංගුවට",
@@ -10977,6 +10933,48 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-22T15:01:41.964482+05:30",
       "card_headline": "Hormuz සමුද්‍ර සන්ධියේ නැව් ප්‍රහාර වාර්තාගත ලෙස ඉහළට: ගෝලීය වෙළෙඳාමට දැඩි තර්ජනයක්"
+    },
+    {
+      "url_hash": "12421fe9d16a5884",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTMzbE1kRURXcG5yX2hYejJkZndZUmcxUndTV3MyVmRQU3hWaEdvb3huaGpUbTQ1WnJkUEZsT3pwM2cwN25lM2tEN0VrN01SMGFxRUZzZ3I2YXhqbXJGdXdHbHFUYWRHWVFZTDV0dUxvVWVzN1JpbHBvZVkwU3BOSzBqOHlvcXhEZGFV",
+      "title": "Sri Lanka sends over 4,000 workers to Israel in 2026",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-22T15:16:32.075855+05:30"
+    },
+    {
+      "url_hash": "38268246567329c8",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T15:16:32.087222+05:30"
+    },
+    {
+      "url_hash": "810edfd7cb8da430",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXBac1M5SWpkTEVZaks3M19SbVZQbUgtWGVLXzhnWmx4a0VfZXg0NmRrbVdiMFZkRlcwS2kzRWxvWEhpbnc0THpJaG1pWU1NVS03M2d2cWpucVFYejNUN2g3ZzN0SnJjVHNjbkh4MmhXSHRHVUMzc1U1YTRVaEYxeEc2Rkx3eUEtUDBMR1BsYUJqZ3VhWm1XOURNYjZycnpHLW8yTENfVDhHUFRDWUNzSGpwUWpaM211OVF1VTV3RWNyUQ",
+      "title": "\"Together, we can\": UNICEF India National Ambassador, Ayushmann Khurrana calls on Rotary South Asia leaders to invest in children",
+      "source_name": "UNICEF",
+      "seen_at": "2026-12-22T15:16:32.098327+05:30"
+    },
+    {
+      "url_hash": "8699d59e1b554ec7",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T15:16:32.109259+05:30"
+    },
+    {
+      "url_hash": "03f5755d57d31cb4",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByeTEtY0ZqNEZqWnFaZUowZGFZRFd4RzFxZ19vaVA0c2J5YTFGYmstNlNOQU5DTWRqa2I4TURTQ0pncWpseGpr",
+      "title": "Independent Transport Safety Commission to be established with expanded legal powers",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T15:17:29.846885+05:30"
+    },
+    {
+      "url_hash": "10c1e4e7e495fac7",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjI1eTE4TEZpTGVSSXotVzE0LWpEaWpQR3d5d1Nvc0g2QXV1ektjWDVHbGJubjJ0X2duNXJTeUhWRXpuSXVwOERVSGZSNnpnN08tWXZUVG5ibi1NZTREbTdmMXdEa01LLUlSek5EbnFhVm1RVHhWclZOYzlqTkpqRm81Z1dYTWVCOHRJTHh3aXpoT3g3M0hzck42YWRIVU8wN2FFUw",
+      "title": "LB Finance sets debenture allotment, rations larger bids",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T15:18:47.249316+05:30"
     }
   ]
 }
