@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0f186aa9e69895b6",
-      "url": "https://hiru.lk/CmMKz6",
-      "title": "තමන් මියගිය බවට ව්‍යාජ මරණ සහතිකයක් සැකසූ පුද්ගලයෙකු අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T07:31:39.960127+05:30",
-      "card_headline": "තමන් මියගිය බවට ව්‍යාජ මරණ සහතිකයක් සකස් කළ පුද්ගලයෙකු අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "c7ae23c1bdfda047",
-      "url": "https://hiru.lk/sLM09B",
-      "title": "iPhone 13 දුරකථනවල Green Line දෝෂයට විසඳුම් දෙන්නැයි ඉන්දියාවේ Apple නියෝජිත ආයතනයට නියෝගයක් : වගකීම් කාලය ඉක්මවා ගියත් නොමිලේ අලුත්වැඩියා කළ යුතුයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T07:45:52.372867+05:30"
-    },
-    {
-      "url_hash": "34192c7ebd9449cf",
-      "url": "https://hiru.lk/8rrAxR",
-      "title": "නවෝත්පාදනය සමස්ත මානව වර්ගයාට වැදගත් - චීන ජනපති",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T07:45:52.384521+05:30"
-    },
-    {
-      "url_hash": "8161377ff61c7bef",
-      "url": "https://hiru.lk/DLcp7d",
-      "title": "විදේශ අමාත්‍ය විජිත හේරත් තෙදින නිල සංචාරය සඳහා මොස්කව් නුවරට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T07:48:19.915744+05:30",
-      "card_headline": "විදේශ අමාත්‍ය විජිත හේරත් තෙදින නිල සංචාරයක් සඳහා රුසියාව බලා පිටත්වෙයි"
-    },
-    {
       "url_hash": "0caf4185eb6753ca",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzAtSWI5ZXJOczdqR0JDR21CTlhYa3p5aGcyWXhEcmp0aVVybXpMa3pXUnYwUnp2MHk4bnBKT29hX2duLWlkeU5wTkNFN3RhYnR5MGx3TS1KRlB5MlFCMHhlQ2NWbEpJMUxRSmoxNXpPbTFoSk5ULVhjcF8zODNqZ05mOHE0YWZMVXBTczR6MThkNUQtampWaGQzbnpTaGRFX0VOQmxSdw",
       "title": "Sri Lanka extends deadline for offshore bid round",
@@ -10975,6 +10945,37 @@
       "title": "LB Finance sets debenture allotment, rations larger bids",
       "source_name": "Daily FT",
       "seen_at": "2026-12-22T15:18:47.249316+05:30"
+    },
+    {
+      "url_hash": "92f682281e62a058",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdXJTc2JNQmRqYnRkb25XZ1I4RzExOWltRDZyaWpBU3phdV9GLWh5VU1PWDhWNjBES1pmcWxEMURTNE5VMVV0ZzlLRlFLUVZtazRFSkVEMnB2Rk5CZFJuSnZhVm5TazlURHZTdVF1VnJ2NVJ4NFZnZVBRZFJNbWxLUF9XbzZfNTlpbTQwVklsdzhqdE9YcGRLczRsajFkVU5FSkVuYUx1QVVrVEg3TG1vQ0pISm1JdlFJZUVkYXZadVlLbDlQSWNDdDB2TDVkaUx6SUE",
+      "title": "Cabinet Approves Gazetting of National Transport Safety Commission and Motor Traffic Amendment Bills",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-22T15:31:17.463068+05:30"
+    },
+    {
+      "url_hash": "ce6b74a836d87181",
+      "url": "https://hiru.lk/W8HK2r",
+      "title": "දෙසැම්බර් මාසයට අදාළ වැඩිහිටි දීමනාව ගෙවීම 24 වැනිදා සිට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T15:31:48.989835+05:30",
+      "card_headline": "දෙසැම්බර් මාසයට අදාළ වැඩිහිටි දීමනාව ගෙවීම 24 වැනිදා සිට ඇරඹෙයි"
+    },
+    {
+      "url_hash": "6ec49809e3d329f1",
+      "url": "https://www.newswire.lk/2026/12/22/sri-lanka-targets-4300-hectare-expansion-of-cinnamon-cultivation",
+      "title": "Sri Lanka targets 4,300-hectare expansion of cinnamon cultivation",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T15:32:33.387166+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ කුරුඳු වගාව හෙක්ටයාර 4,300කින් ව්‍යාප්ත කිරීමට කැබිනට් අනුමැතිය"
+    },
+    {
+      "url_hash": "99b2268971444a52",
+      "url": "https://www.newswire.lk/2026/12/22/chinese-firm-awarded-contract-to-supply-425-million-coins-to-sri-lanka",
+      "title": "Chinese firm awarded contract to supply 425 million coins to Sri Lanka",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T15:36:03.362990+05:30",
+      "card_headline": "මධ්‍යම බැංකුවට  කෝටි 42.5ක් සැපයීමේ කොන්ත්‍රාත්තුව චීන සමාගමකට"
     }
   ]
 }
