@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0f0c583864a60036",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:38:48.387644+05:30"
-    },
-    {
       "url_hash": "85ae3b54ea59143f",
       "url": "https://dailynews.lk/2026/12/15/local/1057301/sri-lankas-economy-grows-2-6-in-third-quarter-of-2026",
       "title": "Sri Lanka’s economy grows 2.6% in third quarter of 2026",
@@ -10970,6 +10963,13 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T10:16:13.073567+05:30",
       "card_headline": "මඩකලපුවේ සිට මාතර දක්වා ධීවර කටයුතු යථා තත්ත්වයට"
+    },
+    {
+      "url_hash": "8448a033b5aa09da",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX3pkSnM4VHVpT2lKNDVJY1U5cmUwQllpMU1qMUVKY3VocWEzVzV5eVd0dGU0Uk50dVdrLThCMVc4cHd6VnhBaHRDUWl5QW9HNWlyRHR6aWd0QjFMS1hfZTFOTFl1ZGh3a0RVVUU0YXJrZy1URDBwa2dMYnloOEU3MldRak5pQU8xOEtzdlBzaTRqbm9HN2ZTaEcxbnVOVGZfR3ZxOURNTWZKQ1prcXBSYVYyNUNPWUNuSTZVUjI5VQ",
+      "title": "India Wants a Bridge to Sri Lanka, But Colombo’s Final Decision Remains Unclear",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-22T10:30:59.921484+05:30"
     }
   ]
 }
