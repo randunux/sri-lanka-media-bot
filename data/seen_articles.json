@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "08dce9422c445e08",
-      "url": "https://hiru.lk/dc7H4n",
-      "title": "අධික වර්ෂාවෙන් හානි වූ වගාබිම් සඳහා රුපියල් ලක්ෂයක් දක්වා වන්දි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T08:04:01.907717+05:30",
-      "card_headline": "අධික වර්ෂාවෙන් විනාශ වූ වගාබිම් සඳහා රුපියල් ලක්ෂයක උපරිම වන්දියක්"
-    },
-    {
-      "url_hash": "b6f1556133cf4454",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-      "title": "Trump closes G20 summit by defending relationship with Putin",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T08:15:52.417900+05:30"
-    },
-    {
       "url_hash": "c5329de96884df54",
       "url": "https://hiru.lk/NYQ8Gs",
       "title": "දුම්කොළ නිසා වසරකට 22,000 ක් මරුට",
@@ -10975,6 +10960,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T15:47:07.375183+05:30",
       "card_headline": "කොළඹ Union Place හි සීඅයිඩීයට තට්ටු 15ක අලුත් මූලස්ථානයක් ඉදිකිරීමට කැබිනට් අනුමැතිය"
+    },
+    {
+      "url_hash": "ac097694b1d3026a",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUUdNRzhCYVY5a0MwT2RBeDlUR3VzYnNhRnlOWWhfTXl0TmEzdzFqY2habWlNTjJuMnE2eUYtTl85WjY1cWo1WTdIMTMyd1BqS2xOYUd3V2EwNEpfUDJIQV9lM0taa0NlYkFzN1k3blZ3Ry1QU0RaR28yYk00X3dGZldyNDNhM1VnWTU5c2lYbUhwaEVPTTRuenc2bGpfYWpLeE4xLXhhd04yUdIBrgFBVV95cUxQSHhNM2llVE41QWFQNUJxLW1WbEE2bkZ0Vmc4T1VSekUxeWVoWm1kRmpiN0lpeU5kWExuMU5XamNzU3Q5U2lwbXpmWThWV2NxZkhoZ05Kc0NqeXdzUldrUlV0azZKME5OOVd3dXpBeWVJb0VYRV9tRXNlVnlkelFLQ0tYTXNJMVJOdUMtZDVtTnRuVTZNdEpFMXVCTGdTdnVZeU4yRjN2LUdxTkdDMXc",
+      "title": "Sri Lanka to act against foreigners running unregulated tourism businesses",
+      "source_name": "Daily Excelsior",
+      "seen_at": "2026-12-22T16:00:54.537021+05:30"
+    },
+    {
+      "url_hash": "07596d041f71c904",
+      "url": "https://www.newswire.lk/2026/12/22/usd-24m-contract-awarded-for-100-mw-battery-storage-system-in-kolonnawa",
+      "title": "USD 24M contract awarded for 100 MW battery storage system in Kolonnawa",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T16:25:00.187393+05:30",
+      "card_headline": "කොළඹ කොළොන්නාවේ බැරි බලශක්ති පද්ධතිය වෙනුවෙන් ඩොලර් මිලියන 24ක කොන්ත්‍රාත්තුවක්"
     }
   ]
 }
