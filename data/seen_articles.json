@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "993cbff9ad89fe28",
-      "url": "https://www.newswire.lk/2026/12/15/why-did-customs-seize-24-carat-gold-chains-from-sl-worker-returning-from-korea",
-      "title": "Why did Customs seize 24-carat gold chains from SL worker returning from Korea?",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T22:38:48.360836+05:30"
-    },
-    {
-      "url_hash": "30652b62c335e18f",
-      "url": "https://dailynews.lk/2026/12/15/local/1057307/gmoa-postpones-planned-islandwide-strike",
-      "title": "GMOA postpones planned islandwide strike",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T22:38:48.374288+05:30"
-    },
-    {
       "url_hash": "0f0c583864a60036",
       "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo",
       "title": "Top court asks for Air India crash report to be submitted confidentially",
@@ -10969,6 +10955,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T10:05:30.225562+05:30",
       "card_headline": "ළමා වියේ අධික සීනි භාවිතය පිළිකා අවදානම කැඳවන බවට අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "226033ac1a08465f",
+      "url": "https://hiru.lk/hL8NLb",
+      "title": "නොකළ වරදකට වසර 20ක් සිරගතව සිටි අමෙරිකානු ජාතිකයා නිදහස් - විනිසුරුවරයාගෙන් සංවේදී ප්‍රකාශයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T10:15:54.766694+05:30"
+    },
+    {
+      "url_hash": "e29bf0709e186c12",
+      "url": "https://www.newswire.lk/2026/12/22/fishing-restrictions-lifted-in-coastal-areas-from-batticaloa-to-matara",
+      "title": "Fishing restrictions lifted in coastal areas from Batticaloa to Matara",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T10:16:13.073567+05:30",
+      "card_headline": "මඩකලපුවේ සිට මාතර දක්වා ධීවර කටයුතු යථා තත්ත්වයට"
     }
   ]
 }
