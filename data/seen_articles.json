@@ -1,86 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "59b04e46b7212ca9",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1cjhJdm9uV21SNlhoQllWakxPazluaUhZVWxIZG9vcVZKdWRETzhaOE83RzhVNU9Xa1hlSkl6ZVRoMzdIN19yR01LTl9jdTdFVVVIR2ZDMEFWS0dzU3QwUzVVQ1B3MzZMaC1TQS0yaXJKc01aeW5TUjNib2U",
-      "title": "China donates school uniform fabric to Sri Lanka for 2027",
-      "source_name": "Xinhua",
-      "seen_at": "2026-12-15T15:30:53.136697+05:30"
-    },
-    {
-      "url_hash": "041a5852600cae7c",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWdjS1V1TURUeUFnbGRtM01qS2FUZTBPcGM2UFpQUDVJYlJXUWUzTzVuRy1hVXhKTGg0QUNKY0QxdHRGdWJ1UWVsSGlwTkpkSE1qQjU3b3h4S3M2dDVDbnBSX2VUSEs3Umh2b19iN0ZhaHVzQlladVpVNTYwR01oZm5R",
-      "title": "False quote linked to Sri Lankan official stokes ethnic tensions over restaurant demolition",
-      "source_name": "Yahoo",
-      "seen_at": "2026-12-15T15:30:53.153266+05:30"
-    },
-    {
-      "url_hash": "7b3e0a045b274be6",
-      "url": "https://www.newswire.lk/2026/12/15/gmoa-postpones-trade-union-action-until-december-18-ahead-of-meeting-with-president",
-      "title": "GMOA postpones trade union action until December 18 ahead of meeting with President",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T15:31:13.973362+05:30"
-    },
-    {
-      "url_hash": "2f582363a0d3b4c2",
-      "url": "https://www.newswire.lk/2026/12/15/a-new-look-for-matara-23-projects-worth-rs-5-8-billion-revealed",
-      "title": "A new look for Matara: 23 projects worth Rs. 5.8 billion revealed",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T15:32:30.240233+05:30",
-      "card_headline": "මාතර නගරයේ සංවර්ධනය වෙනුවෙන් රුපියල් බිලියන 5.8ක ව්‍යාපෘති 23ක් ඇරඹෙයි"
-    },
-    {
-      "url_hash": "68ffcbb9870129a3",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3MnlHNVotbzdDdmtxLVBleVN6Sk4zYjNsemJPdmdCN3lRNjhyYkRVRUdKWTBzZFRlcjVaX1AyRjB1OHNXYlpr",
-      "title": "No agreement with Kowsalya Narenthiran over Budget support - Cabinet Spokesman",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T15:39:07.821550+05:30",
-      "card_headline": "කෞශල්‍යා නරේන්ද්‍රන් සමඟ Budget එකට කිසිදු එකඟතාවක් නැති බව කැබිනට් ප්‍රකාශක කියයි"
-    },
-    {
-      "url_hash": "d442c78e23cdb137",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1lnQWNHam45cEdKUkxiUDQ4YkVxMmVKVVBOVGw5c01BMFFWYjg0VFotNWdxaHgyTmVvRU42NDhvNnJTRW9KNm9ac0VpRWZwU1VabmtMZ1Q0MzQ2XzNYMTBySU5kVnpNUU1rR1I5U1E0TVJCaE11S0hUWlFMc2ZtbXhXVERCV29NTE1ZaWZpbzd6NUtHNkVxZkZIUVh2QQ",
-      "title": "District Results - Badulla",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T15:45:52.003645+05:30"
-    },
-    {
-      "url_hash": "3e2d24e0ae156027",
-      "url": "https://www.newswire.lk/2026/12/15/new-destinations-newer-aircraft-srilankan-airlines-reveal-5-year-revival-plan",
-      "title": "New destinations, newer aircraft: SriLankan Airlines reveal 5-year revival plan",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T15:45:52.018237+05:30"
-    },
-    {
-      "url_hash": "aa7d0c4a325d7a6c",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T15:45:52.032655+05:30"
-    },
-    {
-      "url_hash": "036b0c821f34b1f9",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzBMUlNMcFhDQ1FNOEJDQ3MwSVlZSWJYY1drdHlwdG9JOUZKS1NSTVdhdG1yR2tVXzVMdWRPNktqeHR6TlZ3MkJFS3laT2tjelZIck50dTdEbTJVMkNSRHNsQ2ItSXFsbDVSV2ZSSmFmaDFNNzZuR2hzdXpiMEs2RGxuZFlQd1ZkdTRjZFd5bllwY2ozYWQ0U3JZR3k",
-      "title": "District Results - Mannar",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T15:45:52.046957+05:30"
-    },
-    {
-      "url_hash": "96e2c736a4ef7b35",
-      "url": "https://dailynews.lk/2026/12/15/breaking-news/1057201/soc-reviews-sl-airlines-five-year-plan-and-ratmalana-airport-development",
-      "title": "SOC Reviews SL Airlines’ Five-Year Plan and Ratmalana Airport Development",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T15:46:59.433488+05:30",
-      "card_headline": "SriLankan Airlines පස් අවුරුදු සැලසුම සහ රත්මලාන සංවර්ධනය SOC කාරක සභාවේ අවධානයට"
-    },
-    {
-      "url_hash": "e5175b139580d5b3",
-      "url": "https://dailynews.lk/2026/12/15/local/1057205/pm-calls-for-equal-access-to-english-education",
-      "title": "PM calls for equal access to English education",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T16:01:25.255908+05:30"
-    },
-    {
       "url_hash": "5a96d9804b2bace1",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWjE5Y1prb1M0dXoxTzhmSHVFVno0SHYwSG5lZTBmX3E3ajBzUmVDMDgzekhLSC1rTV9zSEpza2ctRFM1RS1mTWlGWVNDbjdDaEdKd3RlSWg0QnFGZ1ZDRWs0V1FRci13UUd3X25KdTdjeEZOelpZUndsdU1ISmxrdDg2NTZHMFYyRG9WNkV6WlBqSW15cExNY2IxTm1Ha05GTTVES2hpYW5Id0x5SlFPM0hSbG5ReW02ZlNzMjA2OV96c1VEWEN0a0N6Y214OWM2aHJxbXZR",
       "title": "LOLC Life Assurance strengthens islandwide presence through branch expansion and relocations",
@@ -10956,6 +10876,89 @@
       "title": "Prime Minister Meets Second- and Third-Generation Young Sri Lankans Living Overseas",
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-22T05:01:07.519969+05:30"
+    },
+    {
+      "url_hash": "38c43229521a83bf",
+      "url": "http://island.lk/special-christmas-carol-concert-commences-at-the-presidential-secretariat",
+      "title": "Special Christmas Carol Concert commences at the Presidential Secretariat",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T06:00:55.673495+05:30"
+    },
+    {
+      "url_hash": "6c8c42c96d50299c",
+      "url": "http://island.lk/president-participates-in-religious-observances-at-historic-galpoththawela-rajamaha-viharaya-in-pelmadulla",
+      "title": "President Participates in Religious Observances at Historic Galpoththawela Rajamaha Viharaya in Pelmadulla",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T06:00:55.685658+05:30"
+    },
+    {
+      "url_hash": "f90daa9b5b4e204a",
+      "url": "http://island.lk/sri-lanka-face-sterner-test-as-t20i-series-gets-underway",
+      "title": "Sri Lanka face sterner test as T20I series gets underway",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T06:00:55.697541+05:30"
+    },
+    {
+      "url_hash": "23e31d99b05b3ddf",
+      "url": "http://island.lk/when-ceos-private-life-becomes-a-firms-liability-warning-to-sri-lankan-corporate-bosses",
+      "title": "When CEO’s private life becomes a firm’s liability: Warning to Sri Lankan corporate bosses",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T06:00:55.709443+05:30"
+    },
+    {
+      "url_hash": "62d964cd50ae6596",
+      "url": "http://island.lk/chemmani-and-unfinished-promise-of-reconciliation",
+      "title": "Chemmani and unfinished promise of reconciliation",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T06:00:55.721297+05:30"
+    },
+    {
+      "url_hash": "f0bad08bf1e42cc7",
+      "url": "http://island.lk/easter-sunday-carnage-church-urges-govt-to-remove-deputy-defence-minister-pending-probe",
+      "title": "Easter Sunday carnage: Church urges govt. to remove Deputy Defence Minister pending probe",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T06:02:22.422584+05:30",
+      "card_headline": "පාස්කු ප්‍රහාරයේ විමර්ශන වෙනුවෙන් නියෝජ්‍ය ආරක්ෂක ඇමති ඉවත් කරන්නැයි කතෝලික සභාව කියයි"
+    },
+    {
+      "url_hash": "7021e73d3e52cad3",
+      "url": "http://island.lk/gl-warns-hamilton-judgment-could-put-sri-lanka-in-jeopardy",
+      "title": "GL warns Hamilton judgment could put Sri Lanka in jeopardy",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T06:02:36.612687+05:30",
+      "card_headline": "Hamilton නඩුවේ තීන්දුව නිසා ශ්‍රී ලංකාවේ ණය ප්‍රතිව්‍යුහගතකරණයට අර්බුදයක්?"
+    },
+    {
+      "url_hash": "e026bed11ee9e4ab",
+      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058672/we-will-ensure-that-benefits-are-mutual-and-sustainable",
+      "title": "‘We will ensure that benefits are mutual and sustainable’",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T06:02:52.003493+05:30",
+      "card_headline": "ඉන්දීය-ශ්‍රී ලංකා ආර්ථික සබඳතා තිරසාරව පුළුල් කරන බව වෙළඳ ඇමති කියයි"
+    },
+    {
+      "url_hash": "fe055da92e18d8f9",
+      "url": "http://island.lk/delft-fishers-demand-tnpf-leader-gajendrakumar-to-pressure-govt-to-take-action-against-indian-poachers",
+      "title": "Delft fishers demand TNPF Leader Gajendrakumar to pressure govt. to take action against Indian poachers",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T06:03:04.339540+05:30",
+      "card_headline": "ඉන්දීය ධීවර බෝට්‍ටු උවදුරට එරෙහිව දෙවෙනිපිට ධීවරයින් රජයට දැඩි බලපෑම් කරන්නැයි ඉල්ලයි"
+    },
+    {
+      "url_hash": "e94b1367d3f9921e",
+      "url": "http://island.lk/no-polls-but-rs-660-bn-allocated-for-pcs",
+      "title": "No polls but Rs. 660 bn allocated for PCs",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T06:03:18.874674+05:30",
+      "card_headline": "පළාත් සභා මැතිවරණ නොපැවැත්වුවද රුපියල් බිලියන 660ක් වෙන් කළ බව පාර්ලිමේන්තුවේදී කියයි"
+    },
+    {
+      "url_hash": "f3bb1841205be2e9",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelk2YXQ4aUVySk5WN1NMd3d0SFhZM3QwSmROcXlBVU5waXRubVIxdUx5Snk0OEV2Y1RNX185OHhNT0tzUTJVMkgtWGtXXzBkd3Mtb2ZTT1kzUVB3YXhHamZXVkcxeUFFbHREQ2N6QUZ1elIwSVA3UWtoQno2Y0U0ci1mcmphNTAxQndiOWcwRUV3dUNa",
+      "title": "Harsha asks how long PDMO can hold off market rates",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T06:03:32.145635+05:30",
+      "card_headline": "මහ බැංකුවේ PDMO ආයතනය තවදුරටත් වෙළෙඳපොළ පොලී අනුපාතික පාලනය කරන්නේ කෙසේද?"
     }
   ]
 }
