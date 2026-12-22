@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "68f953357f8bcf5d",
-      "url": "https://www.newswire.lk/2026/12/15/rs-247-14m-pinwatte-railway-bridge-rehabilitation-begins",
-      "title": "Rs. 247.14m Pinwatte railway bridge rehabilitation begins",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T22:18:35.479339+05:30",
-      "card_headline": "මුහුදුබඩ මාර්ගයේ පින්වත්ත දුම්රිය පාලම රුපියල් මිලියන 247ක වියදමින් පිළිසකර කෙරේ"
-    },
-    {
-      "url_hash": "bc45c81a2a630f52",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2lJdGM4VUNVQ1c4a2w4TEM1bVNObjUwVk5rSmtSaVdHNVlnX05yOG1aYlhGcXRoYkNJd0Y3UXpFbDdBLWZkdTZSZ3VpdjZhWHJVeWZZT0hMd0pFZmZIa0pWcTJTamlmd28wTF9DYlM1S1hqdlkySTR6R2FseTVkU3A2YVhPbDZwWlU2WlNHY2xfVGRyV2hjVV9Eak5UMXdFWkRsSVdYTmMtM2Z1V21uVzQ3M0FKdw",
-      "title": "Sri Lanka holds inaugural military talks with Russia as foreign minister heads to Moscow",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-15T22:19:13.958696+05:30",
-      "card_headline": "විදේශ ඇමති Moscow යද්දී ශ්‍රී ලංකාව හා රුසියාව පළමු හමුදා සාකච්ඡා අරඹයි"
-    },
-    {
-      "url_hash": "73cb2d1b704e418d",
-      "url": "https://dailynews.lk/2026/12/15/local/1057486/sri-lanka-moves-to-develop-national-policy-on-battery-energy-storage",
-      "title": "Sri Lanka moves to develop national policy on battery energy storage",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T22:21:28.710575+05:30",
-      "card_headline": "විදුලිබල පද්ධතිය ශක්තිමත් කිරීමට Battery Energy Storage ජාතික ප්‍රතිපත්තියක් සැකසීම අරඹයි"
-    },
-    {
       "url_hash": "ad9bec438b89bf46",
       "url": "https://www.newswire.lk/2026/12/15/labour-minister-calls-for-peaceful-workplace-environment-to-boost-productivity",
       "title": "Labour Minister calls for peaceful workplace environment to boost productivity",
@@ -10966,6 +10942,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-22T08:16:27.109184+05:30",
       "card_headline": "දුම්රිය මගීන්ට පහසුවක් ලෙස 'Yathra' මෘදුකාංගය ශ්‍රී ලංකා දුම්රිය දෙපාර්තමේන්තුවෙන් හඳුන්වා දෙයි"
+    },
+    {
+      "url_hash": "d442c78e23cdb137",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1lnQWNHam45cEdKUkxiUDQ4YkVxMmVKVVBOVGw5c01BMFFWYjg0VFotNWdxaHgyTmVvRU42NDhvNnJTRW9KNm9ac0VpRWZwU1VabmtMZ1Q0MzQ2XzNYMTBySU5kVnpNUU1rR1I5U1E0TVJCaE11S0hUWlFMc2ZtbXhXVERCV29NTE1ZaWZpbzd6NUtHNkVxZkZIUVh2QQ",
+      "title": "District Results - Badulla",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T08:30:54.243753+05:30"
+    },
+    {
+      "url_hash": "848ea86d6079fafb",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUJWMkxXaFVnQk9TWUN3cy1IdTBfTTlRYWZhTTZZRkpLOTVjNzE1MGdETkpaMUk3TWxCcklLa3hCaGhMOVY2Mm1RTlYzOXdsYWtVakNDV1pVSWhDVzBsdEZ2ZHdraVEtOVBLYmNDXzR0TTNPVnk3dWFGc1ZXMVlWeFVkaXpTX2ItX0VhUFd5d1NGNGY4MUVEc2lzR3VBdw",
+      "title": "Succession planning: Wealth Manager’s role in preserving legacy",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T08:30:54.262448+05:30"
+    },
+    {
+      "url_hash": "7811a380c19c8a23",
+      "url": "http://island.lk/warning-for-the-low-pressure-area-in-the-south-west-bay-of-bengal",
+      "title": "Warning for the low pressure area in the South-west Bay of Bengal",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T08:31:12.271822+05:30",
+      "card_headline": "බෙංගාල බොක්කේ අඩු පීඩන කලාපය: ධීවරයින්ට සහ නාවිකයන්ට ගැඹුරු මුහුදට යෑමෙන් වළකින්නැයි අවවාද"
     }
   ]
 }
