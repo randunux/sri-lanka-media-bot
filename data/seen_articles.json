@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5a96d9804b2bace1",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWjE5Y1prb1M0dXoxTzhmSHVFVno0SHYwSG5lZTBmX3E3ajBzUmVDMDgzekhLSC1rTV9zSEpza2ctRFM1RS1mTWlGWVNDbjdDaEdKd3RlSWg0QnFGZ1ZDRWs0V1FRci13UUd3X25KdTdjeEZOelpZUndsdU1ISmxrdDg2NTZHMFYyRG9WNkV6WlBqSW15cExNY2IxTm1Ha05GTTVES2hpYW5Id0x5SlFPM0hSbG5ReW02ZlNzMjA2OV96c1VEWEN0a0N6Y214OWM2aHJxbXZR",
-      "title": "LOLC Life Assurance strengthens islandwide presence through branch expansion and relocations",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-15T16:01:25.267083+05:30"
-    },
-    {
-      "url_hash": "8f5dcf9454de48ca",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9McFlDN3E2QzZmSENnNHpIZlFVV1VMelp5cUlweVppNVZYS2dkN3ZUMmpVSlZXd1JjTHBycWRoRFN0ZkFyMDBV",
-      "title": "Former State Minister Nalaka Godahewa remanded until December 29",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T16:02:37.512776+05:30",
-      "card_headline": "හිටපු රාජ්‍ය ඇමති නාලක ගොඩහේවා දෙසැම්බර් 29 දක්වා රක්ෂිත බන්ධනාගාරගත කෙරේ"
-    },
-    {
       "url_hash": "ee70198c51887c4d",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTXYwZXhncXByZjdWd2E0eFFDRmM0Smw1aWY1c1E3b1JDSUNwS0lNMm56YW5rVzNXZW5PVkFTeWkwdWhFdXY0czljcGE3UkY1azk0RWRUS1dNNS14bDhGMnVpbEZXVFRHRXBUd2pFeHdqVHlmdFZWS1A5WmdrNXhSZ2pzdmZneVhZQnZxdkFpNl9tU3ZsZWQ2eTUwS3o1ZkZYQV93aXJ3",
       "title": "Local Authority - Batticaloa MC",
@@ -10959,6 +10944,20 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-22T06:03:32.145635+05:30",
       "card_headline": "මහ බැංකුවේ PDMO ආයතනය තවදුරටත් වෙළෙඳපොළ පොලී අනුපාතික පාලනය කරන්නේ කෙසේද?"
+    },
+    {
+      "url_hash": "e1ca2c668f03f85f",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNW45X242UWxHQldhMXE3X1NUX3RoWFpIR0Q5enU3S0hucE1BLV84STNBVHlHdjdnTGNzbUFMOWpnYWNYc09la0czYi0wOVpLSXQ0cnB4b0tyQ3pScFdmeEgwWVNoUGZJRVlPdkZUeTBuOHROWTVjX1A4czkwZUk4ZEFoVDZ2Wk9QNGdNQ1NSVGZJdUxBVDlBd3NPd0JOSTBoRGdnbnk3amtscDRrZFIwcHFRVXRWNnFPTmtadHRpMWdLX3REM3FzUndvYXl1aHBXaGEwellfVVVPX1ZNT21zdDZueEFCR2hWdklnMHJJUnYwZi1jZ2c",
+      "title": "Rahul disagreed with Rajiv Gandhi's decision on Sri Lanka's peace-keeping force: Priyanka Gandhi",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-22T06:30:50.456474+05:30"
+    },
+    {
+      "url_hash": "2d4d70374029db5a",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDJ0ZlFwUmlsZDV2YzFyeElTa09DWkNlQmo4UVNSckVhOFFtbVh2RDNwNDI5aTBuekJkWDRUYmt5T3lud2VtOTFaaU9MaDE5a1BGd29hMzNNREtaa3ZGRTczLWZxRGRXclFsaVg5YjJacE1vd2pxY2VKaThCNG53U3puM2hVTzRO0gGWAUFVX3lxTE1hZU80cTFObVFGZDVSQkVLekJ2U2lQNE1CX1UwZ0Rlb2NBRXA1Slk3aWZWS0tmZkNUdkdKb2NELUpWb1RBc3JrYTNtWnp0d2lxOFlHaDAwektlOVFOdy1iVjFVOXpuM3QyUjVZZVF2STV5eWhVTUNSbWl5NnhJb0NyOUcwcnF1azF4NXdzclZDQ2lYNVlCdw",
+      "title": "For Whom the Bell Tolls",
+      "source_name": "The New Indian Express",
+      "seen_at": "2026-12-22T06:30:50.471398+05:30"
     }
   ]
 }
