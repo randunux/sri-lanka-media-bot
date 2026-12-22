@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "34271e2f4c5fe515",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXaU1KSXRvX1BqQ0dvWDNJLUlCb2RpTnAxbUtFTDlKdTJjUmJsZ2VOOURTQURKNXdLQVVEYmFydHY0MTFySF9FZ3pFN08wTWhQVWVWVzJPMXc0bEFZNXpqOGxTc3hkb24wRWZjckVZbmN1UjNrUjhQUWRxZXFXdw",
-      "title": "Sri Lanka’s Recovery Hit A Weather Wall In Q3",
-      "source_name": "Finimize",
-      "seen_at": "2026-12-15T22:38:48.184683+05:30"
-    },
-    {
-      "url_hash": "cbbe55b3ec3b8418",
-      "url": "https://hiru.lk/37CZwB",
-      "title": "රුසියාව සහ යුක්‍රේනයේ විශාලතම යුද සිරකරුවන් හුවමාරුව ඉදිරි දින දෙක තුළ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T22:38:48.197666+05:30"
-    },
-    {
-      "url_hash": "d442665ba86a02ba",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRWXVzZzBmdVNucjN2VG5hZkxMLU9GdTZySDhaY0Z2bEVQV1pTZEZHUnNrY1NXaUktc2ZQdUVOTm1WakVKWUNZ",
-      "title": "Proposed labour law reforms aim to modernise workplace regulations and strengthen employee rights",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T22:38:48.210710+05:30"
-    },
-    {
       "url_hash": "00ce3a7c303ef06d",
       "url": "https://www.newswire.lk/2026/12/15/sri-lankas-economic-growth-slows-to-2-6-in-third-quarter",
       "title": "Sri Lanka’s economic growth slows to 2.6% in third quarter",
@@ -10965,6 +10944,27 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-22T08:46:48.694392+05:30",
       "card_headline": "සිංගප්පූරු ආහාර ඒජන්සියේ අනුමැතිය ලැබීමත් සමඟ ශ්‍රී ලංකාවේ සමාගම් 6කට කුකුළු මස් අපනයනයට අවසර"
+    },
+    {
+      "url_hash": "6b280050ba9302c1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UVTktZmpoS3ZRZGFKblJIeHJ3OHZKaUVnanREY2E3a2QtemVEWmpBLVU5QXMzS2lqa04wZWl4N1F1c19EVmZF",
+      "title": "Inland Revenue Dept. exceeds revised 2026 revenue target",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T09:00:58.122588+05:30"
+    },
+    {
+      "url_hash": "f4a1d5c590f452a7",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUmp6a2lsYXA0bW5SUmxXSVVPQVRfZzRIenVvU0I4dERfcDBHb0pQRzhqclkwVGF2dllwTlRjQ1I4N1Noamh0QU8wejBFcF9LSVhyVkt4TndCU3ROMkpUREhzWS1XMGRvZkdqdzZnU2ticnVORHJIMHcxbjBZckFvSi01RE1mcFV2bWduUktZZFN0d3NKRFJ5UWJKaENiZkprZEhoclhQT0J3WmliN1FCMV9uUTVSWkFXVzdCVDBUNlM4MXN3MnVtMl9pdVp0T2JXWTB6cg",
+      "title": "Lakarcade southern outlet plans rooftop viewing deck of Rumassala to attract Indian tourists to Galle",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T09:00:58.141048+05:30"
+    },
+    {
+      "url_hash": "9f371f2be5a3b0be",
+      "url": "https://www.newswire.lk/2026/12/22/sri-lanka-rwanda-explore-opportunities-to-boost-trade-investment-and-tourism",
+      "title": "Sri Lanka, Rwanda explore opportunities to boost trade, investment and tourism",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T09:00:58.159285+05:30"
     }
   ]
 }
