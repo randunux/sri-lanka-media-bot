@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b2222ad8bd5be74d",
-      "url": "https://hiru.lk/2H29hD",
-      "title": "එයාර් ඉන්දියා අනතුරේ අවසන් වාර්තාව රහසිගතව භාරදෙන්නැයි ඉන්දීය ශ්‍රේෂ්ඨාධිකරණයෙන් නියෝගයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T22:16:25.824227+05:30"
-    },
-    {
-      "url_hash": "860eb151871b3b61",
-      "url": "https://www.newswire.lk/2026/12/15/govt-websites-to-be-standardised-under-ai-powered-information-initiative",
-      "title": "Govt websites to be standardised under AI-powered information initiative",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T22:16:25.834960+05:30"
-    },
-    {
-      "url_hash": "2731146ede109337",
-      "url": "https://dailynews.lk/2026/12/15/local/1057477/labour-minister-calls-for-cooperation-to-improve-workplace-productivity",
-      "title": "Labour minister calls for cooperation to improve workplace productivity",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T22:16:25.845757+05:30"
-    },
-    {
-      "url_hash": "bc12ea610646ee8c",
-      "url": "https://www.lankabusinessonline.com/2026/12/15/sri-lanka-economy-expands-2-6-in-q3-2026-driven-by-industrial-growth",
-      "title": "Sri Lanka Economy Expands 2.6% in Q3 2026 Driven by Industrial Growth",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-15T22:17:49.774052+05:30",
-      "card_headline": "කාර්මික ක්ෂේත්‍රයේ ප්‍රගතියත් සමඟ තෙවැනි කාර්තුවේ මෙරට GDP වර්ධනය 2.6%ක් වේ"
-    },
-    {
       "url_hash": "68f953357f8bcf5d",
       "url": "https://www.newswire.lk/2026/12/15/rs-247-14m-pinwatte-railway-bridge-rehabilitation-begins",
       "title": "Rs. 247.14m Pinwatte railway bridge rehabilitation begins",
@@ -10965,6 +10936,36 @@
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-22T08:01:08.458262+05:30",
       "card_headline": "ජනාධිපති සාකච්ඡාවෙන් පසු වෘත්තීය සමිති මීළඟ පියවර පිළිබඳ තීරණයකට"
+    },
+    {
+      "url_hash": "3e71def1b4e0910c",
+      "url": "https://hiru.lk/hjn4wF",
+      "title": "චීනයේ අධිවේගී භාණ්ඩ බෙදාහැරීමේ සේවා ධාරිතාව නව වාර්තාගත මට්ටමකට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T08:15:53.474491+05:30"
+    },
+    {
+      "url_hash": "2822550eb8548e5c",
+      "url": "https://hiru.lk/P0ZLNp",
+      "title": "2026 වසරේ දීර්ඝතම රාත්‍රිය හා කෙටිම දහවල අද",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T08:15:53.492723+05:30"
+    },
+    {
+      "url_hash": "2c287d16f8e7e49c",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWE5uLThEbER6bGQxN1NjLWxrQl9nX3RPb29PZTVlbFgtUG1tbDNZbjc1bF90a1A2Q1VwRVhwZEdKcXNjMzBmX0hrTXltVEt3MzNuSEJjaHAtb1AwTkJ5UVhlU2lNdXlYeHQzWjFJcDNFM3ctXzhfMWdWM21TQklrRmx1X1dCTWRCQUhEb1hWS1pZNHM5ejJ0R21WeFhOOUV6OG56bU14WlhtOWppWVZEMVZLNmxiWjkxVEE0U3BfTWdqWU8tQThpMnpfVF9TajFuRnROWnp3",
+      "title": "Luxury vehicle racket: Innocent buyers caught in financial, legal quagmire as probe widens",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-22T08:16:10.966194+05:30",
+      "card_headline": "සුඛෝපභෝගී වාහන ජාවාරම: අහිංසක ගැනුම්කරුවන් නීතිමය හා මූල්‍ය අර්බුදයක"
+    },
+    {
+      "url_hash": "2fdace51d8c56875",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2anhTeHVrVlpGcDZzNlNVcFlzNmVDMDhLQ3doaWVTYWtFRzhQSTFFUVlKT3dKVVdaUUpOUVhfMHpQdmRiUGNz",
+      "title": "Sri Lanka Railway introduces new passenger App 'Yathra'",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T08:16:27.109184+05:30",
+      "card_headline": "දුම්රිය මගීන්ට පහසුවක් ලෙස 'Yathra' මෘදුකාංගය ශ්‍රී ලංකා දුම්රිය දෙපාර්තමේන්තුවෙන් හඳුන්වා දෙයි"
     }
   ]
 }
