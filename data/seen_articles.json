@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8b0f432b7c8f51b6",
-      "url": "https://dailynews.lk/2026/12/16/features/1057363/lost-promise-of-post-war-reconciliation",
-      "title": "Lost promise of post-war reconciliation",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T02:01:19.357583+05:30"
-    },
-    {
-      "url_hash": "6f05e7484d45fc27",
-      "url": "https://dailynews.lk/2026/12/16/local/1057430/aswesuma-benefits-to-be-amended-next-year",
-      "title": "Aswesuma benefits to be amended next year",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T02:01:19.481151+05:30"
-    },
-    {
-      "url_hash": "046dc8e12f7d5e50",
-      "url": "https://dailynews.lk/2026/12/16/sports/1057463/mcgrath-leads-australia-to-comfortable-win-over-sri-lanka",
-      "title": "McGrath leads Australia to comfortable win over Sri Lanka",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T02:01:19.496475+05:30"
-    },
-    {
-      "url_hash": "42fbe6ff30c4ba07",
-      "url": "https://dailynews.lk/2026/12/16/business/1057317/blue-arc-invests-over-us2-mn-in-new-electrical-manufacturing-plant",
-      "title": "Blue Arc invests over US$2 Mn in new electrical manufacturing plant",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T02:01:19.526710+05:30"
-    },
-    {
       "url_hash": "342206bf1722fb77",
       "url": "https://dailynews.lk/2026/12/16/breaking-news/1057429/former-state-minister-godahewa-remanded-in-bribery-case",
       "title": "Former State Minister Godahewa remanded in bribery case",
@@ -10979,6 +10951,35 @@
       "source_name": "India Sentinels",
       "seen_at": "2026-12-22T12:31:42.472986+05:30",
       "card_headline": "ශ්‍රී ලංකාවේ නව ඉන්දීය මහ කොමසාරිස් ලෙස Arindam Bagchi පත්වීමට සූදානම්"
+    },
+    {
+      "url_hash": "624fb2bc181210bb",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkFHb3BFeG9UTHUtWGNzc2JrSUNVX0F3Q3ltc0ctYWdJZWNpdDh2NzloZTljaGFiSVBmYWJWTFNhd3B0Q3JiT2lkaGp0M1J4ZllaaVdxdENmSkx4S0ZvOHJTUElpWnlNM2JhUC1xdXEzRmpYSC1Pd1V4QnpOV05CTUFXNFpHUVdxeE9hbkkzdG1IM2p5a0c2VnlWSXZyajQ2X1JMbk9RYjY5a1ZtX2JnZzNObl9vSG5JVjVEVkRTb192VFMyU2hxc2V0d3FSc1RRdkVZTEpKTHU5R0ZVUG1XM3EtWGZNVXl1QVFQM3FR",
+      "title": "Flash Health partners with Union Assurance to bring doctor consultations and medicine delivery to Clicklife",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-22T12:46:01.725394+05:30"
+    },
+    {
+      "url_hash": "dfe31af4e5c656e8",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWjllY2JiZFYzWW9CcVktYjNpcnJYN2tuQlN3c1FPQjcxUUJxVWtsNzc0V1NTUGdBMDdScXU1bmJ3N0FacDJPZVdFWnRuS0I2eG03Z1A0UW5hMVd2dnBRWjVQeFVnR0FZYWZPbTJOdHhoWXVESkVwdmpLSEt1Z1NXN3V0RGdudDA5cHpLXzNCYmxwelFrZEVqUnB6MTdZSUVTZ3Q3N243TWZob3FhQ3MxLTczUUwzVllDQ3B3MmxRcmwtLVNE",
+      "title": "Sri Lanka puts cyber resilience at heart of national digital transformation | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-22T12:46:01.737472+05:30"
+    },
+    {
+      "url_hash": "6ce8a03a5318d879",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnR0bnhUMDJiTUxoRDVWM3d6YnlQOFZaeGNTVE9Eczd5TVVPbV9sdW1Jd01NWVk3SGI0M2FBT3A4T1lqZWNBbDAwMUdWRU12Qno4dGV3bGNVbU85OW9nVm9nSHlHU0p0T014cTBvTFNsbFBpd1dPOGtmR2VIWlJNOU1fNnZ6aE9mSWVJ",
+      "title": "Curious about health and diseases?",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-22T12:46:01.749803+05:30"
+    },
+    {
+      "url_hash": "8bb97edd3d1286f0",
+      "url": "https://www.newswire.lk/2026/12/22/cid-launches-probe-into-alleged-fraudulent-airbus-a320-pilot-licence",
+      "title": "CID launches probe into alleged fraudulent Airbus A320 pilot licence",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T12:46:16.752585+05:30",
+      "card_headline": "Airbus A320 ගුවන් නියමුවෙකුගේ ව්‍යාජ බලපත්‍රයක් පිළිබඳ සීඅයිඩී පරීක්ෂණයක් ආරම්භ කෙරේ"
     }
   ]
 }
