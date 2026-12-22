@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0caf4185eb6753ca",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzAtSWI5ZXJOczdqR0JDR21CTlhYa3p5aGcyWXhEcmp0aVVybXpMa3pXUnYwUnp2MHk4bnBKT29hX2duLWlkeU5wTkNFN3RhYnR5MGx3TS1KRlB5MlFCMHhlQ2NWbEpJMUxRSmoxNXpPbTFoSk5ULVhjcF8zODNqZ05mOHE0YWZMVXBTczR6MThkNUQtampWaGQzbnpTaGRFX0VOQmxSdw",
-      "title": "Sri Lanka extends deadline for offshore bid round",
-      "source_name": "Upstream Online",
-      "seen_at": "2026-12-16T07:48:38.251074+05:30",
-      "card_headline": "මුහුදු තීරයේ ඛනිජ තෙල් ගවේෂණ ලංසු කැඳවීමේ කාලය දීර්ඝ කෙරේ"
-    },
-    {
-      "url_hash": "6e4ae39ad62f6b94",
-      "url": "https://hiru.lk/R5rkV9",
-      "title": "රිය අනතුරක් පිටුපස සැඟවුණු ඝාතනයක් ගැන පොලිසියෙන් අනාවරණයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T08:03:36.932399+05:30",
-      "card_headline": "සාමාන්‍ය රිය අනතුරක් පිටුපස සැඟවුණු ඝාතනයක් තිබූ බව පොලිසිය හෙළිකරයි"
-    },
-    {
       "url_hash": "08dce9422c445e08",
       "url": "https://hiru.lk/dc7H4n",
       "title": "අධික වර්ෂාවෙන් හානි වූ වගාබිම් සඳහා රුපියල් ලක්ෂයක් දක්වා වන්දි",
@@ -10976,6 +10960,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T15:36:03.362990+05:30",
       "card_headline": "මධ්‍යම බැංකුවට  කෝටි 42.5ක් සැපයීමේ කොන්ත්‍රාත්තුව චීන සමාගමකට"
+    },
+    {
+      "url_hash": "52e13dbf7bdace53",
+      "url": "https://hiru.lk/ZACx9s",
+      "title": "සෑම දරුවකුටම ආකර්ෂණීය ඉගෙනුම් පරිසරයක් සහිත ප්‍රාථමික පාසල් පද්ධතියක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T15:45:55.091132+05:30"
+    },
+    {
+      "url_hash": "a82fb1709ead2fe9",
+      "url": "https://www.newswire.lk/2026/12/22/cid-to-get-new-15-storey-headquarters-in-union-place",
+      "title": "CID to get new 15-storey headquarters in Union Place",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T15:47:07.375183+05:30",
+      "card_headline": "කොළඹ Union Place හි සීඅයිඩීයට තට්ටු 15ක අලුත් මූලස්ථානයක් ඉදිකිරීමට කැබිනට් අනුමැතිය"
     }
   ]
 }
