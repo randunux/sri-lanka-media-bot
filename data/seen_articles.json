@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c9e441924b7c57ed",
-      "url": "https://hiru.lk/qk1GA0",
-      "title": "ප්‍රකෝටිපති වොරන් බෆට්ගේ අවසන් කැමති පත්‍රය අධිකරණයට – ඔහුගේ  දිගුකාලීන සේවකයන්ට ඩොලර් මිලියන ගණනක් වෙන් කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T22:38:48.280304+05:30"
-    },
-    {
-      "url_hash": "52ee02209fbb9cf1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBVbDFKR2xqVUF2RkZKZ0djUFNvekZ2RjVhQ3JucFRDLURRS0J2QmpFelBNQ1hhVHpGQWE4VFh4amt2OUplOTVF",
-      "title": "SriLankan Airlines plans new routes and fleet expansion under five-year recovery programme",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T22:38:48.293719+05:30"
-    },
-    {
-      "url_hash": "eb048dd542615439",
-      "url": "https://www.newswire.lk/2026/12/15/ceylon-tea-in-global-spotlight-as-sri-lanka-hosts-asian-tea-summit-in-jan",
-      "title": "Ceylon Tea in global spotlight as Sri Lanka hosts Asian tea summit in Jan",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T22:38:48.307208+05:30"
-    },
-    {
-      "url_hash": "c7cb99fe029e3b0a",
-      "url": "https://dailynews.lk/2026/12/15/local/1057357/byd-challenges-jaguar-land-rover-defender-design-rights-in-uk-court",
-      "title": "BYD challenges Jaguar Land Rover Defender design rights in UK court",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T22:38:48.320640+05:30"
-    },
-    {
       "url_hash": "ab3edf02c406821a",
       "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
@@ -10966,6 +10938,35 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T09:16:13.957141+05:30",
       "card_headline": "2026 A/L විභාග ප්‍රතිඵල නිකුත් වෙයි: සිසුන් 184,148ක් විශ්වවිද්‍යාල ප්‍රවේශයට සුදුසුකම් ලබයි"
+    },
+    {
+      "url_hash": "51ebdd1d45c39208",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNE92SjI3cnNnTGhMMkVXcVdDWHVpUmdlaDdhS0Jkdi1pSjhseUozS3hMdDRwR1BVMUdnb2ZLRUh0REVPWGMxTVpkN1lfMlhkaGcxQ2t4SnFyYjVMX2pvVVkxNEhrV25pdWhJeWdoQjNOZ1czWVB6bXFGRERDOERlYklrdXhHYk9Ra3NqT3JyWC1BaV9EM05nbVlSUURidw",
+      "title": "District Results - Colombo",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T09:30:52.437867+05:30"
+    },
+    {
+      "url_hash": "99c82f8f20025f25",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHBoM2xHemZEZmFSYTU1YVdjcEEtd3ZLZVEzbFFkbUNPX1BsWDBPZ0ZmUXdBUjB1TmJJVk1RUkFQb3VXMDJWYzFRRmIxSTd2YjFhM0oxdFpLYnJUWHc5TFl5aTNpWEF1YVBidTFHLVZ0SDdXd18yTV9JbjVBelg0Ullnb1I3ejdkYzExMlpJOWNIWERQVlJ1cWxjbjZIMTFVVjZxSWdnNNIBugFBVV95cUxOVFZ4ZzNpY1hSb2VDM0cxc1ZrbFBmUVV2SFhZY3A5WmJWOTNWTGxxMUVPOTA3Qk9zTWVlS01wN0pyUVJUMHF4S2NBWHB3X0d0VjhwYUJsdVNCTy1ESzNsSl91WWYxaUFoZ0ZNNTVtWGcxNTdFTUFqT2VDMDFtTkY3Uy1fUjlELTNFbHNZeEFfaGdObV9xRXdOZTFSN2txS2JEejlWV3VHYll3eWs0RXh6cXBRbUhEVTFRc2c",
+      "title": "Despite Chinese Push, Lanka Hasnt Allowed Foreign Research Vessels Since 2024, MEA Tells Panel",
+      "source_name": "TheWire.in",
+      "seen_at": "2026-12-22T09:30:52.455772+05:30"
+    },
+    {
+      "url_hash": "2a7e7fa024b95aea",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUENtNjJkdzhMSEhiUkIwalNBR3NubkVseHBPdVd5N1lWLTM5c3dZTS00eTJXN0ppZ3ozd2VGWkhXeTVQN0FadmhwRTUtT21Ec0treE9OaDZaSjZJWTNiOFN3TE4zVEwxOXUzX25Ob0k1ekpwbnFIc1I2TzNJaEhXMkpabzBNdThUYW9HU2NiY1FJTnV3RjMyd1J2NnBuUHB3bV9J",
+      "title": "Local Authority - Nuwara-Eliya Municipal Council",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T09:30:52.473222+05:30"
+    },
+    {
+      "url_hash": "3814238255df422a",
+      "url": "https://www.newswire.lk/2026/12/22/minister-wasantha-outlines-plans-to-bridge-us-3-29-billion-trade-deficit-with-india",
+      "title": "Minister Wasantha outlines plans to bridge US$ 3.29 billion trade deficit with India",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T09:31:08.986855+05:30",
+      "card_headline": "ඉන්දියාව සමඟ ඇති ඇමරිකන් ඩොලර් බිලියන 3.29ක වෙළඳ හිඟය පියවීමට නව අපනයන උපායමාර්ග"
     }
   ]
 }
