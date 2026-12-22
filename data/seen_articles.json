@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c9688abeabc89f09",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:45:54.672877+05:30"
-    },
-    {
-      "url_hash": "5d0674213cd7adf8",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjVktacnQ2Z0RmaUszRlI3T3d4MlVwOHR2cS1mMFVBWWFRUzUtZnpwUlV0U2I5VnRXQ3UwNVZ3SVNBeC1MakFJ",
-      "title": "GMOA defers trade union action following assurances of meeting with President",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T22:45:54.690213+05:30"
-    },
-    {
       "url_hash": "d3d4bea6917af07c",
       "url": "https://www.newswire.lk/2026/12/15/slc-tells-contracted-players-not-to-withdraw-from-ipl-auction",
       "title": "SLC tells contracted players not to withdraw from IPL auction",
@@ -10971,6 +10957,22 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-22T11:01:09.375440+05:30",
       "card_headline": "මහ භාණ්ඩාගාරයට රුපියල් මිලියන 2,500ක් ලබා දීමට ජල සම්පාදන මණ්ඩලය පියවර ගනියි"
+    },
+    {
+      "url_hash": "a1d58df4b4d8a04b",
+      "url": "https://www.newswire.lk/2026/12/22/5-sri-lankans-on-tourist-visas-arrested-in-india-over-jewellery-thefts",
+      "title": "5 Sri Lankans on tourist visas arrested in India over jewellery thefts",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T11:16:20.682854+05:30",
+      "card_headline": "මුම්බායි දුම්රියවල රන් ආභරණ සොරාගත් ශ්‍රී ලංකා ජාතිකයින් 5ක් ගුවන් තොටුපොළේදී අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "0bbf58c68aba139b",
+      "url": "https://hiru.lk/0vCbGs",
+      "title": "වායු ගුණාත්මක දර්ශකය අදත් ශරීරයට අහිතකර මට්ටමට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T11:16:37.049300+05:30",
+      "card_headline": "වායු ගුණාත්මක දර්ශකය අදත් ඉහළට: ශරීරයට අහිතකර මට්ටමක පවතින බවට අනතුරු ඇඟවීමක්"
     }
   ]
 }
