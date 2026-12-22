@@ -1,70 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "79f48a3fec596547",
-      "url": "https://www.newswire.lk/2026/12/15/aswesuma-allowances-for-persons-with-disabilities-and-kidney-patients-to-increase-to-rs-12500",
-      "title": "Aswesuma allowances for persons with disabilities and kidney patients to increase to Rs. 12,500",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T22:47:42.535850+05:30",
-      "card_headline": "අස්වැසුම ආබාධිත සහ වකුගඩු දීමනාව රුපියල් 12,500 දක්වා වැඩි කිරීමට කැබිනට් අනුමැතිය"
-    },
-    {
-      "url_hash": "373db80c226d636f",
-      "url": "https://www.newswire.lk/2026/12/15/dimo-secures-rs-688-52-mn-contracts-to-upgrade-katunayake-expressway-lighting",
-      "title": "DIMO secures Rs. 688.52 mn contracts to upgrade Katunayake Expressway lighting",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T00:01:06.836851+05:30"
-    },
-    {
-      "url_hash": "227982279133889f",
-      "url": "http://island.lk/entering-into-a-financial-agreement-between-sri-lanka-and-the-european-union-for-the-implementation-of-the-strengthening-social-cohesion-and-dispute-resolution-project",
-      "title": "Entering into a financial agreement between Sri Lanka and the European Union for the implementation of the “Strengthening Social Cohesion and Dispute Resolution Project “",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T00:01:06.850792+05:30"
-    },
-    {
-      "url_hash": "c65a45511766d4d6",
-      "url": "https://www.cricinfo.com/ci/content/story/1567150.html",
-      "title": "Ryan van Niekerk all praise for SL's 140 kph pace attack",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-16T00:01:06.864388+05:30"
-    },
-    {
-      "url_hash": "71b6b397d97447f5",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T00:01:06.879171+05:30"
-    },
-    {
-      "url_hash": "051169d5d814a9f0",
-      "url": "http://island.lk/mcgraths-maiden-five-for-blows-sri-lanka-away-in-dambulla",
-      "title": "McGrath’s maiden five-for blows Sri Lanka away in Dambulla",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T00:01:06.892767+05:30"
-    },
-    {
-      "url_hash": "6719ae07ec46faed",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T00:01:06.909076+05:30"
-    },
-    {
-      "url_hash": "dba4c4bd2d10bf97",
-      "url": "https://hiru.lk/y6HM0P",
-      "title": "ට්‍රම්ප් පිළිබඳ තානාපති සටහනක් කාන්දු වීම ගැන බ්‍රිතාන්‍යය විමර්ශනයක් අරඹයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T00:01:06.922726+05:30"
-    },
-    {
-      "url_hash": "9cdc876dc48c5ce2",
-      "url": "https://www.newswire.lk/2026/12/16/sri-lanka-one-win-away-from-historic-odi-series-triumph-in-india-5-key-updates",
-      "title": "Sri Lanka one win away from historic ODI series triumph in India : 5 key updates",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T01:00:56.505755+05:30"
-    },
-    {
       "url_hash": "04e0ba11837fa20d",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRF9rekhCMkdrTGp0d0UzSmlkWGVROEdYWXhoamkycmFrdVAzTVQtWGhSczdTLXBHSm1LZWI0RnRIN0ZPd0hqZTZ6QU9ZWjlnb1dJYnIySjJ5RVh6MXBoZXM5ZGNjR1VZWXdhbFlYeTJ4alI1elVoUl9SZHQ2ZDA3dHB6MVNOb3lsM0FWZ2RrNDR0NzNOVzlZRlRJRkpVSy1fd0lqYWtxenF4MFd5bmVFX1Nua0Y",
       "title": "Noted poet R. Cheran chronicled the ravages of Sri Lanka’s civil war",
@@ -10973,6 +10909,71 @@
       "title": "Santner joins New Zealand squad for Melbourne, Patel heads to Super Smash",
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-22T11:30:56.321217+05:30"
+    },
+    {
+      "url_hash": "9d5801c485f788c9",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmVUSjVkaFVHSVNMUlNDMTRfNmgxNVRFaGZMbmJWalFIQmVDbl9CWFRTYWNGNlZzQVNrTzZKMjFvRGhxWElwM21zbVVlU25vbkVtbXJpNHdtbWpuRUpna0U4ejJuMlBNVzFuX0xXX2dJTmZfOE1nWFlLeTZPZHdtM204WW1Zbk94WUpNSGpHZk1NWU41T3BHVzlQd2Rob25ZQ2c",
+      "title": "Where music, memories and generosity came together",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-22T11:45:57.950253+05:30"
+    },
+    {
+      "url_hash": "f87f92bd4722c1fb",
+      "url": "https://hiru.lk/8aCtkz",
+      "title": "අමෙරිකානු AI චිප් රැකගන්න කොංග්‍රසයෙන් දැඩි නීති",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T11:45:57.969489+05:30"
+    },
+    {
+      "url_hash": "285e17ae8e6af72c",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNblVySnRuQWphekt2THVLM3VCdGlaMW0wVmYyXzdjYlBfOGZXOWxkRlZ1eXNEOE1TM3FCbGt4ZnkzSTl5TndtZm01aEdIU2tDVG1SUjNTQXZqa3NhV2l5MGFBTW8ybHd4bmZqYnd3MkNhUmtOZGp4LU9FMHJ4QkZxMGdB",
+      "title": "Yes, but not on a Sunday!",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-22T11:45:57.992813+05:30"
+    },
+    {
+      "url_hash": "ffe77859264a8e63",
+      "url": "https://hiru.lk/gKs4Mh",
+      "title": "නොවැම්බර් මස 30 වනදා රුපියල් බිලියන 2402ක ආදායම් ඉලක්කය අභිබවූ දේශීය ආදායම් දෙපාර්තමේන්තුව, තම සංශෝධිත ආදායම් ඉලක්කයත් අභිබවා රුපියල් බිලියන 2645.5ක ආදායමක් රැස්කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T11:45:58.012083+05:30"
+    },
+    {
+      "url_hash": "f45a4be8a91a33b1",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWZyUkhHSWxCUTh1UjkzNkxVRjYwaWxpQVYwdXhqWXpzdVFLd1pqcTVUSUJYMjhkcF9Kb0dVSE13TzZCZkxGaUY2VHVFVnNESThHMXpTcl9yODFNWEJUT1RmZElKT2h5SmZVYU1RRnRWME4wNjhSeldSclZqREJQUXVVTTlJakxud0RmZkh5eGE5aTFrbG94ZHF3",
+      "title": "Openers Adhish, Avera power BSC to big win",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-22T11:45:58.032573+05:30"
+    },
+    {
+      "url_hash": "81fdfb76f92de43e",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM3dpZTlnSmJqNnlMdTh4ZE92OVEzTnBjRU9kZkU5WGVaUkFBWlR6MTA0eWktNTAxRUJiMjdNREd1ZnQzNXhoTkVkbWM3dlJTVXUwUHFud3ZPS0NHazRZZUg4VldPWUFQdWQ4R05EOVh0WTEtSTVZd1NMbTFMajNRYUdLYVRHXzBqUzRlY3hSQnBzSktIaXpnSGNBUDV1TXp3elpxZkxULUplc1d2RlJXelVqYTZaSHZxdE9VNDlMUDZNS2xoeFFVZFFxYks4QQ",
+      "title": "33 shooters claim recognition at AAAA Air Rifle and Pistol Individual Qualifiers",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-22T11:45:58.053348+05:30"
+    },
+    {
+      "url_hash": "ecd020a7f8cbf828",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDh1Q1VuVnVQSnlFenh3YlFtWVJwX3lxYkZqUWNoRnAzeHlWQkYwV2Q0d3FlQm0wVTBUc3RCcUFqOE1hcWZBWmtic2RLZU04RTJLMVE2VU5BaFZ4c3lnUUZHRWNnakF4ZzZhaVUta2c4QU5mY1piNzJBdWZhTWJJc3FvZ0lNV1pyOTdXRHljSmZIOEp1amxXcG91Ui1KZDhjSlRNS3A5M2pPaGNWa09xT1Zuc3hyT3dH",
+      "title": "Royal and Mahamaya GS Nugegoda claim Schools Games carrom titles",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-22T11:45:58.075722+05:30"
+    },
+    {
+      "url_hash": "4feaf7ad22d1a99c",
+      "url": "https://www.newswire.lk/2026/12/22/easter-attacks-probe-catholic-church-calls-for-deputy-defence-ministers-resignation",
+      "title": "Easter attacks probe: Catholic Church calls for Deputy Defence Minister’s resignation",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T11:46:20.823438+05:30",
+      "card_headline": "පාස්කු ප්‍රහාරක විමර්ශන සාධාරණව කරගෙන යාමට ආරක්ෂක නියෝජ්‍ය ඇමති ඉවත් විය යුතුයි — පූජ්‍ය සිරිල් ගාමිණී පියතුමා කියයි"
+    },
+    {
+      "url_hash": "7c9aa0b1ca42e28d",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2R1QlNBN0ZVeV9DRUc1NDh6djhLaE9HR0ZQU1N1T0REeE1oRWxxTGJjOGFKY2tDZUNmRU93Tm8zajc5MXlsa3o2TG9YTnZnb0dxY2pSLWNZYlFrQzZZMi05djB4WHpoSVBoNFRoTzVJLTNkME5DQlJoeU83Q3dLcThSZXZNNklXM3c2U3BuR05JOXJtRVY1WERGNHhMRlN2QWNEN1A0d1k0d3pJOVBv",
+      "title": "Parliamentary Panel Urges Fairer India–Sri Lanka Trade and Progress on Connectivity",
+      "source_name": "The Policy Edge",
+      "seen_at": "2026-12-22T11:46:37.525324+05:30",
+      "card_headline": "ඉන්දියාව සමඟ සාධාරණ වෙළඳපොළක් සහ සම්බන්ධතා ප්‍රගතිය ඉල්ලා පාර්ලිමේන්තු කමිටුවෙන් බලපෑම්"
     }
   ]
 }
