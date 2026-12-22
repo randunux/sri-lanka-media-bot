@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "fb74e4c68be556d3",
-      "url": "http://island.lk/npp-urged-to-safeguard-israeli-job-opportunities-and-engage-new-govt",
-      "title": "NPP urged to safeguard Israeli job opportunities and engage new govt.",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T06:01:18.054384+05:30"
-    },
-    {
-      "url_hash": "4cd89c42669066ab",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhbG1SRUhWaHBkYlBKUTY2S0RnakQ3WHprdGZPSzR1TmRpQ1BBSUt3X201THhzMkJBU0dKc1NzZ1JoWThkMEtzdVIyZUJvdmxWSXFjY3AyNGgtYTMtSFc0b2JkU1lBUnZyVlNMUVY1UHgtRmR1WFE",
-      "title": "Infosys wins integrator role on Sri Lanka’s $96Mn digital ID project",
-      "source_name": "Outsource Accelerator",
-      "seen_at": "2026-12-16T06:01:18.067052+05:30"
-    },
-    {
-      "url_hash": "a5a7b7b97e05c845",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T06:01:18.079138+05:30"
-    },
-    {
-      "url_hash": "64405c907e79722a",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T06:01:18.091138+05:30"
-    },
-    {
-      "url_hash": "2e51115b7fdcec88",
-      "url": "http://island.lk/foreign-ministrys-non-explanation-on-abstention",
-      "title": "Foreign Ministry’s non-explanation on abstention",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T06:01:18.102358+05:30"
-    },
-    {
       "url_hash": "044fdc9af6d7cec6",
       "url": "http://island.lk/slt-mobitel-celebrates-the-art-of-sri-lankan-batik-through-2027-calendar",
       "title": "SLT-MOBITEL celebrates the art of Sri Lankan Batik through 2027 calendar",
@@ -10978,6 +10943,42 @@
       "title": "යෝධ ඇලට ජලය නොමැතිව ඇලහැර ගොවීන් පීඩාවට",
       "source_name": "Hiru News",
       "seen_at": "2026-12-22T13:16:01.351777+05:30"
+    },
+    {
+      "url_hash": "1b34204730a27187",
+      "url": "http://island.lk/india-cricket-board-says-funds-recovered-after-bank-cyberattack",
+      "title": "India cricket board says funds recovered after bank cyberattack",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-22T13:30:52.876751+05:30"
+    },
+    {
+      "url_hash": "97939bf3486e35c4",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T13:30:52.890198+05:30"
+    },
+    {
+      "url_hash": "11d755512f69bf83",
+      "url": "https://www.newswire.lk/2026/12/22/sleep-well-advice-for-students-from-ananda-colleges-maths-whiz-who-topped-the-island",
+      "title": "“Sleep well”: Advice for students from Ananda College’s maths whiz who topped the island",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T13:30:52.904063+05:30"
+    },
+    {
+      "url_hash": "b5978ae945389320",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T13:30:52.917959+05:30"
+    },
+    {
+      "url_hash": "91409648663df352",
+      "url": "https://www.newswire.lk/2026/12/22/sri-lanka-adds-3-individuals-to-terrorism-designation-list",
+      "title": "Sri Lanka adds 3 individuals to terrorism designation list",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T13:31:28.521273+05:30",
+      "card_headline": "ත්‍රස්තවාදී ක්‍රියාකාරකම් සම්බන්ධ නම් ලැයිස්තුවට පුද්ගලයින් 3ක් අලුතින් ඇතුළත් කෙරේ"
     }
   ]
 }
