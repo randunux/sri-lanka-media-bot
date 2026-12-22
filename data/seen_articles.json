@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "85ae3b54ea59143f",
-      "url": "https://dailynews.lk/2026/12/15/local/1057301/sri-lankas-economy-grows-2-6-in-third-quarter-of-2026",
-      "title": "Sri Lanka’s economy grows 2.6% in third quarter of 2026",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T22:38:48.400961+05:30"
-    },
-    {
-      "url_hash": "44511476e86d7f87",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo",
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:38:48.414306+05:30"
-    },
-    {
-      "url_hash": "0ac0e5c018375b08",
-      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo",
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:38:48.427629+05:30"
-    },
-    {
-      "url_hash": "2c721437a8091684",
-      "url": "https://hiru.lk/j9zpN5",
-      "title": "2026-2027 සිරිපා වන්දනාව 23 වැනිදා ඇරඹේ: මාර්ගය පිරිසිදු කිරීමේ ශ්‍රමදානයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T22:38:48.441067+05:30"
-    },
-    {
       "url_hash": "3146555255a15fd6",
       "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
       "title": "Venezuela pardons more than 1,000 people detained over political protests",
@@ -10970,6 +10942,36 @@
       "title": "India Wants a Bridge to Sri Lanka, But Colombo’s Final Decision Remains Unclear",
       "source_name": "Newsfirst",
       "seen_at": "2026-12-22T10:30:59.921484+05:30"
+    },
+    {
+      "url_hash": "dae6fa02f8409c03",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1hlTk85dl9tRXc0ZHZ6dVZCWlRoZU8yRk5uQjFELWd5Znd3d210Y1NaOXU3ekFxNFR4V1ZEdzQ5cHN6UG9LVWxieEo3MndINjYwa3h6MHBzX3AwVTBXT3dUdHdWNGtvVkFNYXBJQnVxdXVLOHFZUEhfQ296bjNoUjRnaXF4WDlieU9lM25hM0w2enZmOVE5eGViTnJuc1VOdjBxVUxYTnM",
+      "title": "Head of the RHP Knowledge Centre in the Netherlands visits Sri Lanka",
+      "source_name": "Colombo Gazette",
+      "seen_at": "2026-12-22T10:46:09.744282+05:30"
+    },
+    {
+      "url_hash": "73a24c0245fb00f9",
+      "url": "https://hiru.lk/Vx2k91",
+      "title": "ෂෙයික් හසීනා තවත් දින කිහිපයකින් බංග්ලාදේශයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T10:46:09.762865+05:30"
+    },
+    {
+      "url_hash": "d2383d63f6d51ae4",
+      "url": "https://hiru.lk/zJc9WV",
+      "title": "අනුර අමෙරිකන් රූකඩයක් කියමින් ඊශ්‍රායල ඩ්‍රෝන යානා මිලදී ගැනීමට එරෙහිව කොටුවේදී විරෝධතාවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T10:46:26.129443+05:30",
+      "card_headline": "ඊශ්‍රායල ඩ්‍රෝන මිලදී ගැනීමට එරෙහිව කොටුවේදී විරෝධතාවක් පවත්වයි"
+    },
+    {
+      "url_hash": "9c54308bbf4ceedc",
+      "url": "https://hiru.lk/FjxN9V",
+      "title": "ජනාධිපති අරමුදල මගින් වයඹ පළාතේ ලොතරැයි අලෙවිකරුවන්ගේ දරුවන්ට ශිෂ්‍යත්ව",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T10:46:39.285612+05:30",
+      "card_headline": "වයඹ පළාතේ ලොතරැයි අලෙවිකරුවන්ගේ දරුවන්ට ජනාධිපති අරමුදලින් ශිෂ්‍යත්ව ප්‍රදානය කෙරේ"
     }
   ]
 }
