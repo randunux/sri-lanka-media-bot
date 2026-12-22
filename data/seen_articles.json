@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "91188ca3aef24637",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY3NOQkRsWHVjU3R2YUt4cVZYQk40OUxtUENEQ2l2UDFkY2tRM2liOWtTbXMwNnlVN2k0MDlCTHVmbVZZN1E5eldKaG14ajBEMFYzZF9qdUZWMzlYUV9maVpheGtiYlRnTklDMXBxRzlUaHhrNXRJVUo5ekVnakI0TWFFdndlZXBuZHVtbk80d1ZuNUJnbDVv",
-      "title": "PMF Finance PLC appoints Prasanna Karandagolla as CEO",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T06:16:13.689539+05:30"
-    },
-    {
-      "url_hash": "e770f9455dcc3304",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0dNU1pxSU9feTZiVHhaU29rZFJFNGdSaWNUdjdsWUU1V2JIZldPb3NKRWZFdjRUZTNZVmxVNDMxV1d6S0UtcHpGb3hvU0FnSFUyMEE5cmR1cl9ZNndZMklsUE11S1RWcEFHY2hIZUZtd25zV2Z6VnBkd1VGUWJKWEowY0h2STA3TEM4YUVIdVZldmZXbmJBRXUxbzV6ejVONVVZ",
-      "title": "BIA Terminal 2 cost doubles in yen after crisis-era suspension",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T06:16:37.538405+05:30",
-      "card_headline": "ආර්ථික අර්බුදයෙන් පසු BIA Terminal 2 ව්‍යාපෘති පිරිවැය යෙන්වලින් දෙගුණ වෙයි"
-    },
-    {
       "url_hash": "7b1a5cdb1e9d6a24",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uRnBxUWtIMGs4RzgyTTlSckhuQ0ZMY2tPajczRURIX0VSbEh5NThOTDRXNEdPdTBkYmQ0RTg0QlVPcFRjSW9N",
       "title": "Govt. to obtain US$ 98 million ADB loan for Digital Economy Development Programme",
@@ -10975,6 +10960,22 @@
       "title": "ජාතික ප්‍රවාහන සුරක්ෂණ කොමිෂන් සභාවක් පිහිටුවීමට අනුමැතිය",
       "source_name": "Hiru News",
       "seen_at": "2026-12-22T14:31:30.971437+05:30"
+    },
+    {
+      "url_hash": "917a75de15339aa5",
+      "url": "https://hiru.lk/SFhp7a",
+      "title": "සෝලා, විදුලිබල පද්ධතියට එකතු නොවීමෙන්  කප්පාදුවක් සමග විදුලි බිලේ ඉහළ යෑමක් ගැන අනතුරු ඇඟවීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T14:53:49.353484+05:30",
+      "card_headline": "සෝලා විදුලිය පද්ධතියට එක් නොවීමෙන් විදුලි කප්පාදුවක් සමග බිල ඉහළ යාමේ අනතුරක්"
+    },
+    {
+      "url_hash": "fa4bd21d34a5163d",
+      "url": "https://www.newswire.lk/2026/12/22/dengue-cases-pass-121000-deaths-reach-87-so-far-in-2026",
+      "title": "Dengue cases pass 121,000, deaths reach 87 so far in 2026",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T14:56:38.288796+05:30",
+      "card_headline": "ලංකාවේ ඩෙංගු රෝගීන් 121,000 ඉක්මවයි: මරණ සංඛ්‍යාව 87 දක්වා ඉහළට"
     }
   ]
 }
