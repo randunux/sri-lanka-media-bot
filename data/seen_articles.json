@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6abbaf7141b51755",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0wyZTVRTmJFTzk2U192TVowNG56M2FneTJyNGJURzVSdHNqNWZKSEhEdFo1SEk5bnBqTFNkR2ZBY1FpdzFsZGpnenhIUldjRFJPb0gxdnpPLUgwUDhYX1RnbGNKWDNEcGMybFU5R3p2dGFsZl9mNG9jUTNrSVNUQlBDMHVoWWNKc21XZFdBY2NHb2lMaXprTXdqcXRFYk95SXBiNlJONXZ4eVd5ZU5Xb0ZnTFdXVERGNlRfVS04N1JELTNyNlJYbUVCUlpfX2swZThF",
-      "title": "Sri Lanka economic growth slows to 2.6% in Q3 as farm output shrinks",
-      "source_name": "TradingView",
-      "seen_at": "2026-12-15T22:16:25.759912+05:30"
-    },
-    {
-      "url_hash": "8366c1901b4d240b",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:16:25.770620+05:30"
-    },
-    {
       "url_hash": "540311ef931ad57e",
       "url": "https://www.newswire.lk/2026/12/15/pavan-rathnayake-to-enter-the-ipl-2027-auction",
       "title": "Pavan Rathnayake to enter the IPL 2027 auction?",
@@ -10963,6 +10949,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T07:31:12.945910+05:30",
       "card_headline": "ඉලක්ක ඉක්මවූ දේශීය ආදායම් දෙපාර්තමේන්තුව රුපියල් බිලියන 243ක අතිරික්තයක් උපයයි"
+    },
+    {
+      "url_hash": "138fc6cc842f233a",
+      "url": "https://hiru.lk/aK36M8",
+      "title": "භාවිත කළ පිසින තෙල්වලින් නිපදවූ ඉන්ධන යොදා එයාර් ඉන්ඩියා යානයක් ලන්ඩනයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T07:45:59.048174+05:30"
+    },
+    {
+      "url_hash": "f98e32f026e83c0f",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDRuSkRhbkFQRzFOM3VEcFhEVndVNF9QN2dIVFBTeHJmYVU5bGlZSEcyR01jSkw0QUJPX0NfbDhBYURIZkpRd2JCRnpZRWpJRFhDYlVxVjNPVFFNSlVTZ3psRXFHblYzTmtxZmo4WUVwOVlqQTFjaGloWXl4VHBFdUItdWhURFZicENoN0FzYlhCTTRMRWRhX1RVOVRHZmdJTFZmWNIBpAFBVV95cUxOTDRuSkRhbkFQRzFOM3VEcFhEVndVNF9QN2dIVFBTeHJmYVU5bGlZSEcyR01jSkw0QUJPX0NfbDhBYURIZkpRd2JCRnpZRWpJRFhDYlVxVjNPVFFNSlVTZ3psRXFHblYzTmtxZmo4WUVwOVlqQTFjaGloWXl4VHBFdUItdWhURFZicENoN0FzYlhCTTRMRWRhX1RVOVRHZmdJTFZmWA",
+      "title": "Parliamentary panel pushes for land bridge with Sri Lanka",
+      "source_name": "The Tribune",
+      "seen_at": "2026-12-22T07:46:14.235725+05:30",
+      "card_headline": "ඉන්දියාව සමඟ ගොඩබිම් පාලමක් ඉදිකිරීමට පාර්ලිමේන්තු කමිටුවක අවධානය"
     }
   ]
 }
