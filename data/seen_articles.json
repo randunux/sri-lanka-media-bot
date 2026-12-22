@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "66b965410487e851",
-      "url": "https://hiru.lk/73sC5H",
-      "title": "බ්‍රිතාන්‍යයේ Sainsbury’s සුපිරි වෙළඳසැල් ජාලයට සයිබර් ප්‍රහාරයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T22:38:48.347475+05:30"
-    },
-    {
       "url_hash": "993cbff9ad89fe28",
       "url": "https://www.newswire.lk/2026/12/15/why-did-customs-seize-24-carat-gold-chains-from-sl-worker-returning-from-korea",
       "title": "Why did Customs seize 24-carat gold chains from SL worker returning from Korea?",
@@ -10968,6 +10961,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T09:46:45.927147+05:30",
       "card_headline": "තොරතුරු දැනගැනීමේ කොමිසමේ ස්වාධීනත්වය ආරක්ෂා කරන්නැයි සංස්කාරක සංගමය බලකරයි"
+    },
+    {
+      "url_hash": "c619d2ca5bb670c5",
+      "url": "https://www.newswire.lk/2026/12/22/cancer-risk-specialist-urges-reduction-in-sugar-consumption-from-childhood",
+      "title": "Cancer risk: Specialist urges reduction in sugar consumption from childhood",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T10:05:30.225562+05:30",
+      "card_headline": "ළමා වියේ අධික සීනි භාවිතය පිළිකා අවදානම කැඳවන බවට අනතුරු ඇඟවීමක්"
     }
   ]
 }
