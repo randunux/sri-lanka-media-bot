@@ -1,219 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c5329de96884df54",
-      "url": "https://hiru.lk/NYQ8Gs",
-      "title": "දුම්කොළ නිසා වසරකට 22,000 ක් මරුට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T08:15:58.783994+05:30"
-    },
-    {
-      "url_hash": "b7fd48c613a59065",
-      "url": "http://island.lk/lagos-holds-pet-carnival-in-bid-for-guinness-world-record",
-      "title": "Lagos holds pet carnival in bid for Guinness World Record",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T08:30:51.668946+05:30"
-    },
-    {
-      "url_hash": "71a7ff5bf595dd47",
-      "url": "http://island.lk/canada-brazil-announce-launch-of-bilateral-free-trade-deal-negotiations",
-      "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T08:30:51.680594+05:30"
-    },
-    {
-      "url_hash": "0cd732ffda9ab60d",
-      "url": "http://island.lk/showers-will-occur-in-the-uva-province-and-in-batticaloa-ampara-polonnaruwa-and-matale-districts",
-      "title": "Showers will occur in the Uva province and in Batticaloa, Ampara, Polonnaruwa and Matale districts",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T08:30:51.692176+05:30"
-    },
-    {
-      "url_hash": "b6e79a45dae176fb",
-      "url": "https://hiru.lk/Cv47a9",
-      "title": "අවුරුදු 100 පැනපු 1,200කට පෙන්ෂන්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T08:31:23.601987+05:30"
-    },
-    {
-      "url_hash": "f75cac56bf7f77d8",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2pNbVk5RXgzeHNKOFlFSHFBWWNnSGlRUmpzaXdzbVBQZVUzTnRPX1B0MXdKZ3gtcThKeGxHT3R4U0MtNzNVWnpUZmdJTjExREFZMm9KSE5uX1BmUTBNLVZTOXZoMHJSajFLYldNSzF5Um9PeUU4Q25hX0JjeVNxbFFXNE04Wlo1OVdUMk1BdkxLUmVoNDdlR2NoOVk",
-      "title": "District Results - Ampara",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T08:45:52.335604+05:30"
-    },
-    {
-      "url_hash": "87ca529b7aa071e8",
-      "url": "https://www.newswire.lk/2026/12/16/ipl-auction-gets-17-late-additions-including-pavan-full-list",
-      "title": "IPL auction gets 17 late additions, including Pavan : Full list",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T08:45:52.348096+05:30"
-    },
-    {
-      "url_hash": "415622f2856b6e12",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDBxQ0d3TUpMUG95STI1LVRLY1VUYzZWNE5KX295YzhoUGgxRkhHejRNcU5kWW1BT0lZSEZOZ2cxa2Zscl9XNERySUh6ZW9kWmVYaEwwM2ExdUNqdHdJXy1zOFFjTXFaZ3JweDRQWHhkcjBsOG9JOHBiVkI3Ny04SEt6X2NPNHpWZ2RDaVZ4bUdkRFdiVUZjQ2JSNkpxWjVRZDE1bjRGZlQtU3Q0aDEtUG1RMWUwYk1mMk5kOWdPU2xiZw",
-      "title": "Yunnan medical team restores sight to 100 Sri Lankans through free cataract surgeries",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T08:45:52.360296+05:30"
-    },
-    {
-      "url_hash": "632c5507b37450be",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HZU40RHBMODhFaU9ZZ1R2MGtqZk00OEgtSENieHB1NWw2WTJoQU9YSzJWY1QtbV9oNXlwVzNiMTd2MURESU84SE5wdw",
-      "title": "Is Sri Lanka risking another phase of bankruptcy?",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T08:45:57.147540+05:30"
-    },
-    {
-      "url_hash": "c2acc22650b97b2d",
-      "url": "https://hiru.lk/8L8acF",
-      "title": "IPL ක්‍රීඩක වෙන්දේසිය අද",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T09:00:48.318613+05:30"
-    },
-    {
-      "url_hash": "53d6c34e541e6247",
-      "url": "https://www.newswire.lk/2026/12/16/road-accident-turns-out-to-be-murder-in-meerigama",
-      "title": "Road accident turns out to be murder in Meerigama",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T09:01:05.390084+05:30",
-      "card_headline": "මීරිගම රිය අනතුරක් ලෙස පෙන්නා කළ මරුට හැරුණු ඝාතනය: ත්‍රිරෝද රථ රියැදුරු අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "f554e19c6ea93683",
-      "url": "https://hiru.lk/5XcJPy",
-      "title": "සිරිලිය නඩුවේ හිටපු ලේකම්වරියගෙන් රහස් ප්‍රකාශයක් අද",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T09:01:17.738038+05:30",
-      "card_headline": "සිරිලිය නඩුවේ හිටපු ලේකම්වරිය රහස් ප්‍රකාශයක් ලබාදීමට මහේස්ත්‍රාත් හමුවට"
-    },
-    {
-      "url_hash": "c52dfa38d3a5ed1f",
-      "url": "https://hiru.lk/GH4kAz",
-      "title": "රජය විශ්වවිද්‍යාල අනධ්‍යන සේවකයන්ගෙන් පවා දැන් පළි ගන්නවා - විපක්ෂ නායක සජිත්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T09:15:47.491844+05:30"
-    },
-    {
-      "url_hash": "9fae096a8993dd4f",
-      "url": "https://www.newswire.lk/2026/12/16/man-arrested-for-faking-own-death-to-have-court-cases-closed",
-      "title": "Man arrested for faking own death to have court cases closed",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T09:15:47.523109+05:30"
-    },
-    {
-      "url_hash": "0e1c061a8b885840",
-      "url": "https://www.newswire.lk/2026/12/16/rs-4-87-billion-project-launched-to-replace-120-year-old-kelaniya-railway-bridge",
-      "title": "Rs. 4.87 billion project launched to replace 120-year-old Kelaniya railway bridge",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T09:16:09.413100+05:30",
-      "card_headline": "කැලණි ගඟ හරහා රුපියල් බිලියන 4.8ක නව දෙපථ දුම්රිය පාලමක වැඩ ඇරඹෙයි"
-    },
-    {
-      "url_hash": "665ec6c55c2bd669",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ncHN2ZFVmR1Rtblh5WFdzaGJMOExfZlo4OFFfcTVjQ0Jxd3ZNc2llUjdTNzRBa3VYNXhlQ1NKeVZOQmtPeEtv",
-      "title": "Sajith questions increased university admissions amid cuts to staff allowances and facilities",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T09:16:35.049841+05:30",
-      "card_headline": "විශ්වවිද්‍යාල දීමනා හා පහසුකම් කපමින් සිසුන් බඳවා ගැනීමට එරෙහිව සජිත්ගෙන් ප්‍රශ්න"
-    },
-    {
-      "url_hash": "6f0d5924837c76ed",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DV3V0VFZ1TFJGbkI4ZUNOaHJkaU4tNHFzTHJNdWJjN3hJTGtnRV9ITGUySGk2dUY3RHFSZWRobG55V004MzZB",
-      "title": "Government institutions to upgrade websites for AI-based public information service",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T09:16:46.333033+05:30",
-      "card_headline": "රාජ්‍ය ආයතනවල වෙබ් අඩවි නවීකරණයට AI තාක්ෂණය මත පදනම් වූ සේවාවක්"
-    },
-    {
-      "url_hash": "5c7d51d5564b14e7",
-      "url": "https://www.newswire.lk/2026/12/16/icc-braces-for-lower-broadcast-revenue-tells-member-boards-to-expect-cuts-in-annual-shares",
-      "title": "ICC braces for lower broadcast revenue, tells member boards to expect cuts in annual shares",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T09:30:52.190366+05:30"
-    },
-    {
-      "url_hash": "af492e5be053f75d",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb0R5Tk5rclN3Vi1GMnk5YU1ibEczZHRTZjFYdU93LXdZTk5UOFEtakh5ck5kNDZhNWRmSThfTmNLR1k2UjZtaTRJdUNZRlk3R0w5cEZVbkxxTjVXeFF3UU1md3h6WW5fRTNpOTI0QU9wVTdwUjNRbjI0eEZ0OWU5UUs3alBPNVAweExRZEJUQjc4UWxvNzBGVQ",
-      "title": "Sri Lanka’s bank credit grows 23.6% as fraud becomes bigger threat",
-      "source_name": "IntelliNews",
-      "seen_at": "2026-12-16T09:30:52.205454+05:30"
-    },
-    {
-      "url_hash": "71a22a7c001d5475",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWQ5YnRhX2Fod0VZaUlCSW91WHBzTWc3ekxPVDZaTElXUGtCN3Y2RDdIenAxOTZVTUtNTGp1VFJYTnlOMVl3eElmRmFXeDByaHFwMUVxcExkSHNPa2RBOV96SkZ5SzFycGd1RFd4Nko4WTM5bDZOT3JlMmxZSHhIcklPd2hNUlpIa2JPTWxUSnBuVGdza3J5U1NCOGppbnRuckRUM2F3Ny1GSG5oZ0t5N0I5TVg1ejJPQUtsaUs5OHk",
-      "title": "Police warn of 2 major banking scams targeting Sri Lankans after 17 complaints in Kandy",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-16T09:32:34.481679+05:30",
-      "card_headline": "මහනුවරින් පැමිණිලි 17ක්: බැංකු ජාවාරම් 2ක් ගැන පොලිසියෙන් හදිසි අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "bca3c1391acf28c8",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFlvdGlDMmZ4VDZHVkhIRFQ3QVNOR0J2VjVMU3hJRXNLclZhUFpDVXZ0OVhhb2E1d0tHUUg1ZlRsZmlpQmVfRElUY2tIYW04dVg4SnJqQ1dEMWQxU0FZRXU4STFRcDc0NDQ4N3YwWTBMY1RYWXgxMncxMmFMdXQ2NFIwWHp1aldYSnlPYkpB",
-      "title": "Lebanon eyes Sri Lanka export board model to boost trade",
-      "source_name": "IntelliNews",
-      "seen_at": "2026-12-16T09:45:52.186393+05:30"
-    },
-    {
-      "url_hash": "38a54f5462f02737",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUDltbk9KMzNDZWVlWnNfQ0RZWFZybGJLNXgwSFhBamxhZkpHZDBwWTVLd2NubktmenZZWXZHRHktbTZDUjdhckF1dE1zU3Z1WnJvdnNBNXZMd1YtY2pGcW5VMERJSERuay1vVTBidENfcjNzcDdxZDVhX1ViMm9yTjNjbjN1alJMYmRsbEVPaVE1ODUzaWo2SV8xN2hLWDBpMUFLSENoU2NDcVBLRzFWSmt5SnZIN2FO",
-      "title": "Sri Lanka and Guatemala Establish Mechanism for Regular Political Consultations",
-      "source_name": "Colombo Gazette",
-      "seen_at": "2026-12-16T09:45:52.204218+05:30"
-    },
-    {
-      "url_hash": "a35f1e2570038006",
-      "url": "https://www.newswire.lk/2026/12/16/private-hospital-drug-racket-schoolchildren-targeted-on-site-drug-consumption-facilitated",
-      "title": "Private hospital drug racket: Schoolchildren targeted, on-site drug consumption facilitated",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T09:46:12.229964+05:30",
-      "card_headline": "පාසල් සිසුන් ඉලක්ක කළ කැලණියේ පෞද්ගලික රෝහලක මත්පෙති ජාවාරමක් වටලයි"
-    },
-    {
-      "url_hash": "6f59efacc4b1f7c7",
-      "url": "https://www.newswire.lk/2026/12/16/sajith-urges-govt-to-learn-from-india-on-boosting-gem-and-jewellery-exports",
-      "title": "Sajith urges Govt to learn from India on boosting gem and jewellery exports",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T09:46:26.199933+05:30",
-      "card_headline": "මැණික් අපනයන වර්ධනය කර ගැනීමට ඉන්දියාවෙන් පාඩම් ඉගෙන ගන්නා ලෙස රජයට සජිත්ගෙන් දැඩි බලපෑමක්"
-    },
-    {
-      "url_hash": "7ee0b608c8b18106",
-      "url": "https://www.newswire.lk/2026/12/16/special-metro-bus-service-to-colombo-from-today-for-festive-season",
-      "title": "Special Metro bus service to Colombo from today for festive season",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T09:46:50.269911+05:30",
-      "card_headline": "උත්සව සමයේ ගමන් පහසුවට මකුඹුරේ සිට කොළඹට විශේෂ මෙට්‍රෝ බස් සේවයක් අද සිට"
-    },
-    {
-      "url_hash": "0aa7e03d28de95d8",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mQTNKV0JzR0pkTGctUmpKWmQ2azF4TTJIT2VoX2JLVlM3QkpNX04zTFBhM3lyQ2NIZ0xRYjFtV3JyeWs3VXZr",
-      "title": "National Preschool Census to be conducted in 2027 with Rs. 35 million allocation",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T10:00:48.247791+05:30"
-    },
-    {
-      "url_hash": "03c5a14b590c1a7e",
-      "url": "https://hiru.lk/Psq5sZ",
-      "title": "ණය පැහැර හැරීමේ නඩුවෙන් ශ්‍රී ලංකාවට එරෙහිව ඩොලර් මිලියන 370ක තීන්දුවක් : හැමිල්ටන් රිසර්ව් බැංකුවෙන් නිවේදනයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T10:04:05.898646+05:30",
-      "card_headline": "ණය පැහැර හැරීමේ නඩුවෙන් ශ්‍රී ලංකාවට එරෙහිව ඩොලර් මිලියන 370ක තීන්දුවක්"
-    },
-    {
-      "url_hash": "d8d605e0c6aa7a48",
-      "url": "https://www.newswire.lk/2026/12/16/sri-lankas-high-commissioner-designate-to-canada-presents-preliminary-credentials",
-      "title": "Sri Lanka’s High Commissioner-designate to Canada presents preliminary credentials",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T10:16:13.721685+05:30"
-    },
-    {
-      "url_hash": "3342aa2e8b34653e",
-      "url": "https://hiru.lk/gYW6yy",
-      "title": "මිනිසාට AI සමග වේගයෙන් ඉදිරියට යා නොහැකි යුගය ඇරඹී ඇතැයි Anthropic කියයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T10:31:17.212645+05:30"
-    },
-    {
       "url_hash": "1a574cdaf95509e4",
       "url": "https://www.newswire.lk/2026/12/16/big-blow-for-sri-lanka-hamilton-reserve-bank-announces-us370-million-court-victory",
       "title": "Big blow for Sri Lanka: Hamilton Reserve Bank announces US$370 million court victory",
@@ -10975,6 +10762,214 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T16:25:00.187393+05:30",
       "card_headline": "කොළඹ කොළොන්නාවේ බැරි බලශක්ති පද්ධතිය වෙනුවෙන් ඩොලර් මිලියන 24ක කොන්ත්‍රාත්තුවක්"
+    },
+    {
+      "url_hash": "8e5cbb09915deac6",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0VrR0M2LWlVTERabzd0NFFVWE5tMThBRS04S3Q5cWg2X3huVklUMXR6OE1rdjZnTUY2Q25GQ2xKRkpWN3drR25KQW1zSHowWUpCT0liRUhDZm53TlNNaFI2VTNEcHVsUklsaDZHSEJ3M0Fsd19oU1lrNUNIbGktVUd3UHVXdWxrVE9vVi1XUnl0QkEtbVdBd2lhVkE",
+      "title": "District Results - Matale",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T22:47:11.031459+05:30"
+    },
+    {
+      "url_hash": "2dcfa78dd6ff42ac",
+      "url": "https://www.newswire.lk/2026/12/22/maradonas-doctor-sentenced-to-10-years-in-prison-over-football-legends-death",
+      "title": "Maradona’s doctor sentenced to 10 years in prison over football legend’s death",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T22:47:11.048953+05:30"
+    },
+    {
+      "url_hash": "2c2361ef18d3abed",
+      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058876/who-monitors-mers-outbreak-in-china-following-three-confirmed-cases",
+      "title": "WHO monitors MERS outbreak in China following three confirmed cases",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T22:47:11.066535+05:30"
+    },
+    {
+      "url_hash": "970a2dc600966f26",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEVWNHZIVFB1TVdLekZ0RmtWUmM4a1lPZ281ZFNLeDdScGxFQzcwOTdiQnMtZExaNW11cTBQNkRyN3lPYlduSjlPeHN1QnlmTlVBNk0tNWpFZjgtUlJYcjJIMlpUV1dTWUZPN2JuR0NSUlhvU0pJN3pRanBOS1hOVHdYYjg0dGRxSWczOXVKZF9NX2ZXQ1NadTZBNVlUS3dnWF82b0ZWTjR2RG8ya1hGUHhhenR4SEI3VUhnWA",
+      "title": "Sri Lanka to Crack Down on Visa Overstays, Illegal Tourism Business",
+      "source_name": "U.S. News & World Report",
+      "seen_at": "2026-12-22T22:47:11.084025+05:30"
+    },
+    {
+      "url_hash": "2305a3c3520d9cc5",
+      "url": "https://www.cricinfo.com/ci/content/story/1568073.html",
+      "title": "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-22T22:47:11.101528+05:30"
+    },
+    {
+      "url_hash": "58db67c5f5facf75",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T22:47:11.119030+05:30"
+    },
+    {
+      "url_hash": "e54cc7aa63582f80",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnVFRmxybFIyZm1pQWhKRnhSTmVGMFg2d3BDYjJXUG9xSkVSWEd0RG9YU0FIWERNY3pBZHFGbFBfYkZ6QVkzVjFoeW1rQktlYWFBVkROSUptc2dId3JCU1J6S2RWODM5ck43Q2I3cy1GYms2YkxmVGJpbVNoQ0plS0F6NEViMGN0NTk0YjVtNTJja3FKOXpEN1RrMFh2QQ",
+      "title": "Sajith Premadasa visits Singapore’s Asian Civilisations Museum",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-22T22:47:11.136646+05:30"
+    },
+    {
+      "url_hash": "921f0e7a8f5328c6",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnVvaktPNmpLSHN3VmZBSUZlS3BxdlBTT1lDaUhLXy05TWhZbHBvTlRfRExDdHJjeEU5dUx2ZlFoX2kyVG81QlhkbWdYQVNyMXpfQTRLYWhmWWQ1NExNd01XY0N1Z1BUU1J0bk5sZXFST3czRFJYRi1IdkxsWTFlMVFMQTRTUVVMclFqNUhqc25YN0xHVlROM3pPTlRQUQ",
+      "title": "District Results - Gampaha",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T22:47:11.157108+05:30"
+    },
+    {
+      "url_hash": "c2aecb6349780bf2",
+      "url": "https://www.newswire.lk/2026/12/22/strongest-el-nino-since-1950-set-to-peak-in-january-un-warns",
+      "title": "Strongest El Nino since 1950 set to peak in January, UN warns",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T22:47:11.175375+05:30"
+    },
+    {
+      "url_hash": "a38a78312ce5263f",
+      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058767/724-graduates-recruited-for-four-supplementary-medical-service-positions",
+      "title": "724 graduates recruited for four supplementary medical service positions",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T22:47:11.193430+05:30"
+    },
+    {
+      "url_hash": "c23ef7f0a1cccec2",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGJSdGMySWtuQlRJaTlQYURyQkRvWUU1Y1NlZkQ2azlaYllrcHFQQmgtcHV3N2xzdk9DOHk4U2wwSk1YWTR0YUs1ckpMZG1EM1J6VzhsWjR6STJvclRCaUlpN3pnUVhOdXhXU05nRnVnbmNCcmwwcVl6UG45MUVNSGtxcWxWMUd2SVBpZnRuU3hGcmQtZ3BXeU9VSW95aUpNVjZHc0Z4MnRwck1k",
+      "title": "News | Sri Lankan hoteliers aim to attract year-round business from India",
+      "source_name": "CoStar",
+      "seen_at": "2026-12-22T22:47:11.211695+05:30"
+    },
+    {
+      "url_hash": "8e5a281a57410cf7",
+      "url": "https://www.cricinfo.com/ci/content/story/1568047.html",
+      "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-22T22:47:11.229570+05:30"
+    },
+    {
+      "url_hash": "e913936ee9a6d69c",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T22:47:11.247897+05:30"
+    },
+    {
+      "url_hash": "886d5bb5c68640eb",
+      "url": "https://hiru.lk/qQ6Ag4",
+      "title": "සමුගෙන යන ඉන්දීය මහ කොමසාරිස්වරයා වෙනුවෙන්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T22:47:11.266269+05:30"
+    },
+    {
+      "url_hash": "8fdd1d7d84057fde",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04Q3dDYTNmR3poMlI4ZGI0cW56MWU0WmdsRWYtNkdYOUo0S2cwRU5GbmlDTTctQjlWSGNDdWhYZFBJamVkdFVF",
+      "title": "Online applications made compulsory for obtaining 2026 A/L examination certificates",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T22:47:11.284373+05:30"
+    },
+    {
+      "url_hash": "f8abd8e66736e8e2",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1ZVV3Z2TVYweVl2ZGp4WWxTeXF4bjBYQ0J3LWw4MVpMaFBMbzhibWdLR0U3eEhBTU9KdnlBWWRlcTNVczNXcnFkc0d3eXZhWTZuVktIWWxId2VqaXMtZHdnTU1uVklsYUxxQnVfYXdJUUp4TnlhdHJlUTNZeDE1dWpHYkptTXJjQkZteGxzc0JfRVpWbDBMbDVSZk5XMWQyN1E",
+      "title": "District Results - Kurunegala",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T22:47:11.302699+05:30"
+    },
+    {
+      "url_hash": "2dbff1483c05ef8e",
+      "url": "https://www.newswire.lk/2026/12/22/sri-lanka-embassy-marks-judge-c-g-weeramantry-centenary-in-the-hague",
+      "title": "Sri Lanka Embassy marks Judge C.G. Weeramantry centenary in the Hague",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T22:47:11.321807+05:30"
+    },
+    {
+      "url_hash": "069d376fd083f75b",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0lkUXJWNlpXdnhGbk1pc28xc0J5RE5RNU5VcldXRmRuSG56cWZMOHpCTVdHc2lrSkMtSmpmX2lBZlhfakNIbTJwdmZIb1ZWYjVoRGFYUW9TdmRISEtfSWtOdkpDSWRha0ZESGhRX0l1eUIzMzdLUUJ5SW4xdDg5RTdrckg0SWdwa0hkclZydVc4RWpTWWtNV1U0bGFVM0lWSWJuLW1sSlpDbDhqYk50NEJMTTQ0b2xMNV95UjNkN0trSnl4M2taaHV3",
+      "title": "British Tourist Spends Four Years in Hiding in Sri Lanka Over Videos of Anti-Government Protests",
+      "source_name": "PetaPixel",
+      "seen_at": "2026-12-22T22:47:11.340001+05:30"
+    },
+    {
+      "url_hash": "28153fedd68feab5",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T22:47:11.357867+05:30"
+    },
+    {
+      "url_hash": "2900695c40a2f1bd",
+      "url": "https://hiru.lk/1z76Ck",
+      "title": "ලබන වසරේ උද්ධමනය 13%ක් දක්වා ඉහළට: ආර්ථික විශ්ලේෂකයින් අනතුරු අඟවයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T22:47:11.375820+05:30"
+    },
+    {
+      "url_hash": "203e26fe3385d69e",
+      "url": "https://www.newswire.lk/2026/12/22/slbfe-counters-to-close-on-december-26-bia-service-to-continue",
+      "title": "SLBFE counters to close on December 26, BIA service to continue",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T22:47:11.393805+05:30"
+    },
+    {
+      "url_hash": "0a1681d17dc022ab",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T22:47:11.411529+05:30"
+    },
+    {
+      "url_hash": "a893e838b8b1df2c",
+      "url": "https://hiru.lk/Vt2Hpd",
+      "title": "2026 උසස් පෙළ විභාග සහතික පත්‍ර මාර්ගගතව පමණයි: පැමිණීමෙන් වළකින්නැයි ඉල්ලීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T22:47:11.429337+05:30"
+    },
+    {
+      "url_hash": "9d2382038da58141",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CREo5LVlMZE1CUjFEclhXX0lySFlBZnZXY3pub092WnNoS1Rqa2VLaVh5NHRQZjFLNXRiSGUzQUotX0EtS3lN",
+      "title": "Govt. confirms President Dissanayake will attend India's Republic Day celebrations as Chief Guest",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T22:47:51.288753+05:30",
+      "card_headline": "ජනාධිපති අනුර කුමාර ඉන්දියාවේ Republic Day උළෙලේ ප්‍රධාන අමුත්තා ලෙස එක්වෙයි"
+    },
+    {
+      "url_hash": "64a6ca034fc3ceac",
+      "url": "https://www.newswire.lk/2026/12/22/railway-accidents-killed-265-in-sri-lanka-in-2025-transport-minister",
+      "title": "Railway accidents killed 265 in Sri Lanka in 2025 : Transport Minister",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T22:49:23.632943+05:30",
+      "card_headline": "2025 වසරේදී දුම්රිය අනතුරුවලින් පුද්ගලයින් 265ක් ජීවිතක්ෂයට: ප්‍රවාහන අමාත්‍යවරයා හෙළි කරයි"
+    },
+    {
+      "url_hash": "372783178340a609",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySVAxWllPRUlwUU5lV0JtaHNEaVBRTk9fdkI0MkxVZGNLZkNMMTc0Tmt6Ymd4eG9leG5ZQUV2WVZzVkcteF9V",
+      "title": "Nearly 63% of 2026 A/L candidates qualify for university admission – Exams Chief",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T22:49:35.787878+05:30",
+      "card_headline": "විශ්වවිද්‍යාල ප්‍රවේශය සඳහා අපේක්ෂකයින් 63%ක් සුදුසුකම් ලබා ඇති බව විභාග දෙපාර්තමේන්තුව කියයි"
+    },
+    {
+      "url_hash": "5e7a6ca1c28a2dd5",
+      "url": "https://dailynews.lk/2026/12/22/local/1058731/sri-lanka-to-strengthen-pure-ceylon-cinnamon-brand-through-new-industry-development-programme",
+      "title": "Sri Lanka to strengthen ‘Pure Ceylon Cinnamon’ brand through new industry development programme",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-22T22:49:36.952243+05:30"
+    },
+    {
+      "url_hash": "efcb8f1729783fdd",
+      "url": "https://hiru.lk/2cK07r",
+      "title": "ශ්‍රී ලංකාවේ මීළඟ ඉන්දීය මහ කොමසාරිස් ලෙස අරින්දම් බග්චි පත් කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T22:49:53.520631+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ නව ඉන්දීය මහ කොමසාරිස්වරයා ලෙස අරින්දම් බග්චි පත් කෙරේ"
+    },
+    {
+      "url_hash": "d5b6387ab90d9d61",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1sTUNvejVYSkRyWEExbmwzMER5UllRdHpqNmhYUzZpa0M4bXJJLWkweW5DWEtuSnBOelBlSnJ2eFVLQWFTRUdV",
+      "title": "BASL delegation in London for high-level talks with UK Bar Council",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T22:50:13.963832+05:30",
+      "card_headline": "BASL නියෝජිත පිරිසක් ලන්ඩන් නුවරට: UK Bar Council සමඟ උසස් මට්ටමේ සාකච්ඡා ආරම්භ කෙරේ"
     }
   ]
 }
