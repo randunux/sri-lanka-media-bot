@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "109d8712553de0ff",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS2xmTk85SHpXQnRsTThrYmE5bVdTOVVrTlJINEIya2dmZzBybmZDeDJsVzV2ekU4VmN0bDVDSVptaDNlRUNDcW5CNjcycVFHQnRxTkY4RnBlcEVwWmx4U3RpOVZZUXNmeXhqcXRLNlFmalpaN0VEemRta0doVzhLeWJveUFrb1RPQTZuVW1US1c5cWNmeWNUY0RoWmFjcXN0TVpTbzZ6ejhTWkp5N1NrcnFZZ2V4SFNqWW5WZ1lGSXZ2OE5lanBrSmpYTQ",
-      "title": "Haiti - Security : Military personnel from Bangladesh and Sri Lanka have arrived in Haiti",
-      "source_name": "HaitiLibre.com",
-      "seen_at": "2026-12-15T22:16:25.705772+05:30"
-    },
-    {
-      "url_hash": "eab077f4901d1ffb",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:16:25.716565+05:30"
-    },
-    {
-      "url_hash": "069ac6e6dc544297",
-      "url": "https://hiru.lk/ynWKQ8",
-      "title": "නිව්යෝර්ක් JFK ගුවන් තොටුපොළේදී ගුවන් යානා දෙකක් එකිනෙක ගැටෙයි – තිදෙනෙකුට තුවාල",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T22:16:25.727438+05:30"
-    },
-    {
-      "url_hash": "86bc10eee753765d",
-      "url": "http://island.lk/sri-lanka-to-host-the-7th-annual-meeting-of-the-asian-tea-alliance-and-the-asian-international-tea-conference-2027",
-      "title": "Sri Lanka to host the 7th Annual Meeting of the Asian Tea Alliance and the Asian International Tea Conference – 2027",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T22:16:25.738423+05:30"
-    },
-    {
-      "url_hash": "f36e349aae8a95e5",
-      "url": "https://dailynews.lk/2026/12/15/uncategorized/1057483/sri-lanka-seeks-chinas-support-to-develop-water-supply-projects",
-      "title": "Sri Lanka seeks China’s support to develop water supply projects",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T22:16:25.749166+05:30"
-    },
-    {
       "url_hash": "6abbaf7141b51755",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0wyZTVRTmJFTzk2U192TVowNG56M2FneTJyNGJURzVSdHNqNWZKSEhEdFo1SEk5bnBqTFNkR2ZBY1FpdzFsZGpnenhIUldjRFJPb0gxdnpPLUgwUDhYX1RnbGNKWDNEcGMybFU5R3p2dGFsZl9mNG9jUTNrSVNUQlBDMHVoWWNKc21XZFdBY2NHb2lMaXprTXdqcXRFYk95SXBiNlJONXZ4eVd5ZU5Xb0ZnTFdXVERGNlRfVS04N1JELTNyNlJYbUVCUlpfX2swZThF",
       "title": "Sri Lanka economic growth slows to 2.6% in Q3 as farm output shrinks",
@@ -10962,6 +10927,42 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T07:16:29.401636+05:30",
       "card_headline": "ශ්‍රී ලංකාවේ ප්‍රථම AI දත්ත මධ්‍යස්ථානය ඉදි කිරීමට NVIDIA GPU තාක්ෂණය සමඟ OrionStellar ගිවිසුමකට"
+    },
+    {
+      "url_hash": "6b506387f8a2f9e7",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aSU1RRVZQQzVyVmhHbFZkd0dtTDRUcHlvaTdvbFl1amtZSEFYVHB3ZGpQWlJyWjFsZGdWR0NHTXdtdlVFNUhR",
+      "title": "Top achievers of 2026 A/L Exam announced",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T07:30:59.555047+05:30"
+    },
+    {
+      "url_hash": "760421a1b351df9b",
+      "url": "https://www.newswire.lk/business/fire-heritage-and-home-sri-lankan-chef-gayan-pieris-brings-ancestral-cooking-to-melbourne",
+      "title": "Fire, Heritage and Home: Sri Lankan Chef Gayan Pieris Brings Ancestral Cooking to Melbourne",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T07:30:59.573424+05:30"
+    },
+    {
+      "url_hash": "204e6c6af1eaf46d",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOajg0NE85NDdmdFNTeF9OZzRzM3hvQTFCOV9CQmczZ3VLWU51NW05MFhaMGR4eU12T3JGUlV4X0NrYkRKem5xZUV0dGJzQ2NVNEJXYjNrYUloZjBfb1hfdWxGNVNiUHlScUk0LUJnc2FBQ2FEN2s5bG9aTjRPYVE5NnFzZGVqczdKLVA4NXFva0hlVTJUWEctYw",
+      "title": "Beyond headcount: Turning people investment into real value",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T07:30:59.591252+05:30"
+    },
+    {
+      "url_hash": "30574b7252ca9510",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazRtV3gtTE9YV1F5Sl9pYWFtaGY0a0FLc0tHdXlJQjFJQk12NGRJVnN5dmhURGI1MzYyY3NRNHJQNU9wbzV0MjRvXzdCNk5kd0VER2dWTlY0cmxQOWpJellrbnZXRHJqc092OTE2YkRnbFZVSi0tQlRWTlRkM3RmY3R3cXpXRlQ0SkswQUR1ejdqeGx1cm1lUTAwM1dwdGVyeV9TYzNTeFBlTFhiUmw2U2V1OWJyX1dq",
+      "title": "TEDxColombo 2026 explores ‘The Fractured Paradox’ and what Sri Lanka is ready to rethink",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T07:30:59.608919+05:30"
+    },
+    {
+      "url_hash": "4372ef03546e02be",
+      "url": "https://www.newswire.lk/2026/12/22/tax-revenue-exceeds-annual-target-by-rs-243-5-billion",
+      "title": "Tax revenue exceeds annual target by Rs. 243.5 billion",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T07:31:12.945910+05:30",
+      "card_headline": "ඉලක්ක ඉක්මවූ දේශීය ආදායම් දෙපාර්තමේන්තුව රුපියල් බිලියන 243ක අතිරික්තයක් උපයයි"
     }
   ]
 }
