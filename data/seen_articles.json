@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ee70198c51887c4d",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTXYwZXhncXByZjdWd2E0eFFDRmM0Smw1aWY1c1E3b1JDSUNwS0lNMm56YW5rVzNXZW5PVkFTeWkwdWhFdXY0czljcGE3UkY1azk0RWRUS1dNNS14bDhGMnVpbEZXVFRHRXBUd2pFeHdqVHlmdFZWS1A5WmdrNXhSZ2pzdmZneVhZQnZxdkFpNl9tU3ZsZWQ2eTUwS3o1ZkZYQV93aXJ3",
-      "title": "Local Authority - Batticaloa MC",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T22:16:25.618260+05:30"
-    },
-    {
-      "url_hash": "d68f568322b8abde",
-      "url": "https://www.newswire.lk/2026/12/15/newswire-wins-online-brand-of-the-year-honour-at-slim-awards",
-      "title": "Newswire wins Online Brand of the Year honour at SLIM Awards",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-15T22:16:25.629840+05:30"
-    },
-    {
       "url_hash": "69a8e1ec19dccb41",
       "url": "https://dailynews.lk/2026/12/15/world/1057489/israel-carries-out-air-strikes-on-hezbollah-linked-sites-in-eastern-lebanon",
       "title": "Israel carries out air strikes on Hezbollah-linked sites in eastern Lebanon",
@@ -10958,6 +10944,22 @@
       "title": "For Whom the Bell Tolls",
       "source_name": "The New Indian Express",
       "seen_at": "2026-12-22T06:30:50.471398+05:30"
+    },
+    {
+      "url_hash": "71920617e4a5247c",
+      "url": "https://hiru.lk/4xLRVG",
+      "title": "කොළඹ ආනන්ද විද්‍යාලයේ සෙතුල් ගනේගොඩ සහ චමිඳු සුලක්ඛණ ගණිත අංශයෙන් සහ වාණිජ අංශයෙන් දිවයිනේ ප්‍රථම ස්ථාන හිමිකර ගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T06:46:23.505367+05:30",
+      "card_headline": "කොළඹ ආනන්දයේ සෙතුල් සහ චමිඳු දිවයිනේ ප්‍රථම ස්ථාන ගණිත හා වාණිජ අංශයෙන් දිනාගනී"
+    },
+    {
+      "url_hash": "714e71890f6af4a1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUUTg1YmVNNnN4QzY2bkotM0RTWm9pN2paRGw4ajMwZFZYdU9KblM0U01nMDR4UWNaUUFlV0I3MjVfUEJtbk9N",
+      "title": "Special bus services to operate from tomorrow for upcoming festive season",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T06:46:39.162625+05:30",
+      "card_headline": "උත්සව සමය වෙනුවෙන් හෙට සිට ක්‍රියාත්මක වන පරිදි විශේෂ බස් සේවාවක්"
     }
   ]
 }
