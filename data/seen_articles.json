@@ -1,75 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6c049e5e2788afda",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY",
-      "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
-      "source_name": "Bloomberg.com",
-      "seen_at": "2026-12-16T18:01:44.997499+05:30"
-    },
-    {
-      "url_hash": "77de555cebf91df8",
-      "url": "https://hiru.lk/hy4tGC",
-      "title": "වීරකැටිය පුද්ගල ඝාතනයකට පස් දෙනෙකුට තංගල්ල මහාධිකරණයෙන් මරණ දඬුවම",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T18:02:38.161822+05:30",
-      "card_headline": "වීරකැටිය ඝාතන නඩුවක චෝදනාවලට විත්තිකරුවන් 5 දෙනෙකුට තංගල්ල මහාධිකරණයෙන් මරණ දඬුවම"
-    },
-    {
-      "url_hash": "54a47d5108c88c8d",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYXVEaWs5VTdNbHJacnlaYzF2bU8zX2hqN0tkY1RCLXJlV052U2dBbFVhcmh2QS1MaFJwejZpSmkwUGJfSzNHMFVaejhNdWNRWW5NRlBhRTdjSi1lUzVwbWItNU5yOHZBYXFEamJVWkJ6Yy1rdUxRWFVldWJDOUFJd2xmeWFuMm9TTWdmVV8tVG0zd29pb0dxWDQzeGh6clpjQnp4aS1n",
-      "title": "Sri Lanka Announces Public Sector Pay Increase Amid Continuing Union Protests",
-      "source_name": "DD News",
-      "seen_at": "2026-12-16T18:05:42.134141+05:30",
-      "card_headline": "වෘත්තීය සමිති විරෝධතා හමුවේ රාජ්‍ය සේවක වැටුප් ඉහළ නැංවීමට රජයෙන් තීරණයක්"
-    },
-    {
-      "url_hash": "8dad0117ad14a0d9",
-      "url": "https://dailynews.lk/2026/12/16/local/1057544/president-calls-for-removing-export-barriers-to-boost-sri-lankas-coconut-industry",
-      "title": "President calls for removing export barriers to boost Sri Lanka’s coconut industry",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T18:06:28.192659+05:30",
-      "card_headline": "පොල් කර්මාන්තයේ අපනයන බාධා ඉවත් කිරීමට ජනාධිපතිගෙන් උපදෙස්"
-    },
-    {
-      "url_hash": "1d40f63cfcdc19a3",
-      "url": "https://dailynews.lk/2026/12/16/local/1057523/caa-takes-legal-action-against-1400-shops-over-festive-season-violations",
-      "title": "CAA takes legal action against 1,400 shops over festive season violations",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T18:07:27.805784+05:30",
-      "card_headline": "උත්සව සමයේ නීති කැඩූ වෙළඳසැල් 1,400කට එරෙහිව පාරිභෝගික අධිකාරියෙන් නීතිමය පියවර"
-    },
-    {
-      "url_hash": "f0ca3094333063a1",
-      "url": "https://www.newswire.lk/2026/12/16/chemmani-mass-grave-court-directs-preliminary-steps-for-dna-testing",
-      "title": "Chemmani mass grave: Court directs preliminary steps for DNA testing",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T18:08:10.688601+05:30",
-      "card_headline": "චෙම්මනී සමූහ මිනීවළේ විමර්ශනයට DNA සාම්පල ලබාගැනීමේ මූලික පියවරට අධිකරණ නියෝගයක්"
-    },
-    {
-      "url_hash": "9aea99efe163b3ce",
-      "url": "https://www.newswire.lk/2026/12/16/mas-rejects-claims-of-shift-to-tamil-nadu-forecasts-us30-million-investment-in-sri-lanka",
-      "title": "MAS rejects claims of shift to Tamil Nadu, forecasts US$30 million investment in Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T18:21:33.045988+05:30",
-      "card_headline": "Tamil Nadu යන කතා MAS ප්‍රතික්ෂේප කරයි: ඩොලර් මිලියන 30ක් ලංකාවට"
-    },
-    {
-      "url_hash": "d252b539a39159f4",
-      "url": "https://dailynews.lk/2026/12/16/breaking-news/1057512/nyc-and-nysc-jointly-organize-a-walk-against-drug-abuse",
-      "title": "NYC and NYSC Jointly Organize a Walk Against Drug Abuse",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T18:34:56.616439+05:30"
-    },
-    {
-      "url_hash": "975b4149c90242c1",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbi13aHJMcjlwd0ZMU3NsWTFLR2xSMWlvSkplTnFZX3NHRnBnMHhDY2FFOVlXYnBoUUQtS0lqUXZ5MW9raHNTQW5QSUFqYVJMU3Y4VkhxM3FWa1lpNGQ1cHFYbjhzWlhxZUxpRGdBVWdYMmVEd0pUWGxDN2x3Qko5YVZTbXZaZ0gyMnJSenlQb0hGeVVEUG1ERF9ZUmJaQWtVSlNtLXQ4cGQ",
-      "title": "‘A Christmas Ripple in Time’ at Cinnamon Lakeside Colombo",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-16T18:34:56.643331+05:30"
-    },
-    {
       "url_hash": "eb3f51d9296f285d",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZYVMxQnh4UzhQUmxUaGZrRTBCV2JqcWFJWHlQbjBrd3BrOHhCVUg3emt3enN5Ul93VzdSM1U1SEVaa2lIMkww",
       "title": "Sri Lanka's Maheesh Theekshana goes unsold at 2027 IPL mini-auction",
@@ -10967,6 +10898,69 @@
       "title": "Sri Lanka’s digital economy in constrained half-decade (2027–32)",
       "source_name": "Daily FT",
       "seen_at": "2026-12-23T01:00:54.873568+05:30"
+    },
+    {
+      "url_hash": "516fa958ccf9ddb8",
+      "url": "https://dailynews.lk/2026/12/23/general-opinion/1058823/growth-stalled-urgent-reforms-needed",
+      "title": "Growth stalled, urgent reforms needed",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-23T02:01:29.294882+05:30"
+    },
+    {
+      "url_hash": "72e7edf68aabe98d",
+      "url": "https://hiru.lk/p2HLp6",
+      "title": "විදේශ සේවා කාර්යාංශයේ ස්වයං ලියාපදිංචි කවුළු දෙසැම්බර් 26 වසා තැබෙයි - ගුවන්තොටුපළ සහ සහන පියස කවුළු විවෘතයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T02:01:29.306566+05:30"
+    },
+    {
+      "url_hash": "6333928d38a08503",
+      "url": "https://dailynews.lk/2026/12/23/features/1058807/the-curious-afterlife-of-political-parties",
+      "title": "The curious afterlife of political parties",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-23T02:01:29.317895+05:30"
+    },
+    {
+      "url_hash": "6bc37416d43068e3",
+      "url": "https://dailynews.lk/2026/12/23/local/1058873/measures-to-modernise-tax-administration",
+      "title": "Measures to modernise tax administration",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-23T02:01:29.328817+05:30"
+    },
+    {
+      "url_hash": "9719fc275fcffed1",
+      "url": "https://dailynews.lk/2026/12/23/sports/1058910/asia-cup-u-19-runner-up-lankan-lasses-return-home",
+      "title": "Asia Cup U-19 runner-up Lankan lasses return home",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-23T02:01:29.339730+05:30"
+    },
+    {
+      "url_hash": "1173166aed670ef7",
+      "url": "https://dailynews.lk/2026/12/23/world/1058777/anti-corruption-probes-target-senior-security-officials-in-ukraine",
+      "title": "Anti-corruption probes target senior security officials in Ukraine",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-23T02:01:29.350747+05:30"
+    },
+    {
+      "url_hash": "17bc158198681585",
+      "url": "https://dailynews.lk/2026/12/23/breaking-news/1058883/oil-prices-rise-as-shipping-risks-offsets-rising-supply-in-me",
+      "title": "Oil prices rise as shipping risks offsets rising supply in ME",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-23T02:01:29.361579+05:30"
+    },
+    {
+      "url_hash": "87b2a9dc0d7230bf",
+      "url": "https://dailynews.lk/2026/12/23/world/1058776/voice-of-faith-in-house-of-lords-must-be-protected-archbishop-of-westminster",
+      "title": "‘Voice of faith’ in House of Lords must be protected -Archbishop of Westminster",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-23T02:01:29.372572+05:30"
+    },
+    {
+      "url_hash": "1c6fb7bb4c08c097",
+      "url": "https://dailynews.lk/2026/12/23/sports/1058890/kamindu-lahiru-rescue-lankan-dignity-at-rajkot",
+      "title": "Kamindu, Lahiru rescue Lankan dignity at Rajkot",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-23T02:01:29.383456+05:30"
     }
   ]
 }
