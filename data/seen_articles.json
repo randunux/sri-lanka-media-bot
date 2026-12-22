@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "044fdc9af6d7cec6",
-      "url": "http://island.lk/slt-mobitel-celebrates-the-art-of-sri-lankan-batik-through-2027-calendar",
-      "title": "SLT-MOBITEL celebrates the art of Sri Lankan Batik through 2027 calendar",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T06:01:18.114241+05:30"
-    },
-    {
-      "url_hash": "5fb5187b91870c3f",
-      "url": "http://island.lk/over-1200-centenarians-receive-state-pensions",
-      "title": "Over 1,200 centenarians receive state pensions",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T06:01:18.126219+05:30"
-    },
-    {
-      "url_hash": "e20d7c27d046adbb",
-      "url": "http://island.lk/sri-lanka-eye-series-triumph-in-bangalore",
-      "title": "Sri Lanka eye series triumph in Bangalore",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-16T06:01:18.138103+05:30"
-    },
-    {
       "url_hash": "1250c3b34f5f2e5a",
       "url": "http://island.lk/death-of-an-admiral-and-76th-sln-anniversary",
       "title": "Death of an Admiral and 76th SLN anniversary",
@@ -10979,6 +10958,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T13:31:28.521273+05:30",
       "card_headline": "ත්‍රස්තවාදී ක්‍රියාකාරකම් සම්බන්ධ නම් ලැයිස්තුවට පුද්ගලයින් 3ක් අලුතින් ඇතුළත් කෙරේ"
+    },
+    {
+      "url_hash": "6bd8e4d3b2cac6e1",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkNrek0tY2ZtZDBXamthY21hTFNGbm9VWW1TNnVleVRMZW83U29GaGJIb0c0M01SVkZmMjRaRElnMVNDaUJfWDNpdEw2bm43UFotWTBhOFJmQWtoN0x2RXNXbktUM1pUQjBVM1pxQUhHXzV5UEVpeE91aVp2Yy03TXBn",
+      "title": "U20 Women’s Rugby Sevens Tournament today",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T13:45:50.412137+05:30"
+    },
+    {
+      "url_hash": "d9fa4b37541e1c0e",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po",
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-22T13:45:50.426128+05:30"
+    },
+    {
+      "url_hash": "cb0f47c575a0eac4",
+      "url": "https://www.newswire.lk/2026/12/22/unp-warns-sri-lanka-could-face-another-economic-crisis-within-6-months",
+      "title": "UNP warns Sri Lanka could face another economic crisis within 6 months",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T13:50:25.458012+05:30",
+      "card_headline": "මාස 6ක් ඇතුළත නව ආර්ථික අර්බුදයක් මතුවිය හැකි බවට UNP අනතුරු අඟවයි"
     }
   ]
 }
