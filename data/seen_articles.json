@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "69a8e1ec19dccb41",
-      "url": "https://dailynews.lk/2026/12/15/world/1057489/israel-carries-out-air-strikes-on-hezbollah-linked-sites-in-eastern-lebanon",
-      "title": "Israel carries out air strikes on Hezbollah-linked sites in eastern Lebanon",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-15T22:16:25.641111+05:30"
-    },
-    {
-      "url_hash": "16846296e6c2b613",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmowUTZFWUJzN1A0OUlzbDVCY0Q5Y2FWZ3M2aWZrajIxQ1pETTBYOXZtQlZwRUdqSkhXd2xYRjY2RmNZUzk1T2hWU2VVRXdDdkF4WlY1WU5lemR6SktFam5UdzFFYmhMb0llQmtSdnpUa0ZKbDg3WkRlMTF4TWpkWjUtS05SV3NmUmxxNGNQRkctSDVZT21CRnBCN0MtakRoc3pUYkVRNTRNb3lES2pTN0owazdtdw",
-      "title": "Sri Lanka’s Growth Slows More Than Expected as Energy Costs Bite",
-      "source_name": "Bloomberg",
-      "seen_at": "2026-12-15T22:16:25.652089+05:30"
-    },
-    {
-      "url_hash": "47d59e7b5e8ea578",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-15T22:16:25.662824+05:30"
-    },
-    {
       "url_hash": "608fbb59c496d848",
       "url": "https://hiru.lk/3rBQfF",
       "title": "කොරියාවෙන් ආ මගියකුගේ රන් මාල රාජසන්තක කිරීම ගැන රේගුවෙන් පැහැදිලි කිරීමක්",
@@ -10960,6 +10939,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-22T06:46:39.162625+05:30",
       "card_headline": "උත්සව සමය වෙනුවෙන් හෙට සිට ක්‍රියාත්මක වන පරිදි විශේෂ බස් සේවාවක්"
+    },
+    {
+      "url_hash": "828392c6f4f44160",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUThoSW45ZVVTYzNJUmdRbEZZbDZIdnhsRzExbERUY0QyTnJodXo3YUZ5OEpvN3k0VFhvOS1VeDVnc3JCa1JqRkVUWHdzczJoam9Mb0VqTGZWOW10Q1RNeld5dWdjQVRrck1QVGxrSERiTm9xSjdLclU2WEtiamJxa2VjNmtQbzdiUFdHWVVjejFkdENXN0hzRGJnVmFuckNEUUlpMWp1dWt0Zw",
+      "title": "Why Sri Lanka must appeal first—and never pay holdout upfront price tag",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T07:01:35.041135+05:30"
+    },
+    {
+      "url_hash": "ee173214dab3ea6a",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81MncxOTRMbzJIWHcwLUV2MWVQMHJVOFZ6emlqcXdzMC01QV9xbklJTmhkei1tdlpybWl0dU1GblRCTFN5Um16T2szY2JTYnBvRXI2LVJEZElLQ1JzNFhiOGNpWDVoVTBQQXNkd2U4VHlnVkRFT3RiUThR",
+      "title": "Can Sri Lanka afford to waste fuel?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T07:01:35.053906+05:30"
+    },
+    {
+      "url_hash": "2e822e64dd4def64",
+      "url": "https://hiru.lk/WqbS6h",
+      "title": "මහනුවර ත්‍රිත්ව විද්‍යාලයේ මෙවිඳු අත්තනායක ජීව විද්‍යා අංශයෙන් දිවයිනේ ප්‍රථම ස්ථානය හිමිකර ගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T07:01:58.586055+05:30",
+      "card_headline": "ජීව විද්‍යා අංශයෙන් දිවයිනේ ප්‍රථමයා: මහනුවර ත්‍රිත්ව විද්‍යාලයේ මෙවිඳු අත්තනායක ඉහළම දස්කම් පෙන්වයි"
     }
   ]
 }
