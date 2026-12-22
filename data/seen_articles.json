@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "608fbb59c496d848",
-      "url": "https://hiru.lk/3rBQfF",
-      "title": "කොරියාවෙන් ආ මගියකුගේ රන් මාල රාජසන්තක කිරීම ගැන රේගුවෙන් පැහැදිලි කිරීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-15T22:16:25.673481+05:30"
-    },
-    {
-      "url_hash": "476085e6b7a9ffc3",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRElKSjljWVJUOVV5WEJHaVhKQUdRYzZ5OXRWUDJrRVZKM1kxdVpzOGRHSzVDYWZxWkR1U3ZmSGJZM1g2M1IwQ3J6UEpFenQ5cF85Y1A0MHV6T2VMTnh6ZVEwOE9zSWZjNHNJTUVLbk0yeS12SExkeGtid3dvSzBUVG56RTlmYm1OVU1fRGZheFJQTEozU09TeUZSTQ",
-      "title": "District Results - Kandy",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-15T22:16:25.684339+05:30"
-    },
-    {
-      "url_hash": "30027f699eae577a",
-      "url": "http://island.lk/cabinet-approves-expanding-the-yathiwara-mapiya-niwahana-national-housing-program",
-      "title": "Cabinet approves expanding the “Yathiwara Mapiya Niwahana” National Housing Program",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-15T22:16:25.695058+05:30"
-    },
-    {
       "url_hash": "109d8712553de0ff",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS2xmTk85SHpXQnRsTThrYmE5bVdTOVVrTlJINEIya2dmZzBybmZDeDJsVzV2ekU4VmN0bDVDSVptaDNlRUNDcW5CNjcycVFHQnRxTkY4RnBlcEVwWmx4U3RpOVZZUXNmeXhqcXRLNlFmalpaN0VEemRta0doVzhLeWJveUFrb1RPQTZuVW1US1c5cWNmeWNUY0RoWmFjcXN0TVpTbzZ6ejhTWkp5N1NrcnFZZ2V4SFNqWW5WZ1lGSXZ2OE5lanBrSmpYTQ",
       "title": "Haiti - Security : Military personnel from Bangladesh and Sri Lanka have arrived in Haiti",
@@ -10961,6 +10940,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-22T07:01:58.586055+05:30",
       "card_headline": "ජීව විද්‍යා අංශයෙන් දිවයිනේ ප්‍රථමයා: මහනුවර ත්‍රිත්ව විද්‍යාලයේ මෙවිඳු අත්තනායක ඉහළම දස්කම් පෙන්වයි"
+    },
+    {
+      "url_hash": "bc7295a5acdc0bb2",
+      "url": "https://hiru.lk/kHLR2H",
+      "title": "උසස් පෙළින් ජයකෙහෙළි නැංවූ විශිෂ්ටයෝ මෙන්න",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T07:16:00.545551+05:30"
+    },
+    {
+      "url_hash": "9d5e32fa648c2f6d",
+      "url": "https://hiru.lk/WSf3cb",
+      "title": "ගම්පහ බණ්ඩාරනායක විද්‍යාලයේ ඉසිත ඉඳුවර කළුබෝවිල, ජෛව පද්ධති තාක්ෂණවේදයේ දිවයිනේ ප්‍රථම ස්ථානය හිමිකර ගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-22T07:16:00.560129+05:30"
+    },
+    {
+      "url_hash": "8a970f8e14e4cb2d",
+      "url": "https://www.newswire.lk/business/orionstellar-partners-with-south-koreas-eze-corporation-to-establish-sri-lankas-first-tia-rated-3-carrier-neutral-ai-data-centre",
+      "title": "OrionStellar Partners with South Korea’s EZE Corporation to Establish Sri Lanka’s First TIA Rated-3 Carrier-Neutral AI Data Centre",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-22T07:16:29.401636+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ ප්‍රථම AI දත්ත මධ්‍යස්ථානය ඉදි කිරීමට NVIDIA GPU තාක්ෂණය සමඟ OrionStellar ගිවිසුමකට"
     }
   ]
 }
