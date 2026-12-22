@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7b1a5cdb1e9d6a24",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uRnBxUWtIMGs4RzgyTTlSckhuQ0ZMY2tPajczRURIX0VSbEh5NThOTDRXNEdPdTBkYmQ0RTg0QlVPcFRjSW9N",
-      "title": "Govt. to obtain US$ 98 million ADB loan for Digital Economy Development Programme",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T06:31:09.183987+05:30"
-    },
-    {
-      "url_hash": "6bcc5bee52acfa3b",
-      "url": "https://hiru.lk/T86Jsp",
-      "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර දෙවැනි එක්දින තරගය අද",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T07:00:52.423710+05:30"
-    },
-    {
       "url_hash": "cffd1e2ec4978110",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRUhBd3Z5bWxicTJWcjFCZ05qeFpzVDRvd3BodXpac1JyRHgyRlJVb045TU9WZXlWWFQ1TmthTlZUeUxyRllKNUNBZVhSVTFXZ3NGVlJuTHhQRkQ1WUdfS3N6dnlaWnVGX202OHpyc0hLS0ZBWERsRzhCTDljenBJb1dpcGZ6U2pSVC00eUh3MEtucmNHX0NFZTM2bjBxTDJkR2l0Rlo1VGljZw",
       "title": "Algama fires superb 67 to seize Gold Division lead at Prima Junior Open",
@@ -10976,6 +10962,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-22T14:56:38.288796+05:30",
       "card_headline": "ලංකාවේ ඩෙංගු රෝගීන් 121,000 ඉක්මවයි: මරණ සංඛ්‍යාව 87 දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "9363e1de0a917a20",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEhIWEdteVE0Rk1NRkNHQWV4R3VNaXN2d2JRN2VwMWhnRHdxSGE0MkFHbEZVVlZCQWdwUnVSSUJ6SEE3TUQ4NHdpNDV2REIxQVhBWGJ2RHYzZ1k4cThzREwzaThqZ0lxMkNUNTNhUE5HZnNsVEJ2YlZieXlQTW8tUjNtRGF4ejFlaG1sVUFjTUhZMWYtbnJydXdLOWlnNndfcVZpSQ",
+      "title": "Secondary Bond market yields steady amid muted activity",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-22T15:00:48.809951+05:30"
+    },
+    {
+      "url_hash": "6579402fe8e6bfc8",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGWjZuQ1VMOE5qcWZ1UXZaSTNWLVlxYUt0c0lZTkYzbzVSemJUVTYzNTFFU255bnhSWnY1NGctSzU4aFV5R3VR",
+      "title": "Hormuz ship attacks reach new weekly record",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-22T15:01:41.964482+05:30",
+      "card_headline": "Hormuz සමුද්‍ර සන්ධියේ නැව් ප්‍රහාර වාර්තාගත ලෙස ඉහළට: ගෝලීය වෙළෙඳාමට දැඩි තර්ජනයක්"
     }
   ]
 }
