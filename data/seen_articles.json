@@ -1,216 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0e699029402ef2b8",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdXViaWtCYmhZeUM5TW9sUGlyMjR4VmkyV2JtZFRMa0djTmZzQXozUnZ0UVBockxaTW9ZSkRsN0FyeXNwNVE2TzdCcDBoVmZEOHo3SGU5bTZkaDE5dlM2ZjRERGppR0NkR29KQVB3N0paM1VKV25GMDRVSnlDTDJHV1kyaTZaMWh5SkpqRmUzU0FTVW9jeHFSWVNRY2toNkl2QTdaOHY1NHF6c1B1WG5tZw",
-      "title": "Committee on Ethics, Privileges postpones MP Kowsalya’s probe - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-16T21:06:50.693429+05:30",
-      "card_headline": "මන්ත්‍රී කෞෂල්‍යට එරෙහි වරප්‍රසාද විමර්ශනය කල් තැබීමට කාරක සභාව තීරණය කරයි"
-    },
-    {
-      "url_hash": "af70de4c2febad5f",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BTFI2MHZJRGxWZmFNSG9YRGdkZm5NSHB2VzFHX1B1bUN3Szd6UFRTVm9kUjJlYUtOZEU4bXhTNlcyLVJHLXM0ZXI2dzRrNUdWMW1XVTg4Vzl1aWtXTzItcDlxN3V5NlhYQXExVQ",
-      "title": "- - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-16T21:15:53.893698+05:30"
-    },
-    {
-      "url_hash": "2afc0fa84a67b63f",
-      "url": "https://dailynews.lk/2026/12/16/breaking-news/1057761/catherine-hosts-annual-royal-carol-service-at-westminster-abbey",
-      "title": "Catherine hosts annual royal carol service at Westminster Abbey",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T21:15:53.906490+05:30"
-    },
-    {
-      "url_hash": "8fb7355bbffc3539",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDVrT2tTeE9US21VczJGWjgwcE9Rc1VjaFJlSXdHMWtxOHFfWjZsV1RpaEFVZzdxVHAtanhSaFlhcl9DLXREV3FVeVBNRDBuNDhKbVpBbW1fZG9WdWhsV2Y1Q2NfOGYyc3Z6M1FuR2RQOVMwVEJiSUQ3SUlxODhTR1BlaFFhX0k5dDNmMHBGMU1FQQ",
-      "title": "Sri Lanka loses US$370 million debt battle in US court",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-16T21:21:46.851844+05:30"
-    },
-    {
-      "url_hash": "dbe5d59aceff6b39",
-      "url": "https://www.newswire.lk/2026/12/16/sri-lanka-ayurveda-drugs-corporation-achieves-record-production-of-rs-142mn-in-october-2026",
-      "title": "Sri Lanka Ayurveda Drugs Corporation achieves record production of Rs. 142mn in October 2026",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T21:31:05.973673+05:30"
-    },
-    {
-      "url_hash": "79f04b6be7935a27",
-      "url": "https://dailynews.lk/2026/12/16/breaking-news/1057764/facebook-users-spot-new-purplelike-button-what-does-it-mean",
-      "title": "Facebook users spot new purple’like’ button – what does it mean?",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T21:31:05.988821+05:30"
-    },
-    {
-      "url_hash": "e6d0671eeeb1c7ec",
-      "url": "https://www.newswire.lk/business/sri-lankan-motorcycle-brand-senaro-wins-turnaround-brand-of-the-year-at-slim-brand-excellence-awards-2026",
-      "title": "Sri Lankan Motorcycle Brand SENARO Wins Turnaround Brand of the Year at SLIM Brand Excellence Awards 2026",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T21:45:54.734143+05:30"
-    },
-    {
-      "url_hash": "b631bdc7f52711a2",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWYWs2eGthZVRGLTI3Ymo3RlVkSTFleHE0LUMtMElZZ0NYLUR0WjVSZi04R2lTYmF3MExKay1mZ0tFNlF1bnU2RWtLd3ZvRWh5eUE",
-      "title": "New chapter for fine art in Sri Lanka: AOD and University for the Creative Arts sign MoU",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T21:45:54.749421+05:30"
-    },
-    {
-      "url_hash": "50848b6a37530215",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T21:45:54.764294+05:30"
-    },
-    {
-      "url_hash": "02a03c34481269f7",
-      "url": "https://dailynews.lk/2026/12/16/local/1057767/sri-lankas-president-orders-audit-of-unused-state-land-in-colombo",
-      "title": "Sri Lanka’s president orders audit of unused state land in Colombo",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T21:46:10.099278+05:30",
-      "card_headline": "කොළඹ හිස් රාජ්‍ය ඉඩම් ආර්ථික කටයුතුවලට යොදවන්න විශේෂ විගණනයක් කරන්න ජනපතිගෙන් නියෝගයක්"
-    },
-    {
-      "url_hash": "c08561639e21222a",
-      "url": "https://dailynews.lk/2026/12/16/local/1057771/president-reviews-new-education-policy-frameworks-with-commission",
-      "title": "President reviews new education policy frameworks with commission",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T21:46:30.053908+05:30",
-      "card_headline": "අධ්‍යාපන ක්‍රමය පරිවර්තනයකට ලක් කිරීමේ නව ප්‍රතිපත්ති රාමුවක් ජනපති සහ ජාතික අධ්‍යාපන කොමිසම සාකච්ඡා කරයි"
-    },
-    {
-      "url_hash": "dd988f0f13a08859",
-      "url": "https://www.newswire.lk/2026/12/16/sri-lanka-records-334-elephant-deaths-down-from-422-last-year-wildlife-dept",
-      "title": "Sri Lanka records 334 elephant deaths, down from 422 last year – Wildlife Dept",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T21:46:44.522184+05:30",
-      "card_headline": "පසුගිය මාස 11 තුළ අලි මරණ 334ක් වාර්තා වී ඇති බව වනජීවී දෙපාර්තමේන්තුව කියයි"
-    },
-    {
-      "url_hash": "b7aabc4040da2260",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWI4aUNhQnd0UVg4eWtXYXY3ai1KWkRlNl9IRmVucUEycmZDbDBBZDd1MmJWMFR3LWpXMnJyNmVINEp3TldMUWtPOE9lcS1BMi11RkdVT0MtOFBGYmdwX19sMTZIX3R4MVA2ejAtMmVUTjR1MDd3QzJ2NFBpYmZBZVFXX1BNNUNTSElsNUxyU2poQWk3T3BJZ0RBdkdmTmtPT3h5LXgyVVlyR0h4NFE",
-      "title": "Legal challenge against Archuna’s election to continue despite resignation",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-16T21:46:58.404398+05:30",
-      "card_headline": "මන්තීර් ධුරයෙන් ඉල්ලා අස්වුණත් අර්චුනාගේ මැතිවරණ පෙත්සම ඉදිරියටම පවත්වාගෙන යාමට තීන්දුයි"
-    },
-    {
-      "url_hash": "72f3eeccfe1a7204",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vQmNxckdlVGJURVkwc214MWVNMHRBOFhPeXo2RE9jRjN2enU4ZEJjNzBuR1JRaDBZWWFsM0FCeWZ5OXRmNktJ",
-      "title": "Wanindu Hasaranga signs deal with Gladiators; Matheesha Pathirana opts for IPL over PSL",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T22:15:57.879076+05:30"
-    },
-    {
-      "url_hash": "d242ba7c22c3503e",
-      "url": "https://www.cricinfo.com/ci/content/story/1567361.html",
-      "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-16T22:32:25.574527+05:30",
-      "card_headline": "Rohit Sharmaගේ 179 හමුවේ දුනිත් වෙල්ලාලගේ දැක්වූ සටන පරාජයෙන් කෙළවර වෙයි"
-    },
-    {
-      "url_hash": "39a1a23cb4c15951",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T22:34:06.084574+05:30",
-      "card_headline": "ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් සිරියාවේ එක්සත් ජාතීන්ගේ සාමසාධක භටයන් දෙදෙනෙක් ජීවිතක්ෂයට"
-    },
-    {
-      "url_hash": "044c37845e315219",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko",
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T22:49:15.806049+05:30"
-    },
-    {
-      "url_hash": "3bcdf7d91f4c7c85",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUEl3THpFTXRtaWtFRE8zWm1GQUQ5OTRlVkFSanRJOFVwdXZfaDNYb2xLQnpOWHU2N3BVTU1YcUJiRVRoN2JtMUZfMTRma1FWM0tFT2xxR1Q2NUpMZkNxM2o2dFM0TTBoNV9lR3J0Yl83bXAzRzZmSHFULWgyRWpDWmdGLXczYmpZbDIyRzg0bnRGbjlxMmVmV09yN2g1dFFrbkJnUHByT2xLbTZj",
-      "title": "Rohit runs riot against Sri Lanka as India roar back to level series",
-      "source_name": "CNA",
-      "seen_at": "2026-12-17T00:00:47.963879+05:30"
-    },
-    {
-      "url_hash": "f9221b1b193d30cd",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T00:00:47.982514+05:30"
-    },
-    {
-      "url_hash": "1966a30e341f9119",
-      "url": "https://hiru.lk/6Jj0Xy",
-      "title": "ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් සිරියාවේදී සාම සාධක භටයින් දෙදෙනෙකු මරුට: 15කට තුවාල",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T00:01:29.839499+05:30"
-    },
-    {
-      "url_hash": "a1890f5a2aa2485d",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T01:00:58.728833+05:30"
-    },
-    {
-      "url_hash": "dc148dba5069a0ce",
-      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T01:00:58.747450+05:30"
-    },
-    {
-      "url_hash": "4d1b1661c09a71c5",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN09xbURKQmR5TVNTcVhnRGwxLXZGeDZrcmUwRHhIUFlLRllkdWxobUszMUlJb1ZORXhSMVpORTJvdTFIMDBjSUR0Zmtkc2M3TTgxYVJlWmE4cTktbDdZVVhoUFh4RjE1S2ZzU1ZzSDBBSVBkbHJhSUxCcWNRUmNCUWRmeGhOQ21yVDNoNF9tRjdvQnk3MUVV",
-      "title": "Harsha hits back at President AKD over economist remarks",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-17T02:01:00.341001+05:30"
-    },
-    {
-      "url_hash": "65082942fb6f47ab",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VMlFWdWRDOWxmVEZqdUtMS3VvV2VXX3huYUVGbHpISVF2eTRodXA3RnhjMndxTkl4RG1BdWg2b0U3QkxicUM0",
-      "title": "Education must produce responsible, skilled and compassionate citizens: PM Harini",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T02:01:00.359073+05:30"
-    },
-    {
-      "url_hash": "21c32c5e589de5ad",
-      "url": "https://dailynews.lk/2026/12/17/business/1057612/govt-pledges-support-to-expand-colombo-dockyards-shipbuilding-capacity",
-      "title": "Govt pledges support to expand Colombo Dockyard’s shipbuilding capacity",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-17T02:01:00.376054+05:30"
-    },
-    {
-      "url_hash": "c7a503f51df8c5b9",
-      "url": "https://www.newswire.lk/2026/12/17/two-rare-sri-lankan-leopard-cubs-born-at-uk-wildlife-reserve",
-      "title": "Two rare Sri Lankan leopard cubs born at UK wildlife reserve",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T02:01:00.394079+05:30"
-    },
-    {
-      "url_hash": "4a2180d44395e4f3",
-      "url": "https://dailynews.lk/2026/12/17/business/1057613/ansell-opens-global-talent-excellence-hub-at-port-city-colombo",
-      "title": "Ansell opens global Talent Excellence Hub at Port City Colombo",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-17T02:01:00.412258+05:30"
-    },
-    {
-      "url_hash": "636198e4b976d52b",
-      "url": "https://www.newswire.lk/2026/12/16/lakshapathi-vs-jeewitheta-kotiyak-court-rejects-eaps-application",
-      "title": "‘Lakshapathi’ vs ‘Jeewitheta Kotiyak’: Court rejects EAP’s application",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T02:01:00.430313+05:30"
-    },
-    {
-      "url_hash": "5f73889ae59f1987",
-      "url": "https://dailynews.lk/2026/12/17/sports/1057758/wellalages-94-fails-to-stop-india-from-levelling-series",
-      "title": "Wellalage’s 94* fails to stop India from levelling series",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-17T02:01:00.448459+05:30"
-    },
-    {
       "url_hash": "769a0e5414b028b0",
       "url": "https://dailynews.lk/2026/12/17/features/1057693/corruption-under-spotlight",
       "title": "Corruption under spotlight",
@@ -10977,6 +10767,214 @@
       "title": "7 failed repair visits: CAA orders service centre to pay motorist Rs. 85,000",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-23T11:31:14.334325+05:30"
+    },
+    {
+      "url_hash": "036b0c821f34b1f9",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzBMUlNMcFhDQ1FNOEJDQ3MwSVlZSWJYY1drdHlwdG9JOUZKS1NSTVdhdG1yR2tVXzVMdWRPNktqeHR6TlZ3MkJFS3laT2tjelZIck50dTdEbTJVMkNSRHNsQ2ItSXFsbDVSV2ZSSmFmaDFNNzZuR2hzdXpiMEs2RGxuZFlQd1ZkdTRjZFd5bllwY2ozYWQ0U3JZR3k",
+      "title": "District Results - Mannar",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T17:56:44.944458+05:30"
+    },
+    {
+      "url_hash": "75be183de404a75b",
+      "url": "https://dailynews.lk/2026/12/23/breaking-news/1058931/dr-anil-jasinghe-brings-sri-lankas-public-health-legacy-to-who-regional-leadership-bid",
+      "title": "Dr. Anil Jasinghe brings Sri Lanka’s public health legacy to WHO regional leadership bid",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-23T17:56:44.958620+05:30"
+    },
+    {
+      "url_hash": "312ca96ca6cbb4a6",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGd2bVZmaWNhaGloQVdIRlZZZGhHT1R2UEJMQlZVU0xaMGNscHpGNTZPQTA3UktlRlpZWVVYaXlTT29zUW1hbUhTSExiUnNVQ3MzZzA3dXRGeThGLU1uNE1NbkY3QjJOeTVuVVVSR1FqdURwQ0EybFpMMkwwcFFfRlVVTkJaZXpCMFU4S1NRUmo",
+      "title": "Sports Diary for this week - December 24-31",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-23T17:56:44.972541+05:30"
+    },
+    {
+      "url_hash": "fefb12ce81e2a9ae",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3VZTlF2NDRMTW0ydlc0VmNBNkZUcjUzTElqZUFNZmtWc0pRXy0ta2JHZXJDTlRJcU02WGJWMmFEaWJyaG95c0dSTzIwdHVDcFB4eUEyemRCbC1wb09wc2dWd1dPazdoQzVSWXozYWc0ZnFOWTh3UWhLRlJ2clRjME9vZWlsaTdTeXFBZWZPeHhIYldRdzIzMURScw",
+      "title": "Historic Clifford Cup knock-out rugby to kick off on 27 Dec.",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-23T17:56:44.986526+05:30"
+    },
+    {
+      "url_hash": "260e26ce092f0634",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMTJscTFONGJkRmtxdG1VaDE4UFdPVWNwSTh6UzVjb3ZoYzgzT1VMX1pQR2doS1ZMbzVLTlRQR2lxTHpqdW9aaGN1STk1dHg1U1UzYnNjMUV0ZmYzWEtYb1J0VTU4YWRFS19xSnV2bS1vUjRvNDJUV2tFWEFpMEJ4S2hhWk94ZW5wN011TC1RNXJueVp5cHF1S0k3czQ1SWpsWHZjNDNEQlpYcnU4Um1hYmxBMHBZdG8",
+      "title": "From Grassroot Forums to the Parliament: Dialogue carries community concerns forward in Sri Lanka",
+      "source_name": "UNESCO",
+      "seen_at": "2026-12-23T17:56:45.000365+05:30"
+    },
+    {
+      "url_hash": "5df9d61c4aea2b75",
+      "url": "https://www.cricinfo.com/ci/content/story/1568108.html",
+      "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-23T17:56:45.014119+05:30"
+    },
+    {
+      "url_hash": "b59deb6a086bca53",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-23T17:56:45.027934+05:30"
+    },
+    {
+      "url_hash": "2ac904e76cd17af2",
+      "url": "https://hiru.lk/9HWtcq",
+      "title": "ශ්‍රී ලංකා සහ එංගලන්ත වේල්ස නීතිඥ සංගම් අතර හමුවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T17:56:45.041596+05:30"
+    },
+    {
+      "url_hash": "ec0d84f4f33f1d91",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5NcDdfSmQ1cUJ0M19oeEdyYTZNZkhmZE5hSnRNY2x5Mks3c3FKQkxBaXJQeHFzMUp1WTk2SEx5ZFNSQ1ZremZn",
+      "title": "Sajith raises concerns over Sri Lanka’s tusker population",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T17:56:45.055943+05:30"
+    },
+    {
+      "url_hash": "e7c162797ea259ce",
+      "url": "https://www.newswire.lk/2026/12/23/sri-lanka-set-for-rare-supermoon-tonight",
+      "title": "Sri Lanka set for rare Supermoon tonight",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T17:56:45.069667+05:30"
+    },
+    {
+      "url_hash": "bf0c644bf7e1433c",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OM20zSS14bk9WUnZ1aVh2RUczLUk4SF9wMXJsajJwSEYycjZDU2JaMURZd2dVUkEyb2VyMVh4amV0V3h5RVhPYXN4cmQ",
+      "title": "Business",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-23T17:56:45.117995+05:30"
+    },
+    {
+      "url_hash": "6f9ddbd23e425872",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMzN0Y3NMcEM4aGR0NHU2RFUxbzJmRE0tNFY1dm1fdG4tNWtIOEMtanNzT0JpY29PbUF4X2R6ektyT3U2TTJVanR6UThZMWV1WmlwUXp1QTdzRGxjRmVvbFg4Z3JUQVE0VkgyM2UxRHNlT2lwcEw5VkthRTRSa3l5VWNfdkx1RVg5cUNReEFTM3NzbUZYeWdXdHl5bVBEcnFwNXp6LUdZX1Ridw",
+      "title": "High corn prices force Sri Lanka to reconsider its grain import policy",
+      "source_name": "УкрАгроКонсалт",
+      "seen_at": "2026-12-23T17:56:45.132256+05:30"
+    },
+    {
+      "url_hash": "c80e0f56abefaed3",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-23T17:56:45.146670+05:30"
+    },
+    {
+      "url_hash": "398cb9494ce78adc",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcUVjaGpOYjBZRmFRazBKMlBwTEt5YlRFLXRZWE5nYjJmeHhJNEhydFFLVEhnQUlmaTZNUm0yZnU2X1B5M0p3bFJ5NUJSb0QxMDJjOE40QVZxYmZpWHRlUXlKZGEweFR0WmJfM0JQdUItTGU5dVhQUGRoMlJQYUhYTGxDYVd6dw",
+      "title": "El Niño threat: Sajith says Govt has no plan",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-23T17:56:45.161014+05:30"
+    },
+    {
+      "url_hash": "e553b8545b31a029",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb0RITHhTRWNpVDBiNnEzUURJNVJVdG5fbDVUQmlKeGhBU3BRcUdiRTNQT2Zxd1JsMVFrczVEQmt4SlRpR3R0UEE5eU5WOGt0Tzh6dzhiTjlKVXkya2cyMEhvYlMzZ1A0N25zVzhDeFpSSTF6OFhuaFBxUDUyR3djMDR6REFzUWtfdnFwOExhYXZ2SWFiOW1CWlViN3Vkd01JOGQwU1ZJd3JxdTRZa2kyaEgwN294eVVRZE5GeUJBY19udk1VNi1qaFN1MFBKLUxGU3k2aNIB2gFBVV95cUxPY3p2a2MxSU9aUkZPV2h2RkhQdkZ6M1hSM3FkdUJUa0NjTDItUFlTd1lCNzB3MnZkUHdtWDBFRG4tV21CSzJnTlhpcTB3dEZIaWNiRTh4RVRSZ3RBNjJwM1N5Y012bWhad2lYdVRmNHpoZ3d3Tm1pbEgwMEJ6UzN0WFM4ZDlBbUdnODhjcTRSTE1WWnJ5UkpxNFo3V2JDNDd0dy1oLUw2aGpST2JwdEd1SENDU0FUU2pmS2h3Q08weW0wRm9DN2tPRlR6YzljRkJVNHlUMDd3cGFLZw",
+      "title": "House panel seeks safeguards against foreign research activities near Indian territory in Sri Lanka",
+      "source_name": "ThePrint",
+      "seen_at": "2026-12-23T17:56:45.175403+05:30"
+    },
+    {
+      "url_hash": "846b9b9676bd1a2f",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-23T17:56:45.189955+05:30"
+    },
+    {
+      "url_hash": "3fa9b9c2209c02c7",
+      "url": "https://hiru.lk/T2QDhY",
+      "title": "හසීනාගේ යළි පැමිණීමේ ප්‍රකාශය මැද බංග්ලාදේශයේ අත්අඩංගුවට ගැනීම් දැඩි වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T17:56:45.212240+05:30"
+    },
+    {
+      "url_hash": "fc5f1ee969e6f850",
+      "url": "https://www.newswire.lk/2026/12/23/2026-o-l-results-heres-when-you-can-expect-them",
+      "title": "2026 O/L results: Here’s when you can expect them",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T17:56:45.226690+05:30"
+    },
+    {
+      "url_hash": "2fd55830304b8ed6",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR0hjbTZSbkc2M0ZUb2RDTTlxYjBwTlV2Y2ZMeEZiVEdnLWN4NVhYN09hOHlyUkd4a2lYc3NZcERaZjRZUW90cWVCWEptc2RfeGlWQ3E5Ml82SllDek94Zy1Zc0ctTG43bk14N1BVSTdMQmZzVDR3V2IwcXA5TWdPMHVheXdGekZHTi0xM3ZKZU5SWnNBVkZlaFZ30gGYAUFVX3lxTFBoaE1lWl9kTUNVaXlhZ0t3ODBDdllYV0h0WkdCWktEa3h3UG12b05PYkI1YUZsMWNBYkotV2dpRVlsWGwyRm1pWVh5Z2RCWk5iRWlBdjNyUHVKTW1xbEd5Z2I3M3hueVlkMDdMejRRUGVRVEYwTkRrdERCYXNaazRrN0hUVHUtUVdMcE1Edkxnb2hlX29PdjZk",
+      "title": "Rival claims over burial ground cause tension in Sri Lanka",
+      "source_name": "Ucanews",
+      "seen_at": "2026-12-23T17:56:45.240956+05:30"
+    },
+    {
+      "url_hash": "2a2daf625470f91a",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-23T17:56:45.289513+05:30"
+    },
+    {
+      "url_hash": "08e13340c570d51c",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KQXlDc3Y2UERhZF9kSFRkM2dCeUtjNUhHTHF6QTZCNkhMVlBGOG9YNTBMdTJ5Z1NXMVBicElJVGg5ck1aazY4",
+      "title": "Sajith calls for stronger protection of Sri Lanka’s Buddhist heritage",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T17:56:45.303575+05:30"
+    },
+    {
+      "url_hash": "9856b7f68c3bc8a8",
+      "url": "https://www.newswire.lk/2026/12/23/police-deploy-1000-extra-officers-in-western-province-during-festive-season",
+      "title": "Police deploy 1,000 extra officers in Western Province during festive season",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T17:56:45.317571+05:30"
+    },
+    {
+      "url_hash": "4c22a0afa178f56d",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON056X29lZkNrck9fOG5MNXQ2bEFlLWVSLS01VjNDaFZnRmpnU0xIeWJtaktFTEpZd0htckZRQXQtLVo4Y1NmMzFwTnd6UFc5R0pEVEdBTnBDOU1obXBzdHpLNTFGc0twWjE2TmlqbFVYX05nUUtnMHlUaTVObGhPY2ZPVDRCa0Vicjc2Uk14V09xd29sMzRJa0U2WQ",
+      "title": "Sri Lanka Highlights Indian Investment Opportunities Amid Trade Talks",
+      "source_name": "DD News",
+      "seen_at": "2026-12-23T17:56:45.334749+05:30"
+    },
+    {
+      "url_hash": "9c1e9a6d6d6bab86",
+      "url": "https://hiru.lk/mMkRK9",
+      "title": "දින 42ක් නව ආසාදිතයන් නැහැ – කෙන්යාව ඉබෝලා වසංගතය අවසන් බව ප්‍රකාශ කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T17:56:45.348766+05:30"
+    },
+    {
+      "url_hash": "a80a44ec0b10158f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jbVBqQ0dLXzRvVm5rc1lrVzZfLW9PM21RcjMtS0NPM1diUEJtUTUyTWZRa3VWNWtkcFZCc1pUTUhmYmFHRGg4",
+      "title": "Former MPs’ pensions should not be cut retrospectively, Chitrasiri Committee recommends",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T17:58:41.853416+05:30",
+      "card_headline": "හිටපු මන්ත්‍රීවරුන්ගේ පැරණි විශ්‍රාම වැටුප් අහෝසි නොකරන ලෙස චිත්‍රසිරි කමිටුව නිර්දේශ කරයි"
+    },
+    {
+      "url_hash": "8231ea19a75c8778",
+      "url": "https://www.newswire.lk/2026/12/23/rs-2-5-billion-allocated-to-build-sports-culture-in-sri-lanka-pm",
+      "title": "Rs. 2.5 billion allocated to build sports culture in Sri Lanka – PM",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T17:59:07.608742+05:30",
+      "card_headline": "ක්‍රීඩා සංස්කෘතියක් ගොඩනැඟීමට රුපියල් බිලියන 2.5ක් වෙන් කළ බව අගමැතිනී කියයි"
+    },
+    {
+      "url_hash": "eac2639bc74c8dc6",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQel9KMlBkM0RlakNJcGNSTmxFVWRWQVBVRUpnMVVfU09lQXhOU05yaHhnY0xXMXdMdVpSUGxiRGRqMkZpUVVyck5QZzVaaUIwZEpieGNzVjdWeDE1N3NsQTdWanlGUnVOcWRpelRLWmRHOGp0aGZkMklNaGNNbXhqRnhYeUVKLUV2aDhVUzRESHhHZWN0X1dsaWk5dHNGOExWTlZkX0pySXZpM1VqNzUwbXhsSVAtWUU",
+      "title": "New Cricket Act to be re-gazetted with amendments proposed by veteran cricketers",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-23T18:08:06.287036+05:30",
+      "card_headline": "ප්‍රවීණ ක්‍රීඩකයින්ගේ සංශෝධන සහිත නව ක්‍රිකට් පනත යළි ගැසට් කිරීමට තීරණයක්"
+    },
+    {
+      "url_hash": "7a187d8747daa4fc",
+      "url": "https://hiru.lk/9PVs6n",
+      "title": "රත්නපුරේ පතලකට ගලක් කඩාවැටීමෙන් සිරව සිටි කම්කරුවන් දෙදෙනකු මුදාගැනේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T18:14:05.095309+05:30",
+      "card_headline": "රත්නපුරේ පතලකට ගලක් කඩාවැටීමෙන් යට වූ කම්කරුවන් දෙදෙනකු නිරුපද්‍රිතව මුදාගනී"
+    },
+    {
+      "url_hash": "f2af4ba63834b3cf",
+      "url": "https://hiru.lk/GQPw66",
+      "title": "ලිට්‍රො ගෑස් නෞකා 3ක් ලබන 24, 28 සහ 31 මෙරටට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T18:14:37.054110+05:30",
+      "card_headline": "ලිට්‍රො ගෑස් හිඟයකින් තොරව සැපයීමට නෞකා 3ක් ලබන 24, 28 සහ 31 මෙරටට"
     }
   ]
 }
