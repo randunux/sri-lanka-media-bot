@@ -1,43 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8f0cde9690675267",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T07:15:46.029611+05:30"
-    },
-    {
-      "url_hash": "10e281912a492175",
-      "url": "https://hiru.lk/d8CTS2",
-      "title": "ඇන්ත්‍රැක්ස් ආසාදිත හිපෝගේ මස් ආහාරයට ගත් කෙන්යාවේ පස්දෙනෙක් මරුට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T07:15:46.041257+05:30"
-    },
-    {
-      "url_hash": "96d73dbec7dd59ad",
-      "url": "https://hiru.lk/qf2GB7",
-      "title": "දුනිත් වෙල්ලාලගේ හා වනිඳු හසරංග ශ්‍රී ලංකා එක්දින ක්‍රිකට් වාර්තා අලුත් කරති",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T07:47:39.743741+05:30",
-      "card_headline": "එක්දින ක්‍රිකට් පිටියේ වාර්තා අලුත් කරමින් දුනිත් වෙල්ලාලගේ සහ වනිඳු හසරංග කැපී පෙනෙති"
-    },
-    {
-      "url_hash": "a9b5783eb2913d70",
-      "url": "https://hiru.lk/54phsW",
-      "title": "නව හැරී පොටර් කතා මාලාව වෙනුවෙන් විශේෂ සමරු කාසි පහක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T08:00:59.944639+05:30"
-    },
-    {
-      "url_hash": "d7e65bce26288b1b",
-      "url": "https://hiru.lk/L81hd5",
-      "title": "හැමිල්ටන් රිසර්ව් බැංකුවට ගෙවිය යුතු ණය ගැන අධිකරණ නියෝගය අයි. එම්. එෆ් නිරීක්ෂණය කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T08:02:11.893242+05:30",
-      "card_headline": "Hamilton Reserve බැංකුවේ ණය නියෝගය IMF හි දැඩි නිරීක්ෂණයට ලක්වෙයි"
-    },
-    {
       "url_hash": "e540ba3c16188101",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3lxeFZLcU1pUzBHcDFJdUF1ZU03NWV5dzZYWmlxY1dULWF2MlJrY3VzR0xUUzBxRjZrcmpYMFJzUVIzUGg2NU1MUllKamlrRm5scGZqS21MRHNEZ1VaLS1BclFjWi1tYVpQaXlNU0l2MXh5eURpeXJ5XzRYeEw1S191OWNraHZaNXc",
       "title": "Chinese Communist Party delegation to visit Sri Lanka",
@@ -10979,6 +10942,42 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-23T23:03:19.251738+05:30",
       "card_headline": "අඩු පීඩන කලාපයක් හමුවේ තද සුළං සහ රළු මුහුද ගැන Amber නිවේදනයක්"
+    },
+    {
+      "url_hash": "aa88cae4d931cbaf",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWJGckNvS3FBaUwzYlVJT3dzMTA1S1dUQkxpbW5wVjNZSXZzVTk4eC1FbTR3TXFLeUI3Z3FIbzIyUDdtb2Rkcl9IT1NyRGdJS3BPM2FhbUxIVjBLRHh2c0lhNzBMMUtKdVhHT1ZVbmRGbklFek12bFRDOHdPaFdsd3Q5RW9tU1NMNG9HUVhKMm5iSzQ",
+      "title": "19 Iranian Tankers Still Lying Empty off Sri Lanka",
+      "source_name": "The Maritime Executive",
+      "seen_at": "2026-12-24T00:00:52.532370+05:30"
+    },
+    {
+      "url_hash": "8eaa8d12d159ed09",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T00:00:52.544101+05:30"
+    },
+    {
+      "url_hash": "9056b446f2a3a7fa",
+      "url": "https://hiru.lk/NCfP5G",
+      "title": "අට වසරකට පසු පායන සුපිරි සඳ රෑ අහසේ දිලෙන හැටි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T00:00:52.555627+05:30"
+    },
+    {
+      "url_hash": "41b34af17a95e649",
+      "url": "https://hiru.lk/qyHW80",
+      "title": "කොහුවල, සරණංකර පාරේ වෙඩි තැබීමක්: තුවාලකරුවෙක් රෝහලට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T00:00:52.567184+05:30"
+    },
+    {
+      "url_hash": "2c6c9d727caeb228",
+      "url": "https://www.newswire.lk/2026/12/23/three-wheeler-driver-shot-in-kohuwala",
+      "title": "Three-wheeler driver shot in Kohuwala",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T00:03:02.293093+05:30",
+      "card_headline": "කොහුවල සරණංකර පාරේදී ත්‍රිරෝද රථ රියදුරෙකුට වෙඩි තබා ඝාතන තැත්කිරීමක්"
     }
   ]
 }
