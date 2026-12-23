@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1a7c766d33d730ad",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JdHczT2tJSE41OVdzTE1TNlJHY1NPMzExYWlBS2ZkRk85dkZLbExfcTVrMG5RSUZIb0lCQVEtTlRnd2pFNElr",
-      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T19:01:08.579704+05:30"
-    },
-    {
-      "url_hash": "746f7f0be2f438fe",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PTVQ0c3FCdTJNOW04MWFsZ1VDY0thVUo2YTVXZThLaHczbzZpaThicU9FaVhpMG9aYWx6MUpGbXg3aTJWbVdFYzdGTQ",
-      "title": "Business",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-16T19:01:08.620278+05:30"
-    },
-    {
       "url_hash": "da6d818e932e2dc7",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWlQzTlBXS3daa0RXOW43UGQtenlRSmRvbFo2Mnc1NlpfdGVpRWE5NnJnaWg3ZXJqM1Y1VVJEWm8zUXRvakh4ak1XNUlRanQzazJlTVF0b05kYWx5SzNoMXVxVVNEUDNDVHExdmYwMzNXa2F6TTBSLXNvcHRrNTdQMWNSb1lHeXJva1VDNTBGZw",
       "title": "Fly Your Flag at Poker Dream 27's New Regional Cup",
@@ -10966,6 +10952,22 @@
       "title": "සීතල උඳුවප් සුළඟ හමන්නේ",
       "source_name": "Hiru News",
       "seen_at": "2026-12-23T06:45:56.270320+05:30"
+    },
+    {
+      "url_hash": "9fecc26cf69e77ca",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dEdwVmR3R2dBcW83NGhxaE1ZQnRvQ2ZsMnE4OS1iVnpLRFQtcWJYU0RKaHI4eTd3Q2drS1RzTmpYMnVpUi1TTU1OWGJCdjBLNlBQazRuV0FDcm5INUpqeW9id1pLOVpY",
+      "title": "Sri Lanka’s ruling JVP/NPP launches witch-hunt against Tamil MP",
+      "source_name": "World Socialist Web Site",
+      "seen_at": "2026-12-23T07:31:21.088254+05:30",
+      "card_headline": "දෙමළ මන්ත්‍රීවරයෙකු ඉලක්ක කර ගනිමින් JVP/NPP ආණ්ඩුව දේශපාලන දඩයමක් අරඹයි"
+    },
+    {
+      "url_hash": "662d8c807b93fa41",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlk5ZUxnVXBwNUhRUmJqSW51NnphbVpYMUdxcWRtVmVhaVR0SEplNW42RjlOb3hvTFpNMnMzTXdjWGNyZDVZU2MzcG05SlJFWEE3TnF2LTBRTzFRcXhEY09ScGZQenAyU3YwVW5xUFBoX2k5T0wtbXBWT0VDai1FWDZiTmJMbGk1U0xFWGlYeWdQWmJiQXhJVDVNc1ZkRHU3WTRLbXJIX0tfZDE4VEhoeHZBeEo1WmtEWUlUWA",
+      "title": "Can BESS and pumped storage hydropower solve Sri Lanka’s renewable energy curtailment?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-23T07:31:31.488558+05:30",
+      "card_headline": "පුනර්ජනනීය බලශක්ති අර්බුදයට විසඳුමක් ලෙස BESS සහ ජල විදුලි බලාගාර උපකාරී වේද?"
     }
   ]
 }
