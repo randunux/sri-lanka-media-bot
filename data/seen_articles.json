@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6083025c51f3a748",
-      "url": "https://www.newswire.lk/2026/12/16/minister-lal-kantha-promotes-sesame-cultivation-on-paddy-lands",
-      "title": "Minister Lal Kantha promotes sesame cultivation on paddy lands",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T21:06:13.621947+05:30",
-      "card_headline": "තල වගාව සඳහා රුපියල් 30,000ක පොහොර සහනාධාරයක් දීමට අමාත්‍ය ලාල්කාන්තගෙන් තීරණයක්"
-    },
-    {
       "url_hash": "0e699029402ef2b8",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdXViaWtCYmhZeUM5TW9sUGlyMjR4VmkyV2JtZFRMa0djTmZzQXozUnZ0UVBockxaTW9ZSkRsN0FyeXNwNVE2TzdCcDBoVmZEOHo3SGU5bTZkaDE5dlM2ZjRERGppR0NkR29KQVB3N0paM1VKV25GMDRVSnlDTDJHV1kyaTZaMWh5SkpqRmUzU0FTVW9jeHFSWVNRY2toNkl2QTdaOHY1NHF6c1B1WG5tZw",
       "title": "Committee on Ethics, Privileges postpones MP Kowsalya’s probe - Daily Mirror",
@@ -10978,6 +10970,13 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-23T11:16:43.598467+05:30",
       "card_headline": "වාණිජ කුලී මව් සේවය ජෝර්ජියාවේ මුළුමනින්ම තහනම් වීමෙන් මව්පියන් දැඩි අර්බුදයක"
+    },
+    {
+      "url_hash": "c1494dbf4d37d3eb",
+      "url": "https://www.newswire.lk/2026/12/23/7-failed-repair-visits-caa-orders-service-centre-to-pay-motorist-rs-85000",
+      "title": "7 failed repair visits: CAA orders service centre to pay motorist Rs. 85,000",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T11:31:14.334325+05:30"
     }
   ]
 }
