@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7397437d7dfdd038",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PMmJiSm96RDc4U3o0X29scENrMmJLNEpfSURfOVhiU21oUk9VemJ5TjNMUU5mbVJrU3ZlWnBWMjZkbWxJQ1dj",
-      "title": "Buddhist monks have right to speak on national issues, says Chief Prelate",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T20:15:58.329218+05:30"
-    },
-    {
-      "url_hash": "fe2ecc7d0156c42e",
-      "url": "https://www.newswire.lk/2026/12/16/epf-withdrawal-for-migrating-sri-lankans-important-court-case",
-      "title": "EPF withdrawal for migrating Sri Lankans: Important court case",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T20:17:49.344314+05:30",
-      "card_headline": "PR වීසා නැතත් විදෙස්ගත වූවන්ට EPF මුදල් ලබාගැනීමට අභියාචනාධිකරණයේදී එකඟතාවක්"
-    },
-    {
       "url_hash": "f1c654cfdc4b80a5",
       "url": "https://www.newswire.lk/2026/12/16/president-orders-urgent-steps-to-cut-poultry-and-egg-production-costs",
       "title": "President orders urgent steps to cut poultry and egg production costs",
@@ -10978,6 +10963,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-23T10:34:04.887003+05:30",
       "card_headline": "BASL සභාපති රජීව් රසූරියගේ ප්‍රධානත්වයෙන් යුදෙව් හා බ්‍රිතාන්‍ය නීති ක්ෂේත්‍රයේ ප්‍රවීණයන් සමඟ විශේෂ සාකච්ඡා"
+    },
+    {
+      "url_hash": "aa660255c94fa47a",
+      "url": "https://www.newswire.lk/2026/12/23/smartwings-charter-flight-arrives-in-sri-lanka",
+      "title": "Smartwings charter flight arrives in Sri Lanka",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T10:45:56.889475+05:30"
+    },
+    {
+      "url_hash": "b01f340338adf933",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMW1HMUtUNmFDOU9xSE9KcGhhZXhJbVFqTEh6aFpTcnpYNWZxNklDaExwUTNJX2JaNWFFNWxkalR1UDJ4eTBoN0RJUU1VR1FYOU9EakN0SHlBdVI3TWdGZlZrcXo0aUwtQUViTlVHTXNpUXNwTXJzVWpkYVk1X2dQNW9XYlk2dmt1aE1NRVBHZGZhaWdaeGQ4NUlvak1RZFdPemtMVzAyWlJmTGZzWVVEcQ",
+      "title": "Govt says NO to Catholic Church’s call for Deputy Defence Minister to resign",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-23T10:47:06.769387+05:30",
+      "card_headline": "නියෝජ්‍ය ආරක්ෂක ඇමතිගේ ඉල්ලා අස්වීම: කතෝලික සභාවේ ඉල්ලීම රජය ප්‍රතික්ෂේප කරයි"
     }
   ]
 }
