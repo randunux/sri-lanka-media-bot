@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ec66be5eae266e4e",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUHZjd3pnX01PVDZEeHpEdVI5MF8tV1dMR01SQ1E0Vy1tWEU3UGtUdG53eU5BLXE2S0owYUZBTmRleEZQbnRUbkxGWmZGSVRIR1p3ZHUweEVONDV6MGlod0otLUFOWXJUTWs5QnVDQVNtQWd0cXRwUnhmZFZXOEJSZXplY0FXeEs0aDlScDhnd2JZZ0VuVndLdGpMX05jREZjTGVJd3BiY29LVnp6SXBOWnJwUTRsSG1fa1FZSzF6YnlRRnZocDNCMWNtY2Q1VlRVVEJMcXl6RXlFWWM",
-      "title": "MAS Holdings strongly rejects claims of a shift to Tamil Nadu, reiterates continued commitment to Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:01:50.483775+05:30",
-      "card_headline": "තමිල්නාඩුවට යාමේ වාර්තා MAS Holdings තරයේ ප්‍රතික්ෂේප කරයි: ශ්‍රී ලංකාවේ අඛණ්ඩ මෙහෙයුම් සහතික කරයි"
-    },
-    {
       "url_hash": "3991bd6d6eb627da",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1lGYkFscDhzaGxTQ19tcFZaTkp3ZVZsT21XZUcySlJ5amlSRzF3ZGR5TFJZZEY0d3VpUUtaalFCMXhPVU5SQ0h5MlpYR0M0Q3RWVFRqdzhEY3p3YVJWSlhzUjhwZ01Ld05QOVVoVlZuSjBENFRmSUt6c1pqRUQzdlk1d04wdm00ajNNWEFCcXFQR1k",
       "title": "LOLC Group exits Seylan with Rs. 6.35 b stake sale",
@@ -10984,6 +10976,14 @@
       "title": "Remember the seafarers this Christmas",
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-23T20:31:10.537951+05:30"
+    },
+    {
+      "url_hash": "4fbca0fe39cc4521",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFFQdGJmSXVoX2UtQXFDRldyNzJILUUwaUV0ajBJYm1zc04zR1MtM3p2WTRIYWNTOFhOdnlMbFJzV0VCeWJTQUhqa2NlTS1oWHR6cm5KcEVEUE5Jc09EV3E3SFJlWFEwOV9hLXpDeHVoM29kTldaU1RrYUprLWxZQWhrTGlzV29jcXVPd3NkTVE1THVnNjFqY2lkTEZZd09IN2x0OVI4Ni1USEE",
+      "title": "Festive season raids: CAA to take legal action against nearly 2,000 shops",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-23T20:46:29.543154+05:30",
+      "card_headline": "උත්සව සමයේ වැටලීම්: වෙළඳසැල් ආයතන 2,000කට ආසන්න සංඛ්‍යාවකට නීතිමය පියවර"
     }
   ]
 }
