@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "eda720dd2b31259e",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXFTTVh4UkdQcDlNcEVkZnRwS2hjVGZnZm5wRUxJRU5zOXZHZVE5MVZDMWtUcFJDT08zOXZMLUs5UXRWVnV6VmhKNDZYREtsRWk1X0JvUFhsb2RITGkwRERuNFhZMDEwQldUNm5tQWhWdUJraFBJb2xRUks5SXFveWxJSHViblozNDlkMDBTLVJCb0s5QWh0d3N4ekVtd2VtcmZXQ09LQjh0SDhIQjlvNA",
-      "title": "Nevis-licensed Hamilton Reserve Bank wins US$250M+ bonds lawsuit against Sri Lanka",
-      "source_name": "OffshoreAlert",
-      "seen_at": "2026-12-16T20:07:51.782441+05:30"
-    },
-    {
-      "url_hash": "d554f614b430e1ad",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T20:07:51.801305+05:30"
-    },
-    {
-      "url_hash": "bc8edab8a6d449f1",
-      "url": "https://hiru.lk/54VJrS",
-      "title": "''ඇල්ලේ කිතුල් ගම්මානයක් හදලා සුද්දන්ට පොල්කට්ටෙන් රා දෙනවා'' -  ඇමති සමන්ත විද්‍යාරත්න",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T20:07:51.821098+05:30"
-    },
-    {
-      "url_hash": "2bf8a0ec507f6612",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T20:07:51.840747+05:30"
-    },
-    {
       "url_hash": "5d2480ccd63af396",
       "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro",
       "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
@@ -10971,6 +10943,37 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-23T09:32:13.596207+05:30",
       "card_headline": "\"නව IMF ගිවිසුම මූල්‍ය ආධාරවලට පමණක් සීමා විය යුතුයි\" — හුලංගමුව කියයි"
+    },
+    {
+      "url_hash": "f221b8231d0cf940",
+      "url": "https://www.newswire.lk/2026/12/23/low-pressure-area-to-weaken-over-next-few-days-met-department",
+      "title": "Low-pressure area to weaken over next few days: Met Department",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T09:45:48.923248+05:30"
+    },
+    {
+      "url_hash": "e8234e5350b889ad",
+      "url": "https://www.newswire.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-tu-action-over-4-issues-warn-of-possible-disruptions",
+      "title": "SriLankan Airlines cabin crew launch TU action over 4 issues, warn of possible disruptions",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T09:46:05.940903+05:30",
+      "card_headline": "ගැටලු හතරක් මුල් කර ගනිමින් ශ්‍රී ලංකන් ගුවන් සේවයේ කැබින් කාර්ය මණ්ඩලය වර්ජනයකට"
+    },
+    {
+      "url_hash": "e7d48d9273d2b0ba",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiQ3Z2Z3lFRnM3bmF4OG5BT1J5M1E0Rzc5dEFPcTJKY0hjdmdiTDJwcEFTRThVc1NiOTktNGRRek9TeUNXUVdF",
+      "title": "Air quality reaches unhealthy levels in several areas across Sri Lanka",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T09:46:15.373014+05:30",
+      "card_headline": "දිවයිනේ ප්‍රදේශ රැසක වායු ගුණාත්මකභාවය අහිතකර මට්ටමකට පහළට"
+    },
+    {
+      "url_hash": "4b2361ebd17f74b6",
+      "url": "https://www.newswire.lk/2026/12/23/theft-arrest-leads-to-discovery-of-50-rounds-of-live-ammunition-in-colombo",
+      "title": "Theft arrest leads to discovery of 50 rounds of live ammunition in Colombo",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T09:46:27.740966+05:30",
+      "card_headline": "කොල්ලකෑමක් විමර්ශනය කිරීමේදී වොක්හෝට් වීදියෙන් ජීව උණ්ඩ 50ක් සොයාගනී"
     }
   ]
 }
