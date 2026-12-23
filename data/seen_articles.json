@@ -1,86 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "601cfa601b485eb1",
-      "url": "http://island.lk/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
-      "title": "Security Council fails to break deadlock over next UN secretary-general",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T08:30:43.233333+05:30"
-    },
-    {
-      "url_hash": "c9790b33b5dfaf0e",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbDktQVJQeUNVUzh1Rm11T2ZhaDZLZXBIWTlZR1c2VVlQOTF5N3hMb0loWFdudHhlZU9RU28yWExKVk5vWU8ybWZGZWFfdTJWZm15VVliQXBsclhaa0N6eHR4eWc3OUpvWGhTdThHZTFqejNmTTNwRWZDYjlmOE5UcVZwcw",
-      "title": "Govt. seeks legal advice on HRB ruling",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T08:30:43.244190+05:30"
-    },
-    {
-      "url_hash": "bb6677d0b70dbeed",
-      "url": "http://island.lk/special-discussion-on-the-management-and-standardisation-of-government-websites",
-      "title": "Special discussion on the Management and Standardisation of government websites",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T08:30:43.254951+05:30"
-    },
-    {
-      "url_hash": "f5e703e77fa83737",
-      "url": "https://hiru.lk/dwh86R",
-      "title": "අවසන් මොහොතේ IPL හැරයන ක්‍රීඩකයින්ට ජීවිතාන්තය දක්වා තහනමක්?",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T08:30:43.265690+05:30"
-    },
-    {
-      "url_hash": "76db29ea16b206aa",
-      "url": "http://island.lk/national-innovation-index-framework-slindex-launched",
-      "title": "National Innovation Index Framework (SLINDEX) launched",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T08:30:43.276534+05:30"
-    },
-    {
-      "url_hash": "dddbb8429f240418",
-      "url": "http://island.lk/sri-lanka-secures-500-new-employment-opportunities-in-tatarstan-russia-for-2027",
-      "title": "Sri Lanka Secures 500 New Employment Opportunities in Tatarstan, Russia for 2027",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T08:30:43.287272+05:30"
-    },
-    {
-      "url_hash": "cbddaa3779b57cb7",
-      "url": "http://island.lk/high-commissioner-of-the-republic-of-south-africa-to-sri-lanka-paid-a-farewell-call-on-prime-minister",
-      "title": "High Commissioner of the Republic of South Africa to Sri Lanka paid a farewell call on Prime Minister",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T08:30:43.298021+05:30"
-    },
-    {
-      "url_hash": "ebae1c5ce5473808",
-      "url": "https://hiru.lk/T90n4C",
-      "title": "කොළඹ ජාතික රෝහලේ 06 වැනි මහලෙන් රෝගියෙකු පනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T08:30:59.568261+05:30",
-      "card_headline": "කොළඹ ජාතික රෝහලේ 06 වැනි මහලෙන් පැන රෝගියෙකු ජීවිතක්ෂයට"
-    },
-    {
-      "url_hash": "caed140782da37d5",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUpvNEU3NnVjSloxdmRwZkdhcG05M3VUODBQWnNtTDRPRDZra2ZrbnplM2drdzFOaGRQZDFiLWFCTFYwYmFud2xoNnJkamZFUVoybDVqU1pValRWWGRYamUtRzdvcXVWOFp2REMzSTVjMVBLemJWOU40UWdoQnh4WFNR",
-      "title": "Art from Sri Lanka’s last kingdom at Norton Simon Museum",
-      "source_name": "NextShark",
-      "seen_at": "2026-12-17T09:00:43.571172+05:30"
-    },
-    {
-      "url_hash": "6ba9ef1f08aec1ec",
-      "url": "https://www.newswire.lk/2026/12/17/man-arrested-with-9-kg-of-ice-narcotics-in-horana",
-      "title": "Man arrested with 9 kg of ICE narcotics in Horana",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T09:03:50.880415+05:30",
-      "card_headline": "හොරණ නිවසක් වටලා ICE කිලෝ 9ක් සමඟ සැකකරුවෙකු අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "9190517f56e02765",
-      "url": "https://www.newswire.lk/2026/12/17/912000-illegally-imported-cigarettes-seized-in-wellampitiya-48-year-old-arrested",
-      "title": "912,000 illegally imported cigarettes seized in Wellampitiya; 48-year-old arrested",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T09:04:10.342748+05:30",
-      "card_headline": "වැල්ලම්පිටියේදී නීතිවිරෝධී ලෙස ගෙන වූ සිගරට් ලක්ෂ 9කට අධික තොගයක් සමඟ සැකකරුවෙක් අත්අඩංගුවට"
-    },
-    {
       "url_hash": "566795202220c131",
       "url": "https://hiru.lk/3WhP41",
       "title": "වසරේ මේ දක්වා පයින් ගිය 900ක් මරුට",
@@ -10975,6 +10895,84 @@
       "title": "Daily FT",
       "source_name": "Daily FT",
       "seen_at": "2026-12-24T01:01:04.783121+05:30"
+    },
+    {
+      "url_hash": "f8780a2eb8c3f5fa",
+      "url": "https://www.newswire.lk/2026/12/23/toyota-and-nissan-joining-hands-to-take-on-chinese-carmakers",
+      "title": "Toyota and Nissan joining hands to take on Chinese carmakers?",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T02:00:55.265218+05:30"
+    },
+    {
+      "url_hash": "3454f472db326297",
+      "url": "http://island.lk/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-24T02:00:55.283190+05:30"
+    },
+    {
+      "url_hash": "180c9a343a087c59",
+      "url": "https://dailynews.lk/2026/12/24/local/1059122/sri-lankan-leopard-cubs-in-kent-becoming-a-lot-more-active",
+      "title": "Sri Lankan leopard cubs in Kent becoming ‘a lot more active’",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-24T02:00:55.301801+05:30"
+    },
+    {
+      "url_hash": "541ffabe27658d66",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGhGYmhBNzJnUlFsSFhyTUVIQVo4NVBTZ0lSWE5YNjJ6Z1lydnU0Tk54YV82SGhkSXhILWc0NFpGMk5kUnMzN2MxclRZVmpoV2NuZHRuQ2Y1WjVZbjduNzZ4ME1FZ0FUS0V0S19wa1E5czZ6MzNvc3VucFRCdnNabEJ6Z0RlZWpSY2xrNnJZMFRYYzRhdW9VeFZYVWpKY3JXUXNIVFRFNWI3c3lk",
+      "title": "Where Hoppers co-founder Karan Gokani eats, sleeps and plays in Sri Lanka",
+      "source_name": "CN Traveller",
+      "seen_at": "2026-12-24T02:00:55.320057+05:30"
+    },
+    {
+      "url_hash": "8425f8f76f0d043e",
+      "url": "http://island.lk/sri-lanka-hunt-for-powerplay-answers-as-the-series-heads-east",
+      "title": "Sri Lanka hunt for Powerplay answers as the series heads east",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-24T02:00:55.338329+05:30"
+    },
+    {
+      "url_hash": "131483f6583811f1",
+      "url": "https://dailynews.lk/2026/12/24/features/1059048/doctors-demands-on-the-negotiating-table",
+      "title": "Doctors’ demands on the negotiating table",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-24T02:00:55.356922+05:30"
+    },
+    {
+      "url_hash": "16c452bd40203226",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQUxqVGktaUp5NG1SWVlIemdFY2pydFl4ZzhCSC16VElMd0lySVNWMWtJTUozbTBFMVVjNnJZZkJEb2h3T3huTjQyOWVlbi1CY1AtSUlVTnJWWklBWnlucmNfSnFBYi1nNW95ZHZ1eG5KcjNuM2dQT2F6dGVCcnAxdXdQTG5HWEJSb0VQTTV2LVZiM3NKUThsMkhXZk1MXzBtcGp3d3U1Q2owcUZ1Z3c",
+      "title": "Registering a villa or homestay: Cheaper and simpler than most owners think",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T02:00:55.375938+05:30"
+    },
+    {
+      "url_hash": "1d0762d54bc6cffd",
+      "url": "https://dailynews.lk/2026/12/24/sports/1059076/one-costly-over-seals-sri-lankas-fate",
+      "title": "One costly over seals Sri Lanka’s fate",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-24T02:00:55.394679+05:30"
+    },
+    {
+      "url_hash": "88a12e6a7539fc53",
+      "url": "https://dailynews.lk/2026/12/24/world/1059014/euro-suffers-steep-drop-against-dollar",
+      "title": "Euro suffers steep drop against dollar",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-24T02:00:55.414181+05:30"
+    },
+    {
+      "url_hash": "0d7f51df6bdea2db",
+      "url": "https://dailynews.lk/2026/12/24/world/1059012/hezbollah-supporters-block-beirut-airport-road-as-protests-expand",
+      "title": "Hezbollah supporters block Beirut airport road as protests expand",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-24T02:00:55.433129+05:30"
+    },
+    {
+      "url_hash": "feb715c794921b77",
+      "url": "https://dailynews.lk/2026/12/24/local/1059101/adverse-weather-hits-lp-gas-distribution",
+      "title": "Adverse weather hits LP Gas distribution",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-24T02:01:09.937383+05:30",
+      "card_headline": "අධික කාලගුණය නිසා LPG ගෑස් නැව් 3ක් ජනවාරියට කල් යයි"
     }
   ]
 }
