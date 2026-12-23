@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5234b6a9f755f03e",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fSDl6X0FJeThVZzRTZmxGbWtKekxmUU51MUVyWG5VVXdKWmpQdWRHMk9MYXM4UE9oTzJVZ01NQk1FSTNnSWgw",
-      "title": "89.3% of Sri Lankans support ‘Tobacco-Free Generation Policy’, survey finds",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T07:01:40.672564+05:30",
-      "card_headline": "දුම්කොළ රහිත පරම්පරාවක් බිහි කිරීමට ශ්‍රී ලංාවේ 89.3%ක මහජන සහයෝගයක්"
-    },
-    {
-      "url_hash": "95418956ec0eb6e3",
-      "url": "https://hiru.lk/mTv9cA",
-      "title": "2027 වසර සඳහා රුසියාවේ නව රැකියා අවස්ථා 500ක් ශ්‍රී ලංකාවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T07:01:55.701929+05:30",
-      "card_headline": "2027 වසර සඳහා රුසියාවේ නව රැකියා 500ක් ශ්‍රී ලංකාවට හිමිවේ"
-    },
-    {
       "url_hash": "8f0cde9690675267",
       "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
       "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
@@ -10980,6 +10964,21 @@
       "title": "PM Shehbaz reaffirms Pakistan’s strong commitment to further strengthening its longstanding and friendly relations with Sri Lanka",
       "source_name": "sabahnews.net",
       "seen_at": "2026-12-23T22:30:50.638012+05:30"
+    },
+    {
+      "url_hash": "e84cce169941a165",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUNERwalUySm9lTk5iUnRad2hmZ0U2MU5xSVM4cFhMUXBDTTR0SVBuS0d2RC13R0FIZ2VnSEpZTGNzTmh6NWFj",
+      "title": "Low-pressure area southeast of SL likely to intensify further; warning for fishermen withdrawn",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T23:02:16.857327+05:30"
+    },
+    {
+      "url_hash": "c4ca81c94b8c8b6e",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUFlZ2x4ZlJ0clVUbEVuTkl5U3dTdXBmZ2lVZnVZVXJaNG03MURNb3RjZEJMMWdSSU45QlhhQ3B5MzZKMlhIMUkwU3lxZjhpZURRcmtlLTRFdG5VNWhvRjQyd0pXZ2M3NXNwU0RyalFDa1doanY4WURhU1U4V21rR01rWkx1ZjJKcHpsT0Y5aFJWSkRFbGFIcGhCbDk0aDh4dUFnUGo5a0VUR1U",
+      "title": "Low-pressure area: Amber advisory issued for strong winds and rough seas",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-23T23:03:19.251738+05:30",
+      "card_headline": "අඩු පීඩන කලාපයක් හමුවේ තද සුළං සහ රළු මුහුද ගැන Amber නිවේදනයක්"
     }
   ]
 }
