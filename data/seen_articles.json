@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a22add7dd3ce979c",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T20:07:51.882248+05:30"
-    },
-    {
-      "url_hash": "169a05410fdaa59d",
-      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro",
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T20:07:51.901347+05:30"
-    },
-    {
       "url_hash": "6b7a8df4a690de6f",
       "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
       "title": "Florida couple charged after pet raccoon kills baby at nursery",
@@ -10974,6 +10960,21 @@
       "title": "හික්කඩුව මුහුදේ ජීවිත දෙකක් අනූනවයෙන් බේරෙයි",
       "source_name": "Hiru News",
       "seen_at": "2026-12-23T10:00:55.882524+05:30"
+    },
+    {
+      "url_hash": "a687d51a455cd329",
+      "url": "https://hiru.lk/yX3zTF",
+      "title": "උත්සව සමයේ ගමට යන්න මාකුඹුරෙන් අවශ්‍ය තරම් බස් රථ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T10:15:42.507408+05:30"
+    },
+    {
+      "url_hash": "051238d480a000a2",
+      "url": "https://www.newswire.lk/2026/12/23/sri-lankas-first-coral-research-and-restoration-laboratory-opened-in-nilaveli",
+      "title": "Sri Lanka’s first coral research and restoration laboratory opened in Nilaveli",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T10:15:57.088427+05:30",
+      "card_headline": "ත්‍රිකුණාමලයේ නිමාවූ ශ්‍රී ලංකාවේ පළමු කොරල් පර්යේෂණ සහ ප්‍රතිස්ථාපනගාරය විවෘත කෙරේ"
     }
   ]
 }
