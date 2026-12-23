@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2b349de0e710e4b8",
-      "url": "http://island.lk/richmond-in-seven-wickets-win-as-nimsara-shines",
-      "title": "Richmond in seven-wickets win as Nimsara shines",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T06:00:46.217097+05:30"
-    },
-    {
       "url_hash": "addbf79f3bb2baa8",
       "url": "https://www.newswire.lk/2026/12/17/sri-lanka-targets-first-electric-train-by-2029-under-rs-600-billion-project",
       "title": "Sri Lanka targets first electric train by 2029 under Rs. 600 billion project",
@@ -10986,6 +10979,13 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-23T19:35:01.086213+05:30",
       "card_headline": "ජනවාරි අග දක්වා ගෑස් සැපයුම සුරක්ෂිතයි — Laugfs Gas සමාගමෙන් ප්‍රකාශයක්"
+    },
+    {
+      "url_hash": "876a93a5091ad0e8",
+      "url": "https://hiru.lk/MzYJm5",
+      "title": "ගෑස් හිඟයක් නැහැ - ලාෆ්ස් ගෑස් සමාගමෙන් නිවේදනයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T19:45:56.303127+05:30"
     }
   ]
 }
