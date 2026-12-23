@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e540ba3c16188101",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3lxeFZLcU1pUzBHcDFJdUF1ZU03NWV5dzZYWmlxY1dULWF2MlJrY3VzR0xUUzBxRjZrcmpYMFJzUVIzUGg2NU1MUllKamlrRm5scGZqS21MRHNEZ1VaLS1BclFjWi1tYVpQaXlNU0l2MXh5eURpeXJ5XzRYeEw1S191OWNraHZaNXc",
-      "title": "Chinese Communist Party delegation to visit Sri Lanka",
-      "source_name": "IntelliNews",
-      "seen_at": "2026-12-17T08:02:23.859947+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ සංචාරයක් සඳහා චීන කොමියුනිස්ට් පක්ෂයේ දූත පිරිසක් පැමිණෙයි"
-    },
-    {
-      "url_hash": "836cdad2dda4ecd0",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTi1tdVAwREJycFFJb3MyUjFfRGNLZ0hrYlRfcmtjakMzNDV3SE5ZVVpoY2ItQmdRUnMyaDRwZlZDckw4d0VObE5paWVRU3NZcVRaVXllX2xEdnRlSDRNMmltWTNDNkJpZGhDSkEtSzY4c1NYOER1VGJKNTEzZjJsNzFjNjE2WHVCY2tpTnpOSnptT3lXNE4tZV9PQlN3SVY3bkFfTlhXSjdWb1EwS1N0V3d3M1VzZkhpQ2RUTmY2VVVFQQ",
-      "title": "T-Bill auction take-up improves further; rates continue to hold broadly steady",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T08:02:35.302536+05:30",
-      "card_headline": "භාණ්ඩාගාර බිල්පත් වෙන්දේසි ඉල්ලුම ඉහළට: ප්‍රතිශත අගයන් තවදුරටත් ස්ථාවරව"
-    },
-    {
-      "url_hash": "6cf9a15b6d8715be",
-      "url": "https://hiru.lk/tH8w8K",
-      "title": "කෝටි 14කට අධික වටිනාකමකින් යුත් නීති විරෝධී දුම්වැටි තොගයක් සමග සැකකරුවෙකු අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T08:16:31.475364+05:30",
-      "card_headline": "කෝටි 14කට අධික වටිනාකමින් යුත් නීති විරෝධී දුම්වැටි තොගයක් සමඟ සැකකරුවෙක් අත්අඩංගුවට"
-    },
-    {
       "url_hash": "601cfa601b485eb1",
       "url": "http://island.lk/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
       "title": "Security Council fails to break deadlock over next UN secretary-general",
@@ -10978,6 +10954,27 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T00:03:02.293093+05:30",
       "card_headline": "කොහුවල සරණංකර පාරේදී ත්‍රිරෝද රථ රියදුරෙකුට වෙඩි තබා ඝාතන තැත්කිරීමක්"
+    },
+    {
+      "url_hash": "f3c1c2555c311f19",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IS2VfbXhaSWtEV3JaTDVmMnBKYlA4Sjg0S0RBSW1rNEFFN3UzTVAzNHhfQ3BmYURKY01CWlFqc0ZtZXA1dWpR",
+      "title": "Iran wakes up to third national shutdown in a month",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T01:01:04.755094+05:30"
+    },
+    {
+      "url_hash": "836c6e63ee67f503",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ2g3S1djeF9yMk52UDBLRXNINmxId0Fua2RVRDdzS3EzcHluVlc4NWRPOTYwM001RzZkVHFHVGhCcTNZTzJVT2xUMTRFWV9OeTA1Y3JMdmhuOE1PWnVTMmN5WFlQczZwbEFMOTEtMnR1QTZBcHV0VmZJbmdjNDRpMjVoUV9NcVBvcVJzV0t3",
+      "title": "Indian MPs call for New Delhi to equip Sri Lanka's military",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-24T01:01:04.769117+05:30"
+    },
+    {
+      "url_hash": "de0ab19c4e1e261b",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5qZG9mME04V2NkOHZYekhFYmdEWWQ0UXRRdW5ydWtVWFNqcWdTSmQwTzRmbUNfVVFjaUdHMWMwbw",
+      "title": "Daily FT",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T01:01:04.783121+05:30"
     }
   ]
 }
