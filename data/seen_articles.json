@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "816d19d36cea4810",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uZlQzcS14YVVIWWhpR1Faai1IejZTc2JvTlpVRUhic0RwVzMwaDY3OUNkN01SSWdDM0JfcFdSRUkzbUxJTDZF",
-      "title": "CBSL Governor calls for forward-looking policies to tackle global economic risks",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T19:17:25.621882+05:30",
-      "card_headline": "ගෝලීය ආර්ථික අවදානම් ජය ගැනීමට CBSL Governor දුරදක්නා ප්‍රතිපත්ති අවශ්‍ය බව කියයි"
-    },
-    {
-      "url_hash": "f736c7f34cf42707",
-      "url": "https://www.newswire.lk/2026/12/16/sri-lanka-lost-a-valuable-investment-with-adanis-exit-sujeewa-tells-indian-forum",
-      "title": "Sri Lanka lost a valuable investment with Adani’s exit: Sujeewa tells Indian forum",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T20:07:51.744525+05:30"
-    },
-    {
-      "url_hash": "d266983a319d008d",
-      "url": "https://dailynews.lk/2026/12/16/local/1057643/six-winners-selected-in-first-national-qr-lucky-draw",
-      "title": "Six winners selected in first national QR lucky draw",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T20:07:51.763541+05:30"
-    },
-    {
       "url_hash": "eda720dd2b31259e",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXFTTVh4UkdQcDlNcEVkZnRwS2hjVGZnZm5wRUxJRU5zOXZHZVE5MVZDMWtUcFJDT08zOXZMLUs5UXRWVnV6VmhKNDZYREtsRWk1X0JvUFhsb2RITGkwRERuNFhZMDEwQldUNm5tQWhWdUJraFBJb2xRUks5SXFveWxJSHViblozNDlkMDBTLVJCb0s5QWh0d3N4ekVtd2VtcmZXQ09LQjh0SDhIQjlvNA",
       "title": "Nevis-licensed Hamilton Reserve Bank wins US$250M+ bonds lawsuit against Sri Lanka",
@@ -10970,6 +10948,29 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-23T09:16:30.036610+05:30",
       "card_headline": "ඌව සහ නැගෙනහිරට වැසි: දිස්ත්‍රික්ක කිහිපයකට දහවල් කාලයෙන් පසු ගිගුරුම් සහිත වැසි"
+    },
+    {
+      "url_hash": "b214a658a97498fa",
+      "url": "https://hiru.lk/h7aVXT",
+      "title": "පේරු රාජ්‍යයේ නායයෑමකින් 23 දෙනෙකු ජීවිතක්ෂයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T09:30:48.209323+05:30"
+    },
+    {
+      "url_hash": "50c3d15f4ee6691f",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMFRacGhDczRJS2Vhc3d6dFVmSDAyaENuMTJ3OUlCMjFpZEFwOFFQbThCbTRmNE50R1RqbXJlS3RDMFFUbGNUcDJVTnJ4SGZfRkJIeU95dUVVQWNSMi1jS2dzSXVvYTBkMDlabzhiSVhGckxaREE5NVRCcFN6c0UxWEY0MVpvZmt5WkJNLV9RdUJrWUZibWtmV2tZRmt4RUczNGo2S09vUk1DeGFpTF96a3FCX2pZd2F4NXg2eU5KaFczUU5KRGlUNG9HZw",
+      "title": "Defence Ministry blacklists three more individuals over alleged terrorism links - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-23T09:31:12.561468+05:30",
+      "card_headline": "ත්‍රස්ත සබැඳියාවන් මත තවත් පුද්ගලයින් තුන් දෙනෙකු කළු ලැයිස්තුවට එක් කරයි"
+    },
+    {
+      "url_hash": "988164792f7e822a",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92WjFXUF9TUXhOeWFhY2NrY09DMGcwajVmZVIxS0tsZlpmSHR4QWpYY0gyUVhZZUREUFhmVzJ0aThyTTB6SUZn",
+      "title": "Renewed IMF agreement should be for financial assistance only – Hulangamuwa",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T09:32:13.596207+05:30",
+      "card_headline": "\"නව IMF ගිවිසුම මූල්‍ය ආධාරවලට පමණක් සීමා විය යුතුයි\" — හුලංගමුව කියයි"
     }
   ]
 }
