@@ -1,86 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f125e001f836a0af",
-      "url": "https://www.newswire.lk/2026/12/17/patient-critically-injured-after-falling-from-seventh-floor-of-colombo-national-hospital",
-      "title": "Patient critically injured after falling from seventh floor of Colombo National Hospital",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T09:45:42.525413+05:30"
-    },
-    {
-      "url_hash": "17e0da6cc42ff2c7",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTGNoV2JvZk1WSDJXdWpob1ZPbGJxa0lOTGQ0dDBnYmxpd0NJeHU3RXR2MVJnNTg1TUJObG5ScjluTkRfSGQ4eWc4eXlhdEI5R3RjOEdPeUJiY1FEMkRZSjdoeVpNYWRzUENHSHNZYTctS29mUGZ5c05fOTJwdDNsYVNIMHpBZ0d2bGhKbzA0TUpoT0Eta2dOag",
-      "title": "MAC Holdings celebrates 30 years of business excellence",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T09:45:42.537566+05:30"
-    },
-    {
-      "url_hash": "cb6036114e187923",
-      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T09:45:42.549321+05:30"
-    },
-    {
-      "url_hash": "035af1ceedc80480",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHNLcmNfMnlqb19FV0JDMjJ4ZXBEMmRtZkJOVHJCLTZ4US05ZzNUakkzUEpVV2o5ZTFnN2pjZ0I5U0pwVllQdmNlVURPWDB3ejg3cWpoc091N2ZSaU5PTmh1TnFFLXRPWWV5WnNCMmZVc00tWWhuVXZxaFVvYUxRZ1ZWb1AyUWp5NUF1RGxWOWJOcXJpcTZ2UW1VWE5BbjV2ZEdsbFZXZjRYTTZ0UmluY1ZsS0owMk9zNExqQllhVzJXV3JrLWF5cWFPd24xWHpOaDlCc0Y2aHIzdw",
-      "title": "New model for FDIs: Capital Metals, Ambeon and Myland put capital markets at heart of mineral development",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T09:45:42.561193+05:30"
-    },
-    {
-      "url_hash": "115a13dfa8d16d2f",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqXzhJTThRa1I0N3A4dkFwdWFJcmJMaHFRNkEwc0dJVllOS2p3LWZzV29nX0hlaVdQb1lVcFE0a3FqNGxOZXBB",
-      "title": "Yoshitha Rajapaksa had no legitimate income to purchase Rs. 38 million worth of land, court told",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T09:45:54.862937+05:30",
-      "card_headline": "රුපියල් මිලියන 38ක ඉඩමක් මිලදී ගැනීමට යෝෂිත රාජපක්ෂට නීත්‍යානුකූල ආදායමක් නොමැති බව අධිකරණයට කියයි"
-    },
-    {
-      "url_hash": "2b1f6e30d0bdfe42",
-      "url": "https://dailynews.lk/2026/12/17/local/1057792/kandy-and-jaffna-metro-bus-services-set-to-begin-in-2027",
-      "title": "Kandy and Jaffna Metro Bus services set to begin in 2027",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-17T09:46:04.462595+05:30",
-      "card_headline": "මහනුවර සහ යාපනය නගරවල මෙට්‍රෝ බස් සේවය 2027 වසරේදී ආරම්භ කෙරේ"
-    },
-    {
-      "url_hash": "d9e7502f4dda3076",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTlI0T1owNklnYVR5cGxiRVVtV0ZjQWxJcV9nbExINkZvRFVxd0d0QUJZVTV2a2liUm5OODYxSTVUTU1RcVVGRGtHLTVaWE1PaFBpVlFLeE9FOGYxa0FpbE9CRmh1dVZwZzV0TzN4eU9VTjBEazFWbUdwQ0RDMzE3UlRSWEkzdnB1c1hfM3ZKTjJORmxLMldIVWRHc1h5MnZyTlE",
-      "title": "Local Authority - Dehiwala-Mt.Lavinia Municipal Council",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T10:00:48.695476+05:30"
-    },
-    {
-      "url_hash": "1d5a6a9e16262475",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQXZMLWVkdG9ScUZ4UGFwWXRqNUlwRm9sbWs5LS1wMUFOblpuN0h4Y25uakJ1YzZHNS1pOUZwTnU1d2ozSXJnUnYyU055U1M0VWVXd0tDNlJoYnpMN0FndC1Hcm1nUmFUY3Voemo5TS1ZR2wzdE5zQzlQZ1R1QmpFeUYyRlJUUEFvVXEzdUdLcWo5S1lwdnpHRkJmMGs",
-      "title": "District Results - Matara",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T10:00:48.711551+05:30"
-    },
-    {
-      "url_hash": "872fbf0bf701447a",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CSXhSZ1gxUDJDTzhnU1lRU1RJLW5NMk9ybVpTdHZsdEZ1Smp3MWhiSk5YSGlCZk9nUFJOZEZ0NGFSVS0tUmNN",
-      "title": "‘Avengers Doomsday’ becomes lowest rated Marvel MCU movie on Rotten Tomatoes",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T10:15:52.737029+05:30"
-    },
-    {
-      "url_hash": "d4a6649480d60c3b",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFdLekFnVzJrNTA3RlVCak1XVGtfN2Y0aXY4a1NVMDRIT0hRT0Ruc3JyNmRHMG9sY1hGWWxsWm9Na2hkLXZheHZ1cWIyM2V3YUllMWt1QUR3VEk3NW9ZSEdNRnZDdXBCVWhndlREdF9IY0EtS2pobkNWZVJNWi1rZHlVM3d2ZDhlR21WZDQ4SFZoenNZRnpGRERvcFBOOF93aWlqbl9nZw",
-      "title": "Rains continue to lash Sri Lanka as south-west monsoon established over island",
-      "source_name": "News On AIR",
-      "seen_at": "2026-12-17T10:15:52.756113+05:30"
-    },
-    {
-      "url_hash": "dca18b0d8af4454f",
-      "url": "https://www.newswire.lk/2026/12/17/rs-1-48-billion-project-launched-to-ease-traffic-congestion-in-eheliyagoda",
-      "title": "Rs. 1.48 billion project launched to ease traffic congestion in Eheliyagoda",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T10:16:08.467764+05:30",
-      "card_headline": "ප්‍රතිස්ථාපන කටයුතු ඇරඹෙයි: ඇහැළියගොඩ රථවාහන තදබදය මඟහරවන්න රුපියල් බිලියන 1.48ක ව්‍යාපෘතියක්"
-    },
-    {
       "url_hash": "1f045db9a0ff7e94",
       "url": "https://hiru.lk/t20TZd",
       "title": "මධ්‍යම කඳුකරයේ භූ චලන ඇති වූයේ ඇයි? මහාචාර්ය අතුල සේනාරත්න හෙළි කරයි",
@@ -10969,6 +10889,83 @@
       "title": "Our Elephant in the room – Why we depart after learning",
       "source_name": "Daily FT",
       "seen_at": "2026-12-24T04:00:56.759389+05:30"
+    },
+    {
+      "url_hash": "54d7965d0820d454",
+      "url": "https://dailynews.lk/2026/12/24/breaking-news/1059093/boi-to-expedite-investment-approvals",
+      "title": "BOI to expedite investment approvals",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-24T05:00:49.909591+05:30"
+    },
+    {
+      "url_hash": "ca7fa17bc481ac63",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONkJGX3dieEotRVc0NkR5UmZpM0V0YTg2b1AwZTFhNkhkU3UxRHBCd1o5RWFLS0p6YnlHb2JJMU5faWY0NzB4d1pmRFhiU2xLWkxfR1FtMnVnVHdlTkZjYV9kZ2tSU1VzQi11bWd4d2lYLXY4bXhtWWExVkRoR1I1bUpnRFdiNnE4OEE",
+      "title": "Salt stored in coconut shells had about 73% fewer microplastics in Sri Lanka lab tests",
+      "source_name": "The Cool Down",
+      "seen_at": "2026-12-24T05:00:49.921412+05:30"
+    },
+    {
+      "url_hash": "40e0a83dc941418a",
+      "url": "http://island.lk/champika-decries-govt-s-misguided-policies-aggravating-energy-crisis",
+      "title": "Champika decries govt.’s ‘misguided policies’ aggravating energy crisis",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-24T05:00:49.932889+05:30"
+    },
+    {
+      "url_hash": "7a8626f11a43c947",
+      "url": "https://dailynews.lk/2026/12/24/local/1059100/special-security-measures-for-sri-pada-season",
+      "title": "Special security measures for Sri Pada season",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-24T05:00:49.944384+05:30"
+    },
+    {
+      "url_hash": "f5e94ed6392ee9e3",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM3pLTHE1cURpOXNSdTRQTERJdUdTS21YY3lZZTRTVUVVY0ZsdXcxaG1UZHRvV3FTSXBTT19oc2ctZy1sSGdQeTU2c1RKc0s3clB0YmNtMTlSRUpyWGowOVpUdkZZME1HcS14YUpsVGxqNzBmUUNIcXdwV2J4alRrWnJSX2R4UzZxNzdlNHBzSF9qTTFRMy1aZ3BBelZYV1VhY3BIOW9wOUhPb0Y4Q0FPVQ",
+      "title": "Cabinet approves three-year drive to revive Ceylon Cinnamon’s global edge",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T05:00:49.955620+05:30"
+    },
+    {
+      "url_hash": "9c68e13e7bd63faf",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3cxV19vcUJLay03Vm8tbVBWbGhfb2xlUVB3RkVKNFVOenpZSlBOWlNWWV9faFZHZk5hak1Td1BTRjA4NVYzQm5SUnJmUnlSX3ZNeFlDNENUMFBTaXFVVU5RLUdBTVVHbkpvNV9kX1ZlZWpUWkN1Zldfc2ZOZlVPcGRfS3MzVGlMR0FNWlNaUnp6RXFDelBiR0tvcVBVSHl4RUE",
+      "title": "Sri Lanka thanks Pakistan for defence support as security ties deepen",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-24T05:00:49.966573+05:30"
+    },
+    {
+      "url_hash": "c0208a2fa3e5b674",
+      "url": "http://island.lk/french-airline-launches-services-to-sl",
+      "title": "French airline launches services to SL",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-24T05:00:49.978927+05:30"
+    },
+    {
+      "url_hash": "73561aa590df874f",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkh2dm1BV2UzRmFzVE1NS2liMTdXY1E0ZUVkcVJaU3BWa1oxQXU1ZUFzcjBBeE1DNnQ4WVA1NnZWbkV1UFdtUjNhN196bDVDSVRyNlpZYjdZQnhmWXg2Vm10bThsUmc4VFZxS2hoQmFyNGpVaTZzUWN6eE8xS192cEw5QS11Sms",
+      "title": "LAUGFS Gas confirms sufficient LPG supplies",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T05:00:49.990201+05:30"
+    },
+    {
+      "url_hash": "c732c3725225088e",
+      "url": "http://island.lk/oil-inflation-and-rising-living-costs",
+      "title": "Oil, inflation and rising living costs",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-24T05:00:50.001541+05:30"
+    },
+    {
+      "url_hash": "3a867270d6958a97",
+      "url": "http://island.lk/international-human-rights-day-meets-with-near-global-silence",
+      "title": "International Human Rights Day meets with near global silence",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-24T05:00:50.013495+05:30"
+    },
+    {
+      "url_hash": "4a6ff03b81436d2a",
+      "url": "http://island.lk/opportunity-and-a-language-to-share-it-in",
+      "title": "Opportunity, and a language to share it in",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-24T05:00:50.024898+05:30"
     }
   ]
 }
