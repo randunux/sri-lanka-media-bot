@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5f687bbbdc1f565a",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHFiRW1vWnp6ZWNkd3lXa1FiZHl6cVlZdFdjaXEzclhWVlRpM21MMDIteWRPOWlJNXFEM3RlTVAybzBfaUpFdUNTLXVYM2hTdERjeXQ1c2luSmROc185cTNFN1FiRFFFcGdOR1Z3NVhzaDVfTjZKYmV0ZUtpcWlPbEg1YjVnQWhlcFBsSU5CS0Q",
-      "title": "Vehicle registrations slump to 15-month low in Nov.",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:01:41.088124+05:30",
-      "card_headline": "ප්‍රතිපත්තිමය වෙනස්කම් හමුවේ නොවැම්බර් මස වාහන ලියාපදිංචිය මාස 15ක පහළම අගයකට"
-    },
-    {
       "url_hash": "ec66be5eae266e4e",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUHZjd3pnX01PVDZEeHpEdVI5MF8tV1dMR01SQ1E0Vy1tWEU3UGtUdG53eU5BLXE2S0owYUZBTmRleEZQbnRUbkxGWmZGSVRIR1p3ZHUweEVONDV6MGlod0otLUFOWXJUTWs5QnVDQVNtQWd0cXRwUnhmZFZXOEJSZXplY0FXeEs0aDlScDhnd2JZZ0VuVndLdGpMX05jREZjTGVJd3BiY29LVnp6SXBOWnJwUTRsSG1fa1FZSzF6YnlRRnZocDNCMWNtY2Q1VlRVVEJMcXl6RXlFWWM",
       "title": "MAS Holdings strongly rejects claims of a shift to Tamil Nadu, reiterates continued commitment to Sri Lanka",
@@ -10985,6 +10977,13 @@
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "source_name": "BBC World News",
       "seen_at": "2026-12-23T20:17:03.288893+05:30"
+    },
+    {
+      "url_hash": "e02177a44f49c4b3",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOURLVnV2TzRlMlZ6LWdyRVN3aGNyaEhDOUVLbGZqY2NXNVBfa1JUUi0tUXNjZ3VtOFhqdUtVeWZUOG1JY1ktTGJqSFBXSUpXaEZJQ0RHTEdwSVVDUVRZQUZYNzhWdFhsSVVOdG51ZDJrbkpOR0RHN1FWTTRnUlhjQ1d4dkJLT19ENUkwREoybw",
+      "title": "Remember the seafarers this Christmas",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-23T20:31:10.537951+05:30"
     }
   ]
 }
