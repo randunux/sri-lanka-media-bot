@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "28cd578fb5a7548d",
-      "url": "https://hiru.lk/2Xd8bP",
-      "title": "කොළඹ කොටුව සහ රඹුක්කන අතර දුම්රිය දෙකක් නැවත ධාවනයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T19:16:32.415188+05:30"
-    },
-    {
-      "url_hash": "f28557b2a1784e74",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMDBKVEdvRWhOTjUtYTZJcmFpYVJFODduZm5NZlFHVWN6LVFELVM5U2h1UElJVHJRdzE2NldHeF9hRnd6eWg2SGpTWDVsUWFUN1hKX3QxUnQ5ZkFWcWdYcGQ4b3NrX2FrTHBqV3IwVTUwandDWTByN2hQRjktd1htcFJDSDZOYnB6WXJ2cWg3eDZuMXRKb2tEd2RDR1lmODlBZzY2ZFM0Xzh5dw",
-      "title": "Sri Lanka's growth slows to three-year low as fishing and rice output slump",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-16T19:17:00.147069+05:30",
-      "card_headline": "මසුන් ඇල්ලීම හා බොරතෙල් හා මස් නිෂ්පාදන අඩුවීමෙන් ආර්ථික වර්ධනය වසර 3ක අවමයකට"
-    },
-    {
-      "url_hash": "fea0c516040d3c11",
-      "url": "https://www.newswire.lk/2026/12/16/ratmalana-airport-targeted-for-international-level-development",
-      "title": "Ratmalana Airport targeted for international-level development",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T19:17:14.043944+05:30",
-      "card_headline": "ජාත්‍යන්තර ප්‍රමිතියට සංවර්ධනය කරන රත්මලාන ගුවන්තොටුපළ සඳහා රුපියල් බිලියන 6ක මුදලක්"
-    },
-    {
       "url_hash": "816d19d36cea4810",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uZlQzcS14YVVIWWhpR1Faai1IejZTc2JvTlpVRUhic0RwVzMwaDY3OUNkN01SSWdDM0JfcFdSRUkzbUxJTDZF",
       "title": "CBSL Governor calls for forward-looking policies to tackle global economic risks",
@@ -10971,6 +10948,28 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-23T09:01:32.681022+05:30",
       "card_headline": "ඉන්දියාව සමඟ සාකච්ඡා කරන්නේ ආයෝජන සහ වෙළඳපොළ ප්‍රවේශය ගැන පමණයි"
+    },
+    {
+      "url_hash": "66daff827c15c3f8",
+      "url": "https://hiru.lk/jT7qYs",
+      "title": "කලගෙඩිහේන – වේයන්ගොඩ මාර්ගයේ යන අයට විශේෂ දැනුම්දීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T09:16:13.683502+05:30"
+    },
+    {
+      "url_hash": "7bb5fd1d88dcb545",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV3ZkX3pvVXNnOUx6Z0l0RDhrTmEwYi1xOWlkcXdtM0M2ME1rOUdJRWdGNEZSODVNNklnZGZOcUxiLVg3MklCLVRfX2NJNHk2Zm1GWFRYUGFUN3BZZkZMY3ZoODFHdkdiN2REV2JsMkxPOVNYTFZmMF9tR3RTbjRkWTlkcnFqQU9qTGNNaW42N256VF8zaDE2WHhiZTU4YzBXWUpqbDMtczdrSGhtSWhOem5kZFo4eGRnLUg2WlRRbi1wWnREZnc",
+      "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 21.12.2026 midnight)",
+      "source_name": "ReliefWeb",
+      "seen_at": "2026-12-23T09:16:15.207257+05:30"
+    },
+    {
+      "url_hash": "04022836b3ffa2c6",
+      "url": "https://www.newswire.lk/2026/12/23/weather-today-showers-expected-in-several-provinces-and-districts",
+      "title": "Weather today: Showers expected in several provinces and districts",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T09:16:30.036610+05:30",
+      "card_headline": "ඌව සහ නැගෙනහිරට වැසි: දිස්ත්‍රික්ක කිහිපයකට දහවල් කාලයෙන් පසු ගිගුරුම් සහිත වැසි"
     }
   ]
 }
