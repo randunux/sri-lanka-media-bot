@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "270a645d61af44e3",
-      "url": "https://hiru.lk/k8wP9P",
-      "title": "අලුත්වැඩියා කරමින් තිබූ නොරොච්චෝලේ සුළං බලාගාරයක් කඩා වැටෙයි: සේවකයින් තිදෙනෙක් මුදා ගැනේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-16T19:01:08.688926+05:30"
-    },
-    {
-      "url_hash": "2884bb3c5d6a3e5f",
-      "url": "https://www.newswire.lk/2026/12/16/tangalle-high-court-sentences-five-men-to-death-over-2014-murder",
-      "title": "Tangalle High Court sentences five men to death over 2014 murder",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T19:01:08.718211+05:30"
-    },
-    {
       "url_hash": "26dc43e96855ad7e",
       "url": "https://dailynews.lk/2026/12/16/local/1057606/sri-lanka-promotes-mice-tourism-at-global-congress-2026-in-moscow",
       "title": "Sri Lanka promotes MICE tourism at global congress 2026 in Moscow",
@@ -10969,6 +10955,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-23T07:57:14.860938+05:30",
       "card_headline": "හොලිවුඩ් සිනමාවේ පුරාවෘත්තයක් වූ ප්‍රවීණ නළු Clint Eastwood අභාවප්‍රාප්ත වෙයි"
+    },
+    {
+      "url_hash": "37eec79cba60e3ce",
+      "url": "https://hiru.lk/BJy8bn",
+      "title": "ඉරානය සම්බන්ධයෙන් ක්ෂණික ක්‍රියාමාර්ග ගැනීමට සැලසුමක් නැහැ - ට්‍රම්ප්ගෙන් ප්‍රකාශයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T08:00:50.587874+05:30"
+    },
+    {
+      "url_hash": "8fe3609aa8809b0d",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5zVFFxWEZwcmtkUXJQSnkzUjNGbUVhTDRQa1M1SmtCaUFaUDU1Qm95SE9FQUZkOF82TnVkNGNrLWdJNFZEU3ZN",
+      "title": "Russian and British nationals rescued in drowning incidents at Hikkaduwa",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T08:01:04.576020+05:30",
+      "card_headline": "හිකුඩුව මුහුදේ දිය නෑමට ගිය රුසියානු සහ බ්‍රිතාන්‍ය ජාතිකයින් දෙදෙනෙක් ජීවිත ගලවාගැනීමේ නිලධාරීන් විසින් බේරා ගනියි"
     }
   ]
 }
