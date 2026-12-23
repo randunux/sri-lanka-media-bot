@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "addbf79f3bb2baa8",
-      "url": "https://www.newswire.lk/2026/12/17/sri-lanka-targets-first-electric-train-by-2029-under-rs-600-billion-project",
-      "title": "Sri Lanka targets first electric train by 2029 under Rs. 600 billion project",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T06:01:07.002217+05:30",
-      "card_headline": "රුපියල් බිලියන 600ක වියදමින් රටේ පළමු විදුලි දුම්රිය 2029 වන විට ක්‍රියාත්මක කරන බව නියෝජ්‍ය ඇමති කියයි"
-    },
-    {
       "url_hash": "73d73112c83710ad",
       "url": "http://island.lk/lanka-seeks-indias-help-to-bring-back-wanted-underworld-figures-operating-from-there",
       "title": "Lanka seeks India’s help to bring back wanted underworld figures operating from there",
@@ -10986,6 +10978,14 @@
       "title": "ගෑස් හිඟයක් නැහැ - ලාෆ්ස් ගෑස් සමාගමෙන් නිවේදනයක්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-23T19:45:56.303127+05:30"
+    },
+    {
+      "url_hash": "945fc4c368e0c2a4",
+      "url": "https://www.newswire.lk/2026/12/23/safety-study-warns-anthropic-may-struggle-to-control-rogue-ai-agents",
+      "title": "Safety study warns Anthropic may struggle to control rogue AI agents",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T20:02:19.859428+05:30",
+      "card_headline": "Anthropic සමාගමේ AI පද්ධතිවල පාලනය ගිලිහීයාමේ අවදානමක් ඇති බවට අනතුරු ඇඟවීමක්"
     }
   ]
 }
