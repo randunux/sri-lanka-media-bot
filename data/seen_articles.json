@@ -1,58 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e1685bc925c70209",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWY4QnpXT3FlLTNfRmMyN1RrcE41dUx0bHNZSVZETXNiTEh1VnJZQi04WHdaLV9qcHVRMGVwOFdRclV2ZFJZQUVGS1VLeFdTOFc0dlJvcEQxVUNNVEZaZ1JCYkhaTDJwZThxRkhMNUtvVGhld2QtbzZ6aVlHTGhDSzNIZW81cVhCNkpKcW4yb1B6elhCS1BLREdQcl9WclVhVm1J",
-      "title": "Algama and Abhayaratne maintain leads at Prima Sunrise Junior Golf",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:15:52.195587+05:30"
-    },
-    {
-      "url_hash": "6ff3f4b466bec4fb",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXpuVWRmTURDUUJTbXVvRnBQNFhQNV9qeE1oTmFGUkgxb0FlbW50YlU1Ml95d3B3dDJwRUlncUZGTlhvVXZUNmtuVHBpblZETTUzX3dHODBUT1l3Q0lBYlFZbm9GdHk3QkpaNWFreXZLTkVvbGJQc1hxUkFDdFdIZjk1bW4xdEFKYlEyZFFnSXZSbXBFOHBYRg",
-      "title": "Winners don’t do different things; they do things differently",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:15:52.213085+05:30"
-    },
-    {
-      "url_hash": "bb429f6a3e6171dd",
-      "url": "http://island.lk/new-anti-terrorism-law-dominates-harshanas-meet-with-eu-ambassador",
-      "title": "New anti-terrorism law dominates Harshana’s meet with EU Ambassador",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T06:16:05.923862+05:30",
-      "card_headline": "ත්‍රස්ත විරෝධී නව පනත් කෙටුම්පත ගැන යුරෝපා සංගමයේ තානාපතිවරිය සමඟ අධිකරණ ඇමති සාකච්ඡා කරයි"
-    },
-    {
-      "url_hash": "2c3d688bf1fe3082",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnlPX0Etc3FLeUpxTG1nVWdkVjFJUlhKVnl3dmpmNmFzbTB2eUVsdTYxNnBteHlJS0UwOXZfWUpQYkYtTklFX3hhT2p2Wk1kck0welRvMG1KVkR0QXJzdnRMZUhsU291M0x2Y0F1aEZXU2hoWGtQcVJ1OEkwLXJjSlNZSnJHbkZjMjBTMzl1eE9QOHVzUWNCazJFOTY",
-      "title": "PMAC to file bribery complaint over Immigration data breach",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:16:16.889879+05:30",
-      "card_headline": "ආගමන දත්ත දෝෂය ගැන චෝදනා එල්ල කරමින් PMAC මගින් අල්ලස් කොමිසමට පැමිණිල්ලක්"
-    },
-    {
-      "url_hash": "f426b4a19e36fd59",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU1JuMm1kMk41Si1DNWpZb1hSYkZUY1Y0Tk5JZE1OTXU2dHI1Wlo2Uzk3SzlOOUFxMjhfaDZySGZHQ2xodkxwdENsSFZ4bGpQd2lOcDlNTmZrUXdTemZBTi04Zm4yNmg5c1plSlMyS0NJX2tYczlzeHlBZmhIY1ZONGFvVkFNM3pfTUNj",
-      "title": "Vietjet launches Colombo–Maldives service",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:16:28.447911+05:30",
-      "card_headline": "කොළඹ සිට මාලදිවයින දක්වා ගුවන් ගමන් ආරම්භ කරයි"
-    },
-    {
-      "url_hash": "e6f165f71f918e1b",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmhyaFZzcHVBUlBTNWFWX1dfNENVTzZ2YTdmZ0VuNE1tem1qVnBYLTJOOWhwRjkwdS10SzJJdncyMEFFQ1JiUWVVTnM1OWF4YVRaTllFT0Z4XzZGZGpQSERBRGFCc2x6bFhmUEh6MW16MV90NzNGMUdBLVM5MnkybnBwMjZMNld2azFZOF9Kd2I5YnE1eldDOVNDemNLa3lhSzdB",
-      "title": "Sri Lanka-India tourism ties on show at Bengaluru Roadshow",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:30:57.650060+05:30"
-    },
-    {
-      "url_hash": "e81ee450bfb74a81",
-      "url": "https://hiru.lk/Byd4X4",
-      "title": "ප්‍රදේශ කිහිපයකට අද දිනයේත් වැසි හෝ ගිගුරුම් සහිත වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T06:30:57.669175+05:30"
-    },
-    {
       "url_hash": "bd517d59834859e5",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3VpWHllSTFKTDRWU0xxQkp0ZDdnTW5LSTRvdUcxRnlMVThud1B6bThvSXFEWl9ySTJ6Yk15ZXRtVGIxTEdQMGwta2EtbGdKajZpVXA1ZXhUS3Z0S0owNkxSdEcybVNmODNiWWhERXVib1hHY2VncXJGNlU3YkhxVEY4TWZxQmU1WS12ZkVETzN2VTd3MjM3YnpBZw",
       "title": "Standard Capital to buy 74% of Laugfs Leisure for Rs. 50 m",
@@ -10984,6 +10932,55 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-23T21:05:18.485758+05:30",
       "card_headline": "WHO දකුණු ආසියානු කලාපීය අධ්‍යක්ෂ ධූරයට දොස්තර අනිල් ජාසිංහ තරග වදියි"
+    },
+    {
+      "url_hash": "81629b44ba8969fc",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pRHY0NUk5RVhDRC0xLXNFVGNiczN4YjJXLUtpMVZQWWdhbkEzekFyRlU3MDM4bk9nb2JxRmE2X1BhMUlxZmZ3",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T21:30:58.817724+05:30"
+    },
+    {
+      "url_hash": "5f9665a6f14b67a9",
+      "url": "http://island.lk/two-hundred-and-seventy-six-276-recruits-of-266th-intake-join-naval-service",
+      "title": "Two hundred and seventy-six (276) recruits of 266th Intake join naval service",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-23T21:30:58.832418+05:30"
+    },
+    {
+      "url_hash": "39f879d53a526b2a",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-23T21:30:58.846453+05:30"
+    },
+    {
+      "url_hash": "13cc85795699d4d8",
+      "url": "http://island.lk/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban",
+      "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-23T21:30:58.860491+05:30"
+    },
+    {
+      "url_hash": "4c34bb9eb728208f",
+      "url": "http://island.lk/maradona-fans-relive-argentina-icons-death-as-doctors-sentenced-to-prison",
+      "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-23T21:30:58.874604+05:30"
+    },
+    {
+      "url_hash": "8c53dc709d6bd68f",
+      "url": "http://island.lk/every-child-should-have-equal-opportunities-to-participate-in-sports-pm",
+      "title": "Every child should have equal opportunities to participate in sports – PM",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-23T21:30:58.888802+05:30"
+    },
+    {
+      "url_hash": "e5971ab5ba0e2666",
+      "url": "http://island.lk/root-robinson-go-top-of-test-rankings-after-johannesburg-triumph",
+      "title": "Root, Robinson go top of Test rankings after Johannesburg triumph",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-23T21:30:58.903041+05:30"
     }
   ]
 }
