@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bcdb7c4732ca9734",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdFdlNDlweS1ORnhQRDVOaF8yZk9fa2JuaFZXREZHMTEtY0ppaWJZTWNIN3RnTnloc0dldVFRMms3el9iWjR6TkJlZkl2dVRRNUREb1Q5SUtCb1c0ZklkSVpXYlRYUEYxYm52aEZnUXYwNjllWHYxcDhVaEhzSmtzN0VaN0ROZk43YUFWNk43VzBQNENxTlltVExJcERyWlYwNjFlcnNzblR6VWFfTDkybXplMTljWE91amhudGdGS1RKRFlFdUpMRkFFVTRuTnZYRG9jTWhBT3R1T055bnc",
-      "title": "Home Lands crowned ‘Best Developer – Sri Lanka’ for record fourth year at PropertyGuru Asia Property Awards 2026",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:00:46.139100+05:30"
-    },
-    {
-      "url_hash": "b2399f4de876177e",
-      "url": "http://island.lk/no-transformation-without-integrity-defeating-corruption-to-secure-unity-and-national-security",
-      "title": "No transformation without integrity: Defeating corruption to secure unity and national security",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T06:00:46.152205+05:30"
-    },
-    {
-      "url_hash": "813b59b8f06c1149",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNjI4R1RpMloxYXktSGJrVkROMTRxWDAtVlVwZmVKOGl0eUYzQU9TUDh4NThLelo2ZDZqemp6by1qeWRaM2dIQ0FwNUhMaDVOdGI0a21FRjVuTGR3NkZqQURXd1FQd09wZk9KeWE0ZjZUWGktM0xBSDA0LUYxXzF4ZmR2eGdxbldCeFJUa3JoVGFwU0ZmYnVzWUZobmkySkRDLXA5QzM2RnJRTXVaS180amlDelJCN25DNUQyTlhMY1VpOTdINnFJQXRHUl9Hdw",
-      "title": "IRCSL strengthens policyholder protection through greater transparency in motor insurance premia",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:00:46.167055+05:30"
-    },
-    {
       "url_hash": "a191de12294bb2da",
       "url": "http://island.lk/boosting-reserves-taming-inflation",
       "title": "Boosting reserves, taming inflation",
@@ -10982,6 +10961,28 @@
       "source_name": "Howl.link",
       "seen_at": "2026-12-23T19:02:05.363236+05:30",
       "card_headline": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර කිලෝමීටර් 30ක පාලම ඉදිකිරීමේ යෝජනාව යළි අවධානයට"
+    },
+    {
+      "url_hash": "4c0d0787996cbc33",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MRUJ5LXNJUExBajNBSVJYZTZNRllsVTZvaEYxbmUwWkQ4VXZnckhqQUtkTEhhY244Rll3dXMxN0VjR3VjYnZj",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T19:15:56.744749+05:30"
+    },
+    {
+      "url_hash": "5125544163a2f838",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVhxdFE0Tk9kNnFZSWg2RVBXX3BhQ0tIdTNxV2ZTT1ZONlZRb0J3NjY4SDBsbVk2aDFvd1RWa1hHSDhObG1rNU5obEZKTjV3MWdwaG4tXzUtMjl4Z2VpUFZ6LTVGQ1ZXdG4ya3ZNQWtsRF80dFBRWDZrcHVLb3F1d0YwejFfLVJVY0lHUEJkVlFPT2o1OXNDMi10aDlEb21NSG0tSlc1YzY3aU4wZFE3UjdR",
+      "title": "Shashi Tharoor-led panel backs India-Lanka bridge across Palk Strait",
+      "source_name": "The Federal",
+      "seen_at": "2026-12-23T19:15:56.761930+05:30"
+    },
+    {
+      "url_hash": "742d6e41dc5bf54a",
+      "url": "https://www.newswire.lk/2026/12/23/indias-naman-dhir-fined-over-kamindu-mendis-incident",
+      "title": "India’s Naman Dhir fined over Kamindu Mendis incident",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T19:16:21.720118+05:30",
+      "card_headline": "කමිඳු මෙන්ඩිස්ට නොමනා ලෙස හැසිරුණු Naman Dhirට තරග ගාස්තුවෙන් 15%ක දඩයක්"
     }
   ]
 }
