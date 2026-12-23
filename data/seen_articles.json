@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "31434add504df619",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MNkJhc1lGM1NpaDVYY3FoZzVzaXNiNkM5eGZDTUpsb25hMDVHc0FpaEcwRlhDVkhQRXBQWVBmZDQyaVdXOVZj",
-      "title": "Brent crude oil price hovers near $84 amid supply concerns",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T19:01:08.563388+05:30"
-    },
-    {
       "url_hash": "1a7c766d33d730ad",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JdHczT2tJSE41OVdzTE1TNlJHY1NPMzExYWlBS2ZkRk85dkZLbExfcTVrMG5RSUZIb0lCQVEtTlRnd2pFNElr",
       "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
@@ -10966,6 +10959,13 @@
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-23T06:03:14.781423+05:30",
       "card_headline": "ත්‍රස්ත ලැයිස්තුවේ දිගටම: දෙමළ ඩයස්පෝරා සංවිධාන සම්බන්ධයෙන් ආරක්ෂක අමාත්‍යාංශය ගත් තීරණය හෙළිවෙයි"
+    },
+    {
+      "url_hash": "8a91bafb5e3749c2",
+      "url": "https://hiru.lk/cLDq9N",
+      "title": "සීතල උඳුවප් සුළඟ හමන්නේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T06:45:56.270320+05:30"
     }
   ]
 }
