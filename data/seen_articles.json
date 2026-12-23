@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bd517d59834859e5",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3VpWHllSTFKTDRWU0xxQkp0ZDdnTW5LSTRvdUcxRnlMVThud1B6bThvSXFEWl9ySTJ6Yk15ZXRtVGIxTEdQMGwta2EtbGdKajZpVXA1ZXhUS3Z0S0owNkxSdEcybVNmODNiWWhERXVib1hHY2VncXJGNlU3YkhxVEY4TWZxQmU1WS12ZkVETzN2VTd3MjM3YnpBZw",
-      "title": "Standard Capital to buy 74% of Laugfs Leisure for Rs. 50 m",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:32:15.291112+05:30",
-      "card_headline": "Laugfs Leisure හි 74%ක කොටස් රුපියල් මිලියන 50කට Standard Capital මිලදී ගනියි"
-    },
-    {
-      "url_hash": "725071a45424ad6c",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbFFYeXNOajhwWWYxcl9uLWN0dnV0Tk8yNUhleXJhbGNmWHRrUWxYSUU1VVAybUJlTkFQQ05uMnRTZGZuN2ZIOE1pTHE0Q0Y0eUR2cUhvUzdlaVNpWW1Hc05hNFlBRUxzeHpXS2tCanlEWk5xMkRrOTk4WXM2WUJmUG1vTDJVc0xsWC1Qb3NJVzBaWk4xVmZqX1lmSWJZQQ",
-      "title": "Muslims and Tamils protest proposed anti-terrorism law in Sri Lanka",
-      "source_name": "Muslim Network TV",
-      "seen_at": "2026-12-17T06:46:08.440392+05:30",
-      "card_headline": "ප්‍රතිපාදනවලට එරෙහිව මුස්ලිම් සහ දෙමළ ප්‍රජාව නව ත්‍රස්ත විරෝධී පනතට විරෝධය පළ කරති"
-    },
-    {
       "url_hash": "34fe769b6f070f26",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yWHVjdWFwM1IxYk9sTGtyQ2MxSUhSaDhxdTkyUWIzdV9rVnFiR2ZGODRVelB5a3NKN0lvbnltSGFLandRYXp0RlpIV0Vja29aYkVWTEhnZU5TY3l3eXkyNnJhZ1ZOMGc4NjBGaTlJZDd0NnRkOTU5SA",
       "title": "Annual Honorary Consuls Dinner",
@@ -10981,6 +10965,21 @@
       "title": "Root, Robinson go top of Test rankings after Johannesburg triumph",
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-23T21:30:58.903041+05:30"
+    },
+    {
+      "url_hash": "bc81b79a27976e6d",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUg4XzJ2RHlTbkVycFF6RGFiOFZDZnF3QjZIM2dhMlIyN3RHWElmMmRBa21TWXE5TkJZLTBHQ3A0cDRyVE9nSV8xMXV6TDJkdFc4eWVmRnBlQ2Q1LTJ1NGVPSDhYWVNMNVhoemVfczNmSnV0VGpCRmh3QWMxMEJyOTNsbzJuNWxublNVVXZobEhvdWJSQ0hGdjBsSlFieE9UWENxb3NlUUpRQQ",
+      "title": "PM Shehbaz urges Sri Lanka to boost bilateral investment, joint ventures",
+      "source_name": "The Nation (Pakistan )",
+      "seen_at": "2026-12-23T22:02:02.629453+05:30"
+    },
+    {
+      "url_hash": "0a461c91a4ded8bd",
+      "url": "https://www.newswire.lk/2026/12/23/sri-lanka-pakistan-agree-to-jointly-tackle-terrorism-drug-trafficking-and-cybercrime",
+      "title": "Sri Lanka, Pakistan agree to jointly tackle terrorism, drug trafficking and cybercrime",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T22:02:24.714958+05:30",
+      "card_headline": "ත්‍රස්තවාදය සහ මත්ද්‍රව්‍ය මර්දනයට ශ්‍රී ලංකාව සහ පාකිස්තානය ඒකාබද්ධ ක්‍රියාමාර්ගවලට"
     }
   ]
 }
