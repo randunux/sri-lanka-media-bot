@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4bc47d31b4580b09",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4yVTU2Yy1PUEtGSlVSRERTRU8zaFU0S3dHTVZtM1hpM2lHRE10Tm1pc18zREgwM2szQVdfMndHeElBSy1IcUlN",
-      "title": "Nearly 21 million people watched Fury v Joshua fight on Netflix",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T19:16:04.545023+05:30"
-    },
-    {
       "url_hash": "28cd578fb5a7548d",
       "url": "https://hiru.lk/2Xd8bP",
       "title": "කොළඹ කොටුව සහ රඹුක්කන අතර දුම්රිය දෙකක් නැවත ධාවනයට",
@@ -10970,6 +10963,14 @@
       "title": "Sri Lanka Expo 2027 builds strong national partnerships with 26 public and private sector organisations",
       "source_name": "Daily FT",
       "seen_at": "2026-12-23T08:45:55.476588+05:30"
+    },
+    {
+      "url_hash": "9ae1401988c91333",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTdRa3E4NjQ3VnY1RVQ0SmZjUjhhY1hpbUtuTTdNb1RfYXVSMEdMY2gwQ1JnbWxVdW1mVnlRRVItS3JDQ0ZFTzBkRDhoSmRkUVgtWEVGMGd2Ny1QZjk1SXQyeEs1LWpNSHFNZW9jRDJjOERWa1h0Um01N2p1cVlrSnVKQi1WTEFYY29QcWVXcFA5bjdBVzM4ZFk5eUJ3YmR2NHM0",
+      "title": "Govt. says India talks target investment, market access not ETCA",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-23T09:01:32.681022+05:30",
+      "card_headline": "ඉන්දියාව සමඟ සාකච්ඡා කරන්නේ ආයෝජන සහ වෙළඳපොළ ප්‍රවේශය ගැන පමණයි"
     }
   ]
 }
