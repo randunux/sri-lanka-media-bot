@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9ad7d41175ad3ca6",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42QmVXVHAzRkVfWGo1b2lHbnlWRjZ2bjlsc2JXS0lSQkNSZFJYLW51ZDdyXzdxcWc3a3g4Z0ZhOEk4VjlHLW9n",
-      "title": "Heavy showers expected in several parts of Sri Lanka; 50mm rainfall likely in some areas",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-16T19:16:04.528888+05:30"
-    },
-    {
       "url_hash": "4bc47d31b4580b09",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4yVTU2Yy1PUEtGSlVSRERTRU8zaFU0S3dHTVZtM1hpM2lHRE10Tm1pc18zREgwM2szQVdfMndHeElBSy1IcUlN",
       "title": "Nearly 21 million people watched Fury v Joshua fight on Netflix",
@@ -10970,6 +10963,13 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-23T08:36:11.926908+05:30",
       "card_headline": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර භූදේශපාලනික චෙස් ක්‍රීඩාවෙන් දිනන්නේ කවුද?"
+    },
+    {
+      "url_hash": "2dfd2af7f4b2dc69",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcVlvVS01UU52VUFaMnVST09oZHZscG9YZEVnXy1Ddmx0aEh3cWN4QUhJYzB1cHg2MWt5UGktYU83R2ZyRHB0cGl3dk5nN3lLamhIQmtNcTlhU1FidG1xVlNUemZoZEZfd2NkU2g3X1BfRW1FRjlJV3JWVVM0cFZibU1heFU2WjI4YktKOVdKcC0zME5qd1p0Rmw0NnMxa2x1dWJIZ28weG54V3RhaHNhRDNMM09id1kwVnlOejhSZlMyYUZ0MWwxX05xbnVNLVkyRTVSeUtadw",
+      "title": "Sri Lanka Expo 2027 builds strong national partnerships with 26 public and private sector organisations",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-23T08:45:55.476588+05:30"
     }
   ]
 }
