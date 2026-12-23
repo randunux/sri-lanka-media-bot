@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "34fe769b6f070f26",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yWHVjdWFwM1IxYk9sTGtyQ2MxSUhSaDhxdTkyUWIzdV9rVnFiR2ZGODRVelB5a3NKN0lvbnltSGFLandRYXp0RlpIV0Vja29aYkVWTEhnZU5TY3l3eXkyNnJhZ1ZOMGc4NjBGaTlJZDd0NnRkOTU5SA",
-      "title": "Annual Honorary Consuls Dinner",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T07:01:25.036416+05:30"
-    },
-    {
-      "url_hash": "fa29b5a6563a6220",
-      "url": "https://hiru.lk/Y3Rdk6",
-      "title": "සෞදියේ ජසාන් ප්‍රදේශයේ විදුලි බලාගාරයකට හූති සටන්කාමීන්ගෙන් ප්‍රහාර : විදුලි සැපයුමට බාධා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T07:01:25.049065+05:30"
-    },
-    {
       "url_hash": "5234b6a9f755f03e",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fSDl6X0FJeThVZzRTZmxGbWtKekxmUU51MUVyWG5VVXdKWmpQdWRHMk9MYXM4UE9oTzJVZ01NQk1FSTNnSWgw",
       "title": "89.3% of Sri Lankans support ‘Tobacco-Free Generation Policy’, survey finds",
@@ -10980,6 +10966,20 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-23T22:02:24.714958+05:30",
       "card_headline": "ත්‍රස්තවාදය සහ මත්ද්‍රව්‍ය මර්දනයට ශ්‍රී ලංකාව සහ පාකිස්තානය ඒකාබද්ධ ක්‍රියාමාර්ගවලට"
+    },
+    {
+      "url_hash": "5b9ae69f60441185",
+      "url": "http://island.lk/gazas-death-toll-hits-74962-as-israeli-attacks-continue-health-ministry",
+      "title": "Gaza’s death toll hits 74,962 as Israeli attacks continue: Health Ministry",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-23T22:30:50.618306+05:30"
+    },
+    {
+      "url_hash": "54904f86f05cc1dc",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUHFTUzIwV2hQQTJzNFpNZzNCeDFxYzFPV3Mwa29KWVdmR0VLUGFvclk3bWhLbkNtemxuY2YzY3BwdkVwbk1HaFd6R3N3dFlqZVBTRWRFampTVXpRNEg3cXdoMHhmbHphM01VTDRpdjhMS1hFT2MyQlhlbWdEajRpUFBNdDB0VUhhTWtpWHZvVmFfME1Cb1ZBRkJQMHNsM3ZRUlphSEh1ZXV1VHBpMmJBTWQyTTBFU0hRcDdoa2t0TVJGNnk5WVI2OFVGdWRlc2JkNXp2bU9TVXlucGtwTlIyZE02RU1uQ3FEa1lzV3ZKU2JyS1paaGZr",
+      "title": "PM Shehbaz reaffirms Pakistan’s strong commitment to further strengthening its longstanding and friendly relations with Sri Lanka",
+      "source_name": "sabahnews.net",
+      "seen_at": "2026-12-23T22:30:50.638012+05:30"
     }
   ]
 }
