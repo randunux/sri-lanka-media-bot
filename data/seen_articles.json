@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5d2480ccd63af396",
-      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro",
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-16T20:07:51.862387+05:30"
-    },
-    {
       "url_hash": "a22add7dd3ce979c",
       "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
       "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
@@ -10974,6 +10967,13 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-23T09:46:27.740966+05:30",
       "card_headline": "කොල්ලකෑමක් විමර්ශනය කිරීමේදී වොක්හෝට් වීදියෙන් ජීව උණ්ඩ 50ක් සොයාගනී"
+    },
+    {
+      "url_hash": "c880be3e2298da84",
+      "url": "https://hiru.lk/5HxYPt",
+      "title": "හික්කඩුව මුහුදේ ජීවිත දෙකක් අනූනවයෙන් බේරෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T10:00:55.882524+05:30"
     }
   ]
 }
