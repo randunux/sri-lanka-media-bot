@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8620792f60ffb99e",
-      "url": "https://www.newswire.lk/2026/12/16/south-africa-to-tour-sri-lanka-schedule-released",
-      "title": "South Africa to tour Sri Lanka : Schedule released",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-16T19:02:48.954196+05:30",
-      "card_headline": "ශ්‍රී ලංකාව සමඟ ටෙස්ට් තරග දෙකකට දකුණු අප්‍රිකානු කණ්ඩායම 2027දී මෙරටට"
-    },
-    {
-      "url_hash": "846d12654d8e8a77",
-      "url": "https://dailynews.lk/2026/12/16/uncategorized/1057609/indian-high-commission-spouses-group-donates-800000-rupees-to-lady-ridgeway-hospital",
-      "title": "Indian High Commission supports Lady Ridgeway Hospital",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-16T19:03:01.575360+05:30",
-      "card_headline": "රිදී රෝහලේ විශේෂ අවශ්‍යතා ඇති දරුවන්ට රුපියල් 800,000ක ආධාරයක් ඉන්දීය මහකොමසාරිස් කාර්යාලයෙන්"
-    },
-    {
       "url_hash": "9ad7d41175ad3ca6",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42QmVXVHAzRkVfWGo1b2lHbnlWRjZ2bjlsc2JXS0lSQkNSZFJYLW51ZDdyXzdxcWc3a3g4Z0ZhOEk4VjlHLW9n",
       "title": "Heavy showers expected in several parts of Sri Lanka; 50mm rainfall likely in some areas",
@@ -10971,6 +10955,21 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-23T08:16:17.820816+05:30",
       "card_headline": "බෙංගාල බොක්කේ අඩු පීඩන කලාපය තද අපිකාළගුණික තත්ත්වයක් දක්වා වර්ධනය වෙමින් පවතී"
+    },
+    {
+      "url_hash": "8ff6fa79803e7448",
+      "url": "https://hiru.lk/QSGs02",
+      "title": "හිරු සීල පාරමිතා වැඩසටහන අද ගම්පහ වාරණ රජමහා විහාරස්ථානයේදී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T08:30:50.365369+05:30"
+    },
+    {
+      "url_hash": "a5c94d4181275446",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oWDJJMTBraEIxdjJhd2VtVHhZUHc0Wl9YRC14cklCX2MwSlZPRHF0dzBoM205eGJoQ2VaZE8xNDJNcHZKdjhBamlyTmVPSGRxTXRQOTdqTjI1OFFPZ0dXdG1BdTBLcElJN2hxTjVCZ014dlh3bXgtZ05GWWZ2Um8",
+      "title": "India–Sri Lanka ties: Who wins chess game?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-23T08:36:11.926908+05:30",
+      "card_headline": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර භූදේශපාලනික චෙස් ක්‍රීඩාවෙන් දිනන්නේ කවුද?"
     }
   ]
 }
