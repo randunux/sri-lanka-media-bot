@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a191de12294bb2da",
-      "url": "http://island.lk/boosting-reserves-taming-inflation",
-      "title": "Boosting reserves, taming inflation",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T06:00:46.179349+05:30"
-    },
-    {
-      "url_hash": "6d1d08510525e3cf",
-      "url": "http://island.lk/cash-strapped-sri-lanka-thrown-off-balance-by-big-power-jostle-in-ior",
-      "title": "Cash-strapped Sri Lanka thrown off balance by big power jostle in IOR",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T06:00:46.191849+05:30"
-    },
-    {
-      "url_hash": "71c53b06ac2ce9b5",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQjVwbm55Zkd3b05wdmxiQ050cm00SThrLVNUM3JRVXZWZWlDaG9WV1RPLWN6UmZ2TU1XY2VkNThCanNVbFdVcTFfUFhrTEdnYjU1c29aXy0zMzlDN25YaThnVjhVdXpGdDd1MDZUNVdZOTBjYVdraUdOZjZKdmNIV21wQ3FWR0prR2t3MHdURnppaTRsVS1mLThyNVRoVjVGbHpDaWI0NTFjMGRVTTh6SDdyTXQxQkR5M1RMWnY4bHBaUkM2VGVWbE1KTERLMjAtR0ZaSWgtYnNPLWh3",
-      "title": "Nestlé’s Deepal Abeywickrema honoured with Leadership Excellence Award at 5th Bangladesh C-Suite Awards 2026",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:00:46.204328+05:30"
-    },
-    {
       "url_hash": "2b349de0e710e4b8",
       "url": "http://island.lk/richmond-in-seven-wickets-win-as-nimsara-shines",
       "title": "Richmond in seven-wickets win as Nimsara shines",
@@ -10983,6 +10962,30 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-23T19:16:21.720118+05:30",
       "card_headline": "කමිඳු මෙන්ඩිස්ට නොමනා ලෙස හැසිරුණු Naman Dhirට තරග ගාස්තුවෙන් 15%ක දඩයක්"
+    },
+    {
+      "url_hash": "b50e9b187710b3b3",
+      "url": "https://www.newswire.lk/2026/12/23/caa-seizes-over-80-tonnes-of-unfit-rice-and-lentils-in-peliyagoda",
+      "title": "CAA seizes over 80 tonnes of unfit rice and lentils in Peliyagoda",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T19:34:21.834519+05:30",
+      "card_headline": "පෑලියගොඩ ගබඩාවක් වටලා අපවිත්‍ර ධාන්‍ය ටොන් 80ක් CAA භාරයට"
+    },
+    {
+      "url_hash": "659779d77ebe0346",
+      "url": "https://hiru.lk/0T82r3",
+      "title": "නත්තල සහ 2027 නව වසර උදාව නිමිත්තෙන් කොළඹ නගරයේ සහ ගාලු මුවදොර අවට විශේෂ රථවාහන සැලැස්මක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-23T19:34:40.981838+05:30",
+      "card_headline": "නත්තල සහ නව වසර වෙනුවෙන් කොළඹ විශේෂ රථවාහන සැලැස්මක් ක්‍රියාත්මකයි"
+    },
+    {
+      "url_hash": "56c29a057e8d5cfd",
+      "url": "https://www.newswire.lk/2026/12/23/laugfs-gas-says-supplies-secured-until-end-of-january-2027",
+      "title": "Laugfs Gas says supplies secured until end of January 2027",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T19:35:01.086213+05:30",
+      "card_headline": "ජනවාරි අග දක්වා ගෑස් සැපයුම සුරක්ෂිතයි — Laugfs Gas සමාගමෙන් ප්‍රකාශයක්"
     }
   ]
 }
