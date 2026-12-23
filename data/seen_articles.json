@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "73d73112c83710ad",
-      "url": "http://island.lk/lanka-seeks-indias-help-to-bring-back-wanted-underworld-figures-operating-from-there",
-      "title": "Lanka seeks India’s help to bring back wanted underworld figures operating from there",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T06:01:17.929547+05:30",
-      "card_headline": "ඉන්දියාවේ සැඟව සිටින අපරාධකරුවන් පැලනි රෙමෝෂන් සහ කෙනිස්ටන් මෙරටට ගෙන්වා ගැනීමට ඉන්දීය සහය පතයි"
-    },
-    {
-      "url_hash": "eb3088da827e1e24",
-      "url": "http://island.lk/1000-mwh-battery-storage-programme-opens-new-chapter-in-grid-modernisation",
-      "title": "1,000 MWh battery storage programme opens new chapter in grid modernisation",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-17T06:01:31.115566+05:30",
-      "card_headline": "විදුලිබල පද්ධතිය නවීකරණයට බැටරි බලශක්ති ව්‍යාපෘති 25ක් කැබිනට් අනුමැතියෙන් ඇරඹෙයි"
-    },
-    {
       "url_hash": "5f687bbbdc1f565a",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHFiRW1vWnp6ZWNkd3lXa1FiZHl6cVlZdFdjaXEzclhWVlRpM21MMDIteWRPOWlJNXFEM3RlTVAybzBfaUpFdUNTLXVYM2hTdERjeXQ1c2luSmROc185cTNFN1FiRFFFcGdOR1Z3NVhzaDVfTjZKYmV0ZUtpcWlPbEg1YjVnQWhlcFBsSU5CS0Q",
       "title": "Vehicle registrations slump to 15-month low in Nov.",
@@ -10986,6 +10970,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-23T20:02:19.859428+05:30",
       "card_headline": "Anthropic සමාගමේ AI පද්ධතිවල පාලනය ගිලිහීයාමේ අවදානමක් ඇති බවට අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "8b0233fe1116af62",
+      "url": "https://www.newswire.lk/2026/12/23/pm-launches-housing-project-as-159-ditwah-hit-families-get-deeds-in-kegalle",
+      "title": "PM launches housing project as 159 Ditwah hit families get deeds in Kegalle",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T20:17:01.989885+05:30",
+      "card_headline": "Ditwah කුණාටුවෙන් අවතැන් පවුල් 159කට ඉඩම් ඔප්පු සහ නිවාස ආධාර පිරිනැමේ"
+    },
+    {
+      "url_hash": "4b44870a09e2f09f",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-23T20:17:03.288893+05:30"
     }
   ]
 }
