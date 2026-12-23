@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3991bd6d6eb627da",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1lGYkFscDhzaGxTQ19tcFZaTkp3ZVZsT21XZUcySlJ5amlSRzF3ZGR5TFJZZEY0d3VpUUtaalFCMXhPVU5SQ0h5MlpYR0M0Q3RWVFRqdzhEY3p3YVJWSlhzUjhwZ01Ld05QOVVoVlZuSjBENFRmSUt6c1pqRUQzdlk1d04wdm00ajNNWEFCcXFQR1k",
-      "title": "LOLC Group exits Seylan with Rs. 6.35 b stake sale",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-17T06:01:57.571595+05:30",
-      "card_headline": "සෙලාන් බැංකු කොටස් අලෙවියෙන් LOLC සමූහය ඉවතට: රුපියල් බිලියන 6.35ක දැවැන්ත කොටස් මාරුවක්"
-    },
-    {
-      "url_hash": "1b17a82e4c2e80b0",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hSWdSRnlWVDRaeWdZMzhSMHFhTFJLdF9DTlNjSHJYQzIxdU8xa3ZoSWJMUDZJOVNpMUJpTGJtazdMLXktRVNLQncxQWRBTnd6TWYtR2gzTWR2Y0lpTHNOclY4NkVCUk1ITVliR3IwYUo1SkFBZjZuWXFfcUd6VVk",
-      "title": "16-12-2026",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T06:15:52.159594+05:30"
-    },
-    {
-      "url_hash": "7ad7be180fcf5102",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdDdMSUxpVnZTRjZxUms2eTNtNjVwMkpCN0lGWEdKU1BzVmpnUzdmM2RQMTg0WmVNN1VHSVAyRzZkNG0wRzM4d3JkczhzR2xzNjNZRUJvWDhFMHQ5SFJoaEdhRy1welIzeW9aV3g3c1VsQmdCUG9McW5GSlpaZGNINTVGQktOX3k4V3lLcUFIb2FBcjZuVzFNaUFDaUdWTjg1NnFjMzZlNGlEQTJIS1lwMHRjWkhraVQ2d2w4ZDhVUmZ2Y1hST2ItUmM0d08",
-      "title": "Establishing school gardens: Growing food, knowledge and greener cities",
-      "source_name": "Food and Agriculture Organization",
-      "seen_at": "2026-12-17T06:15:52.177834+05:30"
-    },
-    {
       "url_hash": "e1685bc925c70209",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWY4QnpXT3FlLTNfRmMyN1RrcE41dUx0bHNZSVZETXNiTEh1VnJZQi04WHdaLV9qcHVRMGVwOFdRclV2ZFJZQUVGS1VLeFdTOFc0dlJvcEQxVUNNVEZaZ1JCYkhaTDJwZThxRkhMNUtvVGhld2QtbzZ6aVlHTGhDSzNIZW81cVhCNkpKcW4yb1B6elhCS1BLREdQcl9WclVhVm1J",
       "title": "Algama and Abhayaratne maintain leads at Prima Sunrise Junior Golf",
@@ -10984,6 +10962,28 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-23T20:46:29.543154+05:30",
       "card_headline": "උත්සව සමයේ වැටලීම්: වෙළඳසැල් ආයතන 2,000කට ආසන්න සංඛ්‍යාවකට නීතිමය පියවර"
+    },
+    {
+      "url_hash": "30f9856548d7f9ae",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50enFoUjRnSWp3dGhnSVA0WGFIaGgxOTF1c0tTRTZIT3VOQzlELUNqaXNObjF4aXZTczhzVzZiRl9QOE56WVhj",
+      "title": "Philippines confirms ex-comedian Vicente Sotto as new Vice President",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-23T21:04:27.889125+05:30"
+    },
+    {
+      "url_hash": "9f76e83e74644311",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hVVU0b0pGZ2lUOTZocHNzTG5QLVJpSGQ4YTEtdU5iS2ZVZ2FGQVpvMElvR3dHT3VEVE9aVHdjQXFBZjJ0R2J1UUNieDUwMG1pN2UxeFU0NlJ1V0hrSE9KVkkyd1lkRUtXVnpaREFXcWw0UQ",
+      "title": "Over-the-Board · K R V R Subasinghe – FIDE rating, tournaments and results",
+      "source_name": "World Chess",
+      "seen_at": "2026-12-23T21:04:27.902995+05:30"
+    },
+    {
+      "url_hash": "c1ae372a84003195",
+      "url": "https://www.newswire.lk/2026/12/23/dr-anil-jasinghe-contests-who-south-east-asia-top-role",
+      "title": "Dr. Anil Jasinghe contests WHO South-East Asia top role",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-23T21:05:18.485758+05:30",
+      "card_headline": "WHO දකුණු ආසියානු කලාපීය අධ්‍යක්ෂ ධූරයට දොස්තර අනිල් ජාසිංහ තරග වදියි"
     }
   ]
 }
