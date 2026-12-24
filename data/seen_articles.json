@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b1bb9e67d91ac2be",
-      "url": "https://dailynews.lk/2026/12/17/breaking-news/1057919/president-meets-representatives-of-sri-lanka-administrative-service-association",
-      "title": "President Meets Representatives of Sri Lanka Administrative Service Association",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T00:01:28.074324+05:30"
-    },
-    {
-      "url_hash": "562c9925c831b872",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T00:01:28.086399+05:30"
-    },
-    {
-      "url_hash": "1331b6bf1ea62cd8",
-      "url": "https://hiru.lk/G21Cy6",
-      "title": "බ්‍රිතාන්‍ය සාමි මණ්ඩලය වෙනුවට සෙනෙට් සභාවක් පිහිටුවීමට සැලසුම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T00:01:28.098307+05:30"
-    },
-    {
-      "url_hash": "00aba2f1c961a325",
-      "url": "https://www.newswire.lk/2026/12/17/sri-lanka-envoy-presents-credentials-in-turkmenistan-pushes-visa-deal",
-      "title": "Sri Lanka envoy presents credentials in Turkmenistan, pushes visa deal",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T00:01:28.111376+05:30"
-    },
-    {
-      "url_hash": "b25e142fff56cdfc",
-      "url": "https://dailynews.lk/2026/12/17/breaking-news/1057897/president-meets-representatives-of-the-joint-committee-of-government-executive-officers",
-      "title": "President Meets Representatives of the Joint Committee of Government Executive Officers",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T00:01:28.127954+05:30"
-    },
-    {
       "url_hash": "919cd0ac86a48386",
       "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo",
       "title": "Pilots were warned of bad weather before fatal Florida jet crash",
@@ -10987,6 +10952,42 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T20:01:39.097997+05:30",
       "card_headline": "පාකිස්තානයේ අවමංගල්‍ය උත්සවයකදී සිදුවූ මරාගෙන මැරෙන ප්‍රහාරයකින් පුද්ගලයින් 19ක් මරුට"
+    },
+    {
+      "url_hash": "817b7a263319cd14",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6N0ZnRm9hcTQyZVJKRC1Oenc2VWZiYmZ6TUlIMV9TYVFKMEhkclAzbnhnNGxrRUdfNmxadGQxU2JLZU5FR1ZV",
+      "title": "Special circular issued for state employees to mark commencement of duties in 2027",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T20:15:54.977704+05:30"
+    },
+    {
+      "url_hash": "5fdf17f0004e0ae3",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T20:15:54.995121+05:30"
+    },
+    {
+      "url_hash": "11743ca2251d0b3b",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pNXdYNE1odGNpUDRlbENuV3ZaeWNWaGw2aW5XemxaQWU4ZzF6TlliUW5ET0FRM184VWt2U3U1b1R0eFdISFlF",
+      "title": "England to tour Pakistan instead of Sri Lanka in next WTC cycle",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T20:15:55.012235+05:30"
+    },
+    {
+      "url_hash": "8763110b33dca219",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T20:15:55.029330+05:30"
+    },
+    {
+      "url_hash": "ed3a514e7c5f6b8a",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm9fWEt4WlVSQnlaMWNOTHE5MGxjdDZ2TFRXN1E4emhINGRmNEdEejFRaEtCSW9HS0ZRLTJfX1QzZVRVdjJWMGp6dVRYZTE0aGhYemhhY01zRldDVU8xT3k1WHdxOC1RT2xQV2RYTjlzdFMzNzJvQWVIRzZWRDhHSXFQTXRZc0tvQklBaHV0bw",
+      "title": "Sri Lanka picks GovTech for public sector staff system",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-24T20:16:45.045094+05:30",
+      "card_headline": "රාජ්‍ය සේවක කළමනාකරණය සඳහා GovTech පද්ධතියක් ශ්‍රී ලංකාව තෝරාගනියි"
     }
   ]
 }
