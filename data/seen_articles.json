@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "db06eff58d7495c2",
-      "url": "https://hiru.lk/02ScmA",
-      "title": "'සිරිලිය සවිය' සංවිධානයේ හිටපු භාණ්ඩාගාරික අල්ලස් කොමිසමේ අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T11:45:59.466675+05:30"
-    },
-    {
-      "url_hash": "f12c7c5b12d96658",
-      "url": "https://hiru.lk/Sggk4K",
-      "title": "එප්ස්ටීන් ලේඛන පනත් කෙටුම්පතට ට්‍රම්ප් අවසන් මොහොතේ නිෂේධ බලය යොදයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T11:45:59.485446+05:30"
-    },
-    {
-      "url_hash": "8296359dcf8fed29",
-      "url": "https://www.newswire.lk/2026/12/17/siriliya-saviya-treasurer-arrested-by-bribery-commission",
-      "title": "‘Siriliya Saviya’ Treasurer arrested by Bribery Commission",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T11:49:24.378466+05:30",
-      "card_headline": "මූල්‍ය අක්‍රමිකතා චෝදනා මත සිරීලිය සවිය භාණ්ඩාගාරික CIABOC අත්අඩංගුවට"
-    },
-    {
       "url_hash": "10aeaf48282f80e4",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE52eEFwSUtiWGJlanB4X0czZnNTMUoxdFdWbHFYa3VvdGhQcThMbmhlcHFvR0tnVmFBcmU3WWNSc0o0WEtvQjIw",
       "title": "Two minor earthquakes measuring 2.7 and 2.3 recorded in Hali-Ela",
@@ -10969,6 +10947,28 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-24T07:16:52.912112+05:30",
       "card_headline": "ඩිජිටල් මූල්‍ය සේවා නගන්න මහ බැංකු කමිටුවක් කැබිනට් අනුමැතිය ලැබෙයි"
+    },
+    {
+      "url_hash": "34fb3e96fc1e7ef8",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTHRaSUVyS0kyVjRleTZvU3ZibUx3SWNGVHhCaFUtM3BWZTN6djhCNTB6cEMzYm9FSWU0Z0VBejlyRm5fRnY5c1A0Yi1La2hEOHh6NTM1YmxQZTFHTy1zc192eDFnXzMwUldFSGtNa3o3WGtlYl9ZSXFYVk1EQ09DdENTVnpSQm91UEVnU0xaVFRpLVBrc2c0Ul9DVUtRVG16M3hQZGNjR190UjJZMnpBSU1JdTJIU2haMU1ZTmNIUHprNm1URk5XeFllNHZHdw",
+      "title": "XPENG showcases AI and robotics innovations as Evolution Auto represents Sri Lanka at Global Summit",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T07:30:55.711603+05:30"
+    },
+    {
+      "url_hash": "199c21e2827f84c3",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa01nWXFud0pYS1JuR2FwRFFIZXA4MnlQMEQ3Z25UMGFQVHBId2FiTFYtd0dIcE1aaW45Z1pnbXRnb2RwRW9xVW10M3FXN2FIM0V5VlRDZlJOOGdLUUs0cVhtVkd0eTR5UzFNdzViZkpTd3Yzai1DRmdjNmR1M0NFbS1seDlYcTZUeERGdlQwcWVEWW14U0FYU0Q3ajR5bnlDc1Z6UFRIRHV2am1qVzNfTUtZMHlQVnFFWEh2Ujk2TV9LcFhyY2FydkxObjlkUS1LUEFaUUZVLThaeGhqZ2hEdGhwNTNNajJFdkk3ZGtQU2JkbXlrQ25R",
+      "title": "GoBikes Is Now GoWheelo: Bike and Car Rental Platform Takes Its 700-Dealer Model to Sri Lanka and Bali",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-24T07:30:55.725941+05:30"
+    },
+    {
+      "url_hash": "2d15905221df9bc8",
+      "url": "https://hiru.lk/0HhBVt",
+      "title": "වසර 81ක ඉතිහාසය තුල පළමුවරට පත් වූ කාන්තාව ලෙස කැතරින් පොලාඩ් එක්සත් ජාතීන්ගේ වැඩබලන මහලේකම් ධුරයට පත් කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T07:31:56.006758+05:30",
+      "card_headline": "UN 81 වසරක ඉතිහාසයේ පළමු කාන්තා මහලේකම්වරිය ලෙස Catherine Pollard පත්වෙයි"
     }
   ]
 }
