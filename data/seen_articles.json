@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b9958f8dd86006d6",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLWcyRGR5VmdfQWU4eU5vVWZiOXQ3UHU3bFNRRUpWYlNwNF8wVkpsRktaU3lTSjRpa29DejFhSTRWdHd6Ym5Kd3lQeUtraXpIZlVibFBweWpNNUZ3RlI1QjFqM2tMZF9sSXlzaURhSF95S2xPSXVWNlpMUUxETG51RVFJc2hPMGRWdkZudGFDRmVybUJnWDRWSUpnRUo3dkltY2dzYm5kZmYtQlFkSkhjaUQwVkhac0xIR1NFS2owSmo4bDMtZ1Y4c2dWa0lxd1kwUVNr",
-      "title": "Sri Lanka’s Digital ID: Modernisation must not outrun privacy, democracy and public trust | Daily FT - newspaper",
-      "source_name": "Magzter",
-      "seen_at": "2026-12-17T12:30:54.742164+05:30"
-    },
-    {
       "url_hash": "701c9fa9a08486f6",
       "url": "https://hiru.lk/Hf5yN7",
       "title": "මාෆියා නායකයින්ගේ සොහොන් අසල සෙල්ෆි ගන්නා සංචාරකයින්ට ඉතාලියෙන් දඩ",
@@ -10972,6 +10965,14 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-24T09:46:23.979667+05:30",
       "card_headline": "කථානායකවරයාට එරෙහි විශ්වාසභංග අර්බුදය IPU සහ CPA වෙත රැගෙන යාමට විපක්ෂය පියවර"
+    },
+    {
+      "url_hash": "0b7f1d8fcb8c302f",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOVZaWDJMRkw0dUp4eWVsVlZVVXF6SlZsMEFIV012em9NWElFRzBlU3l2Rm5kNFFYX19VX19LNzVVU0RFYkNfcnZJX0tWekVkYnJ0aENPWlhmS1cwRmxDOUZ4VjNLaWNMSUlxbUZIbDYyQUE5NExPNm1JSXp2cHJXNHAwNTl6Q01ueUVPUy03SVdST2NJQ09LMEtkTFBCdGdtbHEwYy1PTFJQV1pYMEM4WXEzbGxLMlRLQVHSAccBQVVfeXFMTmh0aFVYTVFmYy1GTEw0MkQ5eDZpR1JvUG9WSWdhbklER3lOaTU3Zmt4VE93bDZOQzJXcXlXUWhhZE1XVzFlUi1pYjZyVVRhSW5fLVFmNDh1dlZEZGN1X3lsOGo4S1pmcHNlQ3JVQkdkNjA4NG1jdlFsWHJlamZVcVZwNW5tTXNVeVQ1Sk9NeWdidldVcHYzdXZHR0x2TVlzY0tZbkFGUzNUV1BESF9UZVlxNVU3anVDb0pkME91c2JSOUh6STI0QQ",
+      "title": "Six flights between Chennai, Delhi and Sri Lanka cancelled; passengers inconvenienced",
+      "source_name": "DT Next",
+      "seen_at": "2026-12-24T10:01:03.185732+05:30",
+      "card_headline": "චෙන්නායි සහ දිල්ලි අතර ගුවන් ගමන් 6ක් අවලංගු වීමෙන් මගීන් දැඩි අසීරුතාවක"
     }
   ]
 }
