@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2b7648f43737a6cb",
-      "url": "https://hiru.lk/9j9NLb",
-      "title": "ලිට්‍රෝ සමාගමේ මෑන් පවර් සේවකයින් 200 දෙනෙක් පමණ ස්ථිර කිරීමට මූලික එකඟත්වය",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T14:45:46.477447+05:30"
-    },
-    {
-      "url_hash": "e5e83c1773db5fa1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1kUHpSU2wya201N2Rqbm1HdTBiMUZ4UDV6MEV5QXh3M1NoYTcyOWZhdnNXRTljdUdpQmhGOXgtQzBienVWSWdz",
-      "title": "Pillayan remanded until December 31",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T14:48:51.213708+05:30",
-      "card_headline": "හිටපු රාජ්‍ය ඇමති පිල්ලෙයාන් ලබන 31 වනදා දක්වා නැවත රක්ෂිත බන්ධනාගාරයට"
-    },
-    {
-      "url_hash": "ed218d1fbb46a57d",
-      "url": "https://www.newswire.lk/2026/12/17/litro-gas-moves-to-make-nearly-200-manpower-staff-permanent",
-      "title": "Litro Gas moves to make nearly 200 manpower staff permanent",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T14:49:49.174366+05:30",
-      "card_headline": "Litro Gas සමාගමේ මෑන්පවර් සේවකයින් 200ක් ස්ථිර කිරීමට පියවර ගැනෙයි"
-    },
-    {
       "url_hash": "42372d81d8df16bb",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CNUg5b1lKOFpxek5OaWtlWjQtek8wWnJSMzVna2E2ZWNfOVhueFYzVzNfSEtiV2luWWFqRHVDcGxTWkpoV0dF",
       "title": "Finance Commission recommends Rs. 660 billion for Provincial Councils in 2027",
@@ -10978,6 +10955,29 @@
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-24T13:32:56.116875+05:30",
       "card_headline": "තයියිට්ටි විහාර විරෝධතාව අතහැර දමන්නැයි ප්‍රතිසංධාන ප්‍රධානියා පැවසූ බව පොන්නම්බලම් කියයි"
+    },
+    {
+      "url_hash": "a126d4bfff6f2f68",
+      "url": "https://www.newswire.lk/2026/12/24/india-sri-lanka-bridge-ranil-was-a-strong-advocate-says-shashi-tharoor",
+      "title": "India-Sri Lanka bridge: Ranil was a strong advocate, says Shashi Tharoor",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T13:46:27.837623+05:30"
+    },
+    {
+      "url_hash": "2a8339a39e1de055",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXI1Z3NodUE4bUE1WXVHNWs5RURENjd4QlFBLXoyOUcwck9Danlodjd5dE04alJFVmhpRWRzb0dmOWpuMWMwVHpETzlNY1BLU1kxLVozWE9vblg3Z2J3SzBRb3NXS0tqQkVMVlNTeHpWVlFCZ0wwZC1saTI0MTliai1HSGNNUEJINDBXSmNYZzBUamVmMURXNlBKWkREM2VQOFBIOWdmRFRZclVpVnc",
+      "title": "Sri Lanka Cabinet approves 6.4mn euro coin contract with China’s Shenyang Mint",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-24T13:47:18.683192+05:30",
+      "card_headline": "චීනයේ Shenyang Mint වෙත යුරෝ මිලියන 6.4ක  ගිවිසුමක් කැබිනට් අනුමැතිය"
+    },
+    {
+      "url_hash": "944bf6cb45691012",
+      "url": "https://www.newswire.lk/2026/12/24/sri-lanka-and-rwanda-sign-two-mous-agree-on-visa-exemptions-for-officials",
+      "title": "Sri Lanka and Rwanda sign two MoUs, agree on visa exemptions for officials",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T13:48:09.777598+05:30",
+      "card_headline": "ශ්‍රී ලංකාව සහ රුවන්ඩාව අතර විදේශ ගිවිසුම් දෙකකට කියුගාලි නුවරදී අත්සන් තැබේ"
     }
   ]
 }
