@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8fe6db34980bf219",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZWjdXbmlkZUVhZmlxQXJOcFBmV1YzdFBQZnlGSm04R1lYOGJMRmtNTndEQy1vSXJvRzBwZ05IUmpCUXROanZ3",
-      "title": "Former Secretary of ‘Siriliya Saviya’ organization granted bail",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T14:45:46.464236+05:30"
-    },
-    {
       "url_hash": "2b7648f43737a6cb",
       "url": "https://hiru.lk/9j9NLb",
       "title": "ලිට්‍රෝ සමාගමේ මෑන් පවර් සේවකයින් 200 දෙනෙක් පමණ ස්ථිර කිරීමට මූලික එකඟත්වය",
@@ -10977,6 +10970,14 @@
       "source_name": "EconomyNext",
       "seen_at": "2026-12-24T13:16:03.132890+05:30",
       "card_headline": "නොවැම්බර් මාසයේ සේවා අංශයේ වර්ධනය මන්දගාමී වෙද්දී මූල්‍ය සේවා ක්‍රියාකාරකම් දායකත්වයක්"
+    },
+    {
+      "url_hash": "74153039f5d84bf4",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFNpSU5lcDl1a2hQNmtTVXRDbW82aml5R3NDamF4RWxCTlB2b3RoTjNIWnhleS1zei1VVk90d0x2dlF6RXk3Y3g2TXYwWWxDcVpROE1wQlkzaXN0WUtQaGtLaUQzajc1SDBDSzQ5ZENwdHhMT0VBckQ2WkVyMS1mbHNsdlpnNDN0NEVYZGlKbzl5ZEhmUllJUU1SUmJoQ3JTc3VyRi1wODZEbnlLMUhDdmV5QjdJbUJuMkVrczNfRHpxSXc",
+      "title": "Sri Lanka's reconciliation chief asked us to drop Thaiyiddy vihara protest, says Ponnambalam",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-24T13:32:56.116875+05:30",
+      "card_headline": "තයියිට්ටි විහාර විරෝධතාව අතහැර දමන්නැයි ප්‍රතිසංධාන ප්‍රධානියා පැවසූ බව පොන්නම්බලම් කියයි"
     }
   ]
 }
