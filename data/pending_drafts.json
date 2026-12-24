@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "fbcefded": {
-      "page": "voj",
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-      "source_name": "BBC World News",
-      "category": "world_news",
-      "color_preset": "breaking",
-      "card_headline": "නත්තල් යුද විරාමයට පෙර රුසියානු ගුවන් ප්‍රහාරවලින් **යුක්රේනයේ 7ක්** මරුට",
-      "facebook_post": "නත්තල් සමය වෙනුවෙන් ප්‍රකාශයට පත් කිරීමට නියමිත දින දෙකක යුද විරාමයට පැය කිහිපයක් තිබියදී, යුක්රේනයේ කියෙව් සහ සපොරින්ෂියා නගර ඉලක්ක කර රුසියාව එල්ල කළ දැවැන්ත ගුවන් ප්‍රහාරවලින් පුද්ගලයින් හත් දෙනෙකු ජීවිතක්ෂයට පත්ව ඇත. මෙම ප්‍රහාර හමුවේ තවත් දුසිමකට අධික පිරිසක් තුවාල ලබා ඇති බව යුක්රේන බලධාරීන් පවසයි.\n\nකියෙව් අගනුවර නේවාසික ගොඩනැගිලි, පාසල් සහ බලශක්ති යටිතල පහසුකම් ඉලක්ක කර ගනිමින් බැලස්ටික් මිසයිල සහ ඩ්‍රෝන යානා රැල්ලක් එල්ල වී තිබේ. මේ හේතුවෙන් දහස් සංඛ්‍යාත ජනතාවක් භූගත සහිත ස්ථානවල ආරක්ෂාව පතා රැඳී සිටින අතර, ප්‍රදේශ රැසක විදුලිය සහ ජල සැපයුම් බිඳ වැටී ඇති බව නගරාධිපති Vitali Klitschko සඳහන් කරයි.",
-      "caption": "නත්තල් සමය වෙනුවෙන් ප්‍රකාශයට පත් කිරීමට නියමිත දින දෙකක යුද විරාමයට පැය කිහිපයක් තිබියදී, යුක්රේනයේ කියෙව් සහ සපොරින්ෂියා නගර ඉලක්ක කර රුසියාව එල්ල කළ දැවැන්ත ගුවන් ප්‍රහාරවලින් පුද්ගලයින් හත් දෙනෙකු ජීවිතක්ෂයට පත්ව ඇත. මෙම ප්‍රහාර හමුවේ තවත් දුසිමකට අධික පිරිසක් තුවාල ලබා ඇති බව යුක්රේන බලධාරීන් පවසයි.\n\nකියෙව් අගනුවර නේවාසික ගොඩනැගිලි, පාසල් සහ බලශක්ති යටිතල පහසුකම් ඉලක්ක කර ගනිමින් බැලස්ටික් මිසයිල සහ ඩ්‍රෝන යානා රැල්ලක් එල්ල වී තිබේ. මේ හේතුවෙන් දහස් සංඛ්‍යාත ජනතාවක් භූගත සහිත ස්ථානවල ආරක්ෂාව පතා රැඳී සිටින අතර, ප්‍රදේශ රැසක විදුලිය සහ ජල සැපයුම් බිඳ වැටී ඇති බව නගරාධිපති Vitali Klitschko සඳහන් කරයි.\n\n#UkraineWar #RussiaUkraine #WorldNews #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/1280px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%2831-12-2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-      ],
-      "person_query": "Volodymyr Zelenskyy",
-      "topic_query": "Kyiv air strike",
-      "unsplash_query": "ukraine conflict destruction",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "fbcefded",
-      "created_at": "2026-12-23T11:16:19.038727+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 2293,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCPVrK2AsV51iOlkWrw_zyS4a1IXX3wAC0xNrGxuyWVUfdhcXZ3OgHgEAAwIAA3cAAz0E",
-      "text_message_id": 2294
-    },
     "aae18fed": {
       "page": "voj",
       "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
@@ -1611,6 +1584,33 @@
       "photo_message_id": 2457,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCZlrLMpXcwdYDw_QqFCYBp_RRvlxkgACIxlrGzXFaFV-W7oAAZpsn4MBAAMCAAN3AAM9BA",
       "text_message_id": 2458
+    },
+    "38bbe8f9": {
+      "page": "voj",
+      "title": "Sri Lanka services growth slows in November, financial services support activity",
+      "summary": "Sri Lanka services growth slows in November, financial services support activity EconomyNext",
+      "source_name": "EconomyNext",
+      "category": "business",
+      "color_preset": "business",
+      "card_headline": "නොවැම්බර් මාසයේ සේවා අංශයේ වර්ධනය මන්දගාමී වෙද්දී **මූල්‍ය සේවා** ක්‍රියාකාරකම් දායකත්වයක්",
+      "facebook_post": "මෙරට සේවා අංශයේ වර්ධන වේගය නොවැම්බර් මාසයේදී මන්දගාමී වී ඇති බව EconomyNext වාර්තා කරයි. එහෙත්, මෙම කාල සීමාව තුළ මූල්‍ය සේවා අංශයේ ක්‍රියාකාරකම් මගින් සමස්ත ආර්ථික ක්‍රියාකාරකම් පවත්වා ගැනීමට ප්‍රබල දායකත්වයක් ලබා දී තිබේ.\n\nගෝලීය සහ දේශීය ආර්ථික අභියෝග හමුවේ සේවා ක්ෂේත්‍රයේ විවිධ අංශ විවිධ ප්‍රවණතා පෙන්නුම් කරන බව ආර්ථික විශ්ලේෂකයෝ පෙන්වා දෙති. මූල්‍ය අංශයේ ස්ථාවරත්වය ඉදිරි මාසවලදී සමස්ත ආර්ථික පුනර්ජීවනයට කෙතරම් දුරට බලපානු ඇත්ද යන්න මූල්‍ය වෙළෙඳපොළේ තියුණු අවධානයට ලක්ව ඇත.",
+      "caption": "මෙරට සේවා අංශයේ වර්ධන වේගය නොවැම්බර් මාසයේදී මන්දගාමී වී ඇති බව EconomyNext වාර්තා කරයි. එහෙත්, මෙම කාල සීමාව තුළ මූල්‍ය සේවා අංශයේ ක්‍රියාකාරකම් මගින් සමස්ත ආර්ථික ක්‍රියාකාරකම් පවත්වා ගැනීමට ප්‍රබල දායකත්වයක් ලබා දී තිබේ.\n\nගෝලීය සහ දේශීය ආර්ථික අභියෝග හමුවේ සේවා ක්ෂේත්‍රයේ විවිධ අංශ විවිධ ප්‍රවණතා පෙන්නුම් කරන බව ආර්ථික විශ්ලේෂකයෝ පෙන්වා දෙති. මූල්‍ය අංශයේ ස්ථාවරත්වය ඉදිරි මාසවලදී සමස්ත ආර්ථික පුනර්ජීවනයට කෙතරම් දුරට බලපානු ඇත්ද යන්න මූල්‍ය වෙළෙඳපොළේ තියුණු අවධානයට ලක්ව ඇත.\n\n#SriLankaEconomy #BusinessLK #FinancialServices #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/25/Sri_lanka2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/20160122_Sri_Lanka_3618_Colombo_sRGB_%2825470234540%29.jpg/1280px-20160122_Sri_Lanka_3618_Colombo_sRGB_%2825470234540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg/1280px-20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Central Bank Sri Lanka",
+      "unsplash_query": "financial district colombo",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "38bbe8f9",
+      "created_at": "2026-12-24T13:15:59.732580+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 2459,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCZtrLM266pwPLF5vfw4IHf4o8nKYUQACKBlrGzXFaFWG9vQinDmJMAEAAwIAA3cAAz0E",
+      "text_message_id": 2460
     }
   }
 }

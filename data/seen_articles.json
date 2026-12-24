@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "450ccf737f9e4419",
-      "url": "https://hiru.lk/Zw7SaH",
-      "title": "ලක්ෂ 15කට අධික වියදමින් ප්‍රතිසංස්කරණය කළ බාන්වැල්දුව කන්හන්දිය ඇළ නිරීක්ෂණයට මන්ත්‍රී හසාරා එක්වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T14:30:52.537731+05:30"
-    },
-    {
-      "url_hash": "322d3d6a1088a61f",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9meVRWSklDSTFSZF94ZkRuSVdBSzBPZ1VxcHZzOFVtSGFSTVEwOURrbmRwNVltZ3FLX2RFdFg5NDZFZUpIdWZz",
-      "title": "20,000 hectares of irrigated paddy lands to be allocated for maize cultivation in 2027 Yala season",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T14:31:50.344374+05:30",
-      "card_headline": "2027 යල කන්නයේ බඩඉරිඟු වගාවට වාරිපෝෂිත කුඹුරු හෙක්ටයාර් 20,000ක් වෙන් කෙරේ"
-    },
-    {
       "url_hash": "8fe6db34980bf219",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZWjdXbmlkZUVhZmlxQXJOcFBmV1YzdFBQZnlGSm04R1lYOGJMRmtNTndEQy1vSXJvRzBwZ05IUmpCUXROanZ3",
       "title": "Former Secretary of ‘Siriliya Saviya’ organization granted bail",
@@ -10977,6 +10962,21 @@
       "source_name": "Sri Lanka",
       "seen_at": "2026-12-24T13:01:36.395768+05:30",
       "card_headline": "ඉන්දීය - ශ්‍රී ලංකා පාලම ආර්ථිකයට විශාල ශක්තියක් වන බව විපක්ෂ මන්ත්‍රීවරයෙක් කියයි"
+    },
+    {
+      "url_hash": "151d0bc9edcc3abe",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaalJWMmZqMFljUmIzRXRaT1d4SHpQbDZqVnFjZjVqbUlPTjJfQnZXMzg2aEpMNWF3RmxMc1JKa2kwU2hRRkRaQ2ota215TjB2aE1meWt5dmJoaXpNdEpBZ0oyTk1iSjQ2VmhqcXpMbS1fYzhabVF5T2pVSExLZw",
+      "title": "This family-friendly beach resort in Sri Lanka was designed by the country’s most famous architect",
+      "source_name": "Yahoo News New Zealand",
+      "seen_at": "2026-12-24T13:15:50.958186+05:30"
+    },
+    {
+      "url_hash": "abef04bc0713ff58",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQXZuWG42NHpkTmszMEVJc3NtTS1NamVaN1Y4R3FFbnhST25fTUw4THRwaW01U0h6VFVZR0d3V2pyVlpMU01yVDA5NVI1aUFlVmpLWTZSSG5XalBtVGVpSlFZdXc5ODFMblU5LU42QlRoeG1pZTFfV3JiR255dmpSTGt2X1VPTWlfaFN4OVppZURuLVVCbFBhUFZ4MTRrR2VXV253a2hlbnNMY0QzUnJKSw",
+      "title": "Sri Lanka services growth slows in November, financial services support activity",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-24T13:16:03.132890+05:30",
+      "card_headline": "නොවැම්බර් මාසයේ සේවා අංශයේ වර්ධනය මන්දගාමී වෙද්දී මූල්‍ය සේවා ක්‍රියාකාරකම් දායකත්වයක්"
     }
   ]
 }
