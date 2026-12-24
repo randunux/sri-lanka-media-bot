@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dc4d2c870823dde4",
-      "url": "https://www.newswire.lk/2026/12/17/wellawatte-railway-station-to-be-modernised-within-six-months",
-      "title": "Wellawatte Railway Station to be modernised within six months",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T14:17:24.927848+05:30",
-      "card_headline": "වැල්ලවත්ත දුම්රිය ස්ථානය මාස 6කින් නවීකරණය කිරීමේ ‘Dream Destination’ ව්‍යාපෘතිය ඇරඹෙයි"
-    },
-    {
-      "url_hash": "92648c9c1911187d",
-      "url": "https://hiru.lk/8jPqBX",
-      "title": "Google සමාගමට ඩොලර් බිලියනයක වන්දියක් - සිසුන්ගේ AI භාවිතයටත් නව සීමා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T14:18:28.311034+05:30",
-      "card_headline": "Google සමාගමට ඩොලර් බිලියනයක වන්දියක්: සිසුන්ගේ AI භාවිතයටත් නව සීමා"
-    },
-    {
-      "url_hash": "1f66c8c5446981d7",
-      "url": "https://www.lankabusinessonline.com/2026/12/17/bank-of-ceylon-goes-live-with-open-finance-api-gateway-to-power-secure-governed-banking-connectivity",
-      "title": "Bank of Ceylon goes Live with open finance API gateway to power secure, governed banking connectivity",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-17T14:30:52.520480+05:30"
-    },
-    {
       "url_hash": "450ccf737f9e4419",
       "url": "https://hiru.lk/Zw7SaH",
       "title": "ලක්ෂ 15කට අධික වියදමින් ප්‍රතිසංස්කරණය කළ බාන්වැල්දුව කන්හන්දිය ඇළ නිරීක්ෂණයට මන්ත්‍රී හසාරා එක්වෙයි",
@@ -10977,6 +10954,29 @@
       "title": "Sri Lanka-bound cocaine worth INR 100 crore seized in Tamil Nadu, one arrested",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T12:46:17.613792+05:30"
+    },
+    {
+      "url_hash": "12a39ce1600ffaa9",
+      "url": "https://hiru.lk/Sxfby4",
+      "title": "ගාලු මුවදොර ආශ්‍රිතව විශේෂ රථවාහන මෙහෙයුමක් - බීමත් රියදුරන් 11ක් හඳුනා ගැනේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T13:00:59.366042+05:30"
+    },
+    {
+      "url_hash": "ecf9dce85b0ef36b",
+      "url": "https://www.newswire.lk/2026/12/24/11-drivers-test-positive-for-narcotics-during-surprise-checks-at-galle-face",
+      "title": "11 drivers test positive for narcotics during surprise checks at Galle Face",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T13:01:20.329617+05:30",
+      "card_headline": "ගාලු මුවදොර හදිසි පරීක්ෂාවකදී මත්ද්‍රව්‍ය භාවිත කළ රියදුරන් 11ක් අසුවෙයි"
+    },
+    {
+      "url_hash": "f8423919c6e92644",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcU1Qd0Q5OFh2cjFpa2NNbzZnY3hPYVYwX01EeHpmX08wODlxZGsxQTlKbzVrZEVoQm03aVMwQV81MjgxcW5rRHBmVTkwWlo1VFlqVmRUamhkSVVVZzE2b0FHNTNtY1lNQXFYNTV0eHVYNGRGcXpjSExKNG9tX3g4NU5LWThubEJpSlVnSTRxajZRVEVJbVpIc0NiODBnakZvaV91bDZKdkl5QUd4QXJhYWs3R2lDOVB6QlE",
+      "title": "India–Sri Lanka bridge could boost Sri Lanka’s economy: Opposition MP - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-24T13:01:36.395768+05:30",
+      "card_headline": "ඉන්දීය - ශ්‍රී ලංකා පාලම ආර්ථිකයට විශාල ශක්තියක් වන බව විපක්ෂ මන්ත්‍රීවරයෙක් කියයි"
     }
   ]
 }
