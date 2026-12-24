@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a40586d8167c9754",
-      "url": "https://hiru.lk/QV1XhD",
-      "title": "අපි පොලිසියට කතා කරන්නේ හෙල්මට් නැතුව යන කෙනෙක් බේරගන්න විතරයි - මාලිමා මන්ත්‍රී සුදත්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T01:01:07.968983+05:30"
-    },
-    {
-      "url_hash": "9627e48ad3dfa482",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmTmpHSUk4ZzZGWmxNTzNFVW9SckM4ZFJJNjNQMWFDanB2X3dRSWZobkVVX0dBeGQ0UEFWUk1XdG1tTUhNeGRF",
-      "title": "Shah Rukh Khan breaks his own record, King trailer clocks 71.2 million views in 24 hours",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T01:01:07.987240+05:30"
-    },
-    {
-      "url_hash": "6bde41d5f16ff2e2",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o",
-      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T01:01:08.005548+05:30"
-    },
-    {
       "url_hash": "47c81f5b73cd10de",
       "url": "https://hiru.lk/Mm4bwJ",
       "title": "පරිශීලකයින් අහිතකර ලෙස ඇබ්බැහි කරවන විශේෂාංග හේතුවෙන් TikTok සමාගමට බ්‍රිතාන්‍ය පවුම් බිලියන 1.6ක වාර්තාගත දඩයක්",
@@ -10997,6 +10976,27 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-24T23:06:06.495864+05:30",
       "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට ප්‍රබල අකුණු අනතුරු ඇඟවීමක් කාලගුණ දෙපාර්තමේන්තුවෙන් නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "9b2a2b26521575e1",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTFsejhfRlJyNUZvU1U5UG5CTVlsbklhWUxSemFkUzVndHpXYnppcUhmcjdYVWxtUUVUeG1LVXpjSGY1cWwyOUVoMXRiVWJDaGJRd2ZSMkctUGlpTUxFYkdhcF9Dc09TNnlocG9ILUd4cDdaVEY5SE42VlByS3p2SmpfZ0dXVnRrMmRucGdVT2hRekt3bnNXb1JjRHVGUi1VeHRXSFFvM2Nycmo5Vlo3MEJKaE5KNGNSVGV0RzhBRUVCSGFZbzZF0gHUAUFVX3lxTE1uN3k4bWlVbmR2ZWJJcjRZRDBybDRlMEJTR2VtemVYYnM2S1RpSnNyN3AyNjZVeS05QUxvRzlFMmtLbVJObWRCbGJzb1h4Tll1QWJVaXRWbmxiOTlremRMZk1xWUk2SmhtREx3OXFpTU1wTFFiYVdnbVh6Tm5vUnMtSzg4VDFVVXc4Ny15MmtFX3BTV0lGU3FzdHZjeGRFUm5ZdHhWcTI4cmZQVjFMZ2VQRDZqSHBpYlFDeF9PTWVQX0F4SFFJWTNQNVlqUGIwSXFwQU5x",
+      "title": "Close relations between India, Sri Lanka to significantly benefit both: Tharoor",
+      "source_name": "The New Indian Express",
+      "seen_at": "2026-12-25T00:00:55.016542+05:30"
+    },
+    {
+      "url_hash": "33892af11f5a2119",
+      "url": "https://www.cricinfo.com/ci/content/story/1568258.html",
+      "title": "Kishan's 82 leads India to yet another series win",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-25T00:00:55.033075+05:30"
+    },
+    {
+      "url_hash": "47fcad665c1eed61",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaTQ0VzlPYWN1V1dpU1lCUW5UZjRNTWFaeGI5QzhmVDZWMmRNWnM3RW1TNkZDRWJUY3ROUllGYkVYUTZ1b2dIQk1rSmxsZzNrVzBuai0wMHhZTjdMWGltN09QT2dYWDJJeXNRbk5zM0NCWUtpQjJwU1hNSHhwYlkydzh4cGNVNS1HcU5VdS1yZlZpWkxHQ0JXYS1tclBFVTZtQ3JndTJGcU5vVkQ3anlxcWhfWl9qeWNnYkVVYldzcUtYQU4yX3hWNnBrS1NHbEFDb1NxTTlfOTJHVHBqck9mczRSNmhWUQ",
+      "title": "'Reach in 28 Minutes': India, Sri Lanka to Soon Be Linked By 30 Kilometre Sea Bridge | Vantage",
+      "source_name": "Firstpost",
+      "seen_at": "2026-12-25T00:00:55.049087+05:30"
     }
   ]
 }
