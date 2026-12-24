@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "daba5d23f6eef3bc",
-      "url": "https://hiru.lk/hq9gH1",
-      "title": "දෙණියාය හමුදා කඳවුරක සෙබළෙකු සියදිවි හානි කරගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T01:01:07.894618+05:30"
-    },
-    {
-      "url_hash": "459dd347fd597d22",
-      "url": "https://www.newswire.lk/2026/12/17/bought-an-electronic-item-without-a-warranty-you-still-have-legal-rights",
-      "title": "Bought an electronic item without a warranty? You still have legal rights",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T01:01:07.912946+05:30"
-    },
-    {
       "url_hash": "c2ce7bc0064c2ae7",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DRnh3bXF6aUNmTTMwUGxRbzFMSVg2eElMS3pjak5KMXZSbVVJMXdsZmpkRU16QXZ0UUY0bHphb2cyX04tVDRwSFZZRm9EeFlZNXNYOHlIRC1qQQ",
       "title": "Foreign Minister Sergey Lavrov’s remarks and answers to media questions at a joint news conference following talks with Minister of Foreign Affairs, Foreign Employment, and Tourism of Sri Lanka Vijitha Herath, Moscow, December 17, 2026 - The Ministry of F - Министерство иностранных дел Российской Федерации",
@@ -10993,6 +10979,22 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-24T21:31:47.007431+05:30",
       "card_headline": "පාකිස්ථාන අගමැති හමුවූ ශ්‍රී ලංකා ආරක්ෂක ඇමති දෙරටේ සබඳතා තවදුරටත් ශක්තිමත් කිරීමට එකඟ වෙයි"
+    },
+    {
+      "url_hash": "9368c9c584226c31",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZQjlFNlRraTNneThfZTg4OWRXd2JvWlp5eTdvQzNscU9aQ01sa1dGUUNZcVVOTmJQdFdfckszTlFPeE5iUVhj",
+      "title": "Travellers to Nuwara Eliya urged to exercise caution amid adverse weather",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T22:16:21.757118+05:30",
+      "card_headline": "නුවරඑළියට යන සංචාරකයින්ට කාලගුණයෙන් විශේෂ අවවාදයක් — ආරක්ෂාවට සැලකිලිමත් වන ලෙස දැනුම්දීමක්"
+    },
+    {
+      "url_hash": "130f7dfb0c86abbb",
+      "url": "https://hiru.lk/KtAxY9",
+      "title": "වනාතමුල්ල ගබඩාවේදී පුද්ගලයෙකු ඝාතනය කර පලාගිය සැකකරු බඩෝවිටදී කොටුවෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T22:16:45.576899+05:30",
+      "card_headline": "වනාතමුල්ලේදී පුද්ගලයෙකු ඝාතනය කර පලාගිය ප්‍රධාන සැකකරු බඩෝවිටදී පොලිස් භාරයට"
     }
   ]
 }
