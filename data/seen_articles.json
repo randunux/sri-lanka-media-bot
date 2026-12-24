@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "efedb9c1ea00f526",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85MTV4QUpnTThEeExBdFFkSEJ0Mm5qOTdWU0l3YThoRi0zLXc0N2wxQVR3LWstR0NQbFlFMVVWODRvNUMyc0lN",
-      "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T00:01:27.856945+05:30"
-    },
-    {
-      "url_hash": "f9d597a6bb9fcc35",
-      "url": "https://www.newswire.lk/2026/12/17/new-details-emerge-in-seizure-of-26-luxury-vehicles",
-      "title": "New details emerge in seizure of 26 luxury vehicles",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T00:01:27.869550+05:30"
-    },
-    {
       "url_hash": "ba23171fec57811d",
       "url": "http://island.lk/the-success-of-research-should-not-be-measured-merely-by-the-number-of-journals-published-or-symposiums-held-but-by-the-quality-of-knowledge-produced-and-its-tangible-impact-on-academic-institutions",
       "title": "The success of research should not be measured merely by the number of journals published or symposiums held, but by the quality of knowledge produced and its tangible impact on academic institutions and society – Prime Minister",
@@ -10976,6 +10962,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T17:08:42.290642+05:30",
       "card_headline": "ඊශ්‍රායලයේ රැකියා සඳහා තේරුණු ශ්‍රී ලාංකිකයින් 154කට ගුවන් ප්‍රවේශපත්‍ර පිරිනැමේ"
+    },
+    {
+      "url_hash": "e83b5594526d9852",
+      "url": "https://hiru.lk/9AkS6G",
+      "title": "විවාහක යුවළ කායික සබඳතා පැවැත්වීමට බැඳී නැහැ – ප්‍රංශයෙන් නව නීතියක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T17:15:49.289122+05:30"
+    },
+    {
+      "url_hash": "2da649ad55dc417e",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T17:16:24.332227+05:30",
+      "card_headline": "වසර 20කට පසු ඕස්ට්‍රේලියාවට ග්‍රීෂ්ම ඍතුවේ නත්තලට හිම පතනයක් සිදුවීමේ ලකුණු"
     }
   ]
 }
