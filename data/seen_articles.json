@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d7409245ce5c9796",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzXzVPZ1pCeDRGYm5GQTU5TDBZcTZjR1pJUi1LZjRlTTZSVE5HVXczY0V5Q1h5enUySkFFLWFaTFBIX1JMd2I0",
-      "title": "2026 will be warmest year ever for UK, Met Office says",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T11:45:59.428364+05:30"
-    },
-    {
-      "url_hash": "de2bd0df424b8fa0",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UelhvRUxkaHI1bkQtRll5UDRrT1FTVGc2Rm5hV2lDWjZST0p6UnZVd0tnN1pXWnY2VzVV",
-      "title": "Press article: McLarens Apex Racing on the podium at Sri Lanka’s first 24-hour karting race",
-      "source_name": "Howl.Link",
-      "seen_at": "2026-12-17T11:45:59.447656+05:30"
-    },
-    {
       "url_hash": "db06eff58d7495c2",
       "url": "https://hiru.lk/02ScmA",
       "title": "'සිරිලිය සවිය' සංවිධානයේ හිටපු භාණ්ඩාගාරික අල්ලස් කොමිසමේ අත්අඩංගුවට",
@@ -10967,6 +10953,22 @@
       "title": "සෞදි අරාබිය දෙසට හූතිවරුන් එල්ල කළ ඩ්‍රෝන යානා 4ක් විනාශ කෙරේ",
       "source_name": "Hiru News",
       "seen_at": "2026-12-24T07:00:53.349676+05:30"
+    },
+    {
+      "url_hash": "cc0773aa7156def7",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVNubm5hdTlFZFIycURycUN5WGVpSGQ4eVdjMHhGb0p6eUpEZVpSdWVnX0Jad21DaDF2enB3RW9iekc5Y1pIWkdPSHJZeGZFN2kyTVVfQmNCLWh3RURQS29YRjA3WjB3MmlLbEdJT3BGS3dGcVo3QS1TbC1DdFJkYWVoVXM",
+      "title": "Sri Lanka Visa Crackdown Disruption After 1,000 Arrests",
+      "source_name": "https://deeparrival.com/",
+      "seen_at": "2026-12-24T07:16:41.592513+05:30",
+      "card_headline": "වීසා බලපත්‍ර නීති කඩකළ විදේශිකයන් 1,000කට වැඩි පිරිසක් අත්අඩංගුවට ගනී"
+    },
+    {
+      "url_hash": "687ce8278af0f2f6",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPamRRbklTbklINVg1OXVJcEFFakFxVXFPM3Z6cVR1bk9JUXNmMTlvaWhUV1dTbWRuU2xwdGhqQzM4anRIT3ZPeGdnNVdsdjBKMWQyYjZDWXJNSXJoWWV5aXFhWmhPUkFybms0TTVoTURKTDRMbTJVVUM2c1VfaTNjcmpFZkgwXzZzelJFUGJsRkdPUXpzTTlUV21oTGNyMUZQNVVseHpidjV3bVFjblZ4ZjYyWHdfQm81YTM1X3JkUVJ4OU5E",
+      "title": "Cabinet approves Central Bank-led committee to drive digital financial services",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T07:16:52.912112+05:30",
+      "card_headline": "ඩිජිටල් මූල්‍ය සේවා නගන්න මහ බැංකු කමිටුවක් කැබිනට් අනුමැතිය ලැබෙයි"
     }
   ]
 }
