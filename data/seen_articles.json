@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "701c9fa9a08486f6",
-      "url": "https://hiru.lk/Hf5yN7",
-      "title": "මාෆියා නායකයින්ගේ සොහොන් අසල සෙල්ෆි ගන්නා සංචාරකයින්ට ඉතාලියෙන් දඩ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T12:30:54.752913+05:30"
-    },
-    {
-      "url_hash": "c6d466878a24bd48",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZW1JaVZnWUVJYjlQMjZ1aU15dG52bzhyb0g0RlRpQWlEakNKcnB0eWJwSm5rdDJKR2tzdTRkQ3B2ak82VEpoZTFmSlcwVmlJUEpkZ19ZZ255WXdReFNUS0JncVZDeEE5WHJ5dXNhYXhyMWlZOGxYY1NKWmZobFIwLXdSWjNnSWdIX3lTSHkzaHVkeG1zVTc1eWN6YlVZY3pSMFNvMWZBT2VWbnUwYnpLT3Zoa0pZMXpCcFNRV2MzTjVOYVFvNC1aSlBaeWk1TGNCektxNk94NWVaNG5RM3R1UEtycVNneHJ5",
-      "title": "Cinnamon Life at City of Dreams Sri Lanka celebrates culinary milestone as CAFE 2026 Overall Champions",
-      "source_name": "Magzter",
-      "seen_at": "2026-12-17T12:45:48.494857+05:30"
-    },
-    {
       "url_hash": "8cd547f957b76fa9",
       "url": "https://hiru.lk/yQ4q0B",
       "title": "වීඩියෝ ගේම් ගහන්න අප්‍රිකානු තරුණයින්ට චීනයෙන් රැකියා",
@@ -10973,6 +10959,21 @@
       "source_name": "DT Next",
       "seen_at": "2026-12-24T10:01:03.185732+05:30",
       "card_headline": "චෙන්නායි සහ දිල්ලි අතර ගුවන් ගමන් 6ක් අවලංගු වීමෙන් මගීන් දැඩි අසීරුතාවක"
+    },
+    {
+      "url_hash": "246c8add9b63ae64",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vdHdCcDMwSDdQMGtFNkJ1ZWhuWjMyTUgxbXRxY1NvU3FtZVhsRlRWaTNzRGhTQlVpSDc3RWhtT0QzLXQ5TThjVHRDZzJCTEhja3VEcEkxLThPa2xGZFAxajRqeEFHNUxKbXlSYnhxTGhqei1NTk16eGNPTzc",
+      "title": "Bank of Ceylon’s BOC Flex enables digital banking anytime, anywhere across Sri Lanka",
+      "source_name": "The Digital Banker",
+      "seen_at": "2026-12-24T10:15:49.074599+05:30"
+    },
+    {
+      "url_hash": "376acbddd023bff6",
+      "url": "https://www.newswire.lk/2026/12/24/sri-pada-season-cea-announces-raids-urges-pilgrims-to-avoid-polythene-and-plastic",
+      "title": "Sri Pada season: CEA announces raids, urges pilgrims to avoid polythene and plastic",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T10:16:04.122439+05:30",
+      "card_headline": "ශ්‍රී පාද වාරයේදී තහනම් පොලිතිතීන් සහ ප්ලාස්ටික් අලෙවි කරන වෙළඳසැල් වටලන්න මධ්‍යම පරිසර අධිකාරියෙන් දැඩි තීරණයක්"
     }
   ]
 }
