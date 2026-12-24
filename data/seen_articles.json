@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5152779814426c5e",
-      "url": "https://hiru.lk/q6p4Rt",
-      "title": "ජනපති සහ රාජ්‍ය සේවා එක්සත් හෙද සංගමය අතර සාකච්ඡාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T00:01:27.942190+05:30"
-    },
-    {
-      "url_hash": "856d7b02f9f12973",
-      "url": "http://island.lk/congress-to-vote-on-overriding-trump-after-he-vetoes-new-epstein-bill",
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T00:01:27.954270+05:30"
-    },
-    {
-      "url_hash": "3186188322510e8c",
-      "url": "https://dailynews.lk/2026/12/17/breaking-news/1057971/president-meets-representatives-of-public-services-united-nurses-union",
-      "title": "President Meets Representatives of Public Services United Nurses’ Union",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T00:01:27.966275+05:30"
-    },
-    {
       "url_hash": "7598b2b1ca38fa70",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHR4SW1Lci1FX1pwb1VFUUxGT0dEYmEyMUdSdDVseWV0cmJ0b3VLTVhudlpRXzZER1JQUEhtNnk4N2poT19qNnVibWQ5M2xVSUNjRGowR2hIajY1WnNIemlURzdNeWU1SkliTDdpb19hREhGYmh5MExxc1E0dGF3TU5KcHhGVkRvM0lrU2QxRE9tenFC",
       "title": "Why Sri Lanka Finally Acted on Foreign Terrorist Fighters - The Diplomat – Asia-Pacific Current Affairs Magazine",
@@ -10980,6 +10959,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T18:17:00.415193+05:30",
       "card_headline": "අලුත්ගම-මතුගම පාරේ ළිඳකින් දෙදරු පියෙකුගේ සිරුරක් හමුවී වැලිපැන්න පොලිසියෙන් විමර්ශන"
+    },
+    {
+      "url_hash": "f6c41a54dad9de16",
+      "url": "https://www.newswire.lk/2026/12/24/apple-warns-iphone-users-of-security-flaw-exploited-in-sophisticated-attack",
+      "title": "Apple warns iPhone users of security flaw exploited in sophisticated attack",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T18:30:54.268041+05:30"
+    },
+    {
+      "url_hash": "cd5e29d7b6682fd9",
+      "url": "https://www.newswire.lk/2026/12/24/france-enacts-law-ending-marital-obligation-to-have-sex",
+      "title": "France enacts law ending marital obligation to have sex",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T18:30:54.285381+05:30"
+    },
+    {
+      "url_hash": "798ea5e8cfc6eb9c",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1dIRElTLWZzMUt2MU9WVkRGNllia29ZM1h5UnVMSU5abWlPLXNVcXZ1VzhfYzhncTI1dVhzeU92a0dCRjBCT3JYS05sNllHd1NIMTduc2k0ZVlpeTl3bHQteGJRYkRGU1VGVGhrMVh4XzJHa0dwSW1kS1dFeUY5aHlfT0tBakZJbzRIdkkxMkp3cXlD",
+      "title": "Suspected Sri Lanka-bound cocaine seized in Thoothukudi",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-24T18:31:49.972691+05:30",
+      "card_headline": "ඉන්දියාවේ Thoothukudi හිදී ශ්‍රී ලංකාවට යැවීමට සූදානම් කළ සැකකටයුතු කොකේන් තොගයක් අත්අඩංගුවට"
     }
   ]
 }
