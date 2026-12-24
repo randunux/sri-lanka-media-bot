@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c2ce7bc0064c2ae7",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DRnh3bXF6aUNmTTMwUGxRbzFMSVg2eElMS3pjak5KMXZSbVVJMXdsZmpkRU16QXZ0UUY0bHphb2cyX04tVDRwSFZZRm9EeFlZNXNYOHlIRC1qQQ",
-      "title": "Foreign Minister Sergey Lavrov’s remarks and answers to media questions at a joint news conference following talks with Minister of Foreign Affairs, Foreign Employment, and Tourism of Sri Lanka Vijitha Herath, Moscow, December 17, 2026 - The Ministry of F - Министерство иностранных дел Российской Федерации",
-      "source_name": "Google News - Sri Lanka",
-      "seen_at": "2026-12-18T01:01:07.931674+05:30"
-    },
-    {
       "url_hash": "6808793b02e6f6c2",
       "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o",
       "title": "Teacher fined for taping children's mouths in Swedish preschool class",
@@ -10995,6 +10988,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-24T22:16:45.576899+05:30",
       "card_headline": "වනාතමුල්ලේදී පුද්ගලයෙකු ඝාතනය කර පලාගිය ප්‍රධාන සැකකරු බඩෝවිටදී පොලිස් භාරයට"
+    },
+    {
+      "url_hash": "0d52ab5b90f9bf86",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T22:47:26.822371+05:30",
+      "card_headline": "දේශපාලන අර්බුදය නිම කරන ලෙස බෙල්ජියමේ රජුගෙන් නත්තල් දේශනයේදී දැඩි ඉල්ලීමක්"
     }
   ]
 }
