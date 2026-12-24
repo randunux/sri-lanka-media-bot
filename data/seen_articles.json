@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ba23171fec57811d",
-      "url": "http://island.lk/the-success-of-research-should-not-be-measured-merely-by-the-number-of-journals-published-or-symposiums-held-but-by-the-quality-of-knowledge-produced-and-its-tangible-impact-on-academic-institutions",
-      "title": "The success of research should not be measured merely by the number of journals published or symposiums held, but by the quality of knowledge produced and its tangible impact on academic institutions and society – Prime Minister",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T00:01:27.881784+05:30"
-    },
-    {
-      "url_hash": "dcc3dab942b37046",
-      "url": "https://dailynews.lk/2026/12/17/breaking-news/1057994/temple-city-project-discussed-under-presidents-patronage",
-      "title": "Temple City Project Discussed under President’s Patronage",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T00:01:27.893974+05:30"
-    },
-    {
       "url_hash": "55fb6fe24223b0a6",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUWF1THFHQ0o0emVYd0FlMDJIZjEtX01UYkFiSzFqSEdHS1J0Wnh1NHM1UWZubGtYVFJDZjVpZU93eF9mRV9iTkRPR2gzeWs4T3pqcEgyc2cyYUxjWF8tbTc1di1VbHI0SzZvUkQ2QWF6aUhMajlMNXRla1VtQjcwRUQ5TTdWZnlhNVpWREtKMUVHUnJldk9HWVpIcVkzQUhKRWt5b2MyeTZERjd6dDZHY29uNXFVdGZ2YUpBeTU2ZVFsMVUtOEkyUkRXekktMW1qNEFJ",
       "title": "Sailing: Singapore and USA claim team racing titles as UAE make history at IODA championship",
@@ -10977,6 +10963,21 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-24T17:16:24.332227+05:30",
       "card_headline": "වසර 20කට පසු ඕස්ට්‍රේලියාවට ග්‍රීෂ්ම ඍතුවේ නත්තලට හිම පතනයක් සිදුවීමේ ලකුණු"
+    },
+    {
+      "url_hash": "3bbe4ec4573865bc",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1paG9oZkpWV3RGMm1DNlFaWVRYemlMeG1NaW85SjJpbzFUQWVnMWJORlJjVUpySV9fYnNtdTFmS3NEeTY3WlFn",
+      "title": "Low-pressure area over Southwest Bay of Bengal expected to weaken gradually – Met. Dept.",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T17:45:59.185119+05:30"
+    },
+    {
+      "url_hash": "dfc603b85ea4cea3",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ORkp6VEZaUlcwUERlcU93b0Etcmc5a3Z6VTMwM29Gd3U2TjJ5c0RVYVh6OTQ4dlZuRHhHaTd5N1IzSmwzbmt3",
+      "title": "11 drunk drivers caught during special operation in Colombo",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T17:49:14.317519+05:30",
+      "card_headline": "කොළඹ නගරයේ ක්‍රියාත්මක කළ විශේෂ මෙහෙයුමකදී බීමත් රියදුරන් 11ක් අත්අඩංගුවට"
     }
   ]
 }
