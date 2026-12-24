@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "312c36e3e0db1450",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR1A4Wm9uTjBFRTcxcHIzNVo5c05pY2dEakRsbEt5SGFFS3VvTmU4bVdEZXFJLXJkMVBPbmRqazk2UDhFckFNRkViM05xLWpXY0l2VTBfTVBjSE1DeElWcElxZXU2Zm0tdEJ0Vlk1OEhmREladmtKVl8tbkhYbURhN01Rbi1xWnN0dlJSNElJc1ZLTC1uamxrOW9VOVFyWC1hbDRGLXdiOHdUa18wRmstQXY0cm1MMXpkdGplVGFqQ3k1WjJBSS1zNmhyVUVtLVhJdmU4bg",
-      "title": "This Tropical Island Is One of the World’s Most Overlooked Safari Destinations",
-      "source_name": "Fodors Travel Guide",
-      "seen_at": "2026-12-18T00:01:28.026492+05:30"
-    },
-    {
-      "url_hash": "7be23a8b69c26733",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T00:01:28.038497+05:30"
-    },
-    {
-      "url_hash": "620dc80c2b5300dd",
-      "url": "https://hiru.lk/mMJ2Vr",
-      "title": "තාවකාලිකව වසා තැබූ  \"කුමන\" ජාතික වනෝද්‍යානය ලබන 21 යළි විවෘත කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T00:01:28.050421+05:30"
-    },
-    {
       "url_hash": "087ba44b5a223826",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORG9aRlQ3UFlLaTRiWjdWTWRpSkJpb2hpcVFuTDB6T0Z3S0pUSmxleUVsemx5eFBNRmZQUGdyVmFhLUM2cmMtX0d3YkJ4Vm0xR3o0UE9ib0czWTE1bUV4TGxrY29ldFhueUlyNnpoU3VGMzNjdEpTOWZSSmxpdDZtT05kMmgzY084TzN2bHBYMG4xOG5YbjRteTduWjFsRldDeGViZ3FQSE9pd2RXLXJUZHlPYlRGRTExQjNPdG0tS1NxaWE4dDN2dE5HV0RTcENOT3BrOXVCaFRvTjV5VnpTaWpzS01UbjlwUHc",
       "title": "Britain’s prime minister unveils plan to replace centuries-old House of Lords with elected senate - Daily Mirror",
@@ -10984,6 +10963,29 @@
       "source_name": "ESPNcricinfo - Sri Lanka Cricket",
       "seen_at": "2026-12-24T19:01:05.839299+05:30",
       "card_headline": "ඉන්දියාවට එරෙහි දෙවන තරගයේදී ශ්‍රී ලංකා සංචිතයට වෙනස්කම් තුනක් එක්වෙයි"
+    },
+    {
+      "url_hash": "cedd360ca706395a",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcmh0aXpUdTl3VWRRaXk2X2tlRWw2THlsYlkzVEdFWXVfYUU5cVNJbFZRazl1RGk3VTg5VU9HUUl2c3VUMnZhTnU2bmxOSk0wRklpcHNDcWJkNy1ZSkpaVTNQTE1CUjQyU2JwSlR5cUVDYm9mZUVfZWNrRU1CTy1JeHZOYUhKdS1qanVvOVppTzk0Vlg3",
+      "title": "Thunder showers expected, Met Dep warns",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-24T19:31:00.446346+05:30"
+    },
+    {
+      "url_hash": "1dfb38a78cec9869",
+      "url": "https://hiru.lk/yY8WBF",
+      "title": "නත්තල් දිනය නිමිත්තෙන් හෙට දිවයින පුරා සුරාසැල් වැසේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T19:33:14.561690+05:30",
+      "card_headline": "නත්තල් දිනය සමරමින් හෙට දිවයින පුරා සුරාසැල් වසා දැමීමට සුරාබදු දෙපාර්තමේන්තුවෙන් නියෝගයක්"
+    },
+    {
+      "url_hash": "1106581a76b11155",
+      "url": "https://www.newswire.lk/2026/12/24/free-spectacles-programme-for-university-students-to-continue-in-2027",
+      "title": "Free spectacles programme for university students to continue in 2027",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T19:33:34.077587+05:30",
+      "card_headline": "විශ්වවිද්‍යාල සිසුන් වෙනුවෙන් ක්‍රියාත්මක නොමිලේ කණ්නාඩි බෙදාදීමේ වැඩසටහන 2027 වසරේද ක්‍රියාත්මකයි"
     }
   ]
 }
