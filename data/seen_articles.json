@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6eb141e50c9afb3b",
-      "url": "https://hiru.lk/d8K9Qf",
-      "title": "ඩිජිටල් හැඳුනුම්පත් ව්‍යාපෘතියට එරෙහි පෙත්සම සලකා බැලීම මාර්තු 2 වැනිදාට කල් යයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T12:01:18.070276+05:30",
-      "card_headline": "ඩිජිටල් හැඳුනුම්පත් ව්‍යාපෘතියට එරෙහි පෙත්සම මාර්තු 2 වැනිදාට කල් යයි"
-    },
-    {
-      "url_hash": "05e2ca7d2ad6375f",
-      "url": "https://www.newswire.lk/2026/12/17/digital-id-petition-over-biometric-data-sharing-with-indian-firm-fixed-for-march",
-      "title": "Digital ID : Petition over biometric data sharing with Indian firm fixed for March",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T12:15:51.233354+05:30"
-    },
-    {
       "url_hash": "58cf0deb83e8fee5",
       "url": "https://dailynews.lk/2026/12/17/local/1057795/england-to-offer-free-bus-travel-for-16-and-17-year-olds-from-april-2028",
       "title": "England to offer free bus travel for 16 and 17-year-olds from April 2028",
@@ -10969,6 +10954,21 @@
       "title": "ඉන්දු - ශ්‍රී ලංකා දෙවන විස්සයි විස්ස ගැටුම අද",
       "source_name": "Hiru News",
       "seen_at": "2026-12-24T08:46:20.742811+05:30"
+    },
+    {
+      "url_hash": "e8e8cf5737a2f9ca",
+      "url": "https://www.newswire.lk/2026/12/24/un-makes-history-with-appointment-of-first-female-interim-chief",
+      "title": "UN makes history with appointment of first female interim chief",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T09:00:53.631501+05:30"
+    },
+    {
+      "url_hash": "c4e0d17959439a12",
+      "url": "https://dailynews.lk/2026/12/24/local/1059150/fairly-heavy-showers-above-50-mm-likely-in-several-districts-today",
+      "title": "Fairly heavy showers above 50 mm likely in several districts today",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-24T09:01:04.461971+05:30",
+      "card_headline": "බස්නාහිර සහ සබරගමුවට මිලිමීටර් 50ක වැසි: දිස්ත්‍රික්ක කිහිපයකට කාලගුණයෙන් අනතුරු ඇඟවීමක්"
     }
   ]
 }
