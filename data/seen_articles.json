@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2723e5bb30fb6313",
-      "url": "https://www.newswire.lk/2026/12/17/five-held-with-illegal-guns-and-wildlife-meat-in-meegalewa",
-      "title": "Five held with illegal guns and wildlife meat in Meegalewa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T16:18:54.926526+05:30",
-      "card_headline": "මීගමුව සහ මීගලෑව ප්‍රදේශවල සිදුකළ වැටලීම්වලදී අලුතින් ගිනි අවි සහ මස් සමඟ 5ක් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "4b003241b975fb5a",
-      "url": "https://hiru.lk/5RQ72d",
-      "title": "මැතිවරණ පොරොන්දුවක් කඩකළැයි පිංකම් ගෙදරකදී හමුවූ මාලිමාවේ මන්ත්‍රීවරයෙකුට ගුටි පූජාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T16:32:17.209101+05:30",
-      "card_headline": "මැතිවරණ පොරොන්දුවක් කඩකිරීම නිසා පිංකම් ගෙදරකදී NPP මන්ත්‍රීවරයෙකුට පහරදීමක්"
-    },
-    {
-      "url_hash": "be3fdfeff1b2af55",
-      "url": "https://www.newswire.lk/2026/12/17/resource-rich-uva-province-does-not-need-to-be-poor-minister",
-      "title": "Resource-rich Uva Province does not need to be poor – Minister",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T16:46:00.706022+05:30"
-    },
-    {
       "url_hash": "1ff6f7104762f2a9",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80TkhfSm9WM1RDS3ZNc0dEcjUxcWlYODViWTN2RGpCSWQ2bzVNQjVxTkxrdlVGYmJHb0ItWmRSR2Z0T19CYmJN",
       "title": "26 luxury vehicles imported without following proper procedures seized by TID",
@@ -10974,6 +10951,29 @@
       "source_name": "Sri Lanka",
       "seen_at": "2026-12-24T16:31:59.354847+05:30",
       "card_headline": "සැකය වෙනුවට ධනාත්මක බලාපොරොත්තු තබාගනිමු — විපක්ෂ නායක සජිත්ගෙන් ඉල්ලීමක්"
+    },
+    {
+      "url_hash": "20fe19f74aea3ea2",
+      "url": "https://www.newswire.lk/business/kiu-university-and-the-republic-of-maldives-mark-a-historic-milestone-in-bilateral-higher-education-cooperation-through-landmark-mou",
+      "title": "KIU University and the Republic of Maldives Mark a Historic Milestone in Bilateral Higher Education Cooperation Through Landmark MoU",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T16:45:48.572783+05:30"
+    },
+    {
+      "url_hash": "61d0bac4707657a3",
+      "url": "https://hiru.lk/hW4x2Y",
+      "title": "පාකිස්ථානයේ බෝම්බ පිපිරීමකින් 12 දෙනෙකුට දිවි අහිමි වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T16:46:12.213039+05:30",
+      "card_headline": "පාකිස්ථානයේ සිදුවූ දරුණු බෝම්බ පිපිරීමකින් 12 දෙනෙකු ජීවිතක්ෂයට පත්වෙයි"
+    },
+    {
+      "url_hash": "91ca641756852228",
+      "url": "https://www.newswire.lk/2026/12/24/caa-conducts-festive-season-raids-at-welisara-and-peliyagoda-markets",
+      "title": "CAA conducts festive season raids at Welisara and Peliyagoda markets",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T16:46:57.613185+05:30",
+      "card_headline": "උත්සව සමයේ පෑලියගොඩ සහ වෙළිසර ප්‍රධාන වෙළෙඳසැල් සංකීර්ණ CAA හදිසියේ වටලයි"
     }
   ]
 }
