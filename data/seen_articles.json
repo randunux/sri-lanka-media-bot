@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0d8614a86beae5ce",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTNuTmZ3Si1QN2dkTmg1eWhBSUIyWGlRZzhhcmpSaWIzMnZzNDBrcVI2M1JicDhRMlJ6cFRCbTV5TGEwcDhteXk0NGtDclo5TVZTWm52Z01ST0FrY1RScmpKbWhSb1VQRnhNTVZxYlR5M2psUGpDZ0ZfN083Yl9GT2JpaHJrM2tuazZ4SFZNV00xMGJQRE1TcElyQkQyLWFVQlc1aw",
-      "title": "TikTok hit with massive €1.91 billion fine over addictive features",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-18T02:00:57.164734+05:30"
-    },
-    {
-      "url_hash": "a91145c9b7bcb5f8",
-      "url": "https://dailynews.lk/2026/12/18/general-opinion/1057934/gen-zs-relationship-with-religion",
-      "title": "Gen Z’s relationship with religion",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T02:00:57.184792+05:30"
-    },
-    {
       "url_hash": "88c12ec965dcf2d5",
       "url": "https://dailynews.lk/2026/12/18/sports/1058021/wellalage-hasaranga-record-stand-gives-india-a-late-scare",
       "title": "Wellalage-Hasaranga record stand gives India a late scare",
@@ -10996,6 +10982,20 @@
       "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
       "source_name": "BBC World News",
       "seen_at": "2026-12-25T04:00:43.799066+05:30"
+    },
+    {
+      "url_hash": "247155a3f60e0823",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVlLUnUzWmtxWEtoWlBQbTFENFM4VVBpMThzUENmUDRUajhpaEJ2aG04LXFGc3gxSDJWUEJ3WF9mODF6WElYTHg5WG9uY3NGZmRmSGhDemxyNUpqcHhvaUNyNVVYWGc3cFNneGpQR0RCUDJqSFFCNi0xbXhEWVlDU2Q3b1J0Z1AybDFhX3FhdXJiSUVJeWtaT2EySnFhUG8ycXI4TkNELW1kRU14NWMzaUFjQ0pyME5lTWhCdlhR",
+      "title": "RR Construction gets Rs. 669 m contract for restoration of selected road sections",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T05:00:44.818875+05:30"
+    },
+    {
+      "url_hash": "88a0b8036a243720",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3RtcEktNG9SSV9BSGNibXFNRkRXNU5UcE13NFRRQ0V3bWRDR3J3YVRRYkNjM005UW9feWNUZWJwajJpdkY2TndobkhqLTdfb0NMMkZKVGNPTDF2anZKYnFmbktEbklfQ1N2TE5VS0QzZzN5SEhsQWJJcVVjZWxQM045ZnJzNnlYRlRQc3pLd21QaXQwdWVxVTlTX0lCR0VXMS1rdldjSDFMOTllVEE1NE41TjFpVlFuM1dGbWt6TXrSAcYBQVVfeXFMTXlhZl81QjFueVdHR3dIbVg3ZkduY1BNbXBIazFJMktUREJrd1hWWTY5aDFVUTBQLVRpSElhamtuUjMxZEZDZ0JMT1lwOHhfYWR5NmZpMXNBeEJQdG1QaWNIVFBGR01qR2lfRzhONU1KVHBoX05Xc0phdDc4S1NfQWNKX2VtYml4cUpEVTVmTnJMV1YtY0stdEN4OEV2elh6RTZCV1AyVERicXhIejZteHl5UXNQUXd6YVAwbkRsaHd0NFo3anJB",
+      "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+      "source_name": "Mongabay",
+      "seen_at": "2026-12-25T05:00:44.830210+05:30"
     }
   ]
 }
