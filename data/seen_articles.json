@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3cc9f00c1fc3c915",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGpub29pcUQtVEx3VGo1bGtqZk5CWFVqYnk4b25RRFNaSXdXcjFvdnBxXzAzYklsY1p3OUdxeVFlcGZkNHVZWVFLRG5QWFg3djkzM25JSGFHLXpmaElHa1B4RnlybnRHRVd4Rkc5cTYxLUxPZVBST0V6M21DdUdud09ZTHNBR2VQVm4wRGJ3WTBMRjZmT29SbGZRMkxmU1VGMWh5WjFDRzdGUnYtMVFfa3Bxcw",
-      "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
-      "source_name": "Mongabay",
-      "seen_at": "2026-12-17T11:16:09.342637+05:30",
-      "card_headline": "වාසස්ථාන විනාශ වීම හේතුවෙන් ශ්‍රී ලංකාවේ අලි දැඩි සමාජ බිඳවැටීමකට"
-    },
-    {
-      "url_hash": "913dcdfc46a65f75",
-      "url": "https://hiru.lk/LYTfK1",
-      "title": "අධිකරණ ඇමති සහ යුරෝපා සංගමයේ ශ්‍රී ලංකා තානාපතිනිය අතර හමුවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T11:16:17.271912+05:30"
-    },
-    {
-      "url_hash": "7efc5389dfdd8edb",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU016RzJEc21mbktIaUFlcGE5S09CZzRQZWppQUREeEYzSFg0cXlxNTM3aG9FeVN1TllIR2hLZ25jOTdSNWswYXZjUzdfOVRfOVk3MmF1U1piSTZfaTI5QUhUdnc0MGxrRGt5LVcycFp5c1ZDT2xuQVdLN1RBY05yRjQtVndLeWY5UU5GMHJ0SU0xNDNlekFyMURiVk5YdHc",
-      "title": "District Results - Kalutara",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T11:30:39.598517+05:30"
-    },
-    {
       "url_hash": "4382194fcd182a1b",
       "url": "https://hiru.lk/P3QHrJ",
       "title": "සභික ධූර අහිමි කළ ශ්‍රීලනිප සභිකවරියන් තිදෙනෙකුගේ පෙත්සම් අධිකරණය ප්‍රතික්ෂේප කරයි",
@@ -10968,6 +10946,28 @@
       "title": "CFMOTO and ZEEHO expand dealer network to over 50",
       "source_name": "Daily FT",
       "seen_at": "2026-12-24T06:15:54.702438+05:30"
+    },
+    {
+      "url_hash": "89ca4a48f7bcf35f",
+      "url": "https://hiru.lk/nH1ga6",
+      "title": "බස්නාහිර, සබරගමුව සහ වයඹ පළාත්වලත් මහනුවර, නුවරඑළිය, ගාල්ල සහ මාතර දිස්ත්‍රික්කවලටත් අද දිනයේ වැසි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T06:45:48.364156+05:30"
+    },
+    {
+      "url_hash": "7ba56915c556a54e",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T06:45:48.378028+05:30"
+    },
+    {
+      "url_hash": "f99aebdee47e2f33",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "title": "US-China trade truce extended by six months",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T06:46:09.684431+05:30",
+      "card_headline": "ඇමෙරිකාව සහ චීනය අතර වෙළඳ යුද්ධය තවත් මාස 06කට දීර්ඝ කෙරේ"
     }
   ]
 }
