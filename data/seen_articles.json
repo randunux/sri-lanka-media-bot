@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f49b12038a648e35",
-      "url": "https://www.newswire.lk/2026/12/17/vavuniya-business-owners-briefed-on-tax-relief-and-funding",
-      "title": "Vavuniya business owners briefed on tax relief and funding",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T15:45:55.382822+05:30"
-    },
-    {
       "url_hash": "d0bdf77a178b59c8",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lWXk0WjRSUzlfWG1XZmRrdUJuSWhJWDlocHd2aE95VEI1NjY0am9lQmtzb1ZRNHJNazJn",
       "title": "Huawei Hosts Dialogue on Battery Storage and Sri Lanka’s Renewable Energy Future - Lanka Business News",
@@ -10977,6 +10970,13 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T15:16:56.202900+05:30",
       "card_headline": "DMT පරිශ්‍රයේ නොගත් වාහන අංක තහඩු 100,000ක් විනාශ කිරීමට අවසන් නිවේදනයක්"
+    },
+    {
+      "url_hash": "290ba4ad8ee8208a",
+      "url": "https://www.newswire.lk/2026/12/24/lpg-shipment-arrives-today-litro-assures-adequate-supplies-for-january",
+      "title": "LPG shipment arrives today; Litro assures adequate supplies for January",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T15:31:19.754866+05:30"
     }
   ]
 }
