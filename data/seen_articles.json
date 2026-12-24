@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "919cd0ac86a48386",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T00:01:28.140028+05:30"
-    },
-    {
-      "url_hash": "095f7f74c358819e",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wSGloM2l2dkhCeVBXc3ZuU0hyZmVJelRFNHVVbEJRcnJsTDNFdkN6cVJQdE9KeGxYN2RITG0zTFl4TWFEblln",
-      "title": "Russian Foreign Minister Lavrov holds talks with Sri Lankan counterpart Vijitha Herath in Moscow",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T01:01:07.800492+05:30"
-    },
-    {
       "url_hash": "1c142411569df02a",
       "url": "https://dailynews.lk/2026/12/17/breaking-news/1057807/nepal-demands-investigation-into-deaths-of-04-un-peacekeepers-in-israeli-strike",
       "title": "Nepal Demands investigation into Deaths of 04 UN Peacekeepers in Israeli Strike",
@@ -10988,6 +10974,22 @@
       "source_name": "EconomyNext",
       "seen_at": "2026-12-24T20:16:45.045094+05:30",
       "card_headline": "රාජ්‍ය සේවක කළමනාකරණය සඳහා GovTech පද්ධතියක් ශ්‍රී ලංකාව තෝරාගනියි"
+    },
+    {
+      "url_hash": "9bf75a73afdbde3f",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGUwNFRIbWQ5T0ZjM1BIZ2d1LW00cnViVWUwWFkxSGJFcHNuaTNVUVBpVjJvTXhscTk5WXFjWUZrd2ZNMFN1TkxNdFlERXJvMWZHSUdwRnFSTThsWHJrNGQxWDQxNjFTV3B1aXMxc3RKV3o4UjVsb3JmZzlvS3lTXzEwS1BxcmEtdmNndU9CVzBtUG1tTkVLa2lnZ2VCUmg4YU1kSGxFbw",
+      "title": "How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "source_name": "Google News - Sri Lanka",
+      "seen_at": "2026-12-24T21:19:39.638564+05:30",
+      "card_headline": "ජනාධිපති අනුර කුමාර ශ්‍රී ලංකා ආර්ථිකය ඉන්දියාවට සමීප කරන්නේ කෙසේද?"
+    },
+    {
+      "url_hash": "9fce1ea7b46602dc",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTBsd3Fpc3BteDV1LVZpWkdpb1Z0bk1RTWVqclZxblNGQldYbWpiRmJLN1dic3ljb1MxdDBWdV9OMG1yRFBOeE5NQmhDVGJlVjJiYnJoNm5hMmVRSS1ySkVpNGdRY1Bvc1B5bjVkTjhvVi1fT1RrUUtObGFvZXBEV0w3SGFnejAxVHZTajg4U2FqOXVHY25DR0xPX0tac3A1WkFkR20yYm5jbHZaX3RLWUZXQkkyQU5lN1ZSemFrWWtkVFA4YjlRN0lGZzI",
+      "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
+      "source_name": "Mongabay",
+      "seen_at": "2026-12-24T21:19:58.701989+05:30",
+      "card_headline": "ආරක්ෂිත නොවන කෘමීන් සහ අපෘෂ්ඨවංශීන් ජාවාරම් කිරීම ශ්‍රී ලංකාවෙන් හෙළිවෙයි"
     }
   ]
 }
