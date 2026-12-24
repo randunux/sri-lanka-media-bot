@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "b82ae75a": {
-      "page": "voj",
-      "title": "Low-pressure area: Amber advisory issued for strong winds and rough seas",
-      "summary": "Low-pressure area: Amber advisory issued for strong winds and rough seas Newswire",
-      "source_name": "Newswire",
-      "category": "weather",
-      "color_preset": "breaking",
-      "card_headline": "අඩු පීඩන කලාපයක් හමුවේ **තද සුළං සහ රළු මුහුද** ගැන Amber නිවේදනයක්",
-      "facebook_post": "දිවයිනට ආසන්න මුහුදු ප්‍රදේශයේ වර්ධනය වී ඇති අඩු පීඩන කලාපය හේතුවෙන් දිවයින වටා වන මුහුදු තීරයේ තද සුළං හමන බැවින් සහ මුහුද රළු විය හැකි බැවින් කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විසින් Amber මට්ටමේ විශේෂ අනතුරු ඇඟවීමේ නිවේදනයක් නිකුත් කර තිබේ.\n\nමේ හේතුවෙන් ඉදිරි පැය කිහිපය තුළ මුහුදු ගමන් සහ ධීවර කටයුතුවල නිරත වන පිරිස් වෙත දැඩි අවධානයෙන් පසුවන ලෙසත්, බලධාරීන් නිකුත් කරන ඉදිරි උපදෙස් පිළිපදින ලෙසත් කාලගුණ විද්‍යා දෙපාර්තමේන්තුව වැඩිදුරටත් දැනුම් දෙයි.",
-      "caption": "දිවයිනට ආසන්න මුහුදු ප්‍රදේශයේ වර්ධනය වී ඇති අඩු පීඩන කලාපය හේතුවෙන් දිවයින වටා වන මුහුදු තීරයේ තද සුළං හමන බැවින් සහ මුහුද රළු විය හැකි බැවින් කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විසින් Amber මට්ටමේ විශේෂ අනතුරු ඇඟවීමේ නිවේදනයක් නිකුත් කර තිබේ.\n\nමේ හේතුවෙන් ඉදිරි පැය කිහිපය තුළ මුහුදු ගමන් සහ ධීවර කටයුතුවල නිරත වන පිරිස් වෙත දැඩි අවධානයෙන් පසුවන ලෙසත්, බලධාරීන් නිකුත් කරන ඉදිරි උපදෙස් පිළිපදින ලෙසත් කාලගුණ විද්‍යා දෙපාර්තමේන්තුව වැඩිදුරටත් දැනුම් දෙයි.\n\n#SriLankaWeather #WeatherUpdateLK #MetDeptLK #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ditwah_2025-11-29_0905Z.jpg/1280px-Ditwah_2025-11-29_0905Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://pixabay.com/get/gb07330c11069da4cf12eeceee047747a9184bbbaefcb76ae96f3792d9502f67b287a82fb75b854a7c3112394edc5722fb51ad6562803f78bc8cdfc3ace5f045b_1280.jpg",
-        "https://pixabay.com/get/g7ee3a30b03c17626a608f5f0346864f13456e5654564826ce370ef835bb05726e6087d3a9ee8d824f548878a82b115621d84337ae139247fd9c7b6adb9d541d2_1280.jpg"
-      ],
-      "person_query": "",
-      "topic_query": "Sri Lanka Weather",
-      "unsplash_query": "rough sea storm",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "b82ae75a",
-      "created_at": "2026-12-23T23:03:15.413243+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 2389,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCVVrLAXeHQhiVpSHDLzuLJqm30U0XgAC4yJrGzXFYFUcrMA7xVN_9QEAAwIAA3cAAz0E",
-      "text_message_id": 2390
-    },
     "cbd6bc5a": {
       "page": "voj",
       "title": "Three-wheeler driver shot in Kohuwala",
@@ -1609,6 +1582,33 @@
       "photo_message_id": 2505,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCclrLRtGHfY9u_w4ibkLYJF62DjYlAACSBdrGzXFcFU5__VZUfYI-wEAAwIAA3cAAz0E",
       "text_message_id": 2506
+    },
+    "bd874de5": {
+      "page": "voj",
+      "title": "Sri Lanka bowl, make three changes against unchanged India",
+      "summary": "Jayawardena, Chameera, and Viyaskanth came in for Nissanka, Theekshana, and Wickramasinghe",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "category": "cricket",
+      "color_preset": "default",
+      "card_headline": "ඉන්දියාවට එරෙහි දෙවන තරගයේදී ශ්‍රී ලංකා සංචිතයට **වෙනස්කම් තුනක්** එක්වෙයි",
+      "facebook_post": "ඉන්දියාව සමඟ පැවැත්වෙන තරගයේදී කාසියේ වාසිය දිනාගත් ශ්‍රී ලංකා කණ්ඩායම පළමුව පන්දු රැකීමට තීරණය කර ඇති අතර, කණ්ඩායමේ වෙනස්කම් තුනක් සිදු කර තිබේ. ඊට අනුව නිශ්ශංක, තීක්ෂණ සහ වික්‍රමසිංහ වෙනුවට ජයවර්ධන, චමීර සහ වියස්කාන්ත් අද තරගයේදී කණ්ඩායමට කැඳවා ඇත.",
+      "caption": "ඉන්දියාව සමඟ පැවැත්වෙන තරගයේදී කාසියේ වාසිය දිනාගත් ශ්‍රී ලංකා කණ්ඩායම පළමුව පන්දු රැකීමට තීරණය කර ඇති අතර, කණ්ඩායමේ වෙනස්කම් තුනක් සිදු කර තිබේ. ඊට අනුව නිශ්ශංක, තීක්ෂණ සහ වික්‍රමසිංහ වෙනුවට ජයවර්ධන, චමීර සහ වියස්කාන්ත් අද තරගයේදී කණ්ඩායමට කැඳවා ඇත.\n\n#INDvSL #SriLankaCricket #CricketLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://pixabay.com/get/gdea231d0786b53885e8205acd71e58f452daac125bbf713486e1b6903eb54de48376a8fe24b9083e4be2d8e62421a8fbc2f5970693679dc23b529895d63e2d0f_1280.jpg",
+        "https://pixabay.com/get/g5b4a33d7201dcec8af431e75110a17205a84d2857bb96b68ad58d109c4f9b418d65aca85dd7b4e6b59d240f94145bb17ea7a163627c3b2c00459bf98fec7d0fa_1280.jpg",
+        "https://pixabay.com/get/g93e1ac506052b803992418c7c58d4038e0b2425c287b254d4c5fa6cba512e2e5c2f3a9763f284ff20afe5bbbaaf1d684f92cf05838fcfc4a1e4efa7ecd620c27_1280.jpg"
+      ],
+      "person_query": "Vijayakanth Viyaskanth",
+      "topic_query": "Sri Lanka Cricket team",
+      "unsplash_query": "cricket match stadium",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "bd874de5",
+      "created_at": "2026-12-24T19:01:02.412238+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 2507,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCctrLR6Yb_NWRcSaiOplG9Dhhw1sTQACuRdrGzXFcFVJA4CQaqQCmgEAAwIAA3cAAz0E",
+      "text_message_id": 2508
     }
   }
 }
