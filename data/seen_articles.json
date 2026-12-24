@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "42372d81d8df16bb",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CNUg5b1lKOFpxek5OaWtlWjQtek8wWnJSMzVna2E2ZWNfOVhueFYzVzNfSEtiV2luWWFqRHVDcGxTWkpoV0dF",
-      "title": "Finance Commission recommends Rs. 660 billion for Provincial Councils in 2027",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T14:52:53.554377+05:30",
-      "card_headline": "2027 වසරේ පළාත් සභාවලට රුපියල් බිලියන 660ක් ලබාදීමට මුදල් කොමිසමේ නිර්දේශයක්"
-    },
-    {
-      "url_hash": "4a6da9d7b8904865",
-      "url": "https://hiru.lk/fy16R5",
-      "title": "බ්‍රිතාන්‍යයේ ඉතිහාසගත උණුසුම්ම වසර බවට 2026 පත්වන ලකුණු",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T15:00:54.645403+05:30"
-    },
-    {
-      "url_hash": "8dce7976975978c6",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T15:01:33.865674+05:30"
-    },
-    {
       "url_hash": "ff9fe30ecaf25daa",
       "url": "https://hiru.lk/RRy83w",
       "title": "මූලාශ්‍ර අපහැදිළි වත්කම් රැස් කිරීමේ චෝදනාවට පිලිපීන උප ජනපති සාරා ඩුටර්ටේ වැරදිකාරිය වෙයි",
@@ -10978,6 +10956,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T13:48:09.777598+05:30",
       "card_headline": "ශ්‍රී ලංකාව සහ රුවන්ඩාව අතර විදේශ ගිවිසුම් දෙකකට කියුගාලි නුවරදී අත්සන් තැබේ"
+    },
+    {
+      "url_hash": "3102f2e6759cce78",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BaWtFaEZ1dWFTaldNT0hVd2hsMWNMTEg0Ums2VjBaNGYwNjU1T1NFOWhfOUNBeVZrOTl0OW9XZ2NRUFBZTFNxZg",
+      "title": "Sri Lanka’s premier FinTech program opens doors to 200 university students",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T14:00:52.029755+05:30"
+    },
+    {
+      "url_hash": "97b7218dd8a22734",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CaVVIRVFMci1FMGw0dDNINkJhRVVPbDVsZF9jbkhSZV9tczA0UHRYVGI4V1JDLWlkYzNZWjRjVkt5a0FMaUVB",
+      "title": "Opposition MPs complain to CPA & IPU over rejection of no-confidence motion against Speaker",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T14:01:11.651449+05:30"
+    },
+    {
+      "url_hash": "a874c5924f14f6f8",
+      "url": "https://hiru.lk/bZd0K1",
+      "title": "අදත් ගෑස් නැවක් ආවා - ජනවාරියේදී හිඟයක් නෑ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T14:01:46.528499+05:30",
+      "card_headline": "තවත් LP ගෑස් නැවක් දිවයිනට: ජනවාරියේ ගෑස් හිඟයක් නෑ කියා Litro කියයි"
     }
   ]
 }
