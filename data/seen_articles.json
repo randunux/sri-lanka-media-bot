@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "10aeaf48282f80e4",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE52eEFwSUtiWGJlanB4X0czZnNTMUoxdFdWbHFYa3VvdGhQcThMbmhlcHFvR0tnVmFBcmU3WWNSc0o0WEtvQjIw",
-      "title": "Two minor earthquakes measuring 2.7 and 2.3 recorded in Hali-Ela",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T11:49:37.050689+05:30",
-      "card_headline": "හැලිඇල ප්‍රදේශයේ සුළු භූ කම්පන ප්‍රමාණයන් දෙකක් අද වාර්තා වෙයි"
-    },
-    {
       "url_hash": "63fdb801506dc0eb",
       "url": "https://www.newswire.lk/2026/12/17/smart-investment-govt-plans-maize-cultivation-on-20000-hectares-of-paddy-land",
       "title": "Smart investment: Govt plans maize cultivation on 20,000 hectares of paddy land",
@@ -10969,6 +10961,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-24T07:31:56.006758+05:30",
       "card_headline": "UN 81 වසරක ඉතිහාසයේ පළමු කාන්තා මහලේකම්වරිය ලෙස Catherine Pollard පත්වෙයි"
+    },
+    {
+      "url_hash": "3da6662ee78cd8cc",
+      "url": "https://hiru.lk/jc2QzV",
+      "title": "වසර 128කට පසු ශ්‍රී ලංකාවෙන් නව ගෝනුස්සන් විශේෂයක් සොයා ගැනේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T07:46:49.803815+05:30",
+      "card_headline": "වසර 128කට පසු නව ගෝනුස්සන් විශේෂයක් ශ්‍රී ලංකාවෙන් සොයා ගැනේ"
     }
   ]
 }
