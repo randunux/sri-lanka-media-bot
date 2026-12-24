@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2c070dd8b5163492",
-      "url": "https://hiru.lk/1X4kf9",
-      "title": "ගිනි අවි බලපත්‍ර වාර්ෂිකව අලුත් කිරීම අනිවාර්යයි - පොලිස් මූලස්ථානය",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T14:01:59.697596+05:30"
-    },
-    {
-      "url_hash": "bf69e5d21f9112f0",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T14:02:55.946145+05:30",
-      "card_headline": "මාධ්‍යවේදිනියකට මරණ තර්ජන එල්ල කළ Auckland නගරාධිපතිට ගැටුම් නිරාකරණ පුහුණුවක්"
-    },
-    {
-      "url_hash": "7aa3255b0f7d98c1",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
-      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T14:15:47.405786+05:30"
-    },
-    {
       "url_hash": "dc4d2c870823dde4",
       "url": "https://www.newswire.lk/2026/12/17/wellawatte-railway-station-to-be-modernised-within-six-months",
       "title": "Wellawatte Railway Station to be modernised within six months",
@@ -10977,6 +10955,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T12:31:24.215269+05:30",
       "card_headline": "උත්සව සමයේ අසාධාරණ ලෙස මිල ඉහළ නංවන වෙළෙඳසැල් මරණ පරීක්ෂණ CAA වැටලීම් අරඹයි"
+    },
+    {
+      "url_hash": "7f648b3f852d3cb0",
+      "url": "https://hiru.lk/bA88Pq",
+      "title": "අමෙරිකාවට දරුණු හිම කුණාටු - ගුවන් ගමන් 9,000කට අධික සංඛ්‍යාවකට බාධා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T12:45:53.439254+05:30"
+    },
+    {
+      "url_hash": "ecdcd6cf2f94dfe5",
+      "url": "https://www.newswire.lk/2026/12/24/weather-alert-amber-warning-issued-for-severe-lightning-in-13-districts",
+      "title": "Weather Alert : Amber warning issued for severe lightning in 13 districts",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T12:46:12.069089+05:30",
+      "card_headline": "දිස්ත්‍රික්ක 13කට අකුණු අනතුරු ඇඟවීමේ Red Alert නිවේදනයක් නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "fcc57a572c8ed9b2",
+      "url": "https://www.newswire.lk/2026/12/24/sri-lanka-bound-cocaine-worth-inr-100-crore-seized-in-tamil-nadu-one-arrested",
+      "title": "Sri Lanka-bound cocaine worth INR 100 crore seized in Tamil Nadu, one arrested",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T12:46:17.613792+05:30"
     }
   ]
 }
