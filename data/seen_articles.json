@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0c9d28da5a957d59",
-      "url": "https://www.newswire.lk/2026/12/17/britain-plans-mandatory-150-annual-bbc-fee-for-all-households",
-      "title": "Britain plans mandatory £150 annual BBC fee for all households",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T11:15:53.121973+05:30"
-    },
-    {
-      "url_hash": "a48bacdcb9d0665e",
-      "url": "https://www.newswire.lk/2026/12/17/google-to-pay-record-1-billion-over-childrens-online-privacy-violations",
-      "title": "Google to pay record $1 billion over children’s online privacy violations",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T11:15:53.140780+05:30"
-    },
-    {
       "url_hash": "3cc9f00c1fc3c915",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGpub29pcUQtVEx3VGo1bGtqZk5CWFVqYnk4b25RRFNaSXdXcjFvdnBxXzAzYklsY1p3OUdxeVFlcGZkNHVZWVFLRG5QWFg3djkzM25JSGFHLXpmaElHa1B4RnlybnRHRVd4Rkc5cTYxLUxPZVBST0V6M21DdUdud09ZTHNBR2VQVm4wRGJ3WTBMRjZmT29SbGZRMkxmU1VGMWh5WjFDRzdGUnYtMVFfa3Bxcw",
       "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
@@ -10968,6 +10954,20 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-24T06:08:15.602131+05:30",
       "card_headline": "ජයිකා මූල්‍ය උගුලක් බවට කළ ප්‍රකාශයට ජපානයෙන් සමාව ඉල්ලයි AASL"
+    },
+    {
+      "url_hash": "1245cf1eb12c78fe",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWEtQZF9DaUJOdGliLXgxdEJ6dHNwRnRRLVFyV0JCVUlkdEEtMTRmaGI4RF8yTkMwWWF1MnluNFpRNGpCam4xdTFoYlJDaWJ5UU9DeTU2Uzl5OFJKSWF5djFUZzQtX3VpaXVjRnVRUlVGRU91Unp1VllId0JsYWxwcFU2bUlGemVYR0JENEZRNmYyZm13MmVHSTBoa3pkdw",
+      "title": "BOC to automate lending in Rs. 1 b digital overhaul",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T06:15:54.687812+05:30"
+    },
+    {
+      "url_hash": "df3a5d8f389091d7",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVJoR2dWT0tYaXFDYTRzcjdVNjFwYXVoR0h5YWxGMnVpMHVVc291bUduS2JvcFJiNzczY2p2c3lHVnF0NVhaNV81V1NlNXpHaTNMOVl2MHJJVXZwWVZldFF6ZnhaeWpWRE51VGFmaEJXWExieGs4SFZ0UDM1SXhhUFBESno4X3FTVUVN",
+      "title": "CFMOTO and ZEEHO expand dealer network to over 50",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T06:15:54.702438+05:30"
     }
   ]
 }
