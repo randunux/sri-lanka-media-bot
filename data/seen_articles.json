@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1c142411569df02a",
-      "url": "https://dailynews.lk/2026/12/17/breaking-news/1057807/nepal-demands-investigation-into-deaths-of-04-un-peacekeepers-in-israeli-strike",
-      "title": "Nepal Demands investigation into Deaths of 04 UN Peacekeepers in Israeli Strike",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T01:01:07.821362+05:30"
-    },
-    {
-      "url_hash": "e3d40856e1458339",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE0tVXotQWxaMnpnWkJLWFNHVkozRzl1blRydHdURl90ZTdaNG9DeXR1dldwNjgwNnk2QWRUT3F0UHA",
-      "title": "India draws level in series with 100th ODI win over Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T01:01:07.839575+05:30"
-    },
-    {
-      "url_hash": "8756956f0d600bff",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQXJOOGx1ZHBhREhoeDZZVUZuX1ZvMTBYakdGU0tmdlNqZjVoYm9kcjFtQjY0aEg0SXlmc0F2bm81Sjh5UFNJQVpfQkdVVFFSczRXQ1d1VElYVmFYZG81R0hfcG5MbUN2UVhvbzEyYVR6Yi1hR0lHZWcxcDExOEYxMWFlN0N1blFXV2RKalZLZVpqSkVDV1UxTERTRVVZd1pCMnJTcw",
-      "title": "responsAbility backs Sri Lanka's LOLC Finance with $30M debt facility",
-      "source_name": "Dealroom",
-      "seen_at": "2026-12-18T01:01:07.858037+05:30"
-    },
-    {
-      "url_hash": "f1201b9bb3b6f7d1",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chips going to China in fiery hearing",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T01:01:07.876325+05:30"
-    },
-    {
       "url_hash": "daba5d23f6eef3bc",
       "url": "https://hiru.lk/hq9gH1",
       "title": "දෙණියාය හමුදා කඳවුරක සෙබළෙකු සියදිවි හානි කරගනී",
@@ -10990,6 +10962,37 @@
       "source_name": "Mongabay",
       "seen_at": "2026-12-24T21:19:58.701989+05:30",
       "card_headline": "ආරක්ෂිත නොවන කෘමීන් සහ අපෘෂ්ඨවංශීන් ජාවාරම් කිරීම ශ්‍රී ලංකාවෙන් හෙළිවෙයි"
+    },
+    {
+      "url_hash": "8b877fddcdfce820",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wR1hBOGZLdC1QNURUbXp1YnotbVVERk9zNlJCVUFxa2dYTkJzS0ZjMVN4U05nYWRJaC1JQVhzVmFmVnh3Sms0",
+      "title": "Special traffic arrangements in Colombo from today",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T21:31:06.232064+05:30"
+    },
+    {
+      "url_hash": "f729203636f73f48",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14c3VCbHZ1QkY2NHFxcU9DTGhJTEYzWVlGS0NsVi12UGVOWWhjekhQYmFMS2o1djJQMHI5WEw2OUJteDk4MHFj",
+      "title": "Litro gas shipment arrives; stocks to be released this evening - Litro Chairman",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T21:31:24.890552+05:30",
+      "card_headline": "කොළඹට ගැස් රැගත් නෞකාවක් පැමිණේ: අද සවස සිට නව තොග බෙදා හරින බව ලිට සභාපති කියයි"
+    },
+    {
+      "url_hash": "6fe3886d08deeeb4",
+      "url": "https://www.newswire.lk/2026/12/24/air-astana-arrives-in-sri-lanka-strengthening-international-connectivity",
+      "title": "Air Astana arrives in Sri Lanka, strengthening international connectivity",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T21:31:36.051113+05:30",
+      "card_headline": "කටුනායක ගුවන්තොටුපළට ගොඩබැස්ස Air Astana ගුවන් සේවය සංචාරක ක්ෂේත්‍රයට නව ශක්තියක්"
+    },
+    {
+      "url_hash": "bb9884affdd027ed",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5iT1liR1JKdWx2bEowMUdZOUZjdU9pMlktNFNZYkxsRUJXaF9VamQ2R2preU1nUU1NLWV5SEVrQWpsSk5CQ3lV",
+      "title": "Sri Lankan Public Security Minister meets Pakistani PM; vows to further strengthen bilateral ties",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T21:31:47.007431+05:30",
+      "card_headline": "පාකිස්ථාන අගමැති හමුවූ ශ්‍රී ලංකා ආරක්ෂක ඇමති දෙරටේ සබඳතා තවදුරටත් ශක්තිමත් කිරීමට එකඟ වෙයි"
     }
   ]
 }
