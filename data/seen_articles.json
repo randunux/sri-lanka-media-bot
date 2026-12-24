@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "001f9214cc769535",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tSzVScG5sa0pWSzNFbXA5YXFKaTJ4TGJVckJlT1JsaTZtS1NhTk1iblBmX3MxSjFCZl9CTFNuN2lXTm53anY0",
-      "title": "France to consider revised bill to bar social media access for under-15",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T16:09:02.377393+05:30",
-      "card_headline": "වයස අවුරුදු 15ට අඩු අයට සමාජ මාධ්‍ය තහනම් කිරීමට ප්‍රංශය නව පනත් කෙටුම්පතක් සලකා බලයි"
-    },
-    {
-      "url_hash": "d29f96b7b1007551",
-      "url": "https://www.newswire.lk/2026/12/17/sri-lanka-seizes-luxury-vehicles-worth-rs-5-billion-in-illegal-import-probe",
-      "title": "Sri Lanka seizes luxury vehicles worth Rs. 5 billion in illegal import probe",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T16:18:22.335387+05:30",
-      "card_headline": "නීතිවිරෝධී ලෙස ආනයනය කළ රුපියල් බිලියන 5ක සුඛෝපභෝගී වාහන වැටලීමකදී අත්අඩංගුවට"
-    },
-    {
       "url_hash": "2723e5bb30fb6313",
       "url": "https://www.newswire.lk/2026/12/17/five-held-with-illegal-guns-and-wildlife-meat-in-meegalewa",
       "title": "Five held with illegal guns and wildlife meat in Meegalewa",
@@ -10975,6 +10959,21 @@
       "source_name": "teleSUR English",
       "seen_at": "2026-12-24T16:17:12.886768+05:30",
       "card_headline": "කෑගල්ලේ සුළි කුණාටුවෙන් අවතැන් වූවන් වෙනුවෙන් නැවත පදිංචිකිරීමේ නව ගම්මානයක් විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "7de0c7b9cb4f4e5f",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+      "title": "Ukraine and European allies call for 48-hour truce to be extended",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T16:30:55.909106+05:30"
+    },
+    {
+      "url_hash": "958313ec3c4ceafa",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3JYTkROelpvZW1CY2tBVW9uVWpzeFF4UDV2cVN4RWFCZU1BcUVnMmNwNGVfWC1ZUHJpNWtXek1PY0pZWHgwTjZfLXp4S1lTZ0l2NGxoX2lSOHgzendodmpVYUNrZHhCdzZTUHFjcXJ4b1ZscGlCaXIxR3BabjJ5NGZLRUxjZ2dPWGRCdXJxU0JJOXY5bU5aUGwzbFljMmtTclpPUnBjeVRPUQ",
+      "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition Let’s have positive hope rather than doubt: Sajith - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-24T16:31:59.354847+05:30",
+      "card_headline": "සැකය වෙනුවට ධනාත්මක බලාපොරොත්තු තබාගනිමු — විපක්ෂ නායක සජිත්ගෙන් ඉල්ලීමක්"
     }
   ]
 }
