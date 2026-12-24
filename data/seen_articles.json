@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9c608cb2697ce4f5",
-      "url": "https://hiru.lk/Sz2aJz",
-      "title": "වව්නියාවේ ව්‍යවසායකයින්ට රාජ්‍ය සහය දෙන්න නි. ඇමති  චතුරංග ගිහින්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T13:16:24.220450+05:30"
-    },
-    {
-      "url_hash": "4c54414fb03450bf",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GVGVPT1o1OE1NWThEd1hudUdiS0dTODBoZHR3T1o2eEpoUDI1eHlrQUhfYzdtQVJ6bUdYMW1VMFRBeHRZSnZn",
-      "title": "Mahaweli River water levels gradually receding; no flood threat reported",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T13:17:52.380345+05:30",
-      "card_headline": "මහවැලි ගඟේ ජල මට්ටම පහළට: ගංවතුර අවදානම පහව ගිය බව වාර්තා වෙයි"
-    },
-    {
-      "url_hash": "e6f8ba2045ce9d5b",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wQUpySkZQSUg0VVVkOHpwUWdKWXF3c3c1LU1mZHBOQW1URnB4cm5Cb3ZJYVMtSUhmSXNlWTJyRUN1R0dFS2hJ",
-      "title": "Rohit Sharma’s 179 powers India to 397/8 against Sri Lanka",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T13:17:58.102755+05:30"
-    },
-    {
-      "url_hash": "3f7eb56557fae59e",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5ZWJPUGgzZUlKSnpkbG1IRHhIdlI1MlJoaTAzSDBuQzB2a2lSQUQ2bTNmQXREYmxPTnVWbjdrNWpPc3NfSEJJ",
-      "title": "IPL 2027 to be played from March 27 to May 30",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T13:30:53.757247+05:30"
-    },
-    {
       "url_hash": "237c3e6073d12d69",
       "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -10975,6 +10946,35 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-24T11:20:14.689184+05:30",
       "card_headline": "රුසියානු - යුක්‍රේන නත්තල් සටන් විරාමය ක්‍රියාත්මකයි: ප්‍රහාරවලින් පීඩාවට පත් ජනතාවට තාවකාලික සහනයක්"
+    },
+    {
+      "url_hash": "d0f7453d49c6c542",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObmZYbzRZdUhhMkpDZVZ6WFBrVzJwX0RocXEwYk9vakVQVzZteVV5eGxCVTZsMnNkZGdMOVotX3FHNFk0ZTRjY3B4R2pnWW0zWWtXcGhJcVNvbGVHaElVOURYZVhlTEg0Z25Ka0xSNUxwNElFcW1WZks1Tm05R2NZS1ZSSFBsTkV1VkZnNUFBWmhhLUxvSV9Dc3VQS1hyRVU0LWVBRUZXR0NLQjJpUW5MV2ZOeWx2akRwcEZaMHBDUW5mOW91UDFn",
+      "title": "Local Authority -",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T11:30:51.126429+05:30"
+    },
+    {
+      "url_hash": "589457c849811079",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEdCOUo2Si1FY0NpX2lhOUdWZS1TUDFyYTRUMDNoODRkVndibEg0RUVrU0tqUnZvSTdfUWlRdmI4aFd2eVR3ay1Oek0ybXRBcV9jdlNtMWs2TUtiZ2FxWUE2M1NUQXNmNkhJc3oyaFBrNmhLSGtGMDNLSFJXMUJnbGtNVF9mcG5jR25oeXlSQkhGeDVkdHBaUUhaaW9xLVJ2SXplOUpKMGVDOXgwQ19sWlhaZmw2YkNiWnc",
+      "title": "UNICEF Deputy Executive Director Urges Greater Investment in Children at Rotary Institute '26",
+      "source_name": "Unicef",
+      "seen_at": "2026-12-24T11:30:51.143376+05:30"
+    },
+    {
+      "url_hash": "4f112a06f79adbf2",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T11:30:51.160231+05:30"
+    },
+    {
+      "url_hash": "624e6fb4ff2f3663",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3lzelBvMFRJTGw2WkdCNmpCLVJMd1JaUjdGV1duOGRaa3RHOHVpZjRiUWc2RTI0Q0IyMWlwbjhaaDk0VEQzUHdDdHdXNzNBejZ3YVpHVTh5aUlzbENFd3pLWU9ZMjNCc2tMTG1Dc1pCRVFuU0c4T3IzeWx6OE5HekJYZEY0Z3ZCbm56dHAyQW5TY2NWTmgxeC1wd3c3NjFxbFJPb196RWFYdw",
+      "title": "ITAK raises concerns over lack of progress on Tamil issues in UK talks",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-24T11:31:07.804999+05:30",
+      "card_headline": "දෙමළ ජනතා ගැටලු සම්බන්ධයෙන් බ්‍රිතාන්‍ය සාකච්ඡාවලදී ප්‍රගතියක් නැති බවට ITAK චෝදනා කරයි"
     }
   ]
 }
