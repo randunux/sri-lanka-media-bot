@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2a78f16c1d88d1b4",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRXdrYVd6ZGQ0TkRaNXAwUzRXUENZVXF2VGNta0R0UnFDdzJFakd3cWRGbnpLLU9sY0I4VVBwU2o5UWZ5ZEFLWmp0a25LMmdPaUhlSUk3RHlXSDRoTHl0cWl3NHJLNnE0czJCTnprZVJLcjF5OGxSWG5tanJrazJ4VFRxNVMtMy0yUEpXd0t5RjFWejUzdDlQRGFZU1pTZkluT3Y2RjBWdE85Z9IBrwFBVV95cUxQZjV4VkFXR3pRcEY5cVBtNGlLVUlkcXcyWTA1TWhYVXQtWXMwWHdoUnAtMS1VSXlRc0pNc0hobm5HNU1RNGU2UmQ4RlpoTDBkRmh0Mkw4TDltZTlKY28xaURhazlkMV9GSUJtdlVqdWl2TjU3V09OTTdiSDdZbXlLbGhMVFlMSURDWUp3cjJJdi1hdl9DMF9oYXNxWmVxRklfWXJjdHZtSVBWR21tX2xB",
-      "title": "Sri Lanka must deliver justice for Lasantha Wickrematunge as murder probe reopens",
-      "source_name": "Committee to Protect Journalists",
-      "seen_at": "2026-12-18T00:01:27.918136+05:30"
-    },
-    {
-      "url_hash": "a23da3bccc59f50d",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T00:01:27.930261+05:30"
-    },
-    {
       "url_hash": "5152779814426c5e",
       "url": "https://hiru.lk/q6p4Rt",
       "title": "ජනපති සහ රාජ්‍ය සේවා එක්සත් හෙද සංගමය අතර සාකච්ඡාවක්",
@@ -10979,6 +10965,21 @@
       "source_name": "Travel and Leisure Asia",
       "seen_at": "2026-12-24T18:01:56.005682+05:30",
       "card_headline": "නීති විරෝධී සංචාරක ව්‍යාපාර නියාමනයට ශ්‍රී ලංකා සංචාරක අධිකාරියෙන් පියවරක්"
+    },
+    {
+      "url_hash": "256d38d1c89b5abe",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T18:16:21.464397+05:30"
+    },
+    {
+      "url_hash": "6e89ac856046409e",
+      "url": "https://www.newswire.lk/2026/12/24/body-of-41-year-old-man-found-in-well-near-aluthgama-mathugama-road",
+      "title": "Body of 41-year-old man found in well near Aluthgama–Mathugama Road",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T18:17:00.415193+05:30",
+      "card_headline": "අලුත්ගම-මතුගම පාරේ ළිඳකින් දෙදරු පියෙකුගේ සිරුරක් හමුවී වැලිපැන්න පොලිසියෙන් විමර්ශන"
     }
   ]
 }
