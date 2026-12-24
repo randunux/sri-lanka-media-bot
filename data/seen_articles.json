@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "63fdb801506dc0eb",
-      "url": "https://www.newswire.lk/2026/12/17/smart-investment-govt-plans-maize-cultivation-on-20000-hectares-of-paddy-land",
-      "title": "Smart investment: Govt plans maize cultivation on 20,000 hectares of paddy land",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T11:49:57.985073+05:30",
-      "card_headline": "දේශීය මිරිස් සහ බඩඉරිඟු නිෂ්පාදනය නංවන්න හෙක්ටයාර් 20,000ක බිම් ප්‍රමාණයක්"
-    },
-    {
       "url_hash": "56fb91d17a1bec56",
       "url": "https://www.newswire.lk/2026/12/17/sri-lankan-military-medical-team-saves-injured-police-officer-in-south-sudan",
       "title": "Sri Lankan military medical team saves injured Police officer in South Sudan",
@@ -10969,6 +10961,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-24T07:46:49.803815+05:30",
       "card_headline": "වසර 128කට පසු නව ගෝනුස්සන් විශේෂයක් ශ්‍රී ලංකාවෙන් සොයා ගැනේ"
+    },
+    {
+      "url_hash": "91f3ebe10c9362d3",
+      "url": "https://hiru.lk/071VRw",
+      "title": "එළවළු මිල ඉහළ යෑමෙන් දෛනික බිත්තර ඉල්ලුම කෝටිය දක්වා ඉහළට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T08:31:06.086926+05:30",
+      "card_headline": "පාලනයකින් තොරව ඉහළ ගිය එළවළු මිල නිසා දෛනික බිත්තර ඉල්ලුම කෝටිය ඉක්මවා යයි"
     }
   ]
 }
