@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1ff6f7104762f2a9",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80TkhfSm9WM1RDS3ZNc0dEcjUxcWlYODViWTN2RGpCSWQ2bzVNQjVxTkxrdlVGYmJHb0ItWmRSR2Z0T19CYmJN",
-      "title": "26 luxury vehicles imported without following proper procedures seized by TID",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T17:01:16.036683+05:30"
-    },
-    {
-      "url_hash": "7c629c1e2c6aff4b",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
-      "title": "Sara Duterte ousted as Philippines Vice-President and banned from politics",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T17:01:16.049825+05:30"
-    },
-    {
-      "url_hash": "8da437b41c69d2c7",
-      "url": "https://www.newswire.lk/2026/12/17/copf-reviews-rs-660-billion-allocation-for-provincial-councils-in-2027",
-      "title": "CoPF reviews Rs. 660 billion allocation for Provincial Councils in 2027",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T17:01:16.062338+05:30"
-    },
-    {
       "url_hash": "efedb9c1ea00f526",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85MTV4QUpnTThEeExBdFFkSEJ0Mm5qOTdWU0l3YThoRi0zLXc0N2wxQVR3LWstR0NQbFlFMVVWODRvNUMyc0lN",
       "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
@@ -10974,6 +10953,29 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T16:46:57.613185+05:30",
       "card_headline": "උත්සව සමයේ පෑලියගොඩ සහ වෙළිසර ප්‍රධාන වෙළෙඳසැල් සංකීර්ණ CAA හදිසියේ වටලයි"
+    },
+    {
+      "url_hash": "0432a00a5aa5167e",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0VmMW5GeHpZX2sxX2oyVzJyejVUOEg3bk5TanlIV3RERHJmYzJnUzdaZVMwaXd2MWlyZVVxU0FvckI4TWFybkdybWdscmx0UTg2OUgtLTVTRWN0T3kyRDVRYlFmR3VzbHo1aTIwNzhYMHpCOF9EVGdNd3pzN1NsZjBtMV83UmNCWmh1MkF4QmQzYmVSY3JWdzNhcXlmek5NOHAtZWNqZFBHTk5wM1ZkaFpCQkE5cWUwY0NrMjN5bko3Zw",
+      "title": "Tamil maximalism, keeping Prabhakaran’s ghost alive can never do good to Tamils",
+      "source_name": "The Federal",
+      "seen_at": "2026-12-24T17:00:58.714994+05:30"
+    },
+    {
+      "url_hash": "9cf85208485fbb7b",
+      "url": "https://www.newswire.lk/2026/12/24/property-worth-rs-45-million-linked-to-badovita-asanka-frozen",
+      "title": "Property worth Rs. 45 million linked to ‘Badovita Asanka’ frozen",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T17:08:21.638031+05:30",
+      "card_headline": "බඩෝවිට අසංකට අයත් කැස්බෑවේ රුපියල් මිලියන 45ක නිවසක් තහනම් කෙරේ"
+    },
+    {
+      "url_hash": "048de818a7c40ab4",
+      "url": "https://www.newswire.lk/2026/12/24/154-sri-lankans-receive-air-tickets-for-jobs-in-israel",
+      "title": "154 Sri Lankans receive air tickets for jobs in Israel",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T17:08:42.290642+05:30",
+      "card_headline": "ඊශ්‍රායලයේ රැකියා සඳහා තේරුණු ශ්‍රී ලාංකිකයින් 154කට ගුවන් ප්‍රවේශපත්‍ර පිරිනැමේ"
     }
   ]
 }
