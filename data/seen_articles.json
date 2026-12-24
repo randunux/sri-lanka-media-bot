@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "087ba44b5a223826",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORG9aRlQ3UFlLaTRiWjdWTWRpSkJpb2hpcVFuTDB6T0Z3S0pUSmxleUVsemx5eFBNRmZQUGdyVmFhLUM2cmMtX0d3YkJ4Vm0xR3o0UE9ib0czWTE1bUV4TGxrY29ldFhueUlyNnpoU3VGMzNjdEpTOWZSSmxpdDZtT05kMmgzY084TzN2bHBYMG4xOG5YbjRteTduWjFsRldDeGViZ3FQSE9pd2RXLXJUZHlPYlRGRTExQjNPdG0tS1NxaWE4dDN2dE5HV0RTcENOT3BrOXVCaFRvTjV5VnpTaWpzS01UbjlwUHc",
-      "title": "Britain’s prime minister unveils plan to replace centuries-old House of Lords with elected senate - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-18T00:01:28.062436+05:30"
-    },
-    {
       "url_hash": "b1bb9e67d91ac2be",
       "url": "https://dailynews.lk/2026/12/17/breaking-news/1057919/president-meets-representatives-of-sri-lanka-administrative-service-association",
       "title": "President Meets Representatives of Sri Lanka Administrative Service Association",
@@ -10986,6 +10979,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T19:33:34.077587+05:30",
       "card_headline": "විශ්වවිද්‍යාල සිසුන් වෙනුවෙන් ක්‍රියාත්මක නොමිලේ කණ්නාඩි බෙදාදීමේ වැඩසටහන 2027 වසරේද ක්‍රියාත්මකයි"
+    },
+    {
+      "url_hash": "50d395e1b4a4363f",
+      "url": "https://www.newswire.lk/2026/12/24/at-least-19-killed-in-suspected-suicide-bombing-at-funeral-in-pakistan",
+      "title": "At least 19 killed in suspected suicide bombing at funeral in Pakistan",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T20:01:39.097997+05:30",
+      "card_headline": "පාකිස්තානයේ අවමංගල්‍ය උත්සවයකදී සිදුවූ මරාගෙන මැරෙන ප්‍රහාරයකින් පුද්ගලයින් 19ක් මරුට"
     }
   ]
 }
