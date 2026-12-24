@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6808793b02e6f6c2",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T01:01:07.950630+05:30"
-    },
-    {
       "url_hash": "a40586d8167c9754",
       "url": "https://hiru.lk/QV1XhD",
       "title": "අපි පොලිසියට කතා කරන්නේ හෙල්මට් නැතුව යන කෙනෙක් බේරගන්න විතරයි - මාලිමා මන්ත්‍රී සුදත්",
@@ -10996,6 +10989,14 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-24T22:47:26.822371+05:30",
       "card_headline": "දේශපාලන අර්බුදය නිම කරන ලෙස බෙල්ජියමේ රජුගෙන් නත්තල් දේශනයේදී දැඩි ඉල්ලීමක්"
+    },
+    {
+      "url_hash": "0f594bebcdfe8ad2",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Ga2VsM2dCU25qZUZENHRsYTE0a3Z0c2V3V0JBZllvcUZEaWcxeUlXZ1VRYkRLeEtzamRzWDk5QWpOZC1RQS1z",
+      "title": "Advisory issued for severe lightning",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T23:06:06.495864+05:30",
+      "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට ප්‍රබල අකුණු අනතුරු ඇඟවීමක් කාලගුණ දෙපාර්තමේන්තුවෙන් නිකුත් කෙරේ"
     }
   ]
 }
