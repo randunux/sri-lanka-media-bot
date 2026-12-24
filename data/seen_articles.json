@@ -1,50 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "58cf0deb83e8fee5",
-      "url": "https://dailynews.lk/2026/12/17/local/1057795/england-to-offer-free-bus-travel-for-16-and-17-year-olds-from-april-2028",
-      "title": "England to offer free bus travel for 16 and 17-year-olds from April 2028",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-17T12:15:51.250969+05:30"
-    },
-    {
-      "url_hash": "b77380b2311c02fa",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQczQ2LWExNWZncnU5enRhMF9Id0NMQmthWGgxVmtvRzIwUnU4ME1ZSjN4WFNNa2hKSVFsWVZDaUFrc1NuWmozNTRkU0dteDYydjRDQkRzRGgxWnpvdmczQUhySmlTVEI1dEtyMW9BejNudGstbWpXQk1XY2FDOW5DcUZ5ZG95N0NjbEp1dmxsOHEtTmpiRjY2V0xJLVFrdWpYcEpPaXVmd1p2QmVlTHVjLUxVZnVDZWlWUTMwbHN6VzkyODNCQ2hiLUoxbjhFQ3AxOTN2UkcweU1mRnJU",
-      "title": "European Union-Funded CIRCULAR project Reaches Over 400 Schools Through Circular Economy and Alternatives to Plastics Education Initiative",
-      "source_name": "EEAS",
-      "seen_at": "2026-12-17T12:15:51.268500+05:30"
-    },
-    {
-      "url_hash": "b2a78dbab996eadf",
-      "url": "https://hiru.lk/SCaa7s",
-      "title": "පැය 24න් නැරඹුම් මිලියන 71.2ක් -  ෂාරුක්ගේම වාර්තාවක් බිඳිමින්  ‘King’ පූර්ව ප්‍රචාරක පටය නව වාර්තාවක් තබයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T12:15:51.285164+05:30"
-    },
-    {
-      "url_hash": "82ddb7f7d279abe2",
-      "url": "https://hiru.lk/bPd4qK",
-      "title": "ත්‍රස්ත ප්‍රහාර සැලසුම් කළ 22 හැවිරිදි බ්‍රිතාන්‍ය තරුණයෙකුට වසර 20ක සිර දඬුවමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T12:15:51.301477+05:30"
-    },
-    {
-      "url_hash": "2e003ab885593d6a",
-      "url": "https://www.newswire.lk/2026/12/17/more-political-interference-not-less-unp-slams-new-cricket-act",
-      "title": "More political interference, not less: UNP slams new Cricket Act",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T12:16:11.529603+05:30",
-      "card_headline": "නව ක්‍රිකට් පනතින් රජයේ මැදිහත්වීම වැඩිවීම ICC තහනමකට හේතු විය හැකැයි UNP අනතුරු අඟවයි"
-    },
-    {
-      "url_hash": "2992c491eeb5f22b",
-      "url": "https://www.lankabusinessonline.com/2026/12/17/kaspersky-finds-malicious-ai-models-on-hugging-face-getting-remote-access-to-victims-devices",
-      "title": "Kaspersky finds malicious AI models on Hugging Face getting remote access to victims’ devices",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-17T12:16:30.220339+05:30",
-      "card_headline": "Hugging Face හි අපරාධ කණ්ඩායම් මෘදුකාංග හරහා පරිගණක පාලනයට නව ක්‍රමයක් හෙළිවෙයි"
-    },
-    {
       "url_hash": "313f51caa6f8f364",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORDhTT0ltemh3QmlHdVNrcUwxYUREMXJkZkxWUzI4RVRvQTFlSFlzNmdJTTl2T2NQcDgtZS1oQVBUUEhSWmE1ZVRqNWNGN0JUVXZkWENKYXRzU1pKRGlBanZZSGEyT2JmSWtNQ3BfUW1hWkhWWjc0M01uQVlmUFVCamFRcW1QcWp3aWdvZ2JEeDB5elk",
       "title": "Sri Lanka’s Quiet Drift towards the US and Israel",
@@ -10969,6 +10925,52 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-24T09:01:04.461971+05:30",
       "card_headline": "බස්නාහිර සහ සබරගමුවට මිලිමීටර් 50ක වැසි: දිස්ත්‍රික්ක කිහිපයකට කාලගුණයෙන් අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "d0bb6c538902219c",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T09:15:42.781669+05:30"
+    },
+    {
+      "url_hash": "14406532ab88ae7c",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-24T09:15:42.792385+05:30"
+    },
+    {
+      "url_hash": "006a91d36e552298",
+      "url": "https://hiru.lk/AzPD28",
+      "title": "අද, 28 හා 31 දිනවල ලිට්රෝ ගෑස් නෞකා තුනක් මෙරටට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T09:15:56.842144+05:30",
+      "card_headline": "ලිට්රෝ ගෑස් හිඟයකින් තොරව සැපයීමට නෞකා තුනක් අද සහ ඉදිරි දිනවල මෙරටට"
+    },
+    {
+      "url_hash": "978e0935c63d76e4",
+      "url": "https://www.newswire.lk/2026/12/24/low-pressure-area-fairly-rough-seas-forecast-off-sri-lanka",
+      "title": "Low-pressure area : Fairly rough seas forecast off Sri Lanka",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T09:16:10.779848+05:30",
+      "card_headline": "බෙංගාල බොක්කේ අඩු පීඩන කලාපය නිසා මුහුදු ප්‍රදේශ කිහිපයක් රළු විය හැකි බවට අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "680694c8c80bf6d3",
+      "url": "https://www.newswire.lk/2026/12/24/two-russian-women-rescued-from-drowning-in-hikkaduwa-2",
+      "title": "Two Russian women rescued from drowning in Hikkaduwa",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T09:16:26.433070+05:30",
+      "card_headline": "හික්කඩුව මුහුදේ ගිකෙමින් සිටි රුසියානු කාන්තාවන් දෙදෙනෙකු පොලිස් ජීවිතාරක්ෂකයන් විසින් බේරා ගනියි"
+    },
+    {
+      "url_hash": "3af6d17cfa70cfa9",
+      "url": "https://www.newswire.lk/2026/12/24/hospital-attendant-found-dead-in-madu-ganga-under-suspicious-circumstances",
+      "title": "Hospital attendant found dead in Madu Ganga under suspicious circumstances",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T09:16:39.542926+05:30",
+      "card_headline": "අහුන්ගල්ල මඩු ගඟේ පාවෙමින් තිබී බලපිටිය රෝහලේ සේවකයෙකුගේ සිරුරක් හමුවෙයි"
     }
   ]
 }
