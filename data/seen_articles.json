@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "313f51caa6f8f364",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORDhTT0ltemh3QmlHdVNrcUwxYUREMXJkZkxWUzI4RVRvQTFlSFlzNmdJTTl2T2NQcDgtZS1oQVBUUEhSWmE1ZVRqNWNGN0JUVXZkWENKYXRzU1pKRGlBanZZSGEyT2JmSWtNQ3BfUW1hWkhWWjc0M01uQVlmUFVCamFRcW1QcWp3aWdvZ2JEeDB5elk",
-      "title": "Sri Lanka’s Quiet Drift towards the US and Israel",
-      "source_name": "CounterPunch.org",
-      "seen_at": "2026-12-17T12:30:54.704189+05:30"
-    },
-    {
-      "url_hash": "6e4aea9329b1cbe6",
-      "url": "https://hiru.lk/1sfgH3",
-      "title": "ඩාවින්චිගේ 'අන්තිම රාත්‍රී භෝජන සංග්‍රහය' නැරඹීමට වැඩි පිරිසකට අවස්ථාවක් : ප්‍රවේශපත්‍ර ගාස්තුත් ඉහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T12:30:54.715791+05:30"
-    },
-    {
-      "url_hash": "8090e9c29318056d",
-      "url": "https://www.newswire.lk/2026/12/17/india-and-eu-sign-historic-free-trade-agreement-covering-two-billion-people",
-      "title": "India and EU sign historic free trade agreement covering two billion people",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T12:30:54.730729+05:30"
-    },
-    {
       "url_hash": "b9958f8dd86006d6",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLWcyRGR5VmdfQWU4eU5vVWZiOXQ3UHU3bFNRRUpWYlNwNF8wVkpsRktaU3lTSjRpa29DejFhSTRWdHd6Ym5Kd3lQeUtraXpIZlVibFBweWpNNUZ3RlI1QjFqM2tMZF9sSXlzaURhSF95S2xPSXVWNlpMUUxETG51RVFJc2hPMGRWdkZudGFDRmVybUJnWDRWSUpnRUo3dkltY2dzYm5kZmYtQlFkSkhjaUQwVkhac0xIR1NFS2owSmo4bDMtZ1Y4c2dWa0lxd1kwUVNr",
       "title": "Sri Lanka’s Digital ID: Modernisation must not outrun privacy, democracy and public trust | Daily FT - newspaper",
@@ -10971,6 +10950,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T09:16:39.542926+05:30",
       "card_headline": "අහුන්ගල්ල මඩු ගඟේ පාවෙමින් තිබී බලපිටිය රෝහලේ සේවකයෙකුගේ සිරුරක් හමුවෙයි"
+    },
+    {
+      "url_hash": "eab48428760927e5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFU1bVkyUm1OOFJaM0ZTTXJiTXZrLWRsOG5ZQzNrTnYzYlBvSEg1ZFV1eGNiRDd5MGVxR1Jlc1NWUVFTTFdySVd3TkJ5bEZEMWY1R3l6b21Ib3pyc3lqaEY1THJEQkJyd1loMkNkcV8xOG15VWs2Zk9qaV9oQzFSVXhuN1ZnZTVPX3FUQmdxQ0xsYmlKWjZYb1pwSGRZQQ",
+      "title": "Sri Lanka rupee at 335.45/55 to US dollar spot, bond yields steady",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-24T09:45:52.240451+05:30"
+    },
+    {
+      "url_hash": "dac0d6184d243c81",
+      "url": "https://hiru.lk/4K3jYZ",
+      "title": "ෂෙයික් හසීනා සෙනසුරාදා යළි බංග්ලාදේශයට පැමිණීමට සූදානම්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T09:45:52.254240+05:30"
+    },
+    {
+      "url_hash": "23d49e376c28f5ca",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFhDcTVmaWhxV3BhMjRWQ29zWklwMnktVHRnMzNmR2UwTElJUGJRbWlOQVhBa3dacU9URG1lUk5odi1jakFoeTk0MGFBaGNUVXZDQnN5VnhOVzc1ZHp3dlNyX0YwY1lJM3d5aVZ6YXlweUFGOFZZUTYwUXE4MzllZ01mSWRDRUZHSWNqdjBxVGZPcVc4Q2RXNnVYLWN3QURRcHdNMkd4VEo",
+      "title": "Opposition takes Speaker’s no-confidence motion dispute to IPU and CPA",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-24T09:46:23.979667+05:30",
+      "card_headline": "කථානායකවරයාට එරෙහි විශ්වාසභංග අර්බුදය IPU සහ CPA වෙත රැගෙන යාමට විපක්ෂය පියවර"
     }
   ]
 }
