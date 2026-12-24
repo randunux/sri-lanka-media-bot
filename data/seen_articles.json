@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "cde55becbe38518f",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjItWE1wV2NINTVScFRVZ3ZINVZxbmhnX2FtOXN5REdZcXc4NkpXTENuNTh4NTZOempRNnVfZXpRUkNUeGczQ19TZlVvV3dubUdYTUtMUk5qWnNMRjZYVVpqQlpmckNTc256Y2lrNGJQbUVGX3d6YjE5bWVZQVdpeWxtWlcxMXpyNUxLRTdWUklKdVE4ZTZHYUpLME3SAZsBQVVfeXFMTzIycXBJMWRHVmU4UEZydnI5aElsX2VjYklKM3FxVjc1RkxSRVI4SjB0aC1JSjJkOTZ4WFBRV3c2WF8wWjJ6RmtqZXhMaVJuWEh6ay1iZlZ1RDR1bldjTndiVGNMMVlpaTNMcnN2Qzhfa0dqeVJCeTBQdmZ0eU9ZcnNuM0lfV1JQTUpjVElUcWdEb21jTGFHWGNjbmM",
-      "title": "Sri Lankan journalists face threats over mass grave coverage",
-      "source_name": "ucanews.com",
-      "seen_at": "2026-12-17T15:20:43.919673+05:30",
-      "card_headline": "සමූහ මිනීවළවල් ගැන වාර්තා කළ මාධ්‍යවේදීන්ට එල්ලවන තර්ජන ගැන ජාත්‍යන්තර අවධානය"
-    },
-    {
-      "url_hash": "d8258ccdce8eaae7",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GN2o4VDdDbWpjcm9mLWJtTS1vR28wOVJNdXFGb19mU1JCcThGdmdseGp0RU5NRWxuVGJTZ2ZoTUF5b0I4aWxv",
-      "title": "President meets government executive officers over 2027 Budget concerns",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T15:22:10.248606+05:30",
-      "card_headline": "2027 Budget ගැටලු ගැන රජයේ විධායක නිලධාරීන් සහ ජනපති අතර සාකච්ඡාවක්"
-    },
-    {
-      "url_hash": "7a350500618899e4",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QMlNJOVYwcjZ2VGtadFRTeVFzdkxfWWZVM29wQXREcU5WUThYZGdZdXQ4MWF3eEp6TnNaTWg2cm55R1J6TnZr",
-      "title": "Tatarstan agrees to provide 500 new job opportunities for Sri Lankan workers",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T15:26:03.813437+05:30",
-      "card_headline": "Tatarstan වෙතින් ශ්‍රී ලාංකිකයින්ට නව රැකියා අවස්ථා 500ක් හිමිවෙයි"
-    },
-    {
       "url_hash": "cf7bab869681643c",
       "url": "https://www.newswire.lk/2026/12/17/three-nabbed-over-abduction-and-assault-of-16-year-old-boy",
       "title": "Three nabbed over abduction and assault of 16-year-old boy",
@@ -10978,6 +10954,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T14:48:16.276047+05:30",
       "card_headline": "ඉන්දියාව සමඟ ගොඩබිම් පාලමක් ඉදිකිරීමට කිසිදු සාකච්ඡාවක් නෑ — රජය කියයි"
+    },
+    {
+      "url_hash": "d596fcd95ebfa5fd",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnQ2UXAxM0l0eFJadmxwcmRhdGo5aXZGaHFKekVIbzVXbmUzNGxEUEZVVFhIZ1hhZUpzbjBNOVdDSjJRYTA1SzNLWE9zclBVUmVoRGdadHJYS3JUaHVUX25iaDh4VHJrWTFmcEltYmRCYm52Z3c0aXB2VW93WnZza05zYTM0aUFkcFE",
+      "title": "Litro Gas shipment arrives amid supply delays",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-24T15:01:36.235622+05:30"
+    },
+    {
+      "url_hash": "20ddb43cc7db40b0",
+      "url": "https://www.newswire.lk/2026/12/24/toyota-recalls-over-146000-hybrid-vehicles-over-engine-defects",
+      "title": "Toyota recalls over 146,000 hybrid vehicles over engine defects",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T15:01:36.247349+05:30"
+    },
+    {
+      "url_hash": "7568812a26eb81db",
+      "url": "https://www.newswire.lk/2026/12/24/another-section-of-historic-deegawapiya-stupa-collapses",
+      "title": "Another section of historic Deegawapiya Stupa collapses",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T15:02:11.550326+05:30",
+      "card_headline": "ඓතිහාසික දීඝවාපිය ස්තූපයේ තවත් කොටසක් කඩා වැටෙයි: ප්‍රතිසංස්කරණ ඉක්මන් කිරීමට ජනාධිපතිගෙන් උපදෙස්"
     }
   ]
 }
