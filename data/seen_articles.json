@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d0bdf77a178b59c8",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lWXk0WjRSUzlfWG1XZmRrdUJuSWhJWDlocHd2aE95VEI1NjY0am9lQmtzb1ZRNHJNazJn",
-      "title": "Huawei Hosts Dialogue on Battery Storage and Sri Lanka’s Renewable Energy Future - Lanka Business News",
-      "source_name": "Howl.Link",
-      "seen_at": "2026-12-17T15:45:55.401339+05:30"
-    },
-    {
-      "url_hash": "2b7e0ae79db9efad",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Obk9tR3pWcEhhTThOQnpieTU1bHZMT1BsQlVyOXU3S0xFMXlRV1RKMnRHLUEzbDN4QkFR",
-      "title": "Kantar Sri Lanka celebrates 45 years of Conversations, Connections and Consumer understanding",
-      "source_name": "Howl.Link",
-      "seen_at": "2026-12-17T15:45:55.419667+05:30"
-    },
-    {
       "url_hash": "1f7c391df8c02b84",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qTXlqaUo4VnVPdGEwNmp1SnpsdVRldjdlRzJuSVRVclJiS1ZFZG5Ia2FpTnJEYUdSd1A4MU8tNjRZeGo5UWRn",
       "title": "Appeals Court to hear revision petition of Ravi Karunanayake, Arjun Aloysius tomorrow",
@@ -10977,6 +10963,21 @@
       "title": "LPG shipment arrives today; Litro assures adequate supplies for January",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T15:31:19.754866+05:30"
+    },
+    {
+      "url_hash": "fc9dbc04b19987a5",
+      "url": "https://www.newswire.lk/2026/12/24/special-prayers-offered-on-pitch-ahead-of-india-sri-lanka-2nd-t20i-video",
+      "title": "Special prayers offered on pitch ahead of India-Sri Lanka 2nd T20I (Video)",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T15:45:48.899720+05:30"
+    },
+    {
+      "url_hash": "961e7315345f984e",
+      "url": "https://www.newswire.lk/2026/12/24/heavy-showers-of-up-to-100-mm-expected-in-several-areas-on-christmas-day",
+      "title": "Heavy showers of up to 100 mm expected in several areas on Christmas Day",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T15:46:14.506052+05:30",
+      "card_headline": "නත්තල් දිනයේදී දිවයිනේ ප්‍රදේශ රැසකට මිලිමීටර් 100 ඉක්මවන තද වැසි"
     }
   ]
 }
