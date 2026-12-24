@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "845a883230b61804",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1yRXRjanh6UTUtUGhjRWFQelRaZl9Zc0g4b1FiTVFULWFxUmFNa3pyZUlzcUJIRGNsVUJPT18zdURFSlJoYmpn",
-      "title": "India beat Sri Lanka by 96 runs in second ODI, level series",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T14:00:58.707021+05:30"
-    },
-    {
       "url_hash": "2c070dd8b5163492",
       "url": "https://hiru.lk/1X4kf9",
       "title": "ගිනි අවි බලපත්‍ර වාර්ෂිකව අලුත් කිරීම අනිවාර්යයි - පොලිස් මූලස්ථානය",
@@ -10976,6 +10969,14 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-24T12:16:25.131490+05:30",
       "card_headline": "ලබුදුව තාක්ෂණික ආයතනයේ ඇති වූ ගැටුමකින් සිසුන් 7 දෙනෙකු රෝහල්ගත කෙරේ"
+    },
+    {
+      "url_hash": "117dd486cee83907",
+      "url": "https://www.newswire.lk/2026/12/24/acaa-cracks-down-on-unfair-pricing-at-long-distance-bus-stopsfestive-season-caa-launches-raids-targeting-traders-exploiting-bus-passengers",
+      "title": "CAA cracks down on unfair pricing at long-distance bus stops",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T12:31:24.215269+05:30",
+      "card_headline": "උත්සව සමයේ අසාධාරණ ලෙස මිල ඉහළ නංවන වෙළෙඳසැල් මරණ පරීක්ෂණ CAA වැටලීම් අරඹයි"
     }
   ]
 }
