@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "17b6025f982617a5",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0UnAxR0hENVVmZ1l5MFlnOV9IWllEUHRIX1VldU0zNVVHQ012Z3VFRmJNWGRBc2FHTG16TGdCZ3NxUFZtR3dJ",
-      "title": "Police warn firearm licence holders to renew permits annually or surrender weapons",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T16:00:50.975176+05:30"
-    },
-    {
-      "url_hash": "ea7c86bf02abf3f5",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FamxiWm9PN1M4d1RqSU14TVdyTXNFQmVES0JxajJRYWF5MDhwZjFqeUxoUG0yYXBOZm9jcld0T1BoTDBnM3Q0",
-      "title": "Woman hacked to death following dispute in Dickoya, partner arrested",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-17T16:03:32.648620+05:30",
-      "card_headline": "දික්ඔයේ පවුල් ආරවුලකින් පසු කාන්තාවක් කපා කොටා ඝාතනය කෙරේ: සහකරු අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "3d6eb31f5117043d",
-      "url": "https://hiru.lk/Q4qn05",
-      "title": "කෝටි 57කට අධික සුඛෝපභෝගී වාහන ජාවාරමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-17T16:08:53.400459+05:30",
-      "card_headline": "රුපියල් කෝටි 57කට අධික සුඛෝපභෝගී වාහන ජාවාරමක් ගැන තොරතුරු හෙළිවෙයි"
-    },
-    {
       "url_hash": "001f9214cc769535",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tSzVScG5sa0pWSzNFbXA5YXFKaTJ4TGJVckJlT1JsaTZtS1NhTk1iblBmX3MxSjFCZl9CTFNuN2lXTm53anY0",
       "title": "France to consider revised bill to bar social media access for under-15",
@@ -10976,6 +10953,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-24T16:02:06.798007+05:30",
       "card_headline": "දකුණු කොරියා රැකියා සඳහා ගිය ශ්‍රී ලාංකිකයින් 2,962 දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "b1adfadb9b7a7d28",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZSQWhjcVdYUUg0YUszX2Q3bGljVEM4NGU0R2NOUlNqTGdZTmdOV2dHR1VISE02b25uUTVFNDlDTHdFZWFMaDBRQWUxTUxaMGJuNl9NYjQyWUk0UHJSVlRpSVM0dGRDbmVsLU0tWm41THZiVFBhOFQ4S3A3THh4c21EZVNUeHJ4eUZrR0ZlS2JSLWJmTWM1WGZFZzNzSlJKX0MyZ1l3SGxhZw",
+      "title": "This family-friendly beach resort in Sri Lanka was designed by Geoffrey Bawa",
+      "source_name": "The Independent",
+      "seen_at": "2026-12-24T16:15:53.268566+05:30"
+    },
+    {
+      "url_hash": "8359361b191ab0a1",
+      "url": "https://hiru.lk/n7B4wV",
+      "title": "එට්කා නොව නව වෙළෙඳ ගිවිසුමකට ඉන්දියාව සමඟ සාකච්ඡා - දෙරට යා කරන පාලමක් ගැන සාකච්ඡා කර නැහැ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T16:16:37.887194+05:30"
+    },
+    {
+      "url_hash": "ba8eaad8dfa81d6c",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSjEtcmU5Rm5qb2RVOGVuMEdUZzFrQjZaa19HLXZTTG9iekxOVGthQ2llS2RrVXBTZnBJTzVOT0xfdGpYV0h1cHV6dFJQeEx1cHZOZENSdnZhSTFEbDhRNGJ6OWNlOEgzaVJnMHVnX0tLalhxWFR1RGZjSV90OUx5M3BHN3hWNkY0LXpzSUVDT19GS19oQ0M0WGZyQWEyRXBzQ2FibGpyNk1IWWdQdko4azluOHVXbk1xVWEtaGxYWGM",
+      "title": "Sri Lanka Launches Dignified Resettlement Village for Cyclone-Displaced Families in Kegalle",
+      "source_name": "teleSUR English",
+      "seen_at": "2026-12-24T16:17:12.886768+05:30",
+      "card_headline": "කෑගල්ලේ සුළි කුණාටුවෙන් අවතැන් වූවන් වෙනුවෙන් නැවත පදිංචිකිරීමේ නව ගම්මානයක් විවෘත කෙරේ"
     }
   ]
 }
