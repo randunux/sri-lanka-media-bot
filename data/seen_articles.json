@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "237c3e6073d12d69",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T13:30:53.777191+05:30"
-    },
-    {
-      "url_hash": "3178eb614f231318",
-      "url": "https://www.newswire.lk/2026/12/17/harak-kata-two-others-ordered-to-give-evidence-in-police-disciplinary-inquiry",
-      "title": "Harak Kata, two others ordered to give evidence in police disciplinary inquiry",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-17T13:30:53.797007+05:30"
-    },
-    {
-      "url_hash": "0095dfcccbc7b021",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-17T13:30:53.816279+05:30"
-    },
-    {
       "url_hash": "f4891025ee89b72d",
       "url": "https://www.newswire.lk/2026/12/17/president-calls-for-productive-economic-use-of-state-owned-land-in-colombo",
       "title": "President calls for productive economic use of state-owned land in Colombo",
@@ -10975,6 +10954,28 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-24T11:31:07.804999+05:30",
       "card_headline": "දෙමළ ජනතා ගැටලු සම්බන්ධයෙන් බ්‍රිතාන්‍ය සාකච්ඡාවලදී ප්‍රගතියක් නැති බවට ITAK චෝදනා කරයි"
+    },
+    {
+      "url_hash": "de431b479808a2f2",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YNzVtd2VnbjZKWnBWRmt2ZXRGaGw0VjB0dlgwNzVUTTl4blpzcDlLeUZLdm5HSjY2OWtDNHluOVNJODZVeTVJ",
+      "title": "Litro Gas to release 90,000 domestic gas cylinders daily amid market shortage",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-24T11:46:22.947240+05:30"
+    },
+    {
+      "url_hash": "8929980dd6c28bc3",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUnBJY19MY3FrVlh0RGgtT05LeWZWSTFPVFcxS2M4dTJNbGZPdzBheEhiTmItek5SMjhxYkNTWUtxNExub0tWOTQ2MXNhdWc1MmxWUVVGcWxNa2drV2tnV0JyLU04UUs5WU9PWFJYbDhpRnBQMmVyZVpMR0RfYWh0clFVN3JQQQ",
+      "title": "Japan Expands Role in South Asian Airport Modernization Projects",
+      "source_name": "JAPAN Forward",
+      "seen_at": "2026-12-24T11:46:22.958443+05:30"
+    },
+    {
+      "url_hash": "a075b65dcf54688b",
+      "url": "https://hiru.lk/9MycMD",
+      "title": "නත්තල් සමයේ රථවාහන පාලනයට පොලිස් නිලධාරීන් 8,000ක් - කොළඹ විශේෂ රථවාහන සැලැස්මක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-24T11:47:09.945379+05:30",
+      "card_headline": "නත්තල් සමයේ රථවාහන පාලනයට පොලිස් නිලධාරීන් 8,000ක් යෙදවීමට පියවර"
     }
   ]
 }
