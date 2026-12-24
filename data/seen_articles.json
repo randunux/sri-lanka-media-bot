@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7598b2b1ca38fa70",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHR4SW1Lci1FX1pwb1VFUUxGT0dEYmEyMUdSdDVseWV0cmJ0b3VLTVhudlpRXzZER1JQUEhtNnk4N2poT19qNnVibWQ5M2xVSUNjRGowR2hIajY1WnNIemlURzdNeWU1SkliTDdpb19hREhGYmh5MExxc1E0dGF3TU5KcHhGVkRvM0lrU2QxRE9tenFC",
-      "title": "Why Sri Lanka Finally Acted on Foreign Terrorist Fighters - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "source_name": "Google News - Sri Lanka",
-      "seen_at": "2026-12-18T00:01:27.978316+05:30"
-    },
-    {
-      "url_hash": "0a04c4084da55092",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T00:01:27.990480+05:30"
-    },
-    {
-      "url_hash": "575b57dfade5f1c7",
-      "url": "https://hiru.lk/sV6Ty6",
-      "title": "ට්‍රම්ප්ගේ නිෂේධ බලය නොතකා නව එප්ස්ටයින් පනතට නියෝජිත මන්ත්‍රී මණ්ඩලයේ අනුමැතිය",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T00:01:28.002512+05:30"
-    },
-    {
       "url_hash": "2444b7811e9e767a",
       "url": "https://dailynews.lk/2026/12/17/breaking-news/1057935/indian-high-commissioner-pays-farewell-courtesy-call-on-speaker-of-parliament",
       "title": "Indian High Commissioner Pays Farewell Courtesy Call on Speaker of Parliament",
@@ -10981,6 +10960,29 @@
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-24T18:31:49.972691+05:30",
       "card_headline": "ඉන්දියාවේ Thoothukudi හිදී ශ්‍රී ලංකාවට යැවීමට සූදානම් කළ සැකකටයුතු කොකේන් තොගයක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "7033478063944493",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWERoRE9mSmdGTmJOQ1lxYlJLV3FuN0IzT0g2cXI3b1M3XzA0TnpjTy1MTTlZdWhKbWlhNW1xYjAyQllCSWdjd0owVGtlQmRhbFd2bkpXWnV6S3c0RFVMT0t2ZWNoSlE3ZjJsNW9Ldmx3aFZjVzVCMTB2QkRvUldCNHJfd21vd3FzQnVRQ1ZKZDVZREJiOEcxaA",
+      "title": "Christmas celebrations across the country",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-24T18:45:50.977604+05:30"
+    },
+    {
+      "url_hash": "834e5dfdd6b19afd",
+      "url": "https://www.newswire.lk/2026/12/24/western-province-accounts-for-42-5-of-sri-lankas-gdp-in-2025",
+      "title": "Western Province accounts for 42.5% of Sri Lanka’s GDP in 2025",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T18:46:31.891096+05:30",
+      "card_headline": "2025 දී ශ්‍රී ලංකාවේ සමස්ත GDP ආදායමෙන් 42.5%ක්ම බස්නාහිර පළාතෙන්"
+    },
+    {
+      "url_hash": "fee7fa52f3c3eb50",
+      "url": "https://www.newswire.lk/2026/12/24/watch-caa-inspects-eateries-near-fort-railway-station-ahead-of-christmas",
+      "title": "Watch: CAA inspects eateries near Fort Railway Station ahead of Christmas",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-24T18:46:55.593097+05:30",
+      "card_headline": "නත්තලට පෙර කොළඹ කොටුව අවට ආපනශාලා හදිසියේ වටලයි: මිල ලැයිස්තු නොපෙන්වූ ස්ථානවලට නීතිමය පියවර"
     }
   ]
 }
