@@ -1,42 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bdbfe8abf109635c",
-      "url": "https://www.newswire.lk/2026/12/18/india-opens-rare-earth-magnet-facility-why-that-matters",
-      "title": "India opens rare-earth magnet facility: Why that matters",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T09:15:53.147099+05:30"
-    },
-    {
-      "url_hash": "ee31bab65fbd7f31",
-      "url": "https://hiru.lk/5XvQ9G",
-      "title": "ශ්‍රී ලංකා යොවුන් කාන්තා ක්‍රිකට් කණ්ඩායම අපරාජිතව අද පළමු අවසන් පූර්ව තරගයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T09:15:53.174042+05:30"
-    },
-    {
-      "url_hash": "247ea7bfdebdd951",
-      "url": "https://hiru.lk/wx7J94",
-      "title": "සිසිලි දූපතේ රැඳී සිටින තරුණ තරුණියන්ට මසකට යුරෝ 500ක දීමනාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T09:15:53.192171+05:30"
-    },
-    {
-      "url_hash": "ba4437e90f6e04d2",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb1VTWElQZXNxaFRtNlEwMEsyVC1XNmNsUUZ6SHB1WWJQR0RCbTI5U2hRcU1nMEpQVzFGNFdfRWV3WDgxaGNHazA5b1FCWURNb0JzR0tITlJ4aDV0N0hTMGljOTV4dFZnN0RJZEFSdFdNdWJxTGFEMnBMMkxOZExzdHc5Vlc2dXM",
-      "title": "Sri Lanka loses $370mn bond default case in New York",
-      "source_name": "IntelliNews",
-      "seen_at": "2026-12-18T09:16:04.187429+05:30",
-      "card_headline": "නිව්යෝක් අධිකරණයෙන් ශ්‍රී ලංකාවට එරෙහිව ඩොලර් මිලියන 370ක බැඳුම්කර නඩුවක තීන්දුවක්"
-    },
-    {
-      "url_hash": "e46e1eb368d2c834",
-      "url": "http://island.lk/igp-orders-action-against-firearm-owners-who-fail-to-renew-licences",
-      "title": "IGP orders action against firearm owners who fail to renew licences",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T09:16:05.462626+05:30"
-    },
-    {
       "url_hash": "103f170b06f75d8c",
       "url": "https://hiru.lk/89cMLq",
       "title": "පොහොර හිඟයෙන් මෙරට තේ නිෂ්පාදනයට බලපෑම් – මුදල් සහනාධාරය වෙනුවට QR ක්‍රමයක්",
@@ -11004,6 +10968,44 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T10:17:08.693932+05:30",
       "card_headline": "අත්තනකඩවලදී ටිපර් රථයක ගැටී 55 හැවිරිදි පියා මියයයි: දියණිය රෝහලට"
+    },
+    {
+      "url_hash": "55cc4a56913b81d5",
+      "url": "https://hiru.lk/0p0XyN",
+      "title": "සනී ලියෝන්ගෙන් කෝටි 10ක කප්පම් ඉල්ලයි! බිෂ්නෝයි කල්ලියේ නමත් ගෑවෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T10:46:21.750314+05:30"
+    },
+    {
+      "url_hash": "576716aa05837b79",
+      "url": "https://hiru.lk/mDHx4g",
+      "title": "අරිසිමලේ අනවසර වැටක් අධිකරණ නියෝගයෙන් ඉවත් කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T10:46:21.761877+05:30"
+    },
+    {
+      "url_hash": "894bc4eff9fee954",
+      "url": "https://www.newswire.lk/2026/12/25/arisimale-land-dispute-fence-removed-following-court-intervention",
+      "title": "Arisimale land dispute: Fence removed following court intervention",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T10:46:40.154392+05:30",
+      "card_headline": "අරිසිමලේ ඉඩම් ආරවුල: අධිකරණ නියෝගයක් මත කටුකම්බි වැට ඉවත් කෙරේ"
+    },
+    {
+      "url_hash": "3c1c9f2e1b022f06",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNelBlRXUzSW9WbGNfOFlFWG9iR2p3aERic2J6WldjSktYdFVXQWd0RzBpU1gwd3NDTmNHMnI2OWNEN1hTcnJva1Q1cDVpVm1RUVYyQjRhQUtuS3RrU1FCaEhieXJiRE9MZDliZ05BNFo5WlJ2Vm5JU0ZselFMYndXSkdSWEQ5OGVfOG5sTU1FcXg0WEtCRjl0VjZnUU1WbzBrbThUdHFGTE0zcEk1WVp3QVpxNnV0UlZpckNSd1Q0QzRFNy02OHc",
+      "title": "MAS shuts down one factory in Sri Lanka, reduces Jordan and India operations",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-25T10:46:52.890538+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ කර්මාන්තශාලාවක් වසා දමයි: ජෝර්දාන් සහ ඉන්දියා මෙහෙයුම් ද අඩු කරයි MAS"
+    },
+    {
+      "url_hash": "8e7c0d89f1bac910",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX3dlczRuZlE5a090SUtUeDNvdjlaVEtxc0ttUy10c1V0cUVSN0lCQWtpdzJmaHRUSExSclFSbTdpRWQzSEZDeUJqdU03TC0wOHQ5QUdlMGF3Vndrdkh1a3dHWGlWeGo2WFd5bm5MY21janpwTEJYZ21KN1dPN2cwZDRLZjNRTmJY",
+      "title": "Sri Lanka’s Galadari Hotel reopens as Radisson Blu",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-25T10:47:04.742555+05:30",
+      "card_headline": "කොළඹ ගැලපිට හෝටලය Radisson Blu ලෙස යළි විවෘත කෙරේ"
     }
   ]
 }
