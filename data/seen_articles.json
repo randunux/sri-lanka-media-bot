@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ef828326879b15dd",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTdmRlM1ai1hRnRfeXV3X1JCX3JQOWw0alpkWmF1dk5UZlYxTUtrVDZqSVRoOTM4NXdPbHJTMXVCemEtcVJ4RXFGdmdpQTgyNTllTUlvRFkweGZCV0RqWlBPUFloWE1TazVqVkNKQmNPYzB2SldOY3pHZTc2OEpaVDBNbDF3cDI4RXN1OWE1c2toZ1B2bWRv0gGkAUFVX3lxTFBhUzN0UTdHUUNEdXM5dG1qLXdNZVAxUEhQTXVETWxUcWFLS2J2Y2tTV2x5R01Ya3JRbVpCWm9TY3J3aVdzN3NkTjN2MnhKTGU5SC1EUm96WkFrODY3U1doOThfLWN4MFZCWVdvaTBOTTVjX3NPdmRHb0hELXZKVXVmX3dQZ0poR2VvVnF0Njc3UmRjVzllcXl1c3BDVDVIT09QNjZV",
-      "title": "Mozambique's first frigate identified as ex-Chinese Type 053H3 during Sri Lanka port call",
-      "source_name": "Baird Maritime",
-      "seen_at": "2026-12-18T07:15:52.000161+05:30"
-    },
-    {
-      "url_hash": "9aa0f79482473c0b",
-      "url": "https://hiru.lk/5namhL",
-      "title": "දලවැල්ල මුහුදේ දියවැලකට හසු වූ ප්‍රංශ ජාතිකයෙක් මරුට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T07:16:05.924185+05:30",
-      "card_headline": "දලවැල්ල මුහුදේ දියවැලකට හසු වී ප්‍රංශ ජාතිකයෙක් අවාසනාවන්ත ලෙස ජීවිතක්ෂයට"
-    },
-    {
       "url_hash": "26a669c7bd4fb2b4",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTU1HSTlyX2w5dUtjWURPdFdieUhDWHR6TGxER2stM09sb3dUZ216Y0ZEMWFCYUk5Ylo0d2gxcDk4Tkg1WUY4b1B6RTYyR2lLazczYlZucEx0Rm9aa01yNHVrdGhSNmRQNjlCTm5uNm5hcFlSZUE0WDkyMkxUUjZDVFlUUGt6Yk1JUi1Gb3Fub2JOZm53WS0yNEtMcVpFdG92ZktXWnUxMmVFSzV3eXRxTl9vZkdrSm11NlE",
       "title": "Court of Appeal fixes date for case against sharing citizens’ data with Indian company",
@@ -11003,6 +10988,20 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-25T08:31:41.187719+05:30",
       "card_headline": "විදේශගත ශ්‍රී ලංකා පුරාව වස්තු නැවත මෙරටට ගෙන්වා ගැනීමට කෞතුකාගාර අධ්‍යක්ෂ ජනරාල්ගෙන් ඉල්ලීමක්"
+    },
+    {
+      "url_hash": "e306afeedb2d286d",
+      "url": "http://island.lk/bomb-kills-at-least-27-people-at-funeral-ceremony-in-northwestern-pakistan",
+      "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T08:46:11.286718+05:30"
+    },
+    {
+      "url_hash": "8d2a5916906b9aaa",
+      "url": "https://hiru.lk/1cFQX5",
+      "title": "\"පිටසක්වළ ජීවීන් බලන්න යනවා\" කී බස් රියදුරුට සිංගප්පූරු පොලිසියෙන් වෙඩි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T08:46:11.298636+05:30"
     }
   ]
 }
