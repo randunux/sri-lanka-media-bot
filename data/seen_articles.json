@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c970d6fae9dd5a99",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80STFSdl9uUklaeldLTWNRd0pGV3N0c0IzUGRST3o3eTNyMG5kU0l6blNzeHpyNndyQmFiWHpkRE95R1JDQWxr",
-      "title": "Heavy rainfall of around 100 mm expected in several areas",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T15:44:27.910851+05:30",
-      "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට මිලිමීටර් 100ක තද වැසි ඇතිවන බවට කාලගුණ අනාවැකි"
-    },
-    {
       "url_hash": "b209ad8708d64896",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR092N0hBUVU0U2UyOWs2SkN1cGxVZUlMRGxtMFUtM1JRRktKdkprREUtTk0wcDNRUTM2MG53MmxHWlkwNm12YlM3a21lR0tpN0JoM2hBZE96dGZLYWpZY0o4TEtNMWhUSlFFOTRLM2EwSkktQjYwS2VpZHRwaGhka3pVQ2NZMjRzUkh1MWxnY1g4NmhQalRKdm54cTF6eUJZNlE",
       "title": "Diana Gamage gets one-year rigorous imprisonment - Daily Mirror",
@@ -11000,6 +10992,13 @@
       "title": "India and Sri Lanka call for mutually beneficial economic partnership",
       "source_name": "News On AIR",
       "seen_at": "2026-12-26T04:01:17.447274+05:30"
+    },
+    {
+      "url_hash": "dd3b4acd20ba97f0",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmp2c3kzMWNmWkozY0hUSzRVQ1hRM092Vm1ZT181N1l1NmJ6VmREY2NuZ3VZVW5WMjFmVVdjamVDOHpsNXFELW12RzdJaU14RGdDUXlyVG5TWnJDWkhIendEOGVNLWRBRzd6NDYySTFyUVJ6ZnpzZHIyeGFFR2U2MFRxMHpLb1pPMGR3X21uNnU5TEVCUGhIS0pOQ19jZkFBRlVrb2VEcw",
+      "title": "India says there is 'no provision' for Eelam Tamil refugees to become citizens",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-26T05:00:51.842632+05:30"
     }
   ]
 }
