@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7a909f3275b7e94e",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjdPUklKbmlpVzFibW9mSnBqaVhIanpKM2x4elVFR1huamRBRlAzNUVYUHlldndEeVI3QmpRN1U3c0hjc2N6eWk5ZGgxUzVQZFFUZFROa2NrTmNqQzh4M0prdlMzcDN6M2Z1VEVfenhGY3FUbmpmbUozLW5ETkRtREYza1Q0SGs4YVFMc3Q4Q012RndBUkpHWXVTNmlsX1lhcHd3bWc5UVI",
-      "title": "Dynamic Hardware wins Melwa Challenge Trophy 2026 Kandy District title",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T13:30:54.788737+05:30"
-    },
-    {
-      "url_hash": "f113b3467a4de3b9",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkdGNVpJaUNTeHJINHE2c1N2YndYbUR4anViQl9rMlQ0eFlxdHVHbGViSlFpMl9RQk5UdDZVV25IcjBFUmFjT2xDbG9STVhvSnZYbHFVd2lmYkRUYmxWSW1zTjBUVDRxZGl0bVUzY3dCVnc2MUhZUEw0NWs0UjVSbS1OLTNtbi1jOUV5aUw0Z1J4bUtKWWRhRg",
-      "title": "Sri Lanka and Russia Agree to Deepen Cooperation Across Key Sectors",
-      "source_name": "DD News",
-      "seen_at": "2026-12-18T13:30:54.806615+05:30"
-    },
-    {
-      "url_hash": "4a99be403aad864b",
-      "url": "https://www.newswire.lk/2026/12/18/no-tsunami-threat-to-sri-lanka-following-earthquake-off-indonesia",
-      "title": "No tsunami threat to Sri Lanka following earthquake off Indonesia",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T13:32:07.355050+05:30",
-      "card_headline": "ඉන්දුනීසියානු භූකම්පනයෙන් ශ්‍රී ලංකාවට සුනාමි තර්ජනයක් නැතැයි කාලගුණ දෙපාර්තමේන්තුව කියයි"
-    },
-    {
       "url_hash": "fedce6a09f9a5700",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vUlhnQUVzMlNhSlpSeVJyNTZZZ3JGVnJ4RGdSWmxBMEszSnFsa0FncHgzZkRwOG5rbUpIMDlZdWt0TGN2UDRaYi1TcjRMek1nYTR2d2cxTHp6VTUxZmh2NWo0QUNBZjhtWTM5dVJYODhiZ1lZYkRmY2NDOGc",
       "title": "Moors SC in total command against CCC",
@@ -11005,6 +10983,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T18:32:45.021347+05:30",
       "card_headline": "රුසියානු - යුක්‍රේන සටන් විරාමය සති දෙකකින් දීර්ඝ කරන්නැයි සෙලෙන්ස්කි ඉල්ලයි"
+    },
+    {
+      "url_hash": "ba7bc7b05724a4d4",
+      "url": "https://hiru.lk/Jt1GXt",
+      "title": "නත්තල වෙනුවෙන් X සමාජ මාධ්‍යයේ Like බොත්තමට පිනි මුවෙක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T18:45:51.124722+05:30"
+    },
+    {
+      "url_hash": "a53539ef68808056",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iX0dRdE5neWZDMDhpeTdoUnNsSWFpUTc1MHV6SFh4R3A4SkN5amg2WHk5alF2YnB2X2J3clZ0RjNwVnVia29R",
+      "title": "Prime Minister shares message of hope, love and unity on Christmas Day",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T18:45:51.139655+05:30"
+    },
+    {
+      "url_hash": "67b2fb48508d7170",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43b3FhZVE0eWhxZ3RQX1BMWXl0VG9ZZ0dnVWcxS1R1ZjJmVENmZ3VIMjdLUm5yZ0diMFhsemFYTzNGYUJKMndv",
+      "title": "NBRI issues landslide early warnings for several areas in three districts",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T18:46:15.242653+05:30",
+      "card_headline": "දිස්ත්‍රික්ක 3ක ප්‍රදේශ කිහිපයකට නායයෑමේ පූර්ව අනතුරු ඇඟවීම් ජාතික ගොඩනැඟිලි පර්යේෂණ සංවිධානයෙන් නිකුත් කෙරේ"
     }
   ]
 }
