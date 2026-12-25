@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c818bcd65d19c9be",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T14:16:20.447129+05:30"
-    },
-    {
-      "url_hash": "0ee0579cfa6435a4",
-      "url": "https://www.newswire.lk/business/emerging-media-recognised-among-sri-lankas-leading-b2b-brands-at-slim-brand-excellence-awards-2026",
-      "title": "Emerging Media recognised among Sri Lanka’s leading B2B brands at SLIM Brand Excellence Awards 2026",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T14:16:20.460022+05:30"
-    },
-    {
       "url_hash": "9943aaacc006cdbc",
       "url": "https://www.newswire.lk/2026/12/18/parliamentary-committee-seeks-further-civil-society-views-on-proposed-anti-terrorism-bill",
       "title": "Parliamentary Committee seeks further civil society views on proposed anti-terrorism Bill",
@@ -11004,6 +10990,22 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-25T19:54:28.009379+05:30",
       "card_headline": "කොංගෝවේ අගනුවර හදිසි ගංවතුරින් පුද්ගලයින් 115කට වැඩි පිරිසක් ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "8dc2237e6399ec9c",
+      "url": "https://hiru.lk/Cas0Mr",
+      "title": "ජාතික සුරක්ෂිත දින ප්‍රධාන සැමරුම හෙට පැරෑලියදී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T20:01:24.217115+05:30",
+      "card_headline": "ජාතික සුරක්ෂිත දින ප්‍රධාන සැමරුම පැරෑලියේදී අද පැවැත්වේ"
+    },
+    {
+      "url_hash": "d8f3d794fe37f0d5",
+      "url": "https://hiru.lk/cRvK0m",
+      "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව යා කරන පාලමක් ගැන භාරතයෙන් බලාපොරොත්තුවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T20:01:44.414183+05:30",
+      "card_headline": "ඉන්දියාව සහ ශ්‍රී ලංකාව යා කරමින් භූගත පාලමක් ඉදිකිරීමට නව අපේක්ෂාවක්"
     }
   ]
 }
