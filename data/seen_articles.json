@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dc9efa3ea2488f3c",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaDNQVGptR3ZqZDlrNnM2WUlXSGRIMm0xT3dxb0VjNkNzRGptYWlJQ1ZtUGZhdVF2QUJrNEpZa3daejV3ZE1CNWI0LVRscVJPNm1jWGZJNktKMlNoQzVGZkFUTS1tZEZwbkhSdzl0Yl9qMUJJTm5iNElzWXJwN1VIS2FFSG1OTkxkRm5hNVY3NlFlVlJlNDN2U2RYanVFV0ZHX0d1bDBwTGlrRk0",
-      "title": "Finance Committee approves revised import taxes on essential food items",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-18T12:00:59.999627+05:30",
-      "card_headline": "අත්‍යවශ්‍ය ආහාර ද්‍රව්‍යවල ආනයනික බදු සංශෝධනයට පාර්ලිමේන්තු මූල්‍ය කමිටුවේ අනුමැතිය"
-    },
-    {
-      "url_hash": "e5f605de261609f3",
-      "url": "https://www.newswire.lk/2026/12/18/medical-emergency-during-sri-lanka-australia-womens-cricket-match-in-dambulla",
-      "title": "Medical emergency during Sri Lanka-Australia women’s cricket match in Dambulla",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T12:16:03.248907+05:30"
-    },
-    {
       "url_hash": "b7c72c6c32442b44",
       "url": "https://www.newswire.lk/2026/12/18/krrish-case-namal-rajapaksa-remanded-until-december-29",
       "title": "Krrish case: Namal Rajapaksa remanded until December 29",
@@ -11004,6 +10989,21 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-25T15:32:30.994915+05:30",
       "card_headline": "ලංකාව ජාත්‍යන්තර Bond වෙළෙඳපොළට යද්දී ගෝලීය ණය පිරිවැය 2027 තෙක් ඉහළ යන බව Fitch කියයි"
+    },
+    {
+      "url_hash": "fb82bfe5f860e1dd",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WSTA2OHp2SWt3MHJ5MWJGWWVaUjBqUHVwZktkTTZ6WTlDNW1OVUZzRWtVRDZiLW00ME1vQndoWDE3dGtsaW1UTlFBMEp2Z1g0VnVCZHNkSQ",
+      "title": "Lead Story Archives",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-25T15:45:49.326045+05:30"
+    },
+    {
+      "url_hash": "480ddfc474358827",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHBUUUlFXzVMWTFHV2dFTGE5eVF1am84bGhTcTFvdkVTNldkRTdzOFd2Z2pHVzFUM1llU1R3d3o0TGFGVDlWdF9jZ1hPVFNJRjE3QVBGbDBPZ1h3QmRTY3BjUWNYbnRMTUdyU0gwUG5rSGZJM2puQXZjejA3OGQwZlo4SS1abGpMelh1TWJTRUxEbVAyb3lHb1VXU2s",
+      "title": "Sri Lanka Customs defies call to release Theepachelvan’s books",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-25T15:48:54.869893+05:30",
+      "card_headline": "දෙමළ ලේඛක තීපචෙල්වන්ගේ රඳවාගත් ග්‍රන්ථ නිදහස් කිරීමට Sri Lanka Customs එකඟ නොවෙයි"
     }
   ]
 }
