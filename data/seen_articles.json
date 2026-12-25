@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4cd680bfe9d21493",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uYkpocDZ6NVQ4TjBYUWYtOURZMzMxcWJLS09XTXFOdk5Eemx3U1BJSEhvcWtkMEdDVDJKMnNmMjFHR29TeFF3",
-      "title": "Two fishermen rescued after boat engine fails off Nilaveli coast",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T09:15:53.077230+05:30"
-    },
-    {
-      "url_hash": "3a7d7241a7f4cc2d",
-      "url": "https://www.newswire.lk/2026/12/18/two-chinese-tourists-rescued-from-drowning-in-hikkaduwa",
-      "title": "Two Chinese tourists rescued from drowning in Hikkaduwa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T09:15:53.094653+05:30"
-    },
-    {
       "url_hash": "9847a7bb45399057",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfOUZFblRiM3VDRjZDR1FmRlk0c19Zb1Q1cXBrelREc3o5d1J3dUxBakUybXZEZHB2OWRhWF85VFd3VVJaZFR5TE9tRW5LSENGWFRyX3ZHaTBEY3poeTdINXBNSVJVbE1QTXByX0lTQUpxbGRSS2lN",
       "title": "Our slow, steady march to unwisdom",
@@ -11002,6 +10988,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T09:46:29.634038+05:30",
       "card_headline": "ගජමුතු ජාවාරම් වැටලීම්වලදී සැකකරුවන් ිදෙනෙකු කොළඹදී සහ නවගමුවදී අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "8a3029e12d1f403c",
+      "url": "https://hiru.lk/MwjF4g",
+      "title": "විදේශ සේවා නියුක්ති කාර්යාංශ සේවකයින්ට ඉතිහාසයේ වැඩිම ප්‍රසාද දීමනාව හිමිවෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T10:00:48.998184+05:30"
+    },
+    {
+      "url_hash": "6aed344f146ea59e",
+      "url": "https://www.newswire.lk/2026/12/25/man-arrested-with-4000-illegally-imported-cigarettes",
+      "title": "Man arrested with 4,000 illegally imported cigarettes",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T10:01:02.540012+05:30",
+      "card_headline": "ගල්කිස්සේදී සිදුකළ වැටලීමකදී නීතිවිරෝධී සිගරට් 4,000ක් සමඟ 51 හැවිරිදි පුද්ගලයෙක් අත්අඩංගුවට"
     }
   ]
 }
