@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "89097804a70d6b86",
-      "url": "https://dailynews.lk/2026/12/18/local/1058066/why-location-makes-the-difference-at-the-residencies-kohuwala-2",
-      "title": "Why location makes the difference at the residencies Kohuwala",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T11:30:49.242038+05:30"
-    },
-    {
-      "url_hash": "2e87c891c0d17632",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXRtU0FCT1E1R0pCTzRHNnY4eEt1aDQxVzhFMm9XMENtWnJnNmhYWU9JSUhVN29ydjdOTEctN1dZSlYyelBhbnJUWDhmcG5RME9KOURFWTBHc21STUYxd0ttT2J4TExmZVdUNVluREQyN3Rsem1nc3lnU3VMV0pUdEhvbHFJWEZkb3NQTlM5d0FDYW9keEcxTW9TMDN1a2l1cHNmOUlKZ1c0NUZkZmdWMGRQVzY0RC0tLWJkdXlCRVFyczBXWEFWZGVqTXY2QjNpekhpalNWWl8",
-      "title": "European Union strengthens and transforms industrial energy-management capacity in Sri Lanka",
-      "source_name": "EEAS",
-      "seen_at": "2026-12-18T11:30:49.254144+05:30"
-    },
-    {
-      "url_hash": "0dd88056f6967b22",
-      "url": "https://dailynews.lk/2026/12/18/breaking-news/1058063/three-killed-in-us-strike-on-alleged-drug-vessel-in-caribbean",
-      "title": "Three killed in US strike on alleged drug vessel in Caribbean",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T11:30:49.265989+05:30"
-    },
-    {
       "url_hash": "df33c0ed775a5210",
       "url": "https://dailynews.lk/2026/12/18/local/1058059/1058059",
       "title": "Kilinochchi school holds first student parliament session at old parliamentary chamber",
@@ -11004,6 +10983,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-25T14:01:20.621135+05:30",
       "card_headline": "ඉන්දියාව සහ ලංකාව යා කෙරෙන පාලමක් ඉදිකිරීමට කිසිදු සාකච්ඡාවක් නෑ — ඇමති නලින්ද"
+    },
+    {
+      "url_hash": "396f1108f8540240",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcE9YSk5NdXlBLVFZbWVLSmhIUTJJRy1mSG1za091NnJNT0NMM3g1RVJ1OE1IYlVOY1pFTmhqNHpsVjVpYnN4Z3ZOenhHVHM4cXNWZHR5bTZOTDZ5UTZodUQ2czlvck42OGgxc3BFUzJMVDZ1MWl5VGZobnAzLTEyN2xSTjAwSGJCc1Fjbw",
+      "title": "Sri Lanka Celebrates Christmas Across the Island",
+      "source_name": "Newsfirst.",
+      "seen_at": "2026-12-25T14:15:44.209705+05:30"
+    },
+    {
+      "url_hash": "056532f55b86e569",
+      "url": "https://hiru.lk/c6y3C1",
+      "title": "වසර තුනකට පසු ෂාරුක් ඛාන් යළි සිනමා තිරයට – ‘King’ වෙනුවෙන් ලොව පුරා රසික සැණකෙළි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T14:15:44.220449+05:30"
+    },
+    {
+      "url_hash": "3293f53646414771",
+      "url": "https://dailynews.lk/2026/12/25/breaking-news/1059331/fitch-upgrades-sri-lanka-insurance-life-to-aa-lka-national-ifs-rating-with-a-stable-outlook",
+      "title": "Fitch upgrades Sri Lanka Insurance Life to ‘AA-(lka)’ National IFS Rating with a Stable Outlook",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-25T14:16:31.247128+05:30",
+      "card_headline": "Sri Lanka Insurance Life ශ්‍රේණිගත කිරීම 'AA-(lka)' දක්වා Fitch Ratings ඉහළට"
     }
   ]
 }
