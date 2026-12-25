@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0cdf59f9385f11bd",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUC11QVBSbmhYbTEzSmwwVVBTVXJwcnJ4YW5wcWRZdG1QeHhSUzZCTS1ZcU9CMVREeFBfVUNhRV90QWJ1SlByRk93OFFremtybm9LMUp4WWlYLXp4WHV5OWl5VXMtdnIxdEVaLVBuU1dOSWdKSGZGei1Jbl93TkNzWWRDM01DVE9fOFo5dGRNS2VEYlcxTmtXUlM0R0hka0piYXpYQV83NA",
-      "title": "PMF Finance raises Rs. 624 m via five-year subordinated debt issue",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T07:00:51.276854+05:30"
-    },
-    {
       "url_hash": "83c1e293e82e308a",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUERINmtpRXQ0RjFQWEktOW1IS3ZOYnlkWEgzbXdXUC1yU2dMRjJsdk1NckN2azZCSGdxS1NOOF8yb0JoWmdXMW1sWkhEUnFrT29aTk1vVkVheEdFMFF6Ri1CUF8xTF9qemZ1cWh1Q0QxSmRramZzS3hsaXdDV2xfMERjQXM1dWFHbHRSbThYYTdQeEhKNy1SX2V3UnAxRUFHR3ZHT09ocW1SQQ",
       "title": "NTB Rights Issue 11% oversubscribed, draws Rs. 15.42 b in applications",
@@ -11001,6 +10994,13 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T08:01:44.978826+05:30",
       "card_headline": "පෞද්ගලිකත්ව ගැටලු නිසා Meta ස්මාර්ට් ක්නා විකුණුම් නතර කිරීමට නෙදර්ලන්ත අධිකරණයෙන් නියෝගයක්"
+    },
+    {
+      "url_hash": "082ed2ae5c3d1407",
+      "url": "https://www.newswire.lk/2026/12/25/shah-rukh-khan-mania-hits-india-as-king-of-bollywood-returns-to-screens",
+      "title": "Shah Rukh Khan mania hits India as ‘King of Bollywood’ returns to screens",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T08:15:47.922215+05:30"
     }
   ]
 }
