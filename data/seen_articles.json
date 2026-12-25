@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "df33c0ed775a5210",
-      "url": "https://dailynews.lk/2026/12/18/local/1058059/1058059",
-      "title": "Kilinochchi school holds first student parliament session at old parliamentary chamber",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T11:30:49.277689+05:30"
-    },
-    {
       "url_hash": "3555f2b0cf1e9ecd",
       "url": "https://www.newswire.lk/2026/12/18/airport-taxi-reforms-government-assures-drivers-their-jobs-will-not-be-lost",
       "title": "Airport taxi reforms: Government assures drivers their jobs will not be lost",
@@ -11005,6 +10998,13 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-25T14:16:31.247128+05:30",
       "card_headline": "Sri Lanka Insurance Life ශ්‍රේණිගත කිරීම 'AA-(lka)' දක්වා Fitch Ratings ඉහළට"
+    },
+    {
+      "url_hash": "5199b318b72a197a",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1FQMVhKVHpib1M0UFVWRWNBcWxUMXFXMXFrS3h1UlN1V2puRUtIRWZaZE5KMjFQY1VTQXpUVFFlMUNucFp5aDhQNXFQeUpBSndRbTE0MXVrVjVyZFRWTDE0RjRmRFpBNEFRUThwenFjeUdqejFJUlhzWTlvVWxSRXV0YUJOSXpnUXEzTTVn",
+      "title": "CCF appoints Supul Wijesinghe to Board",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T14:30:57.155442+05:30"
     }
   ]
 }
