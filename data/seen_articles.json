@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3555f2b0cf1e9ecd",
-      "url": "https://www.newswire.lk/2026/12/18/airport-taxi-reforms-government-assures-drivers-their-jobs-will-not-be-lost",
-      "title": "Airport taxi reforms: Government assures drivers their jobs will not be lost",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T11:31:02.714215+05:30",
-      "card_headline": "ගුවන්තොටුපොළ ටැක්සි ප්‍රතිසංස්කරණවලදී රියැදුරන්ගේ රැකියා අහිමි නොවන බවට නියෝජ්‍ය ඇමතිගෙන් සහතිකයක්"
-    },
-    {
       "url_hash": "f578cbd1850cdd65",
       "url": "https://www.newswire.lk/2026/12/18/chilli-powder-labelling-scam-busted-in-balangoda-98-kg-seized",
       "title": "Chilli powder labelling scam busted in Balangoda; 98 kg seized",
@@ -11005,6 +10997,13 @@
       "title": "CCF appoints Supul Wijesinghe to Board",
       "source_name": "Daily FT",
       "seen_at": "2026-12-25T14:30:57.155442+05:30"
+    },
+    {
+      "url_hash": "fa29185766ff1fdf",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlR1JwREdXNVhXUU1PN0lCU1VEMTZKbEhXR0dFY3RvWVBZYjQ3QzYzcjVjMVhyNUZkMEV6VGlxblNNRHM0dmpqZkl4ZmtNUXBGeU9oY1FpQW9QZGZRV2dmVml6VEVmaWxOYmE0dlVOanlxX3NxaUE",
+      "title": "Adverse Weather in Sri Lanka",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T14:46:00.530089+05:30"
     }
   ]
 }
