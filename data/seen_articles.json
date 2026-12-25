@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9245f90df1f401c3",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0pzMWhCalU2YjUycFdWM2dGdEdhR1dSRjd6Tl9OeUtocVFVdWFJR2l3TU5qbGRzWEk5ZlVDeWlmcWk1ZUV0V0NBZlExZ2FMVzlNalFGOXprSktQSnkxUk51eDNvZlZnRFVJZU9oYloxb3dwRjl1NkZYbEdpdGYtemxtcnVfYnYxbUx2OFFpWkw5cFpCaklpN0JxdEF0Zjk1QnJicmVWY3E5bnkyOTJ4WkRiTENENElTRjVsd1F4ejVBMjJ0YkRDTUJUMA",
-      "title": "Foreign Minister Vijitha Herath Holds Talks with State Duma Committee Chairman Petr Tolstoy",
-      "source_name": "Newsfirst",
-      "seen_at": "2026-12-18T09:32:05.595329+05:30",
-      "card_headline": "විදේශ ඇමති විජිත හේරත් සහ රුසියානු State Duma සභාපති අතර සාකච්ඡාවක්"
-    },
-    {
-      "url_hash": "97281c9400a673e1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44UVp6cV9HcmhzVUo1VVdSdGRpVnN4X3hZdmd6Q2hvOG5iLTlNRjBUTkI5OVIyNkUxa2d0Y2puTjBjNExrM0Qw",
-      "title": "Govt taking gradual steps to increase R&D funding in Sri Lanka - PM",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T09:36:51.187893+05:30",
-      "card_headline": "R&D පර්යේෂණ ප්‍රතිපාදන ක්‍රමයෙන් ඉහළ නැංවීමට රජය පියවර ගන්නා බව අගමැතිනිය පවසයි"
-    },
-    {
       "url_hash": "36f73ab051d22e34",
       "url": "https://www.newswire.lk/2026/12/18/ranil-questions-sri-lankas-direction-after-us370-million-us-court-defeat",
       "title": "Ranil questions Sri Lanka’s direction after US$370 million US court defeat",
@@ -11005,6 +10989,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T11:22:56.760900+05:30",
       "card_headline": "ශ්‍රී ලංකාවේ ක්‍රිකට් තණතීරු වේගවත් කිරීමට රුහුණු සරසවියේ සහය පතයි"
+    },
+    {
+      "url_hash": "1f314a8d30441c38",
+      "url": "https://hiru.lk/yNwtr0",
+      "title": "ගාල්ලේ ප්‍රධාන නත්තල් දේව මෙහෙයට විදෙස් සංචාරකයින් ද එක්වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T11:31:34.128151+05:30"
+    },
+    {
+      "url_hash": "ed321a9162d243d2",
+      "url": "https://hiru.lk/8JJsK6",
+      "title": "සුක්කානමක් සහ පැඩල් නොමැති ටෙස්ලා Cybercab පළමු වරට පාරිභෝගිකයෙකුට අලෙවි කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T11:31:49.097472+05:30",
+      "card_headline": "සුක්කානමක් සහ පැඩල් නොමැති Tesla Cybercab පළමු වරට පාරිභෝගිකයෙකුට අලෙවි කරයි"
     }
   ]
 }
