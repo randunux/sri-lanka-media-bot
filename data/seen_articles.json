@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f578cbd1850cdd65",
-      "url": "https://www.newswire.lk/2026/12/18/chilli-powder-labelling-scam-busted-in-balangoda-98-kg-seized",
-      "title": "Chilli powder labelling scam busted in Balangoda; 98 kg seized",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T11:46:44.486688+05:30",
-      "card_headline": "බලංගොඩින් ව්‍යාජ ලිපිනයන් යටතේ අළෙවි කළ මිරිස් කුඩු කිලෝග්‍රෑම් 98ක් පාරිභෝගික අධිකාරිය භාරයට"
-    },
-    {
-      "url_hash": "5804edcb93f20f93",
-      "url": "https://www.newswire.lk/2026/12/18/sri-lankan-troops-honoured-for-bravery-during-operation-lions-claw-in-haiti",
-      "title": "Sri Lankan troops honoured for bravery during Operation Lion’s Claw in Haiti",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T11:46:56.728867+05:30",
-      "card_headline": "හයිටි රාජකාරියේදී දැක්වූ වීරත්වයට ශ්‍රී ලංකා හමුදා සාමාජිකයින්ට ජාත්‍යන්තර සම්මාන"
-    },
-    {
       "url_hash": "8724b2831d8be700",
       "url": "https://hiru.lk/ftsT3b",
       "title": "මෙම වසරේ අවසානය ළං වෙද්දී සංචාරක පැමිණීම ලක්ෂ 22ක පනී",
@@ -11004,6 +10988,22 @@
       "title": "Adverse Weather in Sri Lanka",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-25T14:46:00.530089+05:30"
+    },
+    {
+      "url_hash": "e3287e1eb9e70afa",
+      "url": "https://www.newswire.lk/2026/12/25/amber-landslide-alerts-issued-for-parts-of-kandy-and-nuwara-eliya",
+      "title": "Amber landslide alerts issued for parts of Kandy and Nuwara Eliya",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T15:01:30.285045+05:30",
+      "card_headline": "මහනුවර සහ නුවරඑළිය ප්‍රදේශ කිහිපයකට Amber නායයෑමේ නිවේදන නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "5c3538dfa4706cda",
+      "url": "https://www.newswire.lk/2026/12/25/presidential-pardon-granted-to-85-inmates-for-christmas",
+      "title": "Presidential pardon granted to 85 inmates for Christmas",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T15:01:55.851456+05:30",
+      "card_headline": "නත්තල් උත්සවය වෙනුවෙන් සිරකරුවන් 85 දෙනෙකුට ජනාධිපති සමාව හිමිවෙයි"
     }
   ]
 }
