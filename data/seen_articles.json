@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5dee341d08933b3b",
-      "url": "https://www.newswire.lk/2026/12/18/sri-lanka-makes-history-at-fapra-awards-with-cycle-pures-suwandaka-saviya",
-      "title": "Sri Lanka Makes History at FAPRA Awards with Cycle Pure’s Suwandaka Saviya",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T12:31:31.491831+05:30"
-    },
-    {
-      "url_hash": "2ae00f33322a302d",
-      "url": "https://www.newswire.lk/2026/12/18/sri-lanka-coordinates-rescue-of-23-foreign-crew-members-from-fire-hit-oil-tanker",
-      "title": "Sri Lanka coordinates rescue of 23 foreign crew members from fire-hit oil tanker",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T12:33:06.322640+05:30",
-      "card_headline": "ගිනිගත් තෙල් නැවක සිටි විදේශික නාවිකයින් 23 දෙනා නිරුපද්‍රිතව බේරාගනියි"
-    },
-    {
-      "url_hash": "76e122e9dd1f6385",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fb1I4a0ZhWnB1NjhqeEFsczQ1UjJVREduQXBGTjVWNEpIOVNUQVNyWWdBNFZFN2Rxb3l3QWIyemJmbkNzb0tJ",
-      "title": "GMOA to convene emergency central committee meeting after talks with President",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T12:33:17.444721+05:30",
-      "card_headline": "ජනපති සමඟ සාකච්ඡාවෙන් පසු GMOA හදිසි මධ්‍යම කමිටුවක් රැස්වීමට තීරණය කරයි"
-    },
-    {
       "url_hash": "d57ec7faddc270ee",
       "url": "https://www.newswire.lk/2026/12/18/eu-backed-project-saves-energy-equivalent-to-annual-use-of-97000-sri-lankan-homes",
       "title": "EU-backed project saves energy equivalent to annual use of 97,000 Sri Lankan homes",
@@ -11004,6 +10981,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-25T16:01:16.660084+05:30",
       "card_headline": "කොළඹ - මහනුවර පාරේ කන්ටේනර් රථයක් අනතුරට ලක්වීමෙන් දැඩි වාහන තදබදයක්"
+    },
+    {
+      "url_hash": "3093b46f35b3ad60",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pTURvdGI3YnZhWGE0SUxlZW9yNF9id01KQlhuVmFWZG9lTFpwajAyVE5iWURLeHp4elh3S0NjazU2NGVaaF96WnZvN2VxYnc",
+      "title": "News Archives",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-25T16:15:40.823896+05:30"
+    },
+    {
+      "url_hash": "a0cb5a651ff70ee1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUaUl5RHhXUUtiaGpXU3B3ZldVeHA5LXp0SUUyd0s0VmIzd0RVS1o5U3ZCMy1TdU5xN3RBQXRrSnFZQXlDRFBN",
+      "title": "Pope Leo calls for global peace as Bethlehem celebrates Christmas",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T16:15:40.836326+05:30"
+    },
+    {
+      "url_hash": "9b94ded36bacfd31",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Xd2pLWmNGTVZ2MVpEb1AwcFpFSHFpcGJnYThrQjItOEdMTGlWTXg4SWhkbUZiZ1lrZ3RpR1lhQURUTVRFRURESkNFdWZYQ1JOVm15M0M2a0pmRV9TSXo1RXhUb3d0WklvdGZnV1hSUjVKdHZNVFV1bFVOUl8",
+      "title": "Over 23,000 affected by Cyclone Kaani in Sri Lanka",
+      "source_name": "Ednews.net",
+      "seen_at": "2026-12-25T16:16:20.012085+05:30",
+      "card_headline": "Cyclone Kaani බලපෑමෙන් ශ්‍රී ලංකාවේ පුද්ගලයින් 23,000කට වැඩි පිරිසක් පීඩාවට"
     }
   ]
 }
