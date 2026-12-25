@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9f2180fa0d1b7fa4",
-      "url": "http://island.lk/anrich-nortje-busts-a-gut-to-turn-opening-day-south-africas-way",
-      "title": "Anrich Nortje busts a gut to turn opening day South Africa’s way",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T10:45:50.842907+05:30"
-    },
-    {
-      "url_hash": "99cfaca8ed1d8b17",
-      "url": "https://www.newswire.lk/2026/12/18/former-state-minister-diana-gamage-sentenced-to-two-years-in-prison",
-      "title": "Former State Minister Diana Gamage sentenced to two years in prison",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T10:47:25.482840+05:30",
-      "card_headline": "ව්‍යාජ ලේඛන මඟින් හැඳුනුම්පතක් ගත් ඩයනා ගමගේට වසර 2ක සිරදඬුවමක්"
-    },
-    {
-      "url_hash": "ad11bc9ba725c146",
-      "url": "http://island.lk/minister-of-foreign-affairs-of-sri-lanka-holds-bilateral-discussions-with-foreign-minister-of-the-russian-federation",
-      "title": "Minister of Foreign Affairs of Sri Lanka holds bilateral discussions with Foreign Minister of the Russian Federation",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T10:47:42.353166+05:30",
-      "card_headline": "රුසියාව සමඟ ද්විපාර්ශ්වික සබඳතා ශක්තිමත් කිරීමට විදේශ ඇමති විජිත හේරත් මොස්කව් නුවරදී සාකච්ඡා කරයි"
-    },
-    {
       "url_hash": "16574d1a7d7197f2",
       "url": "https://www.newswire.lk/2026/12/18/french-tourist-drowns-in-habaraduwa-five-foreigners-rescued-in-hikkaduwa",
       "title": "French tourist drowns in Habaraduwa, five foreigners rescued in Hikkaduwa",
@@ -11006,6 +10983,28 @@
       "source_name": "Sri Lanka",
       "seen_at": "2026-12-25T13:16:16.621768+05:30",
       "card_headline": "කඩදාසිවලට පමණක් සීමා වූ ආබාධිත අයිතිවාසිකම් නීති ක්‍රියාත්මක කිරීමට දැඩි නීති ප්‍රතිසංස්කරණ අවශ්‍යයි"
+    },
+    {
+      "url_hash": "396f6aa65325f11f",
+      "url": "https://www.newswire.lk/2026/12/25/who-reviews-chinas-first-mers-cases-since-2015",
+      "title": "WHO reviews China’s first MERS cases since 2015",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T13:31:17.131329+05:30"
+    },
+    {
+      "url_hash": "8caead6b3c5e664a",
+      "url": "https://hiru.lk/H8mHXb",
+      "title": "බංග්ලාදේශ අගමැති ජනවාරියේ ඉන්දියාවට – මතභේදාත්මක කරුණු රැසක් ගැන සාකච්ඡා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T13:31:17.142851+05:30"
+    },
+    {
+      "url_hash": "7fb5b415a37ea86f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6ZWRYMjl1R0ZMdlNIOHlZRDFWWmpzME04OU9RNjJKYkhUMy1TWjZxbUJEUHFXOEx5TlJ5aDM5d0lEaDNEdFRV",
+      "title": "Sri Lanka's Foreign Minister Vijitha Herath meets Rwandan Prime Minister",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T13:31:56.644372+05:30",
+      "card_headline": "විදේශ අමාත්‍ය විජිත හේරත් රුආන්ඩා අග්‍රාමාත්‍යවරයා හමුවෙයි: ද්විපාර්ශ්වික සබඳතා ගැන සාකච්ඡා"
     }
   ]
 }
