@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8604a7c33087af78",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBFR2pXb0tPZWRhd1JsR3JlS2dZUF8zRmFwODVYM3hDeFUyUHVQUVhZX09VN1liNjBBSk0tdk9taWNIR01QVjQ0",
-      "title": "Heavy showers above 75mm expected in several areas from tomorrow",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T06:03:31.800735+05:30",
-      "card_headline": "දිවයිනේ ප්‍රදේශ කිහිපයකට හෙට සිට මිලිමීටර් 75 ඉක්මවූ තද වැසි"
-    },
-    {
-      "url_hash": "0db72b8f6e1070f6",
-      "url": "https://dailynews.lk/2026/12/18/local/1058015/country-aiming-for-us-15-bn-reserve-by-2028-governor",
-      "title": "Country aiming for US$ 15 Bn reserve by 2028 – Governor",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T06:03:47.061273+05:30",
-      "card_headline": "වසර 2028 වන විට මෙරට විදේශ සංචිතය ඩොලර් බිලියන 15 දක්වා ඉහළ නංවනවා"
-    },
-    {
-      "url_hash": "5250fbf8977bcda0",
-      "url": "https://dailynews.lk/2026/12/18/breaking-news/1058000/recurring-seismic-activity-in-central-highlands-trigger-tremors-prof-senaratne",
-      "title": "Recurring seismic activity in Central Highlands trigger tremors – Prof. Senaratne",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T06:04:00.874025+05:30",
-      "card_headline": "මධ්‍යම කඳුකරයේ නිතර සිදුවන භූ කම්පනවලට හේතුව මහා ජලාශවල බර බව මහාචාර්ය කියයි"
-    },
-    {
       "url_hash": "4df1fa2260e4dc81",
       "url": "https://www.newswire.lk/2026/12/17/separate-raids-net-three-suspects-over-9kg-of-ice-and-cocaine",
       "title": "Separate raids net three suspects, over 9kg of ‘Ice’ and Cocaine",
@@ -11002,6 +10978,28 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-25T06:43:34.361667+05:30",
       "card_headline": "මහ බැංකුව 2027 සඳහා බැංකු බලපත්‍ර ගාස්තු 10% කට වඩා ඉහළ දමයි"
+    },
+    {
+      "url_hash": "499be1f30127d349",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtWWdxNUtabTA1SFlNODJyMGJmbENRMlpDWFREUEhqdkNxQVlKZzdGdUsxQk55VkJ6bnVLdTJxOFI5aWNaN0xZ",
+      "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T06:45:42.809726+05:30"
+    },
+    {
+      "url_hash": "12652bd014a2ae78",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UY0FhazFvQlQwcGdzMUNqMkgyMWFlaHR0d1Jab1FJNFkxdV8yb2ZWNlhDZm84NDQtcndwTVlZMzhEbkw3cl9ySF85UU5KVjlieFdpLU1BVUlJMVZwdTdTSzlwNldybW5wSmU2blBQMGo",
+      "title": "A bridge too far",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T06:45:42.819474+05:30"
+    },
+    {
+      "url_hash": "8b5f97f989e7043d",
+      "url": "https://www.newswire.lk/2026/12/25/pakistan-pm-renews-invitation-to-president-akd-for-official-visit",
+      "title": "Pakistan PM renews invitation to President AKD for official visit",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T06:45:59.736938+05:30",
+      "card_headline": "පාකිස්තාන අගමැතිගෙන් ජනපති අනුරට නිල සංචාරයක් සඳහා යළිත් ආරාධනා"
     }
   ]
 }
