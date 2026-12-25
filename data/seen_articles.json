@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a55063cd3637e519",
-      "url": "https://hiru.lk/hmm5T5",
-      "title": "දක්ෂිණ ධ්‍රැවයට ළඟා වූ පළමු ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසගත වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T10:30:55.729346+05:30"
-    },
-    {
-      "url_hash": "2d6ff0de73e85788",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGktbUZpZ2hSUUlIa2NKTE5vQnRFaVoxWlVja2MzdExKS1ktdEgtbDhCZ2ZuMGkxWmFBN3NUclhKd0EyQklRQUNXa1UxeHpmR3ZPdDYxdUw4eWlBdmRRcWs5YmxDbXZrckVzTkFoeU1Jb21GU2lXR3Z3WkdWM2lmc1YyU3htQ1NhQzlBeVF1QUgzVnltNGRDN1I4ZlZ6UDNmUF85MG00NWFCR3FNUjRQbmRVcw",
-      "title": "Former Siriliya Saviya Treasurer remanded over Rs.10 million CT scanner funds",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-18T10:31:10.669000+05:30",
-      "card_headline": "රුපියල් මිලියන 10ක සීටී ස්කෑන් අරමුදල් සාවද්‍ය ලෙස පරිහරණය කිරීමේ චෝදනාවට සිරිලිය සවිය භාණ්ඩාගාරික රක්ෂිතයේ"
-    },
-    {
-      "url_hash": "21fd71162d7afc85",
-      "url": "https://hiru.lk/1M6LWw",
-      "title": "රුපියල් බිලියන 5.5ක වන්දි නොගෙවීම ගැන පුනර්ජනනීය බලශක්ති සංවර්ධකයින් නීතිමය ක්‍රියාමාර්ග ගැනීමට සැරසෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T10:31:25.136712+05:30",
-      "card_headline": "රුපියල් බිලියන 5.5ක වන්දි ඉල්ලා පුනර්ජනනීය බලශක්ති සංවර්ධකයින් නීතිමය ක්‍රියාමාර්ගවලට"
-    },
-    {
       "url_hash": "9f7be910c0e744cd",
       "url": "https://www.newswire.lk/2026/12/18/johann-peiris-makes-history-as-first-sri-lankan-to-ski-the-last-degree-to-the-south-pole",
       "title": "Johann Peiris makes history as first Sri Lankan to ski the last degree to the South Pole",
@@ -11003,6 +10980,29 @@
       "source_name": "Google News - Sri Lanka",
       "seen_at": "2026-12-25T12:33:36.985775+05:30",
       "card_headline": "විනාශ වන කොරල්පර යළි ගොඩනැගීමට ලංකාවේ ප්‍රථම පර්යේෂණාගාරය පිහිටුවයි"
+    },
+    {
+      "url_hash": "c69868e45f1b2ed5",
+      "url": "https://hiru.lk/jgS4za",
+      "title": "වයස අවුරුදු 16ට අඩු දරුවන්ට සමාජ මාධ්‍ය ගිණුම් විවෘත කිරීම තහනම් කිරීමට මැලේසියාවෙන් තීරණයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T12:45:56.684700+05:30"
+    },
+    {
+      "url_hash": "a7bf367aad207cc0",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdWE3ZkdpeHFpNUZBaTZad3UwSnNISHBIOWlVYmhjYm5zQzhTZUJFOVRzd2g5OUVKYXo5WGRVcFQwRGFaQXdVXzVqaWctbzRhSUVDYWhEeDljYkJTMlpJU2E4V281VGktd3o0a01iVmMyRko1YjM1MHRQYU5VRTQ1cXhyaUY3TmtuS2VKVksyMk5Dc2FkcTBkNXJPVFlFemN4WDhrU3BjUG9oblNCSmVVMGVBOTN2eU14ZzRsdlAtc1JXTl9HWmhCamNR",
+      "title": "Bribery Commission complaint over alleged GMOA office at Health Ministry - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-25T12:46:07.657197+05:30",
+      "card_headline": "සෞඛ්‍ය අමාත්‍යාංශයේ GMOA කාර්යාලයක් පවත්වාගෙන යාම ගැන අල්ලස් කොමිසමට පැමිණිල්ලක්"
+    },
+    {
+      "url_hash": "9a8d85afef376332",
+      "url": "https://www.newswire.lk/2026/12/25/ird-surpasses-2026-revenue-target-collects-rs-2645-5-billion",
+      "title": "IRD surpasses 2026 revenue target, collects Rs. 2,645.5 billion",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T12:46:20.517359+05:30",
+      "card_headline": "ඉලක්ක ඉක්මවූ දේශීය ආදායම් දෙපාර්තමේන්තුව රුපියල් බිලියන 2,645ක් අය කර ගනියි"
     }
   ]
 }
