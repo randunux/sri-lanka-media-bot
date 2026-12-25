@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "103f170b06f75d8c",
-      "url": "https://hiru.lk/89cMLq",
-      "title": "පොහොර හිඟයෙන් මෙරට තේ නිෂ්පාදනයට බලපෑම් – මුදල් සහනාධාරය වෙනුවට QR ක්‍රමයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T09:16:17.285363+05:30",
-      "card_headline": "පොහොර හිඟය තේ නිෂ්පාදනයට බලපායි: මුදල් සහනාධාරය වෙනුවට නව QR ක්‍රමයක් හඳුන්වා දෙයි"
-    },
-    {
-      "url_hash": "15ff2223c3d5500a",
-      "url": "https://www.newswire.lk/2026/12/18/caa-highlights-rs-10-million-vehicle-compensation-case-urges-consumers-to-know-their-rights",
-      "title": "CAA highlights Rs. 10 million vehicle compensation case, urges consumers to know their rights",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T09:16:32.773916+05:30",
-      "card_headline": "දෝෂ සහිත වාහනයකට රුපියල් මිලියන 10ක වන්දි ලබාදුන් බව පාරිභෝගික අධිකාරිය කියයි"
-    },
-    {
       "url_hash": "b88db9c27cb549e0",
       "url": "https://www.newswire.lk/2026/12/18/indian-auto-parts-maker-motherson-buys-japanese-philippine-firms",
       "title": "Indian auto parts maker Motherson buys Japanese, Philippine firms",
@@ -11006,6 +10990,21 @@
       "source_name": "EconomyNext",
       "seen_at": "2026-12-25T10:47:04.742555+05:30",
       "card_headline": "කොළඹ ගැලපිට හෝටලය Radisson Blu ලෙස යළි විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "ab473f0385b4b18a",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3dOUnh5aTNBRDF6c3g4MS1DRGxFSTkzd2RLZmZ4NmI1WURLYWtpem13WVp5d0dGVWg2X0tUa25RS1BMVkFjRlVaUUhqTjE1eTUtNU9SX2QydnhOZkZ0aF9ZQ3B1X2RYOGp6blU2XzRYSHg3Zmx6MGlmVVpFTjhTVzNiLUlpaHJTeVctLWRtTWIzdmJINTFmRWdRSkdiTl9z",
+      "title": "Sri Lanka’s Softlogic Life gets court approval for subsidiary merger",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-25T11:00:53.501965+05:30"
+    },
+    {
+      "url_hash": "f33334c08ef920b5",
+      "url": "https://www.newswire.lk/2026/12/25/stranded-sri-lankan-workers-in-mauritius-brought-back-home-following-govt-intervention",
+      "title": "Stranded Sri Lankan workers in Mauritius brought back home following Govt. intervention",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T11:01:10.070288+05:30",
+      "card_headline": "මොරිෂස්හි අතරමං වූ ශ්‍රී ලංකා සේවකයින් රුපියල් මිලියන 1.2ක බාධක මැද යළි දිවයිනට"
     }
   ]
 }
