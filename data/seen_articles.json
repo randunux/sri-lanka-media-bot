@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a290c27ab898623b",
-      "url": "https://www.newswire.lk/2026/12/18/gmoa-to-hold-crucial-talks-with-president-akd-today",
-      "title": "GMOA to hold crucial talks with President AKD today",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T11:03:25.914268+05:30",
-      "card_headline": "වෛද්‍ය ගැටලු විසඳන්න ජනපති සහ GMOA අතර තීරණාත්මක සාකච්ඡාවක් අද"
-    },
-    {
-      "url_hash": "b7c2213d731091e4",
-      "url": "https://hiru.lk/3bRnC0",
-      "title": "ඊශ්‍රායල රැකියා සිද්ධියට අදාළව මනූෂට පැනවූ විදෙස් ගමන් තහනම ගැන අධිකරණය නියෝගය 29 වැනිදා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T11:04:53.384383+05:30",
-      "card_headline": "ඊශ්‍රායල රැකියා සිද්ධියට මනූෂට පැනවූ විදෙස් ගමන් තහනම ගැන නියෝගය 29 වැනිදා"
-    },
-    {
       "url_hash": "89097804a70d6b86",
       "url": "https://dailynews.lk/2026/12/18/local/1058066/why-location-makes-the-difference-at-the-residencies-kohuwala-2",
       "title": "Why location makes the difference at the residencies Kohuwala",
@@ -11005,6 +10989,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T13:46:48.046372+05:30",
       "card_headline": "පේරු රාජ්‍යයේ සිදුවූ දැවැන්ත නායයෑමෙන් මියගිය සංඛ්‍යාව 64 දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "8a3c389823192a1b",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iMVRSbWYyMFVyMWExZDVPQVZrckduLWVudGpaTXZYV05LREIxbWUwczNIbXN3b2NZNGFhYW1wNG1xV09velJR",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T14:00:48.621719+05:30"
+    },
+    {
+      "url_hash": "1abd87b6c53c7b95",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLSm9abUJIaG0xVm9ranlhcUZuMS1IR2ZuQUV1dFplRWNqQnpGY1l3YWRsV0FoWjFWYmhibTNQUFI0S3VMQ1dj",
+      "title": "No ongoing talks on bridge linking Sri Lanka and India – Minister Nalinda",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T14:01:20.621135+05:30",
+      "card_headline": "ඉන්දියාව සහ ලංකාව යා කෙරෙන පාලමක් ඉදිකිරීමට කිසිදු සාකච්ඡාවක් නෑ — ඇමති නලින්ද"
     }
   ]
 }
