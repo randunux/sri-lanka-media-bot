@@ -1,37 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9491f102dc93fe99",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
-      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T13:01:24.130246+05:30",
-      "card_headline": "පිලිපීන උප ජනාධිපති ස ඩුටර්ටේ දූෂණ චෝදනාවකට වැරදිකරු වී ධුරයෙන් පහ කෙරේ"
-    },
-    {
-      "url_hash": "226078cec465aa97",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T13:01:33.027662+05:30",
-      "card_headline": "ප්‍රතිපෝෂණ හා තවත් නිර්දේශ 74ක් සමඟ බොන්ඩි ප්‍රහාරක වාර්තාව ඕස්ට්‍රේලියාවට"
-    },
-    {
-      "url_hash": "aa6cdfdcae523e16",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T13:01:41.712330+05:30",
-      "card_headline": "විද්‍යාත්මක සොයාගැනීම් සිය ගණනක් එළිදක්වමින් Claude AI මානව ඉතිහාසයේ නව පෙරළියක්"
-    },
-    {
-      "url_hash": "b663ab62af49c3df",
-      "url": "https://hiru.lk/6LTk0r",
-      "title": "මූල්‍ය වංචා සිද්ධියකට අත්අඩංගුවට ගත් හිටපු පාර්ලිමේන්තු මන්ත්‍රී බුද්ධික පතිරණ, ප්‍රධාන පොලිස් පරීක්ෂිකා වරුණි බෝගහවත්ත ඇතුළු සැකකරුවන් ලබන මස 01 දක්වා යළි රිමාන්ඩ්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T13:16:12.857487+05:30"
-    },
-    {
       "url_hash": "ce8384ee2e710ba1",
       "url": "https://www.newswire.lk/2026/12/18/rs-300-million-fraud-case-buddhika-pathirana-further-remanded",
       "title": "Rs. 300 million fraud case: Buddhika Pathirana further remanded",
@@ -11007,6 +10976,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T17:17:29.878875+05:30",
       "card_headline": "ශ්‍රී පාද වන්දනාකරුවන්ට SLTB බස් රථවලින් ප්ලාස්ටික් සහ පොලිතීන් බැහැර කිරීමට උපදෙස්"
+    },
+    {
+      "url_hash": "fdb32fab5bb2ca83",
+      "url": "https://hiru.lk/2g1dA4",
+      "title": "''උතුරු, නැගෙනහිර පොදු පෞරාණික උරුමයන් ආරක්ෂා කරමු'' : පුල්මුඩේ සිට අරිසිමලේ දක්වා සාම පාගමනක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T17:30:47.068523+05:30"
+    },
+    {
+      "url_hash": "fecc8ca81c336422",
+      "url": "https://hiru.lk/3jgB4N",
+      "title": "අද රාත්‍රියේ ප්‍රදේශ රැසකට මිලිමීටර් 100ක පමණ තද වැසි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T17:30:47.079503+05:30"
+    },
+    {
+      "url_hash": "fa2fc9c068d2fbd0",
+      "url": "https://www.newswire.lk/2026/12/25/stf-seizes-rs-30m-cocaine-haul-in-kotahena-raid",
+      "title": "STF seizes Rs 30m cocaine haul in Kotahena raid",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T17:31:54.714706+05:30",
+      "card_headline": "කොටහේන මහල් නිවාසයක රුපියල් මිලියන 30ක කොකේන් සමඟ පුද්ගලයෙකු STF අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "00ec156f9927f08e",
+      "url": "https://www.newswire.lk/2026/12/25/100-mm-rain-forecast-in-several-areas-of-sri-lanka-tonight",
+      "title": "100 mm rain forecast in several areas of Sri Lanka tonight",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T17:32:43.644672+05:30",
+      "card_headline": "ඉදිරි පැය 36 තුළ මිලිමීටර් 100ක තද වැසි: කාලගුණ දෙපාර්තමේන්තුවෙන් නිවේදනයක්"
     }
   ]
 }
