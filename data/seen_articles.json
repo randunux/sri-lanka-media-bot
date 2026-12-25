@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9847a7bb45399057",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfOUZFblRiM3VDRjZDR1FmRlk0c19Zb1Q1cXBrelREc3o5d1J3dUxBakUybXZEZHB2OWRhWF85VFd3VVJaZFR5TE9tRW5LSENGWFRyX3ZHaTBEY3poeTdINXBNSVJVbE1QTXByX0lTQUpxbGRSS2lN",
-      "title": "Our slow, steady march to unwisdom",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T09:15:53.112223+05:30"
-    },
-    {
-      "url_hash": "7da00f6c90884903",
-      "url": "https://hiru.lk/MDfaW9",
-      "title": "ලෝක වෙළඳපොළේ බොරතෙල් මිල තවදුරටත් ඉහළට;බ්‍රෙන්ට් බොරතෙල් බැරලයක් ඇ.ඩො.89.43 ලෙස සහ WTI බැරලයක් ඇ.ඩො. 81.40ක් ලෙස සටහන් වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T09:15:53.129619+05:30"
-    },
-    {
       "url_hash": "bdbfe8abf109635c",
       "url": "https://www.newswire.lk/2026/12/18/india-opens-rare-earth-magnet-facility-why-that-matters",
       "title": "India opens rare-earth magnet facility: Why that matters",
@@ -11003,6 +10989,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T10:01:02.540012+05:30",
       "card_headline": "ගල්කිස්සේදී සිදුකළ වැටලීමකදී නීතිවිරෝධී සිගරට් 4,000ක් සමඟ 51 හැවිරිදි පුද්ගලයෙක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "bd25259af3956fc8",
+      "url": "https://hiru.lk/RGyF1b",
+      "title": "ඩුබායිහිදී රුසියානු ක්‍රිප්ටෝ ව්‍යාපාරිකයෙකු සහ බිරිඳ අභිරහස් ලෙස මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T10:16:19.834532+05:30"
+    },
+    {
+      "url_hash": "1b6b630925912d2f",
+      "url": "https://www.newswire.lk/2026/12/25/father-killed-daughter-injured-after-tipper-truck-hits-bicycle",
+      "title": "Father killed, daughter injured after tipper truck hits bicycle",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T10:17:08.693932+05:30",
+      "card_headline": "අත්තනකඩවලදී ටිපර් රථයක ගැටී 55 හැවිරිදි පියා මියයයි: දියණිය රෝහලට"
     }
   ]
 }
