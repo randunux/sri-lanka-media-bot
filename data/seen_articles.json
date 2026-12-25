@@ -1,43 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "83c1e293e82e308a",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUERINmtpRXQ0RjFQWEktOW1IS3ZOYnlkWEgzbXdXUC1yU2dMRjJsdk1NckN2azZCSGdxS1NOOF8yb0JoWmdXMW1sWkhEUnFrT29aTk1vVkVheEdFMFF6Ri1CUF8xTF9qemZ1cWh1Q0QxSmRramZzS3hsaXdDV2xfMERjQXM1dWFHbHRSbThYYTdQeEhKNy1SX2V3UnAxRUFHR3ZHT09ocW1SQQ",
-      "title": "NTB Rights Issue 11% oversubscribed, draws Rs. 15.42 b in applications",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T07:00:51.296175+05:30"
-    },
-    {
-      "url_hash": "d84bbf9f8df9b060",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZU90aldwejc4VkI2YUwxWmRRYjQxYXFrVWlBQTIxeTNCazJnemhlazFRdVhnOU9nckFpNjh3Z1FNTEdBYjlzWkYtWFp0YXBpemxMVVFndlFNQ1pZRlRYclI3YjdTUkR2VFZwNE5sTV95cXY0X3dBN2VFZW56a3BfM1lhcmJOX1BJSzJlT05PTXcwZU0",
-      "title": "Solar developers warn of energy crisis by February",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T07:03:37.900699+05:30",
-      "card_headline": "ලබන පෙබරවාරියේ දැවැන්ත බලශක්ති අර්බුදයක් එන බවට Solar නිෂ්පාදකයන්ගෙන් අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "36b57401d61fb793",
-      "url": "https://hiru.lk/WRs5vw",
-      "title": "නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වලත් පොළොන්නරුව දිස්ත්‍රික්කයටත් අද දිනයේ වැසි හෝ ගිගුරුම් සහිත වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T07:10:47.415266+05:30",
-      "card_headline": "පළාත් 4කට සහ පොළොන්නරුවට අද ගිගුරුම් සහිත වැසි ඇතිවන බවට නිවේදනයක්"
-    },
-    {
-      "url_hash": "72886263a232fac3",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaTcyTDZhX1lUZGJZa0YzNDF2VE1Fbnl0WHUxeUZ3NENXMUdSQmlYQWxZbGEyMGhmcjluUTJCVk1MV3R4ZmdGc2pERWdOa3lCUVBrRlZRRW90OU1id1lKT2xPM2drRmE3WHlaY0FWRzFBRk14V1hwTmRyLW9Jc1BVSU5ubUQ0elZBRUYwYVd6OVN4Ml9ieXdhbnZNR0VSVnpkb3pYaHE4aE5DUVltR3c",
-      "title": "Understanding ethnic conflict through Kowsalya’s statement - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-18T07:15:51.970163+05:30"
-    },
-    {
-      "url_hash": "d57bd374ae7e77a4",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcG9lcWh1VkdsQVk4MV9oOURXMXdCdlktY0R1ZnFmZ09sVWxlLWFCN3U1a2NNT0NhWU9rZEdmYTR4ckV0TER0Yk55eDhEYmNGMWdGVjMyckZ5Z1FNcDRDTklQZ0pzQUQ4RVhaUEIxNFJVQURjOHBKQkl2NnI2a3QwSUR0ek8yTHJESGFzWVQ1RmlKUklqcW1aTkJ6VkVPbW1ZTm9RMmFEd1FHUDE2eUFYb212THNnOWc",
-      "title": "Founding Director Shafik Kassim takes the helm at Aberdeen Holdings as Chairman",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T07:15:51.985314+05:30"
-    },
-    {
       "url_hash": "ef828326879b15dd",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTdmRlM1ai1hRnRfeXV3X1JCX3JQOWw0alpkWmF1dk5UZlYxTUtrVDZqSVRoOTM4NXdPbHJTMXVCemEtcVJ4RXFGdmdpQTgyNTllTUlvRFkweGZCV0RqWlBPUFloWE1TazVqVkNKQmNPYzB2SldOY3pHZTc2OEpaVDBNbDF3cDI4RXN1OWE1c2toZ1B2bWRv0gGkAUFVX3lxTFBhUzN0UTdHUUNEdXM5dG1qLXdNZVAxUEhQTXVETWxUcWFLS2J2Y2tTV2x5R01Ya3JRbVpCWm9TY3J3aVdzN3NkTjN2MnhKTGU5SC1EUm96WkFrODY3U1doOThfLWN4MFZCWVdvaTBOTTVjX3NPdmRHb0hELXZKVXVmX3dQZ0poR2VvVnF0Njc3UmRjVzllcXl1c3BDVDVIT09QNjZV",
       "title": "Mozambique's first frigate identified as ex-Chinese Type 053H3 during Sri Lanka port call",
@@ -11001,6 +10964,45 @@
       "title": "Shah Rukh Khan mania hits India as ‘King of Bollywood’ returns to screens",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T08:15:47.922215+05:30"
+    },
+    {
+      "url_hash": "b0603374c1fa8e33",
+      "url": "http://island.lk/may-the-light-of-compassion-peace-harmony-and-hope-for-the-future-shine-into-every-home-and-every-heart-pm",
+      "title": "May the light of compassion, peace, harmony, and hope for the future shine into every home and every heart – PM",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T08:30:52.129780+05:30"
+    },
+    {
+      "url_hash": "3d709036ea35f76a",
+      "url": "https://hiru.lk/Rz1q0n",
+      "title": "කොළඹ - මහනුවර ප්‍රධාන මාර්ගයේ, යක්කල මංසන්ධිය ආසන්නයේ සිදුවූ රිය අනතුරක් හේතුවෙන් කොළඹට පැමිණෙන මංතීරූවේ රථ වාහන තදබදයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T08:31:04.580428+05:30",
+      "card_headline": "යක්කල මංසන්ධිය අසල රිය අනතුරක් නිසා කොළඹ - මහනුවර මාර්ගයේ දැඩි රථවාහන තදබදයක්"
+    },
+    {
+      "url_hash": "52124de9e7b6287e",
+      "url": "http://island.lk/cmc-corruption-probe-extended-to-june-2027",
+      "title": "CMC corruption probe extended to June 2027",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T08:31:18.437515+05:30",
+      "card_headline": "කොළඹ නගර සභාවේ දූෂණ පරීක්ෂණ ජුනි 30 දක්වා දීර්ඝ කෙරේ"
+    },
+    {
+      "url_hash": "5235007e9c3eef4f",
+      "url": "http://island.lk/govt-drafts-new-national-statistics-act",
+      "title": "Govt. drafts new National Statistics Act",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T08:31:31.317763+05:30",
+      "card_headline": "දත්ත එකතු කිරීම විධිමත් කිරීමට නව ජාතික සංඛ්‍යාලේඛන පනතක් සකස් කෙරේ"
+    },
+    {
+      "url_hash": "55c5619647e194f4",
+      "url": "http://island.lk/museums-chief-backs-return-of-historically-significant-lankan-artefacts",
+      "title": "Museums chief backs return of historically significant Lankan artefacts",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T08:31:41.187719+05:30",
+      "card_headline": "විදේශගත ශ්‍රී ලංකා පුරාව වස්තු නැවත මෙරටට ගෙන්වා ගැනීමට කෞතුකාගාර අධ්‍යක්ෂ ජනරාල්ගෙන් ඉල්ලීමක්"
     }
   ]
 }
