@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b4f89c73ca9895b7",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdTM2SjdGbmF1Wl9HNy1ab1h5WGlwWXByUk5tOXp4aldwQ0gtQ1dsM1F3RHVTcDhSbk92cE51S3FsdTVhZU9vcXZHLWs2a1JRRENKM21Mbnk3SVBLU1I1Y1ctaHVEbUpoV19MNWdDLTJicUV6T25xdWk3dDFHZU5KRDZpUzJLTXdCR3lzTXJPcDVQYzZOWVJCSWtmekxiZDhqQUYwc2R2cG9DaERhTXJPM2lTUGp2Z3JyYWR4TDgwSXE4amxvQmtqU2FaNEw",
-      "title": "Parliamentary committee examines tourism benefits of Rs. 104.6 million ABU conference sponsorship",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-18T12:46:45.209208+05:30",
-      "card_headline": "රුපියල් මිලියන 104ක ABU සම්මන්ත්‍රණ අනුග්‍රහයෙන් ලැබුණු සංචාරක ප්‍රතිලාභ පාර්ලිමේන්තු කමිටුව විමසයි"
-    },
-    {
-      "url_hash": "62dc826aef67d1ae",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2lnQ2lWUGE5X3kxcEZfb0toQ0h2WTJJTldsc3JrcWwxYm1tdHRMeGVsNXBPOE1TaVZqZzNpRUdkTTh2Wk15SVRxVkk0OHA4VTI0UUlFd1VWZnFtMElpc2ZiTjQtaXBSTzdyWVpobmxOMVUxT3JkUWlTOW41Ml9GNzBueXpDNklSNFNIdnN6X0lYTDVMZFlUbklFVWIxTFI5R1FFY1IxdlNLTjFVTm55Qg",
-      "title": "Discussion on Implementing PUCSL Recommendations on Solar Power Curtailment",
-      "source_name": "Newsfirst",
-      "seen_at": "2026-12-18T12:46:46.506331+05:30"
-    },
-    {
-      "url_hash": "7d1ee3fbfb80bd71",
-      "url": "https://hiru.lk/q1GsB8",
-      "title": "2030 සහ 2034 පාපන්දු ලෝක කුසලානවල අමෙරිකානු විකාශන අයිතිය Netflix වෙත",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T13:01:13.000588+05:30"
-    },
-    {
       "url_hash": "645bb595f73bb823",
       "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
       "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
@@ -11004,6 +10982,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T16:31:41.604767+05:30",
       "card_headline": "ඊශ්‍රායල් යවන බව පවසා පුද්ගලයින් 150ක් රැවටූ ජාවාරමේ සැකකාරියන් දෙදෙනා රක්ෂිත බන්ධනාගාරයට"
+    },
+    {
+      "url_hash": "757393adaf724264",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNRnVOT2NaUXYxbWF3SUxSMTVvd1oxR2ZEeHNoVjFtaUtiaWdPNl9FTmJHZGpuNzVZNDZFa1B4RVp4cFNBQXFKN0VFWWhqU0h5ckVPRkZ4TjI",
+      "title": "News Archives - Page 2 of 2187",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-25T16:46:54.583486+05:30"
+    },
+    {
+      "url_hash": "f8e42bfa05d0b4f5",
+      "url": "https://www.lankabusinessonline.com/2026/12/18/opinion-people-the-country-must-be-happy",
+      "title": "Opinion: People & The Country Must Be Happy",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-25T16:46:54.595166+05:30"
+    },
+    {
+      "url_hash": "4ce06e7c427eac59",
+      "url": "https://hiru.lk/Db60MK",
+      "title": "සේනානායක සමුද්‍රය පහළ ප්‍රදේශවල ජනතාවට අවදානයෙන් සිටින්නැයි උපදෙස්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T16:47:37.026496+05:30",
+      "card_headline": "සේනානායක සමුද්‍රය පිටාර මට්ටමට ළඟාවීමෙන් පහළ ප්‍රදේශවල ජනතාවට අවධානයෙන් සිටින්නැයි උපදෙස්"
     }
   ]
 }
