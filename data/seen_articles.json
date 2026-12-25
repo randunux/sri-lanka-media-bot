@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "97eb9b3e3507a7cc",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T13:01:13.026165+05:30"
-    },
-    {
-      "url_hash": "c0fe7ea90d998175",
-      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T13:01:13.039009+05:30"
-    },
-    {
-      "url_hash": "d818ed34ea24bc09",
-      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
-      "title": "Watch: Why is the US population growing at its lowest rate in history?",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T13:01:13.051443+05:30"
-    },
-    {
       "url_hash": "9491f102dc93fe99",
       "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
       "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
@@ -11005,6 +10984,29 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T17:01:46.680551+05:30",
       "card_headline": "පුරාවිද්‍යා සංරක්ෂණ කටයුතු සඳහා වියට්නාමයෙන් මැටි ගඩොල් ආනයනයට යෝජනාවක්"
+    },
+    {
+      "url_hash": "46d0ae1b8e2630fc",
+      "url": "https://hiru.lk/m1Rxtx",
+      "title": "ඇමති ආනන්ද විජේපාල ගැන ව්‍යාජ පුවතක් පළ කළ තිදෙනෙකු සම්බන්ධයෙන් විමර්ශන",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T17:16:14.570161+05:30"
+    },
+    {
+      "url_hash": "f17eb5eaf7625aec",
+      "url": "https://www.newswire.lk/2026/12/25/police-seek-court-orders-to-identify-3-individuals-behind-fake-news-posts",
+      "title": "Police seek court orders to identify 3 individuals behind fake news posts",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T17:16:53.508665+05:30",
+      "card_headline": "මහජන ආරක්ෂක ඇමතිගේ ව්‍යාජ පුවතට ගිණුම් 3ක තොරතුරු Meta වෙතින් ඉල්ලයි"
+    },
+    {
+      "url_hash": "402d46883c11fec4",
+      "url": "https://www.newswire.lk/2026/12/25/sri-pada-pilgrims-urged-to-avoid-polythene-and-plastics-on-sltb-buses",
+      "title": "Sri Pada pilgrims urged to avoid polythene and plastics on SLTB buses",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T17:17:29.878875+05:30",
+      "card_headline": "ශ්‍රී පාද වන්දනාකරුවන්ට SLTB බස් රථවලින් ප්ලාස්ටික් සහ පොලිතීන් බැහැර කිරීමට උපදෙස්"
     }
   ]
 }
