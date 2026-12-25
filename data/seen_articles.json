@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "645bb595f73bb823",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T13:01:13.013545+05:30"
-    },
-    {
       "url_hash": "97eb9b3e3507a7cc",
       "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
       "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
@@ -11004,6 +10997,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T16:47:37.026496+05:30",
       "card_headline": "සේනානායක සමුද්‍රය පිටාර මට්ටමට ළඟාවීමෙන් පහළ ප්‍රදේශවල ජනතාවට අවධානයෙන් සිටින්නැයි උපදෙස්"
+    },
+    {
+      "url_hash": "fb1bc0e4996a79d9",
+      "url": "https://hiru.lk/F1MtcR",
+      "title": "පුරාවිද්‍යා සංරක්ෂණ කටයුතු සඳහා වියට්නාමයෙන් මැටි ගඩොල් ආනයනයට යෝජනාවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T17:01:46.680551+05:30",
+      "card_headline": "පුරාවිද්‍යා සංරක්ෂණ කටයුතු සඳහා වියට්නාමයෙන් මැටි ගඩොල් ආනයනයට යෝජනාවක්"
     }
   ]
 }
