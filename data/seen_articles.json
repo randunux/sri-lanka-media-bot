@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "fedce6a09f9a5700",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vUlhnQUVzMlNhSlpSeVJyNTZZZ3JGVnJ4RGdSWmxBMEszSnFsa0FncHgzZkRwOG5rbUpIMDlZdWt0TGN2UDRaYi1TcjRMek1nYTR2d2cxTHp6VTUxZmh2NWo0QUNBZjhtWTM5dVJYODhiZ1lZYkRmY2NDOGc",
-      "title": "Moors SC in total command against CCC",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T13:46:02.006027+05:30"
-    },
-    {
-      "url_hash": "8d3700d300f71403",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mM29tXzM3NXpVbUk4UmRXcFlwYlpIUU1rV3IwUVVRamRLdWRyTHE0VXpNbm55UW44WUItWW1Ob3Vicmktc2w0",
-      "title": "‘Kaduwela Indika’ arrested with ‘Ice’ haul worth Rs. 1.1 million",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T13:49:59.035818+05:30",
-      "card_headline": "රුපියල් ලක්ෂ 11ක Ice මත්ද්‍රව්‍ය සමඟ 'කඩුවෙල ඉන්දික' අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "3559bccba4466102",
-      "url": "https://www.newswire.lk/2026/12/18/only-38-1-of-2026-capital-expenditure-allocation-utilised-parliament-told",
-      "title": "Only 38.1% of 2026 capital expenditure allocation utilised, Parliament told",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T13:50:23.319849+05:30",
-      "card_headline": "2026 ප්‍රාග්ධන වියදම්වලින් භාවිත කර ඇත්තේ 38.1%යි: පාර්ලිමේන්තු මූල්‍ය කමිටුවේදී හෙළිවෙයි"
-    },
-    {
       "url_hash": "2c8b39a557786d45",
       "url": "https://hiru.lk/TtLTP3",
       "title": "පාකිස්තානය පරාජය කළ ශ්‍රී ලංකා යොවුන් ක්‍රීඩිකාවෝ අවසන් මහා තරගයට",
@@ -11005,6 +10982,28 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-25T18:46:15.242653+05:30",
       "card_headline": "දිස්ත්‍රික්ක 3ක ප්‍රදේශ කිහිපයකට නායයෑමේ පූර්ව අනතුරු ඇඟවීම් ජාතික ගොඩනැඟිලි පර්යේෂණ සංවිධානයෙන් නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "5c4a769e60a594e2",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4THVLZnRqeWxkbl9zUUpaR2tKbC1sTUFlNVBDeXJlWVRkd0RiQ0M5RVNTVF9MWWdSOTByVGozUG1FN0ZPb2Q3WVBwZXYzVnZkQm56eF9Gcw",
+      "title": "HNB’s grassroots-first vision to spring-board Sri Lanka’s economic revival through its MSMEs",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T19:15:53.273424+05:30"
+    },
+    {
+      "url_hash": "01c39a43c2e2c765",
+      "url": "https://hiru.lk/rRa8GB",
+      "title": "අධිවේගී මාර්ගවලින් දින හතරකදී රුපියල් කෝටි 24කට ආසන්න ආදායමක් : ඊයේ අදායම කෝටි 5 ඉක්මවයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T19:15:53.313053+05:30"
+    },
+    {
+      "url_hash": "ed68c8c7eecc572e",
+      "url": "https://www.newswire.lk/2026/12/25/expressways-earn-nearly-rs-60m-on-dec-24",
+      "title": "Expressways earn nearly Rs 60m on Dec. 24",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T19:22:20.416211+05:30",
+      "card_headline": "දෙසැම්බර් 24 අධිවේගී මාර්ගවලින් රුපියල් මිලියන 60ක ආදායමක් RDA උපයයි"
     }
   ]
 }
