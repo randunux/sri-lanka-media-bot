@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "36f73ab051d22e34",
-      "url": "https://www.newswire.lk/2026/12/18/ranil-questions-sri-lankas-direction-after-us370-million-us-court-defeat",
-      "title": "Ranil questions Sri Lanka’s direction after US$370 million US court defeat",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T09:49:25.959292+05:30",
-      "card_headline": "අමෙරිකාවේ US$ මිලියන 370ක පැරදුමෙන් මෙරට සංවර්ධනය නැති බව රනිල් කියයි"
-    },
-    {
-      "url_hash": "c7cd7ebd4e5c0499",
-      "url": "https://hiru.lk/hQ2HgQ",
-      "title": "අඩ නිරුවතින් TikTok වීඩියෝ කළ නිරූපිකාවක් ඇතුළු තිදෙනෙකු ගැන පොලිස් විමර්ශන",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T09:52:31.993235+05:30",
-      "card_headline": "අඩ නිරුවතින් TikTok වීඩියෝ කළ නිරූපිකාව ඇතුළු තිදෙනෙකු ගැන පොලිස් විමර්ශන"
-    },
-    {
       "url_hash": "42690999870aba4d",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1xWUdzckl0T1Jma0t2eHY1SzdJTjM4X3NxRGNmYzBpek5mTEVLdXdWdkFhOExrekFmeWFJ",
       "title": "Irish Village opens in Kottawa, bringing rainforest dining concept to Sri Lanka",
@@ -11004,6 +10988,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T11:31:49.097472+05:30",
       "card_headline": "සුක්කානමක් සහ පැඩල් නොමැති Tesla Cybercab පළමු වරට පාරිභෝගිකයෙකුට අලෙවි කරයි"
+    },
+    {
+      "url_hash": "d3985c700c3ef015",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Xb28xbTlEZW44NFFkUWJ5S25VOHdORnN6WkZQTktqTGtZMmdxb1BVX2s5RXlkcm80clJlcGg1NXNlLXVLTFk4",
+      "title": "Dilith Jayaweera emphasises unity, peace and vision of a ‘Happy Nation’ in Christmas message",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T11:46:15.239006+05:30"
+    },
+    {
+      "url_hash": "4bb686b78370add0",
+      "url": "https://www.newswire.lk/2026/12/25/police-tighten-security-at-churches-islandwide-for-christmas",
+      "title": "Police tighten security at churches islandwide for Christmas",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T11:46:35.535803+05:30",
+      "card_headline": "නත්තල් ආරක්ෂාවට අතිරේක පොලිස් නිලධාරීන් 1,000ක් යෙදවේ: කොළඹ විශේෂ රථවාහන සැලැස්මක් ක්‍රියාත්මකයි"
     }
   ]
 }
