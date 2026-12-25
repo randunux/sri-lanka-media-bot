@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1f7bb5703d0bfd1e",
-      "url": "http://island.lk/kithma-sharada-help-ananda-fight-back-to-earn-first-innings-points",
-      "title": "Kithma, Sharada help Ananda fight back to earn first innings points",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T06:00:56.220809+05:30"
-    },
-    {
-      "url_hash": "0bcc0cd9095bbcaa",
-      "url": "http://island.lk/rohit-runs-riot-as-sri-lanka-crash-to-defeat",
-      "title": "Rohit runs riot as Sri Lanka crash to defeat",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T06:00:56.239162+05:30"
-    },
-    {
       "url_hash": "8604a7c33087af78",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBFR2pXb0tPZWRhd1JsR3JlS2dZUF8zRmFwODVYM3hDeFUyUHVQUVhZX09VN1liNjBBSk0tdk9taWNIR01QVjQ0",
       "title": "Heavy showers above 75mm expected in several areas from tomorrow",
@@ -11001,6 +10987,21 @@
       "title": "Evergreen emerges as largest tea producing private group yet again",
       "source_name": "Daily FT",
       "seen_at": "2026-12-25T06:15:52.118196+05:30"
+    },
+    {
+      "url_hash": "ac5fdab89f984495",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9teXRlU0lnOFFXWjJ3eXJ4OEJZeEZMOXFSc3pfbk1iX3hBUzZCOU9WbFZUYk0td0pkTmVoQkV3YnZWbTByOENoZUFFaUF0bzBPdWt4dEJ1YzZuVEFSWWdENzRmaTVzV00zckNlcnpXRnRFZw",
+      "title": "No Christmas cheer at CSE",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T06:30:50.473652+05:30"
+    },
+    {
+      "url_hash": "a6a6c5f4e23b0b96",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS182RGR6bmJCYVU1YUV3TzMya0dXdjRaUXlxczhlOXRicmVRMlFOVkhEQ194ck9NUnp0Z3NKcXJOQTV3cTBLYTBlYmVxU0ZSRXE2NWUxVFBOMl9ZdUdsZXg5dVdrVWpyd0dHdHplNDFzc0x2b3k0Z2JLUXRqWE1UbHBOUzBLdWw1QlFWYVdhOGNIS0hsajg4MTIyUW1sd1ZOZEIyRk8wRi1pRXZZa1QyRllfX3ZLNTZNMlk0MHo3VkpKQQ",
+      "title": "Central Bank raises bank licence fees by over 10% for 2027, smaller lenders hit hardest",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T06:43:34.361667+05:30",
+      "card_headline": "මහ බැංකුව 2027 සඳහා බැංකු බලපත්‍ර ගාස්තු 10% කට වඩා ඉහළ දමයි"
     }
   ]
 }
