@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9943aaacc006cdbc",
-      "url": "https://www.newswire.lk/2026/12/18/parliamentary-committee-seeks-further-civil-society-views-on-proposed-anti-terrorism-bill",
-      "title": "Parliamentary Committee seeks further civil society views on proposed anti-terrorism Bill",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T14:17:25.017295+05:30",
-      "card_headline": "යෝජිත ත්‍රස්ත විරෝධී පනත ගැන සිවිල් සංවිධාන නියෝජිතයන්ගේ අදහස් විමසයි"
-    },
-    {
-      "url_hash": "f8f16b421550e0c5",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nOHoyYjhaYXhfWHhXeEtOWFFxaW1qXzhFRDdXVkNiaHQwTTNaWGxUV0cxRGlDQUlSMzZUNE5GeTNGeW56ZkZr",
-      "title": "MP Namal Rajapaksa produced before court",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T14:25:48.007726+05:30"
-    },
-    {
-      "url_hash": "527e7cb2b5b3adf5",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ReWlPekhFNEdzaDJiS3I3Ml9uNWg0c2JhX09raVpVc0xCc1laenlMVDFHMXMydWc4RHVVX3Jfb1A2dWlsbzhj",
-      "title": "Ven. Dr. Omalpe Sobhitha Thera appointed Anunayaka of Sri Lanka Ramanna Maha Nikaya",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T14:30:58.883460+05:30"
-    },
-    {
-      "url_hash": "1b15fa5b0db0bbff",
-      "url": "https://hiru.lk/pGdBt3",
-      "title": "අද සිට ඉදිරි දින කිහිපය තුළ වැසි තත්ත්වයේ ඉහළ යාමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T14:39:24.552149+05:30",
-      "card_headline": "අද සිට ඉදිරි දින කිහිපයේ වැසි තත්ත්වයේ ඉහළ යාමක් ගැන කාලගුණයෙන් දැනුම්දීමක්"
-    },
-    {
       "url_hash": "438ea13e859d3abd",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMQ3lacjNVZnJyWGthd0Z0TC1mZ0Nfd0hiRTBjOEk1dlNPRF9GTGJZSVZSYXBKZk9RZ2RrcDQzZkJOX3M1R3Mw",
       "title": "JSC directs all courts to adopt e-Courts Case Management System",
@@ -11006,6 +10976,35 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T20:01:44.414183+05:30",
       "card_headline": "ඉන්දියාව සහ ශ්‍රී ලංකාව යා කරමින් භූගත පාලමක් ඉදිකිරීමට නව අපේක්ෂාවක්"
+    },
+    {
+      "url_hash": "a4eae2a8d1b656b0",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1dDR2dyYVFvMUV6TEVfWmpzLWQtZWhjUVBjVGlERUpyUF9FOFA2RmtNOUhrVEJ5anBHS3VmbFpyVjVwMVQxTVhYZzNQNU1BWHo0bkd5SERKQ09sS1otSnVaaTMtSXZ4TGlqWlJoQlFEZk9jdURtb0ZQUGljSVRVeg",
+      "title": "Distilleries Company of Sri Lanka Plc Market Cap – CSELK:DIST.N0000",
+      "source_name": "TradingView",
+      "seen_at": "2026-12-25T20:31:05.931549+05:30"
+    },
+    {
+      "url_hash": "41313dbd80049fb3",
+      "url": "https://hiru.lk/9XbV8m",
+      "title": "රුදුරු සුනාමි ව්‍යසනයෙන් අහිමි වූ ජීවිත සිහිපත් කිරීම සඳහා හෙට පෙ:ව: 9.25 සිට පෙ:ව: 9.27 දක්වා මිනිත්තු 2ක නිහැඬියාවක් ආරක්ෂා කරන ලෙස ඉල්ලීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T20:31:05.944951+05:30"
+    },
+    {
+      "url_hash": "b003a171a9c2b997",
+      "url": "https://www.newswire.lk/2026/12/25/ukraine-russia-christmas-truce-nears-expiry-amid-breaches",
+      "title": "Ukraine-Russia Christmas truce nears expiry amid breaches",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T20:31:05.957951+05:30"
+    },
+    {
+      "url_hash": "8f57aed6ca81b34f",
+      "url": "https://www.newswire.lk/2026/12/25/public-urged-to-observe-two-minute-silence-in-memory-of-2004-tsunami-victims",
+      "title": "Public urged to observe two-minute silence in memory of 2004 tsunami victims",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T20:31:26.082054+05:30",
+      "card_headline": "ජාතික සුරක්ෂිත දිනය වෙනුවෙන් හෙට මිනිත්තු දෙකක නිහඬතාවක් රැකීමට ජනතාවට ඇරයුම්"
     }
   ]
 }
