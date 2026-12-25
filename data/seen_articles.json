@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1c8de615d661438f",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRHBGZHNGQlBlUnU5NUUtQ3ZHVmp4VHQzdzlla1loaG1SNmZHcFdZSC1INVN4TGlTTUFRMjFTeFNKcXVEQ0o5eFRQc1hfRkVIbWYtSmpMaTg2QThkWFdqSmNoS1QwMzRKQ1FEejMwZElXdWVlZTdrTjg1LU1pNGotWlZOT3BYM09IS1lVdDVaaHNRb21kMGFFOHdjRDc0SGN3NTFvek1Oaw",
-      "title": "China, Sri Lanka agree to strengthen maritime ties",
-      "source_name": "StreetInsider",
-      "seen_at": "2026-12-18T07:33:37.260339+05:30"
-    },
-    {
-      "url_hash": "0ee1af0c35029c3e",
-      "url": "http://island.lk/landslide-in-perus-andean-region-kills-at-least-13",
-      "title": "Landslide in Peru’s Andean region kills at least 13",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T07:45:56.428056+05:30"
-    },
-    {
-      "url_hash": "ae03ab9acd2efc77",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQzBFdVJCZXhyYnNtYUNlTkd3aXFmMW5pal9XaWtDMEx2a0xGX2IwZDFSX2Y4dG1HWURnMTlZRzFSNUFpaWlDNHhCZ1hrMVNjRDNNTF93cTR2cFpQZzhUZHJVM013MXYzNTJBXzlFUURBNVd1c0JGbHlVSHk0bkwzYnpjTGU3VHRVUGZNTG56NjJPTXVOSDJjd3NqSmJ0RzIwam1sSU5UR1R3S2F5",
-      "title": "In conversation with Dr. Razeen Sally: The perils of a world turning inward",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T07:45:56.443235+05:30"
-    },
-    {
-      "url_hash": "ce45967243c89718",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T07:45:56.458301+05:30"
-    },
-    {
-      "url_hash": "05af99c3d8fa9a31",
-      "url": "https://hiru.lk/V6m1JJ",
-      "title": "යුද්ධය ඇරඹීමෙන් පසු එක් දිනකදී වැඩිම තෙල් නෞකා සංඛ්‍යාවකට ඉරානයෙන් ප්‍රහාර",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T07:45:56.473325+05:30"
-    },
-    {
       "url_hash": "783c5546577789c9",
       "url": "http://island.lk/new-climate-fund-approves-first-tranche-of-84m-for-five-countries",
       "title": "New climate fund approves first tranche of $84m for five countries",
@@ -11003,6 +10968,43 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-25T09:01:37.603760+05:30",
       "card_headline": "මූල්‍ය ආධාර න්‍යාය පත්‍රය ශ්‍රී ලංකාවම මෙහෙයවිය යුතුයි — ODI Global CEO"
+    },
+    {
+      "url_hash": "bb1e4bc0e6ea5a2c",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5NVy1FNW5KWHQySTJKalNZQnhSSkx4eTBJMlpqYXRpOUJsY3RPTnFIa3B3ZDV0STBtcTJrdW1yYUNTdWk0OUVv",
+      "title": "Opposition Leader calls for unity, reconciliation and trust in Christmas message",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T09:15:59.055668+05:30"
+    },
+    {
+      "url_hash": "e5017692a1de7a59",
+      "url": "https://www.newswire.lk/2026/12/25/president-calls-for-unity-to-rebuild-lives-and-revitalize-economy-in-christmas-message",
+      "title": "President calls for unity to rebuild lives and revitalize economy in Christmas message",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T09:15:59.070925+05:30"
+    },
+    {
+      "url_hash": "7a8c6f52135498be",
+      "url": "https://www.newswire.lk/2026/12/25/global-central-banks-warn-of-digital-payment-disruptions-amid-growing-cyber-threats",
+      "title": "Global central banks warn of digital payment disruptions amid growing cyber threats",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T09:15:59.085855+05:30"
+    },
+    {
+      "url_hash": "938bd23d42cec24c",
+      "url": "https://www.newswire.lk/2026/12/25/four-arrested-with-cocaine-ice-and-heroin-in-separate-drug-raids",
+      "title": "Four arrested with cocaine, ICE and heroin in separate drug raids",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T09:16:19.541029+05:30",
+      "card_headline": "කොටහැඩ, කොල්ලුපිටිය සහ කුලියාපිටිය ප්‍රදේශවල සිදුකළ වැටලීම්වලින් කොකේන් හා හෙරොයින් සමඟ සැකකරුවන් 4ක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "24097b9b6bac141f",
+      "url": "https://www.newswire.lk/2026/12/25/man-arrested-with-100-bottles-of-illicit-liquor-in-mount-lavinia",
+      "title": "Man arrested with 100 bottles of illicit liquor in Mount Lavinia",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T09:16:33.490824+05:30",
+      "card_headline": "ගල්කිස්සේදී නීතිවිරෝධී මත්පැන් බෝතල් 100ක් සමඟ 54 හැවිරිදි පුද්ගලයෙක් අත්අඩංගුවට"
     }
   ]
 }
