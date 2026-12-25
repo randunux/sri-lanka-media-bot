@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "df932a11ab4479c4",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T06:48:40.489094+05:30",
-      "card_headline": "නව Artex මෙවලම නිසා ලොව පුරා සයිබර් ප්‍රහාර දැවැන්ත ලෙස ඉහළට"
-    },
-    {
       "url_hash": "ea911d2e9914bfd4",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnFabFNpYnB6WWk0WEhQV25ieEJUdy01UWt5bzNtcng2V3BZMDhEcWwxbzhTWGQ0dGJFMEZmN0RJUzdhRXFuY0dXVndWclJuMThCbHB6M01VZnU5dHRMWmNuU2xJTnI5YXkwVjVkWHNXVHlhNXhmWXkyek5tdUlDeU16SExoX1RhTkpqZm5ab2c5c2VCR2d3Mi1lWFB2OWlBakQ0",
       "title": "Sri Lanka confirms willingness to buy Russian oil - Daily Mirror",
@@ -10998,6 +10990,13 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T07:16:31.898271+05:30",
       "card_headline": "ඊසාන දිග මෝසම සක්‍රීයයි: මිලිමීටර් 100ක තද වැසි දිවයිනේ ප්‍රදේශ කිහිපයකට"
+    },
+    {
+      "url_hash": "85953d759c32c7ee",
+      "url": "https://hiru.lk/16fvGS",
+      "title": "'හිරු සෙනෙහසේ නත්තල' හල්දුම්මුල්ලට - කලා තරු සියයකට අධික පිරිසක් සමඟ සජීවී නත්තල් වැඩසටහනත් අද",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T07:31:22.021279+05:30"
     }
   ]
 }
