@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "16574d1a7d7197f2",
-      "url": "https://www.newswire.lk/2026/12/18/french-tourist-drowns-in-habaraduwa-five-foreigners-rescued-in-hikkaduwa",
-      "title": "French tourist drowns in Habaraduwa, five foreigners rescued in Hikkaduwa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T10:47:54.105282+05:30",
-      "card_headline": "හබරාදුව මුහුදේ ගිලී ප්‍රංශ සංචාරකයෙක් මරුට: හික්කඩුවේදී විදේශිකයන් 5ක් බේරාගනියි"
-    },
-    {
-      "url_hash": "7f0a6132af64164f",
-      "url": "https://www.newswire.lk/2026/12/18/madras-high-court-warns-vijays-government-of-possible-presidents-rule",
-      "title": "Madras High Court warns Vijay’s government of possible President’s Rule",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T11:00:49.756641+05:30"
-    },
-    {
       "url_hash": "a290c27ab898623b",
       "url": "https://www.newswire.lk/2026/12/18/gmoa-to-hold-crucial-talks-with-president-akd-today",
       "title": "GMOA to hold crucial talks with President AKD today",
@@ -11005,6 +10990,21 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-25T13:31:56.644372+05:30",
       "card_headline": "විදේශ අමාත්‍ය විජිත හේරත් රුආන්ඩා අග්‍රාමාත්‍යවරයා හමුවෙයි: ද්විපාර්ශ්වික සබඳතා ගැන සාකච්ඡා"
+    },
+    {
+      "url_hash": "23b5cf5491c9c283",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEppUXlJWDhOa0E3UWc3NWtVSUtWT3JJNVAwbS1RMGJRQnBpdjlJZXNGQlNuXzZlWXVzeVBfZmJrUXlGeVJ4MHk0WHEyaUZ5eExaMExxNGxBbWdIWXhpM0x4WE9vVFFSdWlqa1dDUERjaUtrT3BDY3lWcXY4eTFWa05xeUZhRF82cnZ3MDFHOTlxLWJOSFVHZThNUENVQQ",
+      "title": "District Results - Kegalle",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T13:46:11.250800+05:30"
+    },
+    {
+      "url_hash": "8b61f10ea5e8e88c",
+      "url": "https://hiru.lk/K0ktP5",
+      "title": "පේරු රාජ්‍යයේ නායයෑමෙන් මියගිය සංඛ්‍යාව 64 දක්වා ඉහළට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T13:46:48.046372+05:30",
+      "card_headline": "පේරු රාජ්‍යයේ සිදුවූ දැවැන්ත නායයෑමෙන් මියගිය සංඛ්‍යාව 64 දක්වා ඉහළට"
     }
   ]
 }
