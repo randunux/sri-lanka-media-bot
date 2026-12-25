@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "eec32afe8e9aa171",
-      "url": "http://island.lk/why-part-of-deegawapi-collapsed-lesson-from-maligawila",
-      "title": "Why part of Deegawapi collapsed: Lesson from Maligawila",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T06:00:56.201895+05:30"
-    },
-    {
       "url_hash": "1f7bb5703d0bfd1e",
       "url": "http://island.lk/kithma-sharada-help-ananda-fight-back-to-earn-first-innings-points",
       "title": "Kithma, Sharada help Ananda fight back to earn first innings points",
@@ -11001,6 +10994,13 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-25T06:02:48.332997+05:30",
       "card_headline": "මූල්‍ය ආරක්ෂාව තහවුරු කිරීමට සයිබර් තර්ජන ගැන මහ බැංකුවෙන් දැඩි අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "156c7052652ed30a",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnkteXhkckdpTWwtTDFXTnc5UFVXcWRDblYzSTU3TDlPTUlMaGt3dHl6TWM0ZWIwanBrbzl1U3ZqN1kyS2RGZ1dfY1l5cTQ0MnVESUpKaWFsMm1NMHF4MzI2R2R0aEk2Y0VXNmQ3RFF6Rlp5d3d4YnhnazBIV3hyZEtwV1lFclFCbDA1UW9INEl6SGRnZXFva3lsQ3VSR2hrbC1UU1JkSTQ",
+      "title": "Evergreen emerges as largest tea producing private group yet again",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T06:15:52.118196+05:30"
     }
   ]
 }
