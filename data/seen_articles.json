@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d57ec7faddc270ee",
-      "url": "https://www.newswire.lk/2026/12/18/eu-backed-project-saves-energy-equivalent-to-annual-use-of-97000-sri-lankan-homes",
-      "title": "EU-backed project saves energy equivalent to annual use of 97,000 Sri Lankan homes",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T12:46:33.951126+05:30"
-    },
-    {
-      "url_hash": "f8e42bfa05d0b4f5",
-      "url": "https://www.lankabusinessonline.com/2026/12/18/opinion-people-the-country-must-be-happy",
-      "title": "Opinion: People & The Country Must Be Happy",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-18T12:46:33.963588+05:30"
-    },
-    {
       "url_hash": "b4f89c73ca9895b7",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdTM2SjdGbmF1Wl9HNy1ab1h5WGlwWXByUk5tOXp4aldwQ0gtQ1dsM1F3RHVTcDhSbk92cE51S3FsdTVhZU9vcXZHLWs2a1JRRENKM21Mbnk3SVBLU1I1Y1ctaHVEbUpoV19MNWdDLTJicUV6T25xdWk3dDFHZU5KRDZpUzJLTXdCR3lzTXJPcDVQYzZOWVJCSWtmekxiZDhqQUYwc2R2cG9DaERhTXJPM2lTUGp2Z3JyYWR4TDgwSXE4amxvQmtqU2FaNEw",
       "title": "Parliamentary committee examines tourism benefits of Rs. 104.6 million ABU conference sponsorship",
@@ -11003,6 +10989,21 @@
       "source_name": "Ednews.net",
       "seen_at": "2026-12-25T16:16:20.012085+05:30",
       "card_headline": "Cyclone Kaani බලපෑමෙන් ශ්‍රී ලංකාවේ පුද්ගලයින් 23,000කට වැඩි පිරිසක් පීඩාවට"
+    },
+    {
+      "url_hash": "fc4e479f463cbb1b",
+      "url": "https://hiru.lk/AQHmN8",
+      "title": "කෘත්‍රිම බුද්ධියෙන් සෞරග්‍රහ මණ්ඩලයේ සැඟවුණු ආකාශ වස්තුවක් සොයාගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T16:30:49.947055+05:30"
+    },
+    {
+      "url_hash": "c04ca0fe00dc6329",
+      "url": "https://www.newswire.lk/2026/12/25/two-women-remanded-over-israel-job-scam",
+      "title": "Two women remanded over Israel job scam",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T16:31:41.604767+05:30",
+      "card_headline": "ඊශ්‍රායල් යවන බව පවසා පුද්ගලයින් 150ක් රැවටූ ජාවාරමේ සැකකාරියන් දෙදෙනා රක්ෂිත බන්ධනාගාරයට"
     }
   ]
 }
