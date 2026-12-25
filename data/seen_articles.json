@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b7c72c6c32442b44",
-      "url": "https://www.newswire.lk/2026/12/18/krrish-case-namal-rajapaksa-remanded-until-december-29",
-      "title": "Krrish case: Namal Rajapaksa remanded until December 29",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T12:16:32.541186+05:30",
-      "card_headline": "කෘෂි ගනුදෙනු විමර්ශනයට අදාළව නාමල් රාජපක්ෂ දෙසැම්බර් 29 දක්වා රක්ෂිත බන්ධනාගාරගත කෙරේ"
-    },
-    {
-      "url_hash": "5390673f4d6935df",
-      "url": "https://hiru.lk/N5d1Mj",
-      "title": "හම්බන්තොටට ඔබ්බෙන් මුහුදේදී ගිනිගත් 'MT RAON TERESA' නෞකාවේ කාර්ය මණ්ඩලයේ 23 දෙනෙකු බේරාගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T12:31:31.478432+05:30"
-    },
-    {
       "url_hash": "5dee341d08933b3b",
       "url": "https://www.newswire.lk/2026/12/18/sri-lanka-makes-history-at-fapra-awards-with-cycle-pures-suwandaka-saviya",
       "title": "Sri Lanka Makes History at FAPRA Awards with Cycle Pure’s Suwandaka Saviya",
@@ -11004,6 +10989,21 @@
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-25T15:48:54.869893+05:30",
       "card_headline": "දෙමළ ලේඛක තීපචෙල්වන්ගේ රඳවාගත් ග්‍රන්ථ නිදහස් කිරීමට Sri Lanka Customs එකඟ නොවෙයි"
+    },
+    {
+      "url_hash": "285e09431f3be9b3",
+      "url": "https://hiru.lk/VL42sT",
+      "title": "මාලදිවයින පුරා නත්තල් සැමරුම්වලට තහනමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T16:00:48.459663+05:30"
+    },
+    {
+      "url_hash": "4ccceb5f1bb06017",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jZVNQY1BLOFFsWnpDSHhkV2EwelR4SlNtT0lmVVZoVVBUY2x1SHM0UG11YWpGZE1XbHBkMWxxcmY5Z0tmLTJn",
+      "title": "Accident involving container truck disrupts traffic on Colombo–Kandy road",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T16:01:16.660084+05:30",
+      "card_headline": "කොළඹ - මහනුවර පාරේ කන්ටේනර් රථයක් අනතුරට ලක්වීමෙන් දැඩි වාහන තදබදයක්"
     }
   ]
 }
