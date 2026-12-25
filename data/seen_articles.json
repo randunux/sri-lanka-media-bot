@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d265ec9810c275be",
-      "url": "https://www.newswire.lk/2026/12/17/cpc-to-begin-construction-of-two-new-fuel-storage-tanks-in-kolonnawa-on-december-29",
-      "title": "CPC to begin construction of two new fuel storage tanks in Kolonnawa on December 29",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T06:04:42.612188+05:30",
-      "card_headline": "කොළොන්නව තෙල් සංීර්ණයේ නව ඉන්ධන ටැංකි 2ක් දෙසැම්බර් 29 වැනිදා ඉදිකරයි"
-    },
-    {
-      "url_hash": "0b175170cf797cc6",
-      "url": "https://www.newswire.lk/2026/12/17/16-year-old-abducted-assaulted-over-romantic-relationship-3-arrested",
-      "title": "16-year-old abducted, assaulted over romantic relationship; 3 arrested",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T06:04:55.987305+05:30",
-      "card_headline": "ආදර සම්බන්ධතාවක් මත 16 හැවිරිදි පාසල් සිසුවකු පැහැරගෙන ගොස් පහරදුන් සැකකරුවන් තිදෙනෙක් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "5cc9b10ed22393b5",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWTZVcVBQTXM5Yl9NYzBqZnFqWEVYR3RSYk1TWmtyRXpNQ3QxMW16TmplaTg4RUdELXVIOEd3LWpmRUxLanhMYTBObmdUUnJmUTBzRUFqc081ZktTbF9tX3lmVF82R2JSVnI0R2ZGUThvN2l4bG03akVxYWpBclcxcXV0OHFCZEk0Q2c1NkFUQW1heWVmMFhScTQweU00NUpz",
-      "title": "Christmas begins at Courtyard by Marriott Colombo",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-18T06:15:47.989967+05:30"
-    },
-    {
-      "url_hash": "65f3c429524908fb",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY1dqc0lQYl9kNUpzZ0IyU1ljSGlDTFc1bHFlQ0FvbWtsSF92dVpOMWtZTVlKdWNNOVpwcmZrd3dkY3d4LXdFMHdSMzRVcW1pNjFnbmJ2OEc3NkktcnJPNDlscHo5cW5xa2w5ZHZfMVh6eE9qVmdGRFFHVWY5S0Y0QjRpSkhQSmpXVkRXMXA0RzRmOFRqU2lyaVo0bUc0WDNVVi1Pb0hxLWVvaEFCQVhtZTgzbW9SLW5XQkI1X2ZZbC1Ib0JWdWNydC1oR3RsaWNHdi1Lc0M5TEJqQQ",
-      "title": "LOLC’s Divi Saviya ‘Obai Mamai Ape Ratai’ receives top recognition at SLIM Brand Excellence Awards 2026",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T06:30:49.847950+05:30"
-    },
-    {
       "url_hash": "df932a11ab4479c4",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
       "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
@@ -10999,6 +10969,35 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T07:01:16.985155+05:30",
       "card_headline": "ආත්මාර්ථකාමීත්වය වැපිරුවොත් එහි ඵල විඳීමට සිදුවන බව කාදිනල් මැල්කම් රංජිත් හිමිපාණෝ පවසති"
+    },
+    {
+      "url_hash": "6cbc3dcbe4fcbe51",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYWZSV21lc2Z5SUxRd2RrMldPYUpkZUg4Y211LUM0dV9JT2x2c2JyNEhieW9nbHBTem9zNFFqcHE0OWxNMWdpVktsLU1sMEw0OVNQbEcxTVFNdXlodHhkQjJ1a0tYTHA4dHFwbGQ5elNYUWVleXFLN0s4LVJ3TnEwVzdrT1o1Y3dQN2xmaEZVQzRoWWl6",
+      "title": "NCCSL creates one-stop pathway for MSMEs to go global",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T07:16:17.256835+05:30"
+    },
+    {
+      "url_hash": "f9705ffda959529e",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNGJJVENFQUNfU0p0ZC1mM0gwNXBFdURQUFlSVGRlVFhTS1NfM0tORFB1Nm1xMm9Cajhud1RnZkdyUEd2dktoajBfZkhpdlE3UUlJWGh5UzJ4RWZhYWJYWkw0TGM2bnZIbFVsWE14dkhTMHVneVBEQkJHNGhYMHFBMzVFOVRZQzVodl9fR2NR",
+      "title": "People’s Bank holds 48th Annual Christmas Carols",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T07:16:17.268824+05:30"
+    },
+    {
+      "url_hash": "805853923450259a",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0TjNVWEhyMDBwaWdHSkdReU56U25VZk1COVdTcnpwVTVfdGtPanhKeWRaS3VaMDFGa3hrTmVTTWxqajVSYUsyM3ZCOGxPWnFjYlhaM0JvMGhGTGtud2pLRmhXMlJoemk0UmNEenNQWFFXck5EamdVVjNOUC12Zw",
+      "title": "700 strangers and harmony at Christmas",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T07:16:17.280479+05:30"
+    },
+    {
+      "url_hash": "b0562edba75eff60",
+      "url": "https://hiru.lk/ZH5tDm",
+      "title": "ඊසාන දිග මෝසම සක්‍රීය වෙයි – අදත් ප්‍රදේශ කිහිපයකට මිලිමීටර් 100ක තද වැසි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T07:16:31.898271+05:30",
+      "card_headline": "ඊසාන දිග මෝසම සක්‍රීයයි: මිලිමීටර් 100ක තද වැසි දිවයිනේ ප්‍රදේශ කිහිපයකට"
     }
   ]
 }
