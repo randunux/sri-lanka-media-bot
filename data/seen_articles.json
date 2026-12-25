@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1a0b620933d1e85f",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWRUSFU5T2c3NkhxNnM0WF9zMWdMRk5YS1FkSjg1M0Z4RkZYZC1UeXpRdzBxeE41SGozOFg3LWNBRldKVlFzTWVsNWxBN0dkVFgzdnVxLW5OM09tNG5kS0liaUoyazlUWEl2STYtcHpXTXpoOEFVM2EzOVkxQVRIMF9YNVFOTDJIelNMYk5B",
-      "title": "The Kingsbury unwraps ’Gift of Christmas’ for 2026",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T14:00:46.817691+05:30"
-    },
-    {
-      "url_hash": "2d26f8b16d3f13f3",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T14:01:18.543256+05:30",
-      "card_headline": "රුසියාව සහ ක්‍රිමියාව යා කරන ක්‍රිමියානු පාලමට යුක්‍රේනයෙන් නැවතත් ප්‍රහාරයක්"
-    },
-    {
-      "url_hash": "db550b633bfc581c",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T14:04:52.489174+05:30",
-      "card_headline": "සාක්ෂි සැඟවූ බවට පැමිණිල්ලට චෝදනා කරමින් Elizabeth Holmes නැවත අධිකරණය හමුවට"
-    },
-    {
       "url_hash": "c818bcd65d19c9be",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -11003,6 +10980,30 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-25T19:33:11.967392+05:30",
       "card_headline": "අරිසිමලේ මතභේදාත්මක කටුකම්බි මුටුට්ටු ඉවත් කරයි: අධිකරණ නියෝගයකින් පසු පොලිස් ක්‍රියාමාර්ග"
+    },
+    {
+      "url_hash": "ca6d4edb351d3190",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-25T19:49:11.997330+05:30",
+      "card_headline": "නත්තල් දිනයේ දැඩි ශීත කුණාටු නිසා අමෙරිකාවේ ලක්ෂ දෙකකට විදුලිය ඇනහිටියි"
+    },
+    {
+      "url_hash": "997b4981fa7807c0",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+      "title": "China warns of global economic chaos over US chip law",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-25T19:49:43.769020+05:30",
+      "card_headline": "නව US chip law නිසා ගෝලීය සැපයුම් දාම දැඩි අවදානමක: චීනයෙන් දැඩි අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "c3e52b78650e67a6",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-25T19:54:28.009379+05:30",
+      "card_headline": "කොංගෝවේ අගනුවර හදිසි ගංවතුරින් පුද්ගලයින් 115කට වැඩි පිරිසක් ජීවිතක්ෂයට"
     }
   ]
 }
