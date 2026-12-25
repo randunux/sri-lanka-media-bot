@@ -1,125 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "88c12ec965dcf2d5",
-      "url": "https://dailynews.lk/2026/12/18/sports/1058021/wellalage-hasaranga-record-stand-gives-india-a-late-scare",
-      "title": "Wellalage-Hasaranga record stand gives India a late scare",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T02:00:57.205063+05:30"
-    },
-    {
-      "url_hash": "3b3f7818143dd2ed",
-      "url": "https://dailynews.lk/2026/12/18/sports/1058016/sri-lanka-women-look-to-level-series-against-australia",
-      "title": "Sri Lanka Women look to level series against Australia",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T02:00:57.225766+05:30"
-    },
-    {
-      "url_hash": "e09bc2e44c55fc20",
-      "url": "https://dailynews.lk/2026/12/18/business/1057890/business-leaders-urge-government-to-establish-manufacturing-export-driven-economy",
-      "title": "Business leaders urge Government to establish manufacturing, export-driven economy",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T02:00:57.245343+05:30"
-    },
-    {
-      "url_hash": "e4035a18996b1d61",
-      "url": "https://dailynews.lk/2026/12/18/sports/1058022/algama-breaks-par-in-all-three-rounds-to-retain-title",
-      "title": "Algama breaks par in all three rounds to retain title",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T02:00:57.265360+05:30"
-    },
-    {
-      "url_hash": "1c1316b743743ee6",
-      "url": "https://dailynews.lk/2026/12/18/breaking-news/1057998/pm-calls-0-1-of-gdp-spent-on-research-far-too-little",
-      "title": "PM calls 0.1% of GDP spent on research ‘Far Too Little’",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T03:00:58.984406+05:30"
-    },
-    {
-      "url_hash": "74a27b568009bcc6",
-      "url": "https://dailynews.lk/2026/12/18/breaking-news/1057999/premadasa-allocates-rs-10-mn-for-school-smart-boards-from-dcb-funds",
-      "title": "Premadasa allocates Rs.10 Mn for school smart boards from DCB funds",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T03:00:59.003416+05:30"
-    },
-    {
-      "url_hash": "e41c1f42c5f3a228",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta29TOEFDWkN2Ulh3UGpOSzdZV2kyNHhFQ01yUXpJemNaeTRaTWl2ZzZVR0lWRXNBRWsta2hfb0NCUTV0SVE0",
-      "title": "Sri Lanka wants to buy Russian fuel, awaiting procurement clearance – FM Vijitha Herath",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T04:00:48.444635+05:30"
-    },
-    {
-      "url_hash": "9374cdb7d994739d",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T04:00:48.457272+05:30"
-    },
-    {
-      "url_hash": "fbdf8e6d5f374cc0",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T04:00:48.469667+05:30"
-    },
-    {
-      "url_hash": "6737172e455aae38",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T04:00:48.482379+05:30"
-    },
-    {
-      "url_hash": "c282af54952a210e",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZFN2R0RZYkIzVU9NcXhBQXdiTTdXckRoOEppVU41WmZtWjliVFBZZ01hLW9qYjl2MVJfZEttSDVSNnRnLU8zY3lGMUVYV2U2TzBFWjBLenBSLXNhSnpGV1N6ZkUwUU1xMFd4VXVVYUpaYWZXS0VzUGZVbGhCRjh1MnBEaWRGbmNxQjVpai1OMWp1UEgzVjZheTh4UGo2UlBiYTczR3ZCb2tYZURZeDBiZ1haaTkyN1pvaU9sOHhjSFZIdnhxbGgxUWQxejhhVEtVM0E",
-      "title": "As Butterflies Sweep Sri Lanka, Global Study Finds Expanding Ranges Linked to Climate Change",
-      "source_name": "The Good Men Project",
-      "seen_at": "2026-12-18T05:00:43.696063+05:30"
-    },
-    {
-      "url_hash": "bc5c2143a4ae8654",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yQXdZM3k2WFlSOE90MlpjVk1HTG1zd1d1Z1hYMG1IZy15U3VoZ21VdEd6bVMxdEl0cTdtV1FjSlZlM3p5VW1F",
-      "title": "Sri Lanka and Russia agree to strengthen parliamentary, trade and tourism cooperation",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T06:00:56.089011+05:30"
-    },
-    {
-      "url_hash": "31e73810885b7387",
-      "url": "http://island.lk/lolc-finance-accounts-for-27-of-nbfi-sector-profits-records-rs-14-28-bn-pbt",
-      "title": "LOLC Finance accounts for 27% of NBFI sector profits, records Rs. 14.28 bn PBT",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T06:00:56.107690+05:30"
-    },
-    {
-      "url_hash": "1de5689e990f92cd",
-      "url": "http://island.lk/sri-lankas-neutrality-navigating-sea-mines",
-      "title": "Sri Lanka’s neutrality navigating sea mines",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T06:00:56.126597+05:30"
-    },
-    {
-      "url_hash": "7e9877193f172acd",
-      "url": "http://island.lk/martin-wickramasinghe-and-his-contribution-to-sinhala-literature-fifty-years-after-his-death-i",
-      "title": "Martin Wickramasinghe and his contribution to Sinhala literature: Fifty years after his death – I",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T06:00:56.145564+05:30"
-    },
-    {
-      "url_hash": "a34c6b06bebd1323",
-      "url": "http://island.lk/one-galle-face-introduces-new-global-brands-to-sri-lanka",
-      "title": "One Galle Face introduces new global brands to Sri Lanka",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T06:00:56.164742+05:30"
-    },
-    {
-      "url_hash": "f14284ef46efdbf6",
-      "url": "http://island.lk/rotary-club-of-ja-ela-kandana-marks-52nd-installation-with-malitha-fernando-as-president",
-      "title": "Rotary Club of Ja-Ela – Kandana marks 52nd installation with Malitha Fernando as president",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T06:00:56.183479+05:30"
-    },
-    {
       "url_hash": "eec32afe8e9aa171",
       "url": "http://island.lk/why-part-of-deegawapi-collapsed-lesson-from-maligawila",
       "title": "Why part of Deegawapi collapsed: Lesson from Maligawila",
@@ -10996,6 +10877,130 @@
       "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
       "source_name": "Mongabay",
       "seen_at": "2026-12-25T05:00:44.830210+05:30"
+    },
+    {
+      "url_hash": "50e3046af7635b6f",
+      "url": "http://island.lk/misinformation-in-public-health-a-growing-challenge-in-digital-age",
+      "title": "Misinformation in public health: A growing challenge in digital age",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:01:04.224084+05:30"
+    },
+    {
+      "url_hash": "b2330f57dfa03494",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHBHQkFTM2hSTk1DTjdILWVoUkhJcy1sMFFfdkR3c3JJZWpsNy1pTkthRjlIMEVRbzMtZlZNWTEwcTVvRTdzU2RFOUFGNGNvZ1VmWFJOMk9rMk9mY1l3N0FvWG1xNkR1THA1UEVqTEFxVXI3SVNwbTg4XzNVRTViQ0h1WGoyOEdCVmlDN19SbVdiR3ZSWExFQU56QUM5dVBHaTlfOA",
+      "title": "Secondary Bond market remains quiet; yields consolidate",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T06:01:04.235866+05:30"
+    },
+    {
+      "url_hash": "17d55a163fc635dc",
+      "url": "http://island.lk/sakiths-stellar-feat-and-others-dream",
+      "title": "Sakith’s stellar feat and others’ dream",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:01:04.247454+05:30"
+    },
+    {
+      "url_hash": "493b658d9d381a0f",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTWYtdXp5SEZMQTZZTXl2VWpiWldfSE5MSEtZUmIxeXdTLVBGU1BqOXRQNGwyU0pkV3o2STVlbEo3TUxaV3h0eTJGRmY3c1d6d2VneEc1c05nOW81X0RZVXR3TDY3d0t1Zjl0aC02WG9WMG5FMEJ1aTdpUmRMUnU3YnhCdFhaS2Q1R2NmTWRTR3JQSzl2RlkyTXNzM3hRZVNX",
+      "title": "India may reduce appetite for FTA upgrade, warns FICCI Chief",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T06:01:04.258692+05:30"
+    },
+    {
+      "url_hash": "f32b79f9b6bbc409",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREVlLVJsWkVJNFZUQmZwQlVVdzduYjYtTnI2R2J0VFZoVThJS1JNQTRMRUhGXzloc0hicVhHQWRYU3ZNMHcwbkJJd0N5eDZhVktsUUw4OGMzUERWVWpGd3NGd001SU5RUkZCOW1QOTdpZmRUR1BVcDFhWjJER1czaXFvMVpmZzVpWmRpR2F5M1VEUzNoeVFDWUh6Mm54UFA0RHlOYkY1ODJmOUl4OFpFRm9SOWdiems",
+      "title": "Maldives orders legal action against Christmas festivities, including resorts",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T06:01:04.269917+05:30"
+    },
+    {
+      "url_hash": "2e893dc638cbcc76",
+      "url": "http://island.lk/myth-mystery-and-message",
+      "title": "Myth, Mystery and Message",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:01:04.281212+05:30"
+    },
+    {
+      "url_hash": "9638d1742c81a0ca",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHaVFlX2E2ck5HWTBORlJwbTd1NE1tUzEtRFNnb09sTTRQSjF1Z0lEUHJwblBrbWVSZGdVYlpLQkIwYVlMcGt3d19Pa1ZiT1lrRThvbElxakg",
+      "title": "Seylan Mpay expands to 15,000 mPOS machines across Sri Lanka",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T06:01:04.292353+05:30"
+    },
+    {
+      "url_hash": "13e362761c0ded4c",
+      "url": "http://island.lk/india-lanka-seek-deeper-economic-ties-amid-etca-talks",
+      "title": "India, Lanka seek deeper economic ties amid ETCA talks",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:01:04.303698+05:30"
+    },
+    {
+      "url_hash": "4da9eb9be3eb2eed",
+      "url": "http://island.lk/emirates-skycargo-and-dubai-humanitarian-renew-strategic-partnership",
+      "title": "Emirates SkyCargo and Dubai Humanitarian renew strategic partnership",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:01:04.315397+05:30"
+    },
+    {
+      "url_hash": "23a018f2f0b4446f",
+      "url": "http://island.lk/lanka-pakistan-step-up-security-cooperation",
+      "title": "Lanka, Pakistan step up security cooperation",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:01:04.326630+05:30"
+    },
+    {
+      "url_hash": "2b5d5f5eae43dfb8",
+      "url": "http://island.lk/sixteen-year-old-ranks-first-in-a-l-biological-science-stream-in-moneragala",
+      "title": "Sixteen-year-old ranks first in A/L Biological Science stream in Moneragala",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:01:04.337811+05:30"
+    },
+    {
+      "url_hash": "f4f34fb40fd37eff",
+      "url": "http://island.lk/the-empty-chair-at-christmas",
+      "title": "The empty chair at Christmas",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:01:04.349035+05:30"
+    },
+    {
+      "url_hash": "ddea19ac2b276ee1",
+      "url": "http://island.lk/fishers-protest-outside-tmannar-navy-base-demanding-action-against-tn-trawlers",
+      "title": "Fishers protest outside T’mannar Navy base demanding action against TN trawlers",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:01:32.516469+05:30",
+      "card_headline": "ඉන්දීය ඩ්‍රෝලර් යාත්‍රා පාලනය කරන්නැයි ඉල්ලා තලෙයිමන්නාරමේ ධීවරයන්ගෙන් ප්‍රබල විරෝධතාවක්"
+    },
+    {
+      "url_hash": "14826fe8f2a2a091",
+      "url": "http://island.lk/once-opposed-now-under-study-sri-lanka-government-faces-political-test-over-india-bridge",
+      "title": "Once opposed, now under study: Sri Lanka government faces political test over India bridge",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-25T06:02:16.447769+05:30",
+      "card_headline": "පෙර දැඩි විරෝධය පෑ ඉන්දු-ලංකා ගොඩබිම් පාලමට වත්මන් රජයෙන් මූලික එකඟතාවක්"
+    },
+    {
+      "url_hash": "341367699fa238f0",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYVNXWmRreERzdzBuN3poa2RMNERDaE1VQU5leDJodmttV0w0akxKYldVODBtbEZxMEJDR1Ric3VhQWx5Mm9ZWGkyb0ZjQjNlVXZWaTZoRXU1d21xcWVSWXlDYkxUOGk2RDNrUnNlN2o2LW1RV1Q0bEoxaW9RcTU0OU00QWhMWXZ6UlE3UlpldkowZTBIM2pJeWJXNUM3VU5YMjRJWU0xWnItRTNEMU9ZcmptTlZmR2xwRjJUS3lYSEZCMWJXSkNGZVcxY2FIeE56",
+      "title": "Govt. plans Rs. 72 b Samurdhi microfinance lending as banking network undergoes overhaul",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T06:02:30.706728+05:30",
+      "card_headline": "බැංකු ක්ෂේත්‍රය ප්‍රතිව්‍යුහගත කිරීමේදී රුපියල් බිලියන 72ක සමෘද්ධි මයික්‍රෝ මූල්‍ය ණය වැඩසටහනක්"
+    },
+    {
+      "url_hash": "4008d246012db43b",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQURfTHF4MlVHdF95TGJBWTM1TUdLWjNWeWZQNy05UTFEaXcwWFd3ZjVfa2FHNHUtLVhBdFBUZTI1eEJ3bW5veUhqRTB4dGpNN0ZoeFNubTZReGxGSlAtRkhSZGpNTGJPREFDZzZyNW41aXFvNlhwZEZYek5GOVhGR01JRktTb2tUX0E0emd0bmVKaF92WUdPUTAtMERsam42M1VsTkphdm51YWpLS1VTdUE3bFVIU3ZOV0RyR3VUM0d3UQ",
+      "title": "Opposition MPs submit written complaint to IPU, CPA against Speaker - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-25T06:02:39.107173+05:30",
+      "card_headline": "කතානායකවරයාට එරෙහිව IPU සහ CPA සංවිධානවලට විපක්ෂ මන්ත්‍රීවරුන්ගෙන් ලිඛිත පැමිණිල්ලක්"
+    },
+    {
+      "url_hash": "4ca5fe0ea5e0f8cc",
+      "url": "https://dailynews.lk/2026/12/25/local/1059253/cb-sounds-warning-on-rising-cyber-threats-payment-scams-in-3q-report",
+      "title": "CB sounds warning on rising cyber threats, payment scams in 3Q report",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-25T06:02:48.332997+05:30",
+      "card_headline": "මූල්‍ය ආරක්ෂාව තහවුරු කිරීමට සයිබර් තර්ජන ගැන මහ බැංකුවෙන් දැඩි අනතුරු ඇඟවීමක්"
     }
   ]
 }
