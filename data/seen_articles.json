@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ce8384ee2e710ba1",
-      "url": "https://www.newswire.lk/2026/12/18/rs-300-million-fraud-case-buddhika-pathirana-further-remanded",
-      "title": "Rs. 300 million fraud case: Buddhika Pathirana further remanded",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T13:16:28.306412+05:30",
-      "card_headline": "රුපියල් මිලියන 300ක මූල්‍ය වංචාවක් සම්බන්ධයෙන් හිටපු මන්ත්‍රී බුද්ධික පතිරණ යළි රක්ෂිත බන්ධනාගාරගත කෙරේ"
-    },
-    {
-      "url_hash": "166acc5e5618a077",
-      "url": "https://dailynews.lk/2026/12/18/local/1058075/sri-lanka-advances-national-strategy-on-childrens-online-safety-and-digital-wellbeing",
-      "title": "Sri Lanka advances national strategy on children’s online safety and digital wellbeing",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T13:16:37.194616+05:30",
-      "card_headline": "ළමා ඔන්ලයින් ආරක්ෂාව තහවුරු කිරීමට ජාතික ක්‍රමවේදයක් සකස් කරන බව අගමැති කියයි"
-    },
-    {
       "url_hash": "36d78acef8a7b53d",
       "url": "https://www.newswire.lk/2026/12/18/presidential-secretariat-denies-employing-former-siriliya-saviya-treasurer",
       "title": "Presidential Secretariat denies employing former ‘Siriliya Saviya’ Treasurer",
@@ -11006,6 +10990,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T17:32:43.644672+05:30",
       "card_headline": "ඉදිරි පැය 36 තුළ මිලිමීටර් 100ක තද වැසි: කාලගුණ දෙපාර්තමේන්තුවෙන් නිවේදනයක්"
+    },
+    {
+      "url_hash": "518bb9f943e02925",
+      "url": "https://hiru.lk/0mghXR",
+      "title": "නත්තල් සටන් විරාමය මැදත් රුසියානු ප්‍රහාරවලින් යුක්‍රේනයේ දෙදෙනෙකු මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T18:00:48.194703+05:30"
+    },
+    {
+      "url_hash": "e6cdf854bbf7aeba",
+      "url": "https://hiru.lk/sHh3PY",
+      "title": "දිවයින පුරා වෙළෙඳසල් 20,000ක් පරීක්ෂාවට : වෙළෙඳසල් 5,012කට එරෙහිව නීතිමය පියවර",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T18:01:41.406020+05:30",
+      "card_headline": "දිවයින පුරා වෙළෙඳසල් 20,000ක් පරීක්ෂාවෙන් පසු වෙළෙඳසල් 5,012කට එරෙහිව නීතිමය පියවර"
     }
   ]
 }
