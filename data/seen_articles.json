@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9f69b14ef9812d73",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0xCdWc0Y0dUSUtILWduelhkaHRvSTlHeE1PRkpJdTdyQk5vS0ZtNHZMRHRaeXY1NzZuajFHVjE4aHdfb1hPU1M2NElDbHc4amEtZnl4ZFNIbHBiTzlnN01oTndJUzRIQnVKX1JKTmNZY283ZmxXR1h1aEktNE1KNV9ncm5zRDN2QnlxaGFBeEg1ZWw5TEMyOXp1b250VDd4VnBoYzE4bkxyQXE1al9N",
-      "title": "Sri Lanka's Nations Trust Bank pulls in $41.6M rights issue, 11% oversubscribed",
-      "source_name": "Dealroom",
-      "seen_at": "2026-12-18T07:00:51.219173+05:30"
-    },
-    {
-      "url_hash": "94f5c3a4a04442b6",
-      "url": "https://hiru.lk/Bh7jNx",
-      "title": "මාර්ක් සකර්බර්ග්ගේ කුළුඳුල් පුතු 'ලියෝ' මෙලොව එළිය දකියි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T07:00:51.238426+05:30"
-    },
-    {
-      "url_hash": "4f33562e1cb83d67",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0tyZUR0elRIZFk5VzBqSjJxc1BlSTBEUGZnczVDUHVhM256VFJqak1XajgxaGduM1Yza1BzdVI4eExDM21oajNlcld1ODBRc0hYeTA3U25kSzdVdGFGVlJVNmtJbkh5YkwzODNNa0NFQ2FtZVFrVVJpbmxRNzlEM0poQzlMa3ZIS0N0ZA",
-      "title": "ICC Sri Lanka holds 60th Annual General Meeting",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T07:00:51.257578+05:30"
-    },
-    {
       "url_hash": "0cdf59f9385f11bd",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUC11QVBSbmhYbTEzSmwwVVBTVXJwcnJ4YW5wcWRZdG1QeHhSUzZCTS1ZcU9CMVREeFBfVUNhRV90QWJ1SlByRk93OFFremtybm9LMUp4WWlYLXp4WHV5OWl5VXMtdnIxdEVaLVBuU1dOSWdKSGZGei1Jbl93TkNzWWRDM01DVE9fOFo5dGRNS2VEYlcxTmtXUlM0R0hka0piYXpYQV83NA",
       "title": "PMF Finance raises Rs. 624 m via five-year subordinated debt issue",
@@ -10998,6 +10977,30 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-25T07:55:38.160614+05:30",
       "card_headline": "නත්තල සැමරීම වෙනුවට ජනතාව ගෑස් පෝලිම්වල තැවෙන බව සජිත් ප්‍රේමදාස කියයි"
+    },
+    {
+      "url_hash": "3ecccbf1fca533d8",
+      "url": "https://hiru.lk/Yw6tBy",
+      "title": "කතරගම වන්දනාවේ පැමිණි නඩයක ලක්ෂ 24ක රන් ආභරණ සොරාගෙන",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T08:01:16.832184+05:30",
+      "card_headline": "කතරගම වන්දනාවේ ගිය බැතිමතුන් පිරිසකගේ රන් ආභරණ ලක්ෂ 24ක් සොරාගෙන"
+    },
+    {
+      "url_hash": "5624d0c696eec7d7",
+      "url": "https://www.newswire.lk/2026/12/25/sri-lanka-holiday-bookings-surge-250-among-uae-travellers-for-christmas-new-year",
+      "title": "Sri Lanka holiday bookings surge 250% among UAE travellers for Christmas & New Year",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T08:01:29.205429+05:30",
+      "card_headline": "නත්තල් සමය වෙනුවෙන් UAE සංචාරකයින්ගේ පැමිණීම 250% කින් ඉහළට"
+    },
+    {
+      "url_hash": "25aad5955bfcc496",
+      "url": "https://www.newswire.lk/2026/12/25/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-concerns",
+      "title": "Dutch court orders Meta to halt smart glasses sales over privacy concerns",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T08:01:44.978826+05:30",
+      "card_headline": "පෞද්ගලිකත්ව ගැටලු නිසා Meta ස්මාර්ට් ක්නා විකුණුම් නතර කිරීමට නෙදර්ලන්ත අධිකරණයෙන් නියෝගයක්"
     }
   ]
 }
