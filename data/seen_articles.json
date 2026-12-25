@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "783c5546577789c9",
-      "url": "http://island.lk/new-climate-fund-approves-first-tranche-of-84m-for-five-countries",
-      "title": "New climate fund approves first tranche of $84m for five countries",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T07:45:56.487955+05:30"
-    },
-    {
-      "url_hash": "1fd74ca0b91e9ef4",
-      "url": "http://island.lk/china-presses-sri-lanka-to-lift-curbs-on-research-ship-visits",
-      "title": "China presses Sri Lanka to lift curbs on research ship visits",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-18T07:46:10.425477+05:30",
-      "card_headline": "පර්යේෂණ නෞකා තහනම ඉවත් කරන ලෙස චීනය ශ්‍රී ලංකාවෙන් දැඩි ලෙස ඉල්ලා සිටියි"
-    },
-    {
       "url_hash": "813451ae042d64e2",
       "url": "http://island.lk/motorcycles-top-road-accidents-in-the-country-at-40-percent",
       "title": "Motorcycles top road accidents in the country at 40 percent",
@@ -11005,6 +10990,20 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T09:16:33.490824+05:30",
       "card_headline": "ගල්කිස්සේදී නීතිවිරෝධී මත්පැන් බෝතල් 100ක් සමඟ 54 හැවිරිදි පුද්ගලයෙක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "130d55ac3de94216",
+      "url": "https://hiru.lk/5Vt8y5",
+      "title": "ක්ෂීරපථයෙන් මතු වූ අපූරු නත්තල් ගස: NGC 2264 තාරකා පොකුරේ දුර්ලභ දසුනක් නාසා එළිදක්වයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T09:30:52.224447+05:30"
+    },
+    {
+      "url_hash": "0e4462f88e7c5d61",
+      "url": "https://www.newswire.lk/2026/12/25/traffic-cleared-on-colombo-kandy-road-following-head-on-collision",
+      "title": "Traffic cleared on Colombo–Kandy Road following head-on collision",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T09:30:53.930239+05:30"
     }
   ]
 }
