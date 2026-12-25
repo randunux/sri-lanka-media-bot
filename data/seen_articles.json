@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b88db9c27cb549e0",
-      "url": "https://www.newswire.lk/2026/12/18/indian-auto-parts-maker-motherson-buys-japanese-philippine-firms",
-      "title": "Indian auto parts maker Motherson buys Japanese, Philippine firms",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T09:30:53.304449+05:30"
-    },
-    {
-      "url_hash": "1dcc6e8ef22869ca",
-      "url": "https://dailynews.lk/2026/12/18/local/1058052/hansagiri-group-donates-rs-10m-to-heart-to-heart-trust-fund",
-      "title": "Hansagiri Group donates Rs 10m to Heart to Heart Trust Fund",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T09:30:53.319335+05:30"
-    },
-    {
-      "url_hash": "4d500bbfdb1a487d",
-      "url": "https://dailynews.lk/2026/12/18/local/1058055/kumana-national-park-to-reopen-for-visitors-on-december-21",
-      "title": "Kumana National Park to reopen for visitors on December 21",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T09:31:23.040687+05:30",
-      "card_headline": "අයහපත් කාලගුණයෙන් වැසුණු කුමන ජාතික වනෝද්‍යානය දෙසැම්බර් 21 යළි විවෘත කෙරේ"
-    },
-    {
       "url_hash": "9245f90df1f401c3",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0pzMWhCalU2YjUycFdWM2dGdEdhR1dSRjd6Tl9OeUtocVFVdWFJR2l3TU5qbGRzWEk5ZlVDeWlmcWk1ZUV0V0NBZlExZ2FMVzlNalFGOXprSktQSnkxUk51eDNvZlZnRFVJZU9oYloxb3dwRjl1NkZYbEdpdGYtemxtcnVfYnYxbUx2OFFpWkw5cFpCaklpN0JxdEF0Zjk1QnJicmVWY3E5bnkyOTJ4WkRiTENENElTRjVsd1F4ejVBMjJ0YkRDTUJUMA",
       "title": "Foreign Minister Vijitha Herath Holds Talks with State Duma Committee Chairman Petr Tolstoy",
@@ -11005,6 +10983,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-25T11:01:10.070288+05:30",
       "card_headline": "මොරිෂස්හි අතරමං වූ ශ්‍රී ලංකා සේවකයින් රුපියල් මිලියන 1.2ක බාධක මැද යළි දිවයිනට"
+    },
+    {
+      "url_hash": "3fdaed49419aa607",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTmJSZ2M1UlBWMWRJTlJZZXVxQTE3cWZ5cUhFeEc2M3dFMWF6R0pRcjRXU1V6MUkzbGpxaWNNYTZwVUlWM01ReE4yNEozUWtDR3k2QmVNQmo2WEFzZi00OUNEQlhCbGNraTFKaXZBQjJOWlpUdFlHYXBpWmtKX01jcWs4Q3hveElvd19ZZThsZEFEdVBSRldWRVJsX2VJV3VrTU1J",
+      "title": "District Results - Kilinochchi",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-25T11:15:49.147255+05:30"
+    },
+    {
+      "url_hash": "34e33e9d3ebcd20e",
+      "url": "https://www.newswire.lk/2026/12/25/slbfe-employees-receive-highest-ever-annual-bonus",
+      "title": "SLBFE employees receive highest-ever annual bonus",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T11:15:49.162983+05:30"
+    },
+    {
+      "url_hash": "92b0c413276a3be8",
+      "url": "https://www.newswire.lk/2026/12/25/low-clay-content-behind-sri-lankas-slow-pitches-slc-seeks-university-of-ruhunas-help",
+      "title": "Low clay content behind Sri Lanka’s slow pitches: SLC seeks University of Ruhuna’s help",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T11:22:56.760900+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ ක්‍රිකට් තණතීරු වේගවත් කිරීමට රුහුණු සරසවියේ සහය පතයි"
     }
   ]
 }
