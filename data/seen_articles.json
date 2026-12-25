@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "36d78acef8a7b53d",
-      "url": "https://www.newswire.lk/2026/12/18/presidential-secretariat-denies-employing-former-siriliya-saviya-treasurer",
-      "title": "Presidential Secretariat denies employing former ‘Siriliya Saviya’ Treasurer",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T13:16:45.471406+05:30",
-      "card_headline": "ජනාධිපති ලේකම් කාර්යාලයේ සේවය කරන බවට කළ ප්‍රකාශය මහජන සම්බන්ධතා අංශය තරයේ ප්‍රතික්ෂේප කරයි"
-    },
-    {
-      "url_hash": "ce5ddc199f0b1351",
-      "url": "https://hiru.lk/qQk4KB",
-      "title": "රාමඤ්ඤ මහා නිකායේ අනුනායක පදවියට පූජ්‍ය ඕමල්පේ සෝභිත හිමියන් පත් කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T13:16:53.421919+05:30",
-      "card_headline": "රාමඤ්ඤ මහා නිකායේ අනුනායක පදවියට පූජ්‍ය ඕමල්පේ සෝභිත හිමි පත් කෙරේ"
-    },
-    {
       "url_hash": "7606efc035265e18",
       "url": "https://dailynews.lk/2026/12/18/local/1058078/23-crew-members-rescued-from-fire-hit-oil-chemical-tanker-south-of-sri-lanka",
       "title": "23 crew members rescued from fire-hit oil chemical tanker south of Sri Lanka",
@@ -11005,6 +10989,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T18:01:41.406020+05:30",
       "card_headline": "දිවයින පුරා වෙළෙඳසල් 20,000ක් පරීක්ෂාවෙන් පසු වෙළෙඳසල් 5,012කට එරෙහිව නීතිමය පියවර"
+    },
+    {
+      "url_hash": "51cc1e782c8e5fc2",
+      "url": "https://hiru.lk/WBK2av",
+      "title": "පුල්මුඩේ සිට පැමිණි සාම පාගමන අරිසිමලේ පුදබිමේදී අධිෂ්ඨාන පූජාව අරඹයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-25T18:15:53.338452+05:30"
+    },
+    {
+      "url_hash": "bc49eeb8cbf10621",
+      "url": "https://www.newswire.lk/2026/12/25/restoration-of-abandoned-kurinchativu-saltern-to-begin-on-dec-26",
+      "title": "Restoration of abandoned Kurinchativu saltern to begin on Dec. 26",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-25T18:17:30.285847+05:30",
+      "card_headline": "කිලිනොච්චියේ කුරචිතිව් ලුණු ලේවාය ප්‍රතිසංස්කරණය හෙට (26) සිට ආරම්භ කෙරේ"
     }
   ]
 }
