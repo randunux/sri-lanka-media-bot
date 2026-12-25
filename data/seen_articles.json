@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ea911d2e9914bfd4",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnFabFNpYnB6WWk0WEhQV25ieEJUdy01UWt5bzNtcng2V3BZMDhEcWwxbzhTWGQ0dGJFMEZmN0RJUzdhRXFuY0dXVndWclJuMThCbHB6M01VZnU5dHRMWmNuU2xJTnI5YXkwVjVkWHNXVHlhNXhmWXkyek5tdUlDeU16SExoX1RhTkpqZm5ab2c5c2VCR2d3Mi1lWFB2OWlBakQ0",
-      "title": "Sri Lanka confirms willingness to buy Russian oil - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-18T07:00:51.180351+05:30"
-    },
-    {
-      "url_hash": "44df5f353064fedd",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTGwtdUNrMGpoelpDYWViSzBEYVJYaEdTX0xoTUc1b3pFdF9wRUhrMl9xZ2MzcjBsOU9mNDMyWGlTY3Z4YUIwTGtaek9OOVRXZGYwckEzNkZPZkJaYWpzT3c0VUVTZG1TT0pIZzZVZmM3MUk1d2tmMFlRZWc1QndJczdCdW5pOXFHMDN2T1VYa1BWWmdCVWdBeG5LbHBpcHFp",
-      "title": "Emirates SkyCargo adds Sri Lanka to global freighter network",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T07:00:51.199696+05:30"
-    },
-    {
       "url_hash": "9f69b14ef9812d73",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0xCdWc0Y0dUSUtILWduelhkaHRvSTlHeE1PRkpJdTdyQk5vS0ZtNHZMRHRaeXY1NzZuajFHVjE4aHdfb1hPU1M2NElDbHc4amEtZnl4ZFNIbHBiTzlnN01oTndJUzRIQnVKX1JKTmNZY283ZmxXR1h1aEktNE1KNV9ncm5zRDN2QnlxaGFBeEg1ZWw5TEMyOXp1b250VDd4VnBoYzE4bkxyQXE1al9N",
       "title": "Sri Lanka's Nations Trust Bank pulls in $41.6M rights issue, 11% oversubscribed",
@@ -10997,6 +10983,21 @@
       "title": "'හිරු සෙනෙහසේ නත්තල' හල්දුම්මුල්ලට - කලා තරු සියයකට අධික පිරිසක් සමඟ සජීවී නත්තල් වැඩසටහනත් අද",
       "source_name": "Hiru News",
       "seen_at": "2026-12-25T07:31:22.021279+05:30"
+    },
+    {
+      "url_hash": "fb3a85fb4eafa2eb",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2tzYTRfQmw1WThfZXRVREhrLVktaGd0aXFmcTJQb1lTdlh1dE1wM0ZuV3VfZzV3N1pMRXlBNmVfRVBWeGgyOURTTDBDcF9vaGNDQlhtQjF3NDJ2dGNDQlF2blM2a3g2OVgxYzNSWFBVMU50eUxHX2c3OVRVNUN0T1ZpaXJVdXRpbTNJRTFQWEc2YTFQeGYtNnlYemNtcWRJ",
+      "title": "A bridge between nations, a shared responsibility towards nature",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-25T07:45:44.084336+05:30"
+    },
+    {
+      "url_hash": "7a0101882c54b636",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZFhqLXlkNmszcmVLZTJUNzRIS3BKSkk2dTlOU09aQ0VJZFlxS29laUVyMGROclZyd2xTcUZuV0NkRFU0TGo5akdrZUx6RUFSdHpRRnVPNmhyWEg2T041RjNQYXJYQnJ5Q1hfWEt5ajVrLVdMQmRUbVMwaUM0V29LYUFCRGFJcWowLXlFeU90bkEta0dITXN4WFMzT0J6U1Y5cURDR0tGQ3I",
+      "title": "People forced into gas queues instead of celebrating Christmas: Sajith",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-25T07:55:38.160614+05:30",
+      "card_headline": "නත්තල සැමරීම වෙනුවට ජනතාව ගෑස් පෝලිම්වල තැවෙන බව සජිත් ප්‍රේමදාස කියයි"
     }
   ]
 }
