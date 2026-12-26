@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f76447edce4aef3d",
-      "url": "http://island.lk/barely-38-of-2026-capital-budget-spent-so-far",
-      "title": "Barely 38% of 2026 capital budget spent so far",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T09:00:54.918996+05:30",
-      "card_headline": "මහජන මුදල් වියදම් කිරීමේදී බරපතළ ප්‍රමාදයක්: 2026 ප්‍රාග්ධන අයවැයෙන් වියදම් කර ඇත්තේ 38%ක් පමණයි"
-    },
-    {
       "url_hash": "a1e4187bc5aa217a",
       "url": "https://www.newswire.lk/2026/12/19/sri-lankas-apparel-manufacturing-output-drops-by-12-4-in-october",
       "title": "Sri Lanka’s apparel manufacturing output drops by 12.4% in October",
@@ -11016,6 +11008,14 @@
       "title": "RedCat set to launch islandwide next-day delivery service in Sri Lanka this February – Opens Franchise Opportunities for Entrepreneurs Nationwide",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-26T18:15:49.445480+05:30"
+    },
+    {
+      "url_hash": "e6409abb3405cf24",
+      "url": "https://hiru.lk/L1XhfK",
+      "title": "ලාල් කාන්තට ගහපු පම්පෝරිය අමතකද?",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T18:31:06.553090+05:30",
+      "card_headline": "දළුකාන වැව් රක්ෂිතය විනාශ කරමින් සිදුකළ නීතිවිරෝධී ඉදිකිරීම් හෙළිවෙයි"
     }
   ]
 }
