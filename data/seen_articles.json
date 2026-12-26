@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "68aaa648a80984f2",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43OWdid2pIZlQ1V1BQX1gweEswQWxqXzB6R0FaNll2czFQRnR4ajdwaHV0LUJnVjJHLUctSmZSTzM0OGdHVFZfeHFKdFJZd09lRUppamlHSjFvaVZVQzUxRG5tcWc2Y2JlSGc",
-      "title": "Sri Lanka’s Trade Balance with China",
-      "source_name": "The China-Global South Project",
-      "seen_at": "2026-12-19T09:15:47.135984+05:30"
-    },
-    {
-      "url_hash": "a8cb170827171e01",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWs5Z0ZMS2VrRFBZRC03ajlISHlNbnhMUzZrcmRXQ1l6WTM1WEZPR1dsQkgtaW8yUlVWQ1REcEoxcW9PNWg0VzVBdUg0VmVGSHcwRHZSR0pwNm9DNWcwSXVMUXhRUURUbkpqaTY0RjY2ZFdWdmk2RmJiQS1IWWZXUk5QQjJCbE9sSjYtRWZrclN4QjNzUWV0Q3dTamhqLUJPOXlB",
-      "title": "Sri Lanka and China deepen maritime ties with new bilateral dialogue",
-      "source_name": "Maritime Gateway",
-      "seen_at": "2026-12-19T09:15:47.155262+05:30"
-    },
-    {
       "url_hash": "baeb56cd93515be7",
       "url": "https://www.newswire.lk/2026/12/19/health-officer-dies-of-electrocution-during-dengue-inspection-in-kalmunai",
       "title": "Health officer dies of electrocution during dengue inspection in Kalmunai",
@@ -11015,6 +11001,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T18:46:09.196569+05:30",
       "card_headline": "ගෑස් අඛණ්ඩව සැපයීමට නොහැකිව මාලිමා රජය Fail බව විපක්ෂ නායක සජිත් කියයි"
+    },
+    {
+      "url_hash": "284bfcbabe58d616",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWHhmam9rSkZZajlkVzZ4djVoMWZIMkgyZzJLQTJqeFZiLWVsWmVBQU5VdTFTMmhOVFFuVFU4QWJsZzhTWkM0QlZnNEhidmQyREpmbVBTMXdPRGtnU0tYNnNxOUM1Zmh0Ty0wSlBuNHpOaDFudktJdmRleXVwLTNiVVlndHpiSjRmWldMQVpRLTYwWWtTY09EQzlVUHZCMEhZdnB2b2RkMDdnZw",
+      "title": "Kowsalya Narenthiran Summoned Before Privileges Committee On January 5",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-26T19:15:52.121870+05:30"
+    },
+    {
+      "url_hash": "3a6890e2bc2a30c0",
+      "url": "https://hiru.lk/G4NBnr",
+      "title": "අමෙරිකාවේ ග්‍රීන් කාඩ් නීතිවලට 2027දී ප්‍රධාන වෙනස්කම් රැසක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T19:16:34.235789+05:30",
+      "card_headline": "2027දී අමෙරිකාවේ Green Card නීතිවලට ප්‍රධාන වෙනස්කම් රැසක් සිදු කෙරේ"
     }
   ]
 }
