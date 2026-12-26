@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "baeb56cd93515be7",
-      "url": "https://www.newswire.lk/2026/12/19/health-officer-dies-of-electrocution-during-dengue-inspection-in-kalmunai",
-      "title": "Health officer dies of electrocution during dengue inspection in Kalmunai",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T09:18:14.997728+05:30",
-      "card_headline": "කල්මුණේ ඩෙංගු මර්දන මෙහෙයුමකදී අධිවෝල්ටීයතා රැහැනක ගැටී සෞඛ්‍ය නිලධාරියෙක් ජීවිතක්ෂයට"
-    },
-    {
-      "url_hash": "6e0e36be660eebe3",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oektLcVJXczYyR2UwWGtmSDJQVktpVDlKLWdleV9FWm1XUGhXVElkbkEwaTlidEtzTU5ZY2F3bldGdFZGVjZB",
-      "title": "Sri Lanka and Russia explore closer parliamentary ties and political cooperation",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-19T09:31:27.326744+05:30"
-    },
-    {
       "url_hash": "e2ee0d4c40b51f02",
       "url": "https://www.newswire.lk/2026/12/19/43-year-old-dies-in-house-fire-in-kochchikade",
       "title": "43-year-old dies in house fire in Kochchikade",
@@ -11016,6 +11001,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T19:16:34.235789+05:30",
       "card_headline": "2027දී අමෙරිකාවේ Green Card නීතිවලට ප්‍රධාන වෙනස්කම් රැසක් සිදු කෙරේ"
+    },
+    {
+      "url_hash": "c325d5b5412df9e4",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-26T19:31:15.872955+05:30"
+    },
+    {
+      "url_hash": "5c04aa84656d3da7",
+      "url": "https://hiru.lk/yVvR8T",
+      "title": "Facebook හරහා මුදල් උපයන්න සහ AI තාක්ෂණය ඉගෙන ගන්න ගංගාරාමයෙන් නොමිලේ වැඩමුළුවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T19:31:15.884874+05:30"
     }
   ]
 }
