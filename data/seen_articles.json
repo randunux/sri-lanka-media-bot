@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "64e892d505260ed8",
-      "url": "http://island.lk/renewable-energy-road-map-puts-billions-in-savings-and-investment-opportunities-in-focus",
-      "title": "Renewable energy road map puts billions in savings and investment opportunities in focus",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T06:16:07.509594+05:30"
-    },
-    {
-      "url_hash": "f531945d12bbdcfd",
-      "url": "http://island.lk/former-mp-buddhika-pathirana-further-remanded-over-rs-300m-co-op-bank-fraud",
-      "title": "Former MP Buddhika Pathirana further remanded over Rs. 300m co-op bank fraud",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T06:16:22.911541+05:30",
-      "card_headline": "රුපියල් මිලියන 300ක බැ වංචාවක්: හිටපු මන්ත්‍රී බුද්ධික පතිරණ තවදුරටත් රක්ෂිත බන්ධනාගාරයට"
-    },
-    {
-      "url_hash": "608bf4365a229b2e",
-      "url": "https://www.newswire.lk/2026/12/18/gmoa-meeting-president-explains-constraints-on-increasing-doctors-allowances",
-      "title": "GMOA meeting: President explains constraints on increasing doctors’ allowances",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T06:16:25.404930+05:30"
-    },
-    {
       "url_hash": "7fd616bdc8d4f788",
       "url": "https://www.newswire.lk/2026/12/18/vehicle-prices-and-taxes-deputy-finance-minister-reveals-govts-position",
       "title": "Vehicle prices and taxes: Deputy Finance Minister reveals Govt’s position",
@@ -11021,6 +10999,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T14:01:30.504776+05:30",
       "card_headline": "\"Vitz කාර් නොදී දෙන්නේ විල්බැරෝවක්\" — මාලිමා මන්ත්‍රී ලාල් කියයි"
+    },
+    {
+      "url_hash": "57682c4e08483e8c",
+      "url": "https://www.newswire.lk/2026/12/26/sheikh-hasina-plans-to-return-to-bangladesh-on-monday-report",
+      "title": "Sheikh Hasina plans to return to Bangladesh on Monday – Report",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T14:15:46.229291+05:30"
+    },
+    {
+      "url_hash": "14ecabd5c187d8e7",
+      "url": "https://hiru.lk/c3G4Dv",
+      "title": "ඉන්දියාව සහ ලංකාව අතර පාලම ගැන මනෝ අපේක්ෂාවෙන්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T14:15:46.243333+05:30"
+    },
+    {
+      "url_hash": "852bf8111c1c068f",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-26T14:16:34.061582+05:30",
+      "card_headline": "Boko Haram ත්‍රස්ත ප්‍රහාරයකින් Niger සීමාවේදී Chad සෙබළුන් 56ක් මරුට"
     }
   ]
 }
