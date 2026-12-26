@@ -1,65 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e2ee0d4c40b51f02",
-      "url": "https://www.newswire.lk/2026/12/19/43-year-old-dies-in-house-fire-in-kochchikade",
-      "title": "43-year-old dies in house fire in Kochchikade",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T09:31:43.473673+05:30",
-      "card_headline": "කොච්චිකඩේ කුරුඳුවත්ත ප්‍රදේශයේ නිවෙසක හදිසි ගින්නකින් 43 හැවිරිදි පුද්ගලයෙක් ජීවිතක්ෂයට"
-    },
-    {
-      "url_hash": "0e972f736d9c5dee",
-      "url": "https://www.newswire.lk/2026/12/19/navy-seizes-suspected-drug-smuggling-trawler-off-dondra",
-      "title": "Navy seizes suspected drug smuggling trawler off Dondra",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T09:31:45.035055+05:30"
-    },
-    {
-      "url_hash": "5ad8444f27e97b78",
-      "url": "https://www.newswire.lk/2026/12/19/british-naval-auxiliary-ship-rfa-lyme-bay-departs-sri-lanka",
-      "title": "British naval auxiliary ship RFA Lyme Bay departs Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T09:46:31.984713+05:30"
-    },
-    {
-      "url_hash": "27034e014eb2475c",
-      "url": "http://island.lk/slaf-celebrate-christmas-2026-with-a-night-of-carols-love-and-togetherness",
-      "title": "SLAF celebrate Christmas 2026 with a night of Carols, Love and togetherness",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T09:46:32.010385+05:30"
-    },
-    {
-      "url_hash": "c2107ca730e00469",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-19T09:46:32.050564+05:30"
-    },
-    {
-      "url_hash": "cfdefadc9721de3e",
-      "url": "https://hiru.lk/yNJW6F",
-      "title": "ABBA ගීත මිහිර සමග 'The Super Swede' සහ 'Baccara' එක්වන 'Gold FM 70s Show' අද හැව්ලොක් ක්‍රීඩාංගණයේදී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T09:46:32.092545+05:30"
-    },
-    {
-      "url_hash": "d207d9a2e1281d81",
-      "url": "https://www.newswire.lk/2026/12/19/two-arrested-for-posing-as-police-officers-and-robbing-woman-in-uhana",
-      "title": "Two arrested for posing as police officers and robbing woman in Uhana",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T09:46:57.463272+05:30",
-      "card_headline": "උනහේදී පොලිස් නිලධාරීන් ලෙස පෙනී සිටි සැකකරුවන් දෙදෙනෙක් රන් මාලයක් සමඟ අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "67e286ca5397c5eb",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-19T09:47:09.470939+05:30",
-      "card_headline": "කලාපීය ආරක්ෂක අර්බුදය හමුවේ ජපානය ආරක්ෂක වියදම් ඩොලර් බිලියන 321 දක්වා ඉහළ නංවයි"
-    },
-    {
       "url_hash": "598640d83a98a65b",
       "url": "https://hiru.lk/Y5Yyhf",
       "title": "බ්‍රිතාන්‍යයේ ‘RFA LYME BAY’ නෞකාව දිවයිනෙන් පිටත්ව යයි",
@@ -11015,6 +10956,66 @@
       "title": "Facebook හරහා මුදල් උපයන්න සහ AI තාක්ෂණය ඉගෙන ගන්න ගංගාරාමයෙන් නොමිලේ වැඩමුළුවක්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T19:31:15.884874+05:30"
+    },
+    {
+      "url_hash": "5e1cb76f56765d60",
+      "url": "http://island.lk/ebola-death-toll-surpasses-7000-in-dr-congo",
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T19:45:50.420492+05:30"
+    },
+    {
+      "url_hash": "2ad69169fbb5db17",
+      "url": "https://www.cricinfo.com/ci/content/story/1568382.html",
+      "title": "Sri Lanka seek to fix power game as India chase another milestone",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-26T19:45:50.436531+05:30"
+    },
+    {
+      "url_hash": "33c1e7134722dac4",
+      "url": "http://island.lk/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T19:45:50.452031+05:30"
+    },
+    {
+      "url_hash": "260881ce5e8f83ee",
+      "url": "http://island.lk/jamieson-matches-hadlee-with-100th-wicket-but-rain-spoils-boxing-day",
+      "title": "Jamieson matches Hadlee with 100th wicket but rain spoils Boxing Day",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T19:45:50.466971+05:30"
+    },
+    {
+      "url_hash": "33de1db0592daa97",
+      "url": "https://www.newswire.lk/2026/12/26/police-rescue-man-after-jumping-into-sea-at-galle-face-green",
+      "title": "Police rescue man after jumping into sea at Galle Face Green",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T19:46:26.843501+05:30",
+      "card_headline": "Galle Face Green මුහුදට පැන්න පුද්ගලයා බේරාගැනීමේදී පොලිස් නිලධාරීන් 2කට තුවාල"
+    },
+    {
+      "url_hash": "5b8c5e3ec85f077c",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-26T19:46:55.261076+05:30",
+      "card_headline": "මිසයිලයක් බිම හෙළීමෙන් පසු Finland ගුවන් සීමාව රුසියානු යානයක් නැවත උල්ලංඝනය කරයි"
+    },
+    {
+      "url_hash": "abf4905a65f060ca",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHU0dW5VWmxJS1dBS3Q0OGRFRnFielpDZllHQVkwWFQ3TnJRY2JaZmVYaThQSTc5UE8wTk9oY3lJZDlvX19HeEhiUEdteFpvc3hINHNNdnJNVGt0eW9TMkszTGcwR3luajQ0enFtd0NWcVVLR1dkdU9wa2JCVzBQZEt1aWcyZHhQQzR2N2ZTMU5hM2Z5OXBCNjJELVF2RWRVTHFObkV1TmtCdHV6WlpFYWJjX1ZsOFnSAcQBQVVfeXFMTWY4amp4LW1TYU5LMXJWYmxaRERob19LcTRSRGVVNWtIMlBsTmRITEZfRlQ2MFQydE9PeTdvSWI0cEQyLTAtbnJieXI1UzJCMVZRWUlTVDB1cmVDaHotenJadUNMRjlTVFZNMTZTa0l4TFBxRHUtRTBMWTlOWlJ0bE1DMmN4VHMyRE1KMEJ6RV9xVExvY0EtWmlDQlViQUZjZy15MWo3OXNId0FpYnRZMmRqc3pSUkxRclZpejI2LXVvWENpRw",
+      "title": "Vice-President reiterates India's commitment to the welfare of Sri Lankan Tamils",
+      "source_name": "DT Next",
+      "seen_at": "2026-12-26T19:47:47.466033+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ දෙමළ ජනතාවගේ සුබසාධනය වෙනුවෙන් ඉන්දියාවේ කැපවීම උපරිමයෙන් ඉටු කරන බව උප ජනාධිපති පවසයි"
+    },
+    {
+      "url_hash": "d66c46134e4d0177",
+      "url": "https://www.newswire.lk/2026/12/26/maldives-clarifies-christmas-celebrations-can-continue-at-tourist-resorts",
+      "title": "Maldives clarifies Christmas celebrations can continue at tourist resorts",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T19:51:53.136911+05:30",
+      "card_headline": "මාලදිවයිනේ සංචාරක නිකේතනවල නත්තල් සැමරුම් සුපුරුදු පරිදි පැවැත්වීමට අවසර දෙයි"
     }
   ]
 }
