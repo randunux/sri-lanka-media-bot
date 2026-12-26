@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "485d87cf0d38fa11",
-      "url": "https://dailynews.lk/2026/12/19/sports/1058131/sri-lanka-and-india-brace-for-decisive-odi-series-showdown",
-      "title": "Sri Lanka and India brace for decisive ODI series showdown",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T02:01:03.878801+05:30"
-    },
-    {
-      "url_hash": "7f851b3c1d3156c7",
-      "url": "https://dailynews.lk/2026/12/19/sports/1058130/umayangana-danodya-chamodhi-rescue-sri-lanka-against-pakistan",
-      "title": "Umayangana, Danodya, Chamodhi rescue Sri Lanka against Pakistan",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T02:01:03.897001+05:30"
-    },
-    {
-      "url_hash": "08eb755cadf51806",
-      "url": "https://www.newswire.lk/2026/12/18/indian-navy-joins-sri-lanka-navy-in-galle-face-beach-clean-up",
-      "title": "Indian Navy joins Sri Lanka Navy in Galle Face beach clean-up",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T02:01:03.915088+05:30"
-    },
-    {
-      "url_hash": "4c3e802c78b59c00",
-      "url": "https://dailynews.lk/2026/12/19/sports/1058139/hettiarachchis-five-wicket-haul-sends-st-sebastians-tumbling-for-73",
-      "title": "Hettiarachchi’s five-wicket haul sends St. Sebastian’s tumbling for 73",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T02:01:03.933237+05:30"
-    },
-    {
       "url_hash": "2c6ebd643b04d065",
       "url": "https://dailynews.lk/2026/12/19/sports/1058141/sri-lanka-bid-for-asian-rugby-supremacy-today",
       "title": "Sri Lanka bid for Asian Rugby supremacy today",
@@ -11016,6 +10988,35 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-26T12:01:14.681703+05:30",
       "card_headline": "රත්මලාන ගුවන්තොටුපළ ධාවන පථය අලුත්වැඩියාවට රුපියල් බිලියන 6ක දැවැන්ත ප්‍රතිපාදන අවශ්‍යයි"
+    },
+    {
+      "url_hash": "3421cddf3819ba01",
+      "url": "https://www.newswire.lk/2026/12/26/sri-lanka-navy-rescues-elephant-struggling-at-sea-off-kirinda",
+      "title": "Sri Lanka Navy rescues elephant struggling at sea off Kirinda",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T12:15:48.184386+05:30"
+    },
+    {
+      "url_hash": "3dfa3e16c41dc5cd",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aRkZQTmhlLUNFN2ZBLXNwdW53VHlPM09GekZMdktXc0pfMnp3MjhwOW5IeXhjdnlnd3MwRF9xZUZwb3dHQkJUV2V3",
+      "title": "Leo Burnett awarded ‘Sri Lanka’s Creative Agency of the Year for 2020’ by Campaign Brief Asia",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-26T12:15:48.194963+05:30"
+    },
+    {
+      "url_hash": "8a3c2d4d2d288954",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE52UXdFb2pIQkE4YkM3R2h3M1IzTm5mdGlWZmNIZDNPLUNoM2NwdzJyZjh6OG9sZjdqb01Zd1Npa2xmYXh5Unpn",
+      "title": "Navy personnel rescue elephant from drowning in Kirinda",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T12:15:48.205433+05:30"
+    },
+    {
+      "url_hash": "705bb006a637a276",
+      "url": "https://hiru.lk/dNsxm2",
+      "title": "ඉහළ කොත්මලේ සහ මොරගහකන්ද ජලාශවල වාන් දොරටු විවෘත කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T12:16:02.883545+05:30",
+      "card_headline": "ජල මට්ටම ඉහළ යාම නිසා ඉහළ කොත්මලේ සහ මොරගහකන්ද ජලාශවල වාන් දොරටු විවෘත කෙරේ"
     }
   ]
 }
