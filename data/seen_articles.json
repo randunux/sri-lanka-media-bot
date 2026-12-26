@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d4e854495a81b8e0",
-      "url": "https://hiru.lk/mj9dSP",
-      "title": "කළු මුහුදේ රුමේනියාවට අයත් සීමාව ආසන්නයේදී වෙළෙඳ නෞකා තුනකට ප්‍රහාර",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T10:01:09.959276+05:30"
-    },
-    {
-      "url_hash": "5719915e3f9786cf",
-      "url": "https://www.newswire.lk/2026/12/19/many-government-ministers-unprepared-when-speaking-to-media-mahinda-deshapriya",
-      "title": "Many government ministers unprepared when speaking to media – Mahinda Deshapriya",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T10:01:23.986006+05:30",
-      "card_headline": "මාධ්‍ය හමුවේ අමාත්‍යවරුන්ගේ සුදුසුකම් හා සූදානම මදි — මහින්ද දේශප්‍රියගෙන් දැඩි විවේචනයක්"
-    },
-    {
       "url_hash": "357745bee4975299",
       "url": "https://hiru.lk/VzN5hT",
       "title": "ප්‍රදේශ කිහිපයක වායු ගුණත්වය තවදුරටත් පහළට",
@@ -11018,6 +11003,22 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-26T20:31:51.489259+05:30",
       "card_headline": "යෝජිත විදුලි ගාස්තු සංශෝධනය ලබන සතියේදී PUCSL සමාලෝචනයට"
+    },
+    {
+      "url_hash": "bbe2d2aa67569a82",
+      "url": "https://hiru.lk/VcfCY8",
+      "title": "අඹේපුස්ස - මීරිගම අතර දුම්රියක් පීලි පනී : දුම්රිය ධාවනය එක් මාර්ගයකට සීමා වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T21:01:27.747854+05:30",
+      "card_headline": "අඹේපුස්ස සහ මීරිගම අතර දුම්රියක් පීලි පැනීමෙන් ධාවනය එක් මාර්ගයකට සීමාවේ"
+    },
+    {
+      "url_hash": "be5ab0e335e12f40",
+      "url": "https://www.newswire.lk/2026/12/26/stf-arrests-man-with-500-narcotic-pills-in-kalubowila",
+      "title": "STF arrests man with 500 narcotic pills in Kalubowila",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T21:01:44.284534+05:30",
+      "card_headline": "කළුබෝවිල ප්‍රදේශයේදී මත්පෙති 500ක් සමඟ 34 හැවිරිදි සැකකරුවෙකු එස්.ටී.එෆ්. අත්අඩංගුවට"
     }
   ]
 }
