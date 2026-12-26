@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9f816b3ae4f15a41",
-      "url": "http://island.lk/solar-power-curtailment-hits-producers",
-      "title": "Solar power curtailment hits producers",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T06:17:33.391753+05:30",
-      "card_headline": "ජාතික ජාලයට සූර්ය බලශක්තිය සීමා කිරීම නිසා නිෂ්පාදකයින් දැඩි මූලික අර්බුදයක"
-    },
-    {
-      "url_hash": "0e0caf455c53c11f",
-      "url": "https://www.newswire.lk/2026/12/18/itak-presses-eu-in-brussels-over-gsp-and-security-laws",
-      "title": "ITAK presses EU in Brussels over GSP+ and security laws",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T06:17:45.996502+05:30",
-      "card_headline": "GSP+ සහ නව ආරක්ෂක නීති ගැන බ්‍රසල්ස් නුවරදී යුරෝපා සංගමය දැනුවත් කළ ITAK නියෝජිතයෝ"
-    },
-    {
-      "url_hash": "8e4422b8333d4464",
-      "url": "https://www.newswire.lk/2026/12/19/gce-a-l-results-2026-doenets-lk-department-of-examination-2",
-      "title": "GCE A/L Results 2026 – Doenets.lk Department of Examination",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T06:17:57.422443+05:30",
-      "card_headline": "මෙම මස 2026 A/L ප්‍රතිඵල නිකුත් කරන බව විභාග දෙපාර්තමේන්තුව කියයි"
-    },
-    {
       "url_hash": "9621c5e008011ff5",
       "url": "https://dailynews.lk/2026/12/19/breaking-news/1058227/ven-omalpe-sobitha-thera-appointed-anunayake",
       "title": "Ven.Omalpe Sobitha Thera appointed Anunayake",
@@ -11019,6 +10995,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T14:32:10.870954+05:30",
       "card_headline": "නුගේගොඩ සුවඳ විලවුන් හලකට නඩු: උත්සව සමයේ Sale ගැන දැඩි අවධානයක්"
+    },
+    {
+      "url_hash": "a1aaecc73fa3c2a6",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEVSdURha25tZ2VoTFJkeDFFZVlkMDhWTzFFenlzUURlTVJPTlRnTnZSQkV5UGxLXy1zT1YtMmN2Z0N2LVVaMUhrT0RSMnZMYnNWRUdyMEFkZkJWRkZ3XzNqTmUxaXRlbnprZXgwazdHRGF5MUVGUnRVc20wWVpwUHJnTDU1YmVqWVVDRkxvWG02cTRWT3VIZzZuUktQY2wx",
+      "title": "District Results - Ratnapura",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T14:45:56.479404+05:30"
+    },
+    {
+      "url_hash": "a00dfcfb97195d3d",
+      "url": "https://www.newswire.lk/2026/12/26/a-season-of-celebration-awaits-on-sri-lankas-southern-coast-with-yazu-at-the-beachs-festive-lineup",
+      "title": "A Season of Celebration Awaits on Sri Lanka’s Southern Coast with Yazu at the Beach’s Festive Lineup",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T14:45:56.496579+05:30"
+    },
+    {
+      "url_hash": "fe12a025b59b8d9b",
+      "url": "https://hiru.lk/5x5zkP",
+      "title": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ ඉහළ තනතුරු රැසක වෙනස්කම් සිදු කිරීමට පරිවර්තන කමිටුවේ අවධානය",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T14:47:03.043335+05:30",
+      "card_headline": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ ඉහළ තනතුරු රැසක් වෙනස් කිරීමට පරිවර්තන කමිටුව සැරසෙයි"
     }
   ]
 }
