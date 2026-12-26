@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f404ee9e75535918",
-      "url": "http://island.lk/rainy-weather-to-continue-as-low-pressure-disturbance-affects-sri-lanka",
-      "title": "Rainy weather to continue as low-pressure disturbance affects Sri Lanka",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T08:31:12.484963+05:30",
-      "card_headline": "දක්ෂිණ ධ්‍රැවයට ස්කී කළ පළමු ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසයට"
-    },
-    {
       "url_hash": "4c1b03b2686e4ef0",
       "url": "http://island.lk/twenty-three-foreign-crew-rescued-from-fire-hit-tanker-south-of-lanka",
       "title": "Twenty-three foreign crew rescued from fire-hit tanker south of Lanka",
@@ -11019,6 +11011,14 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-26T17:01:49.432458+05:30",
       "card_headline": "නොගත් වාහන අංක තහඩු ලක්ෂයකට ජනවාරි 31 අවසන් දිනය DMTයෙන් දැනුම්දෙයි"
+    },
+    {
+      "url_hash": "99e2d4589dea21f6",
+      "url": "https://dailynews.lk/2026/12/26/local/1059351/death-toll-in-congos-ebola-outbreak-surpasses-7000-people",
+      "title": "Death toll in Congo’s Ebola outbreak surpasses 7000 people",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-26T17:19:39.191475+05:30",
+      "card_headline": "කොංගෝවේ මාරාන්තික Ebola ව්‍යාප්තියෙන් මරණ 7,000 ඉක්මවයි: තහවුරු කළ රෝගීන් සංඛ්‍යාව 13,946ක්"
     }
   ]
 }
