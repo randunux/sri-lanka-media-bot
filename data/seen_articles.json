@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4c1b03b2686e4ef0",
-      "url": "http://island.lk/twenty-three-foreign-crew-rescued-from-fire-hit-tanker-south-of-lanka",
-      "title": "Twenty-three foreign crew rescued from fire-hit tanker south of Lanka",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T08:31:22.087716+05:30",
-      "card_headline": "දෙවුන්දරට ඔබ්බෙන් මුහුදේ ගින්නට හසු වූ නෞකාවේ විදේශීය නැවියන් 23ක් නිරුපද්‍රිතව බේරා ගනියයි"
-    },
-    {
-      "url_hash": "d8459d97874874e2",
-      "url": "http://island.lk/police-warn-of-legal-action-over-obscene-social-media-content",
-      "title": "Police warn of legal action over obscene social media content",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T08:32:17.030007+05:30",
-      "card_headline": "අසභ්‍ය සමාජ මාධ්‍ය අන්තර්ගතයන්ට එරෙහි පොලිස් නීතිමය අවවාදය සම්බන්ධයෙන් නීතිඥයන්ගෙන් මත ගැටුමක්"
-    },
-    {
-      "url_hash": "92d42cd3dae38090",
-      "url": "https://hiru.lk/Y1tN7h",
-      "title": "බේරුවල හෙට්ටිමුල්ලේදී මාරක රිය අනතුරක්: 19 හැවිරිදි තරුණයෙකු මරුට - අයෙකු දැඩි සත්කාර ඒකකයේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T08:46:23.109812+05:30"
-    },
-    {
       "url_hash": "3056ff50d231b4ff",
       "url": "http://island.lk/jsc-orders-courts-to-use-e-courts-case-management-system",
       "title": "JSC orders courts to use e-Courts case management system",
@@ -11019,6 +10996,28 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-26T17:19:39.191475+05:30",
       "card_headline": "කොංගෝවේ මාරාන්තික Ebola ව්‍යාප්තියෙන් මරණ 7,000 ඉක්මවයි: තහවුරු කළ රෝගීන් සංඛ්‍යාව 13,946ක්"
+    },
+    {
+      "url_hash": "330e51f8640759f8",
+      "url": "https://hiru.lk/0ZMzjM",
+      "title": "විරෝධතා මැද ෂාරුක් ඛාන්ගේ ‘King’ චිත්‍රපටයේ දර්ශනයක් ඉවත් කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T17:30:48.946765+05:30"
+    },
+    {
+      "url_hash": "ef862a52e60fd35c",
+      "url": "https://hiru.lk/KsN5XP",
+      "title": "“හිස්තැන් මකන්න ලක්ෂයක් රාජ්‍ය සේවයට ගන්නවා” - නි. ඇමති නාමල් කරුණාරත්න",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T17:31:25.213453+05:30",
+      "card_headline": "රාජ්‍ය සේවයේ හිස්තැන් පිරවීමට ලක්ෂයක පිරිසක් බඳවා ගන්නා බව නියෝජ්‍ය ඇමති නාමල් කියයි"
+    },
+    {
+      "url_hash": "cd4f48bbb0454716",
+      "url": "https://www.newswire.lk/2026/12/26/sri-lanka-to-raise-northern-fishermens-concerns-at-january-talks-with-india",
+      "title": "Sri Lanka to raise Northern fishermen’s concerns at January talks with India",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T17:37:45.878555+05:30"
     }
   ]
 }
