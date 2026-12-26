@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4cb1b4ee3a17eaa0",
-      "url": "https://hiru.lk/sWLF0L",
-      "title": "අන්තර්ජාල ආරක්ෂණ නීතියට එරෙහි මෙටා සමාගමේ නීතිමය අභියෝගය ලන්ඩන් මහාධිකරණය ප්‍රතික්ෂේප කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T08:47:31.325008+05:30",
-      "card_headline": "අන්තර්ජාල ආරක්ෂණ නීතියට එරෙහි මෙටා සමාගමේ අභියෝගය ලන්ඩන් මහාධිකරණය ප්‍රතික්ෂේප කරයි"
-    },
-    {
       "url_hash": "f76447edce4aef3d",
       "url": "http://island.lk/barely-38-of-2026-capital-budget-spent-so-far",
       "title": "Barely 38% of 2026 capital budget spent so far",
@@ -11017,6 +11009,13 @@
       "title": "German social media star Younes Zarou visits Sri Lanka",
       "source_name": "Sri Lanka Mirror",
       "seen_at": "2026-12-26T18:00:41.843733+05:30"
+    },
+    {
+      "url_hash": "1f836514c265cdc9",
+      "url": "https://www.newswire.lk/business/redcat-set-to-launch-islandwide-next-day-delivery-service-in-sri-lanka-this-february-opens-franchise-opportunities-for-entrepreneurs-nationwide",
+      "title": "RedCat set to launch islandwide next-day delivery service in Sri Lanka this February – Opens Franchise Opportunities for Entrepreneurs Nationwide",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T18:15:49.445480+05:30"
     }
   ]
 }
