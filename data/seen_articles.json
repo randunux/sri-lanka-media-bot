@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2c6ebd643b04d065",
-      "url": "https://dailynews.lk/2026/12/19/sports/1058141/sri-lanka-bid-for-asian-rugby-supremacy-today",
-      "title": "Sri Lanka bid for Asian Rugby supremacy today",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T02:01:03.951410+05:30"
-    },
-    {
-      "url_hash": "9fae5db4975f0634",
-      "url": "https://www.newswire.lk/2026/12/18/government-hospitals-to-serve-only-no-added-sugar-yoghurt-under-new-health-initiative",
-      "title": "Government hospitals to serve only no-added-sugar yoghurt under new health initiative",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T02:01:03.969986+05:30"
-    },
-    {
       "url_hash": "b14360d15a0e62ea",
       "url": "https://dailynews.lk/2026/12/19/sports/1058145/sl-australia-second-womens-odi-ends-in-no-result",
       "title": "SL-Australia second Women’s ODI ends in no result",
@@ -11017,6 +11003,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T12:16:02.883545+05:30",
       "card_headline": "ජල මට්ටම ඉහළ යාම නිසා ඉහළ කොත්මලේ සහ මොරගහකන්ද ජලාශවල වාන් දොරටු විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "d057d621367d76cb",
+      "url": "https://hiru.lk/1zhDWt",
+      "title": "පාකිස්තානයේ අල් ජසීරා කාර්යාලය වසා දැමීමට පියවරක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T12:30:54.560150+05:30"
+    },
+    {
+      "url_hash": "4da9378720288308",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwd1R5VmU3QWt1U0Y2YkU5ME9iNURZWU9LbW9NeEtkV3RWUnEycFhLZkgwOWcxdC1fbS04aXplU1lnbGhSd2lR",
+      "title": "Navy seizes 1,200 illegally possessed medicinal tablets in Pulmudai",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T12:36:44.731136+05:30",
+      "card_headline": "පුල්මුඩේ නාවික හමුදා මෙහෙයුමකින් නීතිවිරෝධී ඖෂධ පෙති 1,200ක් භාරයට"
     }
   ]
 }
