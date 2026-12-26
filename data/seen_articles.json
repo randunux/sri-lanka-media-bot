@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "598640d83a98a65b",
-      "url": "https://hiru.lk/Y5Yyhf",
-      "title": "බ්‍රිතාන්‍යයේ ‘RFA LYME BAY’ නෞකාව දිවයිනෙන් පිටත්ව යයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T10:01:09.934107+05:30"
-    },
-    {
       "url_hash": "0b9958d85845a243",
       "url": "https://www.newswire.lk/business/hbo-max-launches-on-dialog-play-expanding-access-to-world-class-entertainment",
       "title": "HBO Max Launches on Dialog Play, Expanding Access to World-Class Entertainment",
@@ -11016,6 +11009,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-26T19:51:53.136911+05:30",
       "card_headline": "මාලදිවයිනේ සංචාරක නිකේතනවල නත්තල් සැමරුම් සුපුරුදු පරිදි පැවැත්වීමට අවසර දෙයි"
+    },
+    {
+      "url_hash": "1f60a23cf0fc0490",
+      "url": "https://hiru.lk/f47Q9m",
+      "title": "ඔලිම්පික් යන්න ශ්‍රී ලංකා ක්‍රිකට් කණ්ඩායමට තවත් අවස්ථාවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T20:01:23.648228+05:30",
+      "card_headline": "ඔලිම්පික් වෙත පිවිසීමට ශ්‍රී ලංකා ක්‍රිකට් කණ්ඩායමට තවත් සුදුසුකම් ලැබීමේ අවස්ථාවක්"
     }
   ]
 }
