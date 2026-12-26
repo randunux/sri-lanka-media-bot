@@ -1,111 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b209ad8708d64896",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR092N0hBUVU0U2UyOWs2SkN1cGxVZUlMRGxtMFUtM1JRRktKdkprREUtTk0wcDNRUTM2MG53MmxHWlkwNm12YlM3a21lR0tpN0JoM2hBZE96dGZLYWpZY0o4TEtNMWhUSlFFOTRLM2EwSkktQjYwS2VpZHRwaGhka3pVQ2NZMjRzUkh1MWxnY1g4NmhQalRKdm54cTF6eUJZNlE",
-      "title": "Diana Gamage gets one-year rigorous imprisonment - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-18T15:46:53.869959+05:30",
-      "card_headline": "හිටපු රාජ්‍ය අමාත්‍ය ඩයනා ගමගේට වසරක බරපතළ වැඩසහිත සිරදඬුවමක්"
-    },
-    {
-      "url_hash": "21a7f151134c1a87",
-      "url": "https://hiru.lk/Yt8Sp5",
-      "title": "ගංවතුරෙන් හානිවුණ කුඹුරු හෙක්ටයාරයකට  ලක්ෂයක වන්දියක් දෙනවා - ඇමති ලාල්කාන්ත",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T15:49:02.664637+05:30",
-      "card_headline": "ගංවතුරෙන් හානිවූ කුඹුරු හෙක්ටයාරයකට රුපියල් ලක්ෂයක වන්දියක් දෙන බව ඇමති කියයි"
-    },
-    {
-      "url_hash": "f01fac09490645df",
-      "url": "https://www.newswire.lk/2026/12/18/10000-of-sri-lankas-68000-police-officers-on-desk-duty-due-to-medical-reasons-president-reveals",
-      "title": "10,000 of Sri Lanka’s 68,000 police officers on desk duty due to medical reasons, President reveals",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T15:52:53.205706+05:30",
-      "card_headline": "පොලිසියේ 68,000න් 10,000ක් සෞඛ්‍ය හේතු මත මේස රාජකාරිවල බව ජනපති කියයි"
-    },
-    {
-      "url_hash": "2bdfc07cb65b28eb",
-      "url": "https://www.newswire.lk/2026/12/18/atmospheric-disturbance-located-southeast-of-sri-lanka-weather-update",
-      "title": "Atmospheric disturbance located southeast of Sri Lanka : Weather update",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T15:52:58.865100+05:30"
-    },
-    {
-      "url_hash": "930d1333c4d06716",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS283WlQ3WVpmR3JwdUxjc2xNYVRodWhqVmNHRmsxSzcwVGpMYXViS1F3blhGclExQnZiUHlCTWRuU1FUckpRSDZiWkw2cFVEMnIwMHNrTmlER01Eel95SkxvWWNuTHFtNkdxOVp1ZHpZQzMyVVI1VXJpeG1rZ1VDUDdaRjdWYkhnNDFlUnFHRzZnU2UwUEN4aFJYU3FyU2RQQ0J1elFha2dIYmphb3hvTHg0YVNDZnZF",
-      "title": "Chairperson’s Speech Best Corporate Citizen Sustainability Award 2026",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-18T16:07:42.910097+05:30"
-    },
-    {
-      "url_hash": "e886752c57ed6ddf",
-      "url": "https://hiru.lk/ksyJL0",
-      "title": "එයාර් බස් ගනුදෙනුවට අදාළ නඩුවේ නාමල් පමණක් සිටියදී සෙසු විත්තිකරුවන් නොමැතිව විභාග කිරීමට මහාධිකරණයෙන් අවසර",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T16:07:42.929096+05:30"
-    },
-    {
-      "url_hash": "e1f79fd234f2bf6c",
-      "url": "https://www.newswire.lk/2026/12/18/iran-sri-lanka-friendship-association-launched-in-colombo",
-      "title": "Iran-Sri Lanka Friendship Association launched in Colombo",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T16:07:42.947629+05:30"
-    },
-    {
-      "url_hash": "4f95714994ea2687",
-      "url": "https://hiru.lk/y6PfbZ",
-      "title": "දඹුල්ල ක්‍රීඩාංගණයේදී රෝගාතුර වූ සේවකයාගේ තත්ත්වය බරපතල නෑ : හෙට මහනුවර ජාතික රෝහලට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T16:07:42.966363+05:30"
-    },
-    {
-      "url_hash": "d75709c402f41796",
-      "url": "https://www.newswire.lk/2026/12/18/colombo-festive-season-police-issue-parking-advisory-for-motorists",
-      "title": "Colombo festive season: Police issue parking advisory for motorists",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T16:08:09.984619+05:30",
-      "card_headline": "උත්සව සමයේ කොළඹට එන රියදුරන්ට විශේෂ රථගාල් 9ක් පොලිසියෙන් නම් කෙරේ"
-    },
-    {
-      "url_hash": "fc4bf6227b898714",
-      "url": "https://www.newswire.lk/2026/12/18/pm-calls-for-evidence-based-strategy-to-protect-children-online",
-      "title": "PM calls for evidence-based strategy to protect children online",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T16:09:56.281884+05:30",
-      "card_headline": "දරුවන්ගේ අන්තර්ජාල ආරක්ෂාවට විද්‍යාත්මක ජාතික ප්‍රතිපත්තියක් සකසන බව අගමැතිනි කියයි"
-    },
-    {
-      "url_hash": "d0f03e0384e71aac",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0WkpwSEVfV3VqTm9taWJkV3o0TGZPbWxOajlpSzhHOUVERFQ1R3NVbGp3Z1F1ZUZlNWFzTWVMMDdtNWpkZEdZ",
-      "title": "Sri Lanka records over 2.2 million tourist arrivals so far in 2026",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T16:10:06.275941+05:30",
-      "card_headline": "ශ්‍රී ලංකාවට මේ වසරේ සංචාරක පැමිණීම් මිලියන 2.2ක් ඉක්මවා යයි"
-    },
-    {
-      "url_hash": "fd6e6e599ec0ff9c",
-      "url": "https://hiru.lk/a5L2w5",
-      "title": "කොටස් වෙළඳපොළේ අද සුළු පිම්මක් : සියලු කොටස් මිල දර්ශකය ඒකක 16.43කින් ඉහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T16:15:45.692172+05:30"
-    },
-    {
-      "url_hash": "03484a76392fdc80",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NZG1JenhTemxhaTI2aVpPNG5kVjgtOVVlNDZyeGRGcTlUaXN2Y0E2dUR1bmJUYUptWnlXc1JNSjZ3YjJYbVZF",
-      "title": "Airbus bribery case: Open warrants issued on Shamindra Rajapaksa & Priyanka Wijenayake",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T16:16:22.062239+05:30"
-    },
-    {
-      "url_hash": "9f2f8d408932ba47",
-      "url": "https://www.newswire.lk/2026/12/18/namals-bail-battle-inside-the-legal-arguments-that-failed-to-secure-his-release",
-      "title": "Namal’s bail battle: Inside the legal arguments that failed to secure his release",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T16:19:58.571752+05:30",
-      "card_headline": "නාමල් රාජපක්ෂගේ ඇප තර්ක ප්‍රතික්ෂේප වෙයි: දෙසැම්බර් 29 දක්වා යළි රක්ෂිත බන්ධනාගාරයට"
-    },
-    {
       "url_hash": "6b39de8005d06e8f",
       "url": "https://www.newswire.lk/2026/12/18/sri-lanka-explores-qr-based-lending-to-smes",
       "title": "Sri Lanka explores QR-based lending to SMEs",
@@ -10999,6 +10894,112 @@
       "title": "India says there is 'no provision' for Eelam Tamil refugees to become citizens",
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-26T05:00:51.842632+05:30"
+    },
+    {
+      "url_hash": "cc1fb9709b86d55a",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmF3VkZLWUl6QlJIUEx3RVNBOTVxNzRnLUcxcEs1VXRDbmdZLW40M21lNV9wOVRkZ1dZTlBSc3UwOFRRWlZsckhIejN0UmVaUFhwcnR4dWFOb2ZSN19tcUVBbGJqMDU4UnRWYlB4RmJuQlBYUEdBY0J5bDdPQzhLbkRVbzlwem5FeTlMUExFWXZGSUh2RVEwUFJXLW5yOVV0MTA4",
+      "title": "Cardinal Ranjith condemns calls to legalise abortion in Sri Lanka",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-26T06:00:43.177453+05:30"
+    },
+    {
+      "url_hash": "cf04ab60d56cba2f",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1hmc1dQZFZLeUhSaFJJRTZuMXVCNHBTRFpGT2MyNHFubXVNQnlfaERkZTdZbnZhSVl4a1pyRmxTcm9KOWw5UC1KY1FNWjBHem1MRGFpcW4wNG9pYk9iYjgtdGZSamphSG1JMlNqYzZYOWVDVXA3QlVyeENGTTRnbFBKZXpiS2M4alpnMktPNEZrQlR6anQxLXVzLTUtWGJoUUlpTXp3",
+      "title": "724 graduates recruited to strengthen government hospital services",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-26T06:00:43.190689+05:30"
+    },
+    {
+      "url_hash": "cb6252f1ee13ef12",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUV9aZTZua3JtWXp6XzNmU1VKUFNaZWd6YXhobUJLSHZHTmJDUVB4RGVZU2VGY1VLMmpublREb2NUN2UwbUlLRzBZN29kYjdoVzdyQnFWUEtjSF9aQkNJbkpPbzd3TzlYdV9iV0FuYTBXLS1RWWZpajZYNklIeW44a0x2N2xqMTMtNW9GdlFTeFlpNHZOc0JnT2pIT2R6MjlFSTZjZHRWWlZZZEpWR1dFY0lQTTU5R0w2dzJCRWVIWU51UQ",
+      "title": "Which religions are most closely associated with Sri Lanka’s Sinhalese and Tamil communities?",
+      "source_name": "Britannica",
+      "seen_at": "2026-12-26T06:00:43.203012+05:30"
+    },
+    {
+      "url_hash": "ae69010830f3fec7",
+      "url": "http://island.lk/cpsl-condemns-us-threats-against-cuba-calls-for-action",
+      "title": "CPSL condemns US threats against Cuba, calls for action",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T06:00:43.215730+05:30"
+    },
+    {
+      "url_hash": "118ba47c2abca8ba",
+      "url": "http://island.lk/us-backs-lankas-super-intelligence-rollout",
+      "title": "US backs Lanka’s Super Intelligence rollout",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T06:00:43.228554+05:30"
+    },
+    {
+      "url_hash": "87f47dc2ff9186fd",
+      "url": "http://island.lk/nce-honours-sri-lankas-export-champions-at-34th-export-awards-2026",
+      "title": "NCE honours Sri Lanka’s export champions at 34th Export Awards 2026",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T06:00:43.241004+05:30"
+    },
+    {
+      "url_hash": "86fddb21b8491401",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GZVBfanpVc0JpYnYwbmRxT3ZGa0Q4dVJmaEw0ZWtLOF9qRXB0UWY2UFVlbEV0ZTc2ZWNIM3AzTlE5TDhNbktn",
+      "title": "Advisory issued as heavy rainfall of around 100 mm expected in several areas",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T06:01:32.513053+05:30",
+      "card_headline": "දිවයිනේ ප්‍රදේශ කිහිපයකට මිලිමීටර් 100ක තද වැසි: කාලගුණ දෙපාර්තමේන්තුවෙන් අවවාදාත්මක නිවේදනයක්"
+    },
+    {
+      "url_hash": "1f4f246c2c099fc9",
+      "url": "http://island.lk/sri-lanka-awards-e6-418-million-coin-minting-contract-to-chinese-firm",
+      "title": "Sri Lanka awards €6.418 million coin minting contract to Chinese firm",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T06:02:08.392076+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ කාසි මිලියන 425ක් සෑදීමට චීන සමාගමකට මිලියන 6.4ක කොන්ත්‍රාත්තුවක්"
+    },
+    {
+      "url_hash": "feb0bf8cd6151883",
+      "url": "http://island.lk/unclaimed-vehicle-number-plates-face-destruction-after-jan-31",
+      "title": "Unclaimed vehicle number plates face destruction after Jan. 31",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T06:02:56.186446+05:30",
+      "card_headline": "වාහන අංක තහඩු ලක්ෂයක් ජනවාරි 31න් පසු විනාශ කිරීමට DMT සැරසෙයි"
+    },
+    {
+      "url_hash": "2bbef734789a6365",
+      "url": "http://island.lk/resumed-etca-talks-mark-inflection-point-in-india-sri-lanka-economic-ties-santosh-jha",
+      "title": "Resumed ETCA talks mark inflection point in India-Sri Lanka economic ties: Santosh Jha",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T06:04:09.451601+05:30",
+      "card_headline": "වසර දෙකහමාරකට පසු ETCA නිල සාකච්ඡා යළි ඇරඹීමට ඉන්දියාවත් ලංකාවත් එකඟවෙයි"
+    },
+    {
+      "url_hash": "ca406e61aec3cae7",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IYXlESy1acEtRaTJRdFVEZklHRGgyYWtJWEwwbXJ4LWhGSlVTMmtITVB3Y1J0NjhXZ0E4eU9IcllCSmZTdXNr",
+      "title": "85 prison inmates to receive presidential pardons for Christmas",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T06:05:21.057895+05:30",
+      "card_headline": "නත්තල් උත්සවය වෙනුවෙන් සිරකරුවන් 85 දෙනෙකුට ජනාධිපති පොදු සමාව"
+    },
+    {
+      "url_hash": "272a73fdf96c201c",
+      "url": "http://island.lk/foreign-appetite-for-sri-lankas-rupee-debt-cools-sharply-even-as-yields-creep-higher",
+      "title": "Foreign appetite for Sri Lanka’s rupee debt cools sharply even as yields creep higher",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T06:05:42.059633+05:30",
+      "card_headline": "ලංකාවේ රාජ්‍ය සුරැකුම්පත්වලට ලැබුණු විදෙස් ආයෝජන 66%කින් තියුණු ලෙස පහළට"
+    },
+    {
+      "url_hash": "6ddc5abdb83dc679",
+      "url": "http://island.lk/cea-to-raid-banned-polythene-sales-during-sri-pada-season",
+      "title": "CEA to raid banned polythene sales during Sri Pada season",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T06:06:04.051612+05:30",
+      "card_headline": "ශ්‍රී පාද වන්දනා සමයේ තහනම් පොලිතින් අලෙවි කරන වෙළෙඳසල් වැටලීමට CEA සැරසෙයි"
+    },
+    {
+      "url_hash": "ae13026def94f2cc",
+      "url": "http://island.lk/new-premises-opened-to-strengthen-sri-lankas-hydrographic-capabilities",
+      "title": "New premises opened to strengthen Sri Lanka’s hydrographic capabilities",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T06:07:15.361257+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ සමුද්‍රීය ආරක්ෂාවට නාවික හමුදා ජලමාපන මූලස්ථානය කොළඹදී විවෘත කෙරේ"
     }
   ]
 }
