@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "357745bee4975299",
-      "url": "https://hiru.lk/VzN5hT",
-      "title": "ප්‍රදේශ කිහිපයක වායු ගුණත්වය තවදුරටත් පහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T10:16:06.706835+05:30"
-    },
-    {
-      "url_hash": "5c3bd7d1255c9ffa",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWptcWNTdHdkUzZMVVFwdXJtbVF5emNoOTJteVFjZWlnVVR1TzVyNFF4aDRVaUw5NVNRSWpaY0lrTFdrd1JYVXZPRmhEVy1Kb3JBODl1eS0xZ013clk3UTJUSWh6UWVqNUpxQ3VmX25nRjZKRG1BU1kyeDZNTGxuUDAyQ2JSVUhfVFZlZk81ekNPY0VGNWFCa3hQRy1aQzRH",
-      "title": "How did the Mahaweli Development Program increase rice cultivation?",
-      "source_name": "Britannica",
-      "seen_at": "2026-12-19T10:30:54.703055+05:30"
-    },
-    {
       "url_hash": "298589d595d705fa",
       "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
       "title": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -11019,6 +11005,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-26T21:01:44.284534+05:30",
       "card_headline": "කළුබෝවිල ප්‍රදේශයේදී මත්පෙති 500ක් සමඟ 34 හැවිරිදි සැකකරුවෙකු එස්.ටී.එෆ්. අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "a60a3356e0c6b072",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ3BuVHk4Vl9EOWFuV1o0a1RuVUo2NlRoTHRSMnF1TDNWTUk3NTB6QkJidks2cy1HRG42NmV4MFctZXhocnFXbXo4Z01RLS1ja1ZzZk5wYjBEaGRMVmQ0X1JuMFBpOGYzc3RFWTdaNUVBRjNHc0N6WHhLRlRsTHpjb292M19zLUJLTUx0UDJDR2JDQ3BiYWJFTDFn",
+      "title": "Weerawansa uses India trade deal to attack Malaiyaha Tamils",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-26T21:15:40.958905+05:30"
+    },
+    {
+      "url_hash": "996cf55ae9618660",
+      "url": "https://hiru.lk/0wqxhL",
+      "title": "\"අපේ ඥාතීන්ගේ මළකඳන් උඩ හෝටල් හදන්න ඉඩ දෙනවද?\" : සුනාමි ස්මාරක භූමිය ඉන්දියානු සමාගමකට විකිණූ බවට සුනාමි මතක සැමරුමේදීම චෝදනා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T21:18:13.975383+05:30",
+      "card_headline": "සුනාමි ස්මාරක භූමිය ඉන්දීය සමාගමකට විකිණූ බවට මතක සැමරුමේදී චෝදනා"
     }
   ]
 }
