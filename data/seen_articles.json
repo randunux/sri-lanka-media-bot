@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "cf308ce37da6e02e",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaV0o4RTNMVzI1MVhyZjVVWGNpUEUyRzEzMzBNdVAySXRkcTIzdjk1MVNCWFh6VVZPbHFJYnR2OXd5cnVaM2pR",
-      "title": "GMOA says talks with President 'positive', central committee to make final decision",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-19T11:46:12.344708+05:30",
-      "card_headline": "ජනාධිපතිවරයා සමඟ පැවති සාකච්ඡාව ධනාත්මකයි — GMOA මධ්‍යම කාරක සභාවෙන් අවසන් තීරණයක්"
-    },
-    {
       "url_hash": "56833f2825e4f13c",
       "url": "https://hiru.lk/wVF4jM",
       "title": "කාන්තා පාපන්දු ලෝක කුසලානයේ ප්‍රවේශ පත්‍ර අලෙවිය ලක්ෂ 10 ඉක්මවයි",
@@ -11015,6 +11007,14 @@
       "title": "Twinkle Sabharwal shines at international beauty pageant in Sri Lanka",
       "source_name": "The Pioneer",
       "seen_at": "2026-12-27T02:00:48.935381+05:30"
+    },
+    {
+      "url_hash": "98c714e721f477de",
+      "url": "https://hiru.lk/GJs9qN",
+      "title": "ගෑස් හිඟයට හේතුව කානි සුළි කුණාටුවයි : ලිට්‍රෝ සභාපතිගෙන් පැහැදිලි කිරීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T03:01:50.842046+05:30",
+      "card_headline": "දිවයින පුරා ගෑස් හිඟයට හේතුව කානි සුළි කුණාටුව බව Litro සභාපති කියයි"
     }
   ]
 }
