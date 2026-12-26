@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9621c5e008011ff5",
-      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058227/ven-omalpe-sobitha-thera-appointed-anunayake",
-      "title": "Ven.Omalpe Sobitha Thera appointed Anunayake",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T06:18:11.940767+05:30",
-      "card_headline": "ශ්‍රී ලංකා රම්‍ය මහා නිකායේ අනුනායක පදවියට ඕමල්පේ සෝභිත හිමි පත්වෙයි"
-    },
-    {
-      "url_hash": "6c358bc1d3c1723c",
-      "url": "http://island.lk/lankan-troops-in-haiti-receive-commendations-for-bravery",
-      "title": "Lankan troops in Haiti receive commendations for bravery",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T06:18:23.561674+05:30",
-      "card_headline": "හයිටි හිදී වීරකම් පෑ ශ්‍රී ලංකා සාමසාධක හමුදාවට පදක්කම් සහ ප්‍රණාමය හිමිවෙයි"
-    },
-    {
-      "url_hash": "21b692ebc46c93b6",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWF6Slh0UHNlTElrOHZmTmVXZ2NWajhRQlZXMndaZVdTd215Q2p6UnFGM2NRRFROZ2IyWTZCbzhvSWt6VWNpYnFDSXdwZW9KZ2RpeUR2blRYMVZYWmM4d2ZPMHdTVk1BN2pjTm51bUxpVWF0OGxBbktyYkpjdVFFUXBia0VkeEMyNUZ6WmpXR3NBS3paVUx6UDBhYmJqX1NxbTRkWFk4U0NpS0E",
-      "title": "Sri Lanka's London mission racks up £1 million in unpaid congestion charges",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-19T06:31:01.154740+05:30",
-      "card_headline": "ලන්ඩන් නුවර ශ්‍රී ලංකා දූත මණ්ඩලයට පවුම් මිලියන 1ක ගෙ නොමැති වාහන ගාස්තු බරක්"
-    },
-    {
       "url_hash": "a2d2e8ee037f2233",
       "url": "https://hiru.lk/Hxc93w",
       "title": "UnitedHealthcare ප්‍රධාන විධායක නිලධාරියාගේ ඝාතනයට ලුයිජි මැන්ජියෝනිට වසර 35ක සිරදඬුවමක්",
@@ -11017,6 +10993,29 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T14:47:03.043335+05:30",
       "card_headline": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ ඉහළ තනතුරු රැසක් වෙනස් කිරීමට පරිවර්තන කමිටුව සැරසෙයි"
+    },
+    {
+      "url_hash": "3479406163f48155",
+      "url": "https://hiru.lk/GkQ2hG",
+      "title": "බ්‍රසීලයේ වැඩිහිටි නිවාසයක ගින්නකින් 14 දෙනෙකු ජීවිතක්ෂයට – දින හතක ශෝක කාලයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T15:00:55.701998+05:30"
+    },
+    {
+      "url_hash": "c8e1c58e50b5e904",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTi12UDl0NVJFVWxVbldvYXo3cEhBeFFhSEtVcTRFNHZQS09LaHJ1cV9nZ2NFVlFuYVRPN0ZEbzNPZks4RjdtTTlmWGxaTjJJWlVUYkJmYzJhUno4dTRDUHdFc09OMUdrLXJwTjNubWtWWkNTVV93Sm1aTy0zZ2Z1VXk4d1dKVzExd0RFRS15X2NHVW9OOUkxcVZrN0pQdDdG",
+      "title": "Sri Lanka and Rwanda sign two Memoranda of Understanding",
+      "source_name": "Sri Lanka Mirror",
+      "seen_at": "2026-12-26T15:01:28.476476+05:30",
+      "card_headline": "ශ්‍රී ලංකාව සහ Rwanda අතර අවබෝධතා ගිවිසුම් දෙකකට අත්සන් තැබෙයි"
+    },
+    {
+      "url_hash": "8246e070bca9a6c1",
+      "url": "https://hiru.lk/g2jxBF",
+      "title": "උඩුහාවරදී බස් රථයක් පෙරළෙයි – මගීන්ගේ ජීවිත අනූනවයෙන් බේරෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T15:02:24.019249+05:30",
+      "card_headline": "උඩුහාවරදී මගීන් රැගත් බස් රථයක් පෙරළෙයි: පිරිසකගේ ජීවිත අනූනවයෙන් බේරෙයි"
     }
   ]
 }
