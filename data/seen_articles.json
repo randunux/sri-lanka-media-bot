@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1770b458b7be9bf8",
-      "url": "https://www.newswire.lk/2026/12/19/slc-thanks-australian-medical-staff-for-helping-save-ground-staff-members-life",
-      "title": "SLC thanks Australian medical staff for helping save ground staff member’s life",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T10:31:26.516475+05:30",
-      "card_headline": "දඹුල්ලේදී හදිසි හෘදයාබාධයකට ලක් වූ ක්‍රීඩාංගණ සේවකයෙකුගේ ජීවිතය බේරාගත් ඕස්ට්‍රේලියානු වෛද්‍ය කණ්ඩායමට SLC ස්තූතිය"
-    },
-    {
-      "url_hash": "6b62666dea45849f",
-      "url": "https://www.newswire.lk/2026/12/19/taking-christmas-to-the-people-colombo-mayor-announces-festive-initiative",
-      "title": "Taking Christmas to the people: Colombo Mayor announces festive initiative",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T10:45:45.792612+05:30"
-    },
-    {
-      "url_hash": "3c30291f8a96c515",
-      "url": "https://hiru.lk/6F4baw",
-      "title": "ඉන්දීය මහ කොමසාරිස්වරයාගේ සමුගැනීමේ උත්සවයට සජිත් ප්‍රේමදාස එක්වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T10:45:45.805345+05:30"
-    },
-    {
       "url_hash": "b81e4999a2bdeab3",
       "url": "https://hiru.lk/x7Qy7S",
       "title": "හොරණ පාන් කඩේ හන්දියෙන් හිසේ තුවාල සහිත මළ සිරුරක්: අනතුරක් ද අපරාධයක් දැයි විමර්ශන",
@@ -11021,6 +10999,27 @@
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-26T21:46:01.848249+05:30",
       "card_headline": "ඉන්දු-ලංකා ධීවර ගැටලුව විසඳීමට ලබන මස සාකච්ඡා මාලාවක් ආරම්භ වේ"
+    },
+    {
+      "url_hash": "fb46fb9f13381e54",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0YyeGhBSEhPLW5LMzZtZHYzLWQwN3dOV2N2d3hqdURwaDBETENiSHZwREpnc2NGZ2lveDg0SmFlWkNBRjFlLTBSUjNwcGEtdU1QOG9QSkJQdm1iT0hxTHFrYWNERVZlRl9CNGpKUkw5T0I1ZlJQS0pfLTJvV3NYOHMwb0FVNXBmM3NGOVlUcmVvekF2OTR4bTBQZHdJQ2RUNlFxRmlScWNCM0ZvUkHSAbsBQVVfeXFMT1BPNnFIYTJHQzBNUG13d09Rd0M0bXpzUHNvdjdaSEhySjRxZGZsV3M2VWowczRwMDRZWk5mQ29Ya1dkVjYtSUZsLUlJcmx0QjhGdUM2aEQ3ZFRacUJXeE1kcHd2QUhLRWhudjBhOWdzVkxwX2M2TGx0aFJCcnBGdU9lbXE0YTM0dkJRSm1pdGgzZ19rZlNYLXZZRUVDMTUya1ZFVHI2QU5YNm5iaDg5SkFERWFXQk1XVkF4RQ",
+      "title": "Sri Lanka seeks tighter Coast Guard patrols to curb illegal fishing by Indians",
+      "source_name": "The Pioneer",
+      "seen_at": "2026-12-26T22:00:47.646680+05:30"
+    },
+    {
+      "url_hash": "1e374c40e07fb49e",
+      "url": "https://hiru.lk/1yYLnr",
+      "title": "''රට පොහොසත් රටක් කරන්න සිද්ධ වුණේ අපි දුප්පත් වෙලා හිටපු නිසා\" - මාලිමා මන්ත්‍රිනී ඔෂානි උමංගා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T22:00:47.660556+05:30"
+    },
+    {
+      "url_hash": "ce58e82e6d7bff1a",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-26T22:05:18.985372+05:30"
     }
   ]
 }
