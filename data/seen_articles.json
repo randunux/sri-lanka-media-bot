@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b85eb878caffc506",
-      "url": "https://dailynews.lk/2026/12/18/local/1058100/police-warn-public-of-legal-consequences-for-sharing-obscene-content-online",
-      "title": "Police warn public of legal consequences for sharing obscene content online",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T16:45:50.047860+05:30"
-    },
-    {
-      "url_hash": "7fc8dc6b9f2b4212",
-      "url": "https://hiru.lk/HnFKn8",
-      "title": "බොරැල්ලේ ගෑස් නොදුන් ව්‍යාපාරිකයාට වැඩ වරදී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T16:46:00.422313+05:30",
-      "card_headline": "ොරැල්ලේ ගෑස් නොදුන් ව්‍යාපාරිකයාට එරෙහිව පාරිභෝගික අධිකාරියෙන් දැඩි පියවරක්"
-    },
-    {
       "url_hash": "1e975efa71969501",
       "url": "https://www.newswire.lk/2026/12/18/airbus-case-open-arrest-warrants-issued-for-two-accused-trial-proceeds-in-their-absence",
       "title": "Airbus case: Open arrest warrants issued for two accused; trial proceeds in their absence",
@@ -11000,6 +10985,21 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-26T06:16:06.498898+05:30",
       "card_headline": "දෙමළ සරණාගතයින්ට ඉන්දීය පුරවැසිභාවය ලබා දීමට කිසිදු ප්‍රතිපාදන නොමැති බව ඉන්දියාව කියයි"
+    },
+    {
+      "url_hash": "76d6c125a3ce04ae",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ09aeWVqRzY3MHZfVktyQUMwWEZjNHJtZkNDTTduV0RYcVk4RE5hNW5RYU9MMFhUaXd5T3lLT1lid0x5dkJjcmJnTFVCb1ZyZml1S0FBNWg2U3o1N090QUh6cUpuWUczMXN3R1YtZGFyNV9aLThueWkzb3dBVDRPVg",
+      "title": "Sri Lanka slump to another series defeat",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-26T06:30:53.895772+05:30"
+    },
+    {
+      "url_hash": "401d4ba1866149c3",
+      "url": "https://www.newswire.lk/2026/12/26/two-youngsters-arrested-with-8-illegally-imported-high-capacity-motorcycles",
+      "title": "Two youngsters arrested with 8 illegally imported high-capacity motorcycles",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T06:31:33.892381+05:30",
+      "card_headline": "ජාඇළදී නීතිවිරෝධී සුපිරි යතුරුපැදි 8ක් සමඟ තරුණයින් දෙදෙනෙකු FCID අත්අඩංගුවට"
     }
   ]
 }
