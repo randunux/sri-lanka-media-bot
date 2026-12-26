@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "40257b41264bef53",
-      "url": "https://dailynews.lk/2026/12/18/breaking-news/1058122/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T00:00:51.019607+05:30"
-    },
-    {
-      "url_hash": "f3fa45e021863136",
-      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-19T00:00:51.031756+05:30"
-    },
-    {
-      "url_hash": "d87cd56591de1f90",
-      "url": "https://hiru.lk/HYpp9S",
-      "title": "කිලෝමීටර් 19ක් දිග රුසියාවේ ක්‍රිමියා පාලමට යුක්‍රේනයෙන් ඩ්‍රෝන ප්‍රහාරයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T00:00:51.043511+05:30"
-    },
-    {
-      "url_hash": "c2b91bdea17dcc75",
-      "url": "https://dailynews.lk/2026/12/18/local/1058119/rubber-rice-pacts-spirit-endures-chinese-ambassador",
-      "title": "Rubber-Rice Pact’s Spirit Endures – Chinese Ambassador",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T00:00:51.054957+05:30"
-    },
-    {
       "url_hash": "aeba3f21bd39140b",
       "url": "https://hiru.lk/jAN4Bp",
       "title": "''යළිත් රටට අහිතකර ආර්ථික මාවතකට පිවිසීමට රජය සූදානම් නෑ\" ජනපති වෛද්‍ය සංගමය හමුවේ අවධාරණය කරයි",
@@ -11010,6 +10982,35 @@
       "source_name": "Sri Lanka Navy",
       "seen_at": "2026-12-26T10:17:55.862852+05:30",
       "card_headline": "කිරිඳිමුහුදේ දියවැටෙමින් තිබූ අලියෙකු ශ්‍රී ලංකා නාවික හමුදාව නියමිත මොහොතේ මුදා ගනියි"
+    },
+    {
+      "url_hash": "bbeeac78142642a7",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kZGhDdmdObjV0U3FVdlloOVNKd21KbkR1MkpiRnU4RFRjZFlIOEtvSUVGZnk2cXgtQUZVTzVBb2UxaUpqcm9R",
+      "title": "Russian missiles target Kyiv after Christmas truce ends",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T10:30:55.016198+05:30"
+    },
+    {
+      "url_hash": "53919cef1d1f2d1c",
+      "url": "https://www.newswire.lk/2026/12/26/tsunami-train-returns-to-tracks-to-mark-22-years-since-tragedy",
+      "title": "‘Tsunami train’ returns to tracks to mark 22 years since tragedy",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T10:30:55.030058+05:30"
+    },
+    {
+      "url_hash": "436380b832692d9c",
+      "url": "https://hiru.lk/t6Q9tV",
+      "title": "දකුණු අප්‍රිකාවේ ජනප්‍රිය සමාජ මාධ්‍ය තාරකාවක් නත්තලට පෙර දින ඝාතනය කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T10:30:55.050723+05:30"
+    },
+    {
+      "url_hash": "bee58b037d92a829",
+      "url": "https://www.newswire.lk/2026/12/26/accidents-claim-two-lives-in-negombo-and-thalawa",
+      "title": "Two killed in separate road accidents in Negombo and Thalawa",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T10:31:10.540597+05:30",
+      "card_headline": "මීගමුව සහ තලාව ප්‍රදේශවල සිදුවූ මාරක රිය අනතුරුවලින් පුද්ගලයින් දෙදෙනෙකු මරුට"
     }
   ]
 }
