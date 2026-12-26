@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "69446cfc196b08ec",
-      "url": "https://www.newswire.lk/2026/12/19/navy-seizes-over-100-kg-of-heroin-worth-rs-2-billion-from-fishing-trawler-off-dondra",
-      "title": "Navy seizes over 100 kg of heroin worth Rs. 2 billion from fishing trawler off Dondra",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T12:30:50.861060+05:30"
-    },
-    {
-      "url_hash": "f2c52409bed65c89",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQm0tQVpNdW9hZEtYbmtoZU5TM0JGT2VuWk1xODQ0Z3lNdmw4dEFNczBrVi1vZy1JdlBaM0VueVNYMy14eGFORVgtSTdvYUhRbEpDN19zRmh3MUhoOFRmX2Q3MVY2YTBuYWNlTk5IUXN0Z0JESW1lcEM2VG42M0lRLTFINDFPNkdLbXdEU2J5N0dWSUNJYlc0dndQdjZIUQ",
-      "title": "Historic Rest House opens a new chapter as EKHO",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-19T12:30:50.880406+05:30"
-    },
-    {
-      "url_hash": "0b06f0ad9b23433b",
-      "url": "https://hiru.lk/1yXh38",
-      "title": "ලොව වැඩිම හඬින් මියෑව් කියන බළලා ගිනස් පොතට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T12:30:50.899630+05:30"
-    },
-    {
       "url_hash": "e7aa61b23e777ca6",
       "url": "http://island.lk/royal-fleet-auxiliary-lyme-bay-sets-sail-from-sri-lanka",
       "title": "Royal Fleet Auxiliary Lyme Bay sets sail from Sri Lanka",
@@ -11013,6 +10992,27 @@
       "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
       "source_name": "BBC World News",
       "seen_at": "2026-12-27T04:02:45.846091+05:30"
+    },
+    {
+      "url_hash": "b1a2fdaeca615527",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-27T05:00:45.728113+05:30"
+    },
+    {
+      "url_hash": "00f4332d7030feea",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11M19kTzJxV1gzSE9NdzVMOHJOZnBEWGVpQlRMZ2l1VkhORXJsVWtYckMyWXZoc0hPVTQxNnFGMThmajdEckdNWnFxSVQ2Wk9LMThvaERDTlhyY19YeUZrRnh3amlCZ2JSZzVHaQ",
+      "title": "Tamils Honor 2004 Tsunami Victims Across Northern Sri Lanka",
+      "source_name": "BeritaJejaring.co.id",
+      "seen_at": "2026-12-27T05:00:45.738974+05:30"
+    },
+    {
+      "url_hash": "b438115523231ade",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa0xmUzhKc2NFY2h3MEdZWnpFX0h4clIyWFQ2Mm0wckk3NUlyWGxIZ3B5ZzNGT1d5N0g0RTRxSVpvMGxpaEQ3RVBpR0JCeGstMDBWVVBDVFViNkh1REllcXJjcFN2MHYydmRYenc5dmtnU0tNelhXdkptRHhvOFR0QVoyTjRzVDF4YXQ1MlM1aU9qSGpwZ1E",
+      "title": "DXMID and Ahangama.org Launch Sri Lanka Villa and Hotel Investment Guide",
+      "source_name": "openPR.com",
+      "seen_at": "2026-12-27T05:00:45.749741+05:30"
     }
   ]
 }
