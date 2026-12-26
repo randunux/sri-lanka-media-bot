@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "298589d595d705fa",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-19T10:30:54.722382+05:30"
-    },
-    {
-      "url_hash": "4a040500481b620d",
-      "url": "https://hiru.lk/Y8wdVj",
-      "title": "ට්‍රම්ප්ගේ තීරුබදු හේතුවෙන් කුඩා ආනයනකරුවන්ට ඩොලර් බිලියන 30ක් යළි ලබාගැනීමට අවස්ථාව",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T10:30:54.743189+05:30"
-    },
-    {
       "url_hash": "f9ce9bec0a7db204",
       "url": "https://www.newswire.lk/2026/12/19/rumesh-tharanga-to-build-indoor-sports-complex-in-his-hometown",
       "title": "Rumesh Tharanga to build indoor sports complex in his hometown",
@@ -11020,6 +11006,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T21:18:13.975383+05:30",
       "card_headline": "සුනාමි ස්මාරක භූමිය ඉන්දීය සමාගමකට විකිණූ බවට මතක සැමරුමේදී චෝදනා"
+    },
+    {
+      "url_hash": "732032fcc1564891",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbHRvaHBqdlM1TWRDd0U4U1hfRzNBNnNqdXg2T0hJTFpiZnQybXJzZGVpb3RxWlVTWlVhMFprZEZPWi1Bb0Z3b21Sa043XzFMOVNxQVVpcDdTU1htUlh5TkZ6ZzhPZmJNQ201WnNnbUljMUpSM3RNQnF3a1RCX3ppOWM0eEMzQUlodUVxYUJxcTV6QzlROHBfV2ZjajdqdEF4ZHE0Vlk2OERnQXg1TjdvemxweXIxa29INXV5amwwQmxjYThxWjBrOXF3eDBSUWtjc0s2aXZ2cw",
+      "title": "World Class by Diageo Returns in 2027, With More to Discover Across South Asia's Cocktail Scene",
+      "source_name": "Press Trust of India",
+      "seen_at": "2026-12-26T21:30:52.841414+05:30"
+    },
+    {
+      "url_hash": "6bd8458aa72fc47e",
+      "url": "https://hiru.lk/34Y22p",
+      "title": "නත්තල් ආධාර බෙදාදීමේදී ඇති වූ තෙරපීමකින් නයිජීරියාවේ 19ක් මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T21:35:14.429855+05:30",
+      "card_headline": "නයිජීරියාවේ නත්තල් ආධාර බෙදාදීමකදී ඇති වූ තෙරපීමකින් පුද්ගලයින් 19ක් මරුට"
     }
   ]
 }
