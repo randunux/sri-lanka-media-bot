@@ -1,52 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "529af8a6715ea87c",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOazliY1k4VjR0TWRlTnprVkdmNk5wUVFub095X2l1N0RadnNjTldNX2FreTRidjloSWRQM2NMQV9MM3NKOFRxRi1pQ3h0cUVqMjgxMXZwdVVvdk9hOGhQOWdMRUVPRmRnNXcyUmplbGg3dTNTeTVBdkJzOVluUlVTWUY5Vy1uZVRZWm9fVnl5NlNwUmtrZjVtWDlOWGVvbjRnQklTSFZnTUJXR3hySmdkdVhhbWNjQQ",
-      "title": "Chief suspect in Araliya Uyana shooting arrested in Piliyandala",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-19T07:31:03.978673+05:30",
-      "card_headline": "අරලිය උයන වෙඩි තැබීමේ ප්‍රධාන සැකකරු පිළියන්දනදී පොලිස් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "c916f39fa21748dd",
-      "url": "https://hiru.lk/Y0MZdj",
-      "title": "දෙවුන්දරට ඔබ්බෙන් මුහුදේදී මත්ද්‍රව්‍ය ඇතැයි සැක උර හතරක් රැගත් බහුදින යාත්‍රාවක් නාවික හමුදා භාරයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T07:31:13.349769+05:30",
-      "card_headline": "දෙවුන්දරට ඔබ්බෙන් මුහුදේදී මත්ද්‍රව්‍ය උර හතරක් රැගත් බහුදින යාත්‍රාවක් නාවික හමුදා භාරයට"
-    },
-    {
-      "url_hash": "261e77395d7e520d",
-      "url": "https://www.newswire.lk/2026/12/19/court-of-appeal-rules-in-favour-of-inland-revenue-in-six-lanka-ioc-tax-appeals",
-      "title": "Court of Appeal rules in favour of Inland Revenue in six Lanka IOC tax appeals",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T07:31:24.835794+05:30",
-      "card_headline": "Lanka IOC බදු අභියාචනා නඩුවෙන් දේශීය ආදායම් දෙපාර්තමේන්තුවට අභියාචනාධිකරණයෙන් විශිෂ්ට ජයක්"
-    },
-    {
-      "url_hash": "eba12e7aa8bac3dc",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nSEFGRTRmYndUNF9wd1NPa3VBZ3FTclU3aWdDMnVIb0Q5YmY3UEhBSHlIUXNlSTlPT3ZnSTVHWlBXNVlJRzM1bGhleDFpQQ",
-      "title": "UN Deputy Emergency Relief official rushes to Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-19T07:46:26.697095+05:30",
-      "card_headline": "UN හදිසි සහන නියෝජ්‍ය ප්‍රධානියා හදිසියේම ශ්‍රී ලංකාවට පැමිණෙයි"
-    },
-    {
-      "url_hash": "f2fd6815281373d3",
-      "url": "https://hiru.lk/BfLv3n",
-      "title": "එට්කා ගිවිසුම ගැන ශ්‍රී ලංකාව සහ ඉන්දියාව අතර යළි සාකච්ඡා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T07:46:29.932286+05:30"
-    },
-    {
-      "url_hash": "7e670b4558db237c",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNME13dDZ2UHhRZC0teUxJU0JqQ1JhV2N0WV84NnBqVzhpTExYM1NjSF9sRkZqRmpQbkVlN0NWZnV5MWRVRXowbGJ0eXpZeUw1TEhXa29aVDVPNmRiZVVtcEtMNEFRV0hsVV9FMTQ1cF9ST1drTUZSMk9QcUdZUFIyLUVhQ29vd3QwQ3NuaDNiRGQ3ZHJKQVVTekhlRXp2bDNHTWhyLWFGN3V1dWhwYm9aQzJuVmxCbGlVVElObmxrM3loSkdWTWc",
-      "title": "Not all oral products are equal: Why science must guide conversation on tobacco and nicotine",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-19T08:00:45.543871+05:30"
-    },
-    {
       "url_hash": "020c6e9915a44257",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcE5BbE9HaWZ2MXNXaVNETmxwWVhLWVpGWGdGUkNPa2R6aUIzTTZBRTVGbUZSTmx3OENiV1ZlSDY2RjN3VVM5bW5QQjBGNXk0QkFVbXZkbDdlOHhMLVpRRnZfaS1fem1OOFZKZE5icEFvSHJmTTVUNTh0QVBDeE1iUVRMQVdRNlNtQW5HYnE4Y3BTMkFsaG5JbTllMHFpcXlmTzhUZTdubHM5WE94bnB1TEV4SWFzRlRQSnVtYmdVdGcwZnR3RF9LQS1tczNQb2FfcVNmcEZNaVNOajlOSUlnZnoxMEJ6T0xKSVl1U256cVl1MXZuRE1mMzFzOTJZcVotbkE",
       "title": "Sri Lanka Contract Canning Line Opens to Beverage Brands, With Runs From 10,000 Cans per Flavor",
@@ -11016,6 +10970,51 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T15:31:36.971113+05:30",
       "card_headline": "නත්තල් උත්සව සමයේ බීමත්ව රිය පැදවූ රියදුරන් 278ක් පොලිස් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "4eedeea362e42021",
+      "url": "https://www.newswire.lk/2026/12/26/5-teams-secure-olympic-cricket-berths-sri-lanka-faces-qualifier",
+      "title": "5 teams secure Olympic cricket berths, Sri Lanka faces qualifier",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T15:45:58.428391+05:30"
+    },
+    {
+      "url_hash": "52e8020d21b5175f",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXBZMTNzMVh5a01DanJwbE84bnY0QmJYR1RRWWxNNVFockwzN3ZSUkRwTlV2VEFvVlR3RlpDV3hiSUMtdmEzZFllbC1qY3Rqc0c2a00ycVNfb1lUTWNuVnk1UG15ZDQ5Ymw2SjRvSk5FcEtnRktmZGx1eUQ1NzVWN1BHdnRFcGFCdWk0MEVlbGFnRlRaVGVyd3Y2NWh4UHhRczVyS1dwSUx0bE02VmhpbklNeFFJck9qa1FTQ2tzQWh5UnRkZUN5U0xxNmtMUQ",
+      "title": "Sri Lanka’s Raiqa and Nicola shine at world youth leadership summit in Malaysia",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-26T15:45:58.444256+05:30"
+    },
+    {
+      "url_hash": "c57325554b284dd5",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11MlhKMUtqa3dLV2RmQWhxQy1BRjhxbTFzSzdXOEtzV1ZGLUc4bDN1TWRNVHFwVXg2VTVkSEJxSlcwelItQlNaR0pIR1ZiNHVzM0J2cDVn",
+      "title": "Editorial",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-26T15:45:58.459482+05:30"
+    },
+    {
+      "url_hash": "47764a81bbda52b5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbWRpQ3VxbVlxU0g4MnE4ZWZ6eDBxXzVCSkVnS1lJZ3h2SV92d3dvSGpVY291STlBWHFXSUVaZnhvMVB4ajNHX1BUMkNXNDItbjRwemlOQUtUR1dTeFk4Qmk3T25HM2N3VDVjZk4weThpNndNZ3NUaXdDdFNpYTNwcU9iZ0lQUGVzWGpMdzJybVdOckR3REhkS0NfNGpqQzJMcnZUVUdkT3J4R09BSW1UUzZDS1FUWTNSVk1Lemx3",
+      "title": "What are we eating? Consumer Affairs Authority’s alarming revelations",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-26T15:46:27.247610+05:30",
+      "card_headline": "වෙළෙඳපොළේ ආහාරවල ප්‍රමිතිය ගැන පාරිභෝගික කටයුතු අධිකාරියෙන් බරපතළ හෙළිදරව්වක්"
+    },
+    {
+      "url_hash": "3dcbd4f3e5ea0442",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOVZTLXNIcGhLdFNraTBSSEs3dmZ1RFRkNEktOU52bXJyQzZwTkFVYllnTnZQdDdjQXNQazJjUk1MN1IwNWk2UDZoNEtMMEV3VGNiMWpSd0J0SmdxbGd2UEtFcTlmTkN5Ymg5TnBDZjBxZWhwLTFtY2FmVjdpZWd0aEdwQWoxbF9CV0xfeF9nN2pPaXNtQVA2Smt2US0tclRwaUJLRVdVU1JRcTJ6SGVRajZVSW81THZhTXpYVWFVX0oxdzJR",
+      "title": "RTIC to hold crisis meeting on Monday over standoff with Media Ministry sec.",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-26T15:46:46.959532+05:30",
+      "card_headline": "මාධ්‍ය අමාත්‍යාංශ ලේකම් සමඟ මතභේදීය තත්ත්වයක්: RTIC හදිසි රැස්වීමක් සඳුදා කැඳවයි"
+    },
+    {
+      "url_hash": "092ed143ee38517a",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2ZKaG10V0J5bFdKSWxwVzlHQ2t5M3VKVHRZc05KWGRFRTl4THgxYjFWSXVadlF3NkpmSnRUQXprSUFkVWEwZXI4cDd1TmdaV1NJN0Z2RmxTM05GWk1mSnNEV3BncU1fOFJPbFhsV2hzRUxkM3JqcHZYTy1NQk5wN0c0amNjRkl5OS1BcEtWRVNLbFdQNVJseFM1VkZ0Uk9NVzhJX1BNU2RQTVRzb0ZfdENLZlJTNlJYMHd0VTBDQ0huUlhEQ1M1SkxabWpnUHFm",
+      "title": "From investments to defence, Indian report notes qualitative shift in ties with Lanka",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-26T15:47:55.088057+05:30",
+      "card_headline": "ආයෝජන සහ ආරක්ෂක ක්ෂේත්‍රවල ඉන්දු-ලංකා සබඳතාවල ප්‍රබල ගුණාත්මක වෙනසක් ඇති බව ඉන්දීය වාර්තාවක් කියයි"
     }
   ]
 }
