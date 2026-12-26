@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a1e4187bc5aa217a",
-      "url": "https://www.newswire.lk/2026/12/19/sri-lankas-apparel-manufacturing-output-drops-by-12-4-in-october",
-      "title": "Sri Lanka’s apparel manufacturing output drops by 12.4% in October",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T09:01:07.797837+05:30",
-      "card_headline": "මහ බැංකු වාර්තාවෙන් හෙළිවෙයි: ඔක්තෝබර් මස ඇගලුම් නිෂ්පාදන ධාරිතාව 12.4%කින් පහළට"
-    },
-    {
-      "url_hash": "a3ce0a54fcafee53",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSm9Td0xKZ19zQkwxczR0Tk9UblZqckxXUVhKSzkwaUJqU1NNcEtyRUhmZWthWnE1TncwcVFpRGtBdF9RNk4wU1ZOV2R5SFo1NkEyNXVxRUI5SWhDaDA0emV6Rm1sQ2hrdHRGSGU4Tk4tdzNZVWlTN0VlUzhmMERNcmNEaw",
-      "title": "Govt. plans QR-based SME lending pilot",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-19T09:01:18.477870+05:30",
-      "card_headline": "සුළු හා මධ්‍ය පරිමාණ ව්‍යාපාර නංවන්න QR පාදක ණය ක්‍රමයක් හඳුන්වා දීමට රජයේ අවධානය"
-    },
-    {
       "url_hash": "68aaa648a80984f2",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43OWdid2pIZlQ1V1BQX1gweEswQWxqXzB6R0FaNll2czFQRnR4ajdwaHV0LUJnVjJHLUctSmZSTzM0OGdHVFZfeHFKdFJZd09lRUppamlHSjFvaVZVQzUxRG5tcWc2Y2JlSGc",
       "title": "Sri Lanka’s Trade Balance with China",
@@ -11016,6 +11000,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T18:31:06.553090+05:30",
       "card_headline": "දළුකාන වැව් රක්ෂිතය විනාශ කරමින් සිදුකළ නීතිවිරෝධී ඉදිකිරීම් හෙළිවෙයි"
+    },
+    {
+      "url_hash": "9b937e83d92beb25",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjR0QW9FZW9PNkl4NzVaRDJZWkIxMzZIUTh0OElQV3hzT0RJa0ZRN2tLY1Z2MzJFSkJKM2NZbDVseDRJb3FLZFkyYllndmN1ZGEtdzJEd1VTR1RSbFFPaDdLb0tkcXdZLXNnM3JLcXRTeS1HNFNjRkhQOHJoalItY2F5ZlZaWGhlMkVMZzBxeEs5YlN2aDZvcVNpU3JzNndrYk9DT2Nla2pQQXh4dzVSVU5NY25nQW8y",
+      "title": "Best Beaches in Sri Lanka (2027): South Coast and East Coast by Month",
+      "source_name": "Luxury Travel Magazine",
+      "seen_at": "2026-12-26T18:45:40.917525+05:30"
+    },
+    {
+      "url_hash": "82ab7e4b9270e45d",
+      "url": "https://hiru.lk/9rGJJd",
+      "title": "ගෑස් අඛණ්ඩව දෙන්න බැරිව මාලිමා රජය නැවත වරක් Fail - විපක්ෂ නායක සජිත් ප්‍රේමදාස",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T18:46:09.196569+05:30",
+      "card_headline": "ගෑස් අඛණ්ඩව සැපයීමට නොහැකිව මාලිමා රජය Fail බව විපක්ෂ නායක සජිත් කියයි"
     }
   ]
 }
