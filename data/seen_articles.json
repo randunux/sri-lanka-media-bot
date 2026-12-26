@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5ed5bc84d5fa8ebe",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-19T05:00:58.103786+05:30"
-    },
-    {
-      "url_hash": "f3ff40ae8bd43905",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-19T05:00:58.346546+05:30"
-    },
-    {
-      "url_hash": "2c71cc668089d8e5",
-      "url": "http://island.lk/colombos-luxury-residential-boom-brings-road-capacity-into-focus",
-      "title": "Colombo’s luxury residential boom brings road capacity into focus",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T06:16:07.381696+05:30"
-    },
-    {
       "url_hash": "1bac87c3b3f4dba4",
       "url": "https://dailynews.lk/2026/12/19/breaking-news/1058224/soc-to-consult-tu-reps-on-psta",
       "title": "SOC to consult TU reps on PSTA",
@@ -11018,6 +10997,27 @@
       "source_name": "Newswire",
       "seen_at": "2026-12-26T13:08:27.214742+05:30",
       "card_headline": "ගෑස් හිඟය හමුවේ ආණ්ඩුවේ අදූරදර්ශී  අසාර්ථකත්වය දැඩි ලෙස විවේචනය කරන බව සජිත් කියයි"
+    },
+    {
+      "url_hash": "a17a2b131438b023",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEdLWTNfaS1rNXZxT2F6MTAyamZDV3h6NjVBZjhRZC1yT0pWWnRpdHpNSVNockVHOHRaakVYbDI5YUVKdldOWXNKMFVuc1FSY005SVVVZlFQUmhBNWxiTUw0TlhteXZNSkFlRGlGd3lSdllWNmhBeUFSdnBfX0dUUXFfOTdUbk1N",
+      "title": "Tsunami Remembrance Ceremony Held at Peraliya",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-26T13:16:15.576112+05:30"
+    },
+    {
+      "url_hash": "108212574202ac87",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uTFpSRHF5ZjNGWDF5LWFqTkxuQ3ItM1RiQjBlTkhvaEc0TlluVWZaZHN2dmRxOFZjMlFVMUZCV0VMbVdaMFp3",
+      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T13:16:15.587840+05:30"
+    },
+    {
+      "url_hash": "a1c8c72281d2e775",
+      "url": "https://hiru.lk/sKvy9m",
+      "title": "බලා ඉද්දීම පිළිකාව පැතිරෙනවා - එංගලන්තයේ රෝගීන් ලක්ෂයක් පෝලිමේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T13:16:15.599465+05:30"
     }
   ]
 }
