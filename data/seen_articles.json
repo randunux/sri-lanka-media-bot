@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f9ce9bec0a7db204",
-      "url": "https://www.newswire.lk/2026/12/19/rumesh-tharanga-to-build-indoor-sports-complex-in-his-hometown",
-      "title": "Rumesh Tharanga to build indoor sports complex in his hometown",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T10:31:13.379629+05:30",
-      "card_headline": "මීගහවත්තේ ක්‍රීඩා සංකීර්ණයක් ඉදි කරන රුමේශ් තාරංගගේ අලුත්ම බලාපොරොත්තුව"
-    },
-    {
       "url_hash": "1770b458b7be9bf8",
       "url": "https://www.newswire.lk/2026/12/19/slc-thanks-australian-medical-staff-for-helping-save-ground-staff-members-life",
       "title": "SLC thanks Australian medical staff for helping save ground staff member’s life",
@@ -11021,6 +11013,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T21:35:14.429855+05:30",
       "card_headline": "නයිජීරියාවේ නත්තල් ආධාර බෙදාදීමකදී ඇති වූ තෙරපීමකින් පුද්ගලයින් 19ක් මරුට"
+    },
+    {
+      "url_hash": "6dc1c2bcf5c1d9b3",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa25tcnlmRnBDeXBueEVDM1g2WHRzQVRvdGVPdU9LaDR1X251aG1OZFJQZHZCaW1reUtwd2lEeXRkT3FaX0NSbkNtRjktbEFHN0d2UGt4VkRDYXBxN0swMXViT3lDRFpHQlhybzJ1X2VOUm1lams3NGNrQWN4YUliTnFwdkVheUw3ekRUSU9odHZSRlJlZko2SG02eHlIUTVJalRMT09fOFk",
+      "title": "Indo-Lanka talks next month as fishing dispute deepens",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-26T21:46:01.848249+05:30",
+      "card_headline": "ඉන්දු-ලංකා ධීවර ගැටලුව විසඳීමට ලබන මස සාකච්ඡා මාලාවක් ආරම්භ වේ"
     }
   ]
 }
