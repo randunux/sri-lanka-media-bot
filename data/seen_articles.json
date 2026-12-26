@@ -1,43 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "70a3a9cbdfff9150",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoYmp3ay1vX05RTEJFVWJHZEgtMDNiUmNWTTBzU3FzZEJFVGFqSmE0R2RpQ3BGWTE0NDAwMW5LQTNlRk13bVlN",
-      "title": "Former State Minister Diana Gamage sentenced to one year rigorous imprisonment",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-19T03:00:48.103483+05:30"
-    },
-    {
-      "url_hash": "fc5f5b1dbf1fea2d",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-19T03:00:48.114808+05:30"
-    },
-    {
-      "url_hash": "a82a82eb3bd4fa52",
-      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058237/diana-gets-one-years-ri-fine-for-forgery",
-      "title": "Diana gets one years’ RI, fine for forgery",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T03:02:03.222095+05:30",
-      "card_headline": "ව්‍යාජ උප්පැන්න සහතිකයකින් හැඳුනුම්පත් හැදූ ඩයනා ගමගේට වසරක බරපතළ වැඩසහිත සිරදඬුවමක්"
-    },
-    {
-      "url_hash": "8ebf4c09eaeec698",
-      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058233/open-warrant-against-shamindra-neomal-in-airbus-case",
-      "title": "Open warrant against Shamindra, Neomal in Airbus case",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T03:03:23.343054+05:30",
-      "card_headline": "Airbus ගනුදෙනු නඩුවට අදාළව ෂමීන්ද්‍ර සහ නියෝමාලිට විවෘත වරෙන්තු නිකුත් කෙරේ"
-    },
-    {
-      "url_hash": "b4ba238a0b3cf769",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHdTdFJ5NGN0WjZ6bTB6dEIwX3hfYl9qZ2VhY3dhakNXcVhwV3o4T3luTjMxUm1wc0g5ZHZzMmdaSVFkM3N1eko2LWxwWUZRWE53QWdCbUZWRnZtU3Nhdk43a3dBRTk3OW05ZUh1cnJobVBRWm5hNFFpTnhvbTRDalFtUW4zelMzY1NLdExfQW5OT2YyMmdmS19iNXQ",
-      "title": "District Results - Jaffna",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-19T05:00:58.088451+05:30"
-    },
-    {
       "url_hash": "5ed5bc84d5fa8ebe",
       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -11018,6 +10981,43 @@
       "title": "Al Jazeera network banned from operating in Pakistan",
       "source_name": "BBC World News",
       "seen_at": "2026-12-26T12:46:06.973361+05:30"
+    },
+    {
+      "url_hash": "600da7d07911289d",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04TXlsbzU3bDF6WFBVd1B4M1REcmR1dm1aMV9May1SeXJOcVVhUW0zMEtuUEVkbzhKV2VZZzllZ1dDLXBiU1JjYmFMQk9Edw",
+      "title": "Sri Lanka’s tourism campaign on CNN goes live",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-26T13:00:43.713893+05:30"
+    },
+    {
+      "url_hash": "3dbc4f108085c9e6",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZUlDWTFFREpVUUZ6MjRycEw3YkR4djVjZTFaX2NDbmpfN2IxaXdEZ2ZNRjNRXzRGN0pCMnZYTHg1aHBUOHlMMWVaaURBdEFLWlk1YW5kTzVURE9UTjdjSVQ2VGtNTUN1ZGtwVHEzenpTN0pCckZFYjY2NkpSTG85ODN3N2JGbllDVkc3SVZ1WVJpcjBQVEE",
+      "title": "Sri Lanka Marks 22 Years Since Devastating 2004 Tsunami",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-26T13:00:43.724043+05:30"
+    },
+    {
+      "url_hash": "cd1d5b5ac11ab426",
+      "url": "https://hiru.lk/P5Dmkp",
+      "title": "දකුණු අප්‍රිකාවේ මීටර් 200 ජාතික වාර්තාවට හිමිකම් කියූ ක්ලැරන්ස් දිවියෙන් සමුගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T13:00:43.734330+05:30"
+    },
+    {
+      "url_hash": "426edbb81ec85931",
+      "url": "https://www.newswire.lk/2026/12/26/level-2-landslide-warnings-issued-for-areas-in-two-districts",
+      "title": "Level 2 landslide warnings issued for areas in two districts",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T13:08:10.144500+05:30",
+      "card_headline": "මහනුවර සහ නුවරඑළිය ඇතුළු දිස්ත්‍රික්ක 4කට Level 2 අනතුරු ඇඟවීම් නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "3c326a6cccc89995",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYUZ4SjFPTmxiVkdTdjltWXdtYS1ZZDIydGxjX3JnWHY4OXhJSmQ1WmVROE96QzByYnBYMXBUYTd5WHVfZjlYbWM4MVREeDNjYVFxcDhLM01FMlJ3Y0tJSjVJSDdldHZFQ2QwQU9XY1AxYlNvR0RGd09qeUdyc0V5M2VJWVYweFlWWGw5M3lQWklCTzhkcDVyUW5ZZkQ",
+      "title": "Sajith accuses government of mismanagement over LPG shortage",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-26T13:08:27.214742+05:30",
+      "card_headline": "ගෑස් හිඟය හමුවේ ආණ්ඩුවේ අදූරදර්ශී  අසාර්ථකත්වය දැඩි ලෙස විවේචනය කරන බව සජිත් කියයි"
     }
   ]
 }
