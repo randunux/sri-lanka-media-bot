@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "22e43192": {
-      "page": "voj",
-      "title": "Accident involving container truck disrupts traffic on Colombo–Kandy road",
-      "summary": "Accident involving container truck disrupts traffic on Colombo–Kandy road Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "කොළඹ - මහනුවර පාරේ **කන්ටේනර් රථයක් අනතුරට ලක්වීමෙන්** දැඩි වාහන තදබදයක්",
-      "facebook_post": "කොළඹ - මහනුවර ප්‍රධාන මාර්ගයේ සිදුවූ කන්ටේනර් රථ අනතුරක් හේතුවෙන් එම මාර්ගයේ ගමනාගමන කටයුතුවලට දැඩි බාධා එල්ල වී තිබේ. අනතුරත් සමඟ අදාළ ප්‍රදේශයේ දැවැන්ත වාහන තදබදයක් නිර්මාණය වී ඇති බව පොලිසිය තහවුරු කරයි.\n\nස්ථානයට ළඟා වූ පොලිස් නිලධාරීන් සහ ප්‍රදේශවාසීන් එක්ව මාර්ගයේ ගමනාගමනය යථා තත්ත්වයට පත් කිරීමටත්, අවහිර වූ වාහන ඉවත් කිරීමටත් මෙහෙයුම් ක්‍රියාත්මක කරති. එම මාර්ගයේ ගමන් ගන්නා රියදුරන්ට විකල්ප මාර්ග භාවිත කරන ලෙස පොලිසිය වැඩිදුරටත් උපදෙස් දෙයි.",
-      "caption": "කොළඹ - මහනුවර ප්‍රධාන මාර්ගයේ සිදුවූ කන්ටේනර් රථ අනතුරක් හේතුවෙන් එම මාර්ගයේ ගමනාගමන කටයුතුවලට දැඩි බාධා එල්ල වී තිබේ. අනතුරත් සමඟ අදාළ ප්‍රදේශයේ දැවැන්ත වාහන තදබදයක් නිර්මාණය වී ඇති බව පොලිසිය තහවුරු කරයි.\n\nස්ථානයට ළඟා වූ පොලිස් නිලධාරීන් සහ ප්‍රදේශවාසීන් එක්ව මාර්ගයේ ගමනාගමනය යථා තත්ත්වයට පත් කිරීමටත්, අවහිර වූ වාහන ඉවත් කිරීමටත් මෙහෙයුම් ක්‍රියාත්මක කරති. එම මාර්ගයේ ගමන් ගන්නා රියදුරන්ට විකල්ප මාර්ග භාවිත කරන ලෙස පොලිසිය වැඩිදුරටත් උපදෙස් දෙයි.\n\n#ColomboKandyRoad #TrafficAlertLK #SriLankaNews #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sri_Lanka_Railroads_Map.svg/1280px-Sri_Lanka_Railroads_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/National_Cathedral_Monks_Walk_for_Peace_Washington_DC_2026-02-10_15-00-45_1.jpg/1280px-National_Cathedral_Monks_Walk_for_Peace_Washington_DC_2026-02-10_15-00-45_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Pinnawala_Orphanage.jpg/1280px-Pinnawala_Orphanage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Colombo Kandy road accident",
-      "unsplash_query": "truck traffic road",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "22e43192",
-      "created_at": "2026-12-25T16:01:13.650939+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 2635,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCktrLkXz3rK2ZCi_w_Pxy3wQZBXR5QACGRdrG8fZeFXybbkZ3fcWbwEAAwIAA3cAAz0E",
-      "text_message_id": 2636
-    },
     "cdba0a80": {
       "page": "voj",
       "title": "Over 23,000 affected by Cyclone Kaani in Sri Lanka",
@@ -1607,6 +1580,33 @@
       "photo_message_id": 2749,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCr1rL1KBZ7tiNu8gfyPIwZiAwofU-AACRBNrG8fZgFWwaYCpNAY7dQEAAwIAA3cAAz0E",
       "text_message_id": 2750
+    },
+    "4d61adc6": {
+      "page": "voj",
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "source_name": "BBC World News",
+      "category": "world_news",
+      "color_preset": "breaking",
+      "card_headline": "බ්‍රසීලයේ වැඩිහිටි නිවාසයක හදිසි ගින්නකින් **මුපසන් වැඩිහිටියන් 14ක්** මරුට",
+      "facebook_post": "බ්‍රසීලයේ දකුණුදිග සැන්ටා කැටරිනා ප්‍රාන්තයේ පෝර්ටෝ බෙලෝ නගරයේ පිහිටි ලීරියෝ ඩො කැම්පෝ වැඩිහිටි නිවාසයේ හදිසි ගින්නක් හටගැනීමෙන් අවම වශයෙන් පුද්ගලයින් 14 දෙනෙකු ජීවිතක්ෂයට පත්ව තිබේ. සිකුරාදා සන්ධ්‍යාවේ හටගත් මෙම බිහිසුණු ගින්න මේ වන විට පාලනය කර ඇති බවත්, අතුරුදන් වූවන් සෙවීමේ මෙහෙයුම් අඛණ්ඩව ක්‍රියාත්මක වන බවත් එරට ගිනි නිවන අංශ ප්‍රකාශ කළේය.\n\nගින්නට හේතුව මෙතෙක් අනාවරණය වී නොමැති අතර, සිද්ධියෙන් මියගිය සියලු දෙනා වැඩිහිටියන් බව O Globo පුවත් වෙබ් අඩවිය වාර්තා කරයි. මියගිය අයගේ පවුල්වලට ශෝකය පළ කර ඇති ප්‍රාන්ත බලධාරීන්, පූර්ණ ෆොරෙන්සික් විමර්ශනයක් ආරම්භ කර ඉක්මන් පිළිතුරු ලබා දෙන බවට පොරොන්දු වී තිබේ. අනතුර හේතුවෙන් එම නගරයේ දින හතක ශෝක කාලයක් ප්‍රකාශ කර ඇත.",
+      "caption": "බ්‍රසීලයේ දකුණුදිග සැන්ටා කැටරිනා ප්‍රාන්තයේ පෝර්ටෝ බෙලෝ නගරයේ පිහිටි ලීරියෝ ඩො කැම්පෝ වැඩිහිටි නිවාසයේ හදිසි ගින්නක් හටගැනීමෙන් අවම වශයෙන් පුද්ගලයින් 14 දෙනෙකු ජීවිතක්ෂයට පත්ව තිබේ. සිකුරාදා සන්ධ්‍යාවේ හටගත් මෙම බිහිසුණු ගින්න මේ වන විට පාලනය කර ඇති බවත්, අතුරුදන් වූවන් සෙවීමේ මෙහෙයුම් අඛණ්ඩව ක්‍රියාත්මක වන බවත් එරට ගිනි නිවන අංශ ප්‍රකාශ කළේය.\n\nගින්නට හේතුව මෙතෙක් අනාවරණය වී නොමැති අතර, සිද්ධියෙන් මියගිය සියලු දෙනා වැඩිහිටියන් බව O Globo පුවත් වෙබ් අඩවිය වාර්තා කරයි. මියගිය අයගේ පවුල්වලට ශෝකය පළ කර ඇති ප්‍රාන්ත බලධාරීන්, පූර්ණ ෆොරෙන්සික් විමර්ශනයක් ආරම්භ කර ඉක්මන් පිළිතුරු ලබා දෙන බවට පොරොන්දු වී තිබේ. අනතුර හේතුවෙන් එම නගරයේ දින හතක ශෝක කාලයක් ප්‍රකාශ කර ඇත.\n\n#BrazilFire #WorldNews #PortoBelo #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c6/SearsHouse115.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://pixabay.com/get/g583f4f64c302becba83ebec08f4a75673e172cacd1f33be03fa19457d18fa2c0e0a0bb51d4d09632c30ef318be10d72f52099e98cbb02c27894de169db5834cc_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "Brazil retirement home fire",
+      "unsplash_query": "fire disaster rescue",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "4d61adc6",
+      "created_at": "2026-12-26T11:20:02.683210+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 2751,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCr9rL1WMQOlu5JiB5WtSk9MV1QwuqgACTRNrG8fZgFWCQqJ_-b1UjwEAAwIAA3cAAz0E",
+      "text_message_id": 2752
     }
   }
 }
