@@ -1,52 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b81e4999a2bdeab3",
-      "url": "https://hiru.lk/x7Qy7S",
-      "title": "හොරණ පාන් කඩේ හන්දියෙන් හිසේ තුවාල සහිත මළ සිරුරක්: අනතුරක් ද අපරාධයක් දැයි විමර්ශන",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T10:46:39.849152+05:30",
-      "card_headline": "හොරණ පාන් කඩේ හන්දියෙන් හිසේ තුවාල සහිත මළ සිරුරක් හමුවෙයි"
-    },
-    {
-      "url_hash": "0699c39450ff1ff6",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXJVU1k4MzlkX3oyTGlOdzRLVlh3SjIzUDVYTVMzdWZ3R1JkdTVZY0lwdjZkSk01WUZPXzEzOGtFNjR2RkhwT2IyUUF1NklMX3RVSHJPRHdIdzN3ZjBuS1NZY3lYRzd5RkVjWGFUR09JaTA2VGJsUTJpYkM5VkdqcE9OcmdrSlVSN0FpNnU3OFFCMDdFV1VUVGFuVzgwbV80QUlaWkZR",
-      "title": "Local Authority - Eravur Pattu PS",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-19T11:01:21.237015+05:30"
-    },
-    {
-      "url_hash": "5cda787ee4b7d494",
-      "url": "https://hiru.lk/7VSmT5",
-      "title": "බන්ධනාගාර බස් රථයක් සහ වෑන් රථයක් ගැටී 4ක් රෝහලේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T11:02:41.790585+05:30",
-      "card_headline": "බන්ධනාගාර බස් රථයක් වෑන් රථයක ගැටී පුද්ගලයින් 4 දෙනෙකු රෝහල්ගත කෙරේ"
-    },
-    {
-      "url_hash": "b56af30f97f6cf55",
-      "url": "https://hiru.lk/waA2P9",
-      "title": "ගාල්ල දුම්රිය ස්ථානයේ වෙඩි තැබීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T11:15:49.276251+05:30"
-    },
-    {
-      "url_hash": "f8327054369696f5",
-      "url": "https://www.newswire.lk/2026/12/19/one-injured-in-shooting-near-galle-railway-station",
-      "title": "One injured in shooting near Galle Railway Station",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T11:16:02.506586+05:30",
-      "card_headline": "ගාල්ල දුම්රිය ස්ථානය අසල ආපන ශාලාවක වෙඩි තැබීමකින් එක් අයෙක් තුවාල ලබා රෝහලේ"
-    },
-    {
-      "url_hash": "a8c4b27c7ffeb864",
-      "url": "https://www.newswire.lk/2026/12/19/trincomalee-port-revenue-hits-rs-3-28-billion-surpasses-2025-earnings-by-25-7",
-      "title": "Trincomalee Port revenue hits Rs. 3.28 billion, surpasses 2025 earnings by 25.7%",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T11:16:15.095225+05:30",
-      "card_headline": "ප්‍රතිස්ථාපිත ත්‍රිකුණාමලය වරාය ආදායම රුපියල් බිලියන 3.28ක් ඉක්මවා යයි"
-    },
-    {
       "url_hash": "a3f3a6e16516d0a3",
       "url": "https://hiru.lk/pXNbJ5",
       "title": "දකුණු මුහුදේදී ඇල්ලූ බහුදින ධීවර යාත්‍රාවේ රු. බිලියන 2ක් පමණ වටිනා මත්ද්‍රව්‍ය කිලෝ 100කට ආසන්න ප්‍රමාණයක්",
@@ -11020,6 +10974,49 @@
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "source_name": "BBC World News",
       "seen_at": "2026-12-26T22:05:18.985372+05:30"
+    },
+    {
+      "url_hash": "95b6b1252129c3e0",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb0l4T0ZXT1Mza0VSZkRXUnhsc2tZUzc4R2tfbUdsVjdiYjBZVlVlVTF1VzhhMUF6bE1yZmZrRGFhU3ZFbG45T2ExV3dvMDZBR0pPNGt6MG9iMmVTNFBsNVl2V0stMVk4VTNwUA",
+      "title": "ONLINE Christmas Storytelling at British Council",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-27T00:00:55.136133+05:30"
+    },
+    {
+      "url_hash": "3f58603d123eddbd",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWZwQXN0bnZxMUtyMUVZdEUxcExIVTh3OFFPeGJOWHJTeUNLMnZ4UzRRV2EtU21yeXpIZjk2LTJNY3piMExBSmszcWk3Q3psWHpuYVg3TkRxRTV0dVBwSkZfb01udGtKcTNSLUo3M1hTd2h1NGVCejJNM3IybzU5a1VwYVV5Q2V4eHI2Sm1aSTF0ZFhZMWlaRFkzVnprS0t0",
+      "title": "1,900 national-level NGOs inactive due to lack of funding",
+      "source_name": "Sri Lanka Mirror",
+      "seen_at": "2026-12-27T00:00:55.152606+05:30"
+    },
+    {
+      "url_hash": "b68152266c2d6a5c",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-27T00:00:55.168862+05:30"
+    },
+    {
+      "url_hash": "dd654b099d4316c2",
+      "url": "https://hiru.lk/t5tB7Z",
+      "title": "\"සැබෑ මිත්‍රත්වය තහවුරු වන්නේ දුෂ්කර අවස්ථාවලදී\" : හසීනා වෙනුවෙන් නාමල්ගෙන් X සටහනක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T00:00:55.185285+05:30"
+    },
+    {
+      "url_hash": "bfecd8b78c75262e",
+      "url": "https://hiru.lk/QNx3Jf",
+      "title": "පාර්ලිමේන්තු මන්ත්‍රීනි අම්බිගා සැමුවෙල්ගේ මෑණියන් අභාවප්‍රාප්ත වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T00:00:55.201260+05:30"
+    },
+    {
+      "url_hash": "4ef28168aeca7652",
+      "url": "https://hiru.lk/1m1yLA",
+      "title": "මහියංගනය අවට ප්‍රදේශ රැසකට හෙට පස්වරු 6.00 දක්වා ජල සැපයුම අත්හිටුවයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T00:01:16.370723+05:30",
+      "card_headline": "මහියංගනය අවට ප්‍රදේශ රැසකට හෙට පස්වරු 6 දක්වා ජල සැපයුම අත්හිටුවයි"
     }
   ]
 }
