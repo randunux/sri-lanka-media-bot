@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "fd02f523287840ef",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUEFRTzJ5dUR2OFlmN2JkeEFVYVprSHFzYVpOQzdZam1MT3FHQVJhN2xvT2NPVEtrUFV5dWJZNnB4OFRKbjNhdDB1c0dkS281Tll1cVRtYlJhU3M2Y3otYjdKd3FLMkk2a0RuYlYzWGhvS3E2M0V6dU1RUU03MTlod3lPNktCUm5YRElqeGxJdzJnVlZh",
-      "title": "Tatarstan to offer 500 jobs to Sri Lankan workers in 2027",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-19T02:01:03.750851+05:30"
-    },
-    {
-      "url_hash": "d7bbc556086f2690",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-19T02:01:03.768929+05:30"
-    },
-    {
-      "url_hash": "0d0943a4727c725b",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-19T02:01:03.786865+05:30"
-    },
-    {
       "url_hash": "d71603b07fd522ca",
       "url": "https://www.newswire.lk/2026/12/19/sri-lanka-and-india-move-to-resume-etca-negotiations",
       "title": "Sri Lanka and India move to resume ETCA negotiations",
@@ -11015,6 +10994,27 @@
       "title": "Archive | Sri Lanka News | Ada Derana | Truth First",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-26T11:30:50.153578+05:30"
+    },
+    {
+      "url_hash": "d72b13ac8da90a48",
+      "url": "https://dailynews.lk/2026/12/26/local/1059340/50-lady-ridgeway-hospital-staff-honoured-at-suwa-abhiman-awards-2026",
+      "title": "50 Lady Ridgeway Hospital staff honoured at Suwa Abhiman Awards 2026",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-26T11:45:52.478362+05:30"
+    },
+    {
+      "url_hash": "24a872c0d5f63a46",
+      "url": "https://hiru.lk/8Z8CpS",
+      "title": "සේනානායක සමුද්‍රයේ වාන් දොරටු පහක් විවෘත කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T11:45:52.489983+05:30"
+    },
+    {
+      "url_hash": "a25892ce471b36c6",
+      "url": "https://hiru.lk/wMYQA5",
+      "title": "මී මැස්සාටත් හිතක් පපුවක් තියෙනවා - ඉතාලිය නීති ගෙනෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T11:45:52.502103+05:30"
     }
   ]
 }
