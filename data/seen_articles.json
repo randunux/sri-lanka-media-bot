@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "afd1a5435c54878c",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lREpISWwybGp3YUdlcEhKZDQ0X19sWjRnUUs0QjNxLWdTRXBENUluQ0ExVmR3XzF0a19EQlA1YTJGUG9WcDVB",
-      "title": "Over 23,600 complaints resolved under special programme to assist migrant workers: SLBFE",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-19T00:00:51.007896+05:30"
-    },
-    {
       "url_hash": "40257b41264bef53",
       "url": "https://dailynews.lk/2026/12/18/breaking-news/1058122/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
       "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
@@ -11009,6 +11002,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T10:03:51.372043+05:30",
       "card_headline": "නීති විරෝධීව ගෙන්වා එකලස් කළ යතුරුපැදි 08ක් සමඟ සැකකරුවන් දෙදෙනෙකු අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "c22a72004fc3fe66",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRm5PNEE0bWtPR00wQUNZVUptOUs1NFY5U2dTWEo2MWNqaHNaRHlKWHRrVjVpZzF5Tnd1S0FmX3FJRWwxNTA2Q0xDX29GRHJSTjVTcXZyM2tsclJWR1lETlQ0MUlWYkR1T3F6TUZJUkJXZTJXV29lLTZGTHJTMTB0TjBselNWWDJRV1NoV1hJajgtSVU0NTNCY1UzLWpraGROUHROaGx5bXBBT3JJZG5uR253XzZGeHcyc21ySlZHODBwVmtWamo0TzdWaDk1YkdWeFJXUg",
+      "title": "A race against time at sea: Sri Lanka Navy saves elephant from drowning off Kirinda",
+      "source_name": "Sri Lanka Navy",
+      "seen_at": "2026-12-26T10:17:55.862852+05:30",
+      "card_headline": "කිරිඳිමුහුදේ දියවැටෙමින් තිබූ අලියෙකු ශ්‍රී ලංකා නාවික හමුදාව නියමිත මොහොතේ මුදා ගනියි"
     }
   ]
 }
