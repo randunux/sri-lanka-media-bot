@@ -1,38 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7fd616bdc8d4f788",
-      "url": "https://www.newswire.lk/2026/12/18/vehicle-prices-and-taxes-deputy-finance-minister-reveals-govts-position",
-      "title": "Vehicle prices and taxes: Deputy Finance Minister reveals Govt’s position",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T06:16:37.426489+05:30",
-      "card_headline": "වාහන ආනයන බදු අභිරහස: වාහන බදු බර ඉවත් කිරීම ගැන අවසාන තීරණයක් නැතැයි නියෝජ්‍ය ඇමති කියයි"
-    },
-    {
-      "url_hash": "b3291314fc586b18",
-      "url": "https://www.newswire.lk/2026/12/19/government-may-be-forced-to-dissolve-parliament-next-year-marikkar",
-      "title": "Government may be forced to dissolve Parliament next year – Marikkar",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T06:16:50.222281+05:30",
-      "card_headline": "ආර්ථික අර්බුදය නොවිසඳුවහොත් ලබන වසරේදී පාර්ලිමේන්තුව විසුරුවන්නට සිදුවේවි — මරික්කාර් කියයි"
-    },
-    {
-      "url_hash": "2b5b71919f243ef7",
-      "url": "https://www.newswire.lk/2026/12/18/sri-lanka-cert-and-unodc-push-cross-border-cybercrime-pact-at-colombo-summit",
-      "title": "Sri Lanka CERT and UNODC push cross-border cybercrime pact at Colombo summit",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T06:17:01.767917+05:30",
-      "card_headline": "සයිබර් අපරාධ මැඩලීමට කොළඹදී ජාත්‍යන්තර සමුළුවක් ශ්‍රී ලංකා CERT සහ UNODC මැදිහත්වීමෙන්"
-    },
-    {
-      "url_hash": "16658cbd8baf3ecf",
-      "url": "https://www.newswire.lk/2026/12/18/16-year-old-rape-case-court-of-appeal-acquits-man-sentenced-to-10-years-in-prison",
-      "title": "16-year-old rape case: Court of Appeal acquits man sentenced to 10 years in prison",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T06:17:15.825428+05:30",
-      "card_headline": "ඩීඑන්ඒ සාක්ෂිවල බරපතළ අඩුපාඩු: වසර 10ක සිරදඬුවම් ලැබූ පුද්ගලයෙක් අභියාචනාධිකරණයෙන් නිදහස්"
-    },
-    {
       "url_hash": "9f816b3ae4f15a41",
       "url": "http://island.lk/solar-power-curtailment-hits-producers",
       "title": "Solar power curtailment hits producers",
@@ -11021,6 +10989,36 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-26T14:16:34.061582+05:30",
       "card_headline": "Boko Haram ත්‍රස්ත ප්‍රහාරයකින් Niger සීමාවේදී Chad සෙබළුන් 56ක් මරුට"
+    },
+    {
+      "url_hash": "0f594494ee12f143",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPazk3a0pfZHpoclpjNktDUEtKYWlSY1l0RDR0bkxhM0J5aXlNWnhBcXRxNlFmd2h3RUpaSl9nc0ZzY0xyN0xVWTZrR2k5dHc2TkIxek9Na2M5a25iLTBySUF2MGhxQm42WkM5QTJNaEJMTm9vbkY2RzVWTUM4aFlQWVVnc0FXajRQTzEzMG5KUjdvUy1KSmhwdXgtUV9BVllpelE",
+      "title": "District Results - Batticaloa",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T14:30:51.149615+05:30"
+    },
+    {
+      "url_hash": "c1e9ce92fc20b637",
+      "url": "https://hiru.lk/wQQKg3",
+      "title": "හිටපු ජනපති මහින්දසුනාමි ව්‍යසනය සිහිපත් කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T14:30:51.163729+05:30"
+    },
+    {
+      "url_hash": "da1fbfc2ba7c959c",
+      "url": "https://www.newswire.lk/2026/12/26/basl-and-uk-bar-council-agree-to-expand-professional-cooperation",
+      "title": "BASL and UK Bar Council agree to expand professional cooperation",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T14:31:27.657762+05:30",
+      "card_headline": "ශ්‍රී ලංකා නීතිඥ සංගමය සහ බ්‍රිතාන්‍ය බැර් කවුන්සිලය අතර වෘත්තීය සහයෝගීතාව පුළුල් කිරීමට එකඟතාව"
+    },
+    {
+      "url_hash": "83d4fa96499af6d4",
+      "url": "https://hiru.lk/xY7rs2",
+      "title": "නුගේගොඩ සුවඳ විලවුන් වෙළෙඳසලකට නඩු – උත්සව සමයේ ‘සේල්’ ගැනත් දැඩි අවධානයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T14:32:10.870954+05:30",
+      "card_headline": "නුගේගොඩ සුවඳ විලවුන් හලකට නඩු: උත්සව සමයේ Sale ගැන දැඩි අවධානයක්"
     }
   ]
 }
