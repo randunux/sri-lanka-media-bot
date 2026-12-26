@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c7a8a6e3d3022f80",
-      "url": "https://hiru.lk/m8ZXn3",
-      "title": "BBC බැලුවත් නැතත් පවුම් 150ක බිලක්! : බ්‍රිතාන්‍යයේ අලුත්ම සැලසුම",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T00:00:50.888891+05:30"
-    },
-    {
-      "url_hash": "ce73d8fb97c6fd7b",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pMHBSeV9mUTltMXBiYjI3ZkZNamhycnQ5OXRGVC1vNS1ZU2xiRV9YaE96cFh2elVIV3htWkYta3VORlRxUHI0",
-      "title": "President calls for expedited, scientifically guided conservation of historic Deegavapi Maha Seya",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-19T00:00:50.901144+05:30"
-    },
-    {
-      "url_hash": "7c0896d08717eedb",
-      "url": "https://www.newswire.lk/2026/12/18/magnitude-7-2-quake-strikes-off-japans-hokkaido-with-no-tsunami-risk",
-      "title": "Magnitude 7.2 quake strikes off Japan’s Hokkaido with no tsunami risk",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T00:00:50.912640+05:30"
-    },
-    {
-      "url_hash": "df271ae9295deb0f",
-      "url": "https://dailynews.lk/2026/12/18/local/1058176/president-directs-expert-committee-to-oversee-restoration-of-deegavapi-maha-seya",
-      "title": "President directs expert committee to oversee restoration of Deegavapi Maha Seya",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T00:00:50.924380+05:30"
-    },
-    {
       "url_hash": "a694a9bebf3b1bb7",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLTFNQUk5cmU1TkZfUHloeG8zaDFTcHlQMnhNWU9MdXVramtUczktSm4teGJ6Y2lwRi1HZmRfNEptcHBGc05wYnZSTUF4aVJITVo5X1h2VEtTOXJyVTlLamhoMGt3S0VraXpiSmlmMDBWZTloZ3UzcjhyVVJkcFZCUXZFVnBNaTUyYjlwOFZlalk2QkUxOWRnaExaTQ",
       "title": "Russia-Sri Lanka Bilateral Relations & Trade: December 2026 Update",
@@ -11002,6 +10974,35 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-26T09:15:59.401483+05:30",
       "card_headline": "ශ්‍රී ලංකාව වටා මුහුදු ප්‍රදේශවලට පැයට කිලෝමීටර 50ක තද සුළං සහ රළු කාලගුණයක්"
+    },
+    {
+      "url_hash": "a13bf0fbd7792de2",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LbWdWMXdfaG9oRG9SYjRIWVVWaDh3TTFDbVJsbUZmQjVGRlQtRFZyMVc1eGhtdFZJU3pySmxCZko5OWdiVVE4",
+      "title": "5.5 magnitude earthquake strikes Indonesia's Sulawesi island",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T09:31:28.395863+05:30"
+    },
+    {
+      "url_hash": "2b99b9cb8c65292c",
+      "url": "https://www.newswire.lk/2026/12/26/south-africas-200m-record-holder-clarence-munyai-dies-aged-28",
+      "title": "South Africa’s 200m record holder Clarence Munyai dies aged 28",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T09:31:28.407525+05:30"
+    },
+    {
+      "url_hash": "f667710d9a4883d2",
+      "url": "https://hiru.lk/Qq5fSg",
+      "title": "සුනාමියෙන් අහිමි වූ ජීවිත සිහිපත් කරමින් අද පෙ.ව. 9.25 සිට 9.27 දක්වා විනාඩි දෙකක නිහඬතාවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T09:31:28.418850+05:30"
+    },
+    {
+      "url_hash": "cea488fc18ebbc59",
+      "url": "https://www.newswire.lk/2026/12/26/two-arrested-with-elephant-pearl-intended-for-sale",
+      "title": "Two arrested with elephant pearl intended for sale",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T09:34:58.131083+05:30",
+      "card_headline": "විකිණීමට සූදානම් කළ ගජමුතු මැණිකක් සමඟ සැකකරුවන් දෙදෙනෙකු නවාගමුවේදී අත්අඩංගුවට"
     }
   ]
 }
