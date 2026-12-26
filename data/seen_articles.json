@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b14360d15a0e62ea",
-      "url": "https://dailynews.lk/2026/12/19/sports/1058145/sl-australia-second-womens-odi-ends-in-no-result",
-      "title": "SL-Australia second Women’s ODI ends in no result",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T02:01:03.988146+05:30"
-    },
-    {
       "url_hash": "70a3a9cbdfff9150",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoYmp3ay1vX05RTEJFVWJHZEgtMDNiUmNWTTBzU3FzZEJFVGFqSmE0R2RpQ3BGWTE0NDAwMW5LQTNlRk13bVlN",
       "title": "Former State Minister Diana Gamage sentenced to one year rigorous imprisonment",
@@ -11018,6 +11011,13 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-26T12:36:44.731136+05:30",
       "card_headline": "පුල්මුඩේ නාවික හමුදා මෙහෙයුමකින් නීතිවිරෝධී ඖෂධ පෙති 1,200ක් භාරයට"
+    },
+    {
+      "url_hash": "f6bf7f2272b83ad6",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-26T12:46:06.973361+05:30"
     }
   ]
 }
