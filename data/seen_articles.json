@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0038b89e498e67e9",
-      "url": "https://hiru.lk/WX2v25",
-      "title": "ශිලා ලේඛන 275න් 110ක් තවමත් ප්‍රකාශයට පත්කර නැහැ - පුරාවිද්‍යාවේ ප්‍රමාදයක් ගැන හෙළිදරව්වක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T08:16:03.217540+05:30",
-      "card_headline": "ශිලා ලේඛන 275න් 110ක් තවමත් ප්‍රකාශයට පත් කර නැතැයි හෙළිවෙයි"
-    },
-    {
-      "url_hash": "47f7d4ff2e7828ae",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5QbVJiNnU4Q3BtWHF3NEhUODJqcUxhV1ZoZGU4RDFXZ01hb1FmTjMxRjlZR25RaWlNU3Q0",
-      "title": "No threat to Maldives from developing low-pressure system near Sri Lanka: MET",
-      "source_name": "Howl.link",
-      "seen_at": "2026-12-19T08:30:47.615931+05:30"
-    },
-    {
-      "url_hash": "e79c725a7cc5a392",
-      "url": "https://hiru.lk/8TZMgj",
-      "title": "'කුඹුරේ බඩඉරිඟු හදමු' ජාතික වැඩසටහන අද අනුරපුරයේදී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T08:30:47.631282+05:30"
-    },
-    {
-      "url_hash": "570edea917389fd3",
-      "url": "http://island.lk/diana-gamage-sentenced-to-one-year-ri-for-forged-documents",
-      "title": "Diana Gamage sentenced to one year RI for forged documents",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T08:31:01.157217+05:30",
-      "card_headline": "ව්‍යාජ හැඳුනුම්පත් සකස් කළ ඩයනා ගමගේට වසරක බරපතළ සිරදඬුවම් කොළඹ මහාධිකරණය නියම කරයි"
-    },
-    {
       "url_hash": "f404ee9e75535918",
       "url": "http://island.lk/rainy-weather-to-continue-as-low-pressure-disturbance-affects-sri-lanka",
       "title": "Rainy weather to continue as low-pressure disturbance affects Sri Lanka",
@@ -11020,6 +10990,35 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T16:47:04.430170+05:30",
       "card_headline": "නීතිවිරෝධී ලෙස අධිබලැති යතුරුපැදි ආනයනය කළ ජාඇල තරුණයින් පිරිසක් රිමාන්ඩ්"
+    },
+    {
+      "url_hash": "e21dcf2269961fc6",
+      "url": "https://www.newswire.lk/2026/12/26/mahinda-rajapaksa-holds-tsunami-remembrance-ceremony-in-colombo",
+      "title": "Mahinda Rajapaksa holds tsunami remembrance ceremony in Colombo",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T17:01:06.294761+05:30"
+    },
+    {
+      "url_hash": "c848908c39844722",
+      "url": "https://hiru.lk/8FP4Xt",
+      "title": "වයෝවෘද්ධ මව සමග ජීවත් වූ පුතුට නිවසේදී අත්වූ අවාසනාවන්ත ඉරණම",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T17:01:06.310458+05:30"
+    },
+    {
+      "url_hash": "181cf762c763fa46",
+      "url": "https://hiru.lk/kP6yDv",
+      "title": "හැකර්ලාගේ අතට ඉන්දීය බැංකු හතක් - ඩිජිටල් සේවාවලටත්  තාවකාලික තිත",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T17:01:06.325927+05:30"
+    },
+    {
+      "url_hash": "d2479e0cf26b9b13",
+      "url": "https://dailynews.lk/2026/12/26/local/1059349/dmt-sets-january-31-deadline-to-clear-uncollected-number-plates",
+      "title": "DMT sets January 31 deadline to clear uncollected number plates",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-26T17:01:49.432458+05:30",
+      "card_headline": "නොගත් වාහන අංක තහඩු ලක්ෂයකට ජනවාරි 31 අවසන් දිනය DMTයෙන් දැනුම්දෙයි"
     }
   ]
 }
