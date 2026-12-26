@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "41454bf7c0653f5a",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vUmU0em51aHFiQlhKdU90RDVQT3A4TktIVm5jR0JVT1pVc1RGc2kySmdBdFZKY2VqLTlXOHVWdXJDVm5lLV9N",
-      "title": "Article not found | Sri Lanka News | Ada Derana | Truth First",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T18:46:19.729703+05:30"
-    },
-    {
-      "url_hash": "e58d8608b7333f7d",
-      "url": "https://www.newswire.lk/2026/12/18/8-consecutive-series-without-a-win-in-2026-sri-lanka-eye-historic-turnaround-in-india",
-      "title": "8 consecutive series without a win in 2026: Sri Lanka eye historic turnaround in India",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T18:46:19.742464+05:30"
-    },
-    {
       "url_hash": "3f20be1dc344e89b",
       "url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
       "title": "Eight people die as floods hit Tanzanian capital",
@@ -11001,6 +10987,21 @@
       "source_name": "ESPNcricinfo - Sri Lanka Cricket",
       "seen_at": "2026-12-26T07:35:41.010779+05:30",
       "card_headline": "ඉන්දියාව සමඟ පැවැත්වෙන තීරණාත්මක තරගයේදී ශ්‍රී ලංකා පිල ඉතිහාසය වෙනස් කිරීමට සූදානම්"
+    },
+    {
+      "url_hash": "f25624fcf24247cf",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOemJMUFY5SmdLbS16anBXcm04cDRhaF9QcGNGUGt1ZFVkQTc1MU5qV1Z1VlVsVW9oN2pGOGlOVFp2dWF0dkY4YWJnc1B2QTBiY1pZRFFPdVBuMDJidGwzN0w1UzhiZVplcE5oRmJKZU5PYmdXQkl2T2dhbWdXeEFVLWFpYVRVb3JwWDB1cm03UFQ1U1dKcmxZTnJBQ2hwQlN5TVZ1OERXUnRCOE1pNG5MNWZtNkkxX2NSd1ppYlp6U0VSTXVSZmdfd3JPeHpWTGt3WVp5NzJqY3JpLU1JcGtSelo4T1haNWRWaVNz",
+      "title": "India and Sri Lanka resume ETCA trade talks stalled since 2024",
+      "source_name": "Decode Civils",
+      "seen_at": "2026-12-26T07:45:54.126756+05:30"
+    },
+    {
+      "url_hash": "384068e2de8b6b32",
+      "url": "https://hiru.lk/xS04Tv",
+      "title": "නත්තලට පෙරදින අධිවේගයේ ආදායම කෝටි 6ට ළං වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T07:46:08.816952+05:30",
+      "card_headline": "නත්තලට පෙරදින අධිවේගී මාර්ගවල ආදායම රුපියල් මිලියන 60කට ආසන්න වෙයි"
     }
   ]
 }
