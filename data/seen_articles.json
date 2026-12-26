@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1bac87c3b3f4dba4",
-      "url": "https://dailynews.lk/2026/12/19/breaking-news/1058224/soc-to-consult-tu-reps-on-psta",
-      "title": "SOC to consult TU reps on PSTA",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-19T06:16:07.400166+05:30"
-    },
-    {
       "url_hash": "bc1b335f855ca3a7",
       "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
       "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
@@ -11018,6 +11011,14 @@
       "title": "බලා ඉද්දීම පිළිකාව පැතිරෙනවා - එංගලන්තයේ රෝගීන් ලක්ෂයක් පෝලිමේ",
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T13:16:15.599465+05:30"
+    },
+    {
+      "url_hash": "ee26b272e2b80e98",
+      "url": "https://hiru.lk/1SnJVp",
+      "title": "මාලදිවයිනේ නත්තල් සැමරුම් තහනම ගැන විශේෂ නිවේදනයක් – චක්‍රලේඛය නිකුත් කිරීම ගැන විමර්ශනයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T13:31:22.015943+05:30",
+      "card_headline": "මාලදිවයිනේ නත්තල් සැමරුම් තහනම ගැන විශේෂ විමර්ශනයක් ඇරඹෙයි"
     }
   ]
 }
