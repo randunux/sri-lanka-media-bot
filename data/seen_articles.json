@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0b9958d85845a243",
-      "url": "https://www.newswire.lk/business/hbo-max-launches-on-dialog-play-expanding-access-to-world-class-entertainment",
-      "title": "HBO Max Launches on Dialog Play, Expanding Access to World-Class Entertainment",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-19T10:01:09.946822+05:30"
-    },
-    {
       "url_hash": "d4e854495a81b8e0",
       "url": "https://hiru.lk/mj9dSP",
       "title": "කළු මුහුදේ රුමේනියාවට අයත් සීමාව ආසන්නයේදී වෙළෙඳ නෞකා තුනකට ප්‍රහාර",
@@ -11017,6 +11010,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T20:01:23.648228+05:30",
       "card_headline": "ඔලිම්පික් වෙත පිවිසීමට ශ්‍රී ලංකා ක්‍රිකට් කණ්ඩායමට තවත් සුදුසුකම් ලැබීමේ අවස්ථාවක්"
+    },
+    {
+      "url_hash": "28cb5df3a65a7cf6",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84V1RIcGxZejYtNzBDRktfNEVFNGdPcUZLcjhBRnZZMGJ6VXJXTGlWSHA0bEZmTlVyMFdHblN1RzlLdzEwT1ZJ",
+      "title": "PUCSL to review proposed electricity tariff revision next week",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T20:31:51.489259+05:30",
+      "card_headline": "යෝජිත විදුලි ගාස්තු සංශෝධනය ලබන සතියේදී PUCSL සමාලෝචනයට"
     }
   ]
 }
