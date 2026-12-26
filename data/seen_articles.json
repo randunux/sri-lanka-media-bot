@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3056ff50d231b4ff",
-      "url": "http://island.lk/jsc-orders-courts-to-use-e-courts-case-management-system",
-      "title": "JSC orders courts to use e-Courts case management system",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-19T08:47:18.664735+05:30",
-      "card_headline": "සියලු අධිකරණ සඳහා CMS කළමනාකරණ පද්ධතිය භාවිත කිරීම අනිවාර්ය කරමින් අධිකරණ සේවා කොමිෂන් සභාවෙන් නියෝගයක්"
-    },
-    {
       "url_hash": "4cb1b4ee3a17eaa0",
       "url": "https://hiru.lk/sWLF0L",
       "title": "අන්තර්ජාල ආරක්ෂණ නීතියට එරෙහි මෙටා සමාගමේ නීතිමය අභියෝගය ලන්ඩන් මහාධිකරණය ප්‍රතික්ෂේප කරයි",
@@ -11018,6 +11010,13 @@
       "title": "Sri Lanka to raise Northern fishermen’s concerns at January talks with India",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-26T17:37:45.878555+05:30"
+    },
+    {
+      "url_hash": "7883996d4af60cd9",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQTVlR1h6eGQzcnk4TWMtRzZEQnJfbjNrd1VRTVNJaTVvb1laR1MzRm8ydlNpQkNaaTBMQzNuMnhsN0hvNTl0bTlhcHo2T0ZLWTJ1T0hybTZDT3E5U3hQeXprUkk1aE1oa1hmVTdSa3hDWF8yMHFKZnVBcU5KYzFfaDlEVnFyQnZGcDlnRjV2Q2gxNDd5VGNhX25WYU5PQQ",
+      "title": "German social media star Younes Zarou visits Sri Lanka",
+      "source_name": "Sri Lanka Mirror",
+      "seen_at": "2026-12-26T18:00:41.843733+05:30"
     }
   ]
 }
