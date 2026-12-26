@@ -1,100 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e7d22b02f34d60b3",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQU5tZy1VVklDYnp1WXNlOHBNVDVzeVM3dFlrMHBEd3l1R3h6WndtSmN0VkZMWnQtVk9NMDVxdjdkWlJHQTFoaHhnN0x2akM5NEtHM1ZtZWFwdGpUM04ycGw4cU45X0Y0d1YtNEFPcTYxSjhEOXoxQ0tWRnBsT0VURGJwWDZrMkQyVnBsVldadmNkNFZodlc2WnlUQ2J5QUZXd2RkS2FCTGh0NlRMOXF3V3F2RDFiX0JadlQxdjczRnh2Tk9GS1NF",
-      "title": "China, Sri Lanka Seek Stronger Ties at Initial Maritime Cooperation Dialogue",
-      "source_name": "www.marketscreener.com",
-      "seen_at": "2026-12-18T17:16:16.930173+05:30",
-      "card_headline": "චීනය සහ ශ්‍රී ලංකාව අතර පළමු සමුීය සහයෝගතා සාකච්ඡා ආරම්භ වෙයි"
-    },
-    {
-      "url_hash": "0f15b8f847ecf9fd",
-      "url": "https://hiru.lk/pR9tAr",
-      "title": "නාමල් මුදාහරින්නැයි ඉල්ලා ලිමිණිගෙන් පෙත්සමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T17:30:55.148464+05:30"
-    },
-    {
-      "url_hash": "f810bb8b6791ebe4",
-      "url": "https://www.newswire.lk/business/revello-launches-christmas-wish-delivery-an-online-platform-for-handwritten-wishes",
-      "title": "Revello launches ‘Christmas Wish Delivery’ an online platform for handwritten wishes",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T17:45:50.538024+05:30"
-    },
-    {
-      "url_hash": "071983e6d5a513a8",
-      "url": "https://dailynews.lk/2026/12/18/breaking-news/1058108/funeral-to-be-held-for-chinese-chef-killed-in-new-york-subway-attack",
-      "title": "Funeral to be held for Chinese chef killed in New York subway attack",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-18T17:45:50.552463+05:30"
-    },
-    {
-      "url_hash": "ffdb81fc7396e3af",
-      "url": "https://www.cricinfo.com/ci/content/story/1567569.html",
-      "title": "Sri Lanka seek a slice of history in Ahmedabad decider",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-18T17:45:50.566308+05:30"
-    },
-    {
-      "url_hash": "59567248fd7cd913",
-      "url": "https://www.newswire.lk/2026/12/18/oil-spill-from-fire-hit-tanker-raises-concerns-over-possible-impact-on-sri-lankan-waters",
-      "title": "Oil spill from fire-hit tanker raises concerns over possible impact on Sri Lankan waters",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T17:46:09.226284+05:30",
-      "card_headline": "ගිනිගත් නෞකාවෙන් මුහුදට තෙල් කාන්දුවීමේ අවදානමක්: මීටර් 1,100ක් දකුණින් MEPA අනතුරු අඟවයි"
-    },
-    {
-      "url_hash": "ec4d858ba6117985",
-      "url": "https://www.cricinfo.com/ci/content/story/1567575.html",
-      "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-18T18:01:34.857198+05:30"
-    },
-    {
-      "url_hash": "7b45702b709dabbf",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T18:01:34.869586+05:30"
-    },
-    {
-      "url_hash": "cbda62977b2b3ffc",
-      "url": "https://hiru.lk/ZYY4d3",
-      "title": "2027 පාසල් සිසුන්ගේ පාවහන් වවුචර්පත් කාලසීමාව දීර්ඝ කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T18:01:34.881997+05:30"
-    },
-    {
-      "url_hash": "938a9b720c097899",
-      "url": "https://www.newswire.lk/2026/12/18/nearly-1-million-families-to-receive-additional-relief-payments",
-      "title": "Nearly 1 million families to receive additional relief payments",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T18:02:36.396881+05:30",
-      "card_headline": "පවුල් ලක්ෂ 10කට රුපියල් බිලියන 11.9ක අස්වැසුම සහ අතිරේක දීමනා ගෙවීම ඇරඹෙයි"
-    },
-    {
-      "url_hash": "4368a98277c5f8be",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aRmxVU2NPN3RSaDc3V3ktMm50bWpUVzdoa21FSUxGU3I0aUxpWlNaMXNrOWpzUUtCbEMwbjhmM0VuQXp4aDJB",
-      "title": "Canada to commit US$250 billion in India investments under trade deal, minister says",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-18T18:15:54.040008+05:30"
-    },
-    {
-      "url_hash": "4b0d3b525201011f",
-      "url": "https://www.newswire.lk/2026/12/18/heavy-rain-of-up-to-100-mm-expected-in-uva-and-four-districts",
-      "title": "Heavy rain of up to 100 mm expected in Uva and four districts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-18T18:15:54.060612+05:30"
-    },
-    {
-      "url_hash": "c6675eda4fc12551",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONl9FSEI5ektXeEhCQ0k4YWlYckxILVNSS1NtT2ZOX0JrQzBHR3dFZndPbmNMMndNR2xNeTBFVjByeThpc181a1FrdzEzQUtJUWx1Yjh1RGFFanlCUW9XZFJqckZ5UFJLVENyamwwazRlZ3VGYks2WEtEdS00Z0dvcmpiRFByUzRmcTg5VzBxVTk0ZzNoMU8xOUZvSjczTUtrVUI3S1h4R0NGaU0",
-      "title": "Celebrate the Festive Season @ Harpos Cafes and Restaurants",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-18T18:15:54.079341+05:30"
-    },
-    {
       "url_hash": "fb97bd5ac79b0879",
       "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
       "title": "German states back commission to assess possible AfD ban",
@@ -10999,6 +10905,102 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-26T07:01:25.402465+05:30",
       "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට අදත් වැසි: ස්ථාන කිහිපයකට 50mm ඉක්මවයි"
+    },
+    {
+      "url_hash": "69aa4220232bffe9",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc0hySnJXZzZHZmZLSW9ZQS0weFpCNnpwSTYwaG1RZ1pEZUVfLXVYSHlkUFUyVmp2ckE1cHdyX2dGQVIzN01pbGZfQW5xdnZETkRWVVRUT3hiQV8zemRlbWROeUg1M0RhV3VzalZmbjZNNmhtRktwbVpucEpmWEVUUGFoUlpLT3RyZnZhc3cyMGJyTXFfZVkyQzhEOWNXX2p5bW5CUkN3MHM0TGpfbExWbWE0YTNfbFYxZ1R2NE9jUU9WR250bVJ0VUdRbw",
+      "title": "Union Assurance recognises exceptional talent at Centre Functions Annual Awards 2025",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-26T07:16:08.640897+05:30"
+    },
+    {
+      "url_hash": "55146aa0cce0403e",
+      "url": "https://hiru.lk/zPk1AQ",
+      "title": "තලාතුඔයදී සිදුවූ මාරක අනතුරකින් දැරියක් දිවියෙන් සමුගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T07:16:08.652732+05:30"
+    },
+    {
+      "url_hash": "178829fec3014534",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLTJ4eVZsWC1Cc0FJUXIzNmV3SVNRT1JPTUN0Smg5NnNacnBGajc4alRYTnNyYnN1ejctZEt3TEFzdzlXRmNwdzBESy10d1hlaFZTckFzUXNTS2VDU3MtX3F4Ujd5WGxnSG82aUM0cmp3eVEwSl9ralpYcFRSSE54TC12RFMtOGstWmVabUtURkg1ellNVmpCNEk2RjFMT3hXNmNxYVJGV1pUUWJT",
+      "title": "MeadowLea brings “Wild Christmas” to Havelock City Mall",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-26T07:16:08.664100+05:30"
+    },
+    {
+      "url_hash": "216827e711fb51df",
+      "url": "http://island.lk/cardinal-urges-sri-lankans-to-cherish-every-child-this-christmas",
+      "title": "Cardinal urges Sri Lankans to cherish every child this Christmas",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T07:16:08.675204+05:30"
+    },
+    {
+      "url_hash": "0452a0cd629ddba2",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3liR2hLaDBSVy02cU1vNUs5Y3hBU0oxY2taanN5M1h1NVE5aFYzNjlpWmpyeUNxcnp2X2hIdWtqOHZzazNZcDhnVTlnMHZ4LUFKUnU3Ym1BV1BGQk56b0VLSkFXRFlBT1FyREtTMUlUenBxOGFsbU82aTdEWkxyWi1QQVZjSXhVWDFIaHNYSmE",
+      "title": "Robinson nearly retired - now he tops bowling rankings",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-26T07:16:08.686198+05:30"
+    },
+    {
+      "url_hash": "05b8bf2c8d16951f",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0lLWGE2Ujh2LWFIaDE2enFXSVBxdzVZSl9JMGFqa0ZnX2Q3NjI3RWEyMlM4US12VWd0bTJTbFpRNlEyTm5iY05CcGdqempQZXNNTWFQdXZaZnhRLThpWTBIaTNVMld1Mlljb0lQUDl3ZkJhVjFXZV9UT1ljckNKSTZRUU1kOFljelMxcTVn",
+      "title": "McIlroy wins BBC NI Sports Personality of the Year",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-26T07:16:08.697129+05:30"
+    },
+    {
+      "url_hash": "96671b5d010873fd",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkpyZjFWSS0tQm5VUFBObHBzeEE1emVsS0dySzh0MFJmUTJwdFIzbnZHRHEtcG5xZm9iUmNVUUZ0RjFYSGMyUDJ5V3Jpa0taTmpTSlhYLW9ZVng1Zy1ueUNpWXRucVE2Znl6ZjRfdVZrckR3MXBIOGFzUmh1QVNLVDJuaGhCTlNTbXNaemFlaWRRVHNHMV9NQjNDMXh4NS1vTEVDWEZGZW80cWxKaU04T2ZjSW5KVUt4",
+      "title": "JB Financial launches free digital platform to help women build wealth",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-26T07:16:08.708076+05:30"
+    },
+    {
+      "url_hash": "28c847d0809d0ee1",
+      "url": "http://island.lk/sl-marks-national-safety-day-today-22-years-after-tsunami",
+      "title": "SL marks National Safety Day today, 22 years after tsunami",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T07:17:33.751043+05:30",
+      "card_headline": "ඉන්දියා-ලංකා පාලම් ව්‍යාපෘතියෙන් රටේ ස්වෛරීභාවයට තර්ජනයක්: පෙරටුගාමීන්ගෙන් දැඩි අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "e4e297b7bf532ca7",
+      "url": "http://island.lk/advocata-country-needs-6-7-growth-to-escape-debt-crisis",
+      "title": "Advocata: Country needs 6-7% growth to escape debt crisis",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T07:18:04.591569+05:30",
+      "card_headline": "ණය අර්බුදයෙන් ගැලවීමට වාර්ෂිකව 6%ත් 7%ක ආර්ථික වර්ධනයක් අත්‍යවශ්‍ය බව Advocata කියයි"
+    },
+    {
+      "url_hash": "cd01b0ab1e099d87",
+      "url": "http://island.lk/fsp-warns-india-lanka-bridge-could-deepen-indian-footprint",
+      "title": "FSP warns India-Lanka bridge could deepen Indian footprint",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T07:18:17.377074+05:30",
+      "card_headline": "ඉන්දියා-ලංකා පාලම් ව්‍යාපෘතියෙන් රටේ ස්වෛරීභාවයට තර්ජනයක්: පෙරටුගාමීන්ගෙන් දැඩි අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "221bb4a7dbaf9cba",
+      "url": "http://island.lk/over-12000-social-media-accounts-accessed-without-authorisation-this-year",
+      "title": "Over 12,000 social media accounts accessed without authorisation this year",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T07:18:27.757844+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ සමාජ මාධ්‍ය ගිණුම් 12,000කට වැඩි සංඛ්‍යාවකට අනවසර ප්‍රවේශයන්"
+    },
+    {
+      "url_hash": "212701747006e399",
+      "url": "http://island.lk/caution-urged-for-festive-season-travel-to-central-highlands",
+      "title": "Caution urged for festive-season travel to Central Highlands",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T07:18:39.925994+05:30",
+      "card_headline": "නුවරඑළියට සහ මධ්‍යම කඳුකරයට යන සංචාරකයින්ට මීදුම සහ වැසි ගැන කාලගුණ දෙපාර්තමේන්තුවෙන් විශේෂ අවවාදයක්"
+    },
+    {
+      "url_hash": "aedff1bdd5efe564",
+      "url": "http://island.lk/showers-will-occur-at-times-in-the-northern-north-central-eastern-uva-and-central-provinces-and-in-hambantota-district",
+      "title": "Showers will occur at times in the Northern, North-central, Eastern, Uva and Central provinces and in Hambantota district",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-26T07:18:43.096438+05:30"
     }
   ]
 }
