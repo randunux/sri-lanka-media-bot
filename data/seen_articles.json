@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "133dc4eacea26e38",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdW1TQ2JNZ2VEdTB6M0V6YVpqeG9FdWxYMWJTSFppa3l5azF6eHhmWVdIbHFrdHVaWDhNT1g2NTBwdElfc2k3XzJrUTNxWTNyRG1QZnNUeE9LdTZVZjY0b1Z4VDB6LTVlUDJTWlNtQkpPUFlKZkN0NlZ1ZVJKQnczVVdzaC16ZzJ2MHByME8wZC0wSkV6MFdBMklGQjE0MExhOUcwRl9uWXVwaHpUWmZPd1BZOURGUWlEelowRHdBUXlWZERydTc3amNKYkJtMnQ5SkFBbGhmMDZfWFMzaVdxOFJvVGhseHBTWXBYOGd2NnQxZHFhekw2WEhha0cwMFJRd3B3RnB3OA",
-      "title": "Private Label Wellness Teas From Sri Lanka, in Tea-Based and Caffeine-Free Herbal Versions, From 2,5",
-      "source_name": "Specialty Food Association",
-      "seen_at": "2026-12-19T08:15:46.913885+05:30"
-    },
-    {
-      "url_hash": "aac7045674f79d14",
-      "url": "https://hiru.lk/n56ASh",
-      "title": "ඉන්දු - ශ්‍රී ලංකා තීරණාත්මක අවසන් එක්දින තරගය අද පස්වරු 2ට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-19T08:15:46.930618+05:30"
-    },
-    {
       "url_hash": "0038b89e498e67e9",
       "url": "https://hiru.lk/WX2v25",
       "title": "ශිලා ලේඛන 275න් 110ක් තවමත් ප්‍රකාශයට පත්කර නැහැ - පුරාවිද්‍යාවේ ප්‍රමාදයක් ගැන හෙළිදරව්වක්",
@@ -11018,6 +11004,22 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-26T16:32:31.628688+05:30",
       "card_headline": "උතුරු මැද පළාතේ OIC නිල නිවාස 8ක් පොලිස්පති අතින් විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "fe3362aa39c18972",
+      "url": "https://www.newswire.lk/2026/12/26/packaged-eggs-are-different-court-quashes-caa-price-order",
+      "title": "Packaged eggs are different: Court quashes CAA price order",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-26T16:46:23.176225+05:30",
+      "card_headline": "CAA පැකට් කළ බිත්තර සඳහා පැනවූ පාලන මිල නියෝගය අභියාචනාධිකරණය බලරහිත කරයි"
+    },
+    {
+      "url_hash": "301c0d7e6985e979",
+      "url": "https://hiru.lk/9bD5fD",
+      "title": "හොර පාරෙන් අධිබලැති යතුරුපැදි ගෙනා ජා ඇල තරුණයින් රිමාන්ඩ්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T16:47:04.430170+05:30",
+      "card_headline": "නීතිවිරෝධී ලෙස අධිබලැති යතුරුපැදි ආනයනය කළ ජාඇල තරුණයින් පිරිසක් රිමාන්ඩ්"
     }
   ]
 }
