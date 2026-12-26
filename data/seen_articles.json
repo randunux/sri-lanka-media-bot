@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "90cf0c05542f884d",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tZ2hjbzZCUFRKNjREaGp5MjN2ejBlQTdDTXc0RWNUUU5iRnAyazRldDlNWk9JcG9mTXJUWnJHWFhzQkJmMFNZ",
-      "title": "Women's World Cup ticket sales pass 1 million mark",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-19T02:01:03.732613+05:30"
-    },
-    {
       "url_hash": "fd02f523287840ef",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUEFRTzJ5dUR2OFlmN2JkeEFVYVprSHFzYVpOQzdZam1MT3FHQVJhN2xvT2NPVEtrUFV5dWJZNnB4OFRKbjNhdDB1c0dkS281Tll1cVRtYlJhU3M2Y3otYjdKd3FLMkk2a0RuYlYzWGhvS3E2M0V6dU1RUU03MTlod3lPNktCUm5YRElqeGxJdzJnVlZh",
       "title": "Tatarstan to offer 500 jobs to Sri Lankan workers in 2027",
@@ -11015,6 +11008,13 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-26T11:20:05.730674+05:30",
       "card_headline": "බ්‍රසීලයේ වැඩිහිටි නිවාසයක හදිසි ගින්නකින් මුපසන් වැඩිහිටියන් 14ක් මරුට"
+    },
+    {
+      "url_hash": "b05e408b3494e41d",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5URkd6ZlhnQnRJVjhsVmNiNEk2VFJYbW9XbDRBdWcyQWxSYnNrdmpfZHV6VV9YazdDd1dVZmp4T1VURmVObjQySVFpcjY",
+      "title": "Archive | Sri Lanka News | Ada Derana | Truth First",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-26T11:30:50.153578+05:30"
     }
   ]
 }
