@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "fb97bd5ac79b0879",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
-      "title": "German states back commission to assess possible AfD ban",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-18T18:15:54.098140+05:30"
-    },
-    {
-      "url_hash": "cb64e267d6cf441c",
-      "url": "https://hiru.lk/f3D7ww",
-      "title": "එයාර් බස් නඩුවව අදාළව  නාමල් රාජපක්ෂ වෙනුවෙන් ලිමිණි සහ නිපුණ ඇප තැන්පත් කරති",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-18T18:15:54.117128+05:30"
-    },
-    {
-      "url_hash": "c0345c2c5ee09e4a",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmxqVFNXbjBOcmZTYlBPR1ZtYzh4eGdlMzdVcnZyemRYbTc4dWV4SzhiRVk2Rk05cGNjSm9CSmo4V3lsdmdoSmlIWEFwMXdpQnBqaXJ1YnhEN0hwNFRZb3RaUWRZZzlIcjRoOGRSTGg2LTd6TEJPX2RLNGR4NERmd04wenR5a25GT1l6eGVweWM4R0dwOTY1bGtTZW50bVFiQWFRamFidFA0LS00VXhsSXA5UWJrY1JzREhCWVhOZW04VGJNR05yNVU3YTNYUnhCanFSOUVGVmNuUkptakdZZmhReGo",
-      "title": "Sri Lanka approves US$98m ADB loan for digital economy programme",
-      "source_name": "Developing Telecoms",
-      "seen_at": "2026-12-18T18:18:31.651357+05:30",
-      "card_headline": "ඩිජිටල් ආර්ථික පරිවර්තනය වෙනුවෙන් ඩොලර් මිලියන 98ක ADB ණයක් අනුමත වෙයි"
-    },
-    {
       "url_hash": "41454bf7c0653f5a",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vUmU0em51aHFiQlhKdU90RDVQT3A4TktIVm5jR0JVT1pVc1RGc2kySmdBdFZKY2VqLTlXOHVWdXJDVm5lLV9N",
       "title": "Article not found | Sri Lanka News | Ada Derana | Truth First",
@@ -11001,6 +10979,28 @@
       "title": "Showers will occur at times in the Northern, North-central, Eastern, Uva and Central provinces and in Hambantota district",
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-26T07:18:43.096438+05:30"
+    },
+    {
+      "url_hash": "f222e025b02be659",
+      "url": "https://hiru.lk/V8FbgF",
+      "title": "අමෙරිකාවේ දශක පහකට පෙර අභිරහස් ඝාතනයක සුලමුල හෙළිවෙයි: 75 හැවිරිදි සැකකරුවෙකු කොටු වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-26T07:31:28.763314+05:30"
+    },
+    {
+      "url_hash": "ec4d858ba6117985",
+      "url": "https://www.cricinfo.com/ci/content/story/1567575.html",
+      "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-26T07:31:28.775488+05:30"
+    },
+    {
+      "url_hash": "ffdb81fc7396e3af",
+      "url": "https://www.cricinfo.com/ci/content/story/1567569.html",
+      "title": "Sri Lanka seek a slice of history in Ahmedabad decider",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-26T07:35:41.010779+05:30",
+      "card_headline": "ඉන්දියාව සමඟ පැවැත්වෙන තීරණාත්මක තරගයේදී ශ්‍රී ලංකා පිල ඉතිහාසය වෙනස් කිරීමට සූදානම්"
     }
   ]
 }
