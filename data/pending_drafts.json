@@ -1,59 +1,5 @@
 {
   "drafts": {
-    "fe862035": {
-      "page": "voj",
-      "title": "Police remove disputed barbed-wire fence in Arisimale following court order",
-      "summary": "Police remove disputed barbed-wire fence in Arisimale following court order Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "අරිසිමලේ මතභේදාත්මක කටුකම්බි මුටුට්ටු ඉවත් කරයි: අධිකරණ නියෝගයකින් පසු පොලිස් ක්‍රියාමාර්ග",
-      "facebook_post": "අරිසිමලේ පුදබිම ආශ්‍රිතව ඉදිකර තිබූ මතභේදාත්මක කටුකම්බි වැට අධිකරණ නියෝගයක් මත පොලිසිය විසින් ඉවත් කර තිබේ. මෙම ප්‍රදේශය සම්බන්ධයෙන් මතු වූ නීතිමය තත්ත්වයන් සහ මහජන විරෝධතා හමුවේ, අදාළ නියෝගය ක්‍රියාත්මක කිරීමට පොලිසිය පියවර ගෙන ඇත.\n\nමෙම සිදුවීමත් සමඟ පුරාවිද්‍යා හා ආගමික ස්ථානවල ආරක්ෂාව සහ අයිතිය සම්බන්ධයෙන් පවතින සංවේදී තත්ත්වය යළිත් වරක් තීව්‍ර අවධානයට ලක්ව තිබේ. ප්‍රදේශයේ නීතිය හා සාමය සුරක්ෂිත කිරීම සඳහා පොලිස් ආරක්ෂාව තවදුරටත් තර කර ඇති බව වාර්තා වේ.",
-      "caption": "අරිසිමලේ පුදබිම ආශ්‍රිතව ඉදිකර තිබූ මතභේදාත්මක කටුකම්බි වැට අධිකරණ නියෝගයක් මත පොලිසිය විසින් ඉවත් කර තිබේ. මෙම ප්‍රදේශය සම්බන්ධයෙන් මතු වූ නීතිමය තත්ත්වයන් සහ මහජන විරෝධතා හමුවේ, අදාළ නියෝගය ක්‍රියාත්මක කිරීමට පොලිසිය පියවර ගෙන ඇත.\n\nමෙම සිදුවීමත් සමඟ පුරාවිද්‍යා හා ආගමික ස්ථානවල ආරක්ෂාව සහ අයිතිය සම්බන්ධයෙන් පවතින සංවේදී තත්ත්වය යළිත් වරක් තීව්‍ර අවධානයට ලක්ව තිබේ. ප්‍රදේශයේ නීතිය හා සාමය සුරක්ෂිත කිරීම සඳහා පොලිස් ආරක්ෂාව තවදුරටත් තර කර ඇති බව වාර්තා වේ.\n\n#Arisimale #CourtOrder #SriLankaNews #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://pixabay.com/get/gefb73254fabfe5ff0ddd422abbea1b7883c362b0aa63a2920cd058dbc9557e8458dff1c9eb57951ce35f326bb5aee8ce097d006226bc4576348b0981402d0e8e_1280.jpg",
-        "https://pixabay.com/get/g774433d8b8a8b6a077bb5e790cbb3514cb6516ba04d17307821618d2941e0c5036eccdfdfc0b7ab7d18c071026b3fb51358bd2c15becfe0175ca71dee6b6456b_1280.jpg",
-        "https://pixabay.com/get/g5f408c4c733e58e15807aadca54aa9ca3b4874a63d7c8e5a4b4fd3f22ff5d54b8ac0849bf8484869b9652f0bfd439ddb01f768cbae4f9c495d1dfe32aff167d7_1280.jpg"
-      ],
-      "person_query": "",
-      "topic_query": "Arisimale temple Sri Lanka",
-      "unsplash_query": "police barricade fence",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "fe862035",
-      "created_at": "2026-12-25T19:33:08.551174+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 2663,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCmdrLnee6FTdTbIlDSQODjlyiNd5jwACpxdrG8fZeFVF-mOtJz56pQEAAwIAA3cAAz0E",
-      "text_message_id": 2664
-    },
-    "222677a0": {
-      "page": "voj",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "source_name": "BBC World News",
-      "category": "world_news",
-      "color_preset": "default",
-      "card_headline": "නත්තල් දිනයේ දැඩි ශීත කුණාටු නිසා **අමෙරිකාවේ ලක්ෂ දෙකකට** විදුලිය ඇනහිටියි",
-      "facebook_post": "නත්තල් උත්සවය යෙදී ඇති අද (25) දිනයේ අමෙරිකා එක්සත් ජනපදයේ ප්‍රාන්ත රැසකට බලපා ඇති ප්‍රචණ්ඩ ශීත කුණාටු තත්ත්වය හමුවේ පාරිභෝගිකයින් 239,000කට වැඩි පිරිසකට විදුලි සැපයුම සම්පූර්ණයෙන්ම ඇනහිට තිබේ. දැඩි හිමපතනය, අධික සුළඟ සහ ධාරානිපාත වර්ෂාව හේතුවෙන් නැගෙනහිර වෙරළ තීරයේ Maine, Connecticut සහ Massachusetts ඇතුළු ප්‍රාන්ත රැසක ජනජීවිතය අඩාල වී ඇති බව විදෙස් වාර්තා සඳහන් කරයි.\n\nFlightAware දත්ත වාර්තාවලට අනුව, මෙම අයහපත් කාලගුණයත් සමඟ අමෙරිකාව තුළ ගුවන් ගමන් සිය ගණනක් අවලංගු කර හෝ ප්‍රමාද කර ඇති අතර, එය නිවාඩු සමයේ සංචාරය කිරීමට අපේක්ෂාවෙන් සිටි මිලියන සංඛ්‍යාත ජනතාව දැඩි අපහසුතාවට පත් කළ සිදුවීමක් බවට පත්ව ඇත. ඉදිරි දිනවලදී ද ගංවතුර සහ අධික ශීත කුණාටු අවදානම පවතින බැවින් විදුලි පන්දම් සහ ජංගම දුරකථන ආරෝපණය කර සූදානමින් පසුවන ලෙස කාලගුණ අංශ ජනතාවගෙන් ඉල්ලා සිටියි.",
-      "caption": "නත්තල් උත්සවය යෙදී ඇති අද (25) දිනයේ අමෙරිකා එක්සත් ජනපදයේ ප්‍රාන්ත රැසකට බලපා ඇති ප්‍රචණ්ඩ ශීත කුණාටු තත්ත්වය හමුවේ පාරිභෝගිකයින් 239,000කට වැඩි පිරිසකට විදුලි සැපයුම සම්පූර්ණයෙන්ම ඇනහිට තිබේ. දැඩි හිමපතනය, අධික සුළඟ සහ ධාරානිපාත වර්ෂාව හේතුවෙන් නැගෙනහිර වෙරළ තීරයේ Maine, Connecticut සහ Massachusetts ඇතුළු ප්‍රාන්ත රැසක ජනජීවිතය අඩාල වී ඇති බව විදෙස් වාර්තා සඳහන් කරයි.\n\nFlightAware දත්ත වාර්තාවලට අනුව, මෙම අයහපත් කාලගුණයත් සමඟ අමෙරිකාව තුළ ගුවන් ගමන් සිය ගණනක් අවලංගු කර හෝ ප්‍රමාද කර ඇති අතර, එය නිවාඩු සමයේ සංචාරය කිරීමට අපේක්ෂාවෙන් සිටි මිලියන සංඛ්‍යාත ජනතාව දැඩි අපහසුතාවට පත් කළ සිදුවීමක් බවට පත්ව ඇත. ඉදිරි දිනවලදී ද ගංවතුර සහ අධික ශීත කුණාටු අවදානම පවතින බැවින් විදුලි පන්දම් සහ ජංගම දුරකථන ආරෝපණය කර සූදානමින් පසුවන ලෙස කාලගුණ අංශ ජනතාවගෙන් ඉල්ලා සිටියි.\n\n#USStorms #WinterStorm #WorldNews #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Late_December_winter_storm_2022-12-23_1720Z.jpg/1280px-Late_December_winter_storm_2022-12-23_1720Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/February_2013_nor%27easter_9_Feb_2013_1717z.jpg/1280px-February_2013_nor%27easter_9_Feb_2013_1717z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "US Winter Storm",
-      "unsplash_query": "winter snow blizzard",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "222677a0",
-      "created_at": "2026-12-25T19:49:08.882017+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 2665,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCmlrLntfAhn6XINZI6gxzhomVbzRbwACqxdrG8fZeFXfclHFOv8vjQEAAwIAA3cAAz0E",
-      "text_message_id": 2666
-    },
     "0680b6e8": {
       "page": "voj",
       "title": "China warns of global economic chaos over US chip law",
@@ -1611,6 +1557,60 @@
       "photo_message_id": 2779,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCttrL4mnqvFK6x9Lu-b6vGn-n4xsGwAC8BNrG8fZgFU_F_MLN2haWAEAAwIAA3cAAz0E",
       "text_message_id": 2780
+    },
+    "4672a90c": {
+      "page": "voj",
+      "title": "Three-year-old girl dies in van and three-wheeler collision in Thalathuoya",
+      "summary": "Three-year-old girl dies in van and three-wheeler collision in Thalathuoya Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "local_news",
+      "color_preset": "breaking",
+      "card_headline": "තලතුඔයේදී වෑන් රථයක් සහ ත්‍රිරෝද රථයක් ගැටී **තුන් හැවිරිදි දැරියක්** ජීවිතක්ෂයට",
+      "facebook_post": "තලතුඔය ප්‍රදේශයේදී වෑන් රථයක් සහ ත්‍රිරෝද රථයක් එකිනෙක ගැටීමෙන් සිදුවූ දරුණු රිය අනතුරකින් තුන් හැවිරිදි දැරියක් අවාසනාවන්ත ලෙස ජීවිතක්ෂයට පත්ව තිබේ. අනතුර සිදුවන අවස්ථාවේදී දැරිය සිය පවුලේ සාමාජිකයන් සමඟ ත්‍රිරෝද රථයේ ගමන් කරමින් සිට ඇති බව මූලික විමර්ශනවලදී අනාවරණය වී ඇත.\n\nඅනතුරින් බරපතළ තුවාල ලැබූ දැරිය කඩිනමින් රෝහල්ගත කිරීමට පියවර ගෙන තිබුණ ද, රෝහලට ඇතුළත් කරන විටත් ඇය මියගොස් සිටි බව පොලිසිය තහවුරු කළේය. සිද්ධිය සම්බන්ධයෙන් අදාළ රථවල රියදුරන් අත්අඩංගුවට ගෙන ඇති අතර, තලතුඔය පොලිසිය මේ පිළිබඳව පුළුල් විමර්ශනයක් ක්‍රියාත්මක කරයි.",
+      "caption": "තලතුඔය ප්‍රදේශයේදී වෑන් රථයක් සහ ත්‍රිරෝද රථයක් එකිනෙක ගැටීමෙන් සිදුවූ දරුණු රිය අනතුරකින් තුන් හැවිරිදි දැරියක් අවාසනාවන්ත ලෙස ජීවිතක්ෂයට පත්ව තිබේ. අනතුර සිදුවන අවස්ථාවේදී දැරිය සිය පවුලේ සාමාජිකයන් සමඟ ත්‍රිරෝද රථයේ ගමන් කරමින් සිට ඇති බව මූලික විමර්ශනවලදී අනාවරණය වී ඇත.\n\nඅනතුරින් බරපතළ තුවාල ලැබූ දැරිය කඩිනමින් රෝහල්ගත කිරීමට පියවර ගෙන තිබුණ ද, රෝහලට ඇතුළත් කරන විටත් ඇය මියගොස් සිටි බව පොලිසිය තහවුරු කළේය. සිද්ධිය සම්බන්ධයෙන් අදාළ රථවල රියදුරන් අත්අඩංගුවට ගෙන ඇති අතර, තලතුඔය පොලිසිය මේ පිළිබඳව පුළුල් විමර්ශනයක් ක්‍රියාත්මක කරයි.\n\n#RoadAccidentLK #Thalathuoya #SriLankaNews #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/d/de/Pol.sri_lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/The_Kingsbury_Hotel.JPG/1280px-The_Kingsbury_Hotel.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://pixabay.com/get/g5a3dc247eb980fa1f05c277b56a57604c5f5942a41ccea3a85812fbf7a3f0cb3223897109adac7ed175fe8a5ebd17062_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Police",
+      "unsplash_query": "road accident ambulance",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "4672a90c",
+      "created_at": "2026-12-26T15:16:49.637352+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 2781,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCt1rL40MeZRL5PaIHONgSpSozPks0QAC_hNrG8fZgFVDfxw1OS5uvQEAAwIAA3cAAz0E",
+      "text_message_id": 2782
+    },
+    "c7bc4fa9": {
+      "page": "voj",
+      "title": "මන්ත්‍රී කවුසලියා නරේන්ද්‍රන් ජනවාරි 05 වරප්‍රසාද කමිටුවට කැඳවයි",
+      "summary": "මන්ත්‍රී කවුසලියා නරේන්ද්‍රන් ජනවාරි 05 වරප්‍රසාද කමිටුවට කැඳවයි Read more>>> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
+      "source_name": "Hiru News",
+      "category": "politics",
+      "color_preset": "default",
+      "card_headline": "මන්ත්‍රී කවුසලියා නරේන්ද්‍රන් **පාර්ලිමේන්තු වරප්‍රසාද කමිටුව හමුවට** ජනවාරි 05 වනදා කැඳවයි",
+      "facebook_post": "ලබන ජනවාරි මස 05 වනදා පාර්ලිමේන්තු වරප්‍රසාද කමිටුව හමුවට පැමිණෙන ලෙස පාර්ලිමේන්තු මන්ත්‍රී කවුසලියා නරේන්ද්‍රන් මහත්මිය වෙත දැනුම් දී තිබේ. පාර්ලිමේන්තු වරප්‍රසාද සහ සදාචාර ප්‍රමිතීන් පිළිබඳ කාරක සභාව විසින් මෙම කැඳවීම සිදුකර ඇති බව වාර්තා වේ.\n\nමන්ත්‍රීවරියගේ පාර්ලිමේන්තු වරප්‍රසාද හා සභා ගර්භය තුළ සිදුවූ සිදුවීම් සම්බන්ධයෙන් ඉදිරිපත්ව ඇති කරුණු කිහිපයක් පිළිබඳව විමර්ශනය කිරීම සඳහා මෙලෙස කමිටුව හමුවට කැඳවා ඇති අතර, එදින නියමිත වේලාවට කමිටුව හමුවේ පෙනී සිටින ලෙස ඇයට වැඩිදුරටත් දැනුම් දී ඇත.",
+      "caption": "ලබන ජනවාරි මස 05 වනදා පාර්ලිමේන්තු වරප්‍රසාද කමිටුව හමුවට පැමිණෙන ලෙස පාර්ලිමේන්තු මන්ත්‍රී කවුසලියා නරේන්ද්‍රන් මහත්මිය වෙත දැනුම් දී තිබේ. පාර්ලිමේන්තු වරප්‍රසාද සහ සදාචාර ප්‍රමිතීන් පිළිබඳ කාරක සභාව විසින් මෙම කැඳවීම සිදුකර ඇති බව වාර්තා වේ.\n\nමන්ත්‍රීවරියගේ පාර්ලිමේන්තු වරප්‍රසාද හා සභා ගර්භය තුළ සිදුවූ සිදුවීම් සම්බන්ධයෙන් ඉදිරිපත්ව ඇති කරුණු කිහිපයක් පිළිබඳව විමර්ශනය කිරීම සඳහා මෙලෙස කමිටුව හමුවට කැඳවා ඇති අතර, එදින නියමිත වේලාවට කමිටුව හමුවේ පෙනී සිටින ලෙස ඇයට වැඩිදුරටත් දැනුම් දී ඇත.\n\n#ParliamentLK #KaushalyaNarendran #SriLankaPolitics #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://pixabay.com/get/g26fbd7508f49081529bb199d3a1ef9f0e6529290b279ebf3b57e14c65bd00ef1fe50fea5801aa3424e9af878b9ce26cd55b60cc0d713269b635b170f0d88f04e_1280.jpg",
+        "https://pixabay.com/get/g88809c17826f0d12bd055cb64f842bb7c140407b7e88ebc464a66df12d63fcd36cffa15357bc69ffbfcf2f26dfa631b4a2275d92365506c1c1da769b00cd9d6e_1280.jpg",
+        "https://pixabay.com/get/g6488318d85118f844584e767c8d0b0d59acef0b77819f8a15d76e612f870fb7c9ef3fc775dd8eaade3b7049b4f282fc3a8886b0f04f896edb0cbb11986c3363a_1280.jpg"
+      ],
+      "person_query": "Kaushalya Narendran",
+      "topic_query": "Parliament of Sri Lanka",
+      "unsplash_query": "parliament building architecture",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "c7bc4fa9",
+      "created_at": "2026-12-26T15:17:19.685773+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 2783,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACCt9rL40phKV2Z9vtQCMYi4tIJviSpAAC_xNrG8fZgFUcUpYj2Aq7twEAAwIAA3cAAz0E",
+      "text_message_id": 2784
     }
   }
 }
