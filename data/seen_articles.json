@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c7067d2b9ef0a1d8",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90Z0NMVm5JS2haem5ybTZIbldjN2VNUUd2RzJhTTB3OU1obXVVeXVXYVF4TGszOExoTlZMbnFJVVhEZ0lCcS1VUjF3",
-      "title": "Sri Lanka’s alternatives abroad",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T04:00:47.371370+05:30"
-    },
-    {
-      "url_hash": "630e742a1a0e7ca1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83ZXVFeHZyS2MzQ3Q3WElyVmhmVExpY2FrWmVaRUVFeldaSnpkWFRDTnJEQVJ1RTlPbFREUzF5Ujh5RDBIZmNN",
-      "title": "Narcotics worth nearly Rs 121 billion seized under 'A Nation United’ operation: Navy Chief",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T04:01:53.735544+05:30",
-      "card_headline": "'A Nation United' මෙහෙයුමෙන් රුපියල් බිලියන 121ක මත්ද්‍රව්‍ය නාවික හමුදා භාරයට"
-    },
-    {
-      "url_hash": "ac959d7f7a797eb2",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1reDNZbXBPdk40UVQwd3lzbHItODdQLUE4YXhwN3REQVk3NXNDbHhCUUtHdW5oNjB2OEVSLV95dGNDUTlR",
-      "title": "The war on Iran: A stress test for Sri Lanka’s tourism model",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T05:00:48.978850+05:30"
-    },
-    {
       "url_hash": "4b8e18f689e9bb86",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5EUUxMMjA0d1FfWXRWa0l5NmNMM1JlbEYxRW5rZjFxRGZwb0c1eTdDNGpaRjhFcTlUSjFuWmtmeEhoMHBKblE",
       "title": "Sri Lanka’s iconic civil servant",
@@ -11012,6 +10990,29 @@
       "title": "District Results - Trincomalee",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-27T16:01:20.951618+05:30"
+    },
+    {
+      "url_hash": "37c471ba5e25fc99",
+      "url": "https://www.newswire.lk/2026/12/27/3-tonnes-of-mystery-coconut-oil-uncovered-in-colombo-raid",
+      "title": "3 tonnes of mystery coconut oil uncovered in Colombo raid",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-27T16:45:22.498261+05:30"
+    },
+    {
+      "url_hash": "ef96ffbbe8733b9d",
+      "url": "https://www.newswire.lk/2026/12/27/media-ministry-fire-deputy-minister-clarifies-inquiry-underway",
+      "title": "Media ministry fire: Deputy Minister clarifies inquiry underway",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-27T16:45:46.889521+05:30",
+      "card_headline": "ජනමාධ්‍ය අමාත්‍යාංශයේ අසීසි මෙදුර ගොඩනැගිල්ලේ හදිසි ගින්නක්: අතිරේක ලේකම් කාර්යාලයට දැඩි හානි"
+    },
+    {
+      "url_hash": "63e94f9650d0d62d",
+      "url": "https://hiru.lk/ftZ1dw",
+      "title": "කලවාන පොලිසියේ වෙඩි තැබීමට හේතුව රාජකාරි ආරවුලක් බව හෙළිවෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T16:46:07.198286+05:30",
+      "card_headline": "කලවාන පොලිසියේ වෙඩි තැබීමට හේතුව රාජකාරි ආරවුලක් බව මූලික විමර්ශනවලින් හෙළිවෙයි"
     }
   ]
 }
