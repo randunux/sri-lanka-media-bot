@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bbdede7bf9cde424",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVFIMS1VVFRLS0p4c0NLN25WcV9XNm9sNzl3c0JYTDJMN3RfbzV2ckwtVW9Nb0gtYkxqcmhIc3NrempVZzVRbDBVS3dBWHJYR21idUtmMnZ0dHVPNFZrTkdpWXEzanRNWXRRWGtFU3BmTlgyYnRoWjloVElydUZBWlpQSkJsSmJqZmpOcnpEcWJVeTVSNVY3a0hfaklHRGotSWtFTGR6UnNDVUlTV1E1TWJTVFVhUQ",
-      "title": "Rotary renews focus on youth, peace building and global humanitarian mission",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T03:00:45.425814+05:30"
-    },
-    {
-      "url_hash": "5147802b60a99f23",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONXdhMnhqdFhoODVFTGp6TjltTnBHVkliWmg4eHhBR2N1cm90RmgtaDJfcmFxWmc5THFVa1VNX3JudDE4SWp3T0F3Njd4TmY2YUdQTUl2eFpCeV9jcVA4MjBVVVVjQlJPOFpzaUxTdUd5V2hWYkhac0xWbUhoTnZvTGtaRVpDWWJ0",
-      "title": "Aidan Perera",
-      "source_name": "Transfermarkt",
-      "seen_at": "2026-12-20T03:00:45.440060+05:30"
-    },
-    {
       "url_hash": "0132644470ecef82",
       "url": "https://www.cricinfo.com/ci/content/story/1566894.html",
       "title": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
@@ -11012,6 +10998,20 @@
       "source_name": "Tamil Guardian",
       "seen_at": "2026-12-27T15:21:20.181857+05:30",
       "card_headline": "ජ්‍යෙෂ්ඨ නිලධාරියෙකු පහර දුන් බවට දෙමළ පොලිස් නිලධාරියෙකුගෙන් පැමිණිල්ලක්"
+    },
+    {
+      "url_hash": "df7ec28bf2f535cb",
+      "url": "https://www.newswire.lk/2026/12/27/tuition-teachers-home-robbed-after-family-held-captive-in-kurunegala",
+      "title": "Tuition teacher’s home robbed after family held captive in Kurunegala",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-27T15:30:58.571725+05:30"
+    },
+    {
+      "url_hash": "6f4c352c8db83556",
+      "url": "https://www.newswire.lk/2026/12/27/amber-thunderstorm-warnings-issued-for-12-districts",
+      "title": "Amber thunderstorm warnings issued for 12 districts",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-27T15:31:14.940395+05:30"
     }
   ]
 }
