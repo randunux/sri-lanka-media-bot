@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0f6cea8edc52a3b2",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OeGdrODd2T1V3eHFoMWZVUThOb1dzN1lGUy1ORFBJakdCV3ZrZmpCalo0RmtqeFVOdGFBdEpnWlBxczdVWFVV",
-      "title": "Colombo-bound lane on Galle Road in Wellawatte temporarily closed",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T07:30:54.029121+05:30"
-    },
-    {
-      "url_hash": "bb2c1f356857e97d",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9idmQwWjgweWttWXVOT1hOa3dhUnBLcjg1aDdZWlRjQV83QVlfVTVGa1ZpRjJua1gwM1g1SU5rdDdibU9uazJ0U2l6RQ",
-      "title": "Sri Lanka to obtain Wikileaks contents",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T07:32:15.506806+05:30",
-      "card_headline": "ශ්‍රී ලංකාවට අදාළ Wikileaks රහස් ලේඛන ලබාගැනීමට රජය පියවර ගනියි"
-    },
-    {
-      "url_hash": "6c5468119b5a0c1b",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mYzFTcEpNdEctVVpwM1pHNDZJeEotc1hYQ1M4R0QxV3kzRnhqczlCd1laTVZjb010d0VpY3pXSnlCS1FKMVdJ",
-      "title": "President calls for accelerated rural development in 2027, urges effective use of funds",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T07:45:52.021430+05:30"
-    },
-    {
       "url_hash": "83f911ea4709b7de",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UNUM0ZDRLbzVIeFpLaEs5MUw1YlN4ZTFTcXlGWElkbkFOOG9mYjVNdmw1ai03YWhXb3JJbWMxNE1WdmxVeUN6anB3",
       "title": "Importance of business process reengineering",
@@ -11020,6 +10998,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-27T19:32:30.247531+05:30",
       "card_headline": "මත්ද්‍රව්‍ය ජාවාරම්කරුවන්ට දේශපාලන ආරක්ෂාවක් නැතැයි අගමැතිනී හරිනි අමරසූරිය මාතරදී අනතුරු අඟවයි"
+    },
+    {
+      "url_hash": "7ebf313c23b72ef8",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SWGg0QkRrTzRGRWlpODFGMHR6TWVXV2tKNFZBTGVmdHp5Z0V4N0FRU1ZOeDNYeVlZY20wYTdNV0VtVjh1U3Jn",
+      "title": "Police say Rs. 12 million in cash and jewellery stolen in robbery at tuition teacher’s residence in Wadakada",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T20:00:44.359799+05:30"
+    },
+    {
+      "url_hash": "ca1a47c4b6d8a0d1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSX1llbkNWS3pJM1pHdHAyWnJtZl9sWmsyTGMxSmdBLUdJS3lHaUV5MHFDQVNEYmhqWWFiMDFHTG5ORWZ5NkhR",
+      "title": "Tuition teacher’s family held hostage during Rs. 50 million robbery in Wadakada",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T20:05:01.708418+05:30"
+    },
+    {
+      "url_hash": "4ffa04b8feef6ec1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mZVladmJUWk55YUV1QWtyd09jZHRvdjdTbGJ2VUtuTE5XNnZ1V1RlVkNzd05DOGRPb3NUaTZTcmFKU01YWlJn",
+      "title": "100 arrested, 31 police injured in Israel's anti-government riots",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T20:05:18.815183+05:30",
+      "card_headline": "ඊශ්‍රායලයේ රජයට එරෙහි විරෝධතා අතරතුර පුද්ගලයන් 100ක් අත්අඩංගුවට"
     }
   ]
 }
