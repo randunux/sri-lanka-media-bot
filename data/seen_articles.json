@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "724ad37a6309fa97",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-20T00:00:48.083903+05:30"
-    },
-    {
-      "url_hash": "16d5106ee3cbc8ab",
-      "url": "https://hiru.lk/r76jY8",
-      "title": "ශ්‍රී ලංකාව පරදවා ඉන්දියාව එක්දින තරගාවලිය ජය ගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T00:00:48.101982+05:30"
-    },
-    {
-      "url_hash": "61f83a9a1a824e84",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0WXEtRTlCTUVRZzR4X3F4d0o5VWhIZG1pRGQ5VzhsSDFaWW9LTW1ISFlYTWI3eFotbDNHRnNOZV9qNkFpOTNj",
-      "title": "Ton-up Kusal Mendis helps Sri Lanka post 311/5 against India",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T00:00:48.120276+05:30"
-    },
-    {
       "url_hash": "d29b519efcb5b2be",
       "url": "https://hiru.lk/7Ljx4H",
       "title": "වැල්ලවත්තේ ගාලු පාරේ කොළඹ දෙසට පිවිසෙන මංතීරුව අද රාත්‍රී 10 සිට වැසේ",
@@ -11006,6 +10985,29 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-27T13:52:05.810681+05:30",
       "card_headline": "හිටපු ශ්‍රී ලංකා ටෙස්ට් ක්‍රිකට් ක්‍රීඩක ඔෂාදී වීරසිංහ අභාවප්‍රාප්ත වෙයි"
+    },
+    {
+      "url_hash": "a197b2210d6c819d",
+      "url": "https://hiru.lk/1Q0fAf",
+      "title": "ආබාධ හේතුවෙන් අද තරගය දුෂ්මන්ත සහ බිනුරට අහිමි වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T14:00:46.624426+05:30"
+    },
+    {
+      "url_hash": "c8e3fc5ab4ed2629",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOGdzak9mRkd2eDVQaTM4dzdwS3NMTVgwY0hOcE9DaUI4ZjBFeEQ5dVpqNGc2SHJrWGNMb3Q0eUxOX2xOM1VseVZmd1BHZlBzek93anBkMlE4di1HczBsZV9XVzRNWFFJQXhfTGJNMGhIWXpqSjVIeUJJZXB6eVA5UHhrcXRsZzJNcDMxRFVLUEdiUnBwQm91b0J0WWM1Yzg0blp6SA",
+      "title": "India cracks down on bid to revive Tamil separatism",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-27T14:03:21.580522+05:30",
+      "card_headline": "දෙමළ බෙදුම්වාදය යළි පණගැන්වීමේ උත්සාහයන්ට එරෙහිව ඉන්දියාවෙන් දැඩි මර්දනයක්"
+    },
+    {
+      "url_hash": "8764aca7c4b1e255",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzJRQ2EzLVNKREJ1ZG9kVzZXbzlyX011TEFuWlN0eGd6VzdRamRvZ19oMzZkalNpSDV4bTlLd3RfMXB3cUNaQWZILXcyRVJWeXBrTWdSQjFONnU2WXBxanhzU3RtQWkzcTVwNVB0M1ZkdFo2aFZ2TGtqTVFTeWxPVHNyLUdJbnBBYzRRajU1WXBlcjlnN1Jndy1sV1RuWngtcGZzeEFjYlJsVlkzYXU4YnFkYW5mS0U",
+      "title": "England follow Australia with long Test tour pause on Sri Lanka",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-27T14:03:51.556211+05:30",
+      "card_headline": "Australia මෙන්ම England කණ්ඩායමද ලංකාවේ Test සංචාර දීර්ඝ කාලයකට නවතයි"
     }
   ]
 }
