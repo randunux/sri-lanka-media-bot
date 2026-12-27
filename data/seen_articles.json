@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "48b7e39c6f29504a",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ2NjTldnb1M3NUwta0xpclBEOXZQb2V5cXcyR241SUxJcmpXWXQ5OTlMLWJHRnhWNlhKYlpTVTh5a1YxQWV3WTFsRW5WZGdIQURkV3A2QlJIOG1QaGZRd3drdWxDang1NmFFZklkMVdCSmxYYXNxQTZxeF81djFKMVFYNXZUcGtxbG5Ldm1R",
-      "title": "Hwanhee Visits Shrine With Mother and Learns of Daughter Energy",
-      "source_name": "조선일보",
-      "seen_at": "2026-12-20T07:45:52.060160+05:30"
-    },
-    {
-      "url_hash": "83aea7449ad0ffd4",
-      "url": "https://hiru.lk/zACh6x",
-      "title": "අවසන් වාර්තාවට තවත් කාලයක්: ගල් අඟුරු කොමිසම ජනවාරි 16 දක්වා දීර්ඝයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T07:47:29.935074+05:30",
-      "card_headline": "ගල් අඟුරු කොමිසමේ අවසන් වාර්තාව භාරදීම ජනවාරි 16 දක්වා දීර්ඝ කෙරේ"
-    },
-    {
-      "url_hash": "0466bdf80c56a8de",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUU2b3FLZ19pSU96NWQ0VlNicU5Va2tHX21KNGM4cjB5T3pLcFVBOGw4c1pwTmdmRFN3RFJRVF9zVzdVYTBGUkxiV19HMEwwSWg0aGxZRzJLTzJZakxkU2c0Y1dRRk5aY3o0S1hOREFROWFlcFNUSEdTX3Y0RVhzYTF0TE1uNXI5NmhwVkxVWlBSSGk4ODA2YVByb3NseVdyX0VaOTBkX2RkMXB5OWU4",
-      "title": "Sri Lanka reinforces parliamentary partnership with Russia - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-20T08:00:40.751359+05:30"
-    },
-    {
       "url_hash": "d0f2f44bda4f4b86",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnM3Y0FTbENIOVN4WW4yMTJJZGRENGxPRHlVcEgxSkg0aDdMWkx6MlhPbTd1QUpzUER5eE1XU2g5VmpqN0dSMzZDWUJ2QVFYVnlEMm9FN1dVakZGeW5pRkZLRnJRa0ZEODN2VE9Da1pBUllIT0YtV25fd1dfX1RDam43TnJnaElz",
       "title": "When were the Tamil Tigers defeated in Sri Lanka?",
@@ -11020,6 +10998,27 @@
       "title": "කුකුළා හතරවැනි පුතා කරගත් යුවළක් – උපන්දිනයට කේක් කපලා පත්තරේ දැන්වීමකුත්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-27T20:16:10.643674+05:30"
+    },
+    {
+      "url_hash": "63c690299c436a43",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ISGR0OVB6c0hpeThnZ3NWd2x6X29IaVNOVklSenJwckRVWTkzTlNpUnBUSjBRMFpuVVoxWHo3N2NETFJPUDhZ",
+      "title": "Three tonnes of unlabelled coconut oil discovered during CAA raid in Mattakkuliya",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T20:31:22.838592+05:30"
+    },
+    {
+      "url_hash": "542340bc51418ee4",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtR2NrUnh3NGlKNFlhOVVjSVdZeDdqbTRCODhVeW5zaXB5d1Fxdjg0QnU3b3FycGdOTXlQbHJyRWh0THVmRi1Z",
+      "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T20:31:22.851684+05:30"
+    },
+    {
+      "url_hash": "fe07e16e478277c5",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tTklMTExVLXJlTnZ4ZW0xbHA0TTVpbVNiOEVvbEg4Y3ppdV94RUZrZmN1bHZBV0cyR093T29lU2lTcDNOaHhV",
+      "title": "Warning issued for severe lightning in several districts",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T20:31:22.863322+05:30"
     }
   ]
 }
