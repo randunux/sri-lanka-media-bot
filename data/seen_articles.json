@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3a57852af4591507",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ09GVTZlUmp0YnJ2RjRFckx1RllyUGE2MmNuRFg3anhiZ3p5OXFBQ1FaM1hVSWhMUEtLTTlZVTlNeTBzTjh1NXZva21JUWp3MlhuTjdWbV9RclVXQXpNdVRXQTE5b0F4eG9nLWg0cHo0dU1odlQxMlNoXzFFNFFoUDBSQ0h0RF9VWnQ3R1F3",
-      "title": "Park Seo-jin Faces Crisis in Sri Lanka as Janggu Is Left Behind",
-      "source_name": "조선일보",
-      "seen_at": "2026-12-20T03:00:45.397575+05:30"
-    },
-    {
-      "url_hash": "ca1bb0eb06ce59a3",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-20T03:00:45.412064+05:30"
-    },
-    {
       "url_hash": "bbdede7bf9cde424",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVFIMS1VVFRLS0p4c0NLN25WcV9XNm9sNzl3c0JYTDJMN3RfbzV2ckwtVW9Nb0gtYkxqcmhIc3NrempVZzVRbDBVS3dBWHJYR21idUtmMnZ0dHVPNFZrTkdpWXEzanRNWXRRWGtFU3BmTlgyYnRoWjloVElydUZBWlpQSkJsSmJqZmpOcnpEcWJVeTVSNVY3a0hfaklHRGotSWtFTGR6UnNDVUlTV1E1TWJTVFVhUQ",
       "title": "Rotary renews focus on youth, peace building and global humanitarian mission",
@@ -11010,6 +10996,22 @@
       "title": "දිස්ත්‍රික්ක 12කට ප්‍රබල අකුණු පිළිබඳ අවවාදාත්මක නිවේදනයක්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-27T14:45:51.493610+05:30"
+    },
+    {
+      "url_hash": "bb9b22d995d01c2e",
+      "url": "https://hiru.lk/QLbH6z",
+      "title": "ජනමාධ්‍ය අමාත්‍යාංශයේ ගින්නක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T15:20:45.428551+05:30",
+      "card_headline": "ජනමාධ්‍ය අමාත්‍යාංශයේ හදිසි ගින්නක්: සිදුවූ හානිය ගැන වැඩබලන ඇමතිගෙන් පැහැදිලි කිරීමක්"
+    },
+    {
+      "url_hash": "de902334f0d06088",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0NyUHBiaHRtS2xvbEVQdGtnOEdKZFdRTVJwVV9RZXI4bjBCdGtDQ3dyUVVBS21VTEoxUlVuT05ndVJlT2VtMXRla0w1Mm1IUmJkN3FpVkZEdXVucU9RT0ExYnFad3Vfb184UFduNHRzdXhGakFxc3NOaGxDcjg3VEZoOXVWNnVPbEFRUUg4enlWWC1zUnI4b3ZCdWsxTmZP",
+      "title": "Tamil serving in occupying Sri Lankan police accuses superior of assault",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-27T15:21:20.181857+05:30",
+      "card_headline": "ජ්‍යෙෂ්ඨ නිලධාරියෙකු පහර දුන් බවට දෙමළ පොලිස් නිලධාරියෙකුගෙන් පැමිණිල්ලක්"
     }
   ]
 }
