@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8e44b80e924ef9ed",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11V0p6NjZ5eWp1N2RpLWRjTW5wTTk1U2pIYjQxek5Ha1Mya2FleVFhRXpMNGxhcHk3VDIzYmZNWkJJMGkyRzFkbm4ybHg5QQ",
-      "title": "Sri Lanka autorickshaw drivers say no to Nano",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T07:00:47.062513+05:30"
-    },
-    {
-      "url_hash": "b2e76891ba413865",
-      "url": "https://hiru.lk/Cb5qBY",
-      "title": "මෙරට මුහුදු සීමාවේ නීතිවිරෝධී ධීවර කටයුතුවල නිරත වූ ඉන්දීය ධීවරයින් 07ක් අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T07:17:36.283095+05:30",
-      "card_headline": "ලංකා මුහුදු සීමාව උල්ලංඝනය කළ ඉන්දීය ධීවරයින් 7ක් නාවික හමුදා භාරයට"
-    },
-    {
-      "url_hash": "5aeb7f9488dda5ac",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40ck9nNGZxcnF4eDJWQm1aME4xeXdCbk8tWWxHSHY4bWx0Vncya2RZRFV4WWlFZ19sUWgtSkV5bl9XZzdkbG5pSEpPMlEyUQ",
-      "title": "HNB wins Best Retail Bank in Sri Lanka four years in a row",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T07:30:43.429622+05:30"
-    },
-    {
       "url_hash": "0f6cea8edc52a3b2",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OeGdrODd2T1V3eHFoMWZVUThOb1dzN1lGUy1ORFBJakdCV3ZrZmpCalo0RmtqeFVOdGFBdEpnWlBxczdVWFVV",
       "title": "Colombo-bound lane on Galle Road in Wellawatte temporarily closed",
@@ -11019,6 +10997,29 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-27T19:17:28.016137+05:30",
       "card_headline": "ඉන්දියාවේ Himachal Pradesh ප්‍රාන්තයට රික්ටර් මාපකයේ 4.3ක භූ කම්පනයක්"
+    },
+    {
+      "url_hash": "3d21e87929554193",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-27T19:30:51.311411+05:30"
+    },
+    {
+      "url_hash": "82d25cc67416578a",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QalRrdC0zWWdzdTdrZVVUUlZjbXAyLWlhS0JvUHpaS3p6dmtiSS1PTHpOQVNJMnJvQ2NJSXktZ3daLXFTYWRj",
+      "title": "23-year-old arrested for aiding and abetting murder at Galle Railway Station",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T19:32:18.551476+05:30",
+      "card_headline": "ගාල්ල දුම්රිය ස්ථානයේ ඝාතනයට අනුබල දුන් 23 හැවිරිදි තරුණයා අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "d9b5757fe9c64bb2",
+      "url": "https://www.newswire.lk/2026/12/27/pm-harini-warns-drug-traffickers-surrender-or-face-arrest-no-political-protection",
+      "title": "PM Harini warns drug traffickers: Surrender or face arrest, no political protection",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-27T19:32:30.247531+05:30",
+      "card_headline": "මත්ද්‍රව්‍ය ජාවාරම්කරුවන්ට දේශපාලන ආරක්ෂාවක් නැතැයි අගමැතිනී හරිනි අමරසූරිය මාතරදී අනතුරු අඟවයි"
     }
   ]
 }
