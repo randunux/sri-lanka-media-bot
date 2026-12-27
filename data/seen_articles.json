@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3a6b6fa6efd3a471",
-      "url": "http://island.lk/problem-of-being-donald-trump",
-      "title": "Problem of being Donald Trump",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-20T06:00:52.230820+05:30"
-    },
-    {
       "url_hash": "578e52e14e64646b",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRzJiY1lGMmhrR3NNdHdKdU9zWmlPZ08tQ0laR1h3ai1PUENDNTJ5YTV2U2F5T0hzVWEwOVpFNjJXNm8wWlpnYzVoUEl0Z1luWUtfcF9WZzVXbDllM2RVV1dYOG9tT3JuSFlCcXJXVEU3cDFUREltZGtfc08wM0FlbklDNUVaZXVhUjBSTTNmOHotNmtVdWg5NTlET01aZjZPTW9V",
       "title": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
@@ -11013,6 +11006,14 @@
       "title": "ඉන්දීය ක්‍රිකට් ක්‍රීඩක මොහොමඩ් ෂාමි දේශපාලනයට",
       "source_name": "Hiru News",
       "seen_at": "2026-12-27T17:00:49.764459+05:30"
+    },
+    {
+      "url_hash": "de8af7b295d52198",
+      "url": "https://www.newswire.lk/2026/12/27/no-more-charges-for-12-banking-services-under-new-cbsl-rules",
+      "title": "No more charges for 12 banking services under new CBSL rules",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-27T17:31:24.548410+05:30",
+      "card_headline": "බැංකු ගනුදෙනුකරුවන්ට සහනයක්: සේවා 12ක් නොමිලේ ලබාදීමට CBSL නීති"
     }
   ]
 }
