@@ -1,87 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "16ff44f969c18e14",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tMjZRNWl5S0otUDhjQjQ4SUxCZ1piMGVLWTdRVzVaVGdrOTVmNkVwM1NMU1VUandpTndpR2NYaXdIamF0M1Jr",
-      "title": "Restoration of breached Mahaweli River flood protection embankment continues",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T08:46:01.121251+05:30",
-      "card_headline": "මහවැලි ගඟේ කැඩී ගිය ගංවතුර ආරක්ෂක බැම්ම ප්‍රතිසංස්කරණය කිරීමේ කටයුතු අඛණ්ඩව"
-    },
-    {
-      "url_hash": "d2426f09cd5494c5",
-      "url": "https://hiru.lk/DqYwG4",
-      "title": "හොරොව්පොතානේ අක්කර 132කට ගුවනින් දේශීය බීජ 75,000ක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T08:46:12.029550+05:30",
-      "card_headline": "හොරොව්පොතාන අක්කර 132ක වනාන්තර සංරක්ෂණයට දේශීය බීජ 75,000ක් ගුවනින් වපුරයි"
-    },
-    {
-      "url_hash": "814bac41fcaa8add",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSclJzOE1VX0kwVFhuaktqelhTNm5fR0UwVlZVbzJyaGpYTkUzbHV4cWU4RnhFRGpJQnNJbjhGOWtmanY1NW1Oc2M4VQ",
-      "title": "Sri Lanka’s Sampath Ama D Amarasekaralage",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T09:00:53.220699+05:30"
-    },
-    {
-      "url_hash": "39e96e77b7cb9265",
-      "url": "https://www.newswire.lk/2026/12/20/sri-lanka-military-academy-commissions-133-officer-cadets",
-      "title": "Sri Lanka Military Academy commissions 133 officer cadets",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T09:16:11.394247+05:30"
-    },
-    {
-      "url_hash": "7f6eae86918240db",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmViUXZhYXRRN3BydElESGRBbldYMFVTWVdEaVlIVlVJRmxqZzhjWjRvcXdGblk4VkNrNU9RdmkyMUFJQmx6SFlvOEZDUExDSEhUelI2NVF1d3R4N2tuZ3lwQlJPeXBvTlI1TVl3NklYUkVDSlBabmt1NnNxSXlRRnZuSTNBV1QzMmxsSDBya2R0czhHVGxkNkxoNmQ4MmM2bmc3MFBRbXFnYkNHTDBlNTVKaHdTbWwzZWhTR3Z0cWdsRTVueGxoWjcxQjg0N2Jh",
-      "title": "Unbeaten centuries from Gill and Kohli fire India to ODI series win over Sri Lanka | Gulf Today - newspaper",
-      "source_name": "Magzter",
-      "seen_at": "2026-12-20T09:16:11.407229+05:30"
-    },
-    {
-      "url_hash": "be39c8eecdbccb09",
-      "url": "https://www.newswire.lk/2026/12/20/foreign-minister-meets-sri-lankan-community-in-russia",
-      "title": "Foreign Minister meets Sri Lankan community in Russia",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T09:16:11.420758+05:30"
-    },
-    {
-      "url_hash": "dd91b1ff607913fa",
-      "url": "https://hiru.lk/6rBwj4",
-      "title": "එරාවුර්හිදී යුද හමුදා ලුතිනන් කර්නල්වරයෙකු CID අත්අඩංගුවට : වැඩිදුර විමර්ශන සඳහා කොළඹට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T09:16:30.047126+05:30",
-      "card_headline": "එරාවුර්හිදී අත්අඩංගුවට ගත් යුද හමුදා ලුතිනන් කර්නල් වැඩිදුර විමර්ශන සඳහා කොළඹට"
-    },
-    {
-      "url_hash": "4ca3193d34e66df0",
-      "url": "https://www.newswire.lk/2026/12/20/national-sathosa-opens-second-wholesale-centre-in-kurunegala",
-      "title": "National Sathosa opens second wholesale centre in Kurunegala",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T09:30:58.108791+05:30"
-    },
-    {
-      "url_hash": "3a7fa584a3320fa2",
-      "url": "https://www.newswire.lk/2026/12/20/sunday-weather-heavy-rain-above-100mm-expected-in-several-areas",
-      "title": "Sunday weather: Heavy rain above 100mm expected in several areas",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T09:31:00.596353+05:30"
-    },
-    {
-      "url_hash": "09f2b9361f915c97",
-      "url": "https://hiru.lk/fxASd4",
-      "title": "මුහුදු ප්‍රදේශ ඉතා රළු වෙයි – ධීවර සහ නාවික ප්‍රජාවට අනතුරු ඇඟවීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T09:31:09.936577+05:30"
-    },
-    {
-      "url_hash": "79c2ee6bf36509b9",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTVRZkZQUkNFV0JHM0hnZkNPZXlHMzBhNWpPanJ0eWt6UU9ucl9NOXA3eHU3V3Z1UnFlanI3dTFTei1zbmVWUkJMcG5UcHJTZ1VyMmtNVUJpNnZXQ19wLWRxcEVjc0NvU3VfOHFFZ2F4LXkxaXREeEhtenhjSkhrSEw4ZEU5S2JfV2VmMWtISk1zYWJVMmVfM1drc2Jmbkhpa3NZaW4zZEFRYUc0Rkw5ak9naDVxbngzcHRtUWJCTExzMmw1Ymc",
-      "title": "It’s the economy, unions: President explains constraints on providing relief",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-20T09:31:19.891971+05:30",
-      "card_headline": "ආර්ථික සීමාවන් නිසා වෘත්තීය සමිති ඉල්ලීම් ලබාදීමේ අභියෝග පවතින බව ජනාධිපති පෙන්වා දෙයි"
-    },
-    {
       "url_hash": "69f63245b7ae5df2",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
       "title": "Police officers injured as Israel anti-government protests turn violent",
@@ -11012,6 +10931,83 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-28T03:01:04.765235+05:30",
       "card_headline": "දෙහිවල මල්වත්ත ප්‍රදේශයේ සිදු වූ වෙඩි තැබීමෙන් කාන්තාවක් මරුට"
+    },
+    {
+      "url_hash": "6f2ba0c1f17ac1bb",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY19iTVYzSFpoNUoxdDk5ZEdHMXlGX0ozamU3N1RSSnF5elVQX3N5cjc4UExHRE5EWVNCeTA3aFhlQ2EzTENwaF9UVnZNdkxsa0huOVpLTVZhTENCUm5HQ0E5MlBpZ19sM0pJU3ROZUhpRTlqTjdxblZwV2NNbnhYZW9STW92RTNKdHg1ZTJOSmZvcWhGT0d5WlBUZ2x1dk80NnRhbEN0UVRnc2s5",
+      "title": "Maldives makes ban on Israeli passport holders permanent - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-28T04:00:48.987719+05:30"
+    },
+    {
+      "url_hash": "8476c923307d5c3e",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1k4dzltcEh0LTBxT0dqd1VQSEhEZ2g2SFJpeHJ2alJnMUVRWWJYUWl5SllhN1h2dUpJY0hOMDBOM2xSN19HWkp6V0dwTUI5R2g4dHZtQW1YUy15Tm9jdkhHQkhJU1AzcVl2bHJXbVFSVnZVTjB2ckRQVUlZd3A4SzVHRGtZODVCQmlvSGx0VVVlNXRfYVVyMUZjMUpidkVYa3VoaDFYcTRrSVlXZ0w0SGxWU1lXeXdEX0E",
+      "title": "Beyond attracting capital, can foreign investment deliver quality jobs for Sri Lanka?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T04:00:49.003511+05:30"
+    },
+    {
+      "url_hash": "ddf8126503ef51dc",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkdl8yNHRrU1lBX1FzbDNfcUJKc0NRZjkzZEhPNElOdndLSDRLeVdtcHhGN1hTRlJZTjY3b2xUcGtRQ0JQeGh3",
+      "title": "'Jumanji: Open World' sets Christmas opening-day record with USD 25.8 million; 'Avengers: Doomsday' leads box office",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-28T04:00:49.019075+05:30"
+    },
+    {
+      "url_hash": "2080b87c262a3db0",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWxjVG5ZSm9mb3lpRHZldFkxV2ZqSVRiZWtIS21tQWtwNXVjb3pwbEdKM0xHU1RHNi1ESmQ1c0FxSkNEM1NnSWJJSzdxankya1dIaGZTNkE2VjdTQ2NYclgzdjhvM1dEUW9JTmp4VWRjcXFoNXBMcFpHekxtSjlfRUwzdDBUQV95S2JEblNQVnZGeDlvLXNYaHdESnM4ejR0UG9RdjJwaUZpb0tZRmkwdw",
+      "title": "Life of bureaucrat beyond sixty: Last of Kanthi Wijetunge’s tri-autobiography",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T04:00:49.034693+05:30"
+    },
+    {
+      "url_hash": "6c4cb3c0d3d20b9a",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY2tETk9OZUZPWXFucDB2aHBjWnZmdVdzcUppcDJQSlpIZHdWcG55WXVFRlpESWhQN25OQmlIQXpTRkthczFXSktrV1FBdnRlY2dkcFBROFFBSkJLTTdHUDA3N244bEY1UHRFUXNkcDAxVHhTZWxqYXB0Tl9iZlZGY21PYXZmN2pYSnUxdS02VEs",
+      "title": "One year after Ditwah, Malaiyaha Tamils still waiting",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T04:00:49.050112+05:30"
+    },
+    {
+      "url_hash": "1b15368bcae30b9b",
+      "url": "https://dailynews.lk/2026/12/28/business/1059423/ircsl-moves-to-introduce-insurance-education-in-school-curriculum-from-grade-7",
+      "title": "IRCSL moves to introduce insurance education in school curriculum from Grade 7",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-28T04:00:49.065914+05:30"
+    },
+    {
+      "url_hash": "e03e58707fbffc66",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjRoVUpOaTczZTFHRy1pN0Y4Tl82dndfb1ZkRXZEY0t0RnU1Qk56RjgteDlrb0lLa194Q0hwNmc1d0dDc3dicGtXMGxIeGdxQmJtVk9jcHR1bXlCVEgtdGtjaVVqWDhLQmRKdlpPSFpmclZkczlFbWNVQ1BmTUp4WE84UGluTGt6ZTBKUUlxZlJSSVFEUFVzWlNGUVhIdw",
+      "title": "Palk Strait will test South Asia’s claim to wisdom",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T04:00:49.081678+05:30"
+    },
+    {
+      "url_hash": "7446bf4bbcd01f71",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaWJPdkQ3S2tXQVZ2cVdocmRiY3BqTFlLTk9icGVpbXhIYTQyWTZvQThzWThFQ1JQSmN4VVQzQVhYY1IzRVJCTERLLXo2elNhNnJscGt5MTF5NHc5YnVzUXdtcmVqb2lJclQybU9RV2NXZjZsR0FNaEVNWkQ5OFVUNEQ5a2w1Vk90UFRkY3NxVkNCRDFYZWxiMA",
+      "title": "Proposed Agni Fund: State should share risk outside Colombo",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T04:00:49.097445+05:30"
+    },
+    {
+      "url_hash": "89f8da03391b0146",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2xNaDhiMy1Oc0NoNURyZVRhV040R2JYck1nUjhUNzRla3hYNEZLVTRkZldvb2NTWG1NLVlvYzJqenhDYmxoZm1LUTF2UXNTRC1WYVlrbDVvMF9HbFMwbGlrRnNfZGdKRHBHQnRHSHQ1RUhWT3RSMHp5N0o2QnhRYzVnaU13TGlkd2NBX1BMZ0xPUHRUaWtHWnp3",
+      "title": "What happened to billions poured in to help Tsunami victims?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T04:00:49.114064+05:30"
+    },
+    {
+      "url_hash": "7dbee59a3241ce56",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTnVxZjM2RGxTMkhhQW9wTklWOUx3ZUpES0pXRm5BdnYzdEl2RUpwdEFzTTR0UmVOSWYySVIwcHBMZmFpZkI4NkdTeVFZak04RWY2LWhYd21OZjFJNWtjMENqMzc5Q1Y4bDA0czRELTR0ZHNJQUszcWlpSnNkYlNGZHdNSEwzdTJoUTRj",
+      "title": "Sri Lanka must be more obsessed with agriculture",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T04:00:49.130037+05:30"
+    },
+    {
+      "url_hash": "277598f3722b32ce",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSHRCOXVndkdfWW1XZEtNNEtaTFdtTWtyTE5TTzVKeUx2LUcweXRvS0h4QnRTbGxzcmprekpqSFdWYV9Sa3BkYjBUakxYVjIxZG1HRG5fTWo4a25tYi1BRjRTazBwNFN0Y3ZRTGUyM1VxNXRrT2t2cHpTY0xRUkRuZmFlWHo",
+      "title": "Bremiga Vadivelu: Beyond the expected path",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T04:00:49.145811+05:30"
     }
   ]
 }
