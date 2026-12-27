@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "74cfd596e6e62110",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMURXWkd4ZkU1V3VqX2F4RVNURE9RRnZpQkU0THllSlo3eHFmdzZjTnpFSzlFWXdVQTdqSmk2ZDl2cjcwdWFvN3IzVEN3M2UzalQtWG9KUmZfTVRJUGRFc1lDUXVOUm13V0ZpMkRjZFUyT1pJZk1YeHRmdzd6WUxDekVWRTZaZkEtRERha21GMk5weVU",
-      "title": "Govt. anti-drug program needs to be humane",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T06:30:47.596911+05:30"
-    },
-    {
-      "url_hash": "e3bc9847b371dffe",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkZkRXRhdlZxSkJiY050eFU2YWMyVHBwSGhKNTVsdGJXamc2MkJiS0RmdEtzZmFfYzNxUnBWZVRqclBwVVZ0TWFfRXM4MkFEX2xjR1dkdzQ4and6ek1kOXFZaEhzUDJiM085WGVoUm9jU1BFMVhpempHMUlNaGdKYzBCSGlRVmdXemVWbkpsVGRzTWRiSkRaTVBzU0hmYjZO",
-      "title": "Herath, Lavrov push for early Intergovernmental Commission meeting",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T06:31:54.423296+05:30",
-      "card_headline": "ශ්‍රී ලංකා - රුසියානු Intergovernmental Commission හමුව ඉක්මන් කිරීමට Herath සහ Lavrov එකඟයි"
-    },
-    {
-      "url_hash": "6367863096b16e1b",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3T1dVYWlKcFRVQk1LMzRpb1RVZVlTeUxHN2JtY3pSSVJrYUpMVXRya3pKOF9sNDIwRW5za2ZTY2JmQlljTElRZkVn",
-      "title": "Sri Lanka’s moral policing",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T07:00:45.517284+05:30"
-    },
-    {
       "url_hash": "8e44b80e924ef9ed",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11V0p6NjZ5eWp1N2RpLWRjTW5wTTk1U2pIYjQxek5Ha1Mya2FleVFhRXpMNGxhcHk3VDIzYmZNWkJJMGkyRzFkbm4ybHg5QQ",
       "title": "Sri Lanka autorickshaw drivers say no to Nano",
@@ -11017,6 +10995,30 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-27T18:50:06.536067+05:30",
       "card_headline": "ජනවාරියේ සිට භාණ්ඩ වර්ග 800ක මිල අඩු කරන බවට පාර්ලිමේන්තුවේදී පොරොන්දුවක්"
+    },
+    {
+      "url_hash": "7d9c09e1707617f4",
+      "url": "https://www.cricinfo.com/ci/content/story/1568539.html",
+      "title": "India bat and bring in Brar and Siraj; Sri Lanka also make two changes",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-27T19:17:02.236293+05:30",
+      "card_headline": "ඉන්දියාවට එරෙහිව පැතුම් සහ චමිඳු ශ්‍රී ලංකා පිලට කැඳවයි"
+    },
+    {
+      "url_hash": "9058e562665d13cc",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ERTBhblhVSmMxSXlrekJVWFV4aTUzT2xrU2M4S3JZMnk4WkZRTlpZeDA0SzRLZ3NoUjRQa3JpVlhTUFFRTXNJ",
+      "title": "CAA intensifies raids on traders selling substandard products during festive season",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T19:17:12.538980+05:30",
+      "card_headline": "උත්සව සමයේ ප්‍රමිතියෙන් තොර භාණ්ඩ අලෙවිය: වෙළෙඳපොළ පරීක්ෂා කිරීමට CAA වැටලීම් තීව්‍ර කරයි"
+    },
+    {
+      "url_hash": "3514608a3073d0d3",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1UEt5VlJmZmpyNFB5RkZTWUJHbDlUQk5PakhWOElnV3RJSTB1ZmlZRVcyM3lVd2phRTRZLUxyMFAyX3V2UUQ0",
+      "title": "4.3 magnitude earthquake hits India's Himachal Pradesh, aftershock recorded",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T19:17:28.016137+05:30",
+      "card_headline": "ඉන්දියාවේ Himachal Pradesh ප්‍රාන්තයට රික්ටර් මාපකයේ 4.3ක භූ කම්පනයක්"
     }
   ]
 }
