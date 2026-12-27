@@ -1,43 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d00ee63d86452b67",
-      "url": "http://island.lk/manmohan-singh-on-what-india-lost-and-gained-from-british-colonialism",
-      "title": "Manmohan Singh on what India lost and gained from British colonialism",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-20T06:00:52.340027+05:30"
-    },
-    {
-      "url_hash": "035d3221ba3e06b0",
-      "url": "http://island.lk/emirates-takes-top-three-honours",
-      "title": "Emirates takes top three honours",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-20T06:00:52.358111+05:30"
-    },
-    {
-      "url_hash": "c7bc1e1490f74ab5",
-      "url": "http://island.lk/the-enigma-of-a-kandyan-cloth",
-      "title": "The Enigma of a Kandyan Cloth",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-20T06:00:52.376620+05:30"
-    },
-    {
-      "url_hash": "c4009063730c6d9f",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ES1M4SDkwaE02bF9EU1pSYmtLcGg4X0lSTE04cnpIbmhYOE02UnVIRUpXQm1qQk1pMTQwSy1QcU50UFZRWkFhZHJJMVJ1Mmg4MmMyazVR",
-      "title": "Agreement Signed with Infosys for Master System Integration of Sri Lanka’s Unique Digital Identity Programme",
-      "source_name": "Ada Derana Biz English",
-      "seen_at": "2026-12-20T06:04:36.819876+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ ඩිජිටල් අනන්‍යතා ව්‍යාපෘතිය භාර දෙමින් Infosys සමඟ ගිවිසුම් අත්සන් තබයි"
-    },
-    {
-      "url_hash": "bb1b05b637290f40",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3NDUkdBREEwU19FZlhiQ0lIWmlLUHpOSTdZRGswdVU3RG9CRGJrRXptdFBkM09XREhZWmJDWk5BNVJDNnBZNC1QME1DeDdIYWctVVBHNGlmVHdQSld6V3VITGNtaVE1bF9VQzVyV2Zyd1padUdXWkxIQ0ZKX2VMTXJGV1ZtWkRJRXdyS0FKckxuRDFFclA4eVpsdEgxMFFnaGgxcUF0SFVBTXp2aXFfdGVma3dKeWcz",
-      "title": "Govt. extends Mannar oil exploration licencing bid deadline, eases fiscal terms",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T06:05:04.995716+05:30",
-      "card_headline": "මන්නාරමේ තෙල් ගවේෂණ ලංසු කැඳවීමේ කාලසීමාව සහන කොන්දේසි සමඟ දීර්ඝ කෙරේ"
-    },
-    {
       "url_hash": "ea111ef94b5a4318",
       "url": "http://island.lk/politics-within-borders-kowsalyas-maiden-outburst-and-thondamans-seasoned-savvy",
       "title": "Politics Within Borders: Kowsalya’s Maiden Outburst and Thondaman’s Seasoned Savvy",
@@ -11016,6 +10979,44 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-27T18:22:02.881471+05:30",
       "card_headline": "තඹුත්තේගම ආර්ථික මධ්‍යස්ථානයේ එළවළු තොග මිල ශීඝ්‍රයෙන් ඉහළට"
+    },
+    {
+      "url_hash": "6055cacb0f46b31e",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFBOdmN5R25MVWxaVEhqbWNfdFFqRnBiSlBWQjBYTFgzaS1iVUJDSllKajhNMU9BcXZSdWtFRlpBRXlMajJKWF96NHJYVC1sSDBGM0pCUXRsbWNnVHdEMnEzb1dJUGdTOE9jRV9IRTcyQXI3V3huTW9Ca2d2cE5Sd1R5aTF3UmRlLXo3Zk95Z3V6WmZLR1FGQVMxcHNHdkZFa0RLQlpVbnA2QWt3QUg5amM0Z01fVFAxT1E",
+      "title": "The year that was: Sri Lanka strikes gold beyond the cricket field",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-27T18:31:01.354490+05:30"
+    },
+    {
+      "url_hash": "7d37edf3c0d8fb83",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0RjamRkc25SbV83ak9EeUxjMmU4YmViVncyaVlKZzRsOUVIWjhyckc1LV9aYmZURDM3ZEFJQ2psRk5fMy1lemhZSjhpZGFmOGJELVZ5SGJMcU0xSDlKb2JzWXZSdkdUdVRUUkZYLWxocnRNWTZiTlAxVTBKYjRwbDg1N2NJV3h4Mi00QVdXTEhvbDd6Q05ZN0drRUs4aWxBUlNwM3E1aExjY2Vt",
+      "title": "IPL: A juggernaut in the making, according to its creator",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-27T18:31:01.371925+05:30"
+    },
+    {
+      "url_hash": "89ddf6b82c5e17da",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeFl1QjVzUExzYU95c3A4S3g2MEVEYW1WXzlSdGRTM3VwSXB0UnFINHBMZnIwc09LdGpwdTBqT0NSYVFYLWN5bEl3TW1GNDJKeVFUZ3pYLTBVOFVBSF9hM1FVNWp0T1RPS2Iwd0RJX054UGFoYlZJSlp2YU9TLXBWOTIxTzBaaEdSekk4aEwyQ0tjQThsMFFMOURWQzE1ZWZGMmdNWXMyMA",
+      "title": "SC Chandrahasan obit: The voice of Sri Lankan Tamil refugees in India",
+      "source_name": "The Federal",
+      "seen_at": "2026-12-27T18:31:50.508293+05:30",
+      "card_headline": "ඉන්දියාවේ ශ්‍රී ලාංකික දෙමළ සරණාගතයන්ගේ හඬ වූ S.C. Chandrahasan අභාවප්‍රාප්ත වෙයි"
+    },
+    {
+      "url_hash": "04d9e9bb8d5cfc7e",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMTZvTDR5Q21RVFVxV3lmSllLRlNDRTUxaHZKNWljclBhU2JPX3JVTG1HZFRnaVlxM2M5RzNIOW5GQTJ3V01tV3E2QzRaLXUtdjM4RHY4R1kyMVhGZjdFUHJkcVVjSVp3enVBTXlrQ1F3YkxBaklaMzZoOWJmN3pHT2o0bTUwcnZqT2M4eGRRNEtnNGxtQUJEQUxTVzJRUkNuMjdvYVJjRW5MQmE5b2M0cHpLY09qV0ZNWXBXVzJhb1hiQUdTOEdSTmk5VQ",
+      "title": "FFSL takes NOCSL to task over exclusion of AGM proposal, threatens CAS referral",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-27T18:32:14.237214+05:30",
+      "card_headline": "වාර්ෂික මහා සභා රැස්වීමට යෝජනා බැහැර කිරීම නිසා NOCSL ආයතනයට එරෙහිව CAS වෙත යාමට FFSL තර්ජනය කරයි"
+    },
+    {
+      "url_hash": "70909367dafcf04c",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm5vTEFPSFVleXp3V1N2SmE0cGtoR0VnVDl2MnU1NlE3V3NOUlBMYnZ2LUtfWjJjcVFpbXNSMWw4WVZ2Z0RRMHVHWFRKaWwzV0NYMlc4YmdoVDZWXy1QMW04Z0ExZ0luREctUFJNOHM0NFR1QVoyRXBVMklZUXh0TmRVd3ZiRE5oYnh0VVNUWEFNT2RnT2ZqVVNncmozUlk",
+      "title": "NOC faces possible leadership shake-up at AGM",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-27T18:34:31.125169+05:30",
+      "card_headline": "ජාතික ඔලිම්පික් කමිටුවේ වාර්ෂික මහා සභාවේදී නායකත්වයේ පෙරළියක් සිදුවන ලකුණු"
     }
   ]
 }
