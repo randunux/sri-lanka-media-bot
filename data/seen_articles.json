@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4b8e18f689e9bb86",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5EUUxMMjA0d1FfWXRWa0l5NmNMM1JlbEYxRW5rZjFxRGZwb0c1eTdDNGpaRjhFcTlUSjFuWmtmeEhoMHBKblE",
-      "title": "Sri Lanka’s iconic civil servant",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T05:00:48.995586+05:30"
-    },
-    {
       "url_hash": "3a6b6fa6efd3a471",
       "url": "http://island.lk/problem-of-being-donald-trump",
       "title": "Problem of being Donald Trump",
@@ -11013,6 +11006,13 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-27T16:46:07.198286+05:30",
       "card_headline": "කලවාන පොලිසියේ වෙඩි තැබීමට හේතුව රාජකාරි ආරවුලක් බව මූලික විමර්ශනවලින් හෙළිවෙයි"
+    },
+    {
+      "url_hash": "a05b7e6586fa8b84",
+      "url": "https://hiru.lk/QpM2Fk",
+      "title": "ඉන්දීය ක්‍රිකට් ක්‍රීඩක මොහොමඩ් ෂාමි දේශපාලනයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T17:00:49.764459+05:30"
     }
   ]
 }
