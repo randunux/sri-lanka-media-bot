@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d29b519efcb5b2be",
-      "url": "https://hiru.lk/7Ljx4H",
-      "title": "වැල්ලවත්තේ ගාලු පාරේ කොළඹ දෙසට පිවිසෙන මංතීරුව අද රාත්‍රී 10 සිට වැසේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T00:00:48.138519+05:30"
-    },
-    {
-      "url_hash": "d434e87e0daaaed4",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05VjV1YU1NU0t1VHlzREdrVjRuZXFPelZaMVZ5RG9MY1dnc1hkRWphUnNlZWZNQjJqOWhFaXNFY1lZXzJEY0Vv",
-      "title": "James Bond game '007 First Light' to get sequel",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T00:00:48.156870+05:30"
-    },
-    {
-      "url_hash": "13edabbb6448b7ca",
-      "url": "https://www.newswire.lk/2026/12/19/low-pressure-area-likely-to-intensify-into-depression-by-december-21",
-      "title": "Low-pressure area likely to intensify into depression by December 21",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T00:02:20.455716+05:30"
-    },
-    {
-      "url_hash": "db0478205fd25258",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kcXU3d0piRV92a0RhLU51ZmYxcTFJWUwwQURhZjZPY2lHdFlWSlBiRFZLQ0hiRHBnelJ2VUZIRFl0WkVzQkNJ",
-      "title": "More details emerge on fatal shootings in Galle and Horana",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T01:00:44.860034+05:30"
-    },
-    {
       "url_hash": "d21d3164f94677e0",
       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
       "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
@@ -11008,6 +10980,35 @@
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-27T14:03:51.556211+05:30",
       "card_headline": "Australia මෙන්ම England කණ්ඩායමද ලංකාවේ Test සංචාර දීර්ඝ කාලයකට නවතයි"
+    },
+    {
+      "url_hash": "2e197517aec15ab4",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUpUNDJKaUhwVDVWUXZ1dkw2N3hRSUtreEFkS21BNlJYak9zZ3Y5dzFiTXNaS3Zxa3NZTE1jRG1KekVtT3VBM3JHMm5ybTlMbHJQZzJWZTY1THpuQWJ0MWFCNlZ6NGlXZGhpWVJPMko0M0VFS0pYWlIwN1JSV3FIa25IZV9CYjh4QldfSGs2WE51TU43bmFzM2dWYw",
+      "title": "District Results - Galle",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T14:15:56.346432+05:30"
+    },
+    {
+      "url_hash": "a3c4c88ecfbfc994",
+      "url": "https://www.newswire.lk/2026/12/27/virat-kohli-slams-fans-for-frightening-his-children-during-family-trip",
+      "title": "Virat Kohli slams fans for frightening his children during family trip",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-27T14:15:56.360524+05:30"
+    },
+    {
+      "url_hash": "962c1cb1dfcf406c",
+      "url": "https://hiru.lk/Rf9MqW",
+      "title": "නත්තලේදී ‘Jumanji’ වාර්තා අලුත් කරයි : ආරම්භක දිනයේදී ඇ. ඩොලර් මිලියන 25.8ක ආදායමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T14:15:56.374489+05:30"
+    },
+    {
+      "url_hash": "acdac1881741dba6",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84TmZnTmdSelp0bEtfNTd3am1ONHRVeFNuNW5aM2YzSWJSQ3FwaWxwZHNDRmlIbjJ4VExCMW1RNFdoZ0lCX184",
+      "title": "MP Chanaka accuses govt. of imprisoning Namal Rajapaksa out of political fear",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-27T14:16:34.713363+05:30",
+      "card_headline": "නමල් රාජපක්ෂ සිරගත කළේ දේශපාලන භය නිසා බවට මන්ත්‍රී චානකගෙන් චෝදනාවක්"
     }
   ]
 }
