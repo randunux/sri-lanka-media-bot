@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ea111ef94b5a4318",
-      "url": "http://island.lk/politics-within-borders-kowsalyas-maiden-outburst-and-thondamans-seasoned-savvy",
-      "title": "Politics Within Borders: Kowsalya’s Maiden Outburst and Thondaman’s Seasoned Savvy",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-20T06:05:28.189040+05:30",
-      "card_headline": "පාර්ලිමේන්තුවේදී ප්‍රභාකරන් සැමරූ කෞෂල්‍යා නරේන්ද්‍රන් NPP අයවැයට පක්ෂව ඡන්දය දෙයි"
-    },
-    {
-      "url_hash": "89771981c49d15ef",
-      "url": "http://island.lk/from-conflict-to-coexistence-experts-call-for-a-radical-rethink-of-sri-lankas-elephant-management-strategy",
-      "title": "From conflict to coexistence: Experts call for a radical rethink of Sri Lanka’s elephant management strategy",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-20T06:05:52.180224+05:30",
-      "card_headline": "ලංකාවේ අලි-මිනිස් ගැටුම විසඳීමට ගත් වසර 60ක උත්සාහය අසාර්ථක වූ බවට හෙළිදරව්වක්"
-    },
-    {
-      "url_hash": "e39f910a9239fca5",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWt4endxWkdzSEZWa2NBVVdoWWNEelgxZlhxZDVmWXRoU0V6QklVZU04MUFuaHY5bnhSOWktNElieXdOUHdBaFhkeHpYcmZBQjNOSzc3UWZWU25fMjlHUVAzdEZJM21TeDB1NUp3eUJZaFdqTGlQb3ZXZ3FlMVRDbkI2NngtZUxPZDlReUxZR0w",
-      "title": "Samsung brings ‘The Festive Carnival’ to Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T06:30:47.579326+05:30"
-    },
-    {
       "url_hash": "74cfd596e6e62110",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMURXWkd4ZkU1V3VqX2F4RVNURE9RRnZpQkU0THllSlo3eHFmdzZjTnpFSzlFWXdVQTdqSmk2ZDl2cjcwdWFvN3IzVEN3M2UzalQtWG9KUmZfTVRJUGRFc1lDUXVOUm13V0ZpMkRjZFUyT1pJZk1YeHRmdzd6WUxDekVWRTZaZkEtRERha21GMk5weVU",
       "title": "Govt. anti-drug program needs to be humane",
@@ -11017,6 +10994,29 @@
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-27T18:34:31.125169+05:30",
       "card_headline": "ජාතික ඔලිම්පික් කමිටුවේ වාර්ෂික මහා සභාවේදී නායකත්වයේ පෙරළියක් සිදුවන ලකුණු"
+    },
+    {
+      "url_hash": "0d3a1173b9ca49bf",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdld5VU10djVjaGhUSTBFMkVaZ1FNRkZZd3FLSTRudW9TTG9YVEQ3blF2dG9fbEpRbkhPVHZuTkRBTllIeGxlUGp0cDNoMHF0Rkh1ckZka2VhQUtnQU9oYkw1NmptaWFhbjdkOUpYM2xiRVl6aEo2UldBR2NfbHAyenpteWc0QXVaR25jTWlPVUYxYVg0UE1VeEVBYWVaRUowb0FfUFV1U3BJRWxTNlhrUlpqRjNSS0lPX0lZS2dRMmk3dFJuT3c",
+      "title": "Sri Lanka to scrap customs duties on vehicle batteries from 2027",
+      "source_name": "Free Malaysia Today",
+      "seen_at": "2026-12-27T18:45:53.451986+05:30"
+    },
+    {
+      "url_hash": "59a12a5c6e3fc955",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdWdxLU9GUTNNMHFFRFhiS1JrRFliTFhUWExvSU9PLVdVWnE3TWVpQngyZk5GZjlqczFlUDZDR1pOYUNBbjlUd015Z1AyY0hiT0tvdlBObGVKeDVUM1QyVUZFVEdTRFNzOEt1UXpIQURuVUZtZGdsd1lkeXAzdFQtQ2Q4ZFJMRjk1Yy1NS3ZPVV9Ic0dUd0xIMTZBa3ZTOEhOb0dKU1NEMzJxQWtXTTFmMHNWaGJXQQ",
+      "title": "Sri Lanka removes import duty on all vehicle batteries from Jan 1, 2027, not just EV ones",
+      "source_name": "Newswav",
+      "seen_at": "2026-12-27T18:49:54.876525+05:30",
+      "card_headline": "2027 සිට සියලු වාහන බැටරි සඳහා ආනයනික තීරුබදු ඉවත් කෙරේ"
+    },
+    {
+      "url_hash": "e85a0e09bdaf40ba",
+      "url": "https://hiru.lk/5bzZVC",
+      "title": "ජනවාරියේ සිට භාණ්ඩ වර්ග 800ක මිල අඩු කරනවා - පා.ම. පද්මසිරි බණ්ඩාර",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T18:50:06.536067+05:30",
+      "card_headline": "ජනවාරියේ සිට භාණ්ඩ වර්ග 800ක මිල අඩු කරන බවට පාර්ලිමේන්තුවේදී පොරොන්දුවක්"
     }
   ]
 }
