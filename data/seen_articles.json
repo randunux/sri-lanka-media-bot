@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "51dee47c3e71a86a",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93SUlPakdBVXRIZ2lscjdTdGFpT2tZem8xUVVQalBJLUxnU2hHWmdxaTVaZlJXN05seGlDQm0zOTZrS29pa21N",
-      "title": "India opt to bowl against Sri Lanka in series-deciding third ODI",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T00:00:48.029257+05:30"
-    },
-    {
-      "url_hash": "9b5cf8baa3993e5c",
-      "url": "https://www.newswire.lk/2026/12/19/history-denied-in-india-but-the-fight-continues-for-sri-lanka",
-      "title": "History denied in India, but the fight continues for Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T00:00:48.047507+05:30"
-    },
-    {
-      "url_hash": "32b4c237567b0e2c",
-      "url": "http://island.lk/ins-jamuna-sets-sail-after-official-visit",
-      "title": "INS Jamuna sets sail after official visit",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-20T00:00:48.065771+05:30"
-    },
-    {
       "url_hash": "724ad37a6309fa97",
       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -11004,6 +10983,29 @@
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-27T13:37:57.334416+05:30",
       "card_headline": "ශ්‍රී ලංකාව සහ චීනය Rubber-Rice Pact ගිවිසුමේ 74 වැනි සංවත්සරය සමරයි"
+    },
+    {
+      "url_hash": "5aa72f6d58319d65",
+      "url": "https://www.cricinfo.com/ci/content/story/1567719.html",
+      "title": "Gill and Kohli hit tons as India sew up series",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-27T13:45:43.513127+05:30"
+    },
+    {
+      "url_hash": "c84c72d7e9a4c8c1",
+      "url": "https://www.newswire.lk/2026/12/27/main-line-train-services-return-to-normal-after-derailment",
+      "title": "Main Line train services return to normal after derailment",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-27T13:49:19.176507+05:30",
+      "card_headline": "බෝතලේ අසල පීලි පැනීමෙන් ඇනහිටි ප්‍රධාන මාර්ගයේ දුම්රිය යථා තත්ත්වයට"
+    },
+    {
+      "url_hash": "eb917f3504267158",
+      "url": "https://www.newswire.lk/2026/12/27/former-sri-lankan-cricketer-coach-oshadee-weerasinghe-passes-away-at-63",
+      "title": "Former Sri Lankan Cricketer & Coach Oshadee Weerasinghe passes away at 63",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-27T13:52:05.810681+05:30",
+      "card_headline": "හිටපු ශ්‍රී ලංකා ටෙස්ට් ක්‍රිකට් ක්‍රීඩක ඔෂාදී වීරසිංහ අභාවප්‍රාප්ත වෙයි"
     }
   ]
 }
