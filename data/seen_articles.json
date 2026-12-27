@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0132644470ecef82",
-      "url": "https://www.cricinfo.com/ci/content/story/1566894.html",
-      "title": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-20T03:00:45.454528+05:30"
-    },
-    {
       "url_hash": "692a2665c5b10b53",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44aGQ5clF5RVRtWnN5M0FEMUFQX2VKYkVQRm9wX3ZLaEZYcWhCaFlYV1NUUVdVZjJTeThNNHFPYzRicmttQjJN",
       "title": "100kg of heroin seized from fishing boat intercepted off southern coast - Navy",
@@ -11012,6 +11005,13 @@
       "title": "Amber thunderstorm warnings issued for 12 districts",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-27T15:31:14.940395+05:30"
+    },
+    {
+      "url_hash": "abd21222241b692d",
+      "url": "https://hiru.lk/RK0wNd",
+      "title": "පුණ්‍යාධාර වෙළෙඳසලකට පරිත්‍යාග කළ දුර්ලභ ‘The Hobbit’ පොතක් පවුම් 5,200කට අලෙවි වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T15:45:49.626915+05:30"
     }
   ]
 }
