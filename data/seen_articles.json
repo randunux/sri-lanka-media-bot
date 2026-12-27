@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2415afff5550951c",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-20T02:00:38.571238+05:30"
-    },
-    {
       "url_hash": "3a57852af4591507",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ09GVTZlUmp0YnJ2RjRFckx1RllyUGE2MmNuRFg3anhiZ3p5OXFBQ1FaM1hVSWhMUEtLTTlZVTlNeTBzTjh1NXZva21JUWp3MlhuTjdWbV9RclVXQXpNdVRXQTE5b0F4eG9nLWg0cHo0dU1odlQxMlNoXzFFNFFoUDBSQ0h0RF9VWnQ3R1F3",
       "title": "Park Seo-jin Faces Crisis in Sri Lanka as Janggu Is Left Behind",
@@ -11010,6 +11003,13 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-27T14:32:38.083478+05:30",
       "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට තද අකුණු අනතුරක්: පස්වරුවේ සිට Amber නිවේදනයක්"
+    },
+    {
+      "url_hash": "0fca5cf627a4f6e9",
+      "url": "https://hiru.lk/BCP4zN",
+      "title": "දිස්ත්‍රික්ක 12කට ප්‍රබල අකුණු පිළිබඳ අවවාදාත්මක නිවේදනයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-27T14:45:51.493610+05:30"
     }
   ]
 }
