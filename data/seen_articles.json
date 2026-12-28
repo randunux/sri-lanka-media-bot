@@ -1,37 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "82687eab15ed7787",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRTRJTUpNN0pZZmdER3JneU90N1NCaEFPaFh5S1hPcERHckJ1d1N0SU04WTBxc2ZmNGhoZWFuQ1JDZWFLY1htSV9jU2VXelZTRlJDMmlIdTJDM2hwSWNlWGRIRXVFaDNibnd4QXhyMS1uVG1DbmozZjROZERtcGRFbloxbGhJaVplZ01QeUdkNHhzRUhZMEpiOGpYbldEa0lUZTZEd05yUHMyRnVRdW0tTTdhYURWYXc",
-      "title": "Akbar Brothers partners with EDB at Sri Lanka Expo 2027",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-20T13:00:56.921392+05:30"
-    },
-    {
-      "url_hash": "9af90248c9861786",
-      "url": "https://hiru.lk/815fZ8",
-      "title": "කොල්ලුපිටියේ නිවසකට බලහත්කාරයෙන් ඇතුළු වී ලියකියවිලි රැගෙන ගිය බව කියන අටදෙනෙකු අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T13:16:08.077487+05:30",
-      "card_headline": "කොල්ලුපිටියේ නිවසකට කඩා වැදී ලියකියවිලි රැගෙන ගිය සැකකරුවන් 8ක් පොලිස් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "3c4eb5cce3826732",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHdDNWhUZHV5MDNwVmhOZmphLVZUWFZEZjl3bV9ERG5iSVhralFMZ2RrS0JsanVMZ0ZxRWJxYmtpcTAzcDlSVnlQNnhXNmx5UnpqS3FXSENMbG8yZHZ4X21rNE55bU90dXlWTXpYOTZldTBzRThJS1pxeVVwTUdBSjBCR09LRktkSl9iNHh5MFdWVWFhV0NHZTJScWhxUGJuQy1Gd2xWcVJVbnc",
-      "title": "Sri Lanka suffers foreign outflows from rupee bonds for ninth straight week",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-20T13:16:19.091885+05:30",
-      "card_headline": "දිගින් දිගටම රුපියල් බැඳුම්කරවලින් විදෙස් ප්‍රාග්ධන ඉවතට ගලායාම් නවවන සතියටත්"
-    },
-    {
-      "url_hash": "283bde9c16af862f",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxSUNTV1R0dkVJNEVZX3Z0VXk3UEFpMGJnWWlNR2dSZDJrWmt6MUtwbk1SRFNTNFA4Mm05YTRMVWk3MXJ5OVVn",
-      "title": "'Angoda Bawantha' arrested with over 200g of heroin in Nugegoda",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T13:33:47.869839+05:30",
-      "card_headline": "නුගේගොඩදී හෙරොයින් ග්‍රෑම් 200ක් සමඟ සංවිධානාත්මක ජාවාරම්කාර 'අංගොඩ බාවන්ත' අත්අඩංගුවට"
-    },
-    {
       "url_hash": "bd329d233f49e2c2",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VUjdXdkhscFdFNVRvMTMzdk8zcFhHTkxkWUFkWmh3aDlVRHJRX2RnX1BVVmlVLWo3VlFhbDMtMmgtbWhaSFJF",
       "title": "Heavy rainfall above 100 mm expected in parts of the island",
@@ -11009,6 +10978,34 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-28T08:16:11.159625+05:30",
       "card_headline": "සංවිධානාත්මක අපරාධකරුවන්ට නීතිය ඉදිරියේ කිසිදු ගැලවීමක් නැති බවට අගමැතිනියගෙන් දැඩි අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "c011b1cfe994e3e1",
+      "url": "http://island.lk/explosions-rock-beiruts-dahiyeh",
+      "title": "Explosions rock Beirut’s Dahiyeh",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-28T08:31:11.939044+05:30"
+    },
+    {
+      "url_hash": "6a01f58908504070",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-28T08:31:11.950708+05:30"
+    },
+    {
+      "url_hash": "9b96a4154d014ead",
+      "url": "https://hiru.lk/txWV2T",
+      "title": "ෂෙයික් හසීනා කොල්කටා වෙත පැමිණෙයි - දැඩි ආරක්ෂාවක් මැද බංග්ලාදේශ දේශසීමාව දෙසට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T08:31:11.963625+05:30"
+    },
+    {
+      "url_hash": "9ec276c3fbae25df",
+      "url": "http://island.lk/festive-fun-can-end-in-watery-grave-coast-guard-warns",
+      "title": "Festive fun can end in watery grave, Coast Guard warns",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-28T08:31:11.974951+05:30"
     }
   ]
 }
