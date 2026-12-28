@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d616506c5e136cf6",
-      "url": "http://island.lk/angoda-bawantha-arrested-with-heroin-worth-rs-4-million",
-      "title": "‘Angoda Bawantha’ arrested with heroin worth Rs. 4 million",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:35:19.487729+05:30"
-    },
-    {
-      "url_hash": "ce58f1b4fd9799c3",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZXIxdG9YM19MYTJkdHN2dERuMk9pRWk5aWdRQUpLbWVFMmNkNHI5MWFnWnpDM1J2U2tJZU43cmRPcVNGZnlsOFdJb0tQSnJod1lqQ19kRVgzaGdKclpLZGE2V1ctaXc2RnpNNGtLdzlsQWF6M1NJWjZyR01Zc2gyUQ",
-      "title": "French bee takes flight to Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T08:35:31.520099+05:30",
-      "card_headline": "ශ්‍රී ලංකාවට මංගල ගුවන් ගමන් ආරම්භ කරමින් French bee ගුවන් සේවය කටුනායකට"
-    },
-    {
       "url_hash": "b2175350f325d99f",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaMXFzQkRKMmhXcVNvbS11UWowbHptZGxBMzRab1V6MzEyaF9KQ0ZuRmFtb1FydVZCVF9zRjNMY2RNbHJ4SjZj",
       "title": "64-year-old man dies following assault in Kotahena",
@@ -11003,6 +10988,20 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-29T03:01:14.034997+05:30",
       "card_headline": "ගෑස් නැව දිවයිනට පැමිණෙයි: සිලින්ඩර 250,000ක් හෙට නිකුත් කිරීමට Litro සූදානම්"
+    },
+    {
+      "url_hash": "d1e47121d28824fb",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOENuZUpYR0Vod2YycWVOWjQxU2ZzWllDcDdDdGM3S3lBU3ZOdW5PeU5DeHFpNUY3UVotNll2b25HVTh0RmZvRmRmVkc1MUZJOFpzWloyTTlyTV9iTWZRcXNQWEE0Ri1qMG1EektncEZUNkQwY3RHdGRhaUd0YWxzbTJRZ0JLME5MT3NtNDVWV0wtNVVQY2FJVktNWjlpTmx6YTUyZ0xvUk94d3RH",
+      "title": "Your staff training records are personal data. Are you ready for 1 January?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T04:00:54.118433+05:30"
+    },
+    {
+      "url_hash": "ddccc87355e73ff4",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CQ3BGVGJBUHlyd0c0bGpMQmlVd0c4ZzBLVDc1UnI2aWNJZUstOHNkRWlqM0VLYXVkVWZmemo3ZUJFWDdiTk9mMmV5Wlc1aThkR1Fkb2hrQnFUNUotTjZPdTFMeDJtNlRkMms2bGpUT1JXbXJqN0tNdkZxUXdjMm8",
+      "title": "Digital finance without the fear factor",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T04:00:54.138384+05:30"
     }
   ]
 }
