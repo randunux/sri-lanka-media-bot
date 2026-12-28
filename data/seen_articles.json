@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "13590037895b5356",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1F1R1JMdkdoT1ZFSzJLNjk2cDZRRnltVzlINmdILXp6UUFhU3p3SUctQ1Bka3VlVnBpZ3VISVBSV3g1Vm1BNFM2emZCYUhSOEFVaEtoVHB6M2VjSWZoNmFlX2N3UnlES1hBUHMySHBMbFRpVlRpOS1LcHVVd1hYXzRibkFDMm1rOEVuTjhscnBHRkRteEczdFl0UlhubFgyX3BveThVcnlSYkFnNVE",
-      "title": "British military vessel Lyme Bay leaves Sri Lanka after Colombo port call",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-21T08:16:26.858470+05:30"
-    },
-    {
       "url_hash": "772337469ae4a724",
       "url": "https://hiru.lk/rKh59F",
       "title": "අඩු පීඩන කලාපයෙන් පළාත් කිහිපයකට වැසි: ඇතැම් තැන්වලට මි.මී. 75ක තද වැසි",
@@ -11005,6 +10998,14 @@
       "title": "Kandy, Havelocks and CR advance in Clifford Cup Knockout Tournament",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-28T20:30:57.139389+05:30"
+    },
+    {
+      "url_hash": "502c9eb9ec0934a6",
+      "url": "https://www.newswire.lk/2026/12/28/mobile-phone-footage-emerges-of-kalawana-police-shooting",
+      "title": "Mobile phone footage emerges of Kalawana police shooting",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T20:46:32.371667+05:30",
+      "card_headline": "කාලවාන පොලිස් වෙඩි තැබීමේ සිද්ධිය: තුවාල ලැබූ කොස්තාපල්වරයා රැකඩගත කළ වීඩියෝවක් එළියට"
     }
   ]
 }
