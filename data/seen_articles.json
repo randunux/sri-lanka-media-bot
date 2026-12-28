@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ed6d973d353dffad",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDJ6QjYxbWhkVzF0NjdYbzdld3ZhdGRqTUE4OU01QTNxdU9vbkFvOHhka3FIb1BhTmpLTkhZNmt5ay11RDJOV210bE5faFZpbm4taEUxZ1ppUHRBMnB0dWFUMWQ2TkRaNjBoTThOcXB3WExEOVpQYk9UTDBfQjNWSFZRdktTLXFkZ1owWXZ6bzBwRXJyX3Q1TE93VW13T0lBZnNNMktScExKWFpvNjhKUFl0c0RxTnNHWW1wSExYMA",
-      "title": "Colombo Dockyard begins construction of second cable-laying vessel for French company",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T14:16:12.242816+05:30",
-      "card_headline": "Colombo Dockyard ප්‍රංශ සමාගමකට දෙවන කේබල් එළීමේ නැව තැනීම අරඹයි"
-    },
-    {
-      "url_hash": "3988f430cc0ab40f",
-      "url": "https://hiru.lk/AmpN5f",
-      "title": "යුද ස්මාරක විකෘති කිරීමට යුක්රේන තරුණයින්ට රුසියාවෙන් මුදල්: පෝලන්ත බුද්ධි අංශ හෙළි කරයි\"",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T14:31:16.600979+05:30"
-    },
-    {
       "url_hash": "b292abaaf97a3034",
       "url": "https://www.newswire.lk/2026/12/20/19-youths-arrested-at-social-media-organised-drug-party-in-udawalawe",
       "title": "19 youths arrested at social media-organised ‘drug party’ in Udawalawe",
@@ -11010,6 +10995,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T09:16:25.376351+05:30",
       "card_headline": "නුවරඑළියට නත්තල් සැමරීමට ගිය තරුණයින් මත්ද්‍රව්‍ය සමඟ අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "0b341938d6cbb1a5",
+      "url": "https://hiru.lk/9hZdV6",
+      "title": "සති දෙකක් තුළ අ. ඩො. බිලියන 1.54ක් උපයමින් Avengers: Doomsday බොක්ස් ඔෆිස් වාර්තා අතරට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T09:30:50.628945+05:30"
+    },
+    {
+      "url_hash": "bf20a4a8e494b088",
+      "url": "https://www.newswire.lk/2026/12/28/three-indians-arrested-for-working-on-tourist-visas-in-unawatuna",
+      "title": "Three Indians arrested for working on tourist visas in Unawatuna",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T09:31:02.902462+05:30",
+      "card_headline": "රිස්ට් වීසා කඩමින් සංචාරක හෝටලයක සේවය කළ ඉන්දීය පුරවැසියන් තිදෙනෙක් උණවටුනේදී අත්අඩංගුවට"
     }
   ]
 }
