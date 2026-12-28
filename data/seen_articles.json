@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "642ace5aad114e92",
-      "url": "https://hiru.lk/S0kYbz",
-      "title": "හෙට පෙරවරුව දක්වා ප්‍රදේශ රැසකට අධික වැසි – කාලගුණයෙන් අනතුරු ඇඟවීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T12:46:10.842254+05:30",
-      "card_headline": "හෙට පෙරවරුව දක්වා දිවයිනේ ප්‍රදේශ රැසකට වැසි සහ සුළං තත්ත්වයේ වර්ධනයක්"
-    },
-    {
-      "url_hash": "d8502eaed8f9f84f",
-      "url": "https://www.newswire.lk/2026/12/20/unlabelled-cosmetics-misleading-prices-caa-inspects-fort-shops-video",
-      "title": "Unlabelled cosmetics & misleading prices: CAA inspects Fort shops (Video)",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T12:46:21.481963+05:30",
-      "card_headline": "නිසි ලේබල් නොමැතිව අලෙවි කළ විදේශීය ආලේපන තොගයක් කොළඹ කොටුවේදී වටලයි"
-    },
-    {
-      "url_hash": "d4f4b99a61d22ba4",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93NEpCZERQcVp1a0lNSUFPZmxwanFTcnRFNGphaGNnQkowLWVJaXRLNDBFNjdsU1VHdUZ1Y2JSTkRaTW5CTC1V",
-      "title": "Police introduce major parking facilities to help ease traffic congestion in Colombo",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T12:46:33.026428+05:30",
-      "card_headline": "කොළඹ පුරවරයේ රථවාහන තදබදය පාලනය කිරීමට නව රෝහල් සහ වාහන නැවැත්වීමේ පහසුකම් හඳුන්වා දෙයි"
-    },
-    {
       "url_hash": "82687eab15ed7787",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRTRJTUpNN0pZZmdER3JneU90N1NCaEFPaFh5S1hPcERHckJ1d1N0SU04WTBxc2ZmNGhoZWFuQ1JDZWFLY1htSV9jU2VXelZTRlJDMmlIdTJDM2hwSWNlWGRIRXVFaDNibnd4QXhyMS1uVG1DbmozZjROZERtcGRFbloxbGhJaVplZ01QeUdkNHhzRUhZMEpiOGpYbldEa0lUZTZEd05yUHMyRnVRdW0tTTdhYURWYXc",
       "title": "Akbar Brothers partners with EDB at Sri Lanka Expo 2027",
@@ -11011,6 +10987,28 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-28T08:01:34.676705+05:30",
       "card_headline": "බැංකු හා මූල්‍ය සමාගම්වලට ගාස්තු ක්‍රමවේදය සංශෝධනයට ජුනි මාසය තෙක් කාලය"
+    },
+    {
+      "url_hash": "fbe976f1423638d4",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZG1hVzJzdE5TNFNVWEFZYklJeHQyekRYTmk0Y0xaM3pHNk9LUURiTURsOW51OGY1NDhjODQ2Ti1ETDF6WU1EQWpRTk1nU2RJQjdpV2Y4U3VWTXlhUVd1Wlc0NTFfb3U0SW5FTlhKUV9Sc3lCc2ZndFVXclBzYmdTcmY4azJpanMtRThZNzA5Y0YydU84VWhIdGZ1U3h0OGE2VGtlMTNB",
+      "title": "Local Authority - Valikamam South West Pradeshiya Sabha",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-28T08:15:42.983129+05:30"
+    },
+    {
+      "url_hash": "375844f2f6e383e2",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0lOWVhXc1ZzMGhjUmpscFBWbHRTRURscm1UYjZMc1g2dWFTSG9ZZ2FnUFRYaUtIN1VjQ2tmWU9NTGVlVExUam9JMXQ0YW1zdGVmNEplUFV2M1dfaFpGNzZOYmtKTUNRWDcxRnJYVTRvQzJlU2NEOGdpOXBvZW5iUERycFU5LWlUV0RLc0h2RUlCZ25yd2NTVmdtN2R4UUtJWGc",
+      "title": "IGPL and PGTSL Sign Three-Year Deal to Launch the IGPL Sri Lanka Tour",
+      "source_name": "Golf Industry Asia",
+      "seen_at": "2026-12-28T08:15:42.994735+05:30"
+    },
+    {
+      "url_hash": "b4da36d6256cd9d9",
+      "url": "https://hiru.lk/Vy75sZ",
+      "title": "අගමැතිනියගෙන් පාතාලයට අනතුරු ඇඟවීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T08:16:11.159625+05:30",
+      "card_headline": "සංවිධානාත්මක අපරාධකරුවන්ට නීතිය ඉදිරියේ කිසිදු ගැලවීමක් නැති බවට අගමැතිනියගෙන් දැඩි අනතුරු ඇඟවීමක්"
     }
   ]
 }
