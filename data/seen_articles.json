@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5e1a8a6dfe5b38f5",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc",
-      "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News",
-      "source_name": "Breaking News, Latest News and Videos",
-      "seen_at": "2026-12-20T16:45:54.141660+05:30"
-    },
-    {
-      "url_hash": "9b9e130d9ae79754",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
-      "title": "Jordan executes three men over deadly church shooting",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-20T16:45:54.160545+05:30"
-    },
-    {
       "url_hash": "1cfc43c5f497e175",
       "url": "https://hiru.lk/pFVY7F",
       "title": "පාස්කු විමර්ශන අවසන් වනතුරු නියෝජ්‍ය ආරක්ෂක ඇමති ධුරයෙන් ඉවත් කරන්නැයි රොහාන් සිල්වා පියතුමාගෙන් ඉල්ලීමක්",
@@ -11004,6 +10990,22 @@
       "title": "Former PM Sheikh Hasina on her way to Bangladesh border – reports",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T11:45:55.872863+05:30"
+    },
+    {
+      "url_hash": "9162766215fe48f3",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlV3TmEyLURBVDAxSjh3VVJEQ0ZWcnl0VFVTRzFlOXQ5dkpXRC1zR3lNaWRXM1BvazlGOU9pOEI1cWRELS1JNE1PMVIzZkIwTTNFbWRsWERCYzl6a09jb2V4T1ptNnNnOGZqblBVOHNHOEMwd3lfS3J0Vy1WSHVCbTA3dkN0bklKQWtDcjdGcTktU2t0WEliUw",
+      "title": "Beijing-Colombo direct flights to resume on Jan. 16",
+      "source_name": "Sri Lanka Mirror",
+      "seen_at": "2026-12-28T12:00:59.530962+05:30",
+      "card_headline": "බීජිං සහ කොළඹ අතර ෘජු ගුවන් ගමන් ජනවාරි 16 වැනිදා සිට යළි ඇරඹේ"
+    },
+    {
+      "url_hash": "2c8f5d615c056f26",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUY5RkFCWnBJNmIyaFpFd3hxUW42MERja1VNdVRmMVhHWFZXZ29nVHVhTHlMVlB1WmZpTjhYeDZYeFRoc2szUHBEZEhaLXJ5U2RQWGtiVVg4S0QxaE9rSDB3S0FEYVJQeXVJSEJJWjA5MVpKQnhRR09zOW9GaFoyaHRuZEZmcloyT3NybTVxZzBrV1lTXzNyOEliVmZpcWlBNTV5MVlPc1EwRVhBNFNTNXpFMGFTU3U3TmNKLTlCUno4VHFFMTRVeTZR",
+      "title": "Sri Lanka National Dengue Control Unit: Weekly Dengue Update, Week 51 (14th - 20th December 2026)",
+      "source_name": "ReliefWeb",
+      "seen_at": "2026-12-28T12:01:10.762618+05:30",
+      "card_headline": "ඩෙංගු අවදානම ඉහළට: වසරේ 51 වැනි සතියේ රෝගීන් වාර්තා වීම සෞඛ්‍ය අංශවල දැඩි අවධානයට"
     }
   ]
 }
