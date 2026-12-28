@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e845eefc1ba8492b",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-20T15:23:10.319340+05:30",
-      "card_headline": "GTA 6 පරිගණක ක්‍රීඩාව ප්‍රචණ්ඩත්වය සහ නිරුවත නිසා ඉරානය තුළ තහනම් කෙරේ"
-    },
-    {
-      "url_hash": "f912d022c76c4e9d",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jS0dJVHc5RXhhMDFuUWx3TWplcmhaQU1TNXNadzhOcENWbmlMMU5SUFZ3d2Fzc2VMaEJqclJmUlVfUVNsWWc4",
-      "title": "Sri Lanka’s agricultural sector contracts by 4.9% in third quarter of 2026",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T15:31:27.787214+05:30",
-      "card_headline": "2026 තුන්වන ත්‍රෛමාසිකයේදී ශ්‍රී ලංකාවේ කෘෂිකාර්මික ක්ෂේත්‍රය 4.9%කින් සංකෝචනය වෙයි"
-    },
-    {
       "url_hash": "0df7eefd13536704",
       "url": "https://hiru.lk/Ra8h00",
       "title": "පාස්කු ප්‍රහාරයට ආධාර අනුබල දුන් බවට සැකපිට අත්අඩංගුවට ගත් ලුතිනන් කර්නල්වරයාට පැය 72ක රැඳවුම් නියෝග",
@@ -11009,6 +10993,21 @@
       "title": "650 drowning deaths annually: Coast Guard issues festive season warning",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T10:16:41.031796+05:30"
+    },
+    {
+      "url_hash": "3ed922f0c204f15b",
+      "url": "https://hiru.lk/t9sYTv",
+      "title": "සුක්කානම පුතාට - නඩුව තාත්තාට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T10:30:43.177450+05:30"
+    },
+    {
+      "url_hash": "5a5bc135e87d73fa",
+      "url": "https://www.newswire.lk/2026/12/28/father-faces-legal-action-for-allowing-14-year-old-child-to-drive-on-expressway",
+      "title": "Father faces legal action for allowing 14-year-old child to drive on expressway",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T10:31:00.533350+05:30",
+      "card_headline": "මධ්‍යම අධිවේගී මාර්ගයේ 14 හැවිරිදි දරුවෙකුට රිය පැදවීමට ඉඩ දුන් පියාට එරෙහිව නීතිමය පියවර"
     }
   ]
 }
