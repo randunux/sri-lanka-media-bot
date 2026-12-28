@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "88d961f7cd993b76",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeUdjcWRFTTNzM0JwdUp6c1N4TlFrR1BneE9QaUUwdGY0RTV2Rm5Qd1BEOGg1TUlRUVZRVXY1OWVpeTRqX0hzZjROU0tBTHZwejcwVXc0YzRZVVQzaWVJSS1vb0ZHRklJUWVwQUVMT2JVdElwT285TW9sVlNJRjBTckF6YlRTRWhWM2d1ZFZVYmNWQWxvbWhLaGtlSkxscjhna2pnUzVZUkk3aU95cmt6THY0Z3BKMW5FZ2oxa2lBTlhkRmhNZjJQbXFjRGRNN2sxWEVTaHRB",
-      "title": "Navy drug seizures top Rs 81 billion this year after Rs 2bn worth heroin raid off Dondra",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-20T16:03:23.965466+05:30",
-      "card_headline": "දෙවිනුවරදී රුපියල් කෝටි 200ක හෙරොයින් අල්ලයි: නාවික හමුදා වැටලීම් කෝටි 8,100 පනී"
-    },
-    {
-      "url_hash": "94b932ddc743a1ea",
-      "url": "https://hiru.lk/CV5Rfs",
-      "title": "මන්ත්‍රීවරුන්ටවත් නොමැති සීමා බන්ධන රැසකට සාම විනිසුරුවන් ලක් කරලා - විපක්ෂ නායක සජිත්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T16:03:54.936549+05:30",
-      "card_headline": "මන්ත්‍රීවරුන්ටත් නැති සීමා සාම විනිසුරුවන්ට පනවා ඇති බව විපක්ෂ නායක කියයි"
-    },
-    {
       "url_hash": "f9b8bb2e69c8cf6f",
       "url": "https://www.newswire.lk/2026/12/20/travis-head-offered-record-15-million-deal-by-psls-multan-sultans",
       "title": "Travis Head offered record $15 million deal by PSL’s Multan Sultans",
@@ -11007,6 +10991,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T11:01:09.572802+05:30",
       "card_headline": "උත්සව සමයේ පාරිභෝගික අයිතීන් උල්ලංඝනය කළ ව්‍යාපාරිකයන් 1,956කට එරෙහිව නඩු"
+    },
+    {
+      "url_hash": "dee89b1d69ec169b",
+      "url": "https://hiru.lk/LyA45Z",
+      "title": "සතියක් තුළ අධිවේගී මාර්ගවලින් රුපියල් කෝටි 41කට වැඩි ආදායමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T11:15:48.455397+05:30"
+    },
+    {
+      "url_hash": "df05e26afd9adfb0",
+      "url": "https://www.newswire.lk/2026/12/28/sri-lanka-expressways-generate-rs-415-million-in-revenue-over-8-days",
+      "title": "Sri Lanka expressways generate Rs. 415 million in revenue over 8 days",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T11:20:02.841998+05:30",
+      "card_headline": "දින 8කින් අධිවේගී මාර්ගවලින් රුපියල් මිලියන 415ක්: අනතුරු 58ක් වාර්තා වෙයි"
     }
   ]
 }
