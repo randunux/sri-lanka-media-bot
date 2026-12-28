@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "40f0ce96c36e837f",
-      "url": "http://island.lk/unwanted-expenditure-during-festive-season",
-      "title": "Unwanted expenditure during festive season",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:16:26.913230+05:30"
-    },
-    {
-      "url_hash": "28cf78417e61b1f7",
-      "url": "http://island.lk/imagine-sri-lanka-without-three-wheelers",
-      "title": "Imagine Sri Lanka without three wheelers",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:16:26.931410+05:30"
-    },
-    {
-      "url_hash": "3c99dbace75e920f",
-      "url": "http://island.lk/amber-alert-as-depression-threatens-lanka",
-      "title": "Amber alert as depression threatens Lanka",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:17:21.206242+05:30",
-      "card_headline": "පීඩන අවපාතය වර්ධනය වීමෙන් දිස්ත්‍රික්ක 14කට කාලගුණ දෙපාර්තමේන්තුවෙන් Amber Alert නිවේදනයක්"
-    },
-    {
-      "url_hash": "63e9807ec41b603b",
-      "url": "https://dailynews.lk/2026/12/21/breaking-news/1058443/lt-colonel-arrested-over-2019-easter-attacks-probe",
-      "title": "Lt. Colonel arrested over 2019 Easter attacks’ probe",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-21T08:19:36.440543+05:30",
-      "card_headline": "පාස්කු ප්‍රහාරයේ විමර්ශනවලට අදාළව යුද හමුදා ලුතිනන් කර්නල්වරයෙකු CID අත්අඩංගුවට"
-    },
-    {
       "url_hash": "dcdf9b671f87418f",
       "url": "http://island.lk/sri-lanka-clinch-historic-asian-under-19-rugby-title",
       "title": "Sri Lanka clinch historic Asian Under-19 rugby title",
@@ -11007,6 +10977,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T21:09:10.266478+05:30",
       "card_headline": "දේශයේ හිටපු නායක Mashrafe Mortaza කා නුවරදී අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "c7f35785d5ea6bf4",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWt0RjR3SDcyWWdOMGxkSmVXVVRQc05WaDN4N2c4QWR0elpFa2N2cFBOWVhGWXhtcTQ2aVRIbzlKUlFRZEswTHBXSDRWWTQzbDU5bGcwUEQ2X3pkVHoxOXZzNmtlemtIMnhBOFpnNmlMQUQtTklGM2RUak10dUVpTDNLR3hPYXVzZ1RxSXRoZWg4dnB0aGVEVzVZVXF0c0NjNEsw",
+      "title": "Local Authority - Pasbage Korale Pradeshiya Sabha",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-28T21:15:48.814423+05:30"
+    },
+    {
+      "url_hash": "4b59616c384b1dc1",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOanhGOW4ya1M1dmZjbG83UjFvV3RWQWZBeUhIeHBYRkJKVUVxa01ReVMxUFFoNngzdVlzY0FRdW1Dc1c5cEFaNERfT0NuTEgybEdSVHlZdC1hQmZiekMtUm9aQkRaOGk4UWZBYVliR0V3NmFOMnNEZ2VwU0lWTW4xWC1rVURFZl91Y1lOb1dMZTdMUXQ0ZXRldkJhQ2x3Y3R0",
+      "title": "Pollution puts Sri Lankan children’s health at risk",
+      "source_name": "AsiaNews",
+      "seen_at": "2026-12-28T21:15:48.824490+05:30"
+    },
+    {
+      "url_hash": "9764506a585d0e48",
+      "url": "https://hiru.lk/00LqqP",
+      "title": "ශ්‍රීලංකන් ගුවන් ගමන් නවතී? - වෘත්තීය ක්‍රියාමාර්ග නිසා ගුවන් ගමන් 20කට බාධා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T21:16:20.934830+05:30",
+      "card_headline": "වෘත්තීය ක්‍රියාමාර්ගයක් හේතුවෙන් SriLankan ගුවන් ගමන් 20කට බාධා ඇති වෙයි"
+    },
+    {
+      "url_hash": "45530f66b102ff28",
+      "url": "https://www.newswire.lk/2026/12/28/seven-elephants-two-people-killed-in-one-week-across-sri-lanka",
+      "title": "Seven elephants, two people killed in one week across Sri Lanka",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T21:16:31.500675+05:30",
+      "card_headline": "පසුගිය සතියේදී වන අලි මරණ 7ක් සහ මිනිස් මරණ 2ක් වාර්තා වෙයි"
     }
   ]
 }
