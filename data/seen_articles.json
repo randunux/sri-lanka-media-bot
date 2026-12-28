@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9431cbf0eb1e3b48",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQV9qYkx5dHZKeFJ5UzJNV1ZMSFNXb0xCOV82UnBXYjB2aHo2bENGN3pmNWFQVi11YUJJVGY1bnVMRURxd28tR2xOb0luR3FUMUFiU29NTGZPZHRtRG1NN1dqd3VPMjBQTGgyQlNRT1RPS003NTBId1MzaDVEQVZyS0duaHlBajg2RF9yVTlGTGtvTEVITURDdGl3ejNxc1hyUXc",
-      "title": "Minor tremblors could trigger landslides in hills",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-20T15:46:45.341607+05:30",
-      "card_headline": "කඳුකර ප්‍රදේශවල සුළු භූ චලන හේතුවෙන් නායයෑම් අවදානමක් මතුවිය හැකි බවට අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "1e5851613c320ac5",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jX3VXV3pfNld0UnZzaGlKbThxR0JLdnkwdVhPQjZxU0hJR3FWT2VvN2tkZS1VSnZBZUo2a0hjYURDWUljVmhR",
-      "title": "Low-pressure area Southeast of Sri Lanka to intensify into depression within 24 hours",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T16:02:55.926904+05:30"
-    },
-    {
       "url_hash": "88d961f7cd993b76",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeUdjcWRFTTNzM0JwdUp6c1N4TlFrR1BneE9QaUUwdGY0RTV2Rm5Qd1BEOGg1TUlRUVZRVXY1OWVpeTRqX0hzZjROU0tBTHZwejcwVXc0YzRZVVQzaWVJSS1vb0ZHRklJUWVwQUVMT2JVdElwT285TW9sVlNJRjBTckF6YlRTRWhWM2d1ZFZVYmNWQWxvbWhLaGtlSkxscjhna2pnUzVZUkk3aU95cmt6THY0Z3BKMW5FZ2oxa2lBTlhkRmhNZjJQbXFjRGRNN2sxWEVTaHRB",
       "title": "Navy drug seizures top Rs 81 billion this year after Rs 2bn worth heroin raid off Dondra",
@@ -11007,6 +10992,21 @@
       "title": "Bumper hamper crop for His Worship from stand-by Santa this Christmas",
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-28T10:45:47.419146+05:30"
+    },
+    {
+      "url_hash": "d11ae27a52278005",
+      "url": "https://dailynews.lk/2026/12/28/world/1059550/coimbatore-murder-case-the-suspect-admits-killing-of-her-girl-friend",
+      "title": "Coimbatore murder case: the suspect admits killing of her girl friend",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-28T11:00:54.682330+05:30"
+    },
+    {
+      "url_hash": "cb633a9ea0799e37",
+      "url": "https://www.newswire.lk/2026/12/28/festive-season-crackdown-caa-conducts-2762-raids-fines-exceed-rs-17-5-million",
+      "title": "Festive season crackdown: CAA conducts 2,762 raids, fines exceed Rs. 17.5 million",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T11:01:09.572802+05:30",
+      "card_headline": "උත්සව සමයේ පාරිභෝගික අයිතීන් උල්ලංඝනය කළ ව්‍යාපාරිකයන් 1,956කට එරෙහිව නඩු"
     }
   ]
 }
