@@ -1,57 +1,5 @@
 {
   "drafts": {
-    "f2fa8b94": {
-      "page": "voj",
-      "title": "NOC faces possible leadership shake-up at AGM",
-      "summary": "NOC faces possible leadership shake-up at AGM The Sunday Times, Sri Lanka",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "ජාතික ඔලිම්පික් කමිටුවේ වාර්ෂික මහා සභාවේදී **නායකත්වයේ පෙරළියක්** සිදුවන ලකුණු",
-      "facebook_post": "ශ්‍රී ලංකා ජාතික ඔලිම්පික් කමිටුවේ (NOC) ඉදිරි වාර්ෂික මහා සභා රැස්වීමේදී (AGM) එහි ප්‍රධාන නායකත්වයේ තීරණාත්මක වෙනස්කම් රැසක් සිදුවීමේ දැඩි අවදානමක් මතුව ඇති බව The Sunday Times පුවත්පත වාර්තා කරයි. ඉදිරියේදී පැවැත්වීමට නියමිත වාර්ෂික මහා සභාව ඉලක්ක කරගනිමින් පරිපාලන ක්ෂේත්‍රය තුළ මෙම නව පිබිදීම නිර්මාණය වී තිබේ.\n\nමෙරට ක්‍රීඩා පරිපාලනය තුළ දැඩි අවධානයක් දිනාගෙන ඇති මෙම මහා සභා රැස්වීමේදී, වත්මන් නායකත්ව ව්‍යුහය සහ ප්‍රධාන තනතුරු වෙනස් විය හැකි පසුබිමක් නිර්මාණය වෙමින් පවතින බව අදාළ වාර්තාව වැඩිදුරටත් පෙන්වා දෙයි. ඉදිරි තීරණ පිළිබඳව ක්‍රීඩා ක්ෂේත්‍රයේ පාර්ශ්ව රැසක් තියුණු විමසිල්ලෙන් පසුවෙයි.",
-      "caption": "ශ්‍රී ලංකා ජාතික ඔලිම්පික් කමිටුවේ (NOC) ඉදිරි වාර්ෂික මහා සභා රැස්වීමේදී (AGM) එහි ප්‍රධාන නායකත්වයේ තීරණාත්මක වෙනස්කම් රැසක් සිදුවීමේ දැඩි අවදානමක් මතුව ඇති බව The Sunday Times පුවත්පත වාර්තා කරයි. ඉදිරියේදී පැවැත්වීමට නියමිත වාර්ෂික මහා සභාව ඉලක්ක කරගනිමින් පරිපාලන ක්ෂේත්‍රය තුළ මෙම නව පිබිදීම නිර්මාණය වී තිබේ.\n\nමෙරට ක්‍රීඩා පරිපාලනය තුළ දැඩි අවධානයක් දිනාගෙන ඇති මෙම මහා සභා රැස්වීමේදී, වත්මන් නායකත්ව ව්‍යුහය සහ ප්‍රධාන තනතුරු වෙනස් විය හැකි පසුබිමක් නිර්මාණය වෙමින් පවතින බව අදාළ වාර්තාව වැඩිදුරටත් පෙන්වා දෙයි. ඉදිරි තීරණ පිළිබඳව ක්‍රීඩා ක්ෂේත්‍රයේ පාර්ශ්ව රැසක් තියුණු විමසිල්ලෙන් පසුවෙයි.\n\n#NOCSriLanka #SriLankaSports #SportsAdminLK #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1280px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "National Olympic Committee Sri Lanka",
-      "unsplash_query": "sports administration meeting",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "f2fa8b94",
-      "created_at": "2026-12-27T18:34:28.964039+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 2945,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACC4FrMQzeC_MtZj7RLNC9xFH8iQABvkEAAjMYaxvxLYhVqJE81SbCXh0BAAMCAAN3AAM9BA",
-      "text_message_id": 2946
-    },
-    "216794e7": {
-      "page": "voj",
-      "title": "Sri Lanka removes import duty on all vehicle batteries from Jan 1, 2027, not just EV ones",
-      "summary": "Sri Lanka removes import duty on all vehicle batteries from Jan 1, 2027, not just EV ones Newswav",
-      "source_name": "Newswav",
-      "category": "business",
-      "color_preset": "business",
-      "card_headline": "2027 සිට **සියලු වාහන බැටරි** සඳහා ආනයනික තීරුබදු ඉවත් කෙරේ",
-      "facebook_post": "විදුලි වාහන (EV) සඳහා පමණක් නොව, මෙරට භාවිත වන සියලුම වර්ගයේ වාහන බැටරි සඳහා පනවා ඇති Import Duty (ආනයනික තීරුබදු) 2027 ජනවාරි 01 වැනිදා සිට සම්පූර්ණයෙන්ම ඉවත් කිරීමට රජය තීරණය කර තිබේ.\n\nමීට පෙර විදුලි වාහන ප්‍රචලිත කිරීමේ අරමුණින් EV බැටරි සඳහා පමණක් බදු සහන හිමිවන බවට ප්‍රකාශ වී තිබුණද, නව තීරණයත් සමඟ සාමාන්‍ය ත්‍රිරෝද රථ, යතුරුපැදි ඇතුළු සියලුම ඉන්ධන වාහනවල බැටරි සඳහාද මෙම නිදහස් කිරීම අදාළ වේ. මෙරට වාහන නඩත්තු පිරිවැය පාලනය කරමින් සාමාන්‍ය ප්‍රවාහන වියදම් කෙරෙහි සැලකිය යුතු සහනයක් සැලසීමට මෙම ප්‍රතිපත්තිය ඉවහල් වනු ඇතැයි මූල්‍ය අංශ පෙන්වා දෙයි.",
-      "caption": "විදුලි වාහන (EV) සඳහා පමණක් නොව, මෙරට භාවිත වන සියලුම වර්ගයේ වාහන බැටරි සඳහා පනවා ඇති Import Duty (ආනයනික තීරුබදු) 2027 ජනවාරි 01 වැනිදා සිට සම්පූර්ණයෙන්ම ඉවත් කිරීමට රජය තීරණය කර තිබේ.\n\nමීට පෙර විදුලි වාහන ප්‍රචලිත කිරීමේ අරමුණින් EV බැටරි සඳහා පමණක් බදු සහන හිමිවන බවට ප්‍රකාශ වී තිබුණද, නව තීරණයත් සමඟ සාමාන්‍ය ත්‍රිරෝද රථ, යතුරුපැදි ඇතුළු සියලුම ඉන්ධන වාහනවල බැටරි සඳහාද මෙම නිදහස් කිරීම අදාළ වේ. මෙරට වාහන නඩත්තු පිරිවැය පාලනය කරමින් සාමාන්‍ය ප්‍රවාහන වියදම් කෙරෙහි සැලකිය යුතු සහනයක් සැලසීමට මෙම ප්‍රතිපත්තිය ඉවහල් වනු ඇතැයි මූල්‍ය අංශ පෙන්වා දෙයි.\n\n#SriLankaEconomy #VehicleTax #AutoLK #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/The_Kingsbury_Hotel.JPG/1280px-The_Kingsbury_Hotel.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2022_Tata_Tiago_EV_IB_XZ%2B_Tech_LR_front_view.png/1280px-2022_Tata_Tiago_EV_IB_XZ%2B_Tech_LR_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://pixabay.com/get/gbeb60667447c72c4a23f896c29d76c8440726e2f8126b80d79c46debd3429f8394c7482f8cdfdd293faff9c965dc90ac3c8c511bcb9b61d50974b68ca38bbaf0_1280.jpg"
-      ],
-      "person_query": "",
-      "topic_query": "Vehicle Battery Sri Lanka",
-      "unsplash_query": "car battery vehicle",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "සියලුම සාමාන්‍ය වාහන හිමියන්ගේ බැටරි නඩත්තු වියදම්වලට සෘජුව බලපාන තීරණයක් වීම.",
-      "draft_id": "216794e7",
-      "created_at": "2026-12-27T18:49:51.671915+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 2947,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACC4NrMRB5vscZ_I4q_30yCTJETRT1sgACSBhrG_EtiFWFyQ02_DmqvgEAAwIAA3cAAz0E",
-      "text_message_id": 2948
-    },
     "6eb09fe4": {
       "page": "voj",
       "title": "ජනවාරියේ සිට භාණ්ඩ වර්ග 800ක මිල අඩු කරනවා - පා.ම. පද්මසිරි බණ්ඩාර",
@@ -1605,6 +1553,60 @@
       "photo_message_id": 3091,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDBNrMnUMb0e_fB9l4SpWd3Si9-D8lwACnRRrGzmhmFW6ExkjiHeGRwEAAwIAA3cAAz0E",
       "text_message_id": 3092
+    },
+    "8b11c95e": {
+      "page": "voj",
+      "title": "සෞඛ්‍ය අමාත්‍යාංශයේ දත්ත හැකර්වරුන් අතට පත්වූ බව කියන සිද්ධිය ගැන විමර්ශනයක් ඉල්ලා විශේෂඥ වෛද්‍ය චමල් සංජීවගෙන් CIDයට පැමිණිල්ලක්",
+      "summary": "සෞඛ්‍ය අමාත්‍යාංශයේ දත්ත හැකර්වරුන් අතට පත්වූ බව කියන සිද්ධිය ගැන විමර්ශනයක් ඉල්ලා විශේෂඥ වෛද්‍ය චමල් සංජීවගෙන් CIDයට පැමිණිල්ලක් Read more>>> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
+      "source_name": "Hiru News",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "සෞඛ්‍ය අමාත්‍යාංශ දත්ත **හැකර්වරුන් අතට ගිය බවට** CIDයට පැමිණිල්ලක්",
+      "facebook_post": "සෞඛ්‍ය අමාත්‍යාංශයේ සංවේදී දත්ත පද්ධති හැකර්වරුන්ගේ ග්‍රහණයට ලක්ව ඇති බවට පවතින සැකය සම්බන්ධයෙන් වහාම පුළුල් විමර්ශනයක් පවත්වන ලෙස ඉල්ලමින් විශේෂඥ වෛද්‍ය චමල් සංජීව මහතා CID (අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව) වෙත පැමිණිල්ලක් ඉදිරිපත් කර තිබේ.\n\nසෞඛ්‍ය ක්ෂේත්‍රයේ සහ රෝගීන්ගේ පෞද්ගලික දත්තවල සුරක්ෂිතභාවය පිළිබඳව බරපතළ තර්ජනයක් එල්ල වී ඇති බව පෙන්වා දෙන ඒ මහතා, මෙම පද්ධතිවලට සිදු කර ඇති බලපෑම සහ ඊට වගකිවයුතු පාර්ශ්වයන් කවුරුන්ද යන්න වහා තහවුරු කරගත යුතු බව පෙන්වා දෙයි. රාජ්‍ය සෞඛ්‍ය පද්ධතියේ Digital ආරක්ෂණය වෙනුවෙන් ක්ෂණික පියවර ගැනීමේ තීරණාත්මක අවශ්‍යතාව ද මෙම පැමිණිල්ල මගින් අවධාරණය කෙරේ.",
+      "caption": "සෞඛ්‍ය අමාත්‍යාංශයේ සංවේදී දත්ත පද්ධති හැකර්වරුන්ගේ ග්‍රහණයට ලක්ව ඇති බවට පවතින සැකය සම්බන්ධයෙන් වහාම පුළුල් විමර්ශනයක් පවත්වන ලෙස ඉල්ලමින් විශේෂඥ වෛද්‍ය චමල් සංජීව මහතා CID (අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව) වෙත පැමිණිල්ලක් ඉදිරිපත් කර තිබේ.\n\nසෞඛ්‍ය ක්ෂේත්‍රයේ සහ රෝගීන්ගේ පෞද්ගලික දත්තවල සුරක්ෂිතභාවය පිළිබඳව බරපතළ තර්ජනයක් එල්ල වී ඇති බව පෙන්වා දෙන ඒ මහතා, මෙම පද්ධතිවලට සිදු කර ඇති බලපෑම සහ ඊට වගකිවයුතු පාර්ශ්වයන් කවුරුන්ද යන්න වහා තහවුරු කරගත යුතු බව පෙන්වා දෙයි. රාජ්‍ය සෞඛ්‍ය පද්ධතියේ Digital ආරක්ෂණය වෙනුවෙන් ක්ෂණික පියවර ගැනීමේ තීරණාත්මක අවශ්‍යතාව ද මෙම පැමිණිල්ල මගින් අවධාරණය කෙරේ.\n\n#CIDInvestigation #CyberSecurityLK #HealthMinistryLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://pixabay.com/get/gc61ed5d35d7d5e1f784df2b13bd6e7cd5251c9f94437aa590e78b8aa2ae7aaadba8882473dd651eea62f84430a426f509defc3cb622af5fdf652dab5ddbbdf49_1280.jpg",
+        "https://pixabay.com/get/gbe3f71410d779abd890c9b15a1fd0f8d67ec93f3bb4fb1757b5cd69a00f0134a10d32f4a31e95d6e9420c57b6f8182afc6fbf7ee1100afd54ab11cdfaa0c64eb_1280.jpg",
+        "https://pixabay.com/get/ge5e1904f9e4ba0a420b0cafe5326ef80e55747eafd4061099c4aa66db4e32a24341011bc5995cad1c2a668eafeac802cb63dcf476c2b315b429edc78273ee5ea_1280.jpg"
+      ],
+      "person_query": "Chamal Sanjeewa",
+      "topic_query": "Health Ministry Sri Lanka",
+      "unsplash_query": "cyber security hack",
+      "aththa_katha_recommended": true,
+      "aththa_katha_reason": "සෞඛ්‍ය අමාත්‍යාංශයේ දත්ත පද්ධති හැක් වීම ජනතාවගේ පෞද්ගලික සෞඛ්‍ය තොරතුරුවල ආරක්ෂාව පිළිබඳ බරපතළ ගැටලුවකි.",
+      "draft_id": "8b11c95e",
+      "created_at": "2026-12-28T20:20:25.384365+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 3107,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDCNrMncyEQZRiuTmuef5x703KdJLFQACsxRrGzmhmFUapPTf0_3q7wEAAwIAA3cAAz0E",
+      "text_message_id": 3108
+    },
+    "c11344f2": {
+      "page": "voj",
+      "title": "Exercise Diyakawa XII–2026 scheduled for January 4–19",
+      "summary": "Exercise Diyakawa XII–2026 scheduled for January 4–19 Ada Derana",
+      "source_name": "Ada Derana",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "Exercise Diyakawa XII **ඒකාබද්ධ හමුදා අභ්‍යාසය** ජනවාරි 04 සිට 19 දක්වා පැවැත්වෙයි",
+      "facebook_post": "ත්‍රිවිධ හමුදා සාමාජිකයන්ගේ වෘත්තීය නිපුණතාව සහ ඒකාබද්ධ මෙහෙයුම් හැකියාව ඉහළ නැංවීමේ අරමුණින් සංවිධානය කෙරෙන Exercise Diyakawa XII–2026 හමුදා අභ්‍යාසය ජනවාරි 04 වැනිදා සිට 19 වැනිදා දක්වා පැවැත්වීමට කටයුතු යොදා තිබේ.\n\nශ්‍රී ලංකා යුද, නාවික සහ ගුවන් හමුදාවල සහභාගීත්වයෙන් පැවැත්වෙන මෙම පුහුණු අභ්‍යාසය තුළදී විශේෂ මෙහෙයුම් උපක්‍රම සහ සංකීර්ණ ආදර්ශන රැසක් ක්‍රියාත්මක කිරීමට නියමිත අතර, එය මෙරට ආරක්ෂක අංශවල මෙහෙයුම් සූදානම තහවුරු කෙරෙන තීරණාත්මක පියවරක් ලෙස සැලකේ.",
+      "caption": "ත්‍රිවිධ හමුදා සාමාජිකයන්ගේ වෘත්තීය නිපුණතාව සහ ඒකාබද්ධ මෙහෙයුම් හැකියාව ඉහළ නැංවීමේ අරමුණින් සංවිධානය කෙරෙන Exercise Diyakawa XII–2026 හමුදා අභ්‍යාසය ජනවාරි 04 වැනිදා සිට 19 වැනිදා දක්වා පැවැත්වීමට කටයුතු යොදා තිබේ.\n\nශ්‍රී ලංකා යුද, නාවික සහ ගුවන් හමුදාවල සහභාගීත්වයෙන් පැවැත්වෙන මෙම පුහුණු අභ්‍යාසය තුළදී විශේෂ මෙහෙයුම් උපක්‍රම සහ සංකීර්ණ ආදර්ශන රැසක් ක්‍රියාත්මක කිරීමට නියමිත අතර, එය මෙරට ආරක්ෂක අංශවල මෙහෙයුම් සූදානම තහවුරු කෙරෙන තීරණාත්මක පියවරක් ලෙස සැලකේ.\n\n#ExerciseDiyakawa #SriLankaMilitary #TriForcesLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/a/a6/Flag_of_the_Sri_Lankan_Army.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Emblem_of_Sri_Lanka.svg/1280px-Emblem_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sri_Lanka_North_Eastern_Province_locator_map.svg/1280px-Sri_Lanka_North_Eastern_Province_locator_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Army",
+      "unsplash_query": "military exercise troops",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "c11344f2",
+      "created_at": "2026-12-28T20:21:24.486973+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 3109,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDCVrMndtH39bWs3nTlLG2MUr_vwBTAACtBRrGzmhmFXF3QuURW6ZqAEAAwIAA3cAAz0E",
+      "text_message_id": 3110
     }
   }
 }
