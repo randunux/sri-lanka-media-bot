@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8739baa338af39f7",
-      "url": "http://island.lk/showers-or-thundershowers-will-occur-at-times-in-the-uva-and-southern-provinces-and-in-ampara-batticaloa-kandy-and-nuwaraeliya-districts",
-      "title": "Showers or thundershowers will occur at times in the Uva and Southern provinces and in Ampara, Batticaloa, Kandy and Nuwaraeliya districts",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:31:00.016618+05:30"
-    },
-    {
       "url_hash": "aa0fd0eeb698fa0e",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRWVyVU5LV1JIX0RvbHA2S05UYk1DenJzWTdpMlFTY1hIV1p6NU1xMHZncWI0UmdqcEpIcXdlVkUxSXFOMVBTOUMzdmRfSTEwcnl4QTNEbDNTenR4VDJDWi0tc211ZFE2clM2OTVNd2UtVWltR0kyNm9mOUJxeGFIXzZySFVTSjk5TEdia2NZSF9lSlM5a041RnE0aXUyX3BnZ29mNTdiNHItRlhpeFlfbzlPa2VQUWFCMWozX05rT1M4U3JDX296WDN3",
       "title": "Data protection or people protection? Missing dimension in Sri Lanka’s data privacy conversation",
@@ -11004,6 +10997,13 @@
       "title": "ශ්‍රී ලංකාවේ හිටපු ඉන්දීය මහ කොමසාරිස් මිලින්ද මොරගොඩ සහ ඉන්දීය විදේශ කටයුතු අමාත්‍යවරයා අතර හමුවක්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-28T22:15:50.934462+05:30"
+    },
+    {
+      "url_hash": "545e5e35c92d938d",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vXzE1dkxycUJld1FsRk9IaFpISUhLS0pRalIwUGx0ekh1cERwZTJPWUc0RlRSTUgzMy1tRG9ROVBZazE5clpB",
+      "title": "US northeast braces for another powerful winter storm",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-28T22:45:49.325116+05:30"
     }
   ]
 }
