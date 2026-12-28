@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "89bd6989c43594d7",
-      "url": "https://dailynews.lk/2026/12/21/breaking-news/1058441/sajith-urges-return-of-school-midday-meals",
-      "title": "Sajith urges return of school midday meals",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-21T08:20:31.011222+05:30",
-      "card_headline": "ස්මාර්ට් අධ්‍යාපනයට පෙර දරුවන්ට පෝෂණය: පාසල් මධ්‍යාහන ආහාරය යළි අරඹන්න සජිත්ගෙන් ඉල්ලීමක්"
-    },
-    {
       "url_hash": "db60f6e7e3af586d",
       "url": "http://island.lk/slow-economic-growth-exposes-uneven-recovery",
       "title": "Slow economic growth exposes uneven recovery",
@@ -11007,6 +10999,14 @@
       "source_name": "Telecompaper",
       "seen_at": "2026-12-28T21:31:58.330417+05:30",
       "card_headline": "ඩිජිටල් ආර්ථික ව්‍යාපෘති සඳහා ADB ණය මුදලක්: කැබිනට් මණ්ඩල තිය හිමිවේ"
+    },
+    {
+      "url_hash": "b03c28db9b4be2bb",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zNlc3RjBqODl0dnA4bmQyS3Zad2tVckY1TnBseDI3eWFLU1hBR0VTUUhZV3RUNGttM0RRSUI1bkJTMEVHNUxr",
+      "title": "Sri Lanka sets new record with highest-ever tourist arrivals",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-28T21:48:15.158107+05:30",
+      "card_headline": "සංචාරක පැමිණීමේ ඉතිහාසය අලුත් කරමින් වැඩිම සංචාරකයින් පිරිසක් මෙරටට"
     }
   ]
 }
