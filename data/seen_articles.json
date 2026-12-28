@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "aa0fd0eeb698fa0e",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRWVyVU5LV1JIX0RvbHA2S05UYk1DenJzWTdpMlFTY1hIV1p6NU1xMHZncWI0UmdqcEpIcXdlVkUxSXFOMVBTOUMzdmRfSTEwcnl4QTNEbDNTenR4VDJDWi0tc211ZFE2clM2OTVNd2UtVWltR0kyNm9mOUJxeGFIXzZySFVTSjk5TEdia2NZSF9lSlM5a041RnE0aXUyX3BnZ29mNTdiNHItRlhpeFlfbzlPa2VQUWFCMWozX05rT1M4U3JDX296WDN3",
-      "title": "Data protection or people protection? Missing dimension in Sri Lanka’s data privacy conversation",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T08:31:00.035497+05:30"
-    },
-    {
-      "url_hash": "17f1c10bf507da7d",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSER6cjF2TFNLQWVRaUpuaWJNMlVHUFduMWlBd2NZRU9teEJZbHQ4RC1vZEhISEVtakE2dXdyREYwVVAtV0dwSDIycmIxQ2p0YS1GMFdQdS1LcUVEaWNjcWk3UlJna1FpMXRMUGVNeW1ManR3TjZPRHZHQzhFYjZlcnJ4aXVLa1c0TTg3MUhCeTR6ZlVMdDB3",
-      "title": "CSE corporate earnings fall 8.8% to Rs. 163.5 b in 3Q",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T08:31:00.053547+05:30"
-    },
-    {
       "url_hash": "8427dd8ed84cc492",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFN3Wmo4dUtaZG5rVDlobGFhSlh2Z2RyUDZIcDNOYkJpSXo0dHNSNUpNbDR3VmRQSGNZSTB0d3BxRmUxeTllMWtORjFGdTB0THlnVkNwdXFOWG9CU1QwOGs1R1ZWQllla0JxOE93b2E1Sk1VdGtNaGNJTFJhODhScTM2UDZVZ2d4TDVMczdpMjBHd0h5ZkVVc0VXR29HNTFMZVpJTVRULUdWMWtMbjBxYQ",
       "title": "Navy Commander stresses veterans' vital role in forces' future",
@@ -11004,6 +10990,20 @@
       "title": "US northeast braces for another powerful winter storm",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-28T22:45:49.325116+05:30"
+    },
+    {
+      "url_hash": "5fa5702ebd594bb5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0tYd0doUTJRTy1VMnFLOWZ2QnpacTVzdVB0MnI5bHY0R0hTSkstN0l1WWwtTEFIOTZBZVFkMXZHMDUzNzVwdjFndVNLLXFTcWJGVl91WXRGVkU4QWY0THhrYUlQeEY4bnpTdTl1UUFINnFJa1FlOS1ZU3hwNU1ZWWZXQkRwUWYzYVBtM2hMZmJ2M25vRnc",
+      "title": "Sri Lanka 'strongly objects' to US strike on Cuba, its ally at the UN",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2026-12-29T00:00:57.403939+05:30"
+    },
+    {
+      "url_hash": "eb049c882b4b6f36",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU29CZ05HeF8tMVN1NktVQjcyNTN6OGNXcTBISlZERnk2SHZOaERMSXFMYWptcGFEVnpYQ1ZYVWZ5S0RIM2U0LWxzcWY1eDBQdThLUVJLZWx5WFNveHFTZk1QcGNmRkpjdVZ0Y2VjaDhWX0dOVWVYWFBISzZoc1FlRlBzalZ1a0Q2eFZ5REQ0ZTBRUHh1Q21ldmJtbV9mZ0YyUGlFcG1JUURBU1BLQVMxT0w0RE5PdzR5REI4T1hkell6RzRuZ3VUYVVyTU9sVkhiRVlqYjVjeWpUcVXSAdsBQVVfeXFMTlNvQmdOR3hfLTFTdTZLVUI3MjUzejhjV3EwSEpWREZ5Nkh2TmhETElxTGFqbXBhRFZ6WENWWFVmeUtESDNlNC1sc3FmNXgwUHU4S1FSS2VseVhTb3hxU2ZNUHBjZkZKY3VWdGNlY2g4Vl9HTlVlWFhQSEs2aHNRZUZQc2pWdWtENnhWeURENGUwUVB4dUNtZXZibW1fZmdGMlBpRXBtSVFEQVNQS0FTMU9MNEROT3c0eURCOE9YZHpZekc0bmd1VGFVck1PbFZIYkVZamI1Y3lqVHFV",
+      "title": "Sri Lanka highlights shared Buddhist heritage with India at Bodh Gaya ceremony",
+      "source_name": "The Tribune",
+      "seen_at": "2026-12-29T00:00:57.418044+05:30"
     }
   ]
 }
