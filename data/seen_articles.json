@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f72636815fb3cbab",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzBUU2FxeThDU21mbElSUzBqVFN5RjdpcDFFNlB5aTFvd0VLTE1QbGJLcGUzZ21oWVF6YVFGRWlDcEg5ZmpUZXBuRUpfOU0zbUZuaV8xRDlIU09nTEZBZXFWQlJlQjJIa2JuU0E4Y1ZucVFWNEtmSWpPWjg0RGZfazRnUXVNeEs1WlJieWVYSjFNcDM3Z1JHSTItdWNiV0dtazI1NURKU2hHZGRm",
-      "title": "Sri Lanka Tourism – price paradox: Is it budget destination, or expensive one?",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T08:31:00.190342+05:30"
-    },
-    {
-      "url_hash": "e2e69eabff75207f",
-      "url": "http://island.lk/army-officer-arrested-over-alleged-arms-supply-to-ntj-terrorists",
-      "title": "Army officer arrested over alleged arms supply to NTJ terrorists",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:31:24.034615+05:30",
-      "card_headline": "පාස්කු ප්‍රහාරයට අවි සැපයූ බවට සැකපිට යුද හමුදා ලුතිනන් කර්නල්වරයෙකු CID අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "14e966b1bb878bd5",
-      "url": "http://island.lk/coal-probe-records-statements-from-175-report-due-jan-16",
-      "title": "Coal probe records statements from 175, report due Jan. 16",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:35:16.903854+05:30",
-      "card_headline": "ගල්අඟුරු ආනයන විමර්ශනයට හිටපු ඇමතිවරුන් ඇතුළු 175 දෙනෙකුගෙන් ප්‍රකාශ සටහන් කරගනී"
-    },
-    {
-      "url_hash": "fb3dc046a3957d49",
-      "url": "http://island.lk/credit-card-debt-hits-rs-217-bn-as-sri-lankans-swipe-more",
-      "title": "Credit card debt hits Rs. 217 bn as Sri Lankans swipe more",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:35:18.116902+05:30"
-    },
-    {
       "url_hash": "d616506c5e136cf6",
       "url": "http://island.lk/angoda-bawantha-arrested-with-heroin-worth-rs-4-million",
       "title": "‘Angoda Bawantha’ arrested with heroin worth Rs. 4 million",
@@ -11004,6 +10974,35 @@
       "title": "Air Force crush CH 60-19 to storm into Clifford Cup Semis",
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-29T02:00:48.424616+05:30"
+    },
+    {
+      "url_hash": "77ea98b9166ae600",
+      "url": "https://dailynews.lk/2026/12/29/breaking-news/1059784/global-accolades-enable-sl-reach-its-highest-ever-tourist-arrivals",
+      "title": "Global accolades enable SL reach its highest-ever tourist arrivals",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-29T03:00:52.504770+05:30"
+    },
+    {
+      "url_hash": "6e8a785b2ef055bf",
+      "url": "https://hiru.lk/cZ6wkJ",
+      "title": "ඉපැරැණි  ඝණ්ඨාරය යළි යාපනයට - මධ්‍යම සංස්කෘතික අරමුදල මගින් සංරක්ෂණය කරලා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T03:00:52.518672+05:30"
+    },
+    {
+      "url_hash": "294dfe0bb33aa4e0",
+      "url": "https://dailynews.lk/2026/12/29/business/1059693/financial-sector-continues-to-expand-in-3q-2026",
+      "title": "Financial sector continues to expand in 3Q-2026",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-29T03:00:52.532492+05:30"
+    },
+    {
+      "url_hash": "57497a80f3949bf1",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNGRreHE3SFZZRDVTWFhSZ196eFh6Zmp2bkp6T3ZMTzF1R1h0VVhDazAzYjFRRzNsLW9HSVVOS3d0ZFdpVDNrVU9CNHNwSGtkTXJOcmhZc0hBMjR1MHZMcW50ZVVPNUhrYWJDaFA4NEhDTXF5MklTbWxQQzNXYWJ4WkFnRnk5N1RULWJ4YzlmTmRscWtuSzFqNkZyX2sxTWVaSUJaQTVjdTBOcy1yTHc",
+      "title": "Litro to release 250,000 gas cylinders by tomorrow as shipment arrives",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T03:01:14.034997+05:30",
+      "card_headline": "ගෑස් නැව දිවයිනට පැමිණෙයි: සිලින්ඩර 250,000ක් හෙට නිකුත් කිරීමට Litro සූදානම්"
     }
   ]
 }
