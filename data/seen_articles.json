@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "60dae9f57ac14298",
-      "url": "https://hiru.lk/f6gDVJ",
-      "title": "කොළඹ වරාය මුහුදු තීරයේ ගල්වැටි අතරින් නාඳුනන මළ සිරුරක් හමුවෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T12:01:07.337226+05:30"
-    },
-    {
-      "url_hash": "36ae1c95fb3be29e",
-      "url": "https://www.newswire.lk/2026/12/20/unidentified-body-recovered-from-sea-near-colombo-port",
-      "title": "Unidentified body recovered from sea near Colombo Port",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T12:01:22.699657+05:30",
-      "card_headline": "කොළඹ වරාය ආසන්න මුහුදෙන් පුද්ගල මළ සිරුරක් සොයාගනී"
-    },
-    {
-      "url_hash": "3e7a3b51d430c4f5",
-      "url": "https://www.newswire.lk/2026/12/20/violent-protests-erupt-in-tel-aviv-against-israels-new-government",
-      "title": "Violent protests erupt in Tel Aviv against Israel’s new government",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T12:16:01.110104+05:30"
-    },
-    {
       "url_hash": "5e3a82031aa0b53f",
       "url": "https://dailynews.lk/2026/12/20/breaking-news/1058275/foreign-minister-vijitha-herath-visits-st-petersburg-participates-in-a-wreath-laying-ceremony",
       "title": "Foreign Minister Vijitha Herath Visits St. Petersburg participates in a wreath-laying ceremony",
@@ -11009,6 +10987,29 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T06:31:01.787901+05:30",
       "card_headline": "සිංගප්පූරු Maybank සජීවී වෙබ් බැංකු ප්‍රහාරයෙන් පාරිභෝගිකයන් 1,160කට බලපෑම්"
+    },
+    {
+      "url_hash": "4e16ce4734d29b91",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGhyd045bTJOekhEWU1fTjhDdUhDZTZEejVWdkNmcVJKXzFBQVUwXzlyRVg4TFl1YkFHcGNrVXBVZnpQQTRfZElZTWxRNDh5cnp0N1MyVnl5UTBhYnJMNTljbm9CVzZEU0dVdE5OZW5aVzh1NWZ4VE9yRlpLOWNWX1A5N19majNvalp6ZHFDLXhNcl9tcUlOMGtBeWo5c2dO",
+      "title": "Libya reopens Tripoli Airport after more than a decade",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T06:45:48.004789+05:30"
+    },
+    {
+      "url_hash": "9e5e6c74c0084f59",
+      "url": "http://island.lk/pakistans-help-sought-to-bring-kudu-siddeek-back",
+      "title": "Pakistan’s help sought to bring ‘Kudu Siddeek’ back",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-28T06:46:05.063105+05:30",
+      "card_headline": "ජාත්‍යන්තර මත්ද්‍රව්‍ය ජාවාරම්කරු ‘කුඩු සිද්දික්’ යළි මෙරටට ගෙන්වීමට පාකිස්තානයේ සහය ඉල්ලයි"
+    },
+    {
+      "url_hash": "0031d8e2b2b4817b",
+      "url": "http://island.lk/ranger-knowledge-maps-sri-lankas-elephant-diet-offering-new-clues-to-human-elephant-conflict",
+      "title": "Ranger knowledge maps Sri Lanka’s elephant diet, offering new clues to human-elephant conflict",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-28T06:46:17.043064+05:30",
+      "card_headline": "වනජී රේන්ජර්වරුන්ගේ දත්තවලින් හෙළිවූ අලි ඇතුන්ගේ ආහාර පුරුදු සහ ගැටුම් විසඳීමේ මඟ"
     }
   ]
 }
