@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0d78d7b0128e5018",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbjdtNVV3V1JhZWo1V05kdm15ejlhZXg4N3EyS2h5b1ZGS3drNGNVSGdnOHF3S3prYlM2REk4dlQzZ1kxVV9LUU40ckJoZEZWTnNNaXBxeW1kNnFpYTQzUDRVZHNScHlkWnNmVk96R3JHdHVqcmtnem9kT0Fsc2RMNkRNVEFZaUhFbl9nNHdOaXBFdVk4NTNheHBjZk1LVmtLR09ub1RRNA",
-      "title": "Sri Lankan army officer armed Easter Sunday bombers, police allege",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-20T16:45:54.196918+05:30"
-    },
-    {
-      "url_hash": "361fa5ef25122d7d",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcERjNnJUdWZYOHZtSWh0dkNLOGt6N3c2LV9mb2lnOVRrcS1fY2RIcldGdDQ2YS13eVJWWGxWaWc5SWxEMTVKcXhtZVpJcmNrZnBkbER2WU9STXNHelp3X1NjWW1fUTlDMDUyb3dPQmtEa21Na2lTU1ZnZDM1eHUwUlFNdmtsVk5nWEFyandjeUNxSmFPQkxZRkc4aWNJMDIyTzBfcVZRZ2VmM2vSAa8BQVVfeXFMT1ZtWjQ0RjRWU05nN21kWEU0S2E2Wks3bncteTA2ZklNSUctZGRQN3QtQ21IVmtNN2FWM0NjRHBlc19OUDc2MzdqYVhWSHBnalVkRGdVSXN3TDhrS3QzOTRSVmQ3U2JNejFVbjhQNnl1U0hXNUhia2x5X1dyYm5QcTBxU2JoV0NMVVdGNy1EVEZQMUg0QXMwMktrMWFQelYwTWhXOF9XbkV6WXgtSmJJSQ",
-      "title": "Lanka Army official arrested in connection with 2019 Easter Sunday bombings",
-      "source_name": "Daily Excelsior",
-      "seen_at": "2026-12-20T16:47:07.499639+05:30"
-    },
-    {
       "url_hash": "db0d5d3bcc0ba9b2",
       "url": "https://www.newswire.lk/2026/12/20/french-bee-launches-direct-flights-between-paris-and-colombo",
       "title": "French bee launches direct flights between Paris and Colombo",
@@ -11006,6 +10992,20 @@
       "title": "NPP’s Akuressa Pradeshiya Sabha chairman dresses as bride at annual event",
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T12:16:31.029620+05:30"
+    },
+    {
+      "url_hash": "1e6511973d8673a3",
+      "url": "https://dailynews.lk/2026/12/28/breaking-news/1059555/ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-risky-return-home",
+      "title": "Ousted Bangladesh PM Hasina arrives at India border ahead of risky return home",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-28T12:31:16.421031+05:30"
+    },
+    {
+      "url_hash": "a217fd48a1a3bde9",
+      "url": "https://hiru.lk/TdT70T",
+      "title": "අකුරැස්ස සභාවේ මාලිමා සභාපති මනාලියක් වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T12:31:16.432862+05:30"
     }
   ]
 }
