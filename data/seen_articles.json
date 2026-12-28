@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "cc4a596db353eb45",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZG8zV3Yyc2l4a2VtZlI3UTlUV0Y5VUlXd2VxMFNjY0hlUDBMVjQxZzk3Yk9TOTE1UUhnTHFHTXNOMkZSV2doQmFfSEdobGp1c0x5WUgtdl9TY00tZkpCMVFFZHM0Rk1zOEM0cktrU0laeEpDMnZRanlueDNlZ0Z4OVVXVWRKUnhqVkIyNlBUM3BhaFdDdWRCeVRkSzBEZ0o3b2VHcEp0YlpyVmdyTUtQUGUyM2FtV2F0NXc",
-      "title": "University of Colombo hosts International Research Conference on Future Workforce",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-20T12:16:01.149838+05:30"
-    },
-    {
-      "url_hash": "d7ccf28969734819",
-      "url": "https://hiru.lk/kDrV7L",
-      "title": "දලයි ලාමා ආන්දෝලනය මැද චීනයේ “Dune: Part Three” මංගල දර්ශනය අවලංගු කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T12:16:01.162971+05:30"
-    },
-    {
-      "url_hash": "a009fb6e878359c6",
-      "url": "https://www.newswire.lk/2026/12/20/heavy-rain-warning-issued-for-14-districts",
-      "title": "Heavy rain warning issued for 14 districts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T12:16:01.175980+05:30"
-    },
-    {
       "url_hash": "603d6e0d524c08c0",
       "url": "https://hiru.lk/8Rc5fQ",
       "title": "ජනාවාසවල දිවියන් ගැවසීම ඉහළට: ජනතාවට අවධානයෙන් සිටින්නැයි අනතුරු ඇඟවීමක්",
@@ -11011,6 +10990,29 @@
       "source_name": "World Socialist Web Site",
       "seen_at": "2026-12-28T07:22:02.757586+05:30",
       "card_headline": "MAS Holdings ආයතනයේ ඇඟලුම් සේවකයින් දහස් ගණනකට රැකියා අහිමිවීමේ අවදානමක්"
+    },
+    {
+      "url_hash": "c727b402a52daa43",
+      "url": "https://hiru.lk/16jAYa",
+      "title": "ලෙබනනයේ බේරූට් අගනුවර ආසන්නයේ පිපිරීම් තුනක් - ඊශ්‍රායල ගුවන් ප්‍රහාරයක් බවට සැකයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T07:30:51.833036+05:30"
+    },
+    {
+      "url_hash": "46ff518580bc5065",
+      "url": "https://hiru.lk/Jb45GC",
+      "title": "අල්ලස් කොමිසම හිටපු මැති ඇමති 20ක් පස්සේ පන්නයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T07:31:27.795631+05:30",
+      "card_headline": "හිටපු මැති ඇමතිවරුන් 20 දෙනෙකුට එරෙහිව CIABOC විමර්ශන වේගවත් කෙරේ"
+    },
+    {
+      "url_hash": "81318361c84f5b24",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDVmallGOG9uODRKWXVSMVFOc1p1NlZzMXRCeEVqalJ4NDZuU1B2cDE4cFQ5bnBiXzRnbFF3UFhYVlFzNnNCaTN6SmxQUzF0dFdlUklCUy1hZzZ6RExoTU1VTHF2akNWZjBLMXljLUhmSHQ3bEdXMTVpT01SSGx5NDQzWEc0OFNuNW1yeEZ0TkwyakFuemk0NkpiVUJJNThvZmVuekcxdnY2bTFpdmtpZ2xNZEwwTksxbzA3TmkzWDJ3WDMtcjhFdFRaYm1RdVEtYy1UNw",
+      "title": "Sri Lanka introduces 12 free banking services under new consumer protection guidelines - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-28T07:31:39.013582+05:30",
+      "card_headline": "බැංකු පාරිභෝගිකයන්ට තීරණාත්මක සහනයක්: නොමිලේ ලබාදෙන බැංකු සේවා 12ක් හඳුන්වා දෙයි"
     }
   ]
 }
