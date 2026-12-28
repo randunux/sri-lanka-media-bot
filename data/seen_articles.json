@@ -1,60 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f402b66b85a77585",
-      "url": "https://www.newswire.lk/2026/12/20/red-alert-issued-low-pressure-area-expected-to-intensify-within-24-hours",
-      "title": "Red alert issued: Low-pressure area expected to intensify within 24 hours",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T12:16:15.184405+05:30",
-      "card_headline": "පීඩන අවපාතය පැය 24කින් ව්‍ර වන බවට කාලගුණයෙන් රතු නිවේදනයක්"
-    },
-    {
-      "url_hash": "7c4008debac7b7d0",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83Y0tlMWI2RkZPSUZsaG5XS1VmNTVHSzFRM0x6NmJQcUxfQlctWVJVX1FkUkRITnhadFFWaF94RGhrQnR3WDRB",
-      "title": "Hambantota Port to receive USD 108 million investment to boost container operations",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T12:16:24.754161+05:30",
-      "card_headline": "හම්බන්තොට වරායේ මෙහෙයුම් පුළුල් කිරීමට ඩොලර් මිලියන 108ක දැවැන්ත විදෙස් ආයෝජනයක්"
-    },
-    {
-      "url_hash": "58a5064f10d0a2c1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oUWF0Vy1GVVl2d2lWVXV2MEpIdGtrNkJJN0xzRG1JeTF6X2ZmQy1ONl9RSXBVTnhPM2kta0lraGZZNlc2aVo0",
-      "title": "Somawathiya–Sungavila Road reopened for heavy vehicles after 12 days",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T12:16:36.068535+05:30",
-      "card_headline": "දින 12කට පසු සෝමාවතිය සු්ගාවිල මාර්ගය බර වාහන සඳහා විවෘත කෙරේ"
-    },
-    {
-      "url_hash": "ce331eae2f9673d8",
-      "url": "https://www.newswire.lk/2026/12/20/shares-were-sold-by-december-2025-deputy-minister-explains-rs-577-million-tender-controversy",
-      "title": "“Shares were sold by December 2025” : Deputy Minister explains Rs. 577 million tender controversy",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T12:30:58.763668+05:30",
-      "card_headline": "රුපියල් මිලියන 577ක ටෙන්ඩර් මතභේදය තම සමාගම් කොටස් විකුණු බව පවසමින් නියෝජ්‍ය ඇමති පැහැදිලි කරයි"
-    },
-    {
-      "url_hash": "37a077068f23322f",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEFwTlZpWG9FQVhWSTlwc0NHZWtrSmU5a2tqcGxTVGRnMkRYS050WHpXWE1URWFZeWJWZTJGUVVkRFdET3RaMGpFV0NYTWRfSGRzaG1VNm9mMW01LXJzQ3Vud2VzeGxTS3JPRVM2VE9QNndYeHlzbDZJeTlmeHdYUUVYNXVJRGVmZndoeWN2UDlRa2lGS3lXZ0ZtbWFZLWhUMksw",
-      "title": "Local Authority - Palindanuwara Pradeshiya Sabha",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T12:45:47.895094+05:30"
-    },
-    {
-      "url_hash": "ab7aeab1fa87aaf5",
-      "url": "https://www.newswire.lk/2026/12/20/nepal-demands-independent-inquiry-after-israeli-strike-kills-four-un-peacekeepers",
-      "title": "Nepal demands independent inquiry after Israeli strike kills four UN peacekeepers",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T12:45:47.909862+05:30"
-    },
-    {
-      "url_hash": "024651b5e11d63a4",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV19WWE9iOG1XNnRFYWNSdl9la1JxZm94NFNKV1djWEZhZXphc3hDenFMbm1nbU1BRTlzSjRXNDJ6R0E0ODNOMHFhZ1FYRDktTk5Zdk1kQmVROHY0eWI2X0J6cU9uSFo0cGY1V0lfQ3gwVFZFaUowVGlkeXdNNGxaNDM2RHhsZUtEVWlvRg",
-      "title": "Sri Lanka Hikes Fuel Prices by 24-30% Amid Global Oil Surge",
-      "source_name": "News On AIR",
-      "seen_at": "2026-12-20T12:45:59.949648+05:30",
-      "card_headline": "ගෝලීය තෙල් අර්බුදය හමුවේ ශ්‍රී ලංකාවේ ඉන්ධන මිල 24%-30%කින් ඉහළට"
-    },
-    {
       "url_hash": "642ace5aad114e92",
       "url": "https://hiru.lk/S0kYbz",
       "title": "හෙට පෙරවරුව දක්වා ප්‍රදේශ රැසකට අධික වැසි – කාලගුණයෙන් අනතුරු ඇඟවීමක්",
@@ -11014,6 +10960,57 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T07:47:10.821080+05:30",
       "card_headline": "ජනාධිපති අනුර කුමාරගෙන් නව ජනාධිපති නීතිඥවරුන් 10 දෙනෙකු පත් කෙරේ"
+    },
+    {
+      "url_hash": "b5d705029d03ca4d",
+      "url": "https://www.newswire.lk/2026/12/28/india-whitewash-kusal-mendis-admits-he-needs-to-improve-shot-selection",
+      "title": "India whitewash: Kusal Mendis admits he needs to improve shot selection",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T08:00:53.557450+05:30"
+    },
+    {
+      "url_hash": "205ba10eaacf0b55",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-28T08:00:53.572421+05:30"
+    },
+    {
+      "url_hash": "992276996ba0e5b3",
+      "url": "https://hiru.lk/qz4JZ4",
+      "title": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ මහ පුටු හෙළවෙයි !",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T08:00:53.587485+05:30"
+    },
+    {
+      "url_hash": "b1e7b7427f5514cf",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-28T08:00:53.601932+05:30"
+    },
+    {
+      "url_hash": "f8ab1e1b9f52a928",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-28T08:00:53.616040+05:30"
+    },
+    {
+      "url_hash": "2630adcbf6d7187e",
+      "url": "https://www.newswire.lk/2026/12/28/new-year-tax-relief-sri-lanka-removes-import-levy-on-3-product-categories",
+      "title": "New Year tax relief: Sri Lanka removes import levy on 3 product categories",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T08:01:23.427495+05:30",
+      "card_headline": "නව වසරේ තීරණාත්මක බදු සහනයක්: බැටරි සහ ප්‍රවෘත්ති කඩදාසි ආනයන බදු ඉවත් කෙරේ"
+    },
+    {
+      "url_hash": "9f31d2eaca5b035e",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzJyck9jSUtEa0cteGpwLVdUQllXMlRLMWFaZDl2MkxRSmRsWExfRExjbTFrYWM3UkNSYmhPR1NHNHpVS0Yxc1dBNkFPeFI4T3BKbW8wOUtJRURFNWhOZ084a1Z0c0x2cno2WVFyVF9Zd1V4eHl3SkFGV0Z4M3Y4TE9Sbl84RHRTTXd3Q3dIX1ZGYUFwRno0VXJidTQ",
+      "title": "Banks, finance companies have until June to overhaul fees",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-28T08:01:34.676705+05:30",
+      "card_headline": "බැංකු හා මූල්‍ය සමාගම්වලට ගාස්තු ක්‍රමවේදය සංශෝධනයට ජුනි මාසය තෙක් කාලය"
     }
   ]
 }
