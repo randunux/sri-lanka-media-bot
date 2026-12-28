@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "04da644051f450b9",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4taXBKNExJWVZ2Q3FERGxRTGRMMm1lMlpVSjJIWTMxbFVMTG50Z05qV1pLVkpSczNYUmZKYlY4ZFMyQmtDTDRv",
-      "title": "AIADMK questions invitation to President Dissanayake for India's Republic Day 2027 celebrations",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T08:21:23.979607+05:30",
-      "card_headline": "ඉන්දීය ජනරජ දින උළෙලට ජනපති අනුර කුමාරට ආරාධනා කිරීම ගැන AIADMK ප්‍රශ්න කරයි"
-    },
-    {
-      "url_hash": "53273f7fa1a5d683",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE1HYjcyeW1fckZxRUtOZUpFZXdGMldkODdsYjBfVkhYSWdSaGZCNFZkVDNXVnJIY1NSMVE4clZpTXItcDJ3QlJCZ3JCSEMzb09qbF9UOGV3ajY5NXFtUVJNazlGaWJKZ3VybmN6THBYRzlrWEhid2dFeDB6dm5hYzQ5M2I0YnNTN05lYV9xNmVHRjNmMHRRUTR3Z2dVRmZDNDBLaEZRV0s2MVZSX1E",
-      "title": "Sri Lanka extends offshore oil and gas licensing deadline to May 2027",
-      "source_name": "TradeArabia",
-      "seen_at": "2026-12-21T08:21:41.895515+05:30",
-      "card_headline": "මුහුදු තීරයේ තෙල් ගවේෂණය සඳහා බලපත්‍ර නිකුත් කිරීමේ කාලය 2027 මැයි දක්වා දීර්ඝ කෙරේ"
-    },
-    {
       "url_hash": "8739baa338af39f7",
       "url": "http://island.lk/showers-or-thundershowers-will-occur-at-times-in-the-uva-and-southern-provinces-and-in-ampara-batticaloa-kandy-and-nuwaraeliya-districts",
       "title": "Showers or thundershowers will occur at times in the Uva and Southern provinces and in Ampara, Batticaloa, Kandy and Nuwaraeliya districts",
@@ -11006,6 +10990,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-28T22:01:09.137836+05:30",
       "card_headline": "පළමු ශ්‍රේණියේ ඇතුළත් කිරීම් ගැටලුවක් මත විදුහල්පතිවරයෙකු අත්අඩංගුවට — දෙපාර්ශ්වයෙන්ම පොලිසියට පැමිණිලි"
+    },
+    {
+      "url_hash": "2b8e64cce494b499",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0x4VUR1UGJsQm4xZmFIZ3hQTHE5VGYtYXRIdzAxclNsaXUzSFBWQlh1UTB1SmNYLUg3MG1xZVRSWFpaeEVmdUNWeGdTTmh6RWNkNmx0X050RlhyQTNnenRXMWtVT0pTNnlPaDBsQ2g5eXFhWUdRVFFTRkx0aG5YZHlaYjFNVGNhQms4aFJOZThwbW00cnBr",
+      "title": "Seneviratne faces mounting pressure at Sri Lanka NOC",
+      "source_name": "Inside The Games",
+      "seen_at": "2026-12-28T22:15:50.918056+05:30"
+    },
+    {
+      "url_hash": "b925164db1458fb8",
+      "url": "https://hiru.lk/cmRrA1",
+      "title": "ශ්‍රී ලංකාවේ හිටපු ඉන්දීය මහ කොමසාරිස් මිලින්ද මොරගොඩ සහ ඉන්දීය විදේශ කටයුතු අමාත්‍යවරයා අතර හමුවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T22:15:50.934462+05:30"
     }
   ]
 }
