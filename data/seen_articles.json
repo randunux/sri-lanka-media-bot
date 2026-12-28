@@ -1,86 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b2175350f325d99f",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaMXFzQkRKMmhXcVNvbS11UWowbHptZGxBMzRab1V6MzEyaF9KQ0ZuRmFtb1FydVZCVF9zRjNMY2RNbHJ4SjZj",
-      "title": "64-year-old man dies following assault in Kotahena",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T08:45:36.449342+05:30"
-    },
-    {
-      "url_hash": "defe207ee83e1d7b",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPblVyTlBxRGpsRjdHU2hkU000OEpFNlVrZTdLNFhLYnY5bjQtYUkwcDQxVGttZnR4YjQ0Q1YwYlJtTHg3UVBpUWFpS2QwWW1qU29hTWJhWE1aVTJRZEhWUTRCV1lhdjlrNVpXa1J4RlhmS1ZXcTNJWXlEUXFwVV85TjZVTmJYLVgtRTloLVh6QTVlR2NCeEx5ZTllUEZ6T3VDS1F0OG01YW9obERxeWx0c1JxQVdTQUxGNjVBZjBiajU5Y1lkUnkw",
-      "title": "TSLTA and ALFEA sign historic MoU to expand Sri Lankan employment opportunities in Thailand",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T08:45:36.467149+05:30"
-    },
-    {
-      "url_hash": "273e5d6f832c8d17",
-      "url": "https://hiru.lk/Jrr0BA",
-      "title": "ඊශ්‍රායලයේදී අතුරුදන් වූ ගායන ශිල්පියා එරට පොලිසියෙන් අල්ලයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T08:45:36.477767+05:30"
-    },
-    {
-      "url_hash": "d0e221f153797ff9",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb2pzT3d6T2hrZ0dPU3hPd0VfSk95TmgtRUwwM1A4YlRhSmVtX1lyY0JhWTUzOUFLbm5fUlRBZ25BckZZejhSaVBOV1l2eDZvZm5UaVN4QzdSZ3JGdXlyZlhwWU5ob1lVZUtHamhEcFJja2VFV0FrOTZnWUpyeEdnZmUyTmhFc29FLTI2UjU3akNwMVZjS1BsVWlucGp6X2RPUjg4cWYySE41NjJwTDE4V2MzWW5OR0FVWG5kaHpodzVrVTE0M0lrOC1sUjZla21KLVBF",
-      "title": "Sri Lanka’s Purple Software expands into advanced AI engineering to enable global enterprises",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T08:45:36.488361+05:30"
-    },
-    {
-      "url_hash": "47bb3aaf36d4aa10",
-      "url": "https://www.newswire.lk/2026/12/21/low-pressure-area-550-km-southeast-of-hambantota-rains-to-continue",
-      "title": "Low-pressure area 550 km southeast of Hambantota; rains to continue",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T08:45:36.499010+05:30"
-    },
-    {
-      "url_hash": "9e9fc7d119ff6bc6",
-      "url": "https://www.newswire.lk/2026/12/21/russias-s7-airlines-launches-flights-to-sri-lanka",
-      "title": "Russia’s S7 Airlines launches flights to Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T08:45:58.617393+05:30",
-      "card_headline": "රුසියාවේ S7 Airlines ගුවන් සේවය කොළඹට මංගල ගුවන් ගමන් ආරම්භ කරයි"
-    },
-    {
-      "url_hash": "f8a174b645a89bea",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTB6M3ctbzEyRG5NSnFGcGZrRDR0NW5pTFFZQTdiQWdHSXdhNHhsa01HV0hsa1JDOUJ0VDIxTC1RR0lCX29icUlGNjZHLU5uWWVPT0otSFU4b2V0bWVsYkdnOXBELVBaRVFTRzNFc2w3R3BSTjlQS0lQanB2Z3lwM0VyRXRWNDROdUt1OHRqOFh6dVBDQVJINU85M254dzZWdUpOUTd3ZTIzZw",
-      "title": "High Commissioner of Sri Lanka to Canada presents Letters of Credence",
-      "source_name": "Colombo Gazette",
-      "seen_at": "2026-12-21T09:00:49.974398+05:30"
-    },
-    {
-      "url_hash": "84a9e7d57932996d",
-      "url": "https://www.newswire.lk/2026/12/21/recreational-trip-ends-in-tragedy-as-man-dies-after-falling-from-bus",
-      "title": "Recreational trip ends in tragedy as man dies after falling from bus",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T09:00:49.992895+05:30"
-    },
-    {
-      "url_hash": "6f7971c2a4efc312",
-      "url": "https://www.newswire.lk/2026/12/21/low-pressure-area-red-warning-issued-for-naval-and-fishing-communities",
-      "title": "Low-pressure area: Red warning issued for naval and fishing communities",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T09:01:37.284019+05:30",
-      "card_headline": "හම්බන්තොට ආසන්නයේ අඩු පීඩන කලාපයක්: ධීවර හා නාවික ප්‍රජාවට රතු නිවේදනයක්"
-    },
-    {
-      "url_hash": "3d036325da22a7b0",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsTEx5R3ZRcWgtNDY0RFVDQjg3SHB0QTUxdEtVTVJQWnBaMW8tVmpiOGVzZmdfV1pvelBObEVwdk5JeDlMSFE",
-      "title": "European Commission grants 10 million Euros humanitarian aid to Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T09:02:02.720256+05:30",
-      "card_headline": "ශ්‍රී ලංකාවට Euro මිලියන 10ක මානුෂීය ආධාර European Commission වෙතින්"
-    },
-    {
-      "url_hash": "b43ac2299ea02614",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HZ0VFNWgtV21aNzRXY2NKWmJ0VjRhU0FUaWVNMzhONFQ5Y1p3LWdLZTVodDk1aTluQ05EQ2JMYmp6LU5zOTlV",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T09:16:01.452464+05:30"
-    },
-    {
       "url_hash": "4f47519e21c605de",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11dkJEQ1NQR2VyNm42bzI3RE9oVkhvYWVQazFSUTdlOVNJWGVmTUVFS3c4QXFoaWN4Nzg2MENEdXNDSk42LTN6aFlWemZjZw",
       "title": "Cooler climes all over Sri Lanka",
@@ -11002,6 +10922,83 @@
       "title": "Digital finance without the fear factor",
       "source_name": "Daily FT",
       "seen_at": "2026-12-29T04:00:54.138384+05:30"
+    },
+    {
+      "url_hash": "cd2a5c08c8d1a763",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYkxqVlJuWlFxNFVSdUJwSERIMzhidGlmQkFXanIxWVg4QUdqV1RrY1ZUWjhwN2RvZUR4dWxfVk0xcVJyV0luOU53LU8tVjd2eXNRSEZsNWF3dmRrd01sY1A5eXRUTkpWS1RlcGI5ZGRuY29WaUgxSFdWX0xCRGZhTmhxTkVMV3ZRYmhxYThjX3ZCNklsNjJQTEVqRDV1VFNsRkRvbE10UWI1MU9kMjZNTWVyMDM3VjBsLThkWmc1Sjc4TUt3LTdJUWNVR0NCTGVYNkM1NHJxRmhtbFlOMW40",
+      "title": "Sri Lanka Dreamin’ 2026 brings industry and talent together to advance AI skills and digital innovation",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T05:00:50.900426+05:30"
+    },
+    {
+      "url_hash": "dc31455f7e44882a",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczhxTWdiWTVEMUg1RW5Kam1PNVhVaGtTWG9iRGxhb002YXltcERXUEN2MVFpcDBsTHhaRzV0SGJSVEY2dGVoMGxDOWFlRlNkNHpiSUVqTlNLMW5DMTctVl9tckZldm5aT3dYSFdpTWg1dWowVVFJR21GcU1lRFUyTUdZZ19lektJQzVtRWI1YlFSR0Y1OUNLNnBVRHdlUjBublY3Mjd3UVk2ZjlLY21uMlJ3dlZhUdIBuwFBVV95cUxPNlpTd0UzSlZCWndHQmVuRE1ZbTdhWGhCQlJTeGlGTjhpNUZ5bDlISHBlTVMxS25reHFxX2JpcmU5M3NHa3dvTGdrNVFNem1ocEdrakV4U1FKOUloTERoUE1FME9UTUV3R2p4cWFkVk1PSWFleHMtUF9vS0F5U214UG9NSlhNN09BUU1fcDFDWnczNDYzZzBaMGU1WmQtdHp5SEk5Vm1JX0FzX3k1Slg3ZHljMk5rbklodVo4",
+      "title": "Sri Lanka expresses concern over US strikes on Cuba, ruling party condemns attack",
+      "source_name": "ThePrint",
+      "seen_at": "2026-12-29T05:00:50.918672+05:30"
+    },
+    {
+      "url_hash": "a7dd93e9df88925a",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qVUpJaXkyS1FCLUliQWYyMU0taVpMYjhwN3FiMVBwTHpFb1lFNHhSR0xmcU9vZlVGcHp6dnRzdkNlOEZjenY0",
+      "title": "Peradeniya Dental Hospital among facilities set for modernisation within two years",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T05:00:50.936802+05:30"
+    },
+    {
+      "url_hash": "277c02bdb3a5c4ba",
+      "url": "http://island.lk/cpsl-condemns-us-attack",
+      "title": "CPSL condemns US attack",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T05:00:50.954763+05:30"
+    },
+    {
+      "url_hash": "f87d35d0945252d7",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGV4U3U5SHpWUVlqUnl0MHlXYklsT2hqenhaWUFyNXZWMHVoZlJjbmVUUU5ibk9qQ0lYcnMyT19GOGRWaTVaM29qV3h1RzVBT3hjcVdUaTFaNjVqbkNXa0hZbTBRSnNCVUJhZEozVWRCclpSZzM3R29lSHJ4X1hmWmZjVDAzbXNwUERvZlZpWVg4Y0FBNks5ZDA1V3ZNLUtubFZHZjlodTRNaHQ3NW81WEtwVzdaUzJMYXR4TlhXNE9vZnM",
+      "title": "Sri Lanka’s African opportunity: Why Foreign Minister Vijitha Herath’s Rwanda visit matters",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T05:00:50.972731+05:30"
+    },
+    {
+      "url_hash": "181162cf20338eb5",
+      "url": "http://island.lk/doctors-lodge-complaint-with-cid-over-hackers",
+      "title": "Doctors lodge complaint with CID over hackers",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T05:00:50.991877+05:30"
+    },
+    {
+      "url_hash": "f4ac2fd86bd9f418",
+      "url": "http://island.lk/building-a-more-connected-sri-lanka",
+      "title": "Building a more connected Sri Lanka",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T05:00:51.011726+05:30"
+    },
+    {
+      "url_hash": "75489f97646a30fc",
+      "url": "http://island.lk/pongu-tamil-events-planned-across-ne-in-2027",
+      "title": "Pongu Tamil events planned across NE in 2027",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T05:00:51.029637+05:30"
+    },
+    {
+      "url_hash": "14a2f4b921d67838",
+      "url": "http://island.lk/sri-lanka-turn-a-corner-as-brighter-days-beckon",
+      "title": "Sri Lanka turn a corner as brighter days beckon",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T05:00:51.047544+05:30"
+    },
+    {
+      "url_hash": "fa25d03245dfb879",
+      "url": "http://island.lk/rhetoric-hypocrisy-and-u-turns",
+      "title": "Rhetoric, hypocrisy and U-turns",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T05:00:51.065578+05:30"
+    },
+    {
+      "url_hash": "0f6f4d985dacf3e2",
+      "url": "http://island.lk/the-bridges-india-must-build-first",
+      "title": "The bridges India must build first",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T05:00:51.083661+05:30"
     }
   ]
 }
