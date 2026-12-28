@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ac23df962f173a5f",
-      "url": "https://www.newswire.lk/business/nsbm-green-university-pioneers-sri-lankas-first-community-based-air-quality-citizen-observatory",
-      "title": "NSBM Green University Pioneers Sri Lanka’s First Community-Based Air Quality Citizen Observatory",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T15:01:57.675299+05:30",
-      "card_headline": "NSBM Green University වායු තත්ත්ව නිරීක්ෂණාගාරයක් ශ්‍රී ලංකාවට හඳුන්වා දෙයි"
-    },
-    {
-      "url_hash": "bffcce9d299d0fc1",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEpaZ2JLNmtQQ28wRGszN1Etbm45MGlDZ01nVi16Y2N3SlR4VlU0cEVCS3pCM1g5bXdHMTVUTkVlMTBrV0g2SkZBNXpqRjBReUVWaVAyRWtTSUFPT1h5UkN5bG83dWc2azlKLWVTRmVFTzlEOEFCTXJ4ZkVXT3A1czAteFFnSG5XUXVNalVwOTlhSkdBa25fZlhCZ3pEMXBKYWM5OUY2Zk9Mdw",
-      "title": "Tanya Ekanayaka’s homage to Sri Lanka, one isle at a time",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-20T15:02:34.950558+05:30",
-      "card_headline": "දේශීය නාද රටා ලෝකයට ගෙන යන සංගීතවේදිනී තන්‍යා ඒකනායකගේ අසිරිමත් නිර්මාණ මෙහෙවර"
-    },
-    {
-      "url_hash": "032833e56b1c681a",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQlg3aXc4UWR3MUlSOWRyUS1KUXVtRThMNnE4bTBnSDU4TjhXTm5kQnI2ejZINzVzOUt5VGFscGg1MjVxNE9EaFdHZkEyckNUd0s0X25KbEpQRjdWVHphVWprYUlHTkQxWDVyTlhjWmd2WXZkbEl6S1NtZkxlbWw2VFlDUG9Ybkp3dkNEeENoTVhkRXNVRHRfRFoteGkzNjBQM2dndHFSd2NaeGhUMkFqcWFjYXZENjd4cTExN0FaZ2x6VUI5QlE",
-      "title": "Sunday Times report brings clean water to villagers in Wilgamuwa Ladiyangala",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-20T15:16:13.583601+05:30"
-    },
-    {
       "url_hash": "e845eefc1ba8492b",
       "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
       "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -11011,6 +10988,27 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-28T10:03:14.730752+05:30",
       "card_headline": "ෂෙයික් හසීනා ඝාතන කුමන්ත්‍රණයක් හෙළිවෙයි: සැකකරුවන් 3ක් ඉන්දියාවේදී අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "d0f6a75adab58672",
+      "url": "https://dailynews.lk/2026/12/28/breaking-news/1059547/cuban-president-says-country-does-not-fear-war-vows-to-defend-sovereignty",
+      "title": "Cuban president says country does not fear war, vows to defend sovereignty",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-28T10:16:14.726145+05:30"
+    },
+    {
+      "url_hash": "8f74c29c028ac84c",
+      "url": "https://hiru.lk/fAWh7L",
+      "title": "පුවත්පත් කඩදාසි, තෝරාගත් බැටරි සහ සෝලා සඳහා නව වසරේ බදු සහන",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T10:16:14.740310+05:30"
+    },
+    {
+      "url_hash": "9cfe7974a4a0d9a8",
+      "url": "https://www.newswire.lk/2026/12/28/650-drowning-deaths-annually-coast-guard-issues-festive-season-warning",
+      "title": "650 drowning deaths annually: Coast Guard issues festive season warning",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T10:16:41.031796+05:30"
     }
   ]
 }
