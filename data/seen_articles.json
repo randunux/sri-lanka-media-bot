@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b292abaaf97a3034",
-      "url": "https://www.newswire.lk/2026/12/20/19-youths-arrested-at-social-media-organised-drug-party-in-udawalawe",
-      "title": "19 youths arrested at social media-organised ‘drug party’ in Udawalawe",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-20T14:32:01.057654+05:30"
-    },
-    {
-      "url_hash": "f47e486b69aef817",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSHlNck5qcTJtMnNlOVJ0aVltdUl6cWJhaTJMbGRNWVhMc2VjQzFGb1pPeUc2YzJuSWZQSEpQaXdZTUN2TE1WSGJpdmVDb3ZsbDRlOXpaZEdLdWwzeUdzQnEwSzNxclpmY0tMNDlNd3FSR25KMUw0WG05eW4zemVQSzc4RVZkNWJYMVVtbG1Icnc3NkxhdjBYSm5tRWxLVXl3NDZwY0dLUWo3cGRaX3hMSVRIa29EblJER2lxaG1iVmJQQ1hJcmQ0",
-      "title": "Nia Sharma shares glimpses of her workcation in Sri Lanka, says she is 'not a usual vacay girl'",
-      "source_name": "Cityairnews",
-      "seen_at": "2026-12-20T14:45:56.692818+05:30"
-    },
-    {
-      "url_hash": "ec5034ed9b7a28c8",
-      "url": "https://hiru.lk/zLHq8B",
-      "title": "මහාරාෂ්ට්‍ර බැංකුවේ OTP පද්ධතියට සයිබර් ප්‍රහාරයක් – ඉන්දීය රුපියල් කෝටි 92කට වැඩි මුදලක් හරවා යවලා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-20T14:46:37.466370+05:30",
-      "card_headline": "මහාරාෂ්ට්‍ර බැංකුවේ OTP පද්ධතිය බිඳහෙළා ඉන්දීය රුපියල් කෝටි 92ක් වෙනත් ගිණුම්වලට යවයි"
-    },
-    {
       "url_hash": "37bc0bbeceb33175",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaelY1NlgxemlhUlZLSWl4RUwzb2V0Sm8xNWRvVnlzN3RYUHltdGR4NmdIUTZKQzJRMGtWSHlLeVNMOTFXWDZF",
       "title": "SLAF conducts ninth phase of aerial seed-dropping project to enhance forest cover",
@@ -11010,6 +10988,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T09:31:02.902462+05:30",
       "card_headline": "රිස්ට් වීසා කඩමින් සංචාරක හෝටලයක සේවය කළ ඉන්දීය පුරවැසියන් තිදෙනෙක් උණවටුනේදී අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "47cbe890f6e22ef4",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1hU3BYdndvdGVZWWhDd0lHTDRMTDc1S3p5UlB4T2VuaUYteVc5aE1odVlTLTlXSW0zVWZuNWJoemNOSzRidVhr",
+      "title": "Saudi-led coalition says it intercepted 3 Houthi drones targeting kingdom",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-28T09:46:11.546414+05:30"
+    },
+    {
+      "url_hash": "089951eea09095a5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mcHRsWXd4RjEyTmNtTElvYXEtRUdSNWRMd3BuUUdZY0ZGdk5Hei1nTFBpZ25DMWVyVnZlRVI1cXpETExBcVRvYUJLMERsM29XVVJxVElFMHM5Q0ZKWUxYSUtLOUsyMW9mUnc",
+      "title": "Announcement of Official Logo for the 75th Anniversary of the Establishment of Diplomatic Relations between Japan and Sri Lanka in 2027",
+      "source_name": "Ministry of Foreign Affairs of Japan",
+      "seen_at": "2026-12-28T09:46:11.558372+05:30"
+    },
+    {
+      "url_hash": "9829b9d9c8e786eb",
+      "url": "https://www.newswire.lk/2026/12/28/litro-gas-to-resume-normal-gas-distribution-today-two-shipments-expected",
+      "title": "Litro Gas to resume normal gas distribution today, two shipments expected",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T09:46:27.785824+05:30",
+      "card_headline": "ගෑස් බෙදාහැරීම සාමාන්‍ය පරිදි ඇරඹේ: නත්තල් දිනවලදීත් ගෑස් තොග අඛණ්ඩව සැපයූ බව සභාපති කියයි"
     }
   ]
 }
