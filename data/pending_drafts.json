@@ -1,59 +1,5 @@
 {
   "drafts": {
-    "84c82490": {
-      "page": "voj",
-      "title": "23-year-old arrested for aiding and abetting murder at Galle Railway Station",
-      "summary": "23-year-old arrested for aiding and abetting murder at Galle Railway Station Ada Derana",
-      "source_name": "Ada Derana",
-      "category": "law",
-      "color_preset": "default",
-      "card_headline": "ගාල්ල දුම්රිය ස්ථානයේ ඝාතනයට **අනුබල දුන් 23 හැවිරිදි තරුණයා** අත්අඩංගුවට",
-      "facebook_post": "ගාල්ල දුම්රිය ස්ථාන පරිශ්‍රයේදී සිදු වූ පුද්ගල ඝාතනයකට ආධාර අනුබල දීමේ චෝදනා මත 23 හැවිරිදි තරුණයෙකු පොලිසිය විසින් අත්අඩංගුවට ගෙන තිබේ.\n\nඅලුත්ගම ප්‍රදේශයේ පදිංචිකරුවෙකු වන මෙම සැකකරු ඝාතනය සිදු වූ අවස්ථාවේදී ඊට සහාය දී ඇති බවට සිදු කළ මූලික විමර්ශනවලදී අනාවරණය වී ඇත. සිද්ධිය සම්බන්ධයෙන් ගාල්ල පොලිසිය වැඩිදුර විමර්ශන පවත්වන අතර, සැකකරු ගාල්ල මහේස්ත්‍රාත් අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිතය.",
-      "caption": "ගාල්ල දුම්රිය ස්ථාන පරිශ්‍රයේදී සිදු වූ පුද්ගල ඝාතනයකට ආධාර අනුබල දීමේ චෝදනා මත 23 හැවිරිදි තරුණයෙකු පොලිසිය විසින් අත්අඩංගුවට ගෙන තිබේ.\n\nඅලුත්ගම ප්‍රදේශයේ පදිංචිකරුවෙකු වන මෙම සැකකරු ඝාතනය සිදු වූ අවස්ථාවේදී ඊට සහාය දී ඇති බවට සිදු කළ මූලික විමර්ශනවලදී අනාවරණය වී ඇත. සිද්ධිය සම්බන්ධයෙන් ගාල්ල පොලිසිය වැඩිදුර විමර්ශන පවත්වන අතර, සැකකරු ගාල්ල මහේස්ත්‍රාත් අධිකරණය හමුවට ඉදිරිපත් කිරීමට නියමිතය.\n\n#GalleMurder #PoliceLK #CrimeNewsLK #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/GALLE_RAILWAY_STATION_SRI_LANKA_JAN_2013_%288553460957%29.jpg/1280px-GALLE_RAILWAY_STATION_SRI_LANKA_JAN_2013_%288553460957%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Galle_Fort.jpg/1280px-Galle_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Colombo_Fort_Railway_Station_4.JPG/1280px-Colombo_Fort_Railway_Station_4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Galle Railway Station",
-      "unsplash_query": "police crime scene",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "84c82490",
-      "created_at": "2026-12-27T19:32:15.209791+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 2957,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACC41rMRppA_wD_BrMdVLYc99BOtVhUQACYhhrG_EtiFW6HCA_prUn_gEAAwIAA3cAAz0E",
-      "text_message_id": 2958
-    },
-    "3bb358e4": {
-      "page": "voj",
-      "title": "PM Harini warns drug traffickers: Surrender or face arrest, no political protection",
-      "summary": "Prime Minister Harini Amarasuriya has warned drug traffickers and organised crime figures that they will receive no political protection under Continue Reading The post PM Harini warns drug traffickers: Surrender or face arrest, no political protection appeared first on Newswire .",
-      "source_name": "NewsWire (Local)",
-      "category": "politics",
-      "color_preset": "default",
-      "card_headline": "මත්ද්‍රව්‍ය ජාවාරම්කරුවන්ට දේශපාලන ආරක්ෂාවක් නැතැයි අගමැතිනී **හරිනි අමරසූරිය** මාතරදී අනතුරු අඟවයි",
-      "facebook_post": "රට තුළ ක්‍රියාත්මක වන මත්ද්‍රව්‍ය ජාවාරම් සහ සංවිධානාත්මක අපරාධ ජාලයන් සඳහා වර්තමාන රජය යටතේ කිසිදු දේශපාලන ආරක්ෂාවක් නොලැබෙන බව අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය මෙනවිය දැඩි ලෙස අවධාරණය කළාය. මාතර දිවිනුර ප්‍රදේශයේ පැවති කාන්තා හමුවක් අමතමින් ඇය කියා සිටියේ, විදේශගතව සිටින අපරාධකරුවන් පවා මෙරටට ගෙනවිත් නීතිය ක්‍රියාත්මක කිරීමට රජය පසුබ නොවන බවයි.\n\nමත්ද්‍රව්‍ය උවදුර මැඩලීම සඳහා නීතිය ක්‍රියාත්මක කිරීම, පුනරුත්ථාපනය සහ වැළැක්වීම යන ප්‍රධාන ස්ථම්භ තුනක් මත පදනම් වූ ‘Ratama Ekata’ ජාතික වැඩපිළිවෙළ ක්‍රියාත්මක කර ඇති බව අගමැතිවරිය පෙන්වා දුන්නාය. විශේෂයෙන්ම පාසල් දරුවන් මත් උගුලෙන් බේරා ගැනීම සඳහා අධ්‍යාපන ප්‍රතිසංස්කරණ මඟින් ප්‍රායෝගික කුසලතා සහ වෘත්තීය අධ්‍යාපනය පුළුල් කිරීමට රජය පියවර ගනිමින් සිටී.\n\nරටක සැබෑ සංවර්ධනය මැනිය යුත්තේ මහාමාර්ග හෝ දැවැන්ත කුළුණු මත නොව, පුරවැසියන්ගේ ආරක්ෂාව සහ සතුට මත බව අගමැතිවරිය වැඩිදුරටත් සඳහන් කළාය.",
-      "caption": "රට තුළ ක්‍රියාත්මක වන මත්ද්‍රව්‍ය ජාවාරම් සහ සංවිධානාත්මක අපරාධ ජාලයන් සඳහා වර්තමාන රජය යටතේ කිසිදු දේශපාලන ආරක්ෂාවක් නොලැබෙන බව අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය මෙනවිය දැඩි ලෙස අවධාරණය කළාය. මාතර දිවිනුර ප්‍රදේශයේ පැවති කාන්තා හමුවක් අමතමින් ඇය කියා සිටියේ, විදේශගතව සිටින අපරාධකරුවන් පවා මෙරටට ගෙනවිත් නීතිය ක්‍රියාත්මක කිරීමට රජය පසුබ නොවන බවයි.\n\nමත්ද්‍රව්‍ය උවදුර මැඩලීම සඳහා නීතිය ක්‍රියාත්මක කිරීම, පුනරුත්ථාපනය සහ වැළැක්වීම යන ප්‍රධාන ස්ථම්භ තුනක් මත පදනම් වූ ‘Ratama Ekata’ ජාතික වැඩපිළිවෙළ ක්‍රියාත්මක කර ඇති බව අගමැතිවරිය පෙන්වා දුන්නාය. විශේෂයෙන්ම පාසල් දරුවන් මත් උගුලෙන් බේරා ගැනීම සඳහා අධ්‍යාපන ප්‍රතිසංස්කරණ මඟින් ප්‍රායෝගික කුසලතා සහ වෘත්තීය අධ්‍යාපනය පුළුල් කිරීමට රජය පියවර ගනිමින් සිටී.\n\nරටක සැබෑ සංවර්ධනය මැනිය යුත්තේ මහාමාර්ග හෝ දැවැන්ත කුළුණු මත නොව, පුරවැසියන්ගේ ආරක්ෂාව සහ සතුට මත බව අගමැතිවරිය වැඩිදුරටත් සඳහන් කළාය.\n\n#HariniAmarasuriya #SriLankaPolitics #AntiDrugCampaign #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://www.newswire.lk/wp-content/uploads/2026/12/IMG-20261227-WA0076.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bilateral_Meeting_Between_Muhammad_Yunus_and_Harini_Amarasuriya_at_6th_BIMSTEC_Summit_in_Bangkok_2025-04-04_%28PID-0002648%29.jpg/1280px-Bilateral_Meeting_Between_Muhammad_Yunus_and_Harini_Amarasuriya_at_6th_BIMSTEC_Summit_in_Bangkok_2025-04-04_%28PID-0002648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://upload.wikimedia.org/wikipedia/commons/b/b8/EU_Ambassador_Carmen_Moreno_visits_Sri_Lanka_PM_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-      ],
-      "person_query": "Harini Amarasuriya",
-      "topic_query": "Sri Lanka Prime Minister",
-      "unsplash_query": "sri lanka police law",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "මත්ද්‍රව්‍ය උවදුරින් පීඩාවට පත් පවුල්වල සහ දරුවන්ගේ අනාගතය සුරක්ෂිත කිරීම පිළිබඳ දැඩි සමාජ අවධානයක් යොමු කළ යුතු මාතෘකාවකි.",
-      "draft_id": "3bb358e4",
-      "created_at": "2026-12-27T19:32:28.030524+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 2959,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACC49rMRp1T3m2T7uvZAZ8tUg8SllqfQACYxhrG_EtiFUFdOvr7mWFNgEAAwIAA3cAAz0E",
-      "text_message_id": 2960
-    },
     "226385f4": {
       "page": "voj",
       "title": "100 arrested, 31 police injured in Israel's anti-government riots",
@@ -1607,6 +1553,60 @@
       "photo_message_id": 3117,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDC1rMoRW3GxmhjfxJEHWYBw5FzVyAAMBFWsbOaGYVcl3CUqg0K5LAQADAgADdwADPQQ",
       "text_message_id": 3118
+    },
+    "d7fd978b": {
+      "page": "voj",
+      "title": "Sri Lanka’s exports to India surpass US$ 1 billion",
+      "summary": "Sri Lanka’s merchandise exports to India surpassed US$ 1 billion during the first 11 months of 2026, recording a Continue Reading The post Sri Lanka’s exports to India surpass US$ 1 billion appeared first on Newswire .",
+      "source_name": "NewsWire (Local)",
+      "category": "business",
+      "color_preset": "business",
+      "card_headline": "ඉන්දියාවට කළ ශ්‍රී ලංකාවේ අපනයන ආදායම **ඇමරිකන් ඩොලර් බිලියනය ඉක්මවයි**",
+      "facebook_post": "ශ්‍රී ලංකාවේ සිට ඉන්දියාවට සිදු කරන ලද භාණ්ඩ අපනයන ආදායම 2026 වසරේ මුල් මාස 11 තුළ ඇමරිකන් ඩොලර් බිලියනයක සීමාව ඉක්මවා ගොස් ඇති බව ශ්‍රී ලංකා අපනයන සංවර්ධන මණ්ඩලය (EDB) පවසයි.\n\nඒ අනුව, 2025 වසරේ අදාළ කාල සීමාව තුළ ඇමරිකන් ඩොලර් මිලියන 955.32ක් ලෙස සටහන් වූ අපනයන ආදායම, 2026 ජනවාරි සිට නොවැම්බර් දක්වා කාලය තුළ 12.48%ක වර්ධනයක් පෙන්නුම් කරමින් ඇමරිකන් ඩොලර් මිලියන 1,074.52ක් දක්වා ඉහළ ගොස් තිබේ. මෙහිදී විදුලි හා ඉලෙක්ට්‍රොනික නිෂ්පාදන අපනයනවල කැපී පෙනෙන වර්ධනයක් දක්නට ලැබුණු අතර, ඉන්දියාව මෙරට දෙවන විශාලතම අපනයන ගමනාන්තය ලෙස සිය ස්ථානය තවදුරටත් රඳවාගෙන ඇත.",
+      "caption": "ශ්‍රී ලංකාවේ සිට ඉන්දියාවට සිදු කරන ලද භාණ්ඩ අපනයන ආදායම 2026 වසරේ මුල් මාස 11 තුළ ඇමරිකන් ඩොලර් බිලියනයක සීමාව ඉක්මවා ගොස් ඇති බව ශ්‍රී ලංකා අපනයන සංවර්ධන මණ්ඩලය (EDB) පවසයි.\n\nඒ අනුව, 2025 වසරේ අදාළ කාල සීමාව තුළ ඇමරිකන් ඩොලර් මිලියන 955.32ක් ලෙස සටහන් වූ අපනයන ආදායම, 2026 ජනවාරි සිට නොවැම්බර් දක්වා කාලය තුළ 12.48%ක වර්ධනයක් පෙන්නුම් කරමින් ඇමරිකන් ඩොලර් මිලියන 1,074.52ක් දක්වා ඉහළ ගොස් තිබේ. මෙහිදී විදුලි හා ඉලෙක්ට්‍රොනික නිෂ්පාදන අපනයනවල කැපී පෙනෙන වර්ධනයක් දක්නට ලැබුණු අතර, ඉන්දියාව මෙරට දෙවන විශාලතම අපනයන ගමනාන්තය ලෙස සිය ස්ථානය තවදුරටත් රඳවාගෙන ඇත.\n\n#SriLankaExports #IndiaTrade #BusinessLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg/1280px-Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tea_plantation_Haputale.jpg/1280px-Tea_plantation_Haputale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ceylon_Pettiagalla_Tea.jpg/1280px-Ceylon_Pettiagalla_Tea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Export Development Board",
+      "unsplash_query": "cargo port containers",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "d7fd978b",
+      "created_at": "2026-12-28T21:31:32.930246+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 3119,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDC9rMofguC8_jLY7O69OuUa4zefgVAACBRVrGzmhmFVLfRukb_NQhAEAAwIAA3cAAz0E",
+      "text_message_id": 3120
+    },
+    "e01f4bfe": {
+      "page": "voj",
+      "title": "Sri Lanka govt approves ADB loan for digital economy projects, spectrum management system",
+      "summary": "Sri Lanka govt approves ADB loan for digital economy projects, spectrum management system Telecompaper",
+      "source_name": "Telecompaper",
+      "category": "tech",
+      "color_preset": "tech",
+      "card_headline": "ඩිජිටල් ආර්ථික ව්‍යාපෘති සඳහා ADB ණය මුදලක්: කැබිනට් මණ්ඩල **තිය හිමිවේ**",
+      "facebook_post": "රටේ ඩිජිටල් පරිවර්තනය වේගවත් කිරීම අරමුණු කරගනිමින්, ආසියානු සංවර්ධන බැංකුවේ (ADB) මූල්‍ය ආධාර යටතේ ක්‍රියාත්මක වන ඩිජිටල් ආර්ථික ව්‍යාපෘති සහ නවීන Spectrum Management System (විද්‍යුත් චුම්භක වර්ණාවලි කළමනාකරණ පද්ධතිය) ස්ථාපිත කිරීම සඳහා රජයේ අනුමැතිය හිමිව තිබේ. මෙම ව්‍යාපෘතිය හරහා මෙරට විදුලි සංදේශ අංශයේ තාක්ෂණික දියුණුවට මෙන්ම රාජ්‍ය සේවා ඩිජිටල්කරණයට දැවැන්ත රුකුලක් ලැබෙනු ඇතැයි අපේක්ෂා කෙරේ. තිරසාර ආර්ථික සංවර්ධනයක් උදෙසා තාක්ෂණික යටිතල පහසුකම් නවීකරණය කිරීම කාලීන අවශ්‍යතාවක් වී ඇති මොහොතක, මෙම ණය ආධාරය නිසි අයුරින් කළමනාකරණය කරගැනීම රටේ අනාගත ඩිජිටල් අනාගතයට තීරණාත්මක වනු ඇත.",
+      "caption": "රටේ ඩිජිටල් පරිවර්තනය වේගවත් කිරීම අරමුණු කරගනිමින්, ආසියානු සංවර්ධන බැංකුවේ (ADB) මූල්‍ය ආධාර යටතේ ක්‍රියාත්මක වන ඩිජිටල් ආර්ථික ව්‍යාපෘති සහ නවීන Spectrum Management System (විද්‍යුත් චුම්භක වර්ණාවලි කළමනාකරණ පද්ධතිය) ස්ථාපිත කිරීම සඳහා රජයේ අනුමැතිය හිමිව තිබේ. මෙම ව්‍යාපෘතිය හරහා මෙරට විදුලි සංදේශ අංශයේ තාක්ෂණික දියුණුවට මෙන්ම රාජ්‍ය සේවා ඩිජිටල්කරණයට දැවැන්ත රුකුලක් ලැබෙනු ඇතැයි අපේක්ෂා කෙරේ. තිරසාර ආර්ථික සංවර්ධනයක් උදෙසා තාක්ෂණික යටිතල පහසුකම් නවීකරණය කිරීම කාලීන අවශ්‍යතාවක් වී ඇති මොහොතක, මෙම ණය ආධාරය නිසි අයුරින් කළමනාකරණය කරගැනීම රටේ අනාගත ඩිජිටල් අනාගතයට තීරණාත්මක වනු ඇත.\n\n#DigitalEconomy #ADB #SriLankaTech #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Polling_divisions_of_Sri_Lanka.svg/1280px-Polling_divisions_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://pixabay.com/get/gb3fcad05bb98ced0d2b2d3adf6330f5df92052805d6e32a1a976ef7c45198a1d34c716364afb14bf7b1d59b13092828e29a131a90b736c2a71e8b96afb96d4ad_1280.jpg",
+        "https://pixabay.com/get/gc070cca9a102c8a1bc3529bf9d49a00bd4178bf6b507800306071059c69f155cb0eb4a14d093de97d0e6b9c91027b945752d59a72664a4f629dc1b32a93edc15_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka technology digital economy",
+      "unsplash_query": "digital technology server room",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "e01f4bfe",
+      "created_at": "2026-12-28T21:31:54.347828+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 3121,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDDFrMof03Problumtf4NSbC9q7ho2QACBhVrGzmhmFXtGXj8yiROvQEAAwIAA3cAAz0E",
+      "text_message_id": 3122
     }
   }
 }

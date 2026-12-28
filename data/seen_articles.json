@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dcdf9b671f87418f",
-      "url": "http://island.lk/sri-lanka-clinch-historic-asian-under-19-rugby-title",
-      "title": "Sri Lanka clinch historic Asian Under-19 rugby title",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:19:55.851691+05:30",
-      "card_headline": "හොංකොං පරදා ආසියානු යොවුන් රගර් ශූරතාව දිනූ ශ්‍රී ලංකා කණ්ඩායම ඉතිහාසයක් ලියයි"
-    },
-    {
-      "url_hash": "a1f25ca406a7b9ae",
-      "url": "https://dailynews.lk/2026/12/21/breaking-news/1058447/navy-seizes-narcotics-worth-rs-121-bn-in-a-year",
-      "title": "Navy seizes narcotics worth Rs. 121 Bn in a year",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-21T08:20:08.795736+05:30",
-      "card_headline": "ජාතික මෙහෙයුමකින් රුපියල් බිලියන 121ක මත්ද්‍රව්‍ය නාවික හමුදාව අත්අඩංගුවට ගනී"
-    },
-    {
       "url_hash": "89bd6989c43594d7",
       "url": "https://dailynews.lk/2026/12/21/breaking-news/1058441/sajith-urges-return-of-school-midday-meals",
       "title": "Sajith urges return of school midday meals",
@@ -11007,6 +10991,22 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T21:16:31.500675+05:30",
       "card_headline": "පසුගිය සතියේදී වන අලි මරණ 7ක් සහ මිනිස් මරණ 2ක් වාර්තා වෙයි"
+    },
+    {
+      "url_hash": "22b3da0035f26d29",
+      "url": "https://www.newswire.lk/2026/12/28/sri-lankas-exports-to-india-surpass-us-1-billion",
+      "title": "Sri Lanka’s exports to India surpass US$ 1 billion",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-28T21:31:37.510764+05:30",
+      "card_headline": "ඉන්දියාවට කළ ශ්‍රී ලංකාවේ අපනයන ආදායම ඇමරිකන් ඩොලර් බිලියනය ඉක්මවයි"
+    },
+    {
+      "url_hash": "7985eecfda092021",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1J5WmpwQzNMb0dKUUdBdVNCd2NhaE5PSUlsQ3BGWXJFRFFqTWp4TGg2NTZJTnF4Q2d1ZWZIb3JERGJCSmNxcnBGdldGcTI2cUJFd2NrS2ZjNEZXUEl0elBERlk2ZXlPQUJhX2RTaWFBdW5MSWp2OE9SUF8yblFNWWd6X3hxUHpUV0wyS1Jxbk5wZDJXX2I3RnVRTmJodnNNQ2hUMnZOTDBGdFdyQU50UjEwaEpaOWQ0SndjaW5QVnlUYWt5M2J0QV9QNA",
+      "title": "Sri Lanka govt approves ADB loan for digital economy projects, spectrum management system",
+      "source_name": "Telecompaper",
+      "seen_at": "2026-12-28T21:31:58.330417+05:30",
+      "card_headline": "ඩිජිටල් ආර්ථික ව්‍යාපෘති සඳහා ADB ණය මුදලක්: කැබිනට් මණ්ඩල තිය හිමිවේ"
     }
   ]
 }
