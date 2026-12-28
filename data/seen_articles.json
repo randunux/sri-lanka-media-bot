@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "37bc0bbeceb33175",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaelY1NlgxemlhUlZLSWl4RUwzb2V0Sm8xNWRvVnlzN3RYUHltdGR4NmdIUTZKQzJRMGtWSHlLeVNMOTFXWDZF",
-      "title": "SLAF conducts ninth phase of aerial seed-dropping project to enhance forest cover",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-20T15:01:22.525086+05:30"
-    },
-    {
       "url_hash": "ac23df962f173a5f",
       "url": "https://www.newswire.lk/business/nsbm-green-university-pioneers-sri-lankas-first-community-based-air-quality-citizen-observatory",
       "title": "NSBM Green University Pioneers Sri Lanka’s First Community-Based Air Quality Citizen Observatory",
@@ -11010,6 +11003,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-28T09:46:27.785824+05:30",
       "card_headline": "ගෑස් බෙදාහැරීම සාමාන්‍ය පරිදි ඇරඹේ: නත්තල් දිනවලදීත් ගෑස් තොග අඛණ්ඩව සැපයූ බව සභාපති කියයි"
+    },
+    {
+      "url_hash": "f5e2a43b29b1824c",
+      "url": "https://hiru.lk/TbVDK6",
+      "title": "ෂෙයික් හසීනා ඝාතනය කිරීමේ සැලසුමක් ගැන අනාවරණයක් - ඉන්දියාවේදී තිදෙනෙකු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-28T10:03:14.730752+05:30",
+      "card_headline": "ෂෙයික් හසීනා ඝාතන කුමන්ත්‍රණයක් හෙළිවෙයි: සැකකරුවන් 3ක් ඉන්දියාවේදී අත්අඩංගුවට"
     }
   ]
 }
