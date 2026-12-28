@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "55feff31651a9a6a",
-      "url": "http://island.lk/why-constitutional-supremacy-and-public-ownership-matter-for-sri-lankas-future",
-      "title": "Why constitutional supremacy and public ownership matter for Sri Lanka’s future",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-21T08:16:26.840340+05:30"
-    },
-    {
       "url_hash": "13590037895b5356",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1F1R1JMdkdoT1ZFSzJLNjk2cDZRRnltVzlINmdILXp6UUFhU3p3SUctQ1Bka3VlVnBpZ3VISVBSV3g1Vm1BNFM2emZCYUhSOEFVaEtoVHB6M2VjSWZoNmFlX2N3UnlES1hBUHMySHBMbFRpVlRpOS1LcHVVd1hYXzRibkFDMm1rOEVuTjhscnBHRkRteEczdFl0UlhubFgyX3BveThVcnlSYkFnNVE",
       "title": "British military vessel Lyme Bay leaves Sri Lanka after Colombo port call",
@@ -11005,6 +10998,13 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-28T20:21:26.722508+05:30",
       "card_headline": "Exercise Diyakawa XII ඒකාබද්ධ හමුදා අභ්‍යාසය ජනවාරි 04 සිට 19 දක්වා පැවැත්වෙයි"
+    },
+    {
+      "url_hash": "9e33bfe9b7be21de",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9udTRDd2FBRmlpanRLdEYxV3dscFlUYjdYT2N6cUhGcldFNmRrZjdsTHFtM3ZqbTB2MGxuc0FNUnc1ZXhXYXZB",
+      "title": "Kandy, Havelocks and CR advance in Clifford Cup Knockout Tournament",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-28T20:30:57.139389+05:30"
     }
   ]
 }
