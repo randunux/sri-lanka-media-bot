@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5c701a5625edddb6",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NR3BuN29hRlp0WjJQRkNSUFhYdUMydE9lOEVpZzd0TldfVEEtMzVKYW9LMkpZT2NtLTdlLTNXbExldUplUXlB",
-      "title": "Myanmar sentences 18 Thai nationals to 27 years in prison over scams",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T18:31:05.481259+05:30"
-    },
-    {
-      "url_hash": "54f11b6c686d5cbd",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOamFhMjZuYUQta3VFMzdHUng5dlpQY2hGNVhQdklDOERHX1hnTnpTUjNRdlpMck5jY0c2cVdld19qbzRkUEdmVUdHay1RYmlNaXQxeU1icmRaU3k2ZmNWSUZ2a3BMWW9vanBaTEk3VTFjeEc4M044eHVUOWV1d1dNdjkxMTBRam5MazM5d2hfQV95bFlOWVJmX0tJSVVQUjdoaXpab0VR0gGrAUFVX3lxTE03ZnBjdExTdEhsRVVEQ0ZNeTJlS2d6aFpFaDE0MWFJSU9TN2QzVGs0Z1NJcnZBZjcydmVOOUZfbm9JaVg5VUktNmRfZnZvTHZxUGlxcTBiNzBRVVJfWXZCWEVsckVPQlA2elJLOE5YQ3FYTXdKYkVQQkxtQWMtNG50eVAzQXU3dE5Ld0dJa0o2MXRZMGFuZXF3QlRpZDJzYUJqTndydXEySDdSTQ",
-      "title": "Colombo calling: Shweta Kapur takes 431-88 to Sri Lanka",
-      "source_name": "Lifestyle Asia Hong Kong",
-      "seen_at": "2026-12-21T18:31:05.498588+05:30"
-    },
-    {
-      "url_hash": "3f269e27a17fcffa",
-      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T18:31:05.518206+05:30"
-    },
-    {
       "url_hash": "94deb87d46efdb55",
       "url": "https://hiru.lk/MP4gzc",
       "title": "මෙරට උද්ධමනය යළිත් ඉහළ යයි – නොවැම්බරයේදී 9.8%යි",
@@ -11008,6 +10987,29 @@
       "title": "Cyberspace will never be independent",
       "source_name": "The Sunday Times, Sri Lanka",
       "seen_at": "2026-12-29T14:33:06.148732+05:30"
+    },
+    {
+      "url_hash": "34e16ed7ad153d13",
+      "url": "https://hiru.lk/Y3yZW4",
+      "title": "සුගතදාස ක්‍රීඩාංගණයේ පාපන්දු තරගයකින් පසු ගැටුමක් – විනය පියවර ගැනීමට තීරණයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T15:01:24.122717+05:30"
+    },
+    {
+      "url_hash": "8a9365215ea5d7cc",
+      "url": "https://www.newswire.lk/2026/12/29/2026-a-l-results-re-scrutiny-how-to-apply-online",
+      "title": "2026 A/L results re-scrutiny: How to apply online",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T15:04:07.751195+05:30",
+      "card_headline": "2026 A/L විභාගයේ ප්‍රතිඵල නැවත සමීක්ෂණ අයදුම්පත් කැඳවීම අදින් ඇරඹෙයි"
+    },
+    {
+      "url_hash": "417099e41489d425",
+      "url": "https://www.lankabusinessonline.com/2026/12/29/minister-of-public-security-and-parliamentary-affairs-of-sri-lanka-undertakes-an-official-visit-to-pakistan",
+      "title": "Minister of Public Security and Parliamentary Affairs of Sri Lanka Undertakes an Official Visit to Pakistan",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-29T15:05:32.183457+05:30",
+      "card_headline": "පාකිස්තාන නායකයන් හමුවූ ඇමති ආනන්ද විජේපාල ද්විපාර්ශ්වික ආරක්ෂක සහයෝගීතාව ශක්තිමත් කරයි"
     }
   ]
 }
