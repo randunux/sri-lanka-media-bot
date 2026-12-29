@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e924be0399217630",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbGktZUVZcXJVWUp0STVTSHJMdzFRSzAxTjRQSElTUmkwNTZ2NFVEYkNvdjhvYVdXTXp3dzBoT3dWYTBWMnJPX2dycHJxd3BySVk3anp6bVc5NXM2UWlTdll2NjZheGdrcmh3S0Naa3lZVHdRZ2M3a0JFT0RoZFpRa3NkTENXYU5EWDk4",
-      "title": "The making of an idyllic retreat",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-21T18:00:50.200269+05:30"
-    },
-    {
-      "url_hash": "34b998e5a4c29218",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko",
-      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T18:00:50.214534+05:30"
-    },
-    {
       "url_hash": "bee00986268b9b83",
       "url": "https://hiru.lk/pdB3PH",
       "title": "අධිවේගී මාර්ග ETC සේවාව කඩවත අන්තර් හුවමාරුව දක්වා පුළුල් කෙරේ",
@@ -11007,6 +10993,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T14:01:19.253178+05:30",
       "card_headline": "දිස්ත්‍රික් 19කට තද වැසි සහ අකුණු පිළිබඳ Amber අනතුරු ඇඟවීමක්"
+    },
+    {
+      "url_hash": "82dacb41c706852c",
+      "url": "https://hiru.lk/c8zNza",
+      "title": "ගුවන් සේවක වර්ජනය නිසා ශ්‍රී ලන්කන් ගුවන් ගමන්වලටත් බාධා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T14:19:00.746964+05:30"
+    },
+    {
+      "url_hash": "d25de47f9808c685",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0ROLVVoNHA1cTY5cURQbG5BOFRVeGN0NDVwU3M0d0tqQ3phYnpOcEhHOE4xZXJXV2RqNE9ENnRpVnlaZ2JhU1pmQl9IdnlVX01sUHQ2X3ZfSnVEMVBqU2oyLVNUR0FQZVFRcUZBcnJMSVNuVFU2ZTk5YzhyQ0U5ZzFKbi1fbnRhN3gzTTVrU3piYUlZSnZTb0t3N0xoMlJSeFE",
+      "title": "Sri Lanka presses on with diaspora voting despite unresolved hurdles",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-29T14:20:07.638953+05:30",
+      "card_headline": "විසඳිය යුතු ගැටලු රැසක් මැද ඩයස්පෝරා ඡන්ද ක්‍රමය ක්‍රියාත්මක කිරීමට රජයේ අවධානය"
     }
   ]
 }
