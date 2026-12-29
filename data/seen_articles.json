@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e3ffeb414f484ed0",
-      "url": "http://island.lk/sudan-gold-mine-collapse-kills-at-least-30-people",
-      "title": "Sudan gold mine collapse kills at least 30 people",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-22T02:00:47.277116+05:30"
-    },
-    {
-      "url_hash": "35f6bc72b96fc69f",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONnVkcVdZbXZQZWdFMmlERC16NVRiazRlc2NVVEhlQUJobFlfUVdUcFZYOHVoQTBxNXYwXzZWdXZrRU1NZUU5UnZlbEQ5RmFCdTJCaE1qU1Z2QnhFVEtoNXdaRHBnU2pOMkljTFd6UVpUVzRCVjhZeFBBSU5CTVd0NU5NR1I4bU9JbTUyMVhfTXhTaWw2X3FhVWY4R2ZGU200TmxVX0hrNUVuU2U3V0l5YTNCRWg",
-      "title": "Strengthening export readiness of women-led businesses in Northern Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T02:00:47.289053+05:30"
-    },
-    {
-      "url_hash": "30e03f0cae0abe97",
-      "url": "https://www.cricinfo.com/ci/content/story/1567068.html",
-      "title": "India look to restore normalcy as Sri Lanka eye milestone win",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-22T02:00:47.300759+05:30"
-    },
-    {
-      "url_hash": "aba7081814afbbf5",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T02:00:47.312668+05:30"
-    },
-    {
       "url_hash": "8e6c1d736a39dc78",
       "url": "https://hiru.lk/0yKqz6",
       "title": "එලොව ගිහින් මෙලොව එන්න හිතෙන ගාස්තු! - මරණයේ බර දරාගත නොහැකිව ජනතාව අසීරුවේ",
@@ -11012,6 +10984,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T18:16:36.631494+05:30",
       "card_headline": "ලුනුගම්වෙහෙර උද්‍යානයට රැගෙන ගිය අන්ධ ඇතා රාණී මරණයට පත්වෙයි"
+    },
+    {
+      "url_hash": "752e51bc5155d0c7",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MM0RLRnBfX3JBdlRzSFpNaVFTalVvWFAxLWpMT2xCQXpXcXQyM01MVW4yNXdPbmJHUUY5cVZMWXpDeXh1dVI0",
+      "title": "Air Force Commander makes farewell call on Navy Commander",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T18:46:16.654185+05:30"
+    },
+    {
+      "url_hash": "0c05d1f75bf66923",
+      "url": "https://www.newswire.lk/2026/12/29/underworld-figure-badovita-asanka-arrested-in-dubai-reports",
+      "title": "Underworld figure ‘Badovita Asanka’ arrested in Dubai: Reports",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T18:46:16.667354+05:30"
+    },
+    {
+      "url_hash": "a4c3b384bfed8eb6",
+      "url": "https://www.newswire.lk/2026/12/29/president-warns-of-strict-action-against-police-officers-involved-in-drug-trafficking",
+      "title": "President warns of strict action against police officers involved in drug trafficking",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T18:46:32.942019+05:30",
+      "card_headline": "මත්ද්‍රව්‍ය ජාවාරමට සම්බන්ධ පොලිස් නිලධාරීන්ට දැඩි නීතිමය ක්‍රියාමාර්ග ගන්නා බව ජනපති කියයි"
+    },
+    {
+      "url_hash": "dc4a6c6ac01c2b90",
+      "url": "https://hiru.lk/1jCAS4",
+      "title": "වේ ගඟේ දිය නෑ එකම පවුලේ සොහොයුරන් දෙදෙනෙකු ඇතුළු තිදෙනෙක් දියේ ගිලී මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T18:47:29.942404+05:30",
+      "card_headline": "වේ ගඟේ දිය නෑ එකම පවුලේ සොහොයුරන් දෙදෙනෙකු ඇතුළු තිදෙනෙක් දියේ ගිලී මරුට"
     }
   ]
 }
