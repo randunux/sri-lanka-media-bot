@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "668cb59dd05d198f",
-      "url": "https://www.newswire.lk/2026/12/21/over-54000-indian-tourists-visit-sri-lanka-in-first-20-days-of-december",
-      "title": "Over 54,000 Indian tourists visit Sri Lanka in first 20 days of December",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T21:47:06.956983+05:30",
-      "card_headline": "දෙසැම්බර් මුල් දින 20 තුළ ඉන්දීය සංචාරකයින් 54,308ක් මෙරටට පැමිණෙයි"
-    },
-    {
-      "url_hash": "11cfef1a3af9e184",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtcXUzbFBxaXlNX2pqZi1JZzY2X1U3LTNUOFVZa0hYMFFRYkVBU0dLcldVa1JMU2N2dHR6UC1IbWRxbjRfS00w",
-      "title": "FM Vijitha Herath meets Rwanda’s ICT Minister during official visit",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T22:31:55.792071+05:30",
-      "card_headline": "විදේශ අමාත්‍ය විජිත හේරත් සහ රුන්ඩා ICT අමාත්‍යවරයා අතර නිල හමුවක්"
-    },
-    {
-      "url_hash": "2fb339f5a24f9229",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T22:32:12.026427+05:30",
-      "card_headline": "අමෙරිකානු හමුදා අත්අඩංගුවට ගැනීම වැළැක්වීමට ආරක්ෂක සැලසුම් කළ බව ග්‍රීන්ලන්ත අගමැති හෙළිකරයි"
-    },
-    {
       "url_hash": "5e93bd0051ac06c5",
       "url": "https://hiru.lk/2XDrSb",
       "title": "පුනරුත්ථාපනය ලබන තරුණයින් හමුවීමට ජනපති පැල්මඩුල්ලට",
@@ -11011,6 +10987,29 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T17:31:51.403510+05:30",
       "card_headline": "ශතවර්ෂ ගණනාවකට පසු යාපනය කුඩුවට 1648 ඓතිහාසික සීුව යළිත් ස්ථාපිත කෙරේ"
+    },
+    {
+      "url_hash": "cb6a894670332b29",
+      "url": "https://www.cricinfo.com/ci/content/story/1567933.html",
+      "title": "Kusal looks to 'create new players and a new team' ahead of T20Is against India",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-29T17:45:53.960269+05:30"
+    },
+    {
+      "url_hash": "2d0ee47a66ce3cf7",
+      "url": "https://hiru.lk/dR3vsX",
+      "title": "බැස්ටියන් මාවතේ මෙහෙයුමකින් මත් රියැදුරන් 37ක් කොටුවෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T17:46:05.977155+05:30",
+      "card_headline": "කොළඹ බැස්ටියන් මාවතේ විශේෂ මෙහෙයුමකින් මත් රියැදුරන් 37ක් පොලිස් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "90099fddc912fa14",
+      "url": "https://hiru.lk/3hbrzF",
+      "title": "අස්වැසුම දෙවැනි නාමලේඛනය ප්‍රසිද්ධ කෙරේ - පවුල් 138,303කට සුදුසුකම්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T17:46:18.095936+05:30",
+      "card_headline": "අස්වැසුම දෙවැනි නාමලේඛනය එළිදක්වයි: නව පවුල් 138,303කට සුදුසුකම් හිමිවේ"
     }
   ]
 }
