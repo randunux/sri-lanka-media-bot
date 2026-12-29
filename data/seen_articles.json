@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8e6c1d736a39dc78",
-      "url": "https://hiru.lk/0yKqz6",
-      "title": "එලොව ගිහින් මෙලොව එන්න හිතෙන ගාස්තු! - මරණයේ බර දරාගත නොහැකිව ජනතාව අසීරුවේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T02:00:47.325735+05:30"
-    },
-    {
-      "url_hash": "48c4a708bbb0d11b",
-      "url": "https://dailynews.lk/2026/12/22/sports/1058613/sl-out-to-end-17-year-t-20-series-victory-drought-in-india",
-      "title": "SL out to end 17-year T-20 Series victory drought in India",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T02:00:47.338866+05:30"
-    },
-    {
       "url_hash": "4225acd89ed0be56",
       "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
       "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
@@ -11014,6 +11000,22 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-29T18:47:29.942404+05:30",
       "card_headline": "වේ ගඟේ දිය නෑ එකම පවුලේ සොහොයුරන් දෙදෙනෙකු ඇතුළු තිදෙනෙක් දියේ ගිලී මරුට"
+    },
+    {
+      "url_hash": "e0c4e1f38b9b4529",
+      "url": "https://www.newswire.lk/2026/12/29/customs-seizes-8-5-million-foreign-cigarettes-concealed-in-cleaning-products",
+      "title": "Customs seizes 8.5 million foreign cigarettes concealed in cleaning products",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T19:01:13.705204+05:30",
+      "card_headline": "කටුනායකට ගෙන ආ විදේශීය සිගරට් මිලියන 8.5ක් රේගු භාරයට"
+    },
+    {
+      "url_hash": "b539e2961d007825",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGVlTXR4c19DR1h3dEQ3TldJb2tCSjJHRDhNUWFIbWRUVlVKdXgwZ1gxamN5QTB5Q2FaZEZacUNwclFZWDcteUxRSkZCdE9pWjdDRzRSeUZOSFEyY0tBN1hCT296U25RaWZhTGR6emZZUXR5RXM1aFdpZnJSSWplRmJCOFBwd2d5TnhneHNqQVhzZ09X",
+      "title": "Manusha's overseas travel ban temporarily lifted",
+      "source_name": "Sri Lanka Mirror",
+      "seen_at": "2026-12-29T19:01:32.199312+05:30",
+      "card_headline": "විදෙස් ගමන් තහනම තාවකාලිකව ඉවත් කරයි: මනුෂ්‍ය නානායක්කාරට විදේශගත වීමට අධිකරණයෙන් අවසර"
     }
   ]
 }
