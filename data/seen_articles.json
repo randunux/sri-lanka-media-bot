@@ -1,92 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4f47519e21c605de",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11dkJEQ1NQR2VyNm42bzI3RE9oVkhvYWVQazFSUTdlOVNJWGVmTUVFS3c4QXFoaWN4Nzg2MENEdXNDSk42LTN6aFlWemZjZw",
-      "title": "Cooler climes all over Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T09:16:01.467299+05:30"
-    },
-    {
-      "url_hash": "2ed893f8fd79d91a",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T09:16:01.481816+05:30"
-    },
-    {
-      "url_hash": "268de0a8e174c5fa",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2MUhTRndKbHZ2dHRGek1Za0lrMnBjQW84bnpJWmEyTGd1VDJfVzVBa3FIWktweXFFdDE2X2dUYlk0cFFZZmZV",
-      "title": "Veterans’ service does not end with retirement: Navy Commander",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T09:16:01.496279+05:30"
-    },
-    {
-      "url_hash": "440ab19cc45ad6fb",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T09:16:01.517053+05:30"
-    },
-    {
-      "url_hash": "743f98ac6bb78e1b",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T09:16:01.531483+05:30"
-    },
-    {
-      "url_hash": "33e004ebbf1cc152",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
-      "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T09:16:01.550601+05:30"
-    },
-    {
-      "url_hash": "d86efac8a6097b03",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T09:16:01.565590+05:30"
-    },
-    {
-      "url_hash": "e45ea491fd5f8eda",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T09:16:01.620146+05:30"
-    },
-    {
-      "url_hash": "fe205cfc068569a4",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T09:16:01.634943+05:30"
-    },
-    {
-      "url_hash": "dbe887604b85ea3c",
-      "url": "https://www.newswire.lk/2026/12/21/sri-lankan-singer-reported-missing-in-israel-found-by-police",
-      "title": "Sri Lankan singer reported missing in Israel found by Police",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T09:16:17.716368+05:30",
-      "card_headline": "ඊශ්‍රායලයේදී අතුරුදන් වූ යශිත් Kelambiarachchi සොයා ඊශ්‍රායල පොලිසිය සමත් වෙයි"
-    },
-    {
-      "url_hash": "e856120011f3de34",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92cm9GU3V2WWVGSjJqNU5nQXE4di11RFJwWU1KTFcyVnd2cnpiNXo0MlFZU3VKQlVmc0NsWVJyUXZvdEpzaV84",
-      "title": "Parents warned of increased risk of accidents involving children during festive season",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T09:16:31.062003+05:30",
-      "card_headline": "සව සමයේ දරුවන් අනතුරුවලට ලක්වීමේ වැඩි අවදානමක් පවතින බවට දෙමාපියන්ට දැඩි අවවාදයක්"
-    },
-    {
-      "url_hash": "f858a88434dbd6d9",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb1REYkpjRVNQY3VlTmIxaVFVRk5sNURraTZJSDRwUzA4RTl4TG9hZlhsdVRkczAzT080eGhoZG81cDdyTzlxVDJWRWVCZjNKQ1ZwX2ozQ09NY3B1d1hoMTJlZU1zaTBOeUJXeVVXWEdXQUNJUUE5TE45RjZBYmxTb0UxTlVaT0d3cjAtcDJLX21yaHU3ZXJnN3dRT3ZfWGFMMGJ2aXc1ZVIzLW96MEdKOWhiSlo1SmNydDFxVUJ5YTlxa016NGpmMHMtMkxQNzRWanlqdzV3aDdhQzU3alNhZ1R3VmE0cTh1ZnJmMmNDLWNia3ZLanNVWQ",
-      "title": "GCCI, GSEC host High-Level Interaction with Sri Lanka High Commissioner to Explore New Trade and Investment Opportunities",
-      "source_name": "India Shipping News",
-      "seen_at": "2026-12-21T09:30:52.408629+05:30"
-    },
-    {
       "url_hash": "f8d0eb5d3861c22b",
       "url": "https://srilankacricket.lk/2026/12/icc-womens-player-of-the-month-for-november-revealed",
       "title": "ICC Women’s Player of the Month for November revealed",
@@ -10999,6 +10913,96 @@
       "title": "The bridges India must build first",
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-29T05:00:51.083661+05:30"
+    },
+    {
+      "url_hash": "38fdc28cf67dd5a6",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnQTc3b1dtRUczRFN5eTlnMDhxc3I1TzZUYkJpRXgxeWNJbHMtX2lJQWs3X2c0YXhIWGtDbUxiU3lXc1BNYS02V0lCNkc3QzMwS0hpakhGaGl6RFNCNVZzT0NQczVTMWFzZHZqWFdR",
+      "title": "Airforce storms into semis",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T06:01:01.441452+05:30"
+    },
+    {
+      "url_hash": "a2ec2b6aa87e0c74",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-29T06:01:01.456088+05:30"
+    },
+    {
+      "url_hash": "96235610b4dd3776",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV3R6cXhyemJkd0VyVk9XN2t6eDltNDVjV2JiSWc5aGItdTRJNnVKYi1YaG9BQ0EydU9mcUl4enlwVlJ4eG5XTDBUNEVmZFprdk1teFMxMGZKcUw5MnA1a1pwNlVjM1pid2ItZTBMZDdwamc3Q0tUOEQzMHlOeTNjU19ES1F0VnBuNFFKeVh3WTNWYWpDRHktTF8xcnVfUXNiWVVGZkZuaEF0dk1qUDdBQldkSE93bkpDaXR3U3AzTUYyUGVnR0E",
+      "title": "KPMG Sri Lanka veteran and IT expert Priyanka Jayatilake joins Seylan Bank Board",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T06:01:01.484369+05:30"
+    },
+    {
+      "url_hash": "28ff3dc5ce28f6bd",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSTd3RFZrUXRVbXY1YTkxVi1MU0lYUFRnX05CdmFuY3czV2ZsX245TFVBT2xpeGJuQWV3U0x1ZjM1dnpiZWNJZUozTDU3WDRQUlhJLXBXMmpjNG40N0haZmw1NjlLWmhaMnlLcV82eFZDclNwVkJ3MGtSRnFZR2lXYkh2V2xheVNSdGczdTdpc1k1cVdncGlEZ3pndmk0VmxkWUpwUENldFM4WjU2U2IxTFdNRndRUDRIQ0h0bGZXSHdNaHBMX3JoSG5CYTMtbzZlNWlxYW4tQkI3bmIxQWxOMG1pTlZiZ3lZ",
+      "title": "Dilmah’s journey towards lasting impact recognised in Australia by 2026 Sustainability Tracker",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T06:01:01.498703+05:30"
+    },
+    {
+      "url_hash": "2ac5ee70227d09fa",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3loLXpnYU1NWFFYdXhXMm11R04tNEJjZ1lOWXpQMW5IcG5FSDhhMW5NRE5NbnF2S0k4aEEtRFhlQ3RQZW1WdURJdVE4S1oyRXJxNnpkX1pmRHVHTnRET1JTV2llY3hka1R0MHhYRnRIejJjVnFkLVZNM011cndfcmIwdlpsTXdLbTJBYVRKNWduZkxrLS11RFRaamN4OWw5LWx5RHFmTnotLThYYXctVmhMdVUtMWdrelE",
+      "title": "Pan Asia Bank’s Rs. 4 b Basel III debenture issue oversubscribed on opening day",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T06:01:01.512966+05:30"
+    },
+    {
+      "url_hash": "b31a2bf0930b4f98",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVnVzT2J0ZjdPQTRONXNHX0FtWlVCX1g5SVlWaHc3dDk4VV9DdnV3Y1RQUlR6ZnpEX25nRzRHMlFhUWJsS2dGVkNzZFJwekF1ZjJEQ0FLckdPZU4yX0hydWRaR2lEMld0YVdoTHpmVVJqZTVTWUNpOVBaMUZESmZRTmI1bmRjaElXT19sS1QteVJ3LXNNRERUQ0VpMzl2MWhGY204aDFtR0Qxd05Wekh3cVFpcGFvRVJZeDljOW1n",
+      "title": "Nearly 15 international flights cancelled as cabin crew launch strike - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-29T06:01:03.372759+05:30"
+    },
+    {
+      "url_hash": "74bfb6119ddd385e",
+      "url": "https://dailynews.lk/2026/12/29/breaking-news/1059781/sl-risks-losing-international-credibility-if-it-exits-imf-programme-harsha",
+      "title": "SL risks losing international credibility if it exits IMF programme – Harsha",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-29T06:01:26.009856+05:30",
+      "card_headline": "IMF වැඩසටහන අත්හැරියොත් රටේ ජාත්‍යන්තර විශ්වාසය බරපතළ ලෙස බිඳ වැටෙයි"
+    },
+    {
+      "url_hash": "b676492b30310030",
+      "url": "https://dailynews.lk/2026/12/29/business/1059706/sri-lankas-export-earnings-top-us17bn-in-first-11-months-of-2026",
+      "title": "Sri Lanka’s export earnings top US$17bn in first 11 months of 2026",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-29T06:01:34.357761+05:30",
+      "card_headline": "වසරේ මුල් මාස 11 දී අපනයන ආදායම US$ බිලියන 17ක් ඉක්මවා යයි"
+    },
+    {
+      "url_hash": "1dea932287e8be9c",
+      "url": "http://island.lk/march-12-movement-slams-govt-over-bid-to-take-control-of-rtic",
+      "title": "March 12 Movement slams govt. over bid to ‘take control of RTIC’",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T06:01:44.295821+05:30",
+      "card_headline": "තොරතුරු දැනගැනීමේ කොමිසමේ ස්වාධීනත්වයට මාධ්‍ය අමාත්‍යාංශයෙන් බලපෑම් — මාර්තු 12 ව්‍යාපාරයෙන් දැඩි දෝෂදර්ශනයක්"
+    },
+    {
+      "url_hash": "dab909638fe7d7f7",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44NEc4ZDJWeFFRSlV4UjZoRUhDN1Y1YThwYXppUDRmZDhWVkgxaXQ2ZkdSUEZJNGZiaXdqeXJIOE9TRjNGUFAw",
+      "title": "Electricity Consumers’ Association calls for over 32% reduction in tariffs",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T06:01:56.351019+05:30",
+      "card_headline": "විදුලි බිල සියයට 32කට වඩා අඩු කරන ලෙස විදුලි පාරිභෝගිකයන්ගෙන් ඉල්ලීමක්"
+    },
+    {
+      "url_hash": "f816fcab3ebc9c67",
+      "url": "http://island.lk/pal-exemption-on-batteries-to-boost-rooftop-solar-from-january-1",
+      "title": "PAL exemption on batteries to boost rooftop solar from January 1",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T06:02:08.196720+05:30",
+      "card_headline": "රූෆ්ටොප් සූර්ය පැනල බැටරි සඳහා PAL බද්දෙන් නිදහස — ජනවාරි 1 සිට ක්‍රියාත්මකයි"
+    },
+    {
+      "url_hash": "10b5815f45082765",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40NTl3eEtJa3BSLWxmSWhnSGxpZ3B4Rkp0dXBBRzk0N2drcnFtcXdZUkxDX3pIVUJQSHUzY1pvWFJDU2NWUzN3",
+      "title": "Ten new President’s Counsel appointed",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T06:02:22.201121+05:30",
+      "card_headline": "නීති ක්ෂේත්‍රයේ විශිෂ්ටයන් ඇගයීමට ජනාධිපති නීතිඥවරුන් 10ක් අලුතින් පත් කෙරේ"
     }
   ]
 }
