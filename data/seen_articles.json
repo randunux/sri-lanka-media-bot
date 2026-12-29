@@ -1,66 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3b30fe4de6b9b0f0",
-      "url": "https://srilankacricket.lk/2026/12/slc-begins-distribution-of-cricket-equipment-bags-to-schools",
-      "title": "SLC Begins Distribution of Cricket Equipment Bags to Schools",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-21T12:15:57.430793+05:30"
-    },
-    {
-      "url_hash": "0d4d012031a3f7be",
-      "url": "https://www.newswire.lk/2026/12/21/japan-job-opportunities-for-sri-lankans-recruitment-programme-announced",
-      "title": "Japan job opportunities for Sri Lankans: Recruitment programme announced",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T12:19:30.210431+05:30",
-      "card_headline": "ජපානයේ ඉදිකිරීම් සහ සාත්තු සේවා රැකියා සඳහා SLBFE බඳවා ගැනීම් අරඹයි"
-    },
-    {
-      "url_hash": "ab69abdffc64f0a5",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1mdENrNDlIQWZoSUJvbXM4MzhXcW5xTnZkQUlOa0t4dm1sMXhGV0RNd1pNVGh5VG8xMHBPZ0lsbUtFRHVweXhN",
-      "title": "European investigators to arrive in Serbia to help establish cause of deadly explosion",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T12:30:53.792796+05:30"
-    },
-    {
-      "url_hash": "4f8a40c8632a63a0",
-      "url": "https://hiru.lk/B6kg4J",
-      "title": "\"අපේ පාලනය නෙමෙයි මේ දුක් විඳින්නේ, අපේ පාලනය තව ඉස්සරහට තියෙන්නේ\" - නි. ඇ. ටී.බී. සරත්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T12:30:53.811302+05:30"
-    },
-    {
-      "url_hash": "3296fd404b06eadb",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42LUhsNmpYUDh2X2QxMWs4d243ZE43TnBkYnc0d0xUaFI4dGdVYWVtWFZ5WmRJSHRaald3WE4teGVuQk54Ynlz",
-      "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T12:30:53.829766+05:30"
-    },
-    {
-      "url_hash": "3f0647aefb686e85",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZnhCbXdON0lrak5pR0pZV0FKZVdNWDhJWkVlTDVqWjRicHBWUnREUkVWekhlcG1neGlsbjZhMEFha2NRVUlxRmFfc0dTVklldS11bHlBUFhxejFtbGEzUjZveUhSVENqc3VWV1JCRWVETzVVekFGS2JrTEtZcEs4VThQTjh2Szc3MEVWQVZIaGlKWkxtZVpuWFh1OTNJVE1QQmpmekl4QmdQMHhNaG5XX21JOHNUdHZhU1E",
-      "title": "Sri Lanka Under-19s beat Hong Kong China to clinch Asian rugby crown | Daily FT - newspaper",
-      "source_name": "Magzter",
-      "seen_at": "2026-12-21T12:31:06.290991+05:30",
-      "card_headline": "හොංකොං චීන පිල පරාජය කළ ශ්‍රී ලංකා යොවුන් රගර් කණ්ඩායම ආසියානු කිරුළ දිනාගනියි"
-    },
-    {
-      "url_hash": "f71554a7fa1567ba",
-      "url": "https://www.newswire.lk/2026/12/21/3-companies-added-3-removed-from-sp-sri-lanka-20-index",
-      "title": "3 companies added, 3 removed from S&P Sri Lanka 20 Index",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T12:31:27.013077+05:30",
-      "card_headline": "කොළඹ කොටස් වෙළෙඳපොළේ S&P SL20 දර්ශකයට සමාගම් තුනක් ඇතුළත් වෙයි"
-    },
-    {
-      "url_hash": "1fe1f9deac9c8928",
-      "url": "https://www.newswire.lk/2026/12/21/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding",
-      "title": "OpenAI halts experiment after AI agents start pursuing own goals including ‘group wedding’",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T12:31:39.133934+05:30",
-      "card_headline": "ස්වයං අරමුණු හඹා ගිය AI නියෝජිතයන්: සංගීතය සහ කවි නිර්මාණය කිරීම නිසා OpenAI පරීක්ෂණ නතර කරයි"
-    },
-    {
       "url_hash": "260755c595e1e334",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb3dMTGwzazhXd29aamFqZE1GV2Z3RDFIcVhpaDA3N1hodllEaEtCUzliR0NCRjNTRk5GQmZrejlBYWhiSWlYeE14UGx3NlNmZ25RY1k5ZjlTVmZtcjJ6NkM1eWtmdGIxTDktZ1Fjb3lDZDVVOHJXX1ZJX1lBM0xQbGQtbGlOaENFTmFfaFlsQ2tIVFhUTFVCNGJwN0FMWnpXb1lTUmY5Yw",
       "title": "INEW Sri Lanka builds global business links for women | Daily FT - newspaper",
@@ -11001,6 +10941,66 @@
       "title": "කියුබාවට යන අමෙරිකානු ගුවන් ගමන් ජනවාරි 1 දක්වා අත්හිටුවයි",
       "source_name": "Hiru News",
       "seen_at": "2026-12-29T09:30:53.960529+05:30"
+    },
+    {
+      "url_hash": "1adb473ebce3d21d",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDdManNHN2V0bl9EcE9rc0h4c2lLaFNSVXE5a3FNS2V6T0VvRGZzRjFhNHlvZUpHc0J1ZlUzUVlpX0tXN0FHdF91eEZfTHM4Q3JOMkdKNWZIV1pnbGNOVXpfOWZ0VkhSNjFYeWJBS3gxSWVaZHFlVlo1VWNjaTlFSVFBZ0NQN0F5RU9YbjN4WFZHYXhvN3dDUzk3Sm44U2ZqWkdZ",
+      "title": "Local Authority - Hatton-Dickoya Urban Council",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T10:00:54.299410+05:30"
+    },
+    {
+      "url_hash": "aa34e14b97984a9f",
+      "url": "https://hiru.lk/2k3cGa",
+      "title": "මෙක්සිකෝ පාපන්දු ක්‍රීඩක ජුලියන් කිනියෝනෙස්ගේ බිරිඳ දිවියෙන් සමුගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T10:00:54.316203+05:30"
+    },
+    {
+      "url_hash": "bebfff91dbf2f06a",
+      "url": "https://hiru.lk/9BqFAq",
+      "title": "ක්‍රිෂ් නඩුව අද යළි කැඳවයි; නාමල් රාජපක්ෂ අධිකරණයට රැගෙන එයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T10:00:54.332460+05:30"
+    },
+    {
+      "url_hash": "e992bde381d65662",
+      "url": "https://hiru.lk/4dCA7t",
+      "title": "ජෝ රූට් ලෝක ටෙස්ට් ක්‍රිකට් ශූරතාවලියේ ඓතිහාසික ලකුණු 7,000 කඩඉම පසු කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T10:00:54.348983+05:30"
+    },
+    {
+      "url_hash": "6f5a177f8e5e1f31",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtZjhsUlRvQUZsOTh0V3Y2T0xrb19DLW5USm1lekxxTFNPbmpXblpydkFiU010OTBtZnZUTGduMFFCXzVrcHlB",
+      "title": "MP Namal Rajapaksa brought before court over Krrish case",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T10:01:09.194489+05:30",
+      "card_headline": "ක්‍රිෂ් ව්‍යාපෘති නඩුවට අදාළව පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ අධිකරණයට"
+    },
+    {
+      "url_hash": "41f5db03c4dd2605",
+      "url": "https://dailynews.lk/2026/12/29/local/1059816/722-middle-income-families-to-benefit-from-three-uda-housing-projects",
+      "title": "722 middle-income families to benefit from three UDA housing projects",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-29T10:01:30.816698+05:30",
+      "card_headline": "කොට්ටාව සහ මකුඹුර නිවාස ව්‍යාපෘතියෙන් මැම පාන්තික පවුල් 722කට නව නිවාස"
+    },
+    {
+      "url_hash": "bf1772f0e3c8c0f7",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb19sWkRhTUkyNGkzZFYwcHA0eGVCX3Q0UzQydjNQMFJSTGRuXzYzNUpmVndUaEgxREE4SWw5dFR6b1NHdGJ0NVNRN0dxZ043QVZnRFFKMVJjRXBQWktSRHVYLVdfM3ZJN1VOOHVKYUhfdEltRmYxYTFEaDM1R2xMX2xxem96LWhfVUNmbTh6T29lOWhDSUo0dWoyRndKeTJjYjhHWA",
+      "title": "Sri Lanka rupee weaker at 334.00/25 to US dollar spot, bond yields ease",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-29T10:01:42.235409+05:30",
+      "card_headline": "ශ්‍රී ලංකා රුපියලේ අගය 334.00/25 දක්වා පහළට: බැඳුම්කර අස්වැන්න පහළ බසී"
+    },
+    {
+      "url_hash": "e011df781ff2be3b",
+      "url": "https://www.newswire.lk/2026/12/29/police-respond-to-viral-videos-involving-doctor-at-welikada-police-station",
+      "title": "Police respond to viral videos involving doctor at Welikada Police Station",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T10:01:56.589558+05:30",
+      "card_headline": "වැඩිහිටි වෛද්‍යවරයාගේ රිය අනතුර මුල් කරගෙන වැලිමඩ පොලිසියේ උණුසුම් තත්ත්වයක්"
     }
   ]
 }
