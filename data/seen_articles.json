@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "30574b7252ca9510",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazRtV3gtTE9YV1F5Sl9pYWFtaGY0a0FLc0tHdXlJQjFJQk12NGRJVnN5dmhURGI1MzYyY3NRNHJQNU9wbzV0MjRvXzdCNk5kd0VER2dWTlY0cmxQOWpJellrbnZXRHJqc092OTE2YkRnbFZVSi0tQlRWTlRkM3RmY3R3cXpXRlQ0SkswQUR1ejdqeGx1cm1lUTAwM1dwdGVyeV9TYzNTeFBlTFhiUmw2U2V1OWJyX1dq",
-      "title": "TEDxColombo 2026 explores ‘The Fractured Paradox’ and what Sri Lanka is ready to rethink",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T07:30:59.608919+05:30"
-    },
-    {
-      "url_hash": "4372ef03546e02be",
-      "url": "https://www.newswire.lk/2026/12/22/tax-revenue-exceeds-annual-target-by-rs-243-5-billion",
-      "title": "Tax revenue exceeds annual target by Rs. 243.5 billion",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T07:31:12.945910+05:30",
-      "card_headline": "ඉලක්ක ඉක්මවූ දේශීය ආදායම් දෙපාර්තමේන්තුව රුපියල් බිලියන 243ක අතිරික්තයක් උපයයි"
-    },
-    {
-      "url_hash": "138fc6cc842f233a",
-      "url": "https://hiru.lk/aK36M8",
-      "title": "භාවිත කළ පිසින තෙල්වලින් නිපදවූ ඉන්ධන යොදා එයාර් ඉන්ඩියා යානයක් ලන්ඩනයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T07:45:59.048174+05:30"
-    },
-    {
       "url_hash": "f98e32f026e83c0f",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDRuSkRhbkFQRzFOM3VEcFhEVndVNF9QN2dIVFBTeHJmYVU5bGlZSEcyR01jSkw0QUJPX0NfbDhBYURIZkpRd2JCRnpZRWpJRFhDYlVxVjNPVFFNSlVTZ3psRXFHblYzTmtxZmo4WUVwOVlqQTFjaGloWXl4VHBFdUItdWhURFZicENoN0FzYlhCTTRMRWRhX1RVOVRHZmdJTFZmWNIBpAFBVV95cUxOTDRuSkRhbkFQRzFOM3VEcFhEVndVNF9QN2dIVFBTeHJmYVU5bGlZSEcyR01jSkw0QUJPX0NfbDhBYURIZkpRd2JCRnpZRWpJRFhDYlVxVjNPVFFNSlVTZ3psRXFHblYzTmtxZmo4WUVwOVlqQTFjaGloWXl4VHBFdUItdWhURFZicENoN0FzYlhCTTRMRWRhX1RVOVRHZmdJTFZmWA",
       "title": "Parliamentary panel pushes for land bridge with Sri Lanka",
@@ -11007,6 +10985,27 @@
       "title": "Sri Lanka Breaks its 2025 Tourism Record, India Remains Biggest Source Market",
       "source_name": "DD News",
       "seen_at": "2026-12-30T03:03:42.533933+05:30"
+    },
+    {
+      "url_hash": "c71bc3a55e7dd7fc",
+      "url": "https://www.newswire.lk/2026/12/30/former-england-cricketer-could-face-sexual-assault-and-drink-spiking-charges",
+      "title": "Former England cricketer could face sexual assault and drink-spiking charges",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T04:01:04.994661+05:30"
+    },
+    {
+      "url_hash": "62a4340723c8d6c7",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBlRk5IaGFMRWlGSDVBVS01Y2lscFh4d2FyWE9BbVhqVVUwcHZwN0dla3FHS29VWlI5OVA5ZlFPRlpPQWp4OXc",
+      "title": "Sri Lanka’s iconic civil servant",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-30T04:01:05.006600+05:30"
+    },
+    {
+      "url_hash": "608c2e068ee5f060",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T04:01:05.018209+05:30"
     }
   ]
 }
