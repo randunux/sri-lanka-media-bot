@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bee00986268b9b83",
-      "url": "https://hiru.lk/pdB3PH",
-      "title": "අධිවේගී මාර්ග ETC සේවාව කඩවත අන්තර් හුවමාරුව දක්වා පුළුල් කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T18:00:53.886135+05:30"
-    },
-    {
-      "url_hash": "9183f61bf618250d",
-      "url": "https://hiru.lk/xRSM5s",
-      "title": "කුල්නා නගරයේ තාගෝර් සිතුවම යළි වැනසෙයි; CCTV කැමරා සවිකරන්නැයි පොලිසිය දැනුම්දෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T18:16:21.392320+05:30"
-    },
-    {
-      "url_hash": "12d344b795f34142",
-      "url": "https://www.newswire.lk/2026/12/21/defence-ministry-orders-fresh-un-linked-asset-freeze",
-      "title": "Defence ministry orders fresh UN linked asset freeze",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T18:18:43.300058+05:30",
-      "card_headline": "UN රෙගුලාසි යටතේ නම් කළ පුද්ගලයන්ගේ සියලු මූල්‍ය වත්කම් තහනම් කිරීමට නියෝග"
-    },
-    {
       "url_hash": "5c701a5625edddb6",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NR3BuN29hRlp0WjJQRkNSUFhYdUMydE9lOEVpZzd0TldfVEEtMzVKYW9LMkpZT2NtLTdlLTNXbExldUplUXlB",
       "title": "Myanmar sentences 18 Thai nationals to 27 years in prison over scams",
@@ -11008,6 +10986,28 @@
       "source_name": "EconomyNext",
       "seen_at": "2026-12-29T14:20:07.638953+05:30",
       "card_headline": "විසඳිය යුතු ගැටලු රැසක් මැද ඩයස්පෝරා ඡන්ද ක්‍රමය ක්‍රියාත්මක කිරීමට රජයේ අවධානය"
+    },
+    {
+      "url_hash": "9d3aab5b12a59937",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-29T14:31:41.917273+05:30",
+      "card_headline": "නයිජීරියාවේ ගුවන් අනතුරකින් යුක්‍රේන ගුවන් නියමුවා ඇතුළු සිව්දෙනෙකු ජීවිතක්ෂයට"
+    },
+    {
+      "url_hash": "11288c153b42fa17",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmYjJYcFdWdy1tdDZxNEQtcGp3Mmpmc3JIdWdLcF9Dcl9fUjlSeDlPekR1YWJVV3BPMXppOFBQVXlkUk1DTjdrTVdn",
+      "title": "Can Sri Lanka use Singapore as a model?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T14:32:31.629594+05:30"
+    },
+    {
+      "url_hash": "4ad9f5c5e44adbb6",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjZfdFMyeHpJMVotcTBlVVliYTI0X0F6VEZXSElORFNqcWlNMmtPUFRrSVNZRnY1SDNaN0NINkNmYTEydWwyZjJHUlg3VVJJQ1cwSm14a1lPbXdSaF9GejlRZi03ZUdSYkJKS0YwbjJ1bWF2TjRwVUJscTBYanEyOTQzTzBjNE5Gc0QwTUFUNXNNVFBzSGZzZVZaNE1HQQ",
+      "title": "Cyberspace will never be independent",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-29T14:33:06.148732+05:30"
     }
   ]
 }
