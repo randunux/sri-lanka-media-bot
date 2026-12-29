@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "97a477f0f9b3ba9f",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T17:00:58.340567+05:30"
-    },
-    {
-      "url_hash": "f123981c90136f82",
-      "url": "https://hiru.lk/9fptF9",
-      "title": "කොටස් වෙළෙඳපොළේ සුළු පසුබෑමක් - ඒකක 16.08කින් පහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T17:00:58.358180+05:30"
-    },
-    {
       "url_hash": "8f0620c79802d1fb",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1UHU2ajdCWTQyRlctNGxMYTJZdFV0MlpOY3d6bE8tQ2xKWXhqeGRieUR6T0dnRkxnX1JMSXNhMnZpNTBRMFA4",
       "title": "President visits Galpoththawela Rajamaha Viharaya ahead of Sri Pada pilgrimage season",
@@ -11006,6 +10992,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T12:46:34.000608+05:30",
       "card_headline": "ප්‍රතිපත්තිය ගැන චෝදනා බොරු වූ බව නියෝජ්‍ය ඇමති චතුරංග පවසයි"
+    },
+    {
+      "url_hash": "aac70b842a36506f",
+      "url": "https://www.newswire.lk/2026/12/29/moragoda-meets-indian-fm-presents-sinhala-edition-of-why-bharat-matters",
+      "title": "Moragoda meets Indian FM, presents Sinhala edition of ‘Why Bharat Matters’",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T13:00:50.012809+05:30"
+    },
+    {
+      "url_hash": "eaf952353d270a83",
+      "url": "https://www.newswire.lk/2026/12/29/new-apparel-factories-across-sri-lanka-president-holds-talks-with-industry-leaders",
+      "title": "New apparel factories across Sri Lanka: President holds talks with industry leaders",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T13:01:04.392556+05:30",
+      "card_headline": "දිස්ත්‍රික් මට්ටමින් ඇඟලුම් කර්මාන්තශාලා පිහිටුවීමට ජනපති සහ JAAF නියෝජිතයන් අතර සාකච්ඡා"
     }
   ]
 }
