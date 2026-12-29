@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a62e2ef5ae3a1593",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5ejRPMVZSUGY4MWNEV08xTzVuUTNnSlRBb0NDSW5Md3U4ZGxXWWh4Vm95QUJJQmRLWTRKcHFJbUNhazZJNUpj",
-      "title": "Sri Lanka’s inflation surges to 9.8% in November",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T15:45:50.657928+05:30"
-    },
-    {
       "url_hash": "4095157aefb58a7a",
       "url": "https://www.newswire.lk/2026/12/21/sajith-meets-singapores-ex-foreign-minister-on-foreign-policy-and-growth",
       "title": "Sajith meets Singapore’s Ex Foreign Minister on foreign policy and growth",
@@ -11005,6 +10998,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T11:46:28.130879+05:30",
       "card_headline": "කියුබානු ප්‍රහාරය සම්බන්ධයෙන් රජයේ සහ JVP ප්‍රතිපත්ති දෙකක් ගැන UNP විරෝධය"
+    },
+    {
+      "url_hash": "24612f9438d180ac",
+      "url": "https://www.newswire.lk/2026/12/29/bribery-case-arjun-aloysius-and-three-others-further-remanded",
+      "title": "Bribery case : Arjun Aloysius and three others further remanded",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T12:01:25.393979+05:30",
+      "card_headline": "සුරාබදු නිලධාරියාට අල්ලස් දීමේ සිද්ධිය: අර්ජුන් ඇලෝසියස් ඇතුළු සැකකරුවන් 4 දෙනෙකු යළි රක්ෂිත බන්ධනාගාරයට"
     }
   ]
 }
