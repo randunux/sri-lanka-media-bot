@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5e93bd0051ac06c5",
-      "url": "https://hiru.lk/2XDrSb",
-      "title": "පුනරුත්ථාපනය ලබන තරුණයින් හමුවීමට ජනපති පැල්මඩුල්ලට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T23:01:25.288353+05:30"
-    },
-    {
-      "url_hash": "0843887d4b11314e",
-      "url": "https://hiru.lk/Thps18",
-      "title": "වසර 13ක් පුරා බිරිඳට සිදුකළ බිහිසුණු අපරාධය – සැමියාට ජීවිතාන්ත සිරදඬුවම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T00:01:11.393785+05:30",
-      "card_headline": "වසර 13ක් බිරිඳට වධ දුන් සැමියාට ජීවිතාන්ත සිරදඬුවම් හිමිවේ"
-    },
-    {
       "url_hash": "391f18ebc0945d25",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHlMdDludVRNU0lUNl91MEFfa1otS3JBaXdGWkp0T21hemtINlpKWFc5cVhNbkdxQTRCZ29uOXZOY0J1Vm5jaHFMQmFzYUdxZ0MtaGdIRkwxanl3MlFSanVFVy0xaFBkQjl5MzNXN080cjNRQUdHckx0RDh4WS13R1VCZzJlQQ",
       "title": "Semester at Sea: Savoring Sri Lanka",
@@ -11010,6 +10995,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-29T17:46:18.095936+05:30",
       "card_headline": "අස්වැසුම දෙවැනි නාමලේඛනය එළිදක්වයි: නව පවුල් 138,303කට සුදුසුකම් හිමිවේ"
+    },
+    {
+      "url_hash": "c785234eec0ccf99",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45bzlNcnVidzdSQ01mR2w3YkFSczM5N0UzbFFGMWpUbmxYcDJ4NDRCVGliT016TmVLMVZmR3pYaGlpa1NOVVI4",
+      "title": "‘Sri Lanka cannot move forward without defeating drug menace and organised crime’ – President",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T18:01:33.513834+05:30"
+    },
+    {
+      "url_hash": "3f0c2a8a8f0aada8",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqX3g0ZzFJU3JjVlpGQ0d5amtvU3FUTmhvRHRzcGZCVFh4RVBDRXNFbmRXVTBBemVTYUlEZHFyb3U1RGhmRkF3",
+      "title": "Sungawila–Somawathiya road reopened for heavy vehicles again",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T18:01:52.557402+05:30",
+      "card_headline": "සුංගාවිල–සෝමාවතිය මාර්ගය භරවාහන ගමනාගමනය සඳහා යළි විවෘත කෙරේ"
     }
   ]
 }
