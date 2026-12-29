@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "9d4f479a665553a4",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdFpkNGpKVmtuX1Q0OVAyRFB6UXhQTWZEZTA0cjBQWkFRbVpub0w4WjlQLV9sWURBVm0yMERscHNsQ2o0QW1GMFZ2NkxoNXBkdVNoSFFYalYwaUI5aDF1NUV1cm80TlYyTW9pbk9YUmdHV0ZyRUw5VzRuMmlRVnBSQUtGSG5sckluc25tQlI5Smh2M3lseGExR2dFbEdWZWVCYWpwNFlCVm5YZlRTNVBtV0hsRDdaZUVoS3lqN0drNzhIMFZ6",
-      "title": "3,900MT LP Gas Shipment Arrives In Sri Lanka: Stocks To Be Released To Market From Today (21)",
-      "source_name": "Newsfirst",
-      "seen_at": "2026-12-21T09:46:07.642868+05:30",
-      "card_headline": "මෙරටට ළඟා වූ මෙට්‍රික් ටොන් 3,900ක ගැස් තොගය අද සිට වෙළඳපොළට"
-    },
-    {
-      "url_hash": "db18244990abaaf2",
-      "url": "https://www.newswire.lk/2026/12/21/protest-against-drone-deal-with-israel-to-be-held-in-colombo-today",
-      "title": "Protest against drone deal with Israel to be held in Colombo today",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T09:46:21.306366+05:30",
-      "card_headline": "ඊශ්‍රායල න් ගනුදෙනුවට එරෙහිව කොළඹ කොටුව දුම්රියපොළ ඉදිරිපිට අද විරෝධතාවක්"
-    },
-    {
-      "url_hash": "e1e269b9401e8c50",
-      "url": "https://www.newswire.lk/2026/12/21/%e2%82%b992-54-crore-stolen-in-major-indian-bank-cyberattack-bcci-account-also-hit",
-      "title": "₹92.54 crore stolen in major Indian bank cyberattack; BCCI account also hit",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T10:00:51.865119+05:30"
-    },
-    {
       "url_hash": "880d5ccff804999d",
       "url": "https://www.newswire.lk/2026/12/21/sltb-deploys-80-additional-buses-for-festive-season-travel",
       "title": "SLTB deploys 80 additional buses for festive season travel",
@@ -11004,6 +10981,29 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-29T06:22:05.170406+05:30",
       "card_headline": "කැබින් කාර්ය මණ්ඩල වර්ජනයක් මැදත් SriLankan Airlines ගුවන් ගමන් කිසිදු බාධාවකින් තොරව ක්‍රියාත්මකයි"
+    },
+    {
+      "url_hash": "d2e361905390516d",
+      "url": "https://srilankacricket.lk/2026/12/vida-partners-with-sri-lankan-national-cricket-team-as-principal-sponsor-ahead-of-market-launch",
+      "title": "VIDA Partners with Sri Lankan National Cricket Team as Principal Sponsor Ahead of Market Launch",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-29T06:30:49.920882+05:30"
+    },
+    {
+      "url_hash": "f8d0eb5d3861c22b",
+      "url": "https://srilankacricket.lk/2026/12/icc-womens-player-of-the-month-for-november-revealed",
+      "title": "ICC Women’s Player of the Month for November revealed",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-29T06:31:22.114156+05:30",
+      "card_headline": "නොවැම්බර් මස ICC කාන්තා ක්‍රීඩිකාව ලෙස විශ්මි ගුණරත්නට ජාත්‍යන්තර සම්මාන"
+    },
+    {
+      "url_hash": "212632eb9db09394",
+      "url": "https://hiru.lk/q1aj0Y",
+      "title": "අද දිවයින පුරා වැසි තත්ත්වයේ වර්ධනයක් – ප්‍රදේශ රැසකට මිලිමීටර් 100 ඉක්මවූ තද වැසි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T06:31:34.554740+05:30",
+      "card_headline": "දිවයින පුරා වැසි තත්ත්වය තියුණු ලෙස ඉහළට: මිලිමීටර් 100ක තද වැසි ප්‍රදේශ රැසකට"
     }
   ]
 }
