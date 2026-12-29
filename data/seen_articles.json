@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "391f18ebc0945d25",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHlMdDludVRNU0lUNl91MEFfa1otS3JBaXdGWkp0T21hemtINlpKWFc5cVhNbkdxQTRCZ29uOXZOY0J1Vm5jaHFMQmFzYUdxZ0MtaGdIRkwxanl3MlFSanVFVy0xaFBkQjl5MzNXN080cjNRQUdHckx0RDh4WS13R1VCZzJlQQ",
-      "title": "Semester at Sea: Savoring Sri Lanka",
-      "source_name": "The Pacifican",
-      "seen_at": "2026-12-22T01:00:49.369614+05:30"
-    },
-    {
-      "url_hash": "a0a53d71142ef735",
-      "url": "https://hiru.lk/P5Sz2h",
-      "title": "රෝගී ඌරන් මස් වෙළෙඳපොළට යැවූ චීනයේ මහා ජාවාරමක් – 60ක් රඳවාගෙන ප්‍රශ්න කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T01:00:49.382688+05:30"
-    },
-    {
-      "url_hash": "ba3ad4e82200525a",
-      "url": "https://www.newswire.lk/2026/12/22/india-continues-to-push-for-30-km-bridge-connecting-sri-lanka",
-      "title": "India continues to push for 30 km bridge connecting Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T02:00:47.265332+05:30"
-    },
-    {
       "url_hash": "e3ffeb414f484ed0",
       "url": "http://island.lk/sudan-gold-mine-collapse-kills-at-least-30-people",
       "title": "Sudan gold mine collapse kills at least 30 people",
@@ -11010,6 +10989,29 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-29T18:01:52.557402+05:30",
       "card_headline": "සුංගාවිල–සෝමාවතිය මාර්ගය භරවාහන ගමනාගමනය සඳහා යළි විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "b87a20301ea8033a",
+      "url": "https://www.newswire.lk/2026/12/29/138303-families-added-to-aswesuma-second-beneficiary-list",
+      "title": "138,303 families added to Aswesuma second beneficiary list",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T18:15:49.559194+05:30"
+    },
+    {
+      "url_hash": "b03c84c33fd7db6a",
+      "url": "https://hiru.lk/YDv6L6",
+      "title": "බඩෝවිට අසංක ඩුබායිහිදී අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T18:16:09.942377+05:30",
+      "card_headline": "ඩුබායිහිදී අත්අඩංගුවට ගත් කු්‍යාත අපරාධකරු බඩෝවිට අසංක මෙරටට ගෙන්වීමට පියවර"
+    },
+    {
+      "url_hash": "6a109bccb762aab9",
+      "url": "https://www.newswire.lk/2026/12/29/blinded-elephant-rani-dies-weeks-after-relocation-to-lunugamvehera-park",
+      "title": "Blinded elephant Rani dies weeks after relocation to Lunugamvehera Park",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T18:16:36.631494+05:30",
+      "card_headline": "ලුනුගම්වෙහෙර උද්‍යානයට රැගෙන ගිය අන්ධ ඇතා රාණී මරණයට පත්වෙයි"
     }
   ]
 }
