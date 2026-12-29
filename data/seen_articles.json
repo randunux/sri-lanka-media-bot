@@ -1,88 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e94b1367d3f9921e",
-      "url": "http://island.lk/no-polls-but-rs-660-bn-allocated-for-pcs",
-      "title": "No polls but Rs. 660 bn allocated for PCs",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-22T06:03:18.874674+05:30",
-      "card_headline": "පළාත් සභා මැතිවරණ නොපැවැත්වුවද රුපියල් බිලියන 660ක් වෙන් කළ බව පාර්ලිමේන්තුවේදී කියයි"
-    },
-    {
-      "url_hash": "f3bb1841205be2e9",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelk2YXQ4aUVySk5WN1NMd3d0SFhZM3QwSmROcXlBVU5waXRubVIxdUx5Snk0OEV2Y1RNX185OHhNT0tzUTJVMkgtWGtXXzBkd3Mtb2ZTT1kzUVB3YXhHamZXVkcxeUFFbHREQ2N6QUZ1elIwSVA3UWtoQno2Y0U0ci1mcmphNTAxQndiOWcwRUV3dUNa",
-      "title": "Harsha asks how long PDMO can hold off market rates",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T06:03:32.145635+05:30",
-      "card_headline": "මහ බැංකුවේ PDMO ආයතනය තවදුරටත් වෙළෙඳපොළ පොලී අනුපාතික පාලනය කරන්නේ කෙසේද?"
-    },
-    {
-      "url_hash": "e1ca2c668f03f85f",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNW45X242UWxHQldhMXE3X1NUX3RoWFpIR0Q5enU3S0hucE1BLV84STNBVHlHdjdnTGNzbUFMOWpnYWNYc09la0czYi0wOVpLSXQ0cnB4b0tyQ3pScFdmeEgwWVNoUGZJRVlPdkZUeTBuOHROWTVjX1A4czkwZUk4ZEFoVDZ2Wk9QNGdNQ1NSVGZJdUxBVDlBd3NPd0JOSTBoRGdnbnk3amtscDRrZFIwcHFRVXRWNnFPTmtadHRpMWdLX3REM3FzUndvYXl1aHBXaGEwellfVVVPX1ZNT21zdDZueEFCR2hWdklnMHJJUnYwZi1jZ2c",
-      "title": "Rahul disagreed with Rajiv Gandhi's decision on Sri Lanka's peace-keeping force: Priyanka Gandhi",
-      "source_name": "Magzter",
-      "seen_at": "2026-12-22T06:30:50.456474+05:30"
-    },
-    {
-      "url_hash": "2d4d70374029db5a",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDJ0ZlFwUmlsZDV2YzFyeElTa09DWkNlQmo4UVNSckVhOFFtbVh2RDNwNDI5aTBuekJkWDRUYmt5T3lud2VtOTFaaU9MaDE5a1BGd29hMzNNREtaa3ZGRTczLWZxRGRXclFsaVg5YjJacE1vd2pxY2VKaThCNG53U3puM2hVTzRO0gGWAUFVX3lxTE1hZU80cTFObVFGZDVSQkVLekJ2U2lQNE1CX1UwZ0Rlb2NBRXA1Slk3aWZWS0tmZkNUdkdKb2NELUpWb1RBc3JrYTNtWnp0d2lxOFlHaDAwektlOVFOdy1iVjFVOXpuM3QyUjVZZVF2STV5eWhVTUNSbWl5NnhJb0NyOUcwcnF1azF4NXdzclZDQ2lYNVlCdw",
-      "title": "For Whom the Bell Tolls",
-      "source_name": "The New Indian Express",
-      "seen_at": "2026-12-22T06:30:50.471398+05:30"
-    },
-    {
-      "url_hash": "71920617e4a5247c",
-      "url": "https://hiru.lk/4xLRVG",
-      "title": "කොළඹ ආනන්ද විද්‍යාලයේ සෙතුල් ගනේගොඩ සහ චමිඳු සුලක්ඛණ ගණිත අංශයෙන් සහ වාණිජ අංශයෙන් දිවයිනේ ප්‍රථම ස්ථාන හිමිකර ගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T06:46:23.505367+05:30",
-      "card_headline": "කොළඹ ආනන්දයේ සෙතුල් සහ චමිඳු දිවයිනේ ප්‍රථම ස්ථාන ගණිත හා වාණිජ අංශයෙන් දිනාගනී"
-    },
-    {
-      "url_hash": "714e71890f6af4a1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUUTg1YmVNNnN4QzY2bkotM0RTWm9pN2paRGw4ajMwZFZYdU9KblM0U01nMDR4UWNaUUFlV0I3MjVfUEJtbk9N",
-      "title": "Special bus services to operate from tomorrow for upcoming festive season",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T06:46:39.162625+05:30",
-      "card_headline": "උත්සව සමය වෙනුවෙන් හෙට සිට ක්‍රියාත්මක වන පරිදි විශේෂ බස් සේවාවක්"
-    },
-    {
-      "url_hash": "828392c6f4f44160",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUThoSW45ZVVTYzNJUmdRbEZZbDZIdnhsRzExbERUY0QyTnJodXo3YUZ5OEpvN3k0VFhvOS1VeDVnc3JCa1JqRkVUWHdzczJoam9Mb0VqTGZWOW10Q1RNeld5dWdjQVRrck1QVGxrSERiTm9xSjdLclU2WEtiamJxa2VjNmtQbzdiUFdHWVVjejFkdENXN0hzRGJnVmFuckNEUUlpMWp1dWt0Zw",
-      "title": "Why Sri Lanka must appeal first—and never pay holdout upfront price tag",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T07:01:35.041135+05:30"
-    },
-    {
-      "url_hash": "ee173214dab3ea6a",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81MncxOTRMbzJIWHcwLUV2MWVQMHJVOFZ6emlqcXdzMC01QV9xbklJTmhkei1tdlpybWl0dU1GblRCTFN5Um16T2szY2JTYnBvRXI2LVJEZElLQ1JzNFhiOGNpWDVoVTBQQXNkd2U4VHlnVkRFT3RiUThR",
-      "title": "Can Sri Lanka afford to waste fuel?",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T07:01:35.053906+05:30"
-    },
-    {
-      "url_hash": "2e822e64dd4def64",
-      "url": "https://hiru.lk/WqbS6h",
-      "title": "මහනුවර ත්‍රිත්ව විද්‍යාලයේ මෙවිඳු අත්තනායක ජීව විද්‍යා අංශයෙන් දිවයිනේ ප්‍රථම ස්ථානය හිමිකර ගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T07:01:58.586055+05:30",
-      "card_headline": "ජීව විද්‍යා අංශයෙන් දිවයිනේ ප්‍රථමයා: මහනුවර ත්‍රිත්ව විද්‍යාලයේ මෙවිඳු අත්තනායක ඉහළම දස්කම් පෙන්වයි"
-    },
-    {
-      "url_hash": "bc7295a5acdc0bb2",
-      "url": "https://hiru.lk/kHLR2H",
-      "title": "උසස් පෙළින් ජයකෙහෙළි නැංවූ විශිෂ්ටයෝ මෙන්න",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T07:16:00.545551+05:30"
-    },
-    {
-      "url_hash": "9d5e32fa648c2f6d",
-      "url": "https://hiru.lk/WSf3cb",
-      "title": "ගම්පහ බණ්ඩාරනායක විද්‍යාලයේ ඉසිත ඉඳුවර කළුබෝවිල, ජෛව පද්ධති තාක්ෂණවේදයේ දිවයිනේ ප්‍රථම ස්ථානය හිමිකර ගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T07:16:00.560129+05:30"
-    },
-    {
       "url_hash": "8a970f8e14e4cb2d",
       "url": "https://www.newswire.lk/business/orionstellar-partners-with-south-koreas-eze-corporation-to-establish-sri-lankas-first-tia-rated-3-carrier-neutral-ai-data-centre",
       "title": "OrionStellar Partners with South Korea’s EZE Corporation to Establish Sri Lanka’s First TIA Rated-3 Carrier-Neutral AI Data Centre",
@@ -11013,6 +10931,83 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T01:04:11.560992+05:30",
       "card_headline": "වාරියපොළ දී 14 හැවිරිදි දරුවෙකු ඇඳක බැඳ ඝාතනය කිරීමේ පුවතක් හෙළිවෙයි"
+    },
+    {
+      "url_hash": "06cab3199aba414d",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBhUzhsLTVkZWlqUTJsMnEyUXVmckhwQXdkMF82S09nUUd2eFNUVTVHMlVpN0RhMFBzUEVIUGx5ejhoVmxuemk0",
+      "title": "Heavy showers above 100mm expected in several parts of Sri Lanka",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T02:00:54.219295+05:30"
+    },
+    {
+      "url_hash": "628725b35b1db4e7",
+      "url": "https://www.newswire.lk/2026/12/30/rare-sight-as-two-wild-elephants-clash-in-the-middle-of-a-road-in-sri-lanka-video",
+      "title": "Rare sight as two wild elephants clash in the middle of a road in Sri Lanka (Video)",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T02:00:54.233545+05:30"
+    },
+    {
+      "url_hash": "aa7ad5e6032a591c",
+      "url": "https://dailynews.lk/2026/12/30/local/1059992/president-jaaf-discuss-more-apparel-plants",
+      "title": "President, JAAF discuss more apparel plants",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T02:00:54.247663+05:30"
+    },
+    {
+      "url_hash": "7ae23a586b2c0b89",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3S051aGpaeUc5aGxYMmFpTW5ZeEMtc0JfSHBMbTQzN21xNUxXWXlVcWYyemtxdl9uYS12M2lJbF92UDNpWUQtMDR3",
+      "title": "After decades of war, Sri Lanka bounces back",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-30T02:00:54.261661+05:30"
+    },
+    {
+      "url_hash": "b9ab2c5517a78d5e",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T02:00:54.275451+05:30"
+    },
+    {
+      "url_hash": "ccdc7b840fec94ce",
+      "url": "https://dailynews.lk/2026/12/30/sports/1060066/tharinda-shines-in-bloomfields-innings-win",
+      "title": "Tharinda shines in Bloomfield’s innings win",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T02:00:54.289186+05:30"
+    },
+    {
+      "url_hash": "b98b60ed06a8cf9b",
+      "url": "https://dailynews.lk/2026/12/30/features/1060018/the-untold-story-of-english-medium-education",
+      "title": "The untold story of English-medium education",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T02:00:54.303840+05:30"
+    },
+    {
+      "url_hash": "04e93f08417ade5e",
+      "url": "https://dailynews.lk/2026/12/30/general-opinion/1059993/india-sri-lankan-land-connectivity-project-needed-but-not-now",
+      "title": "India –Sri Lankan land connectivity: project needed but not now",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T02:00:54.317990+05:30"
+    },
+    {
+      "url_hash": "4db833ac602f8c34",
+      "url": "https://dailynews.lk/2026/12/30/business/1059916/rs-100-mn-worth-machinery-distributed-to-strengthen-production-cooperatives",
+      "title": "Rs. 100 Mn worth machinery distributed to strengthen production cooperatives",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T02:00:54.331960+05:30"
+    },
+    {
+      "url_hash": "1cc42a31eff417fa",
+      "url": "https://dailynews.lk/2026/12/30/sports/1060067/up-country-lions-run-riot-against-winless-blue-star",
+      "title": "Up Country Lions run riot against winless Blue Star",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T02:00:54.345804+05:30"
+    },
+    {
+      "url_hash": "9206dcdcc24ce8cd",
+      "url": "https://dailynews.lk/2026/12/30/breaking-news/1060042/gas-shortage-due-to-governments-erratic-policies-sjb",
+      "title": "Gas shortage due to government’s erratic policies – SJB",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T02:00:54.359644+05:30"
     }
   ]
 }
