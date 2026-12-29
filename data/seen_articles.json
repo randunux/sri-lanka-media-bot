@@ -1,59 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "67d450704c2b8af5",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93bUE1a1JSMS04eEFsa05la2lHMzlNTzdWMjNvbDdUMlY3WndZYnZ6UkE4NmZZbGpRUUcxdm1QUGI0M2wyWDRV",
-      "title": "SLBFE resolves over 7,400 complaints received from migrant workers",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T17:00:58.436611+05:30"
-    },
-    {
-      "url_hash": "e69d1cd885883f98",
-      "url": "https://www.newswire.lk/2026/12/21/president-joins-religious-observances-ahead-of-sri-pada-season",
-      "title": "President joins religious observances ahead of Sri Pada season",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T17:01:24.061342+05:30",
-      "card_headline": "ශ්‍රී පාද වාරය ආරම්භයට පෙර ජනාධිපති අනුර කුමාර පැල්මඩුල්ල විහාරස්ථානයේ ආගමික වතාවත්වල"
-    },
-    {
-      "url_hash": "0acb017fb4f0bfb9",
-      "url": "https://www.newswire.lk/2026/12/21/supreme-court-orders-lawyer-to-pay-rs-100000-for-abuse-of-judicial-process",
-      "title": "Supreme Court orders lawyer to pay Rs. 100,000 for abuse of judicial process",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T17:01:35.116454+05:30",
-      "card_headline": "අධිකරණ ක්‍රියාවලිය අයුතු ලෙස භාවිත කළ නීතිඥවරියකට රුපියල් 100,000ක දඩයක් ශ්‍රේෂ්ඨාධිකරණයෙන්"
-    },
-    {
-      "url_hash": "7a0f1c8565afece4",
-      "url": "https://www.newswire.lk/2026/12/21/who-grants-rs-40m-to-upgrade-hospital-lab-data-systems",
-      "title": "WHO grants Rs 40m to upgrade hospital lab data systems",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T17:01:48.058565+05:30",
-      "card_headline": "රෝහල්වල දත්ත පද්ධති ශක්තිමත් කිරීමට WHO වෙතින් රුපියල් මිලියන 40ක මූල්‍ය ආධාරයක්"
-    },
-    {
-      "url_hash": "f1973c8f5b66d8c8",
-      "url": "https://www.newswire.lk/2026/12/21/rainfall-of-around-50mm-expected-in-several-parts-of-sri-lanka-over-next-36-hours",
-      "title": "Rainfall of around 50mm expected in several parts of Sri Lanka over next 36 hours",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T17:16:19.765074+05:30"
-    },
-    {
-      "url_hash": "8ac40b43eca00a9b",
-      "url": "https://hiru.lk/Y33sNk",
-      "title": "ජනපති පැල්මඩුල්ල ගල්පොත්තාවල රජමහා විහාරස්ථානයේ ආගමික වතාවත්වලට එක් වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T17:16:19.777784+05:30"
-    },
-    {
-      "url_hash": "50b495a685cbf983",
-      "url": "https://www.lankabusinessonline.com/2026/12/19/foreign-minister-vijitha-herath-to-undertake-an-official-visit-to-rwanda",
-      "title": "Foreign Minister Vijitha Herath to Undertake an Official Visit to Rwanda",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-21T17:16:40.321241+05:30",
-      "card_headline": "විදේශ අමාත්‍ය විජිත හේරත් අප්‍රිකානු කලාපයේ රුසියාවට සහ රුවන්ඩාවට නිල සංචාරයක"
-    },
-    {
       "url_hash": "5ac694639c52a3c6",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWc0eGk4QUR3RU5CcHhNTTl0Z2R0bGp2X2t4SHpOb2ZjU3pPbnRkb25ZNGlMUjlwQV9tS0JNRndvc3JaN3o2WWVmMEdzS3ZZdXcza3owbzY3WFZfeTRqVjVSaHR1cXJOX0diTDh0X0RVM0RnUnpUUExoTDJRanM2dmh1WE90Z3MyWTFXYXlIOFVOWGpjQURmNGZ1ZThsU3J1VUFwNkNPYWt4QUtlVGc",
       "title": "Which cities serve as Sri Lanka’s executive, judicial, and legislative capitals?",
@@ -11007,6 +10954,57 @@
       "title": "Charging cable එකක් නිසා කිලෝමීටර් 100ක ධාවන තරගයක් දිනූ ක්‍රීඩිකාවට ශූරතාව අහිමි වෙයි",
       "source_name": "Hiru News",
       "seen_at": "2026-12-29T13:16:16.309044+05:30"
+    },
+    {
+      "url_hash": "c36921b9bc25defe",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdFFlNkFIc09JMkczdE96TGtQNTlUREl3TG9NS2xxMjlKOEp1MmpJajFaZHRVQ0UyM0p1TUY5X0FHZnJZelVUbEJ1NTJlRU9JR2dsNC1ud0xrdUtUcWJvTk1TRkROV3E1YUZoNGFZeHhKV2hjRERWMUdzbGl2Y0c1Q1FCUjhvWUpkVkVpQllWYm1DeVJ3SlRlQ2twTGRhMFlsNVowLUc2QWlBSHJsbFA2V2RHZjJBazJJc3E2V1dzM1g0bDR4X1E",
+      "title": "Sri Lanka’s Exports Cross 17 Billion Dollars; Exports to India Rise 12.48% , Remains Second-Largest Market",
+      "source_name": "News On AIR",
+      "seen_at": "2026-12-29T13:30:59.320741+05:30"
+    },
+    {
+      "url_hash": "80b1e0101ec617cd",
+      "url": "https://www.newswire.lk/business/sri-lankan-fintech-linearsix-earns-global-recognition-in-forbes-india-presents-dgems-2026-select-200",
+      "title": "Sri Lankan Fintech LinearSix Earns Global Recognition in Forbes India Presents DGEMS 2026 – Select 200",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T13:30:59.330739+05:30"
+    },
+    {
+      "url_hash": "449eb9ca977b18fc",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IQ0g1SUpCQVJyODJuV3NZYkdGVzBCUG1QRkoyQmh4MDRTUHRBTmlDblRoaTBvZEpmQVRucFo0ZWRaRFRwdVFaNFJuQVQwdXc",
+      "title": "News",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-29T13:30:59.342790+05:30"
+    },
+    {
+      "url_hash": "e1ecb35ee3726985",
+      "url": "https://hiru.lk/rH2jrF",
+      "title": "ආබාධ සහිත පුද්ගලයන් 19 දෙනෙකු ඝාතනය කළ පුද්ගලයාට ජපානයේදී මරණ දඬුවම ක්‍රියාත්මක කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T13:30:59.352574+05:30"
+    },
+    {
+      "url_hash": "52471a7be90687b0",
+      "url": "https://www.newswire.lk/2026/12/29/3-flights-delayed-defence-ministry-support-sought-govt-probes-srilankan-cabin-crew-strike",
+      "title": "3 flights delayed, Defence Ministry support sought: Govt probes SriLankan cabin crew strike",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T13:31:27.355963+05:30",
+      "card_headline": "ගුවන් සේවක වර්ජනය ගැන රජයේ පරීක්ෂණ: ගුවන් ගමන් 3ක් ප්‍රමාද වීමෙන් අමතර වියදම්"
+    },
+    {
+      "url_hash": "734b39f0e914b118",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdDBLZzExZkFPWkgtajVFV2tIcWUxRFNWWlFxTkw3ZThoWlR5LTVoRXpZWEZFWkFtbXUtTHdEbkdZN1BkY2t1amV0YmlxSjk1TlBxN0c5M3Y0bU5XelUyTUlYUzAwbk1ZREVETjNBNGpES0VqTEhLeWZhR3NibHI4VTJXcHRMWjdNUXhQcnZaSXZFUW80U3BBQmloNnFqWTQzNkE1NTVoQW44NUQ5MVYtVDdKUnIzR3lUZXNvQmRQSVd2QjFOYTRZWA",
+      "title": "Health Ministry data theft: Reports unverified; deputy minister says ‘no evidence’",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-29T13:31:49.966497+05:30",
+      "card_headline": "සෞඛ්‍ය අමාත්‍යාංශ දත්ත මංකොල්ලයක් ගැන වාර්තා වී නැතැයි නියෝජ්‍ය ඇමති පවසයි"
+    },
+    {
+      "url_hash": "7980b5db581f11cd",
+      "url": "https://hiru.lk/f572nW",
+      "title": "බලපිටිය ඉන්ධන පිරවුම්හලක අනපේක්ෂිත අනතුරක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T13:32:23.174443+05:30"
     }
   ]
 }
