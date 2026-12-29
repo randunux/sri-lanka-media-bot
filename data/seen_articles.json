@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "22490900f005bd34",
-      "url": "https://srilankacricket.lk/2026/12/slc-mourns-the-passing-of-veteran-cricket-administrator-janaka-pathirana",
-      "title": "SLC Mourns the Passing of Veteran Cricket Administrator Janaka Pathirana",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-21T11:31:18.278814+05:30"
-    },
-    {
-      "url_hash": "72988303e351275e",
-      "url": "https://hiru.lk/7579rL",
-      "title": "වසර 8කට පසු අනිද්දා රෑ 'සුපිරි සඳක්'",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T11:33:15.943053+05:30",
-      "card_headline": "වසර 8කට පසුව දැකගත හැකි දුර්ලභ සුපිරි සඳක් අනිද්දා රාත්‍රියේ අහසේ"
-    },
-    {
       "url_hash": "6aeac8532a27b6da",
       "url": "https://www.newswire.lk/2026/12/21/sri-lanka-to-experience-shortest-day-and-longest-night-of-2026-tomorrow",
       "title": "Sri Lanka to experience shortest day and longest night of 2026 tomorrow",
@@ -11003,6 +10988,20 @@
       "source_name": "Nikkei Asia",
       "seen_at": "2026-12-29T08:21:03.094574+05:30",
       "card_headline": "ඉන්දීය සාගරයේ මත්ද්‍රව්‍ය කේන්ද්‍රස්ථානයක් ලෙස ලංකාව පත්වෙමින් ඇති බව නාවික හමුදාව පවසයි"
+    },
+    {
+      "url_hash": "88ce31e0281aedae",
+      "url": "https://www.lankabusinessonline.com/2026/12/21/constituent-change-in-the-sp-sri-lanka-20-index",
+      "title": "Constituent Change in the S&P Sri Lanka 20 Index",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-29T08:30:59.951362+05:30"
+    },
+    {
+      "url_hash": "0efe0f5a8b843aca",
+      "url": "http://island.lk/heavy-showers-above-100-mm-are-likely-at-some-places-in-the-western-sabaragamuwa-and-central-provinces-and-in-galle-and-matara-districts",
+      "title": "Heavy showers above 100 mm are likely at some places in the Western, Sabaragamuwa and Central provinces and in Galle and Matara districts",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-29T08:31:05.433354+05:30"
     }
   ]
 }
