@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8f0620c79802d1fb",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1UHU2ajdCWTQyRlctNGxMYTJZdFV0MlpOY3d6bE8tQ2xKWXhqeGRieUR6T0dnRkxnX1JMSXNhMnZpNTBRMFA4",
-      "title": "President visits Galpoththawela Rajamaha Viharaya ahead of Sri Pada pilgrimage season",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T17:00:58.376719+05:30"
-    },
-    {
-      "url_hash": "867a48aeabb89000",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZm05M1pwLWxPTGN2TUZ5Rnh2eUg3eEt5LWtOV1ZCUkF1WXhUdVpKS3VvUkpENFBXejFVcUtqaHdvTHRxcXpnRXNVSktGTmtjandBYmZraDRmczByNnBkVDFaekFNTXM3V05TWkgxNEp3SmxjQ2QtVU81M2FCbUdnSHNrc1g1SE1aLUpfb0lieExWTldzX1J5aEoyRzV0c0RUMmVhd2hqdS1fanJncmdoVGxyMDhsUXVwbDZUc3NvRFViWHc",
-      "title": "British woman in hiding since Aragalaya offered way out of Sri Lanka – for Rs 900,000",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-21T17:00:58.397751+05:30"
-    },
-    {
-      "url_hash": "3e05ce0abb5f7f9b",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T17:00:58.417517+05:30"
-    },
-    {
       "url_hash": "67d450704c2b8af5",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93bUE1a1JSMS04eEFsa05la2lHMzlNTzdWMjNvbDdUMlY3WndZYnZ6UkE4NmZZbGpRUUcxdm1QUGI0M2wyWDRV",
       "title": "SLBFE resolves over 7,400 complaints received from migrant workers",
@@ -11007,6 +10986,27 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T13:01:04.392556+05:30",
       "card_headline": "දිස්ත්‍රික් මට්ටමින් ඇඟලුම් කර්මාන්තශාලා පිහිටුවීමට ජනපති සහ JAAF නියෝජිතයන් අතර සාකච්ඡා"
+    },
+    {
+      "url_hash": "96c0057c0476da1a",
+      "url": "https://www.newswire.lk/business/doubletree-by-hilton-weerawila-rajawarna-resort-welcomes-2027-with-exciting-festivities-and-special-family-dining-privileges",
+      "title": "DoubleTree by Hilton Weerawila Rajawarna Resort Welcomes 2027 with Exciting Festivities and Special Family Dining Privileges",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T13:16:13.459039+05:30"
+    },
+    {
+      "url_hash": "cd017bd84681273a",
+      "url": "https://www.newswire.lk/2026/12/29/why-was-hasina-turned-away-at-the-border-bangladesh-responds",
+      "title": "Why was Hasina turned away at the border? Bangladesh responds",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T13:16:13.470956+05:30"
+    },
+    {
+      "url_hash": "3f575ce92e2b2040",
+      "url": "https://hiru.lk/LnPD2P",
+      "title": "Charging cable එකක් නිසා කිලෝමීටර් 100ක ධාවන තරගයක් දිනූ ක්‍රීඩිකාවට ශූරතාව අහිමි වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T13:16:16.309044+05:30"
     }
   ]
 }
