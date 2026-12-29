@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7d7b6b68833d4d1e",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA",
-      "title": "Print Edition - The Sunday Times, Sri Lanka",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-21T15:00:47.691880+05:30"
-    },
-    {
-      "url_hash": "305b8f89dcfd1a71",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnp0QmlSM0NGOFhYV1I5QW9VRHkxdTl1ZC15dXZXY05vSzVvR3p0X1BOX2pBQ24tZ0hmczNfMmdOVzFTbm53OGF0TVRWTVFLNGRhYjVsdm9RREt6RUtNQUNydWMtcVdaTk8tU0RQMjNXd2hVTFB5MzU3T1F1YjB1RDg4eEprdjhEb0ZoNG5PQ0Q",
-      "title": "Mariners hold Joint Annual Christmas Party",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T15:00:47.710104+05:30"
-    },
-    {
-      "url_hash": "fbe13b4b43fb695f",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0pTU3g5cXAzOUwwaW5STndad3dIcjBYMWlweWpJTVFybEREUnFSaVZzMUk1c3VsVnR1eGw2aGtWMDhBUDI4UkdtMVNxWi1wWFdwN0RVQlBpUHZVSkdybTVJWUFHTWlvay1hUXBtdVBLWmRadXFfSjRtVGpoOGdBUnpyNDNWcDl3Q0QxXzBobFpJVUhYYi1pQnRKYTE4ME9LQ0VVWEx0bw",
-      "title": "Sri Lanka inflation rises to 9.8% in November By Investing.com",
-      "source_name": "Investing.com Nigeria",
-      "seen_at": "2026-12-21T15:00:47.728048+05:30"
-    },
-    {
-      "url_hash": "68d311397082a71f",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeVc0Tm9aYjJUeG42bXZ6S3poVGc1dW9YRXdoXzZtVzdMdk9DT1pVVDVaVTJtV2dPNGxWUEs3aHRwYWc2dnFkaktOWkRpQWVmR1ZqLTZpekJFTE9BS2NMbDJWUFY0d0VsOHlac0NEX1pNS2M4N1RxS2VYNndrclE0RWZqaEJVT2tfV0k4eWh6QWQzanBoN3FPNzNYTUhvNVl6V3FQYW41VGNuT3lBdDIxTlMyMEY2UXlQZVZzVGd3bU1kczZqcHNfcTZQMA",
-      "title": "Sri Lanka's consumer prices rise 9.8% year-on-year in November",
-      "source_name": "TradingView",
-      "seen_at": "2026-12-21T15:08:16.103295+05:30",
-      "card_headline": "නොවැම්බර් මාසයේදී ශ්‍රී ලංකාවේ පාරිභෝගික මිල උද්ධමනය 9.8% දක්වා ඉහළට"
-    },
-    {
       "url_hash": "a62e2ef5ae3a1593",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5ejRPMVZSUGY4MWNEV08xTzVuUTNnSlRBb0NDSW5Md3U4ZGxXWWh4Vm95QUJJQmRLWTRKcHFJbUNhazZJNUpj",
       "title": "Sri Lanka’s inflation surges to 9.8% in November",
@@ -11003,6 +10974,37 @@
       "source_name": "Sunday Observer (Local)",
       "seen_at": "2026-12-29T11:35:52.267290+05:30",
       "card_headline": "වාහන ආනයන මන්දගාමී වීමත් සමඟ ලියාපදිංචිය වාර්තාගත ලෙස පහළට වැටෙයි"
+    },
+    {
+      "url_hash": "990843ef447292e6",
+      "url": "https://hiru.lk/Bq0hXd",
+      "title": "හසීනාගේ පක්ෂ මූලස්ථානය බුල්ඩෝසර් යොදා කඩා දමයි – අවාමි ලීගයෙන් දැඩි විරෝධයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T11:45:48.245786+05:30"
+    },
+    {
+      "url_hash": "589f9aa25d9659fe",
+      "url": "https://hiru.lk/yqkM6N",
+      "title": "සුංගාවිල - සෝමාවතිය මාර්ගය බර වාහන සඳහා විවෘත කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T11:46:03.503965+05:30",
+      "card_headline": "සුංගාවිල - සෝමාවතිය මාර්ගය බර වාහන සඳහා අද සිට විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "52682d037a66e7bd",
+      "url": "https://www.newswire.lk/2026/12/29/football-sri-lanka-launches-probe-into-colombo-fc-sea-hawks-fc-post-match-incidents",
+      "title": "Football Sri Lanka launches probe into Colombo FC–Sea Hawks FC post-match incidents",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T11:46:17.267184+05:30",
+      "card_headline": "සුගතදාස ක්‍රීඩාංගණයේ ගැටුම් ගැන පාපන්දු සම්මේලනයෙන් පුළුල් විමර්ශනයක් ඇරඹේ"
+    },
+    {
+      "url_hash": "3d977ebe8490a015",
+      "url": "https://www.newswire.lk/2026/12/29/what-is-this-lie-unp-slams-jvp-and-govt-over-double-stance-on-cuba",
+      "title": "“What is this lie?” UNP slams JVP and Govt over double stance on Cuba",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T11:46:28.130879+05:30",
+      "card_headline": "කියුබානු ප්‍රහාරය සම්බන්ධයෙන් රජයේ සහ JVP ප්‍රතිපත්ති දෙකක් ගැන UNP විරෝධය"
     }
   ]
 }
