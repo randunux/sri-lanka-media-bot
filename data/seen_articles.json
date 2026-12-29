@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5ac694639c52a3c6",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWc0eGk4QUR3RU5CcHhNTTl0Z2R0bGp2X2t4SHpOb2ZjU3pPbnRkb25ZNGlMUjlwQV9tS0JNRndvc3JaN3o2WWVmMEdzS3ZZdXcza3owbzY3WFZfeTRqVjVSaHR1cXJOX0diTDh0X0RVM0RnUnpUUExoTDJRanM2dmh1WE90Z3MyWTFXYXlIOFVOWGpjQURmNGZ1ZThsU3J1VUFwNkNPYWt4QUtlVGc",
-      "title": "Which cities serve as Sri Lanka’s executive, judicial, and legislative capitals?",
-      "source_name": "Britannica",
-      "seen_at": "2026-12-21T17:30:46.280603+05:30"
-    },
-    {
-      "url_hash": "5d91c768e51ae6b5",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBleERMZ0QtTVlHZnFtelJvZnlEd0t2SmZlVTBpclVrVlRVanNyMmI0b29oYkhuWlJsd3lKQmlidG1VZ3VKWnJR",
-      "title": "WHO-funded Rs. 40 million initiative to strengthen disease surveillance in Sri Lanka",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T17:30:54.467797+05:30"
-    },
-    {
-      "url_hash": "0d2a1946f5987564",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXhleGc0cHdOU2twNGlhb202Q2pDT1RLNms4cG05N1BJYmRKdzZaQkNBTUhoMWRKcEhySFgtcWlHcGpaTXJOal9INEpaQlBzcUwtSFV1THFpQmZuYkJoREQ2VUtkZnhzMkFWZXEwWVpPd1hRX2gwRzIzbjFmcW1vQ3VZUzdrNk9wcXFPcVJOOWUtc1k3MTdlMkUzd09nb09QMVFQcWZsdk1EYjdUczdZMTFCRFlpZw",
-      "title": "Why did Sinhalese political power shift southwest after the decline of Polonnaruwa?",
-      "source_name": "Britannica",
-      "seen_at": "2026-12-21T17:45:55.692262+05:30"
-    },
-    {
       "url_hash": "85d9a50d828f73a5",
       "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo",
       "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
@@ -11005,6 +10984,28 @@
       "title": "බලපිටිය ඉන්ධන පිරවුම්හලක අනපේක්ෂිත අනතුරක්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-29T13:32:23.174443+05:30"
+    },
+    {
+      "url_hash": "8411daf5a2bffdcb",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT0hvbEhhS2xOWUM4enZGZ0J2UjVWaXp4NE5jOEJNeXpkd2FhSDBZREh1eGkzOEpzblQxRUszODdFWE5sWTFQd2Q4c0E0cXNSMGluNzVFaU8xUGlKeGNDRGVzekl0MXIzM19ZbmV4X0tCZEpuN3FlNW1FUWJrbjhwNmZYNkMxUXB2YTNTbjVwUXQ0bUx3YnR0QTFURjNDQ3NNWGc",
+      "title": "S Jaishankar Meets Milinda Moragoda To Strengthen India-Sri Lanka Ties",
+      "source_name": "Mena FN",
+      "seen_at": "2026-12-29T13:45:56.458375+05:30"
+    },
+    {
+      "url_hash": "dc388adbd77d2cd5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0hMdEN0T0EzOEVXTllOT1dNUW9ycW9ma0gwVUVRS2lHOXJjS2xlVjV0ZG9iLXQ5OUhlYldhUWRZSzg2cjQyQkp6N0Q4c0FFdVFlbkNUQVcxaEk4cF84THNDcFFpZmNfcW5MM3hMTlpBdXBMSWV3RWR3S3YtTmIyZF9NejJlN2c1djkxM2VUQmphd0JDZmNFUGxGdWt2Wm9XM3FtUERHYjZRNEJ6UFE",
+      "title": "Sri Lanka’s UNP demands single government stance on US military strike on Cuba",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-29T13:45:56.473137+05:30"
+    },
+    {
+      "url_hash": "521f9557b6ded577",
+      "url": "https://www.newswire.lk/2026/12/29/cbsl-rates-today-rupee-depreciates-further-against-us-dollar-3",
+      "title": "CBSL rates today: Rupee depreciates further against US Dollar",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T13:46:38.307591+05:30",
+      "card_headline": "CBSL දත්ත: US Dollar විකුණුම් මිල රුපියල් 338.57 දක්වා නැවතත් ඉහළට"
     }
   ]
 }
