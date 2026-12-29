@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3e0a79c13663209d",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBka09oQVpoeUVGb1RVbTI0cmtreGxwLWk1YVA5R0NlQ0s5T29VVDZiQzlZQWxGTjBzdmhDelBBQVB5blJPQmRZ",
-      "title": "Religious leaders have a key role in shaping future generations – PM Harini",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T20:45:53.275171+05:30"
-    },
-    {
-      "url_hash": "4eb56793eb85d87f",
-      "url": "https://www.newswire.lk/2026/12/21/ship-attacks-in-strait-of-hormuz-hit-record-high-of-13-in-a-week",
-      "title": "Ship attacks in Strait of Hormuz hit record high of 13 in a week",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T20:45:53.287782+05:30"
-    },
-    {
-      "url_hash": "ae2d41d9df7f7195",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRjgtQ3hPaEIyLUtlVDBMbmRJamhzNUpjb3JDVkFmbDB1UjgxSWNOVmw3TGdXdE9MOWtxZGs1UnpMMmNqMDB4Y3J1c0xmb2V4Z3VXNUxyMG9xX1lrWDAzWW1ERm14emhZZmVEdnFjemhBN2lvUFlGWldlVHRoUVBXeXJib3J2eFhPWXpJaFFXMDdxY0FUTEFQWUlpWTBaelZiLUxXeUVtaC1tV2ZtMGFEdVJ0V3l1MC1fMTcxZGp3N3U4NFk2dVBuZTJmeGZCckVrbXdzX1FmcTlRZkRTYXNMQw",
-      "title": "India vs Sri Lanka T20: Shreyas Iyer Keeps Playing XI Under Wraps Ahead Of Rajkot Opener",
-      "source_name": "Gujarat Samachar",
-      "seen_at": "2026-12-21T20:45:53.300231+05:30"
-    },
-    {
-      "url_hash": "215f8a474bea204a",
-      "url": "https://hiru.lk/v1xDz5",
-      "title": "ජනපති නත්තලට 10,000ක තෑග්ගක් දෙන්නේ නෑ - CERT වෙතින් නිවේදනයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T20:45:53.312173+05:30"
-    },
-    {
       "url_hash": "a757a0553076cb52",
       "url": "https://www.newswire.lk/2026/12/21/history-air-india-flies-to-london-using-fuel-made-partly-from-used-cooking-oil",
       "title": "History: Air India flies to London using fuel made partly from used cooking oil",
@@ -11010,6 +10982,35 @@
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-29T16:46:22.946616+05:30",
       "card_headline": "ගාල්ල නගරයේ නව මාර්ග 2ක Metro Bus සේවාවේ නිරීක්ෂණ ධාවනය ඇරඹෙයි"
+    },
+    {
+      "url_hash": "a6265f67756c1d37",
+      "url": "https://dailynews.lk/2026/12/29/local/1059867/china-reaffirms-strong-ties-with-iran",
+      "title": "China reaffirms strong ties with Iran",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-29T17:01:26.200981+05:30"
+    },
+    {
+      "url_hash": "88f5f079bdfc8283",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVHRDeURZZFVRSXhmSkR3SGY1VVpBSWFpMDFQY1I3dm40UzN4d0owelJBRkFreWhoTkxpQWp3TjdFQjNaUkluV1ZfYlNObFRhV1p0RjNkTnVyQzJXQmt1c0VHcXRCY092Y1ZPZWdibm52QVJpQ1VqRE5kOHlKYzJrUUplNklhT1VYSkhCSW9Mc1l4TjhYc2FfRUYwM09MaW0wcEJIVmkwUS1ZWjNRVVhnRzE3U3pvMG5zbFZUamxVT0FMRGJtS0NLZ2xCQ2Z6Ulk3VGgwSWNaWGtGcGFNdEFvWmswQ3A",
+      "title": "Two nearly intact skeletons, around 3,000 years old, found outside the urns at a burial site in southern India",
+      "source_name": "La Brújula Verde",
+      "seen_at": "2026-12-29T17:01:26.212887+05:30"
+    },
+    {
+      "url_hash": "df3d58e53f049187",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-29T17:01:26.224563+05:30"
+    },
+    {
+      "url_hash": "91c7f82e4527fc5d",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqNWJmdWktS0dmb1d5OFFzYTQwQnRoOVBUSWVwbDZCNUxhVzhsSmwtRW1BWkJRN3hxNkJERDd5T2xIVTdJcFJR",
+      "title": "Ishara Sewwandi further remanded over ‘Ganemulla Sanjeewa’ murder case",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T17:01:41.633813+05:30",
+      "card_headline": "ගණේමුල්ල සංජීව ඝාතන නඩුව: ඉෂාරා සෙව්වන්දි තවදුරටත් රක්ෂිත බන්ධනාගාරගත කෙරේ"
     }
   ]
 }
