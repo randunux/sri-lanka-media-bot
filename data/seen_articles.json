@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "88e671c03623d244",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YdE9oRGVyRG5uaG94UTUySGlmQk5VbjEzdUJ0M1BWaDljZGFsY3ZhbjFONnViYklfb1RFYndXNy1TRUs1M01Z",
-      "title": "Sri Lanka and UNICEF discuss strengthening cooperation on child welfare & protection",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T11:16:28.712286+05:30"
-    },
-    {
-      "url_hash": "4040f1e850c652f6",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RT2h5ck1UazhNUU5xbzVzRjZSTERWeUhHOWp5Nm95YW1Odjh5anp1Zk9EaEF5WWhMQjZsaHFXRmlnYWRnd1E",
-      "title": "Sri Lanka's only business publication",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-21T11:16:28.724966+05:30"
-    },
-    {
       "url_hash": "e356806109ef181e",
       "url": "https://hiru.lk/Kzf78Y",
       "title": "ලොවක් වසඟ කළ ෆ්‍රැන්කි වැලි අභාවප්‍රාප්ත වෙයි",
@@ -11004,6 +10990,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-29T07:46:12.498276+05:30",
       "card_headline": "බංග්ලාදේශ හිටපු ක්‍රිකට් නායක මෂ්රෆි මොර්ටාසා සහ ඔහුගේ පියා අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "902374cebd52598d",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkhRSjRMUjdSSlhRTU1mQUFmaXdwcUhsNndMTUNyY0t2N2lXZnRXVkFxcU5YcEp0anB5VF8wbWFPRUVDZl9uNDBUTUFGQnptd19faGpiYXVGdFl3N0ZPNGEzak9xclZhakpRekhud3lEdVBmeE5uZ21memdQY3hralktWDRJaUhXR19hUmN2bUZNT0pvVkRtbVU4dGo2R0JiajhicQ",
+      "title": "District Results - Anuradhapura",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T08:00:53.638612+05:30"
+    },
+    {
+      "url_hash": "ed10c7479264f756",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa2wzdlRNZGFmNkxXaldvWVM3Z2drekk5Q21XdjB0RTZJSV9hV1FRMTN2US0yNmRUQWRXeE5BZ2IyV2JOVFgwcmdlTVRpc0lTdzFLYzRLcTRqMDZzRHgzRlZmMGV2YXJ6RWg3bERZazVSdE43ZWROQ0k5YzlvR1ZKTzU0engyelRRM3l2T0tqaGtZM2IxZ1BUZzZXMjhvUQ",
+      "title": "No truth, no justice, no healing: Sri Lanka 17 years after its war",
+      "source_name": "Новини про права людини",
+      "seen_at": "2026-12-29T08:00:53.656053+05:30"
     }
   ]
 }
