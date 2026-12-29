@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7e4c79d510fc4203",
-      "url": "https://www.newswire.lk/2026/12/21/cid-launches-investigation-into-hoax-bomb-threat-at-bia",
-      "title": "CID launches investigation into hoax bomb threat at BIA",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T11:01:59.390764+05:30",
-      "card_headline": "කටුනායක ගුවන්තොටුපළට ලද ව්‍යාජ බෝම තර්ජනයක් ගැන CID විමර්ශන ආරම්භ කෙරේ"
-    },
-    {
-      "url_hash": "abf5874dbdd23431",
-      "url": "https://hiru.lk/Ta4Fc5",
-      "title": "පාස්කු ප්‍රහාරයට මාස 92ක් - මියගිය අය සිහිපත් කරමින් කටුවාපිටියේ විශේෂ දිව්‍ය පූජාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T11:02:13.058855+05:30",
-      "card_headline": "පාස්කු ප්‍රහාරයට මාස 92ක් සපිරීම වෙනුවෙන් කටුවාපිටිය දෙමැදුරේදී විශේෂ දිව්‍ය පූජාවක්"
-    },
-    {
       "url_hash": "88e671c03623d244",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YdE9oRGVyRG5uaG94UTUySGlmQk5VbjEzdUJ0M1BWaDljZGFsY3ZhbjFONnViYklfb1RFYndXNy1TRUs1M01Z",
       "title": "Sri Lanka and UNICEF discuss strengthening cooperation on child welfare & protection",
@@ -11005,6 +10989,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-29T07:31:11.727941+05:30",
       "card_headline": "ටෙලිග්‍රෑම් හරහා කළ රුපියල් කෝටියක මුදල් වංචාවක් සම්බන්ධයෙන් සැකකරුවෙකු අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "73ac461224fa938e",
+      "url": "https://hiru.lk/2WQFPz",
+      "title": "කියුබාවට එල්ල කළ අමෙරිකානු ප්‍රහාරය ජවිපෙ හෙළා දකී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T07:45:49.611073+05:30"
+    },
+    {
+      "url_hash": "acb1b96f3d08e891",
+      "url": "https://hiru.lk/MwNv1A",
+      "title": "බංග්ලාදේශ හිටපු ක්‍රිකට් නායක මෂ්රෆි මොර්ටාසා සහ ඔහුගේ පියා අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T07:46:12.498276+05:30",
+      "card_headline": "බංග්ලාදේශ හිටපු ක්‍රිකට් නායක මෂ්රෆි මොර්ටාසා සහ ඔහුගේ පියා අත්අඩංගුවට"
     }
   ]
 }
