@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "880d5ccff804999d",
-      "url": "https://www.newswire.lk/2026/12/21/sltb-deploys-80-additional-buses-for-festive-season-travel",
-      "title": "SLTB deploys 80 additional buses for festive season travel",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T10:01:03.778693+05:30",
-      "card_headline": "උත්සව සමයේ ගමන් පහසුවට අතිරේක බස් 80ක් සහ ධාවන වාර වැඩි කරයි"
-    },
-    {
       "url_hash": "ab59acb3ac2584de",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92Rm85N1htYW5ybHBZTTRibGhMY0g1R3QydDJQbkNJbzRKMVI4clZ1aHQ0SnRfanUxc1o2Q3ZmSzAxVU1KVDFB",
       "title": "42-year-old man dies after falling from bus in Dompe",
@@ -11004,6 +10996,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-29T06:31:34.554740+05:30",
       "card_headline": "දිවයින පුරා වැසි තත්ත්වය තියුණු ලෙස ඉහළට: මිලිමීටර් 100ක තද වැසි ප්‍රදේශ රැසකට"
+    },
+    {
+      "url_hash": "de985d5cdded9e9d",
+      "url": "https://www.newswire.lk/2026/12/29/srilankan-airlines-says-cabin-crew-strike-suspended-within-hours",
+      "title": "SriLankan Airlines says cabin crew strike suspended within hours",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T06:46:56.644698+05:30",
+      "card_headline": "කැබින් කාර්ය මණ්ඩල වර්ජනය පැය කිහිපයකින් අත්හිටුවයි: ගුවන් ගමන්වලට බාධාවක් නැහැ"
     }
   ]
 }
