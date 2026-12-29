@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8d9afaed55b31aec",
-      "url": "https://www.newswire.lk/2026/12/21/wedding-trip-turns-tragic-as-young-man-goes-missing-at-galle-sea",
-      "title": "Wedding trip turns tragic as young man goes missing at Galle sea",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T18:52:52.227333+05:30",
-      "card_headline": "මහමොඩර මුහුදේ දිය නෑමට ගිය තරුණයා මුහුදට ගසාගෙන ගොස් අතුරුදන්"
-    },
-    {
-      "url_hash": "ceb385dc8b5345d0",
-      "url": "https://www.newswire.lk/2026/12/21/fight-against-drugs-president-meets-youth-undergoing-rehabilitation",
-      "title": "Fight against drugs: President meets youth undergoing rehabilitation",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T18:53:12.664536+05:30",
-      "card_headline": "පැල්මඩුල්ල මිතුරු මිතුරෝ මධ්‍යස්ථානයට ගිය ජනපති පුනරුත්ථාපන තරුණයන් හමුවෙයි"
-    },
-    {
-      "url_hash": "65dcd0ffc9ef989b",
-      "url": "https://www.newswire.lk/2026/12/21/special-train-services-announced-for-christmas-and-year-end-holidays",
-      "title": "Special train services announced for Christmas and year-end holidays",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T19:00:52.263069+05:30"
-    },
-    {
-      "url_hash": "3dd15391d55c88f7",
-      "url": "https://hiru.lk/H260fQ",
-      "title": "අමෙරිකාවේ නව AI චිප් සීමාවලට එරෙහිව දැඩි පියවර ගන්නා බවට චීනයෙන් අනතුරු ඇඟවීම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T19:00:52.273764+05:30"
-    },
-    {
       "url_hash": "331f6226f60203ed",
       "url": "https://hiru.lk/84GmPT",
       "title": "සාජාහි මාරක රිය අනතුරක් – 12ක් මරුට, 31කට තුවාල",
@@ -11011,6 +10981,35 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T15:18:26.282327+05:30",
       "card_headline": "යාපනය මුහුදේ අනතුරට ලක්වූ බෝට්ටුවක ධීවරයන් 3 දෙනෙකු නාවික හමුදාව බේරාගනියි"
+    },
+    {
+      "url_hash": "dc770512e7aacf86",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uOEdoTTB5RWpaRk9ENXNudi1VSmNhR2QzdkNkTlZxZGhnWVNRV3MtQWduS3FiaFp0b0JqVEs2ejVaYzdQU3pr",
+      "title": "Five injured after car crashes into wild elephant in Thanamalwila",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T15:30:54.321745+05:30"
+    },
+    {
+      "url_hash": "cab81f617f34052e",
+      "url": "https://hiru.lk/Q9Qr8G",
+      "title": "මතීෂ පතිරණ යළි ජාත්‍යන්තර පිටියට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T15:30:54.339478+05:30"
+    },
+    {
+      "url_hash": "be5b22f472076a66",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xckxEWXNVNktpQVpBbDMySXEwYk5VZi1Cck9DMzhlV3JFS1ZfdDZSSC1PQzZqOUVNZ1NaRnFJaDBSQW9ZVEJZ",
+      "title": "American Air suspends Cuba flights through the New Year after US strikes",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T15:30:54.356498+05:30"
+    },
+    {
+      "url_hash": "8bec0b790cf4308a",
+      "url": "https://www.newswire.lk/2026/12/29/31-year-old-man-arrested-over-death-of-sri-lankan-woman-in-italy",
+      "title": "31-year-old man arrested over death of Sri Lankan woman in Italy",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T15:33:01.491043+05:30",
+      "card_headline": "මිලාන්හිදී ශ්‍රී ලංකා කාන්තාවක මියයාමේ සිද්ධියට 31 හැවිරිදි ශ්‍රී ලාංකිකයෙක් අත්අඩංගුවට"
     }
   ]
 }
