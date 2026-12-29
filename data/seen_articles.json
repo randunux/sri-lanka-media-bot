@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8a970f8e14e4cb2d",
-      "url": "https://www.newswire.lk/business/orionstellar-partners-with-south-koreas-eze-corporation-to-establish-sri-lankas-first-tia-rated-3-carrier-neutral-ai-data-centre",
-      "title": "OrionStellar Partners with South Korea’s EZE Corporation to Establish Sri Lanka’s First TIA Rated-3 Carrier-Neutral AI Data Centre",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T07:16:29.401636+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ ප්‍රථම AI දත්ත මධ්‍යස්ථානය ඉදි කිරීමට NVIDIA GPU තාක්ෂණය සමඟ OrionStellar ගිවිසුමකට"
-    },
-    {
-      "url_hash": "6b506387f8a2f9e7",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aSU1RRVZQQzVyVmhHbFZkd0dtTDRUcHlvaTdvbFl1amtZSEFYVHB3ZGpQWlJyWjFsZGdWR0NHTXdtdlVFNUhR",
-      "title": "Top achievers of 2026 A/L Exam announced",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T07:30:59.555047+05:30"
-    },
-    {
-      "url_hash": "760421a1b351df9b",
-      "url": "https://www.newswire.lk/business/fire-heritage-and-home-sri-lankan-chef-gayan-pieris-brings-ancestral-cooking-to-melbourne",
-      "title": "Fire, Heritage and Home: Sri Lankan Chef Gayan Pieris Brings Ancestral Cooking to Melbourne",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T07:30:59.573424+05:30"
-    },
-    {
-      "url_hash": "204e6c6af1eaf46d",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOajg0NE85NDdmdFNTeF9OZzRzM3hvQTFCOV9CQmczZ3VLWU51NW05MFhaMGR4eU12T3JGUlV4X0NrYkRKem5xZUV0dGJzQ2NVNEJXYjNrYUloZjBfb1hfdWxGNVNiUHlScUk0LUJnc2FBQ2FEN2s5bG9aTjRPYVE5NnFzZGVqczdKLVA4NXFva0hlVTJUWEctYw",
-      "title": "Beyond headcount: Turning people investment into real value",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T07:30:59.591252+05:30"
-    },
-    {
       "url_hash": "30574b7252ca9510",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazRtV3gtTE9YV1F5Sl9pYWFtaGY0a0FLc0tHdXlJQjFJQk12NGRJVnN5dmhURGI1MzYyY3NRNHJQNU9wbzV0MjRvXzdCNk5kd0VER2dWTlY0cmxQOWpJellrbnZXRHJqc092OTE2YkRnbFZVSi0tQlRWTlRkM3RmY3R3cXpXRlQ0SkswQUR1ejdqeGx1cm1lUTAwM1dwdGVyeV9TYzNTeFBlTFhiUmw2U2V1OWJyX1dq",
       "title": "TEDxColombo 2026 explores ‘The Fractured Paradox’ and what Sri Lanka is ready to rethink",
@@ -11008,6 +10979,34 @@
       "title": "Gas shortage due to government’s erratic policies – SJB",
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-30T02:00:54.359644+05:30"
+    },
+    {
+      "url_hash": "d890c2d598ffc25a",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBVcFlyLUNaTUZ4dkQta21NeFp4YWVpOWlMQm15MDVCTkJ5UTk5SmNUUmwxaVV1dXRDbktlcHlEaUpNaGpsUHYw",
+      "title": "MP Chamara Sampath claims current gas shortage unlikely to end within 2-3 days",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T03:03:42.480539+05:30"
+    },
+    {
+      "url_hash": "ae06e86b9b9dbb52",
+      "url": "https://www.newswire.lk/2026/12/30/11-year-old-boy-becomes-mongolias-highest-buddhist-spiritual-leader",
+      "title": "11-year-old boy becomes Mongolia’s highest Buddhist spiritual leader",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T03:03:42.498486+05:30"
+    },
+    {
+      "url_hash": "d197ee9aa36b55b8",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xNXktenJPRHVyZjU4eUdjdGpabm5RTlNVa2hSRWpVREhwOG5pamc4VnNyU05XUWcyanppa09JS3MxMGg3a1luYnNR",
+      "title": "China banks on Sri Lanka peace dividend",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-30T03:03:42.516267+05:30"
+    },
+    {
+      "url_hash": "589c60d8779d692c",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTdISno3WmFaa1hmX2M0b291NHpBWmpqQ045WmtMZ3FjTW01bVlKNTQtakFyNV9qckFtTXd5bTZvajQtZVlXbi0xWGNVTXhKUmVOYk54b1ZHdldKb3JoVkN2NklkY3EtaFJOUmpiV05CV0tyMkgtOFZGaXQ4TThtdjRoY0l0WE5QMHBKa2ZITXNsZVNNUE5hMzJyTnBKYU1qbFJveg",
+      "title": "Sri Lanka Breaks its 2025 Tourism Record, India Remains Biggest Source Market",
+      "source_name": "DD News",
+      "seen_at": "2026-12-30T03:03:42.533933+05:30"
     }
   ]
 }
