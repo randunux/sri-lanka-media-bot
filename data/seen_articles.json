@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b3720ce04e070c2f",
-      "url": "https://hiru.lk/T9f3Sv",
-      "title": "දඹුල්ලේ එළවළු මිල ඉහළ අගයක",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T16:53:11.557825+05:30",
-      "card_headline": "දඹුල්ල ආර්ථික මධ්‍යස්ථානයේ එළවළු තොග මිල යළිත් ඉහළ අගයකට"
-    },
-    {
-      "url_hash": "790df40b5e30beed",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGhDX2lDZnZINGdCRWZRcGxkSzEzUDRmaWZVc3BmRTRBQ0EzMXVfVG1QbWNwUFdRYmZSVjN5NjhjY0pYaVhWQVpYMDBoRWhGUnMtbDlnSG5ZOVRDMjBSSF83SkdNS1VKS2czczB1T01maUUzbkZMRDFPcmY4bnpxVkczMnM1SERDT3Y4cUVNU3EyVHVSLTc5Q2tSc0dST3ByYUlOR1loWXNzbmtzWXFzTWpianNubVYtS3k0",
-      "title": "Sajith discusses geopolitics with former Singaporean Minister - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-21T17:00:58.302717+05:30"
-    },
-    {
-      "url_hash": "65a0d0abc5400539",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2EyZEljdFkyVnhqYk5LQXgtRVNGbWpzd3VfR3NSdjJGNFNDdUtyN2VOXzFsNm1fLWgteXJndUNheUp1LWJSX1VJclM2NVJIb3M3R0hBWnNlS1hPdGJ5Mm1IWGFxOTZwcjFZVG5mNmJwU0tNdFhIWHIyNjlCNUN4NldpcXpFUnZF",
-      "title": "Sri Lanka's Bold Ambition to Bring Water to Its Dry Zone",
-      "source_name": "Asian Development Bank",
-      "seen_at": "2026-12-21T17:00:58.321811+05:30"
-    },
-    {
       "url_hash": "97a477f0f9b3ba9f",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
       "title": "China threatens 'measures' against US laws to restrict AI chip exports",
@@ -11006,6 +10984,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T12:33:39.512810+05:30",
       "card_headline": "ගෝලීය ගමන් බලපත්‍ර දර්ශකයේ ශ්‍රී ලංකාව 172 වැනි තැනට පහළට වැටෙයි"
+    },
+    {
+      "url_hash": "7efc5389dfdd8edb",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU016RzJEc21mbktIaUFlcGE5S09CZzRQZWppQUREeEYzSFg0cXlxNTM3aG9FeVN1TllIR2hLZ25jOTdSNWswYXZjUzdfOVRfOVk3MmF1U1piSTZfaTI5QUhUdnc0MGxrRGt5LVcycFp5c1ZDT2xuQVdLN1RBY05yRjQtVndLeWY5UU5GMHJ0SU0xNDNlekFyMURiVk5YdHc",
+      "title": "District Results - Kalutara",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T12:45:58.006513+05:30"
+    },
+    {
+      "url_hash": "2649fffb076fc9bc",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JV3BZcjFJOVQ1WlMxVWVSQ1BIZmxPMXNuVzk1T3NwV1k0YkhFUm5meWdjeDQ1TEdWdjJfRk1Hc1Q4dXBNNVhj",
+      "title": "2027 will be a challenging year for Sri Lanka - Opposition Leader",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T12:46:13.811812+05:30"
+    },
+    {
+      "url_hash": "348dfa77845d955c",
+      "url": "https://www.newswire.lk/2026/12/29/major-allegations-against-npp-proven-wrong-current-issues-minor-deputy-minister",
+      "title": "Major allegations against NPP proven wrong, current issues minor: Deputy Minister",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T12:46:34.000608+05:30",
+      "card_headline": "ප්‍රතිපත්තිය ගැන චෝදනා බොරු වූ බව නියෝජ්‍ය ඇමති චතුරංග පවසයි"
     }
   ]
 }
