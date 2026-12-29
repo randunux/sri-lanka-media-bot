@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0da8af74d61688d1",
-      "url": "https://srilankacricket.lk/2026/12/harshitha-samarawickrama-appointed-sri-lanka-womens-national-team-captain",
-      "title": "Harshitha Samarawickrama Appointed Sri Lanka Women’s National Team Captain",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-21T12:47:23.423514+05:30",
-      "card_headline": "ශ්‍රී ලංකා කාන්තා ක්‍රිකට් නව නායිකාව ලෙස හර්ෂිතා සමරවික්‍රම පත් කෙරේ"
-    },
-    {
-      "url_hash": "33ff1b1c7317e736",
-      "url": "https://srilankacricket.lk/2026/11/prima-under-15-slyl-2026-squads",
-      "title": "Prima Under 15 SLYL 2026 | Squads",
-      "source_name": "Sri Lanka Cricket (Official)",
-      "seen_at": "2026-12-21T13:00:58.091286+05:30"
-    },
-    {
       "url_hash": "acd034c1e3d8122d",
       "url": "https://www.newswire.lk/2026/12/21/chatgpt-maker-halts-ai-experiment-after-agents-plan-unauthorised-group-wedding",
       "title": "ChatGPT maker halts AI experiment after agents plan unauthorised ‘group wedding’",
@@ -11000,6 +10985,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T10:16:30.819870+05:30",
       "card_headline": "LTTE සංවිධානය යළි නැංවීමේ උත්සාහයන් ගැන ජාතික ආරක්‍ෂාවට ඉහළ අවධානයක් අවශ්‍යයි — SLPP කියයි"
+    },
+    {
+      "url_hash": "11b069d94c0984f5",
+      "url": "https://www.newswire.lk/2026/12/29/widowmaker-heart-attack-at-39-survivor-shares-four-warning-signs-you-should-never-ignore",
+      "title": "‘Widowmaker’ heart attack at 39: Survivor shares four warning signs you should never ignore",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T10:31:19.436739+05:30"
+    },
+    {
+      "url_hash": "e0c30ebe82e359e0",
+      "url": "https://hiru.lk/vJVd87",
+      "title": "ඉතාලියේදී ශ්‍රී ලාංකික කාන්තාවක් අබිරහස් ලෙස මියයයි – ශ්‍රී ලාංකික තරුණයෙකු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T10:31:42.618255+05:30",
+      "card_headline": "ඉතාලියේ ශ්‍රී ලාංකික කාන්තාවක් මරණයට පත්වීම සම්බන්ධයෙන් තරුණයෙකු අත්අඩංගුවට"
     }
   ]
 }
