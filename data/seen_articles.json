@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7ffb5c3185ab4dc3",
-      "url": "https://www.cricinfo.com/ci/content/story/1567920.html",
-      "title": "India and Sri Lanka meet in Rajkot mismatch",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-21T19:45:54.049904+05:30"
-    },
-    {
-      "url_hash": "1e812c2b6f64a136",
-      "url": "https://hiru.lk/V2Db5f",
-      "title": "විවාහ මංගල උත්සවයකට ගාල්ලට පැමිණි තරුණයෙකු මුහුදේ අතුරුදන්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T19:46:34.947295+05:30"
-    },
-    {
-      "url_hash": "bfde345b25b12a27",
-      "url": "https://www.newswire.lk/2026/12/21/sl-cert-warns-of-fake-rs-10000-christmas-gift-claim-using-presidents-name",
-      "title": "SL CERT warns of fake Rs. 10,000 Christmas gift claim using President’s name",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T19:46:50.933611+05:30",
-      "card_headline": "ජනපතිගේ නමින් සංසරණය වන රුපියල් 10,000ක නත්තල් ත්‍යාගය මුල් කරගත් ව්‍යාජ පණිවිඩයක් ගැන අවධානයෙන්"
-    },
-    {
-      "url_hash": "a8754a3824611fae",
-      "url": "https://hiru.lk/7q1yL6",
-      "title": "ගාලු පාරේ රථවාහන තදබදයක් - විකල්ප මාර්ග භාවිත කරන ලෙස උපදෙස්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T19:46:52.462591+05:30"
-    },
-    {
       "url_hash": "5b66366bc768c1fe",
       "url": "https://hiru.lk/RkZb07",
       "title": "වාහනවල නත්තල් සැරසිලි සවිකරන්නන්ට පොලිසියෙන් අනතුරු ඇඟවීමක්",
@@ -11010,6 +10981,36 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-29T16:01:18.698482+05:30",
       "card_headline": "ද්විපාර්ශ්වික සබඳතා ශක්තිමත් කරමින් බංග්ලාදේශ අග්‍රාමාත්‍යවරයා හමුවෙයි"
+    },
+    {
+      "url_hash": "53962a439488d484",
+      "url": "https://www.newswire.lk/2026/12/29/pyramid-schemes-cbsl-lists-28-prohibited-entities",
+      "title": "Pyramid schemes: CBSL lists 28 prohibited entities",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T16:15:40.984495+05:30"
+    },
+    {
+      "url_hash": "28182b1c7253e405",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUVJXX3ZteEJqWFNyUnhCaFF2MEVla0V5bE9iU01JVV96Z2NYZVJ3YWNWLXR1X2tQcW1GS1F6emIzZ2tsaUFDOEQtTnI2U0kzYUJQbmJ6OEhkeU5ob2FzVHRxTTlYNXNSbERjNlJ1STB2bndIRmYwS1FKbW9wLU56MTdxN1pWRVhEaWhlRHMzUFFHcnPSAZsBQVVfeXFMTWdrNG9jNHpGS0lFNlI5UUdFamh2OFRQU0ppa3dHeDN4WkhLMWZpVlBVNGxhUGZRMW9YdnNGcGp1SnV3UzBzcERlOVhKUFpUVW4tM3dpbDdwWFowank5RFBvaGlEeDVXUllhWUt6Uks0cVpNTHhfWEZQYkFXeDJGdXQ5N3Y1dUVfdXozMHNBU2Rkb0hEemhSLXVhTFk",
+      "title": "Sri Lanka’s Rwanda Visit Raises Questions Over Economic Returns",
+      "source_name": "Trendsnafrica",
+      "seen_at": "2026-12-29T16:15:40.994499+05:30"
+    },
+    {
+      "url_hash": "72ae2675bbd83d47",
+      "url": "https://www.newswire.lk/2026/12/29/nice-marketing-corp-added-to-central-banks-list-of-28-prohibited-companies-apps-full-list",
+      "title": "NICE Marketing Corp added to Central Bank’s list of 28 prohibited companies & apps : Full list",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T16:17:08.339277+05:30",
+      "card_headline": "CBSL තහනම් කළ පිරමිඩ ජාවාරම් ලැයිස්තුවට NICE Marketing සමාගමත් එක්වෙයි"
+    },
+    {
+      "url_hash": "ccec2a9a872e4d8c",
+      "url": "https://hiru.lk/k3HpMM",
+      "title": "කොටස් වෙළෙඳපොළ අදත් ඒකක 35.97 කින් පල්ලම් බහී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T16:19:31.065802+05:30",
+      "card_headline": "කොළඹ කොටස් වෙළෙඳපොළ දර්ශකය අද දිනයේදීත් ඒකක 35.97කින් පහළට"
     }
   ]
 }
