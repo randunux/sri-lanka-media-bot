@@ -1,126 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "84ac32bd9aa33357",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T02:00:47.374400+05:30"
-    },
-    {
-      "url_hash": "05a5b5727ff35191",
-      "url": "https://dailynews.lk/2026/12/22/sports/1058615/panadura-sumangala-thrashes-strong-thomians-by-innings-and-61-runs",
-      "title": "Panadura Sumangala thrashes strong Thomians by innings and 61 runs",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T02:00:47.385922+05:30"
-    },
-    {
-      "url_hash": "8cd86e16ce051b02",
-      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058686/trincomalee-port-revenue-reaches-rs-3-28-bn-under-npp-reform-drive",
-      "title": "Trincomalee Port revenue reaches Rs. 3.28 Bn under NPP reform drive",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T02:00:47.397347+05:30"
-    },
-    {
-      "url_hash": "3a05d8bf506a9b76",
-      "url": "https://dailynews.lk/2026/12/22/business/1058595/optimism-over-revival-of-sri-lanka-pakistan-free-trade-agreement",
-      "title": "Optimism over revival of Sri Lanka–Pakistan Free Trade Agreement",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T02:00:47.408762+05:30"
-    },
-    {
-      "url_hash": "e81df6db3b5a16f4",
-      "url": "https://dailynews.lk/2026/12/22/sports/1058622/maduwanthi-strikes-twice-as-blue-eagles-thrash-defenders-4-0",
-      "title": "Maduwanthi strikes twice as Blue Eagles thrash Defenders 4-0",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T02:00:47.420351+05:30"
-    },
-    {
-      "url_hash": "839382fc0fe7c1a7",
-      "url": "https://dailynews.lk/2026/12/22/sports/1058623/bowling-failure-cost-lankan-women-3rd-odi-against-australia",
-      "title": "Bowling failure cost Lankan Women 3rd ODI against Australia",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T02:00:47.431890+05:30"
-    },
-    {
-      "url_hash": "698ab5060c33569c",
-      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058688/depression-over-bay-of-bengal-likely-today",
-      "title": "Depression over Bay of Bengal likely today",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T02:01:03.483062+05:30",
-      "card_headline": "බෙංගාල බොක්කේ පීඩන අවපාතය ප්‍රබල අවපාතයක් දක්වා වර්ධනය වීමේ අවදානමක්"
-    },
-    {
-      "url_hash": "821ab0a47ac011e3",
-      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058676/talks-on-indo-lanka-investment-treaty",
-      "title": "Talks on Indo-Lanka Investment Treaty",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T03:00:55.708190+05:30"
-    },
-    {
-      "url_hash": "ef9da8ffd1ae3783",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZWpNTzM4N2VRbXhHUTAzSmRMNTh2MWlYN3dzQ0FkZUZ5YnA5WkJaNnEwU3ZUazVwaDVIWmpMLVNNWmFod1A4alE0UUEtd3FrdFF6ak9meFFYVkdUdlpaTEFpS1ZrR3lOWEpoZ3pvWktMTENacmJJVVl3V2NhRU9BQzZ4TmNQQQ",
-      "title": "Has Government abolished wrong tourism levy?",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T03:00:55.721514+05:30"
-    },
-    {
-      "url_hash": "9a9f5e4003ce4f39",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnM1aVlFMmpLODhJYi1RVzdoa1hBVXdOWVV6SkZPQkpuejBLZGZUVHNnQUJxZTFOS0h5U2RBU004bExDTGJBWkp4VFgzUldxLUxNTUlQdkI1NGFPTmdqOEdPSEUtMW9rNUxHNi10eGljSzBMU21Ub0lhZEdZQjRDQnRlSHBIUkVRLU56M05SZVQ0dWlVcGZoWENSOGlhd19DWFFR",
-      "title": "District Results - Polonnaruwa",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T04:00:49.082332+05:30"
-    },
-    {
-      "url_hash": "65b982e417e36bd5",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T04:00:49.096661+05:30"
-    },
-    {
-      "url_hash": "e56339df4f7c82bd",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T04:00:49.112511+05:30"
-    },
-    {
-      "url_hash": "006afcbd922e565a",
-      "url": "http://island.lk/lal-kanthas-blunt-talk-food-for-thought",
-      "title": "Lal Kantha’s blunt talk: Food for thought",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-22T05:01:07.490571+05:30"
-    },
-    {
-      "url_hash": "4a8b052bf6b25549",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T05:01:07.505326+05:30"
-    },
-    {
-      "url_hash": "b64a8f822b023913",
-      "url": "http://island.lk/prime-minister-meets-second-and-third-generation-young-sri-lankans-living-overseas",
-      "title": "Prime Minister Meets Second- and Third-Generation Young Sri Lankans Living Overseas",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-22T05:01:07.519969+05:30"
-    },
-    {
-      "url_hash": "38c43229521a83bf",
-      "url": "http://island.lk/special-christmas-carol-concert-commences-at-the-presidential-secretariat",
-      "title": "Special Christmas Carol Concert commences at the Presidential Secretariat",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-22T06:00:55.673495+05:30"
-    },
-    {
-      "url_hash": "6c8c42c96d50299c",
-      "url": "http://island.lk/president-participates-in-religious-observances-at-historic-galpoththawela-rajamaha-viharaya-in-pelmadulla",
-      "title": "President Participates in Religious Observances at Historic Galpoththawela Rajamaha Viharaya in Pelmadulla",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-22T06:00:55.685658+05:30"
-    },
-    {
       "url_hash": "f90daa9b5b4e204a",
       "url": "http://island.lk/sri-lanka-face-sterner-test-as-t20i-series-gets-underway",
       "title": "Sri Lanka face sterner test as T20I series gets underway",
@@ -11016,6 +10896,126 @@
       "title": "නිසල වන පියසත් අද සොවින් ළතැවෙයි",
       "source_name": "Hiru News",
       "seen_at": "2026-12-29T19:15:54.860900+05:30"
+    },
+    {
+      "url_hash": "6b784df4074ce220",
+      "url": "https://www.newswire.lk/2026/12/29/south-korea-immigration-websites-hacked-nearly-400000-foreigners-personal-records-exposed",
+      "title": "South Korea immigration websites hacked: Nearly 400,000 foreigners’ personal records exposed",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T00:01:41.122980+05:30"
+    },
+    {
+      "url_hash": "f2b5c73e470dc705",
+      "url": "https://dailynews.lk/2026/12/29/local/1060084/trump-claims-iran-is-eager-for-deal-to-end-war-with-us",
+      "title": "Trump claims Iran is eager for deal to end war with US",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T00:01:41.134716+05:30"
+    },
+    {
+      "url_hash": "b03b6432b5be4de0",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+      "title": "US strike on Havana in maps and images",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T00:01:41.146079+05:30"
+    },
+    {
+      "url_hash": "3087eea94b72087d",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE81X21wdFlGVnBqSVJHRW1JR0VGV01EbkV3dTNiUGJfcjRWRzZ4SmpyWjZxbnNNRnZjSXFqQlFHbTBnMG1Pbk1n",
+      "title": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T00:01:41.157800+05:30"
+    },
+    {
+      "url_hash": "68c1ed1a44124837",
+      "url": "https://dailynews.lk/2026/12/29/local/1060031/two-new-fuel-storage-tanks-to-boost-national-fuel-reserves",
+      "title": "Two new fuel storage tanks to boost national fuel reserves",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T00:01:41.168956+05:30"
+    },
+    {
+      "url_hash": "436b29b81e5bffcd",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T00:01:41.180141+05:30"
+    },
+    {
+      "url_hash": "323c32d62ee80930",
+      "url": "https://hiru.lk/8kKY8n",
+      "title": "මත්ද්‍රව්‍ය ව්‍යසනය පරාජය කිරීමට රාජකාරියෙන් ඔබ්බට ගිය කැපවීමක් අවශ්‍යයි - ජනපති",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T00:01:41.191148+05:30"
+    },
+    {
+      "url_hash": "48c5299a61551b71",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ITy1wTEJKZ0pTbmlJdVdMRGNSTThVaFhBSnlSYVBjelM1dWgwUHNaRjNxRUFwQUdIZDVqeGM2YU5jRmdLLTFB",
+      "title": "Gampaha Osman makes confidential statement before Colombo Chief Magistrate",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T00:01:41.202157+05:30"
+    },
+    {
+      "url_hash": "f6087c8b45d44bf9",
+      "url": "https://www.newswire.lk/2026/12/29/indian-man-wins-praise-from-sri-lankan-cricketer-after-returning-lost-wallet",
+      "title": "Indian man wins praise from Sri Lankan cricketer after returning lost wallet",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T00:01:41.213201+05:30"
+    },
+    {
+      "url_hash": "92d15510894f37b6",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T00:01:41.224202+05:30"
+    },
+    {
+      "url_hash": "056481900dd197f2",
+      "url": "https://hiru.lk/csDX3n",
+      "title": "විෂ්මාගේ මරණයට ඩොලර් 160,000ක වන්දියක් ගෙවන්න නියම කළ තීන්දුවට එරෙහිව ජපන් රජයෙන් අභියාචනයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T00:01:41.235281+05:30"
+    },
+    {
+      "url_hash": "5da0fa2287ddcc59",
+      "url": "https://dailynews.lk/2026/12/29/local/1059948/anojan-sivarasa-receives-final-settlement-documents",
+      "title": "Anojan Sivarasa receives final settlement documents",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T00:01:41.246520+05:30"
+    },
+    {
+      "url_hash": "007497cb2e4d32d1",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T00:01:41.257509+05:30"
+    },
+    {
+      "url_hash": "a7fc481c3e624095",
+      "url": "https://hiru.lk/f7MYjF",
+      "title": "කියුබාවට සහාය දෙන්න ඇමති එරංග තානාපතිවරිය හමුවෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T00:01:41.268574+05:30"
+    },
+    {
+      "url_hash": "3e1611bcf1bec23a",
+      "url": "https://www.newswire.lk/2026/12/29/cmc-opens-ayurveda-and-local-food-outlet-at-town-hall",
+      "title": "CMC opens Ayurveda and local food outlet at Town Hall",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T00:01:41.279687+05:30"
+    },
+    {
+      "url_hash": "9cf3b3e7682ed598",
+      "url": "https://www.newswire.lk/2026/12/29/icc-world-test-championship-2025-2027-points-table-team-standings-12",
+      "title": "ICC World Test Championship 2025-2027 Points Table & Team Standings",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T00:01:41.290727+05:30"
+    },
+    {
+      "url_hash": "58d63dc4ba0f1ab1",
+      "url": "https://hiru.lk/8NgmSD",
+      "title": "තාක්ෂණික දෝෂයක් හේතුවෙන් කොළඹ සිට ක්වාලාලාම්පූර් බලා ගිය ශ්‍රී ලංකන් ගුවන් යානයක් ඉන්දුනීසියාවේ මේඩන් වෙත ගොඩ බස්වයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T00:02:03.568091+05:30",
+      "card_headline": "තාක්ෂණික දෝෂයක් නිසා ක්වාලාලාම්පූර් ගිය ශ්‍රී ලංකන් ගුවන් යානයක් ඉන්දුනීසියාවට ගොඩබසී"
     }
   ]
 }
