@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "94deb87d46efdb55",
-      "url": "https://hiru.lk/MP4gzc",
-      "title": "මෙරට උද්ධමනය යළිත් ඉහළ යයි – නොවැම්බරයේදී 9.8%යි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T18:31:05.535687+05:30"
-    },
-    {
-      "url_hash": "9e28fee0c0fb6f2f",
-      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-21T18:46:00.910567+05:30"
-    },
-    {
-      "url_hash": "a1c69adc0373d6e6",
-      "url": "https://hiru.lk/Zk3b1k",
-      "title": "විවාහ වෙන්න හැදූ AI බොට්ලා - OpenAI වැඩේ නවත්වයි!",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-21T18:46:00.928006+05:30"
-    },
-    {
       "url_hash": "8d9afaed55b31aec",
       "url": "https://www.newswire.lk/2026/12/21/wedding-trip-turns-tragic-as-young-man-goes-missing-at-galle-sea",
       "title": "Wedding trip turns tragic as young man goes missing at Galle sea",
@@ -11010,6 +10989,28 @@
       "source_name": "Lanka Business Online (Business)",
       "seen_at": "2026-12-29T15:05:32.183457+05:30",
       "card_headline": "පාකිස්තාන නායකයන් හමුවූ ඇමති ආනන්ද විජේපාල ද්විපාර්ශ්වික ආරක්ෂක සහයෝගීතාව ශක්තිමත් කරයි"
+    },
+    {
+      "url_hash": "ad42f9a831f8310e",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tak9ZbFJHc2t3VzJsWTdfaVVkWE42MmhLbEdsS21VZjJNZVUxREpUTlYyNFAtUWZIZmhBZWZXRm05N0R5RjVB",
+      "title": "Thai court suspends 25 senators in vote manipulation case",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T15:15:48.290559+05:30"
+    },
+    {
+      "url_hash": "3892c2a2a99cddc9",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12T25EeVRMYzFCUEZxVEJtMi1WWlJJM1J1TEoxVE5mcmw4YkpIYWhlb2h2TUkxNjJ1Q0hNeFM3cHh5aml4el8w",
+      "title": "Cuba responds with defiant message following US military strikes",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-29T15:15:48.301690+05:30"
+    },
+    {
+      "url_hash": "9a293530eeaf2ec6",
+      "url": "https://www.newswire.lk/2026/12/29/sri-lanka-navy-rescues-three-fishermen-from-flooding-trawler-off-jaffna",
+      "title": "Sri Lanka Navy rescues three fishermen from flooding trawler off Jaffna",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-29T15:18:26.282327+05:30",
+      "card_headline": "යාපනය මුහුදේ අනතුරට ලක්වූ බෝට්ටුවක ධීවරයන් 3 දෙනෙකු නාවික හමුදාව බේරාගනියි"
     }
   ]
 }
