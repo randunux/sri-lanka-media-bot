@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ab59acb3ac2584de",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92Rm85N1htYW5ybHBZTTRibGhMY0g1R3QydDJQbkNJbzRKMVI4clZ1aHQ0SnRfanUxc1o2Q3ZmSzAxVU1KVDFB",
-      "title": "42-year-old man dies after falling from bus in Dompe",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T10:15:43.361467+05:30"
-    },
-    {
-      "url_hash": "4563c4ae1c3164ce",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MLUFwYWZJY0RaUkU2ZjRrb3FycWJQTWZSaUM3R0kyT1ZfSFNYeWptSGR1SnBOT2tqVkJRM25ueFhGVW5zcDVv",
-      "title": "Four Pakistanis killed in attack in Iran's southeast: Foreign ministry",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-21T10:15:43.372847+05:30"
-    },
-    {
-      "url_hash": "e4efc1e2038064f9",
-      "url": "https://www.newswire.lk/2026/12/21/air-quality-deteriorates-across-several-parts-of-sri-lanka",
-      "title": "Air quality deteriorates across several parts of Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T10:16:09.910399+05:30",
-      "card_headline": "ලංකාවේ ප්‍රදේශ රැසක වාතයේ ගුණාත්මකභාවය පහළට: මධ්‍යම පරිසර අධිකාරියෙන් විශේෂ නිවේදනයක්"
-    },
-    {
-      "url_hash": "c7ef0653cb7df63a",
-      "url": "https://www.newswire.lk/2026/12/21/second-and-third-generation-sri-lankan-youth-living-overseas-meet-pm",
-      "title": "Second- and third-generation Sri Lankan youth living overseas meet PM",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-21T10:30:48.754902+05:30"
-    },
-    {
       "url_hash": "e96df3635e7f830f",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMlpERUxYeTFURHhEdlVncXFrVkZkQzFLMXV4OF8yNFlSVkpnQ2N3NjA5aFl2b0pmcVVENzBGdTNUcng5RGVtdkdua0xTWkRkanNwRW5aSW44aGh5WmliTXJzaDR4X1hSZXB1OHplazlJR1E2WEtPZnItQzlIZVFoWWRXYldfN20zMVdRWXpoNjZzR3VZMUlhVXUtYTJHeThNd3pCOFl5WUpLaEtSZjhtOUZSMDdEcUVtTXlnakN1UGtNQUVZV2ZKS245RzQ4cmdKTDN4UjlfVFVnTG9CVFBLcVZyd3kyMzRLZG9SM0NxV3VlU1MzMWliUWRqbmxyNmZGR0JZZC1YYnFtblBl",
       "title": "Sri Lanka: Assessment of Flooded Areas in the Villu System Using Drone-Based Data for Flood Mitigation Planning and Solutions - Technical Report (December 2026)",
@@ -11004,6 +10975,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-29T06:46:56.644698+05:30",
       "card_headline": "කැබින් කාර්ය මණ්ඩල වර්ජනය පැය කිහිපයකින් අත්හිටුවයි: ගුවන් ගමන්වලට බාධාවක් නැහැ"
+    },
+    {
+      "url_hash": "96e4fe1fd01be227",
+      "url": "https://hiru.lk/GzG2Rs",
+      "title": "කියුබාවට එල්ල වූ අමෙරිකානු ප්‍රහාරය ගැන එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලයේ හදිසි රැස්වීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T07:02:38.651576+05:30"
+    },
+    {
+      "url_hash": "60b2252dfdb72869",
+      "url": "https://hiru.lk/Nh13Ya",
+      "title": "ගුවන් මැදිරි කාර්ය මණ්ඩල වැඩවර්ජනය අත්හිටවූ බව ශ්‍රීලංකන් කියයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-29T07:02:41.854041+05:30"
+    },
+    {
+      "url_hash": "daa201959c66b65f",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaklTbXF2RWZ3VktkcWIyM3otMFZqalRGaXY1aFg5WC1fa1dxZWlpNEJRSWRSaTIxOC1qUkJRNGpJUnRTWThyTTlRbjdLenZaTXNwU2FnUzIyTWlyV0hqbTd0V0ZZV3ozTzd1MFFYcHhJSWdRU0MzTm1FMkhYRUN6MzFfQjhKXzRuQ1k3VktoZ2Rzdk5GTDB3Q2tkeUJCSU11OG5fbWFTR09HS3hi",
+      "title": "Local apparel exporters gain US tariff edge, but India’s EU deal looms",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T07:02:52.386166+05:30",
+      "card_headline": "ඇමෙරිකානු තීරුබදු වාසි ලබන ඇපරල් අපනයනකරුවන්ට ඉන්දියාවේ යුරෝපා ගිවිසුමෙන් අභියෝගයක්"
+    },
+    {
+      "url_hash": "9f43c1b4ca217fa4",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMU0yRWk4dVZxMTVMM3NwUjM1R3AwMHQyYnJsbFlNR1lqbWFTanJQbTRTTjMtSFI3S21WZFRCNFkwSXF6ZE9tQlNGVVlOUG1YNTJiRlF6bEtjRnFwZWUxNmJIX1ZPbVVfTzJCQ3IyZlM3Wm5odWJ1WHB5WGdRWHNZdzdkT1FjUVB3OWF3LVFZRVZnUmJJUEhnYUdwU0kwcXFiazBQT2RJMGRjUnlSZVk0",
+      "title": "High mortgage rates to squeeze global home buyers in 2027: Fitch",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-29T07:03:07.420707+05:30",
+      "card_headline": "ගෝලීය නිවාස ගැනුම්කරුවන්ට දැඩි බලපෑම්: උකස් පොලී අනුපාතික 2027 දී ඉහළටම"
     }
   ]
 }
