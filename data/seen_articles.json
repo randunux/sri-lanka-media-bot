@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "732bead80ff22b0e",
-      "url": "https://hiru.lk/Lfnaw2",
-      "title": "කැස්බෑව - බණ්ඩාරගම මාර්ගයේ යතුරුපැදි අමතර කොටස් වෙළඳසලක ගින්නක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T12:16:23.809337+05:30"
-    },
-    {
-      "url_hash": "e12a5ccabc321268",
-      "url": "https://www.newswire.lk/2026/12/22/over-4000-sri-lankans-leave-for-jobs-in-israel-in-2026",
-      "title": "Over 4,000 Sri Lankans leave for jobs in Israel in 2026",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T12:16:44.908715+05:30",
-      "card_headline": "ඊශ්‍රායල රැකියා සඳහා ශ්‍රී ලංකා ශ්‍රමිකයින් 4,146ක් පිටත්ව ගිය බව SLBFE පවසයි"
-    },
-    {
       "url_hash": "041c3b1e6d349606",
       "url": "https://www.newswire.lk/2026/12/22/new-tourist-bus-service-and-boat-pier-launched-in-kalpitiya",
       "title": "New tourist bus service and boat pier launched in Kalpitiya",
@@ -11010,6 +10995,20 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T09:16:31.417820+05:30",
       "card_headline": "ශ්‍රී ලංකා - බංග්ලාදේශ වෙළඳ ගිවිසුම කඩිනම් කිරීමට දෙරටේ නායකයින් සාකච්ඡා කරයි"
+    },
+    {
+      "url_hash": "b7108c4092e765c8",
+      "url": "https://www.newswire.lk/2026/12/30/remembering-a-fallen-hero-army-commander-visits-major-jayanaths-family",
+      "title": "Remembering a fallen hero: Army Commander visits Major Jayanath’s family",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T09:30:59.178703+05:30"
+    },
+    {
+      "url_hash": "75a230d2c62e381a",
+      "url": "https://hiru.lk/a1QTP9",
+      "title": "ජනාධිපති මහජන සම්බන්ධතා ඒකකය නව වසරේ සිට ඩිජිටල්කරණයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T09:30:59.197210+05:30"
     }
   ]
 }
