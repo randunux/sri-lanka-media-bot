@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "fa4bd21d34a5163d",
-      "url": "https://www.newswire.lk/2026/12/22/dengue-cases-pass-121000-deaths-reach-87-so-far-in-2026",
-      "title": "Dengue cases pass 121,000, deaths reach 87 so far in 2026",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T14:56:38.288796+05:30",
-      "card_headline": "ලංකාවේ ඩෙංගු රෝගීන් 121,000 ඉක්මවයි: මරණ සංඛ්‍යාව 87 දක්වා ඉහළට"
-    },
-    {
-      "url_hash": "9363e1de0a917a20",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEhIWEdteVE0Rk1NRkNHQWV4R3VNaXN2d2JRN2VwMWhnRHdxSGE0MkFHbEZVVlZCQWdwUnVSSUJ6SEE3TUQ4NHdpNDV2REIxQVhBWGJ2RHYzZ1k4cThzREwzaThqZ0lxMkNUNTNhUE5HZnNsVEJ2YlZieXlQTW8tUjNtRGF4ejFlaG1sVUFjTUhZMWYtbnJydXdLOWlnNndfcVZpSQ",
-      "title": "Secondary Bond market yields steady amid muted activity",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T15:00:48.809951+05:30"
-    },
-    {
-      "url_hash": "6579402fe8e6bfc8",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGWjZuQ1VMOE5qcWZ1UXZaSTNWLVlxYUt0c0lZTkYzbzVSemJUVTYzNTFFU255bnhSWnY1NGctSzU4aFV5R3VR",
-      "title": "Hormuz ship attacks reach new weekly record",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T15:01:41.964482+05:30",
-      "card_headline": "Hormuz සමුද්‍ර සන්ධියේ නැව් ප්‍රහාර වාර්තාගත ලෙස ඉහළට: ගෝලීය වෙළෙඳාමට දැඩි තර්ජනයක්"
-    },
-    {
-      "url_hash": "12421fe9d16a5884",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTMzbE1kRURXcG5yX2hYejJkZndZUmcxUndTV3MyVmRQU3hWaEdvb3huaGpUbTQ1WnJkUEZsT3pwM2cwN25lM2tEN0VrN01SMGFxRUZzZ3I2YXhqbXJGdXdHbHFUYWRHWVFZTDV0dUxvVWVzN1JpbHBvZVkwU3BOSzBqOHlvcXhEZGFV",
-      "title": "Sri Lanka sends over 4,000 workers to Israel in 2026",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-22T15:16:32.075855+05:30"
-    },
-    {
       "url_hash": "38268246567329c8",
       "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
       "title": "Singapore jails man who punched passenger for reclining seat on flight",
@@ -11014,6 +10984,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T12:01:08.505082+05:30",
       "card_headline": "කඩුවෙළ මේයර් රන්ජන් ජයලාල් තනතුරින් ඉල්ලා අස්වෙයි: දෙසැම්බර් 31 සිට ක්‍රියාත්මකයි"
+    },
+    {
+      "url_hash": "f6a0fba0f56e3a7c",
+      "url": "https://www.lankabusinessonline.com/2026/12/22/two-nations-one-leaf-shared-wisdom-in-the-tea-gardens-of-sri-lanka-and-india",
+      "title": "Two Nations, One Leaf: Shared Wisdom in the Tea Gardens of Sri Lanka and India",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-30T12:16:23.998055+05:30"
+    },
+    {
+      "url_hash": "6cfad94ab0965e4a",
+      "url": "https://www.newswire.lk/2026/12/30/homagama-custodial-death-court-rules-police-assault-caused-fatal-injuries",
+      "title": "Homagama custodial death: Court rules police assault caused fatal injuries",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T12:16:24.009597+05:30"
+    },
+    {
+      "url_hash": "3a22f29735de38b9",
+      "url": "https://www.newswire.lk/2026/12/30/rs-833-million-tax-loss-averted-what-customs-found-inside-a-washing-liquid-shipment",
+      "title": "Rs. 833 million tax loss averted: What Customs found inside a washing liquid shipment",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T12:17:10.039990+05:30",
+      "card_headline": "සෝදන දියර ලෙස ගෙන්වූ සිගරට්වලින් රුපියල් මිලියන 833ක බදු අලාභයක් වැළකෙයි"
+    },
+    {
+      "url_hash": "e2854b574b437518",
+      "url": "https://hiru.lk/X2YcF8",
+      "title": "ගෑස් සිලින්ඩර් පටවාගත් ලොරියක් අධිවේගයේදී පෙරළෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T12:21:43.664506+05:30",
+      "card_headline": "ගෑස් සිලින්ඩර් පටවාගත් ලොරියක් අධිවේගී මාර්ගයේදී පෙරළී අනතුරකට ලක්වෙයි"
     }
   ]
 }
