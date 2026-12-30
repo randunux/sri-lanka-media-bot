@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "10c1e4e7e495fac7",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjI1eTE4TEZpTGVSSXotVzE0LWpEaWpQR3d5d1Nvc0g2QXV1ektjWDVHbGJubjJ0X2duNXJTeUhWRXpuSXVwOERVSGZSNnpnN08tWXZUVG5ibi1NZTREbTdmMXdEa01LLUlSek5EbnFhVm1RVHhWclZOYzlqTkpqRm81Z1dYTWVCOHRJTHh3aXpoT3g3M0hzck42YWRIVU8wN2FFUw",
-      "title": "LB Finance sets debenture allotment, rations larger bids",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T15:18:47.249316+05:30"
-    },
-    {
-      "url_hash": "92f682281e62a058",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdXJTc2JNQmRqYnRkb25XZ1I4RzExOWltRDZyaWpBU3phdV9GLWh5VU1PWDhWNjBES1pmcWxEMURTNE5VMVV0ZzlLRlFLUVZtazRFSkVEMnB2Rk5CZFJuSnZhVm5TazlURHZTdVF1VnJ2NVJ4NFZnZVBRZFJNbWxLUF9XbzZfNTlpbTQwVklsdzhqdE9YcGRLczRsajFkVU5FSkVuYUx1QVVrVEg3TG1vQ0pISm1JdlFJZUVkYXZadVlLbDlQSWNDdDB2TDVkaUx6SUE",
-      "title": "Cabinet Approves Gazetting of National Transport Safety Commission and Motor Traffic Amendment Bills",
-      "source_name": "Newsfirst",
-      "seen_at": "2026-12-22T15:31:17.463068+05:30"
-    },
-    {
       "url_hash": "ce6b74a836d87181",
       "url": "https://hiru.lk/W8HK2r",
       "title": "දෙසැම්බර් මාසයට අදාළ වැඩිහිටි දීමනාව ගෙවීම 24 වැනිදා සිට",
@@ -11016,6 +11002,20 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-30T12:31:57.410217+05:30",
       "card_headline": "ඊශ්‍රායල රැකියා සඳහා ගිය ශ්‍රී ලාංකිකයින් සංඛ්‍යාව වාර්තාගත 6,509ක් දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "4d24420e867f2553",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmVWbnBPcHlXNXN6azkxblV3U0pCVDZmeGdtTWxiaDdWV3czZVo0eHpoUk5zYTVpZFRTS1hNTi03NzN1WklPZ3RrdzNIdldQZC1MZHU2Nk1WQ1pEYUlxamI3UHJpejFDeWpuRjhleXBBbTRxZGxwMnFvM1JBNGhPTzZDT3lLNEE2bUtzRUNQTk9ZeFlBTnMzYWpKWGg0YU5CTm1YLWNWN3hEVmhuUWdZMDJwaVVoTnlIclF6VkJKcXlCUQ",
+      "title": "$79 Million Smuggled Out of Sri Lanka Under the Guise of Imports, 25-Year-Old Arrested",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-30T12:46:13.167932+05:30"
+    },
+    {
+      "url_hash": "38d6db82bbad7560",
+      "url": "https://hiru.lk/9hMJqA",
+      "title": "අමෙරිකානු ප්‍රහාර හමුවේ කියුබාවට චීනයේ ප්‍රබල සහාය",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T12:46:13.185125+05:30"
     }
   ]
 }
