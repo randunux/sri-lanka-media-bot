@@ -1,37 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8a91bafb5e3749c2",
-      "url": "https://hiru.lk/cLDq9N",
-      "title": "සීතල උඳුවප් සුළඟ හමන්නේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T06:45:56.270320+05:30"
-    },
-    {
-      "url_hash": "9fecc26cf69e77ca",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dEdwVmR3R2dBcW83NGhxaE1ZQnRvQ2ZsMnE4OS1iVnpLRFQtcWJYU0RKaHI4eTd3Q2drS1RzTmpYMnVpUi1TTU1OWGJCdjBLNlBQazRuV0FDcm5INUpqeW9id1pLOVpY",
-      "title": "Sri Lanka’s ruling JVP/NPP launches witch-hunt against Tamil MP",
-      "source_name": "World Socialist Web Site",
-      "seen_at": "2026-12-23T07:31:21.088254+05:30",
-      "card_headline": "දෙමළ මන්ත්‍රීවරයෙකු ඉලක්ක කර ගනිමින් JVP/NPP ආණ්ඩුව දේශපාලන දඩයමක් අරඹයි"
-    },
-    {
-      "url_hash": "662d8c807b93fa41",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlk5ZUxnVXBwNUhRUmJqSW51NnphbVpYMUdxcWRtVmVhaVR0SEplNW42RjlOb3hvTFpNMnMzTXdjWGNyZDVZU2MzcG05SlJFWEE3TnF2LTBRTzFRcXhEY09ScGZQenAyU3YwVW5xUFBoX2k5T0wtbXBWT0VDai1FWDZiTmJMbGk1U0xFWGlYeWdQWmJiQXhJVDVNc1ZkRHU3WTRLbXJIX0tfZDE4VEhoeHZBeEo1WmtEWUlUWA",
-      "title": "Can BESS and pumped storage hydropower solve Sri Lanka’s renewable energy curtailment?",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-23T07:31:31.488558+05:30",
-      "card_headline": "පුනර්ජනනීය බලශක්ති අර්බුදයට විසඳුමක් ලෙස BESS සහ ජල විදුලි බලාගාර උපකාරී වේද?"
-    },
-    {
-      "url_hash": "26d23157f95c7e43",
-      "url": "https://hiru.lk/b7Zgxp",
-      "title": "හොලිවුඩ් සිනමාවේ පුරාවෘත්තයක් ලෙස සැලකෙන ප්‍රවීණ රංගන ශිල්පී සහ චිත්‍රපට අධ්‍යක්ෂ ක්ලින්ට් ඊස්ට්වුඩ් දිවි ගමනට සමුදෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T07:57:14.860938+05:30",
-      "card_headline": "හොලිවුඩ් සිනමාවේ පුරාවෘත්තයක් වූ ප්‍රවීණ නළු Clint Eastwood අභාවප්‍රාප්ත වෙයි"
-    },
-    {
       "url_hash": "37eec79cba60e3ce",
       "url": "https://hiru.lk/BJy8bn",
       "title": "ඉරානය සම්බන්ධයෙන් ක්ෂණික ක්‍රියාමාර්ග ගැනීමට සැලසුමක් නැහැ - ට්‍රම්ප්ගෙන් ප්‍රකාශයක්",
@@ -11031,6 +11000,34 @@
       "title": "Over 100 Chinese nationals arrested at several locations in major cybercrime crackdown",
       "source_name": "Ada Derana",
       "seen_at": "2026-12-31T00:01:31.668908+05:30"
+    },
+    {
+      "url_hash": "745bb5aea423dbcc",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR1FLRXZDd3pwNnZBMC1NX3ZVclVKaG1ZQ1AxVXVkUG1WZU1hbnZJN0RfMzhWSGlSWUNhcldRR2xTYnY1a0twWUVmbGRBR3cyekZwTlZ1VDBiTXZyUGF4d3JLMXhqRUVucmdUeHNHOXpOWXZRMFdHdWI0ajBJd01rRFlCZWx0N2Q1WEdJSUpYTWhkaThscGJWMTJwbmxkVjRqVUs0Sk4xd2tkSW5xM2Fwb2tldnU5MEk",
+      "title": "MP D.V. Chanaka’s brother arrested over illegal explosives storage - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-31T01:00:54.385278+05:30"
+    },
+    {
+      "url_hash": "d07858f2c5f526ed",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPYWtQNTVKVUVLLXN6U1NySU8ya295Y3lSZEF3eGdYWGV1SFF1dTdsVXZaaFJnUVJ3MHd4V2t1eGctZTlWaXM1cnFEM0hreUlBT0VyYzc0eFE3OGMtbWZvVmVsZlF1VVppQllQVDhETHdKV0JfYXMzeDJXSGZ6Tm5sMDB1aUczSFR2a3BIRjFsVklXTHpOekJMVjZkeUJWVjVWUm8zOFZiNElBTDNNeW5la3M5aG1lTjE5eUkxaTJWd1NqRTA3VllSUG1fR1RtVTFiOVRyUVlEZTdzR2hHSF9qcnFKZU9tR2V6b3RlVlVBbUd5R0Z4RmFyeGxvTDRucjBZTFFRNUVhdUhHd25QWTdMQ3VmS1owa19VZzBVQlRQOW4zeE1KeXd2QkF3Z3VmeG1SbDNjN01lYTRtZ3h0SHlpWHJWaUo",
+      "title": "EHang Obtains First eVTOL Air Operator Certificate Outside China in Sri Lanka, Advancing Commercial Operations of Its Global Fast Track Program",
+      "source_name": "Business Insider",
+      "seen_at": "2026-12-31T01:00:54.402564+05:30"
+    },
+    {
+      "url_hash": "2683f407a23943c2",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T01:00:54.419907+05:30"
+    },
+    {
+      "url_hash": "26ebd1d5efcb62e7",
+      "url": "https://www.newswire.lk/2026/12/30/drug-crackdown-is-a-national-responsibility-not-just-a-police-duty-president",
+      "title": "Drug crackdown is a national responsibility, not just a police duty: President",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T01:00:54.436996+05:30"
     }
   ]
 }
