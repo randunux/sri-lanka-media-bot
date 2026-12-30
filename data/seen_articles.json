@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0bbf58c68aba139b",
-      "url": "https://hiru.lk/0vCbGs",
-      "title": "වායු ගුණාත්මක දර්ශකය අදත් ශරීරයට අහිතකර මට්ටමට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T11:16:37.049300+05:30",
-      "card_headline": "වායු ගුණාත්මක දර්ශකය අදත් ඉහළට: ශරීරයට අහිතකර මට්ටමක පවතින බවට අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "89ee880e78838885",
-      "url": "https://www.newswire.lk/2026/12/22/china-cancels-dune-part-three-premiere-amid-dalai-lama-controversy",
-      "title": "China cancels Dune: Part Three premiere amid Dalai Lama controversy",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T11:30:56.285484+05:30"
-    },
-    {
       "url_hash": "44f7edb1ddcfbee2",
       "url": "http://island.lk/un-security-council-recommends-catherine-pollard-as-interim-chief",
       "title": "UN Security Council recommends Catherine Pollard as interim chief",
@@ -11004,6 +10989,21 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-30T07:01:38.642873+05:30",
       "card_headline": "ප්‍රධාන පෙළේ AI ආකෘති දත්ත සොරා ගැනේ: Gemini 4 කේත හැකර්වරුන් පිරිසක් පැහැර ගනියි"
+    },
+    {
+      "url_hash": "54f2d36490b6bbaf",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T07:15:49.031014+05:30"
+    },
+    {
+      "url_hash": "92d64487b691bca7",
+      "url": "https://hiru.lk/dWGWx8",
+      "title": "\"අපේ සමහර මන්ත්‍රීලා කියන කතා රටක් විදිහට ගතයුතු දෙයක් නෑ\" - ඇමති සුසිල්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T07:18:07.553551+05:30",
+      "card_headline": "\"සමහර මන්ත්‍රීලා කියන කතා රටකට වැඩක් නෑ\" — ඇමති සුසිල් ප්‍රේමජයන්ත කියයි"
     }
   ]
 }
