@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "50d8cff6f77c8a0d",
-      "url": "https://hiru.lk/FBzr4k",
-      "title": "අයිස්ලන්තයට පැමිණි දුර්ලබ හිම වලසුන් දෙදෙනෙකු ඝාතනය කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T14:01:17.108048+05:30"
-    },
-    {
-      "url_hash": "e0876d72253a863f",
-      "url": "https://www.newswire.lk/2026/12/22/dickoya-hospital-employee-arrested-over-alleged-sexual-abuse-of-15-year-old-girl",
-      "title": "Dickoya Hospital employee arrested over alleged sexual abuse of 15-year-old girl",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T14:17:34.864405+05:30",
-      "card_headline": "ඩිකොය ආරෝග්‍යශාලාවේ සේවකයෙක් 15 හැවිරිදි දැරියකට අතවර කිරීමෙන් අත්අඩංගුවට"
-    },
-    {
       "url_hash": "7fe7d6f56991267a",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iOU53QzNuUUF0TU9KTEYyd2E1b2E4Z1FUMlpsbzl4VzRIR2dmWTQ3M29helJRd05YOVJXbTM0S0lESk1iNUFF",
       "title": "Excessive sugar consumption may increase cancer risk, warns specialist",
@@ -11014,6 +10999,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T11:18:49.242217+05:30",
       "card_headline": "පාස්කු ප්‍රහාර විමර්ශන වාර්තාකරණය නිසා මාධ්‍යවේදී තරිඳු ජයවර්ධන පොලිස් ආරක්ෂාව ඉල්ලයි"
+    },
+    {
+      "url_hash": "42edf1528ef73f1e",
+      "url": "https://hiru.lk/fXFp1V",
+      "title": "අමෙරිකානු ප්‍රහාරයෙන් පසු කියුබාවේ විපක්ෂ ක්‍රියාකාරිකයෙකු අතුරුදන්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T11:31:22.005506+05:30"
+    },
+    {
+      "url_hash": "2dbd2d70191ee424",
+      "url": "https://hiru.lk/b98YsD",
+      "title": "දෙහිගෙඩියක් නිසා අහිමි වූ ජීවිතය - අපරාධය සිදුකළ අඹුසැමි යුවල ප්‍රදේශයෙන් පළා ගිහින්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T11:31:39.712604+05:30",
+      "card_headline": "දෙහිගෙඩියක් නිසා ඇති වූ ආරවුලකින් මිනි ක්: සැකකාර අඹුසැමියන් ප්‍රදේශයෙන් පළා යයි"
     }
   ]
 }
