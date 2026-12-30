@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "0e3efaea79a2dba2",
-      "url": "https://www.newswire.lk/2026/12/22/dollar-rate-today-sri-lankan-rupee-depreciates-slightly-against-usd-11",
-      "title": "Dollar Rate today: Sri Lankan Rupee depreciates slightly against USD",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T11:00:47.408837+05:30"
-    },
-    {
-      "url_hash": "f7066074083aa77d",
-      "url": "https://hiru.lk/HKjG4Q",
-      "title": "ජල සම්පාදන මණ්ඩලයෙන් රුපියල් මිලියන 2,500ක් භාණ්ඩාගාරයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T11:01:09.375440+05:30",
-      "card_headline": "මහ භාණ්ඩාගාරයට රුපියල් මිලියන 2,500ක් ලබා දීමට ජල සම්පාදන මණ්ඩලය පියවර ගනියි"
-    },
-    {
-      "url_hash": "a1d58df4b4d8a04b",
-      "url": "https://www.newswire.lk/2026/12/22/5-sri-lankans-on-tourist-visas-arrested-in-india-over-jewellery-thefts",
-      "title": "5 Sri Lankans on tourist visas arrested in India over jewellery thefts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T11:16:20.682854+05:30",
-      "card_headline": "මුම්බායි දුම්රියවල රන් ආභරණ සොරාගත් ශ්‍රී ලංකා ජාතිකයින් 5ක් ගුවන් තොටුපොළේදී අත්අඩංගුවට"
-    },
-    {
       "url_hash": "0bbf58c68aba139b",
       "url": "https://hiru.lk/0vCbGs",
       "title": "වායු ගුණාත්මක දර්ශකය අදත් ශරීරයට අහිතකර මට්ටමට",
@@ -11004,6 +10981,29 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-30T06:47:30.728334+05:30",
       "card_headline": "නිෂ්පාදන සමූපාකාර අපනයන වෙළෙඳපොළට යොමු කිරීමට රුපියල් මිලියන 100ක යන්ත්‍රෝපකරණ ලබාදෙයි"
+    },
+    {
+      "url_hash": "211260d604f657f7",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWNvV3NnOXBtMWF1RDA3V0hwMVZyUFFxWTBYRmZfT3BvdWNXWGZJcGtqZUg1cEZzQmJZbVcyRkpIcGJoUHp3SHRaVW1rTXhoN2NSU1VaRHZPYTlNcm1xVEZtMHl2V1pRR0wyTU9PVGRXckU1VTZQcXRBVDZqakplUGhMLWo0Vnh4S2d1UEtaRmpib3JWYUxkMWVn",
+      "title": "Diruni Chanmugam elected to WISTA International Executive Board",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-30T07:00:48.305559+05:30"
+    },
+    {
+      "url_hash": "183984c8731c4ad1",
+      "url": "https://hiru.lk/3Jtk87",
+      "title": "ගෑස් ප්‍රශ්නයක් ආවේ මාලදිවයින් රජය ගත් තීරණයක් නිසා.. අපේ ආණ්ඩුවේ වරදකින් නෙමෙයි - ඇමති සමන්ත",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T07:01:28.757912+05:30",
+      "card_headline": "\"ගෑස් අර්බුදයට හේතුව මාලදිවයිනේ තීරණයක්\" — ආණ්ඩුවේ වරදක් නැති බව ඇමති සමන්ත කියයි"
+    },
+    {
+      "url_hash": "9c32e781adf6d172",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T07:01:38.642873+05:30",
+      "card_headline": "ප්‍රධාන පෙළේ AI ආකෘති දත්ත සොරා ගැනේ: Gemini 4 කේත හැකර්වරුන් පිරිසක් පැහැර ගනියි"
     }
   ]
 }
