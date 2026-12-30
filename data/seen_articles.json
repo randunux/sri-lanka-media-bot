@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b5978ae945389320",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T13:30:52.917959+05:30"
-    },
-    {
-      "url_hash": "91409648663df352",
-      "url": "https://www.newswire.lk/2026/12/22/sri-lanka-adds-3-individuals-to-terrorism-designation-list",
-      "title": "Sri Lanka adds 3 individuals to terrorism designation list",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T13:31:28.521273+05:30",
-      "card_headline": "ත්‍රස්තවාදී ක්‍රියාකාරකම් සම්බන්ධ නම් ලැයිස්තුවට පුද්ගලයින් 3ක් අලුතින් ඇතුළත් කෙරේ"
-    },
-    {
-      "url_hash": "6bd8e4d3b2cac6e1",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkNrek0tY2ZtZDBXamthY21hTFNGbm9VWW1TNnVleVRMZW83U29GaGJIb0c0M01SVkZmMjRaRElnMVNDaUJfWDNpdEw2bm43UFotWTBhOFJmQWtoN0x2RXNXbktUM1pUQjBVM1pxQUhHXzV5UEVpeE91aVp2Yy03TXBn",
-      "title": "U20 Women’s Rugby Sevens Tournament today",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T13:45:50.412137+05:30"
-    },
-    {
       "url_hash": "d9fa4b37541e1c0e",
       "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po",
       "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
@@ -11015,6 +10993,27 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-30T10:46:41.716009+05:30",
       "card_headline": "පාර්ලිමේන්තු ධාරිතාව වර්ධනය කිරීමට ඉන්දීය අඛණ්ඩ සහයෝගය ශ්‍රී ලංකාවේ ඇගයීමට"
+    },
+    {
+      "url_hash": "c7e13220e8f6965c",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41QXc5cmxYb3ZrZTYtdUI3RFRSbWpNTG9MYnpkV2UyMy1aZVA5NFVYMWUyXzBlbS1jQWxESjVZOUFFVmczR2RmekYwWE03N0N1Q09WbW5Wc1E0M0ZJUTA3OGJJYmxGZlJUMkF5SGtiQk5xblRFcnNJUmV5NEFWQXM",
+      "title": "Sri Lanka targets 3.5 million tourists in 2027",
+      "source_name": "TravelMole",
+      "seen_at": "2026-12-30T11:00:52.107110+05:30"
+    },
+    {
+      "url_hash": "b4ba238a0b3cf769",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHdTdFJ5NGN0WjZ6bTB6dEIwX3hfYl9qZ2VhY3dhakNXcVhwV3o4T3luTjMxUm1wc0g5ZHZzMmdaSVFkM3N1eko2LWxwWUZRWE53QWdCbUZWRnZtU3Nhdk43a3dBRTk3OW05ZUh1cnJobVBRWm5hNFFpTnhvbTRDalFtUW4zelMzY1NLdExfQW5OT2YyMmdmS19iNXQ",
+      "title": "District Results - Jaffna",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T11:00:53.965671+05:30"
+    },
+    {
+      "url_hash": "9567c16b4c5dd18a",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSUYwQkdORjU0ZDBEb2ZIMUdpcjF3Ym9Bb08yV2lEdXlRUU9JYngySS1VbThuNktXVDRFZHM2dWs0SFhGMDlMT1dzZUtROWRiMkt0ZGFtUmRBbEFjYk94ZmxTTXFPUzI5VGh5RmNUaGR1TTR0MV9YbUhYdlBQQ1JNckQ2M256R2EzUEVHZkllWUJvQ3JXcWdZenJIWDMtZGNoY2c",
+      "title": "Sri Lanka aims for ambitious 3.5 mn arrival, US$5bn revenue in tourism",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-30T11:01:03.750440+05:30"
     }
   ]
 }
