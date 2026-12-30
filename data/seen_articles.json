@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6ce8a03a5318d879",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnR0bnhUMDJiTUxoRDVWM3d6YnlQOFZaeGNTVE9Eczd5TVVPbV9sdW1Jd01NWVk3SGI0M2FBT3A4T1lqZWNBbDAwMUdWRU12Qno4dGV3bGNVbU85OW9nVm9nSHlHU0p0T014cTBvTFNsbFBpd1dPOGtmR2VIWlJNOU1fNnZ6aE9mSWVJ",
-      "title": "Curious about health and diseases?",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-22T12:46:01.749803+05:30"
-    },
-    {
-      "url_hash": "8bb97edd3d1286f0",
-      "url": "https://www.newswire.lk/2026/12/22/cid-launches-probe-into-alleged-fraudulent-airbus-a320-pilot-licence",
-      "title": "CID launches probe into alleged fraudulent Airbus A320 pilot licence",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T12:46:16.752585+05:30",
-      "card_headline": "Airbus A320 ගුවන් නියමුවෙකුගේ ව්‍යාජ බලපත්‍රයක් පිළිබඳ සීඅයිඩී පරීක්ෂණයක් ආරම්භ කෙරේ"
-    },
-    {
-      "url_hash": "72631deb86f981a3",
-      "url": "https://www.lankabusinessonline.com/2026/12/22/connecting-russia-sri-lanka-royal-spence-aviation-welcomes-siberia-airlines-s7-inaugural-flight",
-      "title": "Connecting Russia & Sri Lanka: Royal Spence Aviation Welcomes Siberia Airlines’ S7 inaugural flight",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-22T13:00:58.706603+05:30"
-    },
-    {
-      "url_hash": "0a25848911ade6da",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc1RUdUNjcEpPSnNvdGJ4dEdTTVhKMWt6M1pvMkxjb3BwNkRDYnZocEhKa0xRYW9zS1B0anZ4cVI5cXVEci1mQ1VHMTVSWG54MXBIVEo0TTlYTWpKQzBvbTctQjJXeHY4Wm9VNk1EN0RCbWtxWVJrVmt5MUFZaWxUTDJDdDJiWTZNeTM0dlQzN01tYmhDV20wRDdvSHZuRmZleE1SVGxhMUtQY3M",
-      "title": "Walakulu brings new perspective to fine dining at Le Grand Galle",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T13:00:58.722335+05:30"
-    },
-    {
       "url_hash": "74a6fc8eb9e6230e",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHFaa1Exa09ZenhsaEotV3VzcXpEU3dweE9MT1RoYVp4bDNFSk5rOWM2eWNiVE1VNFh0LTA2bThDOHY5bEt6cGotQnBiY05ac2RrTk5zbHdVYTlrcllyU3VLbTh3Wm1zMEtQeWp4UVdVNnZKMEMya2lKRDluMlJ3alVlWmtjdUtPbnkwZmsxWUl4bTTSAaABQVVfeXFMTnVLSEtIREV5Sm5oV2JkVTNadUJLWVZyMHljeFdzYlJ5Nm5HX1UtSGFPS0pscG9WU1ktNUx0ekpXNU1vYUg2SVVQZGRFMFhrNDc3cEFWWkRoZnhqNUpXM3VYU08yRzRsd2RwZ0pSUFdqWmFPNnhiZGJxTjlPRHJiUXdVWmxUZEdOajJiOHg4UTB5TkdtYWlueGlvQmRVX2NtTA",
       "title": "Tanker catches fire in Bay of Bengal; all 23 crew rescued",
@@ -11009,6 +10980,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T10:01:39.654486+05:30",
       "card_headline": "කුවේට්හි මනුෂ්‍ය ජාවාරම් වැටලීමකදී ශ්‍රී ලංකා ජාතිකයෙකු ඇතුළු 8 දෙනෙක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "f7874fe0fdf6f387",
+      "url": "https://www.newswire.lk/2026/12/30/ex-cuba-president-raul-castro-instructs-family-to-kill-him-if-us-tries-to-capture-him",
+      "title": "Ex-Cuba President Raul Castro instructs family to kill him if US tries to capture him",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T10:16:08.171045+05:30"
+    },
+    {
+      "url_hash": "be3715e60a6d905d",
+      "url": "https://www.lankabusinessonline.com/2026/12/30/reimagining-education-building-sri-lankas-next-generation-of-talent",
+      "title": "Reimagining Education: Building Sri Lanka’s Next Generation of Talent",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-30T10:16:08.189615+05:30"
+    },
+    {
+      "url_hash": "79f558b67f501517",
+      "url": "https://www.newswire.lk/2026/12/30/retired-excise-official-made-271-calls-to-w-m-mendis-suspects-in-2015-ciaboc",
+      "title": "Retired Excise official made 271 calls to W.M. Mendis suspects in 2015: CIABOC",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T10:16:24.648303+05:30",
+      "card_headline": "ඩබ්ලිව්.එම්. මෙන්ඩිස් නඩුව: සැකකරුවන් සමඟ දුරකථන ඇමතුම් 271ක් ගත් හිටපු නිලධාරියා හෙළිවෙයි"
+    },
+    {
+      "url_hash": "17a6988b26e765de",
+      "url": "https://www.lankabusinessonline.com/2026/12/30/hipg-refutes-misleading-tariff-comparison-in-international-media-report",
+      "title": "HIPG refutes misleading tariff comparison in international media report",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-30T10:16:38.594134+05:30",
+      "card_headline": "ජාත්‍යන්තර මාධ්‍ය වාර්තාවක දත්ත හම්බන්තොත වරාය ප්‍රකාශකයෙක් තරයේ ප්‍රතික්ෂේප කරයි"
     }
   ]
 }
