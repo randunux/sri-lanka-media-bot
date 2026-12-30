@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "47b5acfa121eaa0b",
-      "url": "https://hiru.lk/D4BGcL",
-      "title": "කැබිතිගොල්ලෑවේ අත්බෝම්බ පිපිරීමක් - එකම පවුලේ පියා මරුට, මව සහ දරුවන් දෙදෙනාට තුවාල",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T23:09:20.999406+05:30"
-    },
-    {
-      "url_hash": "415679e68187a1b0",
-      "url": "https://www.newswire.lk/2026/12/22/caa-launches-islandwide-raids-ahead-of-festive-travel-season",
-      "title": "CAA launches islandwide raids ahead of festive travel season",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T23:09:21.017274+05:30"
-    },
-    {
       "url_hash": "50d8fcf92faa5fa6",
       "url": "https://www.newswire.lk/2026/12/22/father-killed-mother-and-two-children-injured-in-grenade-explosion-in-kebithigollewa",
       "title": "Father killed, mother and two children injured in grenade explosion in Kebithigollewa",
@@ -11033,6 +11019,20 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-30T17:32:33.366476+05:30",
       "card_headline": "නව නඩු කළමනාකරණ පද්ධතිය ක්‍රියාත්මක කිරීමට අධිකරණ සේවයට සති අන්තයේත් අවසර"
+    },
+    {
+      "url_hash": "c8516f2fc55ee55e",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T17:45:52.111361+05:30"
+    },
+    {
+      "url_hash": "0e2d83aa78ea3d10",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo",
+      "title": "Corsican crime figure shot dead in French Riviera",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T17:45:52.127103+05:30"
     }
   ]
 }
