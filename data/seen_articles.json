@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c2aecb6349780bf2",
-      "url": "https://www.newswire.lk/2026/12/22/strongest-el-nino-since-1950-set-to-peak-in-january-un-warns",
-      "title": "Strongest El Nino since 1950 set to peak in January, UN warns",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T22:47:11.175375+05:30"
-    },
-    {
-      "url_hash": "a38a78312ce5263f",
-      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058767/724-graduates-recruited-for-four-supplementary-medical-service-positions",
-      "title": "724 graduates recruited for four supplementary medical service positions",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T22:47:11.193430+05:30"
-    },
-    {
-      "url_hash": "c23ef7f0a1cccec2",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGJSdGMySWtuQlRJaTlQYURyQkRvWUU1Y1NlZkQ2azlaYllrcHFQQmgtcHV3N2xzdk9DOHk4U2wwSk1YWTR0YUs1ckpMZG1EM1J6VzhsWjR6STJvclRCaUlpN3pnUVhOdXhXU05nRnVnbmNCcmwwcVl6UG45MUVNSGtxcWxWMUd2SVBpZnRuU3hGcmQtZ3BXeU9VSW95aUpNVjZHc0Z4MnRwck1k",
-      "title": "News | Sri Lankan hoteliers aim to attract year-round business from India",
-      "source_name": "CoStar",
-      "seen_at": "2026-12-22T22:47:11.211695+05:30"
-    },
-    {
-      "url_hash": "8e5a281a57410cf7",
-      "url": "https://www.cricinfo.com/ci/content/story/1568047.html",
-      "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-22T22:47:11.229570+05:30"
-    },
-    {
       "url_hash": "e913936ee9a6d69c",
       "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
@@ -11017,6 +10989,38 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T13:49:35.614576+05:30",
       "card_headline": "යාපනය මුහුදේ නීතිවිරෝධී ධීවරකමේ යෙදුණු ඉන්දීය ධීවරයින් 10ක් නාවික හමුදා භාරයට"
+    },
+    {
+      "url_hash": "e5a7841126b9665b",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWFBEVHBzMmtWMjU5Y2U5QmFkQnRIQ0dEZmEzOE95eW9vNElhdFo5azNKWHNTREpHSmd2RzFHaDJCLWlaenVHSmtUVU5SQUlXZjlheEloUGhDLUttbUJMUGNCZF95TlVLNTFLOWJBbHpiNGdDRmQwS1JXR0tEeHJsQ3A4cDhFbWwzLWRlSDlwVks",
+      "title": "Road closures in Kotahena, Grandpass today",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-30T14:01:34.797096+05:30",
+      "card_headline": "කොටහේන සහ ග්‍රෑන්ඩ්පාස් ප්‍රදේශවල විශේෂ මාර්ග වසා දැමීමක් අද ක්‍රියාත්මකයි"
+    },
+    {
+      "url_hash": "1538a1501ba3cd97",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83LWxGajhPQUsxaXVGWlNaMm4xeHN2RlgtTWJlcE8wN2xCRnRlZG5taFVicGJtY3RMZHEtRlZ1eWtoRXg2Q2E0",
+      "title": "Govt. unable to meet unreasonable demands beyond SriLankan Airlines' financial capacity: Dy Minister",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T14:03:16.628686+05:30",
+      "card_headline": "SriLankan Airlines හි මූල්‍ය ධාරිතාවට එහා ගිය අසාධාරණ ඉල්ලීම් ඉටු කළ නොහැකියි"
+    },
+    {
+      "url_hash": "2305a3c3520d9cc5",
+      "url": "https://www.cricinfo.com/ci/content/story/1568073.html",
+      "title": "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-30T14:03:42.587869+05:30",
+      "card_headline": "ඉන්දීය පිතිකරුවන් හමුවේ ශ්‍රී ලංකා කණ්ඩායම පළමු තරගයෙන් පරාජයට"
+    },
+    {
+      "url_hash": "e8ef46fdddd8f11a",
+      "url": "https://hiru.lk/pLCzH7",
+      "title": "පාසල් ලිපිද්‍රව්‍ය මිලදී ගැනීමට දුන් දීමනා කාලය දීර්ඝ කරන්නැයි ලංකා ගුරු සංගමයෙන් ඉල්ලීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T14:04:14.418440+05:30",
+      "card_headline": "පාසල් ලිපිද්‍රව්‍ය දීමනාව ලබාගැනීමේ කාලය දීර්ඝ කරන්නැයි ලංකා ගුරු සංගමයෙන් ඉල්ලීමක්"
     }
   ]
 }
