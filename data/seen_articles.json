@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5e7a6ca1c28a2dd5",
-      "url": "https://dailynews.lk/2026/12/22/local/1058731/sri-lanka-to-strengthen-pure-ceylon-cinnamon-brand-through-new-industry-development-programme",
-      "title": "Sri Lanka to strengthen ‘Pure Ceylon Cinnamon’ brand through new industry development programme",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T22:49:36.952243+05:30"
-    },
-    {
-      "url_hash": "efcb8f1729783fdd",
-      "url": "https://hiru.lk/2cK07r",
-      "title": "ශ්‍රී ලංකාවේ මීළඟ ඉන්දීය මහ කොමසාරිස් ලෙස අරින්දම් බග්චි පත් කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T22:49:53.520631+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ නව ඉන්දීය මහ කොමසාරිස්වරයා ලෙස අරින්දම් බග්චි පත් කෙරේ"
-    },
-    {
-      "url_hash": "d5b6387ab90d9d61",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1sTUNvejVYSkRyWEExbmwzMER5UllRdHpqNmhYUzZpa0M4bXJJLWkweW5DWEtuSnBOelBlSnJ2eFVLQWFTRUdV",
-      "title": "BASL delegation in London for high-level talks with UK Bar Council",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T22:50:13.963832+05:30",
-      "card_headline": "BASL නියෝජිත පිරිසක් ලන්ඩන් නුවරට: UK Bar Council සමඟ උසස් මට්ටමේ සාකච්ඡා ආරම්භ කෙරේ"
-    },
-    {
-      "url_hash": "632c5507b37450be",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HZU40RHBMODhFaU9ZZ1R2MGtqZk00OEgtSENieHB1NWw2WTJoQU9YSzJWY1QtbV9oNXlwVzNiMTd2MURESU84SE5wdw",
-      "title": "Is Sri Lanka risking another phase of bankruptcy?",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-22T23:09:20.630131+05:30"
-    },
-    {
       "url_hash": "60aa2dd167935261",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWVphaFdGd0VJVS03UnFoNzhHdklzVUx4RW9aNmdTTC1pYmV1cXhtZ2hxNzNaMEJHSjRsSnlCYWZyRUIwMWlSdF9KSDdRbmNHSEYwRGg1U2dtZjhkcWJfUGlxLVFJbWNsckZsa0w5UlpKWjBtY1REVjhiLWRhMmV6MlFsbV81Um9OYnl1TzRLd04",
       "title": "HRB wins US$250M+ legal battle against Sri Lanka",
@@ -11025,6 +10995,36 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-30T15:16:48.329226+05:30",
       "card_headline": "මැතිවරණ පොරොන්දුව පරිදි විදුලි ගාස්තුව තුනෙන් එකකින් පහළ දමන්නැයි ජනාධිපතිගෙන් ඉල්ලීමක්"
+    },
+    {
+      "url_hash": "05d2f737e0b29dac",
+      "url": "https://www.newswire.lk/2026/12/30/lorry-carrying-empty-gas-cylinders-overturns-on-southern-expressway",
+      "title": "Lorry carrying empty gas cylinders overturns on Southern Expressway",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T15:31:00.732114+05:30"
+    },
+    {
+      "url_hash": "743ba1689a2496d3",
+      "url": "https://hiru.lk/rSqD6R",
+      "title": "ජාතික අවශ්‍යතාව වෙනුවෙන් ලාෆ්ස් හම්බන්තොට ගෑස් පර්යන්තය ලිට්‍රෝ සමාගමට ලබා දීමට ඉදිරිපත් වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T15:31:00.750449+05:30"
+    },
+    {
+      "url_hash": "fb3cee10fe1bffc2",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lMmZoT0ZsWVViLU1ac0hhWWRhWVRQVUhidTdOanEtNk1BZ2poTWdQTmRYblM4V3hacWtpN2hQS3RsbmhyNmk0",
+      "title": "Another 138,303 families qualify for Aswesuma benefits",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T15:37:51.047676+05:30",
+      "card_headline": "තවත් පවුල් 138,303ක් අස්වැසුම සුබසාධන ප්‍රතිලාභ සඳහා සුදුසුකම් ලබයි"
+    },
+    {
+      "url_hash": "7ccee629cb625d3d",
+      "url": "https://hiru.lk/w5VQ1G",
+      "title": "බඩෝවිට අසංක නමැත්තා මෙරටට රැගෙන ඒමට ජාත්‍යන්තර පොලිසිය සමඟ සාකච්ඡා",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T15:41:49.193443+05:30",
+      "card_headline": "සංවිධානාත්මක අපරාධකරු බඩෝවිට අසංක මෙරටට ගෙන ඒමට Interpol සමඟ සාකච්ඡා"
     }
   ]
 }
