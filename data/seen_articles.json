@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "50d8fcf92faa5fa6",
-      "url": "https://www.newswire.lk/2026/12/22/father-killed-mother-and-two-children-injured-in-grenade-explosion-in-kebithigollewa",
-      "title": "Father killed, mother and two children injured in grenade explosion in Kebithigollewa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T23:09:51.472708+05:30",
-      "card_headline": "කැකිරාව ප්‍රදේශයේ ග්‍රනේඩ් බෝම්බයක් පුපුරා පියා මියගොස් මව සහ දරුවන් තුවාල ලබයි"
-    },
-    {
-      "url_hash": "ba96211a271f6cd2",
-      "url": "http://island.lk/program-to-enhance-productivity-and-quality-of-cinnamon-and-promote-global-market-competitiveness",
-      "title": "Program to Enhance Productivity and Quality of Cinnamon and Promote Global Market Competitiveness",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-23T00:01:42.959790+05:30"
-    },
-    {
-      "url_hash": "1b06d72cd8018d9c",
-      "url": "https://www.cricinfo.com/ci/content/story/1567268.html",
-      "title": "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-23T00:01:42.971118+05:30"
-    },
-    {
       "url_hash": "21598bc07b02ecdb",
       "url": "https://www.newswire.lk/2026/12/22/bus-cleaner-reportedly-removed-after-viral-video-of-gautam-gambhir",
       "title": "Bus cleaner reportedly removed after viral video of Gautam Gambhir",
@@ -11033,6 +11011,29 @@
       "title": "Corsican crime figure shot dead in French Riviera",
       "source_name": "BBC World News",
       "seen_at": "2026-12-30T17:45:52.127103+05:30"
+    },
+    {
+      "url_hash": "7cb2b814377a669e",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUFteTZZc1dienVkRzBRa1BwaWRsMFNQbjZ6SDFHTUFRMjhwbWctRW8yQlFRNUF3czl2TTItMlFLd0lMQjFYZ1FiazdWRGNIa3BvZlVBbUdWVkFBUDBwaWxlRVpNMGVfSDd2X0hwUnlhOWlOVWZWbVBiNlh6RkVHYzgxQTVrUDNsU1g5aUY0MGNXblc4U19lOGlsbWFDYVJZYVBjWWxrdTh0SkE",
+      "title": "D.V. Chanaka's Elder Brother Arrested Over Unlicensed Explosives Storage",
+      "source_name": "Newsfirst",
+      "seen_at": "2026-12-30T18:07:03.966569+05:30",
+      "card_headline": "බලයලත් බලපත්‍රයකින් තොරව ගබඩා කළ පුපුරණ ද්‍රව්‍ය සමඟ ඩී.වී. චානකගේ වැඩිමහල් සොහොයුරා අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "ab9e043e173f2b43",
+      "url": "https://dailynews.lk/2026/12/30/local/1060105/sri-lankan-drug-trafficking-suspect-badowita-asanka-arrested-in-dubai",
+      "title": "Sri Lankan drug trafficking suspect ‘Badowita Asanka’ arrested in Dubai",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T18:10:24.122766+05:30"
+    },
+    {
+      "url_hash": "40dca8780963e99c",
+      "url": "https://www.newswire.lk/2026/12/30/25-model-early-childhood-centres-planned-across-sri-lanka-for-2027",
+      "title": "25 model early childhood centres planned across Sri Lanka for 2027",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T18:10:38.746621+05:30",
+      "card_headline": "දිස්ත්‍රික්ක 25ක් ආවරණය වන පරිදි ආදර්ශ මුල් කාලීන ළමා සංවර්ධන මධ්‍යස්ථාන 27ක් ඉදිකෙරේ"
     }
   ]
 }
