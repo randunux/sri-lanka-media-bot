@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3814238255df422a",
-      "url": "https://www.newswire.lk/2026/12/22/minister-wasantha-outlines-plans-to-bridge-us-3-29-billion-trade-deficit-with-india",
-      "title": "Minister Wasantha outlines plans to bridge US$ 3.29 billion trade deficit with India",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T09:31:08.986855+05:30",
-      "card_headline": "ඉන්දියාව සමඟ ඇති ඇමරිකන් ඩොලර් බිලියන 3.29ක වෙළඳ හිඟය පියවීමට නව අපනයන උපායමාර්ග"
-    },
-    {
-      "url_hash": "38fa64c087f8e9cd",
-      "url": "https://www.newswire.lk/2026/12/22/editors-guild-urges-media-ministry-to-safeguard-independence-of-rti-commission",
-      "title": "Editors’ Guild urges Media Ministry to safeguard independence of RTI Commission",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T09:46:45.927147+05:30",
-      "card_headline": "තොරතුරු දැනගැනීමේ කොමිසමේ ස්වාධීනත්වය ආරක්ෂා කරන්නැයි සංස්කාරක සංගමය බලකරයි"
-    },
-    {
-      "url_hash": "c619d2ca5bb670c5",
-      "url": "https://www.newswire.lk/2026/12/22/cancer-risk-specialist-urges-reduction-in-sugar-consumption-from-childhood",
-      "title": "Cancer risk: Specialist urges reduction in sugar consumption from childhood",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T10:05:30.225562+05:30",
-      "card_headline": "ළමා වියේ අධික සීනි භාවිතය පිළිකා අවදානම කැඳවන බවට අනතුරු ඇඟවීමක්"
-    },
-    {
       "url_hash": "226033ac1a08465f",
       "url": "https://hiru.lk/hL8NLb",
       "title": "නොකළ වරදකට වසර 20ක් සිරගතව සිටි අමෙරිකානු ජාතිකයා නිදහස් - විනිසුරුවරයාගෙන් සංවේදී ප්‍රකාශයක්",
@@ -11006,6 +10982,29 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-30T06:02:16.007877+05:30",
       "card_headline": "නිව්සීලන්ත සංචාරය සඳහා මතීෂ පතිරණට වෛද්‍ය නිෂ්කාශනය ලැබී ඇතැයි වාර්තා වේ"
+    },
+    {
+      "url_hash": "98a62d92233e6a8f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QMk1IVEVUaVIxMHZ2dUxyRm9RcWZEYUN6WUVMYS12bHozdzcyaHBhTWVSWGxMc1FpdUtRb2d5a2JzRXd5MjhR",
+      "title": "New Greece law bans social media for children under 15",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T06:15:58.456939+05:30"
+    },
+    {
+      "url_hash": "00c187fbc7caeb3f",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTNOUXBPdEphWWxnTkF6VXY2MDFFSkdlNXM1RVZQQk9rOUN4TGI5Q21LVU80ZVYzUHllM20zWWlXcGRMVmVkZnhFYUI1eWRjZnh3aHlzYTNlTkNDWVBBYkFZbi1YQURHUzFOcGZmU3RpNEhtblRyaEJLN2FZX1dkWTFtTkVLbzJIcFhDX0puVWsxT1dXU2hQSXV0VjBfa0xUdFE2ek1oUktQRzhrSWtHU2ZSX1dnSklOVXBkY0lxU19LRDQ",
+      "title": "Unreasonable demands cannot be met, says Deputy Minister over SriLankan Airlines strike",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-30T06:16:10.793766+05:30",
+      "card_headline": "අසාධාරණ ඉල්ලීම් කිසිසේත් නොදිය හැකි බව ශ්‍රී ලංකන් ගුවන් සේවයේ වැඩබලන ඇමති පවසයි"
+    },
+    {
+      "url_hash": "d173b51206a15963",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aLWdrVGJqTXZsR1ZXUnNQcGduZVB1aEtkSDBOUmtzZHM0My1scDdmUE9WeHFvejhRRElxaWNNczBGNTdMOXpJ",
+      "title": "Sri Lanka earns US$290 million from cinnamon exports in 2026",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T06:16:21.203309+05:30",
+      "card_headline": "කුරුඳු අපනයනවලින් ශ්‍රී ලංකාවට අමෙරිකානු ඩොලර් මිලියන 290ක දැවැන්ත ආදායමක්"
     }
   ]
 }
