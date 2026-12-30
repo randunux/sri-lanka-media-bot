@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "af1622536bd6cfaf",
-      "url": "https://hiru.lk/PTdTk5",
-      "title": "නෞකා තුනක් ප්‍රමාද වීමෙන් තාවකාලික ගෑස් හිඟයක් - ලිට්‍රෝ සමාගමෙන් දැනුම්දීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T23:09:20.841103+05:30"
-    },
-    {
-      "url_hash": "bfb3878dd8602e9a",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WcjJVaGNIWkNVZGVta2R5UndLN1JHek9OWS0zSjViczZ2ZVRESWREUW9FbkpzUkdGd0VvbVYyWi16a0Q1NFZfY1hoelZmdEs5cVVkZ1BfbHg",
-      "title": "Images of rally calling for Sri Lankan political scion's release are AI manipulations",
-      "source_name": "AFP Fact Check",
-      "seen_at": "2026-12-22T23:09:20.858586+05:30"
-    },
-    {
-      "url_hash": "cc091239ed23323e",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-      "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T23:09:20.876248+05:30"
-    },
-    {
-      "url_hash": "e8174523df9addb6",
-      "url": "https://www.newswire.lk/2026/12/22/idb-overhauls-scrap-metal-distribution-process-after-criticism",
-      "title": "IDB overhauls scrap metal distribution process after criticism",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T23:09:20.893673+05:30"
-    },
-    {
       "url_hash": "f19bf17d480fded3",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlEyS2Y4c1Z3dTlDZV9tVDNUWEgtVlpONE1jYTl1V1FyM2J0b2N2QTlDUHlZWjZ2Z2JvTWp0UEpTUXd3RVA0Vi04MDk5UWZVVDI2aElUQ3ZOempoUVQ4M1pxcEw2ekJ2MnFzbi1oUTQyMjhkamIyTDFYMGxWSDMtdjJkcmNNQUpG",
       "title": "Sri Lanka Tourism selects UK&I PR agency",
@@ -11031,6 +11003,35 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T16:32:53.945195+05:30",
       "card_headline": "ඌව පළාතේ ප්‍රාදේශීය සභා වෙත රුපියල් මිලියන 389ක් වටිනා යන්ත්‍රෝපකරණ බෙදා දෙයි"
+    },
+    {
+      "url_hash": "39e1cb77e1937eac",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CVURZV1hsckVZQ296QU1WanRfTmpxZndhS1hBOU9ZOXViUGtXdUhWN0YxMXJFQnJic1c3ekF1dXVJV1ZDS2Rr",
+      "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T17:16:11.671945+05:30"
+    },
+    {
+      "url_hash": "49cb353b9f75acc1",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T17:16:11.684213+05:30"
+    },
+    {
+      "url_hash": "74a639a34fd7bfad",
+      "url": "https://www.newswire.lk/2026/12/30/car-prices-in-india-to-increase-by-up-to-5-from-january-2027",
+      "title": "Car prices in India to increase by up to 5% from January 2027",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T17:16:11.695722+05:30"
+    },
+    {
+      "url_hash": "e95b2a9976bfa72a",
+      "url": "https://www.newswire.lk/2026/12/30/air-vice-marshal-sumanaweera-appointed-new-air-force-commander",
+      "title": "Air Vice Marshal Sumanaweera appointed new Air Force Commander",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T17:16:51.235874+05:30",
+      "card_headline": "ගුවන් හමුදාවේ 21 වන කමාන්ඩර් ලෙස එයාර් මාර්ෂල් එල්.එච්. සුමනවීර පත් කෙරේ"
     }
   ]
 }
