@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "9476273d": {
-      "page": "voj",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "source_name": "BBC World News",
-      "category": "tech",
-      "color_preset": "tech",
-      "card_headline": "ප්‍රධාන පෙළේ AI ආකෘති දත්ත සොරා ගැනේ: Gemini 4 කේත **හැකර්වරුන් පිරිසක්** පැහැර ගනියි",
-      "facebook_post": "ගූගල් (Google) සමාගමේ අතිනවීන කෘත්‍රිම බුද්ධි (AI) ආකෘති දෙකකට අයත් රහස් කේත තොගයක් නත්තල් සමයේ සිදුවූ සයිබර් ප්‍රහාරයකදී සොරාගෙන ඇති බව එම සමාගම තහවුරු කර තිබේ. Gemini 4 Hydrogen සහ වඩාත් දියුණු Gemini 4 Carbon යන AI පද්ධතිවල පරීක්ෂණ වේදිකාවට ඇතුළු වූ හැකර්වරුන් මෙම කේත පැහැරගෙන ඇති බව බීබීසී (BBC) පුවත් සේවය වාර්තා කරයි.\n\nමෙම ප්‍රහාරය සම්බන්ධයෙන් Google සමාගම ෆෙඩරල් පරීක්ෂණ කාර්යාංශය (FBI) සමඟ එක්ව විමර්ශන පවත්වමින් සිටින අතර, ග්ලෝබල් සයිබර් ආරක්ෂක අංශ මේ වන විට දැඩි අවධානයෙන් පසුවෙයි. කෙසේ වෙතත්, ප්‍රහාරකයන්ගේ ප්‍රවේශය සාර්ථකව අවහිර කිරීමට ආරක්ෂක කණ්ඩායම් සමත්වී ඇති බවත්, පාරිභෝගික දත්තවලට කිසිදු අනවසර ප්‍රවේශයක් සිදුවී නොමැති බවත් Google සමාගමේ ආරක්ෂක අංශ පවසයි.",
-      "caption": "ගූගල් (Google) සමාගමේ අතිනවීන කෘත්‍රිම බුද්ධි (AI) ආකෘති දෙකකට අයත් රහස් කේත තොගයක් නත්තල් සමයේ සිදුවූ සයිබර් ප්‍රහාරයකදී සොරාගෙන ඇති බව එම සමාගම තහවුරු කර තිබේ. Gemini 4 Hydrogen සහ වඩාත් දියුණු Gemini 4 Carbon යන AI පද්ධතිවල පරීක්ෂණ වේදිකාවට ඇතුළු වූ හැකර්වරුන් මෙම කේත පැහැරගෙන ඇති බව බීබීසී (BBC) පුවත් සේවය වාර්තා කරයි.\n\nමෙම ප්‍රහාරය සම්බන්ධයෙන් Google සමාගම ෆෙඩරල් පරීක්ෂණ කාර්යාංශය (FBI) සමඟ එක්ව විමර්ශන පවත්වමින් සිටින අතර, ග්ලෝබල් සයිබර් ආරක්ෂක අංශ මේ වන විට දැඩි අවධානයෙන් පසුවෙයි. කෙසේ වෙතත්, ප්‍රහාරකයන්ගේ ප්‍රවේශය සාර්ථකව අවහිර කිරීමට ආරක්ෂක කණ්ඩායම් සමත්වී ඇති බවත්, පාරිභෝගික දත්තවලට කිසිදු අනවසර ප්‍රවේශයක් සිදුවී නොමැති බවත් Google සමාගමේ ආරක්ෂක අංශ පවසයි.\n\n#GoogleAI #Gemini4 #CyberSecurity #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Google_Gemini_Screenshot_%282026%29.png/1280px-Google_Gemini_Screenshot_%282026%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "https://upload.wikimedia.org/wikipedia/commons/3/3f/AI_Overviews_result_for_Joaquin_Correa_brother%2C_10_August_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-      ],
-      "person_query": "",
-      "topic_query": "Google AI",
-      "unsplash_query": "artificial intelligence cyber security",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "9476273d",
-      "created_at": "2026-12-30T07:01:36.465639+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 3319,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDPdrNF756Y5KEzjjqhuwpeiQM7kVAQACxBVrG6jnoVW6cddOPffIowEAAwIAA3cAAz0E",
-      "text_message_id": 3320
-    },
     "6b368111": {
       "page": "voj",
       "title": "\"අපේ සමහර මන්ත්‍රීලා කියන කතා රටක් විදිහට ගතයුතු දෙයක් නෑ\" - ඇමති සුසිල්",
@@ -1615,6 +1588,33 @@
       "photo_message_id": 3439,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDW9rNP0EwiMzItQVWw3jCtzq4dQq8AACOBVrG6jnqVXmnAUPQZ0o1wEAAwIAA3cAAz0E",
       "text_message_id": 3440
+    },
+    "7fb3b734": {
+      "page": "voj",
+      "title": "Trump says Rubio holding talks with Cuban leaders",
+      "summary": "US President Donald Trump says he has “dispatched” Secretary of State Marco Rubio to deliver terms to Cuba and is speaking with Cuban leaders on a “daily” and “hourly basis”. Cuba‘s envoy to the UN, Ernesto Soberon Guzman, says there have been no talks with the US since the attacks and rejected Trump’s claims that […]",
+      "source_name": "The Island (Local)",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "ශ්‍රී ලංකා මුහුදු සීමාවේ නීතිවිරෝධී ලෙස මසුන් ඇල්ලූ **ඉන්දීය ට්‍රෝලර් යාත්‍රාවක්** සමඟ 10ක් අත්අඩංගුවට",
+      "facebook_post": "ශ්‍රී ලංකා මුහුදු සීමාවට අනවසරයෙන් ඇතුළු වී නීතිවිරෝධී ලෙස ධීවර කර්මාන්තයේ නිරත වූ ඉන්දීය ධීවර ට්‍රෝලර් යාත්‍රාවක් සහ එහි සිටි ඉන්දීය ජාතික ධීවරයන් 10 දෙනෙකු නාවික හමුදාව විසින් අත්අඩංගුවට ගෙන තිබේ.\n\nමෙරට මුහුදු සීමාවන්හි විදේශීය ධීවරයන් විසින් සිදු කරනු ලබන නීතිවිරෝධී මසුන් ඇල්ලීමේ ජාවාරම් මැඩලීම සඳහා නාවික හමුදාව අඛණ්ඩ මුහුදු මුර සංචාර සහ මෙහෙයුම් ක්‍රියාත්මක කරනු ලබයි. අත්අඩංගුවට ගත් ධීවරයන් සහ යාත්‍රාව ඉදිරි නීතිමය කටයුතු සඳහා බලධාරීන් වෙත භාර දීමට නියමිත බව නාවික හමුදාව සඳහන් කරයි.",
+      "caption": "ශ්‍රී ලංකා මුහුදු සීමාවට අනවසරයෙන් ඇතුළු වී නීතිවිරෝධී ලෙස ධීවර කර්මාන්තයේ නිරත වූ ඉන්දීය ධීවර ට්‍රෝලර් යාත්‍රාවක් සහ එහි සිටි ඉන්දීය ජාතික ධීවරයන් 10 දෙනෙකු නාවික හමුදාව විසින් අත්අඩංගුවට ගෙන තිබේ.\n\nමෙරට මුහුදු සීමාවන්හි විදේශීය ධීවරයන් විසින් සිදු කරනු ලබන නීතිවිරෝධී මසුන් ඇල්ලීමේ ජාවාරම් මැඩලීම සඳහා නාවික හමුදාව අඛණ්ඩ මුහුදු මුර සංචාර සහ මෙහෙයුම් ක්‍රියාත්මක කරනු ලබයි. අත්අඩංගුවට ගත් ධීවරයන් සහ යාත්‍රාව ඉදිරි නීතිමය කටයුතු සඳහා බලධාරීන් වෙත භාර දීමට නියමිත බව නාවික හමුදාව සඳහන් කරයි.\n\n#SriLankaNavy #IllegalFishing #IndianTrawler #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "http://island.lk/wp-content/uploads/2026/12/ap_6b34a556903de-1798612310.webp",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Naval_Ensign_of_Sri_Lanka.svg/1280px-Naval_Ensign_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Emblem_of_Sri_Lanka.svg/1280px-Emblem_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Navy",
+      "unsplash_query": "sri lanka navy patrol boat",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "7fb3b734",
+      "created_at": "2026-12-30T18:32:49.279888+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 3441,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDXFrNQAB-2zKd_DJfVNCFy4IS4AYUFUAAj8Vaxuo56lVZLUQ_G7h-SsBAAMCAAN3AAM9BA",
+      "text_message_id": 3442
     }
   }
 }

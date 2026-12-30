@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f5185491a2b12fe3",
-      "url": "http://island.lk/rehabilitation-of-sections-of-the-kandy-mahiyanganaya-padiyathalawa-road",
-      "title": "Rehabilitation of Sections of the Kandy – Mahiyanganaya – Padiyathalawa road",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-23T00:01:42.993313+05:30"
-    },
-    {
-      "url_hash": "02bdf21b8dc49249",
-      "url": "https://www.newswire.lk/2026/12/22/ditwah-rent-allowance-extended-until-march-2027",
-      "title": "Ditwah rent allowance extended until March 2027",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T00:01:43.004301+05:30"
-    },
-    {
       "url_hash": "912244c1b3fc0708",
       "url": "http://island.lk/contract-o-operate-a-battery-power-storage-system-of-100-mega-watt-100-mega-watt-hours-in-the-kolonnawa-electrical-substation",
       "title": "Contract o operate a Battery Power Storage System of 100 Mega Watt / 100 Mega Watt Hours in the Kolonnawa Electrical Substation",
@@ -11035,6 +11021,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T18:15:57.034540+05:30",
       "card_headline": "2027 ගැස් කොන්ත්‍රාත්තුව ඕමානයේ 'OQ' සමාගමට: ජනවාරි 01 සිට අර්බුදය විසඳෙන බව ඇමති කියයි"
+    },
+    {
+      "url_hash": "ad363ff2926c57c9",
+      "url": "http://island.lk/rain-denies-thrilling-finish-to-mcg-test-after-nathan-smith-takes-six",
+      "title": "Rain denies thrilling finish to MCG Test after Nathan Smith takes six",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-30T18:32:32.620127+05:30"
+    },
+    {
+      "url_hash": "a65f9176b4338d43",
+      "url": "http://island.lk/trump-says-rubio-holding-talks-with-cuban-leaders",
+      "title": "Trump says Rubio holding talks with Cuban leaders",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-30T18:32:52.462680+05:30",
+      "card_headline": "ශ්‍රී ලංකා මුහුදු සීමාවේ නීතිවිරෝධී ලෙස මසුන් ඇල්ලූ ඉන්දීය ට්‍රෝලර් යාත්‍රාවක් සමඟ 10ක් අත්අඩංගුවට"
     }
   ]
 }
