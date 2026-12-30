@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "66b895a48c20b0bf",
-      "url": "http://island.lk/santner-joins-new-zealand-squad-for-melbourne-patel-heads-to-super-smash",
-      "title": "Santner joins New Zealand squad for Melbourne, Patel heads to Super Smash",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-22T11:30:56.321217+05:30"
-    },
-    {
-      "url_hash": "9d5801c485f788c9",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmVUSjVkaFVHSVNMUlNDMTRfNmgxNVRFaGZMbmJWalFIQmVDbl9CWFRTYWNGNlZzQVNrTzZKMjFvRGhxWElwM21zbVVlU25vbkVtbXJpNHdtbWpuRUpna0U4ejJuMlBNVzFuX0xXX2dJTmZfOE1nWFlLeTZPZHdtM204WW1Zbk94WUpNSGpHZk1NWU41T3BHVzlQd2Rob25ZQ2c",
-      "title": "Where music, memories and generosity came together",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-22T11:45:57.950253+05:30"
-    },
-    {
       "url_hash": "f87f92bd4722c1fb",
       "url": "https://hiru.lk/8aCtkz",
       "title": "අමෙරිකානු AI චිප් රැකගන්න කොංග්‍රසයෙන් දැඩි නීති",
@@ -11006,6 +10992,22 @@
       "source_name": "Daily FT",
       "seen_at": "2026-12-30T07:46:15.753384+05:30",
       "card_headline": "2027 වන විට සංචාරක මන මිලියන 3.5ක් සහ ඩොලර් බිලියන 5ක ඉලක්කයක්"
+    },
+    {
+      "url_hash": "5aaeaab20ed8e065",
+      "url": "https://hiru.lk/S3WCpM",
+      "title": "කෝටි 22,000ක මත්ද්‍රව්‍ය අල්ලුවත් ගමේ ජාලය තාම තියෙනවා.. මත්ද්‍රව්‍ය ව්‍යසනය පරාද කිරීමේ වගකීම තියෙන්නේ පොලිසිය අතේ - ජනපති",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T08:09:52.317498+05:30",
+      "card_headline": "රුපියල් කෝටි 22,000ක මත්ද්‍රව්‍ය ඇල්ලුවත් ගමේ මත් ජාලය තවමත් ක්‍රියාත්මක බව ජනපති කියයි"
+    },
+    {
+      "url_hash": "c388ce9f31e21abe",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDWllham9Ubm5URXlaTC1HNm10Y05UWWtoQk90MU5aSjBlNUNVYXg5ekxfb1BmREZNTml6eTVYbTNWcVVySTNj",
+      "title": "Four killed in separate train and road accidents",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T08:10:03.682156+05:30",
+      "card_headline": "දුම්රිය හා මහාමාර්ග අනතුරුවලින් පුද්ගලයින් 4 දෙනෙකු ජීවිතක්ෂයට"
     }
   ]
 }
