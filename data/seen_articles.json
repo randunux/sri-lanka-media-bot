@@ -1,42 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ce5be7b9ea6011ac",
-      "url": "https://www.newswire.lk/2026/12/22/player-managers-play-an-important-role-in-modern-cricket-sidath-wettimuny",
-      "title": "Player managers play an important role in modern cricket – Sidath Wettimuny",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T14:30:48.570224+05:30"
-    },
-    {
-      "url_hash": "f6a0fba0f56e3a7c",
-      "url": "https://www.lankabusinessonline.com/2026/12/22/two-nations-one-leaf-shared-wisdom-in-the-tea-gardens-of-sri-lanka-and-india",
-      "title": "Two Nations, One Leaf: Shared Wisdom in the Tea Gardens of Sri Lanka and India",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-22T14:30:48.581037+05:30"
-    },
-    {
-      "url_hash": "080955dad6d08710",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
-      "title": "India bans foreigners from joining anti-government protests",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T14:30:48.591439+05:30"
-    },
-    {
-      "url_hash": "43713fd84dd33d4f",
-      "url": "https://hiru.lk/T1p1vz",
-      "title": "ජාතික ප්‍රවාහන සුරක්ෂණ කොමිෂන් සභාවක් පිහිටුවීමට අනුමැතිය",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T14:31:30.971437+05:30"
-    },
-    {
-      "url_hash": "917a75de15339aa5",
-      "url": "https://hiru.lk/SFhp7a",
-      "title": "සෝලා, විදුලිබල පද්ධතියට එකතු නොවීමෙන්  කප්පාදුවක් සමග විදුලි බිලේ ඉහළ යෑමක් ගැන අනතුරු ඇඟවීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T14:53:49.353484+05:30",
-      "card_headline": "සෝලා විදුලිය පද්ධතියට එක් නොවීමෙන් විදුලි කප්පාදුවක් සමග බිල ඉහළ යාමේ අනතුරක්"
-    },
-    {
       "url_hash": "fa4bd21d34a5163d",
       "url": "https://www.newswire.lk/2026/12/22/dengue-cases-pass-121000-deaths-reach-87-so-far-in-2026",
       "title": "Dengue cases pass 121,000, deaths reach 87 so far in 2026",
@@ -11014,6 +10978,42 @@
       "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
       "source_name": "BBC World News",
       "seen_at": "2026-12-30T11:46:25.554915+05:30"
+    },
+    {
+      "url_hash": "8fb6801e35990c12",
+      "url": "https://www.newswire.lk/business/igo-the-sri-lankan-marketplace-that-brings-buying-selling-and-renting-together",
+      "title": "iGo: the Sri Lankan marketplace that brings buying, selling and renting together",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T12:00:50.036462+05:30"
+    },
+    {
+      "url_hash": "93243711ec5ab6b5",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo",
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T12:00:50.046826+05:30"
+    },
+    {
+      "url_hash": "05f1c0eee79f64ff",
+      "url": "https://hiru.lk/1y13dX",
+      "title": "කඩුවෙල නගරාධිපති රංජන් ජයලාල් සිය ධුරයෙන් ඉල්ලා අස්වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T12:00:50.060875+05:30"
+    },
+    {
+      "url_hash": "6d38667dbcd82d12",
+      "url": "https://www.newswire.lk/business/lawpal-launches-as-sri-lankas-first-all-in-one-legal-research-drafting-firm-and-case-management-platform",
+      "title": "Lawpal Launches as Sri Lanka’s First All-in-One Legal Research, Drafting, Firm and Case Management Platform",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T12:00:50.070800+05:30"
+    },
+    {
+      "url_hash": "cec4bf90486859d1",
+      "url": "https://www.newswire.lk/2026/12/30/kaduwela-mayor-ranjan-jayalal-resigns",
+      "title": "Kaduwela Mayor Ranjan Jayalal resigns ?",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T12:01:08.505082+05:30",
+      "card_headline": "කඩුවෙළ මේයර් රන්ජන් ජයලාල් තනතුරින් ඉල්ලා අස්වෙයි: දෙසැම්බර් 31 සිට ක්‍රියාත්මකයි"
     }
   ]
 }
