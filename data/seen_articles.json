@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "04022836b3ffa2c6",
-      "url": "https://www.newswire.lk/2026/12/23/weather-today-showers-expected-in-several-provinces-and-districts",
-      "title": "Weather today: Showers expected in several provinces and districts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T09:16:30.036610+05:30",
-      "card_headline": "ඌව සහ නැගෙනහිරට වැසි: දිස්ත්‍රික්ක කිහිපයකට දහවල් කාලයෙන් පසු ගිගුරුම් සහිත වැසි"
-    },
-    {
-      "url_hash": "b214a658a97498fa",
-      "url": "https://hiru.lk/h7aVXT",
-      "title": "පේරු රාජ්‍යයේ නායයෑමකින් 23 දෙනෙකු ජීවිතක්ෂයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T09:30:48.209323+05:30"
-    },
-    {
-      "url_hash": "50c3d15f4ee6691f",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMFRacGhDczRJS2Vhc3d6dFVmSDAyaENuMTJ3OUlCMjFpZEFwOFFQbThCbTRmNE50R1RqbXJlS3RDMFFUbGNUcDJVTnJ4SGZfRkJIeU95dUVVQWNSMi1jS2dzSXVvYTBkMDlabzhiSVhGckxaREE5NVRCcFN6c0UxWEY0MVpvZmt5WkJNLV9RdUJrWUZibWtmV2tZRmt4RUczNGo2S09vUk1DeGFpTF96a3FCX2pZd2F4NXg2eU5KaFczUU5KRGlUNG9HZw",
-      "title": "Defence Ministry blacklists three more individuals over alleged terrorism links - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-23T09:31:12.561468+05:30",
-      "card_headline": "ත්‍රස්ත සබැඳියාවන් මත තවත් පුද්ගලයින් තුන් දෙනෙකු කළු ලැයිස්තුවට එක් කරයි"
-    },
-    {
       "url_hash": "988164792f7e822a",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92WjFXUF9TUXhOeWFhY2NrY09DMGcwajVmZVIxS0tsZlpmSHR4QWpYY0gyUVhZZUREUFhmVzJ0aThyTTB6SUZn",
       "title": "Renewed IMF agreement should be for financial assistance only – Hulangamuwa",
@@ -11023,6 +11000,27 @@
       "title": "Renown hammer Police in eight-goal rout",
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-31T02:01:29.215685+05:30"
+    },
+    {
+      "url_hash": "7d9d1d79612134b2",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83Nl9OZ0ljOUhfb19kTE1ya2h4VmtJWVp4ME92Tkc3cEdtWUNLR0tGdm53WVg5bzdneG00YW55QmRJZHo1RnFv",
+      "title": "Showers expected to ease across Sri Lanka on January 1 and 2",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T03:00:48.702638+05:30"
+    },
+    {
+      "url_hash": "cc0a1b0c5b2b6a49",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRGJ1eWFFcl9rZXVZZmdPZVYxMWMwRVFVRlBBMjdZOVE5SS0zbWt0Q3E2QjBtZkFOLWhSeEswTk1abVFsSjBuNmhOcmpUT1RTbDM5aExCSVNvN20wbTByNkdIM3dYMUJ3UFZ2ZXJCRGhkVkd4Z2FCRDB1bTBhVm5EOUlBZzU2WUljNjdCTk1HRTBnel90TU5ya3FYUHI2cFhJMG5rbDJ4cng3bHY5NUpVTGVCUndvbHJEeVRWOEtWMU5BTTlNT2dWam9XRmd2Zw",
+      "title": "EHang Lanka awarded AOC from Sri Lanka’s CAA – first eVTOL commercial flights next year",
+      "source_name": "Unmanned airspace",
+      "seen_at": "2026-12-31T03:00:48.717370+05:30"
+    },
+    {
+      "url_hash": "8d4cb6eb53c99c89",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T03:00:48.731979+05:30"
     }
   ]
 }
