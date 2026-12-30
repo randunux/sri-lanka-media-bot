@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e913936ee9a6d69c",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T22:47:11.247897+05:30"
-    },
-    {
-      "url_hash": "886d5bb5c68640eb",
-      "url": "https://hiru.lk/qQ6Ag4",
-      "title": "සමුගෙන යන ඉන්දීය මහ කොමසාරිස්වරයා වෙනුවෙන්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T22:47:11.266269+05:30"
-    },
-    {
-      "url_hash": "8fdd1d7d84057fde",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04Q3dDYTNmR3poMlI4ZGI0cW56MWU0WmdsRWYtNkdYOUo0S2cwRU5GbmlDTTctQjlWSGNDdWhYZFBJamVkdFVF",
-      "title": "Online applications made compulsory for obtaining 2026 A/L examination certificates",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T22:47:11.284373+05:30"
-    },
-    {
       "url_hash": "f8abd8e66736e8e2",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1ZVV3Z2TVYweVl2ZGp4WWxTeXF4bjBYQ0J3LWw4MVpMaFBMbzhibWdLR0U3eEhBTU9KdnlBWWRlcTNVczNXcnFkc0d3eXZhWTZuVktIWWxId2VqaXMtZHdnTU1uVklsYUxxQnVfYXdJUUp4TnlhdHJlUTNZeDE1dWpHYkptTXJjQkZteGxzc0JfRVpWbDBMbDVSZk5XMWQyN1E",
       "title": "District Results - Kurunegala",
@@ -11021,6 +11000,28 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-30T14:04:14.418440+05:30",
       "card_headline": "පාසල් ලිපිද්‍රව්‍ය දීමනාව ලබාගැනීමේ කාලය දීර්ඝ කරන්නැයි ලංකා ගුරු සංගමයෙන් ඉල්ලීමක්"
+    },
+    {
+      "url_hash": "8e5a281a57410cf7",
+      "url": "https://www.cricinfo.com/ci/content/story/1568047.html",
+      "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-30T14:15:51.661821+05:30"
+    },
+    {
+      "url_hash": "fba38b8355cb03ae",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T14:15:51.672426+05:30"
+    },
+    {
+      "url_hash": "184ec819e6fd29d4",
+      "url": "https://www.newswire.lk/2026/12/30/colombo-parking-fees-revised-from-january-1-new-rates-announced",
+      "title": "Colombo parking fees revised from January 1: New rates announced",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T14:16:16.891610+05:30",
+      "card_headline": "කොළඹ වාහන නැවැත්වීමේ ගාස්තු ජනවාරි 1 සිට ඉහළට: නව අනුපාත ප්‍රකාශයට"
     }
   ]
 }
