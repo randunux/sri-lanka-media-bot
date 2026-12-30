@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4b2361ebd17f74b6",
-      "url": "https://www.newswire.lk/2026/12/23/theft-arrest-leads-to-discovery-of-50-rounds-of-live-ammunition-in-colombo",
-      "title": "Theft arrest leads to discovery of 50 rounds of live ammunition in Colombo",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T09:46:27.740966+05:30",
-      "card_headline": "කොල්ලකෑමක් විමර්ශනය කිරීමේදී වොක්හෝට් වීදියෙන් ජීව උණ්ඩ 50ක් සොයාගනී"
-    },
-    {
-      "url_hash": "c880be3e2298da84",
-      "url": "https://hiru.lk/5HxYPt",
-      "title": "හික්කඩුව මුහුදේ ජීවිත දෙකක් අනූනවයෙන් බේරෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T10:00:55.882524+05:30"
-    },
-    {
-      "url_hash": "a687d51a455cd329",
-      "url": "https://hiru.lk/yX3zTF",
-      "title": "උත්සව සමයේ ගමට යන්න මාකුඹුරෙන් අවශ්‍ය තරම් බස් රථ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T10:15:42.507408+05:30"
-    },
-    {
       "url_hash": "051238d480a000a2",
       "url": "https://www.newswire.lk/2026/12/23/sri-lankas-first-coral-research-and-restoration-laboratory-opened-in-nilaveli",
       "title": "Sri Lanka’s first coral research and restoration laboratory opened in Nilaveli",
@@ -11018,6 +10996,27 @@
       "title": "Sri Lanka’s tourism sector records strong growth in 2026 despite global travel challenges",
       "source_name": "Daily News (Local)",
       "seen_at": "2026-12-31T04:00:53.669474+05:30"
+    },
+    {
+      "url_hash": "36ed8981340b3a93",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjFOeTVtaW9oT3o5aTE1eTdqdDltQzdNWWdmUlRQYXFZMW1SQ2RLR1poaWpUUC1wU1lxU19tam1ZaE5POU0ycDg1RFlqWGZsRFdMVThYdVUzMUh0QUtoRGJUSV9aR1ItOGxFQ29hTTVUX1pqWUtLbW80OFdVNEJFMGFDdWY4eTN3aTU1ZlJxU2FmWU93eTlVUWln",
+      "title": "MFA/JVP contradictory positions on Cuba attacks",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-31T05:00:58.092820+05:30"
+    },
+    {
+      "url_hash": "e2f61256fdad3bda",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnlnYlNERWZXM2lzMEtEeGRwVDlYUkRqb2xjb2xpRmUyaG96OFRvUEV0YTdsYjkyRVJsbW1zb0NuMXNCWHp3MW1RS3RCOWJUcVZUWFI1VHZQUmFGcDJjOTdZcWpIREZRSE01aGxNVXp0LTR3dlFfWHF2V2JxdGVlUTZ30gGHAUFVX3lxTE5ZanNxR2pqUVE5LXVfRkRqTndXMlZlRE5YWThVaU0zdWQxUXFTVWFGMExKa3A4b0NCcmxsbHYxS0NJSDVNUHFQY0dCdHUtS3RWZ1cycm5YdWdGdXY4NUhXeUZFSmtJVE5mdjI1SnFmbmh1WU9pWFhkS0M0QndodFJad192ZU1mdw",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "source_name": "CNBC",
+      "seen_at": "2026-12-31T05:00:58.106742+05:30"
+    },
+    {
+      "url_hash": "2388773c26ace4f2",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORWtlaUdSLUVnQWJJektZVHpmMGpzcHF2ekF0WkVTT3ZZQnAtcTYxdmNjQjFBWHRqNWNMOWlvTk1xdC1xWU9Ra3l5TXQ4dGFPbUtpVlhoeUVXb0hjdThDTTJOVzQ2SG1VSkFQUEdweTRhT0NjdGY4T2M2MjAwWUV3TzRpdkdRRk1kekp5UzA4QW40ZjdQOWNZeVVhY2M",
+      "title": "Sri Lanka travel insurance: dengue coverage and EHIC gap",
+      "source_name": "Air Traveler Club",
+      "seen_at": "2026-12-31T05:00:58.120637+05:30"
     }
   ]
 }
