@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "74a6fc8eb9e6230e",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHFaa1Exa09ZenhsaEotV3VzcXpEU3dweE9MT1RoYVp4bDNFSk5rOWM2eWNiVE1VNFh0LTA2bThDOHY5bEt6cGotQnBiY05ac2RrTk5zbHdVYTlrcllyU3VLbTh3Wm1zMEtQeWp4UVdVNnZKMEMya2lKRDluMlJ3alVlWmtjdUtPbnkwZmsxWUl4bTTSAaABQVVfeXFMTnVLSEtIREV5Sm5oV2JkVTNadUJLWVZyMHljeFdzYlJ5Nm5HX1UtSGFPS0pscG9WU1ktNUx0ekpXNU1vYUg2SVVQZGRFMFhrNDc3cEFWWkRoZnhqNUpXM3VYU08yRzRsd2RwZ0pSUFdqWmFPNnhiZGJxTjlPRHJiUXdVWmxUZEdOajJiOHg4UTB5TkdtYWlueGlvQmRVX2NtTA",
-      "title": "Tanker catches fire in Bay of Bengal; all 23 crew rescued",
-      "source_name": "Baird Maritime",
-      "seen_at": "2026-12-22T13:00:58.737125+05:30"
-    },
-    {
-      "url_hash": "751696cc25d0ae53",
-      "url": "https://hiru.lk/62Hbkj",
-      "title": "කොල්කටා නයිට් රයිඩර්ස් නායකත්වය බෙන් ස්ටෝක්ස්ට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T13:00:58.751813+05:30"
-    },
-    {
-      "url_hash": "ad7af02167c5e6b6",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2N5Zkk1M2NkTC1xMUFwSHpvLVVuenhaMnRSSUhoWEdFZlVFWXc5Q015MEZhQXpSWXBXMTAtOWpnQWE4blJuZTBIRExpOHhja2VDUi1PSlIzbUpwaHZObEJYS0pxenFoYmxBT0xNX01xVWl6anVIejI2NGV4Wl9NSHlmR2hPZDFVZXh0X2lKaDIzV19feHJtTXF2UFZta1BiNXktM09n",
-      "title": "Sri Lanka Launches Crackdown on Foreigners Running Illegal Tourism Businesses",
-      "source_name": "DD News",
-      "seen_at": "2026-12-22T13:00:58.766235+05:30"
-    },
-    {
-      "url_hash": "439bca27a3d77442",
-      "url": "https://www.newswire.lk/2026/12/22/sri-lanka-launches-crackdown-on-foreigners-illegally-operating-tourism-businesses",
-      "title": "Sri Lanka launches crackdown on foreigners illegally operating tourism businesses",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T13:01:15.374727+05:30",
-      "card_headline": "සා නීති උල්ලංඝනය කරමින් සංචාරක ව්‍යාපාරවල නිරත විදේශිකයන්ට එරෙහිව දැඩි මෙහෙයුමක්"
-    },
-    {
       "url_hash": "1d5ee8cca40ede8e",
       "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQelFvOGtkdmVkMXVlZUxrWlQ2dWNIYl9zQVUyaUlJRUlfd1dBdmlEVjVwSVJRbEx4OVpNZWdsWDM5V1JmQTRGWi1qQWFyZ3VyVkQ2YURER3BfX1NTbUVia2pqT2EtTUlob1VDclBQUVpJTHNiX1M4UWw5el9vdmRoSEwxTnAyRXRSUVBzQlZOOGlkbm9YVHFCY1ZaYUdvYWYxVTd2VHhPU2NHdVk4S0kyb2IzdHpheFVLZFNlaGNwYi1GR2ZfMEhTd2lDMUs4WFZyUkpzSzFFejdYcU1pZ3Y3aUJMN3dieGRSRXdQcnlsSEh6ckRRcTNwaE1HNURTVEcyMHp6a2trLVdUUnc3eUdSTVgtS1V2cktDOTJDOXVqdmJWRGwyRWdkdF9DS0hIbWFUSVVhYnhUWTRoWHBwb29Xb0hRSDVia3U3bV9LYUY1dXU1MnlOcHpqNTROMzVSRU51VXN6cW42QkZ1YWdiUkhIY0ZibmZiWXdjaFZNZ1ZqYnpwYURSXzkwX2hQU2tsdw",
       "title": "Prevalence of Group B Streptococcus Colonization in Pregnant Women in Antenatal Clinics in Three Tertiary Care Hospitals of Sri Lanka and the Risk Factors Associated With Colonization: A Multicenter Cross-Sectional Study",
@@ -11010,6 +10981,37 @@
       "source_name": "Lanka Business Online (Business)",
       "seen_at": "2026-12-30T10:16:38.594134+05:30",
       "card_headline": "ජාත්‍යන්තර මාධ්‍ය වාර්තාවක දත්ත හම්බන්තොත වරාය ප්‍රකාශකයෙක් තරයේ ප්‍රතික්ෂේප කරයි"
+    },
+    {
+      "url_hash": "34358fcd789ece13",
+      "url": "https://www.newswire.lk/2026/12/30/israeli-pm-forced-to-stay-in-hotel-after-netanyahu-refuses-to-leave-state-residence",
+      "title": "Israeli PM forced to stay in hotel after Netanyahu ‘refuses to leave’ state residence",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T10:31:17.563064+05:30"
+    },
+    {
+      "url_hash": "73a4a602b8aabe2a",
+      "url": "https://srilankacricket.lk/2026/12/sri-lanka-tour-of-new-zealand-2027-odi-squad",
+      "title": "Sri Lanka Tour of New Zealand 2027 | ODI Squad",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2026-12-30T10:31:53.740183+05:30",
+      "card_headline": "නවසීලන්ත සංචාරය වෙනුවෙන් පුද්ගලයින් 15 දෙනෙකුගෙන් යුත් ශ්‍රී ලංකා එක්දින සංචිතය නම් කරයි"
+    },
+    {
+      "url_hash": "72631deb86f981a3",
+      "url": "https://www.lankabusinessonline.com/2026/12/22/connecting-russia-sri-lanka-royal-spence-aviation-welcomes-siberia-airlines-s7-inaugural-flight",
+      "title": "Connecting Russia & Sri Lanka: Royal Spence Aviation Welcomes Siberia Airlines’ S7 inaugural flight",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-30T10:32:08.245487+05:30",
+      "card_headline": "රුසියාව සහ ශ්‍රී ලංකා ගුවන් සබඳතා ශක්තිමත් කරමින් Siberia Airlines මෙරටට"
+    },
+    {
+      "url_hash": "c4d80cb875bcac76",
+      "url": "https://hiru.lk/SK68x8",
+      "title": "ඥානසාර හිමියන්ගේ චීවරය ඉවත් කිරීමේ සිද්ධිය මානව හිමිකම් කොමිසමට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T10:32:24.325300+05:30",
+      "card_headline": "පූජ්‍ය ගලගොඩඅත්තේ ඥානසාර හිමියන්ගේ චීවරය ඉවත් කිරීමේ සිද්ධිය මානව හිමිකම් කොමිසමට"
     }
   ]
 }
