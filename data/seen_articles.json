@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b37618c0ebf82745",
-      "url": "https://www.newswire.lk/2026/12/22/my-t20-ipg-announces-new-t20-league-in-malaysia",
-      "title": "MY T20 : IPG announces new T20 league in Malaysia",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T12:15:57.509017+05:30"
-    },
-    {
-      "url_hash": "af91d944b215927f",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSWx4VjlIT0VNS2Nod0pYaHZQTDFuLVhpMDY2Wnp2eXBDMEs1M3dYWHBjWE85eDl5MWxKOGJjMDViZDdVX3ZIRll4VGdrSVpkRHFxbm9yYkRISkVmOWlvNWFLbE9Wc3lRYUZQdGRHMXNBVktDNlZaQzRiSTFGSmQ4cHczdTJ0UUJCdWRfMENDbVBiUDU0YjZjVllwb0pjOUNQNktXZ2ZQaDRvTnNlQzZqZkx6WHBNTk5ZTTBxNm9ZSzdJNmpfSTQtVF9RMVAzMk9GcWtGLVItdWE2clc5azA1cm9uYWoxbnlnSW1HYUswVWNMX3Vm",
-      "title": "Sri Lanka: Armed home invasion targets senior journalist Hana Ibrahim / FIP - International Federation of Journalists",
-      "source_name": "IFJ",
-      "seen_at": "2026-12-22T12:16:17.533674+05:30",
-      "card_headline": "ජ්‍යෙෂ්ඨ මාධ්‍යවේදිනී හනා ඉබ්‍රාහිම්ගේ නිවෙසට සන්නද්ධ ප්‍රහාරයක් ජාත්‍යන්තර සංවිධානවල දැඩි දෝෂදර්ශනයට"
-    },
-    {
       "url_hash": "732bead80ff22b0e",
       "url": "https://hiru.lk/Lfnaw2",
       "title": "කැස්බෑව - බණ්ඩාරගම මාර්ගයේ යතුරුපැදි අමතර කොටස් වෙළඳසලක ගින්නක්",
@@ -11010,6 +10995,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T09:02:14.519410+05:30",
       "card_headline": "සමාජ මාධ්‍ය ඔස්සේ සංසරණය වන අසත්‍ය ප්‍රචාර තරයේ ප්‍රතික්ෂේප කරන බව SriLankan Airlines කියයි"
+    },
+    {
+      "url_hash": "a6078831306b667a",
+      "url": "https://hiru.lk/6HXrt7",
+      "title": "හෝමාගම පොලිස් සිර මැදිරියේදී මියගිය ඉෂාරගේ මරණයට හේතුව හෙළිවෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T09:16:18.923115+05:30"
+    },
+    {
+      "url_hash": "5be586d90c9cd304",
+      "url": "https://www.newswire.lk/2026/12/30/sri-lanka-bangladesh-discuss-expediting-proposed-preferential-trade-agreement",
+      "title": "Sri Lanka, Bangladesh discuss expediting proposed Preferential Trade Agreement",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T09:16:31.417820+05:30",
+      "card_headline": "ශ්‍රී ලංකා - බංග්ලාදේශ වෙළඳ ගිවිසුම කඩිනම් කිරීමට දෙරටේ නායකයින් සාකච්ඡා කරයි"
     }
   ]
 }
