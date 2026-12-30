@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7fe7d6f56991267a",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iOU53QzNuUUF0TU9KTEYyd2E1b2E4Z1FUMlpsbzl4VzRIR2dmWTQ3M29helJRd05YOVJXbTM0S0lESk1iNUFF",
-      "title": "Excessive sugar consumption may increase cancer risk, warns specialist",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T14:30:48.558592+05:30"
-    },
-    {
       "url_hash": "ce5be7b9ea6011ac",
       "url": "https://www.newswire.lk/2026/12/22/player-managers-play-an-important-role-in-modern-cricket-sidath-wettimuny",
       "title": "Player managers play an important role in modern cricket – Sidath Wettimuny",
@@ -11014,6 +11007,13 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-30T11:31:39.712604+05:30",
       "card_headline": "දෙහිගෙඩියක් නිසා ඇති වූ ආරවුලකින් මිනි ක්: සැකකාර අඹුසැමියන් ප්‍රදේශයෙන් පළා යයි"
+    },
+    {
+      "url_hash": "3d2f68b81d7ffd86",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T11:46:25.554915+05:30"
     }
   ]
 }
