@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d9fa4b37541e1c0e",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po",
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T13:45:50.426128+05:30"
-    },
-    {
-      "url_hash": "cb0f47c575a0eac4",
-      "url": "https://www.newswire.lk/2026/12/22/unp-warns-sri-lanka-could-face-another-economic-crisis-within-6-months",
-      "title": "UNP warns Sri Lanka could face another economic crisis within 6 months",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T13:50:25.458012+05:30",
-      "card_headline": "මාස 6ක් ඇතුළත නව ආර්ථික අර්බුදයක් මතුවිය හැකි බවට UNP අනතුරු අඟවයි"
-    },
-    {
-      "url_hash": "e8679cc743711a54",
-      "url": "https://www.newswire.lk/business/beyond-the-ban-how-sweden-and-new-zealand-cut-smoking",
-      "title": "Beyond the Ban: How Sweden and New Zealand Cut Smoking",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T14:01:17.096630+05:30"
-    },
-    {
       "url_hash": "50d8cff6f77c8a0d",
       "url": "https://hiru.lk/FBzr4k",
       "title": "අයිස්ලන්තයට පැමිණි දුර්ලබ හිම වලසුන් දෙදෙනෙකු ඝාතනය කෙරේ",
@@ -11014,6 +10992,28 @@
       "title": "Sri Lanka aims for ambitious 3.5 mn arrival, US$5bn revenue in tourism",
       "source_name": "EconomyNext",
       "seen_at": "2026-12-30T11:01:03.750440+05:30"
+    },
+    {
+      "url_hash": "a76de8584a691466",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0ZTUkVYNlQ4enVkUVItWG8tSkxaYU8yS3NVS1FIY1JRRTNXeDNfX0hxU1phS3BhZWlEdUJFNm9LWWtmLTNQRXczY2VWUFpzY1MtYUxSUGctSmtYLU5QSHV6ZUhZakRwWjh2bUdjMTR2QmZycTBINFhRMGRKUWlXSnFvb2tlSUlLZlhKRFRfU0djVlQtc2hQM1BndHpncXpoMlE",
+      "title": "District Results - Moneragala",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T11:15:46.384114+05:30"
+    },
+    {
+      "url_hash": "f079881221d34f72",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLVNmQk9NSUVrOHRSeU8zTFVyR2FTWEhlY3RJQ0JfcnZ0Q3hYcXBqd1llU0JEODF0SmdfbUx4TVZHR0pENkNJVGVmTGtuV1JLdUp0RzZhdnd6WXBxMkMzYThvd0JBOWZoYVJ3QzdRaTZpdC1VaEVINllPOUFZdUMzVURyTER5RFhVVTJzRDVtbTlqVl80azNSbWR3eG9tT3NCVWFnQm80SzBlT0VrYXhIOUduMWJoNDVCYkE",
+      "title": "Sri Lanka's tour of India: Beyond defeats, valuable lessons for future | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-30T11:15:46.395210+05:30"
+    },
+    {
+      "url_hash": "20047aec97265e36",
+      "url": "https://www.newswire.lk/2026/12/30/easter-attacks-journalist-tharindu-jayawardhana-seeks-police-protection-over-threats",
+      "title": "Easter attacks : Journalist Tharindu Jayawardhana seeks police protection over threats",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T11:18:49.242217+05:30",
+      "card_headline": "පාස්කු ප්‍රහාර විමර්ශන වාර්තාකරණය නිසා මාධ්‍යවේදී තරිඳු ජයවර්ධන පොලිස් ආරක්ෂාව ඉල්ලයි"
     }
   ]
 }
