@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b93bf6a7ed36992e",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLU8xVTVHT0tlMmJfaUV6dDM0a2J5RVNGTUJmTXhJQ1cybHNBZ2N1aEczLXM4WldFaElqS2EwdkpiZWlteEFjeF9yZThZT2tfYklpeW55VTVkZWtUU3pXV0tGck56UTY1Z0NWU0xYSko0SUdoYVk3MHdKQ1lKNHk3eUJGcTliSWFCZlNFdnZMS203dGoyWDB2OHB1MnJ5VXJSaUphaXJtdTVPY1NnN3JyU1ZRWkU",
-      "title": "Corn import restrictions undermine Sri Lanka’s poultry industry competitiveness",
-      "source_name": "УкрАгроКонсалт",
-      "seen_at": "2026-12-22T23:09:20.753152+05:30"
-    },
-    {
-      "url_hash": "1f93f831a08f1ad9",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T23:09:20.770853+05:30"
-    },
-    {
       "url_hash": "4f3a68821c068434",
       "url": "https://hiru.lk/M62qtW",
       "title": "ඉන්දීය ජනරජ දිනයේ ප්‍රධාන ආරාධිත අමුත්තා ලෙස ජනාධිපති සහභාගී වන බව ඇමති නලින්ද කියයි",
@@ -11027,6 +11013,22 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-30T16:02:16.061430+05:30",
       "card_headline": "2026 A/L ප්‍රතිඵල සමාලෝචන අයදුම්පත් භාරගැනීම දෙසැම්බර් 28 දින සිට"
+    },
+    {
+      "url_hash": "cf0bcb40ced6cb2b",
+      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-30T16:18:06.763332+05:30",
+      "card_headline": "නයිජීරියා ගුවන් අනතුරින් දිවි ගැලවූ සහායක නියමුවරිය මියයාමෙන් මරණ සංඛ්‍යාව 5ට ඉහළට"
+    },
+    {
+      "url_hash": "63bf6a8615e03e20",
+      "url": "https://hiru.lk/9mYVtp",
+      "title": "කොටස් වෙළෙඳපොළ ඒකක 36.83කින් පල්ලම් බහී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T16:18:49.686033+05:30",
+      "card_headline": "කොළඹ කොටස් වෙළෙඳපොළ සියලු කොටස් මිල දර්ශකය ඒකක 36.83කින් පහළට"
     }
   ]
 }
