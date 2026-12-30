@@ -1,44 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "99b2268971444a52",
-      "url": "https://www.newswire.lk/2026/12/22/chinese-firm-awarded-contract-to-supply-425-million-coins-to-sri-lanka",
-      "title": "Chinese firm awarded contract to supply 425 million coins to Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T15:36:03.362990+05:30",
-      "card_headline": "මධ්‍යම බැංකුවට  කෝටි 42.5ක් සැපයීමේ කොන්ත්‍රාත්තුව චීන සමාගමකට"
-    },
-    {
-      "url_hash": "52e13dbf7bdace53",
-      "url": "https://hiru.lk/ZACx9s",
-      "title": "සෑම දරුවකුටම ආකර්ෂණීය ඉගෙනුම් පරිසරයක් සහිත ප්‍රාථමික පාසල් පද්ධතියක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T15:45:55.091132+05:30"
-    },
-    {
-      "url_hash": "a82fb1709ead2fe9",
-      "url": "https://www.newswire.lk/2026/12/22/cid-to-get-new-15-storey-headquarters-in-union-place",
-      "title": "CID to get new 15-storey headquarters in Union Place",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T15:47:07.375183+05:30",
-      "card_headline": "කොළඹ Union Place හි සීඅයිඩීයට තට්ටු 15ක අලුත් මූලස්ථානයක් ඉදිකිරීමට කැබිනට් අනුමැතිය"
-    },
-    {
-      "url_hash": "ac097694b1d3026a",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUUdNRzhCYVY5a0MwT2RBeDlUR3VzYnNhRnlOWWhfTXl0TmEzdzFqY2habWlNTjJuMnE2eUYtTl85WjY1cWo1WTdIMTMyd1BqS2xOYUd3V2EwNEpfUDJIQV9lM0taa0NlYkFzN1k3blZ3Ry1QU0RaR28yYk00X3dGZldyNDNhM1VnWTU5c2lYbUhwaEVPTTRuenc2bGpfYWpLeE4xLXhhd04yUdIBrgFBVV95cUxQSHhNM2llVE41QWFQNUJxLW1WbEE2bkZ0Vmc4T1VSekUxeWVoWm1kRmpiN0lpeU5kWExuMU5XamNzU3Q5U2lwbXpmWThWV2NxZkhoZ05Kc0NqeXdzUldrUlV0azZKME5OOVd3dXpBeWVJb0VYRV9tRXNlVnlkelFLQ0tYTXNJMVJOdUMtZDVtTnRuVTZNdEpFMXVCTGdTdnVZeU4yRjN2LUdxTkdDMXc",
-      "title": "Sri Lanka to act against foreigners running unregulated tourism businesses",
-      "source_name": "Daily Excelsior",
-      "seen_at": "2026-12-22T16:00:54.537021+05:30"
-    },
-    {
-      "url_hash": "07596d041f71c904",
-      "url": "https://www.newswire.lk/2026/12/22/usd-24m-contract-awarded-for-100-mw-battery-storage-system-in-kolonnawa",
-      "title": "USD 24M contract awarded for 100 MW battery storage system in Kolonnawa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T16:25:00.187393+05:30",
-      "card_headline": "කොළඹ කොළොන්නාවේ බැරි බලශක්ති පද්ධතිය වෙනුවෙන් ඩොලර් මිලියන 24ක කොන්ත්‍රාත්තුවක්"
-    },
-    {
       "url_hash": "8e5cbb09915deac6",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0VrR0M2LWlVTERabzd0NFFVWE5tMThBRS04S3Q5cWg2X3huVklUMXR6OE1rdjZnTUY2Q25GQ2xKRkpWN3drR25KQW1zSHowWUpCT0liRUhDZm53TlNNaFI2VTNEcHVsUklsaDZHSEJ3M0Fsd19oU1lrNUNIbGktVUd3UHVXdWxrVE9vVi1XUnl0QkEtbVdBd2lhVkE",
       "title": "District Results - Matale",
@@ -11015,6 +10977,43 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T13:01:27.130393+05:30",
       "card_headline": "කොළඹ අලුත් අවුරුදු සැමරුමට එක්වෙමින් පළමු සමාජ නර්තන නෞකා සාදය දෙසැම්බර් 31 දින"
+    },
+    {
+      "url_hash": "3a2b191283940e1c",
+      "url": "https://dailynews.lk/2026/12/30/breaking-news/1060093/ex-cuban-president-raul-castro-told-family-to-kill-him-if-us-invades-report",
+      "title": "Ex-Cuban President Raul Castro told family to kill him if US invades: Report",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-30T13:15:53.437185+05:30"
+    },
+    {
+      "url_hash": "57b4eeccbe9aa97e",
+      "url": "https://hiru.lk/dvwGV4",
+      "title": "නෙතන්යාහු නිල නිවසෙන් පිටවීම ප්‍රතික්ෂේප කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T13:15:53.449195+05:30"
+    },
+    {
+      "url_hash": "f18f3f21b2ad70d7",
+      "url": "https://hiru.lk/ckv0cL",
+      "title": "කියුබාවට ඉරානය අවි සපයා ඇති බවට ට්‍රම්ප්ගෙන් සැකයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T13:15:53.462534+05:30"
+    },
+    {
+      "url_hash": "f0d8a43ccf602103",
+      "url": "https://www.newswire.lk/2026/12/30/has-the-govt-abandoned-sltb-buses-for-metro-services-deputy-minister-responds",
+      "title": "Has the Govt. abandoned SLTB buses for metro services? Deputy Minister responds",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T13:16:07.171426+05:30",
+      "card_headline": "ලංගම බස් ආනයනය ප්‍රමාද වුණේ ඇයි? — නියෝජ්‍ය ඇමති ප්‍රසන්න ගුණසේන හෙළි කරයි"
+    },
+    {
+      "url_hash": "6a1d220336f9ed9d",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUlndEpDcmpsUTExb09fX0ctUVA5OVFvQWRLNGp3QkF4OVdUaVd0Wk90bWdFemtsVGdKWG9tSHQtU19UbDkxOUxvbUlBbzlmSnM5VmZiaXFITV9FQ3MxdmdTeDB2Und5WlVuNkx0eXpZY1BXbnpxSTRtOWNLTGNrS2t1dW9QTWk3azVMQWF5NTd0VlVsaGFfTVg5STFiTllNeUI3UUphX09MUQ",
+      "title": "Sri Lanka regulator names NICE Marketing Corp as prohibited pyramid scheme",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-30T13:16:17.803451+05:30",
+      "card_headline": "පිරමීඩ ජාවාරමක් ලෙස නම් කෙරේ: NICE Marketing Corp ආයතනයට නියාමකයන්ගෙන් තහංචි"
     }
   ]
 }
