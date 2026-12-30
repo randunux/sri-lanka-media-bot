@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ce6b74a836d87181",
-      "url": "https://hiru.lk/W8HK2r",
-      "title": "දෙසැම්බර් මාසයට අදාළ වැඩිහිටි දීමනාව ගෙවීම 24 වැනිදා සිට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T15:31:48.989835+05:30",
-      "card_headline": "දෙසැම්බර් මාසයට අදාළ වැඩිහිටි දීමනාව ගෙවීම 24 වැනිදා සිට ඇරඹෙයි"
-    },
-    {
-      "url_hash": "6ec49809e3d329f1",
-      "url": "https://www.newswire.lk/2026/12/22/sri-lanka-targets-4300-hectare-expansion-of-cinnamon-cultivation",
-      "title": "Sri Lanka targets 4,300-hectare expansion of cinnamon cultivation",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T15:32:33.387166+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ කුරුඳු වගාව හෙක්ටයාර 4,300කින් ව්‍යාප්ත කිරීමට කැබිනට් අනුමැතිය"
-    },
-    {
       "url_hash": "99b2268971444a52",
       "url": "https://www.newswire.lk/2026/12/22/chinese-firm-awarded-contract-to-supply-425-million-coins-to-sri-lanka",
       "title": "Chinese firm awarded contract to supply 425 million coins to Sri Lanka",
@@ -11016,6 +11000,21 @@
       "title": "අමෙරිකානු ප්‍රහාර හමුවේ කියුබාවට චීනයේ ප්‍රබල සහාය",
       "source_name": "Hiru News",
       "seen_at": "2026-12-30T12:46:13.185125+05:30"
+    },
+    {
+      "url_hash": "a05214f075f3b6aa",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWlh2bkxfTnhieUs4bEs1aHItcmVqckhaTGtRdEZibmlPdDVJNmRLU0Q3Nm1RcllwYnZZc0NrOWc2YXRuSml4dFlIVjhEN0ZicVI5VlVCaS1qUXM1b2FNekJJVmgxdEdEUWQ5eDNkMEZFVktMVExoZWdvVDVCa3ZocXBPX0tYWTd2MVBkaFFWcnZpN241ZjZRUmNiX1BvNzNneDU2eWVBRDFQd1VqVFE",
+      "title": "Man arrested over USD 79 mn. transfer abroad under guise of imports",
+      "source_name": "Sri Lanka Mirror",
+      "seen_at": "2026-12-30T13:01:03.425332+05:30"
+    },
+    {
+      "url_hash": "807322180d148a2d",
+      "url": "https://www.newswire.lk/business/colombo-to-welcome-2027-with-sri-lankas-first-social-dance-cruise",
+      "title": "Colombo to Welcome 2027 with Sri Lanka’s First Social Dance Cruise",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T13:01:27.130393+05:30",
+      "card_headline": "කොළඹ අලුත් අවුරුදු සැමරුමට එක්වෙමින් පළමු සමාජ නර්තන නෞකා සාදය දෙසැම්බර් 31 දින"
     }
   ]
 }
