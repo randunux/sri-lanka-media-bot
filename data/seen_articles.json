@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "60aa2dd167935261",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWVphaFdGd0VJVS03UnFoNzhHdklzVUx4RW9aNmdTTC1pYmV1cXhtZ2hxNzNaMEJHSjRsSnlCYWZyRUIwMWlSdF9KSDdRbmNHSEYwRGg1U2dtZjhkcWJfUGlxLVFJbWNsckZsa0w5UlpKWjBtY1REVjhiLWRhMmV6MlFsbV81Um9OYnl1TzRLd04",
-      "title": "HRB wins US$250M+ legal battle against Sri Lanka",
-      "source_name": "The St Kitts Nevis Observer",
-      "seen_at": "2026-12-22T23:09:20.648210+05:30"
-    },
-    {
-      "url_hash": "09478b043a1996f0",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T23:09:20.665920+05:30"
-    },
-    {
       "url_hash": "a335c95db1c8cf54",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNFAxOEYwOWNsTWJFbVlsSmFETkhQeGdPTlFqcG9MMlBpVS0tQV9LRTBYV3M1X2RVeEFDZnB2YXQtZXI1dEtpSk40X0RLT2VXVTZDQWVzVTRXNXVVbjBFdEVScjdFR3RydFlqNGloTjMwZ3RueTlxdldac0ZrQVlUQzYxX05iSUU1NklxdVBFdWFTOVc2dUFHZ3JRMHBQdldWUXF4N1ZYcGxOUVE",
       "title": "Christmas in Sri Lanka: for bishops, poverty “has a human face”",
@@ -11025,6 +11011,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-30T15:41:49.193443+05:30",
       "card_headline": "සංවිධානාත්මක අපරාධකරු බඩෝවිට අසංක මෙරටට ගෙන ඒමට Interpol සමඟ සාකච්ඡා"
+    },
+    {
+      "url_hash": "b646f3be4e7d313f",
+      "url": "https://www.newswire.lk/2026/12/30/foreign-language-skills-and-national-roots-open-global-doors-says-pm",
+      "title": "Foreign language skills and national roots open global doors, says PM",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T15:45:56.350463+05:30"
+    },
+    {
+      "url_hash": "9e1cc52952abba0b",
+      "url": "https://www.newswire.lk/2026/12/30/laugfs-offers-hambantota-lpg-storage-facilities-to-litro-amid-supply-disruptions",
+      "title": "LAUGFS offers Hambantota LPG storage facilities to Litro amid supply disruptions",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T15:46:26.897100+05:30"
     }
   ]
 }
