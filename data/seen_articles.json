@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "44f7edb1ddcfbee2",
-      "url": "http://island.lk/un-security-council-recommends-catherine-pollard-as-interim-chief",
-      "title": "UN Security Council recommends Catherine Pollard as interim chief",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-22T11:30:56.297523+05:30"
-    },
-    {
       "url_hash": "e1d683d469f96207",
       "url": "https://www.newswire.lk/2026/12/22/british-high-commissioner-goes-christmas-shopping-in-pettah-video",
       "title": "British High Commissioner goes Christmas shopping in Pettah (Video)",
@@ -11004,6 +10997,14 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-30T07:18:07.553551+05:30",
       "card_headline": "\"සමහර මන්ත්‍රීලා කියන කතා රටකට වැඩක් නෑ\" — ඇමති සුසිල් ප්‍රේමජයන්ත කියයි"
+    },
+    {
+      "url_hash": "2f028d9ea0ce157c",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWM29sMERLWEI0bkZlM2VrbTdtS25sVzB6aVBEWnNUNVF1YTdjaVRTS2dXRlVOYzNRZXNSMDBqWmxsY05iU1Jhd2djbFZYc1ljVnlYdVVuZUdHekFtNHFJRWRWMEVFQkVl",
+      "title": "Sri Lanka: JVP/NPP government prepares sweeping labour law reforms",
+      "source_name": "World Socialist Web Site",
+      "seen_at": "2026-12-30T07:31:02.777250+05:30",
+      "card_headline": "කම්කරු නීති වෙනස් කිරීමට ජවිපෙ/එන්පීපී ආණ්ඩුව පුළුල් ප්‍රතිසංස්කරණ සූදානම් කරයි"
     }
   ]
 }
