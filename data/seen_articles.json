@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "4f3a68821c068434",
-      "url": "https://hiru.lk/M62qtW",
-      "title": "ඉන්දීය ජනරජ දිනයේ ප්‍රධාන ආරාධිත අමුත්තා ලෙස ජනාධිපති සහභාගී වන බව ඇමති නලින්ද කියයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T23:09:20.788760+05:30"
-    },
-    {
-      "url_hash": "1239eae558802956",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXd1U1BsWE9RYVZ6cFo4d1dySmFvdFZFd2VyLU9aVWwzb2dULXFjejhzU3lCVEd2dHJhcmpGWWE2UTFDQmpaTTZGa01hLW95TlVHY0VZbHJfakpSYTBfTk1ieERSLW9TVEFTTk43MkNYQjFBQXdwcXpfTGJqdHNCYjk0ZkgwZ1Jhb09fM3ZKS3p6Wk5hdjVqWFhnODhLcnJuTEtRanh0RWpHTzg2",
-      "title": "RWANDA AND SRI LANKA COMMIT TO STRENGTHENING COOPERATION",
-      "source_name": "www.minaffet.gov.rw",
-      "seen_at": "2026-12-22T23:09:20.806126+05:30"
-    },
-    {
-      "url_hash": "55c0adddc6e21184",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T23:09:20.823594+05:30"
-    },
-    {
       "url_hash": "af1622536bd6cfaf",
       "url": "https://hiru.lk/PTdTk5",
       "title": "නෞකා තුනක් ප්‍රමාද වීමෙන් තාවකාලික ගෑස් හිඟයක් - ලිට්‍රෝ සමාගමෙන් දැනුම්දීමක්",
@@ -11029,6 +11008,29 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-30T16:18:49.686033+05:30",
       "card_headline": "කොළඹ කොටස් වෙළෙඳපොළ සියලු කොටස් මිල දර්ශකය ඒකක 36.83කින් පහළට"
+    },
+    {
+      "url_hash": "9dcbc66393806410",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQRWg0RF9CRkliMFdjc19fR1pIWXo1dUltTWppTXFOYUxhN3JTU1pia2ctSmNZOEdISEFtdUNoeWlHWXBIT19R",
+      "title": "Customs seizes 8.5 million foreign-made cigarettes at Orugodawatta Terminal",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T16:31:59.923197+05:30",
+      "card_headline": "ඔරුගොඩවත්ත පර්යන්තයෙන් නීතිවිරෝධී විදේශීය සිගරට් මිලියන 8.5ක් රේගු භාරයට"
+    },
+    {
+      "url_hash": "577cedff068c3b1c",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSk0wdS1mbWVaSnpWYWM2M0JRREtwN3duRmpPSTk0dlMzamJRend5eWNTSW5ucG5SU09nenNzOER2Qi1zUEUtYk05TEkxTWc0ZlNmcmdzSzZXdkJVSnZYOTRKbkF6RTktWkZFc1U1czNlZ01NT0ptc0d1SXdvU0ROMUlVZTJ5R1dKZTlCbUFPTHgxdTZ1OGtYOHRWRlRZaVl0amc4QmV6YnVXdDc2Z2c",
+      "title": "“Judge India deal by clauses, not title” – Sri Lankan MP",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-30T16:32:25.396739+05:30"
+    },
+    {
+      "url_hash": "26132a933118c7f0",
+      "url": "https://www.newswire.lk/2026/12/30/uva-province-local-authorities-to-receive-new-machinery-worth-rs-389-million",
+      "title": "Uva Province local authorities to receive new machinery worth Rs. 389 million",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T16:32:53.945195+05:30",
+      "card_headline": "ඌව පළාතේ ප්‍රාදේශීය සභා වෙත රුපියල් මිලියන 389ක් වටිනා යන්ත්‍රෝපකරණ බෙදා දෙයි"
     }
   ]
 }
