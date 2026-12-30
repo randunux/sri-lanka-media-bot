@@ -1,37 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "988164792f7e822a",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92WjFXUF9TUXhOeWFhY2NrY09DMGcwajVmZVIxS0tsZlpmSHR4QWpYY0gyUVhZZUREUFhmVzJ0aThyTTB6SUZn",
-      "title": "Renewed IMF agreement should be for financial assistance only – Hulangamuwa",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-23T09:32:13.596207+05:30",
-      "card_headline": "\"නව IMF ගිවිසුම මූල්‍ය ආධාරවලට පමණක් සීමා විය යුතුයි\" — හුලංගමුව කියයි"
-    },
-    {
-      "url_hash": "f221b8231d0cf940",
-      "url": "https://www.newswire.lk/2026/12/23/low-pressure-area-to-weaken-over-next-few-days-met-department",
-      "title": "Low-pressure area to weaken over next few days: Met Department",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T09:45:48.923248+05:30"
-    },
-    {
-      "url_hash": "e8234e5350b889ad",
-      "url": "https://www.newswire.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-tu-action-over-4-issues-warn-of-possible-disruptions",
-      "title": "SriLankan Airlines cabin crew launch TU action over 4 issues, warn of possible disruptions",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T09:46:05.940903+05:30",
-      "card_headline": "ගැටලු හතරක් මුල් කර ගනිමින් ශ්‍රී ලංකන් ගුවන් සේවයේ කැබින් කාර්ය මණ්ඩලය වර්ජනයකට"
-    },
-    {
-      "url_hash": "e7d48d9273d2b0ba",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiQ3Z2Z3lFRnM3bmF4OG5BT1J5M1E0Rzc5dEFPcTJKY0hjdmdiTDJwcEFTRThVc1NiOTktNGRRek9TeUNXUVdF",
-      "title": "Air quality reaches unhealthy levels in several areas across Sri Lanka",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-23T09:46:15.373014+05:30",
-      "card_headline": "දිවයිනේ ප්‍රදේශ රැසක වායු ගුණාත්මකභාවය අහිතකර මට්ටමකට පහළට"
-    },
-    {
       "url_hash": "4b2361ebd17f74b6",
       "url": "https://www.newswire.lk/2026/12/23/theft-arrest-leads-to-discovery-of-50-rounds-of-live-ammunition-in-colombo",
       "title": "Theft arrest leads to discovery of 50 rounds of live ammunition in Colombo",
@@ -11021,6 +10990,34 @@
       "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
       "source_name": "BBC World News",
       "seen_at": "2026-12-31T03:00:48.731979+05:30"
+    },
+    {
+      "url_hash": "4d2c71d2b0201917",
+      "url": "https://dailynews.lk/2026/12/31/sports/1060265/selectors-axe-two-regular-spinners-for-kiwi-tour",
+      "title": "Selectors axe two regular Spinners for Kiwi tour",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-31T04:00:53.618274+05:30"
+    },
+    {
+      "url_hash": "fc7798af6afccf13",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaFhObncxNmtackRDZ2hySEpTdG1CMDRMV3c5VHZyMmJWQnF5ZEhNYjdGcGg1TWVObmxpZFhVcWRodjBJVVpFTDJrQlFOd3BSLXg2OW5KVGtZVFNWcHN5d0pralYwb2U2TUxJZXJUeFRMOEF3VGx0TTlyclcxb3lHal9mc1U1WDB5OXhmQUdmYWxGeEZucTB4OVdoYTIyc3lmemQ1elRDR2hycFFKYmV0OEktWnZ6T1ljS2c0NzlUT2RVdkU",
+      "title": "Sri Lanka Deploys ‘Elephant Army’ to Protect Rare Tuskers, but Experts Urge Caution",
+      "source_name": "The Good Men Project",
+      "seen_at": "2026-12-31T04:00:53.635616+05:30"
+    },
+    {
+      "url_hash": "1abb76783b0b4bcb",
+      "url": "https://dailynews.lk/2026/12/31/business/1060177/key-export-sectors-post-strong-yoy-growth-in-november-2026",
+      "title": "Key export sectors post strong YoY growth in November 2026",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-31T04:00:53.652469+05:30"
+    },
+    {
+      "url_hash": "2e5bbce9c49e581e",
+      "url": "https://dailynews.lk/2026/12/31/business/1060186/sri-lankas-tourism-sector-records-strong-growth-in-2026-despite-global-travel-challenges",
+      "title": "Sri Lanka’s tourism sector records strong growth in 2026 despite global travel challenges",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-31T04:00:53.669474+05:30"
     }
   ]
 }
