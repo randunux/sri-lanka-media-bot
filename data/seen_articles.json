@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8e5cbb09915deac6",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0VrR0M2LWlVTERabzd0NFFVWE5tMThBRS04S3Q5cWg2X3huVklUMXR6OE1rdjZnTUY2Q25GQ2xKRkpWN3drR25KQW1zSHowWUpCT0liRUhDZm53TlNNaFI2VTNEcHVsUklsaDZHSEJ3M0Fsd19oU1lrNUNIbGktVUd3UHVXdWxrVE9vVi1XUnl0QkEtbVdBd2lhVkE",
-      "title": "District Results - Matale",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T22:47:11.031459+05:30"
-    },
-    {
-      "url_hash": "2dcfa78dd6ff42ac",
-      "url": "https://www.newswire.lk/2026/12/22/maradonas-doctor-sentenced-to-10-years-in-prison-over-football-legends-death",
-      "title": "Maradona’s doctor sentenced to 10 years in prison over football legend’s death",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T22:47:11.048953+05:30"
-    },
-    {
-      "url_hash": "2c2361ef18d3abed",
-      "url": "https://dailynews.lk/2026/12/22/breaking-news/1058876/who-monitors-mers-outbreak-in-china-following-three-confirmed-cases",
-      "title": "WHO monitors MERS outbreak in China following three confirmed cases",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-22T22:47:11.066535+05:30"
-    },
-    {
       "url_hash": "970a2dc600966f26",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEVWNHZIVFB1TVdLekZ0RmtWUmM4a1lPZ281ZFNLeDdScGxFQzcwOTdiQnMtZExaNW11cTBQNkRyN3lPYlduSjlPeHN1QnlmTlVBNk0tNWpFZjgtUlJYcjJIMlpUV1dTWUZPN2JuR0NSUlhvU0pJN3pRanBOS1hOVHdYYjg0dGRxSWczOXVKZF9NX2ZXQ1NadTZBNVlUS3dnWF82b0ZWTjR2RG8ya1hGUHhhenR4SEI3VUhnWA",
       "title": "Sri Lanka to Crack Down on Visa Overstays, Illegal Tourism Business",
@@ -11014,6 +10993,28 @@
       "source_name": "EconomyNext",
       "seen_at": "2026-12-30T13:16:17.803451+05:30",
       "card_headline": "පිරමීඩ ජාවාරමක් ලෙස නම් කෙරේ: NICE Marketing Corp ආයතනයට නියාමකයන්ගෙන් තහංචි"
+    },
+    {
+      "url_hash": "96021d4a0e533be0",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wa2p3dTJBWndPZ3hXRjgzaGtWSXdkbWFEV3lOYzk3aVBNVHVReWNnb0p2SlFtSjQ5QS0tYzJFZFZYazhuY2U0",
+      "title": "Over 15,000 development projects launched island-wide under Prajashakthi programme: Minister",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-30T13:30:53.209783+05:30"
+    },
+    {
+      "url_hash": "536d49d542e63be8",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUlkZlV3VWY0THUtRjNWa3ZLcTg3ZUdyekJtaVoyRno3OGNiUVZLMS05cWRDNzY5OFI4UGZMOXU0SWhPTnlST2VpUGtnbXM0dDVDbjdTdDd1YWVIblZ3Yml2Y094WEpMRkZ6THhRT3RRLVFvdUtTRkRBdzRrU1kyaG9id3l2ajVJNHB5N0ZNQTRkU1Q4MG80TTdiREMwTnI0Wm45STd5V3V2dXByaGh3",
+      "title": "Shangri-La Hambantota unveils new golf buggy fleet as Monthly Medal returns",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-30T13:30:53.221170+05:30"
+    },
+    {
+      "url_hash": "dff737c5fd013a7d",
+      "url": "https://www.newswire.lk/2026/12/30/father-arrested-over-viral-tiktok-video-involving-underage-daughter-holding-a-knife",
+      "title": "Father arrested over viral TikTok video involving underage daughter holding a knife",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T13:31:37.083454+05:30",
+      "card_headline": "දියණියට පිහියක් දී TikTok වීඩියෝ කළ තෙල්දෙනියේ 37 හැවිරිදි පියා අත්අඩංගුවට"
     }
   ]
 }
