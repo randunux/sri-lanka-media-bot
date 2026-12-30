@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f8abd8e66736e8e2",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1ZVV3Z2TVYweVl2ZGp4WWxTeXF4bjBYQ0J3LWw4MVpMaFBMbzhibWdLR0U3eEhBTU9KdnlBWWRlcTNVczNXcnFkc0d3eXZhWTZuVktIWWxId2VqaXMtZHdnTU1uVklsYUxxQnVfYXdJUUp4TnlhdHJlUTNZeDE1dWpHYkptTXJjQkZteGxzc0JfRVpWbDBMbDVSZk5XMWQyN1E",
-      "title": "District Results - Kurunegala",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T22:47:11.302699+05:30"
-    },
-    {
-      "url_hash": "2dbff1483c05ef8e",
-      "url": "https://www.newswire.lk/2026/12/22/sri-lanka-embassy-marks-judge-c-g-weeramantry-centenary-in-the-hague",
-      "title": "Sri Lanka Embassy marks Judge C.G. Weeramantry centenary in the Hague",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T22:47:11.321807+05:30"
-    },
-    {
-      "url_hash": "069d376fd083f75b",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0lkUXJWNlpXdnhGbk1pc28xc0J5RE5RNU5VcldXRmRuSG56cWZMOHpCTVdHc2lrSkMtSmpmX2lBZlhfakNIbTJwdmZIb1ZWYjVoRGFYUW9TdmRISEtfSWtOdkpDSWRha0ZESGhRX0l1eUIzMzdLUUJ5SW4xdDg5RTdrckg0SWdwa0hkclZydVc4RWpTWWtNV1U0bGFVM0lWSWJuLW1sSlpDbDhqYk50NEJMTTQ0b2xMNV95UjNkN0trSnl4M2taaHV3",
-      "title": "British Tourist Spends Four Years in Hiding in Sri Lanka Over Videos of Anti-Government Protests",
-      "source_name": "PetaPixel",
-      "seen_at": "2026-12-22T22:47:11.340001+05:30"
-    },
-    {
-      "url_hash": "28153fedd68feab5",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T22:47:11.357867+05:30"
-    },
-    {
       "url_hash": "2900695c40a2f1bd",
       "url": "https://hiru.lk/1z76Ck",
       "title": "ලබන වසරේ උද්ධමනය 13%ක් දක්වා ඉහළට: ආර්ථික විශ්ලේෂකයින් අනතුරු අඟවයි",
@@ -11022,6 +10994,37 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T14:16:16.891610+05:30",
       "card_headline": "කොළඹ වාහන නැවැත්වීමේ ගාස්තු ජනවාරි 1 සිට ඉහළට: නව අනුපාත ප්‍රකාශයට"
+    },
+    {
+      "url_hash": "158e360ad53b80bc",
+      "url": "https://hiru.lk/6s7WQR",
+      "title": "කොළඹ නගරයේ රථ වාහන ගාල්කිරීමේදී අය කරන ගාස්තු වැඩි කරමින් ගැසට් නිවේදනයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T14:47:51.427854+05:30"
+    },
+    {
+      "url_hash": "30d810569ed9a844",
+      "url": "https://hiru.lk/SxbT3y",
+      "title": "ගතවූ මාස 11ට අලුත් වාහන ලියාපදිංචිය ලක්ෂ 5 පනී : ලක්ෂ 4ක්ම යතුරුපැදි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T14:48:29.952352+05:30",
+      "card_headline": "මාස 11ට අලුත් වාහන ලියාපදිංචිය 500,000 පනී: ලක්ෂ 4ක්ම යතුරුපැදි"
+    },
+    {
+      "url_hash": "8b136e2cd70afc93",
+      "url": "https://www.newswire.lk/2026/12/30/lanka-metro-transit-opens-operations-control-centre-to-monitor-buses-in-real-time",
+      "title": "Lanka Metro Transit opens Operations Control Centre to monitor buses in real time",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T14:50:23.032979+05:30",
+      "card_headline": "Metro බස් රථ Real-Time නිරීක්ෂණයට තලංගම Operations Control Centre විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "4c884424c18d8c62",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NMk5mYnZIQmt1dU9pQlEzdnFiMllPNkZQMXFtSmJkd3NUdnNxdHhMTEUwRzA1LXVVd043cnctMG53d2ZMYzJicjZIYw",
+      "title": "Sri Lanka to launch digital platform to address public grievances",
+      "source_name": "www.nampa.org",
+      "seen_at": "2026-12-30T14:51:05.906403+05:30",
+      "card_headline": "ජනතා පැමිණිලි විසඳීමට නව Digital Platform එකක් රජයෙන් හඳුන්වා දෙයි"
     }
   ]
 }
