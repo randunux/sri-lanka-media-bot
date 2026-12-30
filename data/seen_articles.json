@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "64a6ca034fc3ceac",
-      "url": "https://www.newswire.lk/2026/12/22/railway-accidents-killed-265-in-sri-lanka-in-2025-transport-minister",
-      "title": "Railway accidents killed 265 in Sri Lanka in 2025 : Transport Minister",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T22:49:23.632943+05:30",
-      "card_headline": "2025 වසරේදී දුම්රිය අනතුරුවලින් පුද්ගලයින් 265ක් ජීවිතක්ෂයට: ප්‍රවාහන අමාත්‍යවරයා හෙළි කරයි"
-    },
-    {
-      "url_hash": "372783178340a609",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySVAxWllPRUlwUU5lV0JtaHNEaVBRTk9fdkI0MkxVZGNLZkNMMTc0Tmt6Ymd4eG9leG5ZQUV2WVZzVkcteF9V",
-      "title": "Nearly 63% of 2026 A/L candidates qualify for university admission – Exams Chief",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T22:49:35.787878+05:30",
-      "card_headline": "විශ්වවිද්‍යාල ප්‍රවේශය සඳහා අපේක්ෂකයින් 63%ක් සුදුසුකම් ලබා ඇති බව විභාග දෙපාර්තමේන්තුව කියයි"
-    },
-    {
       "url_hash": "5e7a6ca1c28a2dd5",
       "url": "https://dailynews.lk/2026/12/22/local/1058731/sri-lanka-to-strengthen-pure-ceylon-cinnamon-brand-through-new-industry-development-programme",
       "title": "Sri Lanka to strengthen ‘Pure Ceylon Cinnamon’ brand through new industry development programme",
@@ -11026,6 +11010,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-30T15:10:54.693631+05:30",
       "card_headline": "ඇහැලියගොඩ නගර සංවර්ධනයට Life Cities යටතේ රුපියල් බිලියන 2.85ක ව්‍යාපෘති 5ක් ඇරඹෙයි"
+    },
+    {
+      "url_hash": "f06e5143c78a3c19",
+      "url": "https://www.newswire.lk/2026/12/30/a-levy-that-sustains-the-quiet-weight-of-sri-lankas-legal-cigarette-trade",
+      "title": "A Levy That Sustains: The Quiet Weight of Sri Lanka’s Legal Cigarette Trade",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T15:15:52.638707+05:30"
+    },
+    {
+      "url_hash": "464ecd40fd4b7add",
+      "url": "https://hiru.lk/RW1Kfw",
+      "title": "පොරොන්දු වූ පරිදි විදුලි ගාස්තුව තුනෙන් එකකින් අඩු කරන ලෙස ජනපතිට ඉල්ලීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T15:16:48.329226+05:30",
+      "card_headline": "මැතිවරණ පොරොන්දුව පරිදි විදුලි ගාස්තුව තුනෙන් එකකින් පහළ දමන්නැයි ජනාධිපතිගෙන් ඉල්ලීමක්"
     }
   ]
 }
