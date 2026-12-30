@@ -1,42 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2900695c40a2f1bd",
-      "url": "https://hiru.lk/1z76Ck",
-      "title": "ලබන වසරේ උද්ධමනය 13%ක් දක්වා ඉහළට: ආර්ථික විශ්ලේෂකයින් අනතුරු අඟවයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T22:47:11.375820+05:30"
-    },
-    {
-      "url_hash": "203e26fe3385d69e",
-      "url": "https://www.newswire.lk/2026/12/22/slbfe-counters-to-close-on-december-26-bia-service-to-continue",
-      "title": "SLBFE counters to close on December 26, BIA service to continue",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-22T22:47:11.393805+05:30"
-    },
-    {
-      "url_hash": "0a1681d17dc022ab",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-22T22:47:11.411529+05:30"
-    },
-    {
-      "url_hash": "a893e838b8b1df2c",
-      "url": "https://hiru.lk/Vt2Hpd",
-      "title": "2026 උසස් පෙළ විභාග සහතික පත්‍ර මාර්ගගතව පමණයි: පැමිණීමෙන් වළකින්නැයි ඉල්ලීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-22T22:47:11.429337+05:30"
-    },
-    {
-      "url_hash": "9d2382038da58141",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CREo5LVlMZE1CUjFEclhXX0lySFlBZnZXY3pub092WnNoS1Rqa2VLaVh5NHRQZjFLNXRiSGUzQUotX0EtS3lN",
-      "title": "Govt. confirms President Dissanayake will attend India's Republic Day celebrations as Chief Guest",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-22T22:47:51.288753+05:30",
-      "card_headline": "ජනාධිපති අනුර කුමාර ඉන්දියාවේ Republic Day උළෙලේ ප්‍රධාන අමුත්තා ලෙස එක්වෙයි"
-    },
-    {
       "url_hash": "64a6ca034fc3ceac",
       "url": "https://www.newswire.lk/2026/12/22/railway-accidents-killed-265-in-sri-lanka-in-2025-transport-minister",
       "title": "Railway accidents killed 265 in Sri Lanka in 2025 : Transport Minister",
@@ -11025,6 +10989,43 @@
       "source_name": "www.nampa.org",
       "seen_at": "2026-12-30T14:51:05.906403+05:30",
       "card_headline": "ජනතා පැමිණිලි විසඳීමට නව Digital Platform එකක් රජයෙන් හඳුන්වා දෙයි"
+    },
+    {
+      "url_hash": "c0094e320c144948",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpRVRweVp5QmhJaVJDc3BPT3RMOGh4TnhwalhpWTBkZjM0QzZ1LXZ2V29STHpucTlOM0FHTU96aXJDTGdXNkNsLWpwNFBCX3MwbmQzbVpGNUtxemRRWnB6ZGFfTVo4U21zeGxfN251d2k",
+      "title": "Kia Lanka celebrates 30 years",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-30T15:00:53.801907+05:30"
+    },
+    {
+      "url_hash": "2d757171801c6d82",
+      "url": "https://hiru.lk/yXSDX8",
+      "title": "නව වසරට සෙත්පතා ශ්‍රී ලංකා නිදහස් පක්ෂයෙන් කතරගම කිරිවෙහෙරේදී විශේෂ පිංකම් මාලාවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-30T15:00:53.819272+05:30"
+    },
+    {
+      "url_hash": "08b20c6fec713b6c",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMFVvWll3VkNiVmxhSTh0VlpvSm1hTXRKUjhneU8tRUw5a0lJVzU2d3dJX0lxMVJCT0l3cE1ZWDJHdUl6NEw4aWF5V1JuWFlKZk03Nl8zbzhVS0MzYzlWYlF0SzQ0R1luNEFONzZlTXVSdmZoTE9fSE5HSnNGb0RGd0ZLZTNFSUpMSk1YRW1qcmJlRHF4eE1JRGVFdDZQTWJoZ2Z1TzhUcWVidVRFX0lHeG1DTjdfVEhRTldnQWZnZXZscUxIVWRZbjZFNWZfUQ",
+      "title": "An integrated data and investment framework to support Sri Lanka’s development goal | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-30T15:00:53.836450+05:30"
+    },
+    {
+      "url_hash": "06c99c6d3f92647d",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTjhleldxODBXejZ6dFlvcnFEa044VXRTR19FMnJab0t5ajdIZlV3N1NtcVZEdUhyRk9vTnVfTjNNRlZYcXF2TndmUVBpWnZYUXZKQTBiYlFjaFh2NWxlSUZaWDU2UkIzczFhOTNXbjVIZDA2Q0NYUzBGVG9IN0tubGs5Wjl5eV9QeVVNa3RySEkyVTFxY2FOb1VRbzE4MHdWdHZxcTVrYnd3SWUteWtGYlBpVVEwb3M",
+      "title": "Sri Lanka to tap World Bank for Visa, Mastercard tourism data to replace exit surveys",
+      "source_name": "EconomyNext",
+      "seen_at": "2026-12-30T15:02:39.680369+05:30",
+      "card_headline": "සංචාරක වියදම් මැනීමට Visa සහ Mastercard දත්ත ලබාගැනීමට ලංකාවෙන් පියවර"
+    },
+    {
+      "url_hash": "a5f53a5d4564ed3c",
+      "url": "https://www.newswire.lk/2026/12/30/life-cities-rs-2-85-billion-eheliyagoda-urban-development-programme-launched",
+      "title": "Life Cities: Rs. 2.85 billion Eheliyagoda urban development programme launched",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-30T15:10:54.693631+05:30",
+      "card_headline": "ඇහැලියගොඩ නගර සංවර්ධනයට Life Cities යටතේ රුපියල් බිලියන 2.85ක ව්‍යාපෘති 5ක් ඇරඹෙයි"
     }
   ]
 }
