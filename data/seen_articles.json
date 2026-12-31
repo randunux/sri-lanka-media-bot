@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5f9665a6f14b67a9",
-      "url": "http://island.lk/two-hundred-and-seventy-six-276-recruits-of-266th-intake-join-naval-service",
-      "title": "Two hundred and seventy-six (276) recruits of 266th Intake join naval service",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-23T21:30:58.832418+05:30"
-    },
-    {
-      "url_hash": "39f879d53a526b2a",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T21:30:58.846453+05:30"
-    },
-    {
-      "url_hash": "13cc85795699d4d8",
-      "url": "http://island.lk/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban",
-      "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-23T21:30:58.860491+05:30"
-    },
-    {
       "url_hash": "4c34bb9eb728208f",
       "url": "http://island.lk/maradona-fans-relive-argentina-icons-death-as-doctors-sentenced-to-prison",
       "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
@@ -11024,6 +11003,28 @@
       "title": "පිළිකා සෛල පැතිරීම පාලනය කිරීමට නව විද්‍යාත්මක සොයාගැනීමක්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-31T13:01:03.818303+05:30"
+    },
+    {
+      "url_hash": "2ea0f909037fa2f9",
+      "url": "https://www.lankabusinessonline.com/2026/12/31/video-googles-secret-ai-code-was-just-stolen-what-now",
+      "title": "VIDEO: Google’s secret AI code was just stolen. What now?",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2026-12-31T13:15:49.212449+05:30"
+    },
+    {
+      "url_hash": "c7a2d440b946674e",
+      "url": "https://hiru.lk/2g3HNn",
+      "title": "සයිබර් ප්‍රහාරයකින් ඕස්ට්‍රේලියාවේ Woolworths සමාගමට ඩොලර් මිලියන 647ක පාඩුවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T13:15:49.228625+05:30"
+    },
+    {
+      "url_hash": "0c31431adf16618c",
+      "url": "https://www.newswire.lk/2026/12/31/sri-lanka-records-nearly-3000-fewer-road-accidents-in-2026-but-fatal-crashes-rise",
+      "title": "Sri Lanka records nearly 3,000 fewer road accidents in 2026, but fatal crashes rise",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T13:16:07.097030+05:30",
+      "card_headline": "ලංකාවේ රිය අනතුරු 3,000කින් පහළට: මාරක අනතුරු ඉහළ ගිය බව පොලිසිය කියයි"
     }
   ]
 }
