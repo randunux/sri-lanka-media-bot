@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bf0c644bf7e1433c",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OM20zSS14bk9WUnZ1aVh2RUczLUk4SF9wMXJsajJwSEYycjZDU2JaMURZd2dVUkEyb2VyMVh4amV0V3h5RVhPYXN4cmQ",
-      "title": "Business",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-23T17:56:45.117995+05:30"
-    },
-    {
-      "url_hash": "6f9ddbd23e425872",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMzN0Y3NMcEM4aGR0NHU2RFUxbzJmRE0tNFY1dm1fdG4tNWtIOEMtanNzT0JpY29PbUF4X2R6ektyT3U2TTJVanR6UThZMWV1WmlwUXp1QTdzRGxjRmVvbFg4Z3JUQVE0VkgyM2UxRHNlT2lwcEw5VkthRTRSa3l5VWNfdkx1RVg5cUNReEFTM3NzbUZYeWdXdHl5bVBEcnFwNXp6LUdZX1Ridw",
-      "title": "High corn prices force Sri Lanka to reconsider its grain import policy",
-      "source_name": "УкрАгроКонсалт",
-      "seen_at": "2026-12-23T17:56:45.132256+05:30"
-    },
-    {
-      "url_hash": "c80e0f56abefaed3",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T17:56:45.146670+05:30"
-    },
-    {
-      "url_hash": "398cb9494ce78adc",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcUVjaGpOYjBZRmFRazBKMlBwTEt5YlRFLXRZWE5nYjJmeHhJNEhydFFLVEhnQUlmaTZNUm0yZnU2X1B5M0p3bFJ5NUJSb0QxMDJjOE40QVZxYmZpWHRlUXlKZGEweFR0WmJfM0JQdUItTGU5dVhQUGRoMlJQYUhYTGxDYVd6dw",
-      "title": "El Niño threat: Sajith says Govt has no plan",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-23T17:56:45.161014+05:30"
-    },
-    {
       "url_hash": "e553b8545b31a029",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb0RITHhTRWNpVDBiNnEzUURJNVJVdG5fbDVUQmlKeGhBU3BRcUdiRTNQT2Zxd1JsMVFrczVEQmt4SlRpR3R0UEE5eU5WOGt0Tzh6dzhiTjlKVXkya2cyMEhvYlMzZ1A0N25zVzhDeFpSSTF6OFhuaFBxUDUyR3djMDR6REFzUWtfdnFwOExhYXZ2SWFiOW1CWlViN3Vkd01JOGQwU1ZJd3JxdTRZa2kyaEgwN294eVVRZE5GeUJBY19udk1VNi1qaFN1MFBKLUxGU3k2aNIB2gFBVV95cUxPY3p2a2MxSU9aUkZPV2h2RkhQdkZ6M1hSM3FkdUJUa0NjTDItUFlTd1lCNzB3MnZkUHdtWDBFRG4tV21CSzJnTlhpcTB3dEZIaWNiRTh4RVRSZ3RBNjJwM1N5Y012bWhad2lYdVRmNHpoZ3d3Tm1pbEgwMEJ6UzN0WFM4ZDlBbUdnODhjcTRSTE1WWnJ5UkpxNFo3V2JDNDd0dy1oLUw2aGpST2JwdEd1SENDU0FUU2pmS2h3Q08weW0wRm9DN2tPRlR6YzljRkJVNHlUMDd3cGFLZw",
       "title": "House panel seeks safeguards against foreign research activities near Indian territory in Sri Lanka",
@@ -11019,6 +10991,35 @@
       "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
       "source_name": "ESPNcricinfo - Sri Lanka Cricket",
       "seen_at": "2026-12-31T07:30:48.076408+05:30"
+    },
+    {
+      "url_hash": "ef86e27ae2efc2b3",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JMDNVYkRteFNkLWkwR01hZHRGampJYnBsTTRWUFBVMF9uLXN5Tk9Qc2tSVG5DdUtUM1QwSEdTQ251U2ZaUzE4",
+      "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T07:45:57.006675+05:30"
+    },
+    {
+      "url_hash": "5af0e33b760658ac",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1JhdHF6S0U1M2RETHFRSnRtWUxNd1lmTmNTNnVDY3JzRVpJOEJXa0lRNDR3OWZaaWlhVjhrazRwSVJpLWVZR0lGYWNZM1NDR2hubkpLb1M2Y2V1V2NoX0NWcGFHZVpsSjQ3dDVhb2hHdU54R0h4NUdLLWZubjlHSEVJbjJzSU4xYmlwQ2lpWUFMZHhmT0FrY0dDSHAwb1JmM1dPc2U3eG9LMFk",
+      "title": "Abans promotes next-generation smart security solutions for homes, biz",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-31T07:45:57.024004+05:30"
+    },
+    {
+      "url_hash": "64174ea5e0a3235d",
+      "url": "https://hiru.lk/5GkAnw",
+      "title": "බ්‍රිතාන්‍යයේ නව වසරේ රාජකීය ගෞරව සම්මානලාභීන් ප්‍රකාශයට පත් කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T07:45:57.041193+05:30"
+    },
+    {
+      "url_hash": "2746823f38583baf",
+      "url": "https://hiru.lk/6cfzVC",
+      "title": "නීති විශාරද කල්‍යානන්ද තිරාණගම අභවප්‍රාප්ත වෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T07:46:25.346768+05:30",
+      "card_headline": "ප්‍රකට මානව හිමිකම් ක්‍රියාකාරිකයකු වූ ජ්‍යෙෂ්ඨ නීති විශාරද කල්‍යානන්ද තිරාණගම අභවප්‍රාප්ත වෙයි"
     }
   ]
 }
