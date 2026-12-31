@@ -1,38 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a90ecbd86a7f0ac1",
-      "url": "https://www.newswire.lk/2026/12/23/easter-attacks-prove-police-seize-15-phones-from-arrested-lt-colonels-home",
-      "title": "Easter attacks prove: Police seize 15 phones from arrested Lt Colonel’s home",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T18:33:19.655102+05:30",
-      "card_headline": "පාස්කු ප්‍රහාරක පරීක්ෂණ: අත්අඩංගුවට ගත් ලුතිනන් කර්නල්වරයාගේ නිවසින් මබයිල් දුරකථන 15ක් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "80eeab7b58d12178",
-      "url": "https://www.newswire.lk/2026/12/23/fishermen-demand-navy-action-against-indian-fishing-vessels-in-talaimannar",
-      "title": "Fishermen demand Navy action against Indian fishing vessels in Talaimannar",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T18:33:39.874862+05:30",
-      "card_headline": "ඉන්දීය ධීවර යාත්‍රා මැඬපැවැත්වීමට කඩිනම් පියවර ගන්නා ලෙස තලෙයිමන්නාර්හි ධීවරයන් විරෝධතාවක"
-    },
-    {
-      "url_hash": "5c6c7b952a2245b9",
-      "url": "https://hiru.lk/4yjY83",
-      "title": "නත්තල් නිවාඩුවට ගම්බිම් බලා යන ජනතාව වෙනුවෙන් විශේෂ දුම්රිය සේවා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T18:34:05.643878+05:30",
-      "card_headline": "නත්තල් නිවාඩුවට ගම්බිම් යන ජනතාව වෙනුවෙන් විශේෂ දුම්රිය සේවා ක්‍රියාත්මකයි"
-    },
-    {
-      "url_hash": "a7dce9edd5c9de79",
-      "url": "https://www.newswire.lk/2026/12/23/sri-lanka-police-rescue-206-from-drowning-in-2026-including-106-foreigners",
-      "title": "Sri Lanka Police rescue 206 from drowning in 2026, including 106 foreigners",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T18:34:27.221736+05:30",
-      "card_headline": "මෙම වසරේදී විදේශිකයන් 106ක් ඇතුළුව 206ක් දියවැඩියාවෙන් හා ජල උවදුරුවලින් මුදාගත් බව පොලිසිය කියයි"
-    },
-    {
       "url_hash": "18563e5112529b19",
       "url": "https://www.newswire.lk/2026/12/23/hollywood-legend-clint-eastwood-dies-at-96",
       "title": "Hollywood legend Clint Eastwood dies at 96",
@@ -11026,6 +10994,36 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-31T10:16:11.225855+05:30",
       "card_headline": "රියාද් නගරයට එල්ල වූ හුදි ප්‍රහාර හමුවේ ගෝලීය බොරතෙල් මිල 2% කින් ඉහළට"
+    },
+    {
+      "url_hash": "ecde24680f65abe0",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE16UnNNNGJ3cWxJN1VVdmFzN3hjdVB6RkU1Tmx1UkVNYm11al9uWl82RXhOMm1ZV3Y1SXNWaFlxQkJ5SDY5bXhv",
+      "title": "Oil edges up as Hormuz attacks stoke supply concern",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T10:30:44.727714+05:30"
+    },
+    {
+      "url_hash": "340fa1c5134c1cd2",
+      "url": "https://www.newswire.lk/2026/12/31/world-test-championship-how-sri-lanka-could-become-kingmakers",
+      "title": "World Test Championship: How Sri Lanka could become kingmakers",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T10:30:44.741954+05:30"
+    },
+    {
+      "url_hash": "c73b9da7788162a4",
+      "url": "https://www.newswire.lk/2026/12/31/igps-public-relief-day-will-not-be-held-on-january-1",
+      "title": "IGP’s Public Relief Day will not be held on January 1",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T10:34:47.271981+05:30",
+      "card_headline": "ලබන සිකුරාදා පැවැත්වීමට තිබූ පොලිස්පති මහජන දින වැඩසටහන නොපැවැත්වෙන බව දැනුම්දෙයි"
+    },
+    {
+      "url_hash": "6eec302878586358",
+      "url": "https://www.newswire.lk/2026/12/31/senior-sri-lankan-police-officers-to-visit-india-for-specialised-exposure-programme",
+      "title": "Senior Sri Lankan Police officers to visit India for specialised exposure programme",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T10:34:57.802451+05:30",
+      "card_headline": "පොලිස් පුහුණු වැඩසටහනකට ශ්‍රී ලංකා පොලිස් ජ්‍යෙෂ්ඨ නිලධාරීන් පිරිසක් ඉන්දියාවට"
     }
   ]
 }
