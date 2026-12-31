@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e553b8545b31a029",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb0RITHhTRWNpVDBiNnEzUURJNVJVdG5fbDVUQmlKeGhBU3BRcUdiRTNQT2Zxd1JsMVFrczVEQmt4SlRpR3R0UEE5eU5WOGt0Tzh6dzhiTjlKVXkya2cyMEhvYlMzZ1A0N25zVzhDeFpSSTF6OFhuaFBxUDUyR3djMDR6REFzUWtfdnFwOExhYXZ2SWFiOW1CWlViN3Vkd01JOGQwU1ZJd3JxdTRZa2kyaEgwN294eVVRZE5GeUJBY19udk1VNi1qaFN1MFBKLUxGU3k2aNIB2gFBVV95cUxPY3p2a2MxSU9aUkZPV2h2RkhQdkZ6M1hSM3FkdUJUa0NjTDItUFlTd1lCNzB3MnZkUHdtWDBFRG4tV21CSzJnTlhpcTB3dEZIaWNiRTh4RVRSZ3RBNjJwM1N5Y012bWhad2lYdVRmNHpoZ3d3Tm1pbEgwMEJ6UzN0WFM4ZDlBbUdnODhjcTRSTE1WWnJ5UkpxNFo3V2JDNDd0dy1oLUw2aGpST2JwdEd1SENDU0FUU2pmS2h3Q08weW0wRm9DN2tPRlR6YzljRkJVNHlUMDd3cGFLZw",
-      "title": "House panel seeks safeguards against foreign research activities near Indian territory in Sri Lanka",
-      "source_name": "ThePrint",
-      "seen_at": "2026-12-23T17:56:45.175403+05:30"
-    },
-    {
-      "url_hash": "846b9b9676bd1a2f",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T17:56:45.189955+05:30"
-    },
-    {
       "url_hash": "3fa9b9c2209c02c7",
       "url": "https://hiru.lk/T2QDhY",
       "title": "හසීනාගේ යළි පැමිණීමේ ප්‍රකාශය මැද බංග්ලාදේශයේ අත්අඩංගුවට ගැනීම් දැඩි වෙයි",
@@ -11020,6 +11006,20 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-31T07:46:25.346768+05:30",
       "card_headline": "ප්‍රකට මානව හිමිකම් ක්‍රියාකාරිකයකු වූ ජ්‍යෙෂ්ඨ නීති විශාරද කල්‍යානන්ද තිරාණගම අභවප්‍රාප්ත වෙයි"
+    },
+    {
+      "url_hash": "9103a0e01db3ed0c",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T08:01:19.798194+05:30"
+    },
+    {
+      "url_hash": "0b05d42fa1fa81dd",
+      "url": "https://hiru.lk/K5amkH",
+      "title": "කිරලව විහාරස්ථානය අසල පිහිටි පිං කැටය සොරාගත් පිරිස සොයා පොලිසිය මහජන සහය පතයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T08:01:19.810072+05:30"
     }
   ]
 }
