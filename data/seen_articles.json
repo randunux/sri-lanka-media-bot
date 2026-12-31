@@ -1,50 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7a187d8747daa4fc",
-      "url": "https://hiru.lk/9PVs6n",
-      "title": "රත්නපුරේ පතලකට ගලක් කඩාවැටීමෙන් සිරව සිටි කම්කරුවන් දෙදෙනකු මුදාගැනේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T18:14:05.095309+05:30",
-      "card_headline": "රත්නපුරේ පතලකට ගලක් කඩාවැටීමෙන් යට වූ කම්කරුවන් දෙදෙනකු නිරුපද්‍රිතව මුදාගනී"
-    },
-    {
-      "url_hash": "f2af4ba63834b3cf",
-      "url": "https://hiru.lk/GQPw66",
-      "title": "ලිට්‍රො ගෑස් නෞකා 3ක් ලබන 24, 28 සහ 31 මෙරටට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T18:14:37.054110+05:30",
-      "card_headline": "ලිට්‍රො ගෑස් හිඟයකින් තොරව සැපයීමට නෞකා 3ක් ලබන 24, 28 සහ 31 මෙරටට"
-    },
-    {
-      "url_hash": "7a7b8fd397c5506d",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRDVIa3VxQkxJLWhzS0x3OTVaa2hjTUw1VC0zWldzanBvdThmc2pqZU5VUnR5SkF2WGVTZ25OS0MySmhYaC1NZUk1VlpOZjFWYWxBWFVUNFRfdGQwMkFBSncxenUzOFpYSEczNm9Oa2R0YWwtU0NSWHByRUFwTUkzWVBYaS1INmR3NW1ZUExVWTRMODRVMlVaSkY2YVhmU1l4Wnc",
-      "title": "District Results - Mullaitivu",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-23T18:29:56.761429+05:30"
-    },
-    {
-      "url_hash": "6746b220e38f2e40",
-      "url": "https://www.newswire.lk/2026/12/23/baby-born-on-atlantic-flight-gifted-25-years-of-free-travel",
-      "title": "Baby born on Atlantic flight gifted 25 years of free travel",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T18:29:56.775311+05:30"
-    },
-    {
-      "url_hash": "d040cb20500267e2",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcllTNUM0aUtxdFdnbUtvOVBsdFlwdk5QeUVEbkhoT1ZEXzZGLXlxbi1fWGNRcXlNc3lJM3JJNy1VQ3dOY3NfS1lSOVR2ZmM1RmV5NG1iZkhrblVwRW9rOFRWbmhpMjBDeUUyV3pLTktfdHo3OFNmQmF1TjQtS3hRNUhLX1NqeU94Yl9xS2t4SWRRYmkzNVVGZE1zT0dkU0xEVTM0S1hjY1BIcTZCbDhNN2trTFMtU2hsQ1h6WlVrS0JWRTMzUWc",
-      "title": "SENARO wins Turnaround Brand of the Year at SLIM Brand Excellence Awards 2026",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-23T18:29:56.789736+05:30"
-    },
-    {
-      "url_hash": "b33fc24a5ce778dd",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zWUV4VElVV3pSQmkxVGNxd2x0bFo2eW01RzVlWFQ5Sl9HNG5kWWxxdGJ5ZlZlZEQ2S0lNang0WVAxMEM0RHF3NFQ1N2pOampKUktoNGVYb0F5VXJ5Z0pjN1dvZDVxdE1FYlJlVnVqdWtWZ3pRUDNKcVc1bDZKaXM",
-      "title": "Elephants in a Sri Lankan park kept only their closest companions after nearly 7 in 10 of the females around them died or left",
-      "source_name": "AOL.com",
-      "seen_at": "2026-12-23T18:29:56.803779+05:30"
-    },
-    {
       "url_hash": "d242ba7c22c3503e",
       "url": "https://www.cricinfo.com/ci/content/story/1567361.html",
       "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
@@ -11021,6 +10977,52 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-31T08:46:29.385316+05:30",
       "card_headline": "දිවයින පුරා පවතින වැසි සහිත කාලගුණය හෙට සිට අඩුවන බවට කාලගුණයෙන් අනාවැකියක්"
+    },
+    {
+      "url_hash": "499d379410cee7a3",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd3U5ZURVOFhGQkZBdVoxemV2ZFllLWtLR1IyUXpLR2JtNXVUMENlS1BXZ2EwVVVLVU1vbHE3a3V6QXhiMTJveVRDeW0yMzJjSWFyVHdPVXZlYUZHVURjd29BZklQZWN1dGI2ZC03dElVZllmekFFelp1MEFMX3k0VkxINFBwbW5sVlJ3bWNCLVRCbTI4REM2eGhBeU1CLTFnTkl3d3gxcjlSOE15ZHNpUldXMklnTWtRaGNaTFhVaWh5bDRzc3dibmF1YzQ0Z3I5NjZrLWVYQQ",
+      "title": "Thousands in Sri Lanka trained to create AI videos targeting British, US audiences: Report - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-31T09:00:58.588429+05:30"
+    },
+    {
+      "url_hash": "03172dcc6a16054f",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrYnQ2amxwbk5ZZjc4TFQzMzNlUFZmVFdaMEJ3LUhRbFdpS21maUlxSTZ6em9VbjNmcU83anBPd2lDR0ZHNzhVc29UdGtubjRpTVpkeGh4OTFVcVpEQzdlUjVQbE85UHh5NFRmd0FMUDUtQlhkWnBvUDZUVWtYNk0",
+      "title": "2026.12.29",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T09:00:58.604767+05:30"
+    },
+    {
+      "url_hash": "6846556aa20f70a6",
+      "url": "https://www.newswire.lk/2026/12/31/narcotic-tablet-manufacturing-facility-raided-in-mirihana-11-arrested",
+      "title": "Narcotic tablet manufacturing facility raided in Mirihana, 11 arrested",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T09:04:00.618555+05:30",
+      "card_headline": "මිරිහානේ මත්පෙති නිෂ්පාදනාගාරයක් වටලා මත්පෙති 2,607ක් සමඟ සැකකරුවන් 11ක් දැලේ"
+    },
+    {
+      "url_hash": "86bdc9bc34163eae",
+      "url": "https://www.newswire.lk/2026/12/31/assets-worth-rs-443-million-linked-to-suspected-jaffna-drug-trafficker-frozen",
+      "title": "Assets worth Rs. 443 million linked to suspected Jaffna drug trafficker frozen",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T09:04:15.809224+05:30",
+      "card_headline": "මත්ද්‍රව්‍ය ජාවාරමින් උපයාගත් රුපියල් මිලියන 443ක දේපළ නීතිපති නියෝගයෙන් තහනම්"
+    },
+    {
+      "url_hash": "317d7117e5acf90f",
+      "url": "https://www.newswire.lk/2026/12/31/galle-shooting-police-reveal-details-of-fatal-shooting-of-61-year-old-woman",
+      "title": "Galle shooting: Police reveal details of fatal shooting of 61-year-old woman",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T09:04:31.542736+05:30",
+      "card_headline": "ගාල්ල අත්තිලිගඩේ නිවසකට කඩා වැදී 61 හැවිරිදි කාන්තාව වෙඩි තබා ඝාතනය කෙරේ"
+    },
+    {
+      "url_hash": "f28c9906820d3ea5",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQTZRVmduYnFDcVBQcTl6MVdDd2tFWHZDam13ajg5WVc4TnBXOFBtakdDYUlVNnRTcXhxVm5LbDJ2U0JmY1cwVEU3Tjdadm00TE5hYU8wdTUwQ3d4STlPMC1yemdrX1g4XzdjWTJSRzM5WkZSYmVGbVZJZ2gtVkgtby05Rlp3SmJvUXYzUWx6YUlwN3FPR1lrcFluRXpGUkRNRVpocERLVkRqX0luam1Mal9mN2t0V1FuaEZoakUzY2M4aEY1S3ViUkRncExvc3hoUU1RV29PcVk2ak5Yb254MEtpbGY3MF9PX3RhT2pTMTB2d3dqV3Br",
+      "title": "SMM steel |Sri Lanka Truck Battery Tariffs Cut to Zero, Chinese Exports Expected to Benefit",
+      "source_name": "Shanghai Metals Market",
+      "seen_at": "2026-12-31T09:04:47.521871+05:30",
+      "card_headline": "ශ්‍රී ලංකාව ට්‍රක් බැටරි බදු ශුන්‍යයට බස්සයි: චීන අපනයනකරුවන්ට වාසි"
     }
   ]
 }
