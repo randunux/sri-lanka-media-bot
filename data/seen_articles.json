@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "75be183de404a75b",
-      "url": "https://dailynews.lk/2026/12/23/breaking-news/1058931/dr-anil-jasinghe-brings-sri-lankas-public-health-legacy-to-who-regional-leadership-bid",
-      "title": "Dr. Anil Jasinghe brings Sri Lanka’s public health legacy to WHO regional leadership bid",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-23T17:56:44.958620+05:30"
-    },
-    {
-      "url_hash": "312ca96ca6cbb4a6",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGd2bVZmaWNhaGloQVdIRlZZZGhHT1R2UEJMQlZVU0xaMGNscHpGNTZPQTA3UktlRlpZWVVYaXlTT29zUW1hbUhTSExiUnNVQ3MzZzA3dXRGeThGLU1uNE1NbkY3QjJOeTVuVVVSR1FqdURwQ0EybFpMMkwwcFFfRlVVTkJaZXpCMFU4S1NRUmo",
-      "title": "Sports Diary for this week - December 24-31",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-23T17:56:44.972541+05:30"
-    },
-    {
       "url_hash": "fefb12ce81e2a9ae",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3VZTlF2NDRMTW0ydlc0VmNBNkZUcjUzTElqZUFNZmtWc0pRXy0ta2JHZXJDTlRJcU02WGJWMmFEaWJyaG95c0dSTzIwdHVDcFB4eUEyemRCbC1wb09wc2dWd1dPazdoQzVSWXozYWc0ZnFOWTh3UWhLRlJ2clRjME9vZWlsaTdTeXFBZWZPeHhIYldRdzIzMURScw",
       "title": "Historic Clifford Cup knock-out rugby to kick off on 27 Dec.",
@@ -11017,6 +11003,21 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-31T06:18:09.096276+05:30",
       "card_headline": "සිංහරාජය සහ නකල්ස් සුරැකීමට LRC ඉඩම් පවරාගැනීමේ සැලසුම් යළි පණගන්වයි"
+    },
+    {
+      "url_hash": "3a39a17a431c2aae",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2hvQlE3cnd5aHFGTy14dGZaOE1CeDNnNUVqVUtUX0h1djQtYS1TNUxXVUtVcjRlSXFUNklXcXhBZG9ZZVhReE16bXB2QTZidGdnQTBTbTJETXh1RGdUcVAyTkRycjJKNl8tNzVRLS02dHRwa05IYS0xY0FBeWE3bVl2ckdlNVlPeVc5cDBRWTU1UHdzM1RHTkdnUTRjZW9GOG9QZktUb3Blbm8",
+      "title": "Udapussellawa Plantations ups Tea Smallholder Factories stake to 81.84%",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-31T07:00:56.584170+05:30"
+    },
+    {
+      "url_hash": "306d1521da38ecd5",
+      "url": "https://hiru.lk/ksK35H",
+      "title": "නැගෙනහිර සහ ඌව පළාත්වලත්  මාතලේ, නුවරඑළිය සහ පොළොන්නරුව  දිස්ත්‍රික්කවලත් විටින් විට වැසි හෝ ගිගුරුම් සහිත වැසි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T07:01:14.029813+05:30",
+      "card_headline": "නැගෙනහිර සහ ඌවට විටින් විට වැසි, මාතලේ හා පොළොන්නරුවටත් වැසි වැටෙන බවට කාලගුණයෙන් නිවේදනයක්"
     }
   ]
 }
