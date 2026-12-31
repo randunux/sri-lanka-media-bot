@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5125544163a2f838",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVhxdFE0Tk9kNnFZSWg2RVBXX3BhQ0tIdTNxV2ZTT1ZONlZRb0J3NjY4SDBsbVk2aDFvd1RWa1hHSDhObG1rNU5obEZKTjV3MWdwaG4tXzUtMjl4Z2VpUFZ6LTVGQ1ZXdG4ya3ZNQWtsRF80dFBRWDZrcHVLb3F1d0YwejFfLVJVY0lHUEJkVlFPT2o1OXNDMi10aDlEb21NSG0tSlc1YzY3aU4wZFE3UjdR",
-      "title": "Shashi Tharoor-led panel backs India-Lanka bridge across Palk Strait",
-      "source_name": "The Federal",
-      "seen_at": "2026-12-23T19:15:56.761930+05:30"
-    },
-    {
-      "url_hash": "742d6e41dc5bf54a",
-      "url": "https://www.newswire.lk/2026/12/23/indias-naman-dhir-fined-over-kamindu-mendis-incident",
-      "title": "India’s Naman Dhir fined over Kamindu Mendis incident",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T19:16:21.720118+05:30",
-      "card_headline": "කමිඳු මෙන්ඩිස්ට නොමනා ලෙස හැසිරුණු Naman Dhirට තරග ගාස්තුවෙන් 15%ක දඩයක්"
-    },
-    {
       "url_hash": "b50e9b187710b3b3",
       "url": "https://www.newswire.lk/2026/12/23/caa-seizes-over-80-tonnes-of-unfit-rice-and-lentils-in-peliyagoda",
       "title": "CAA seizes over 80 tonnes of unfit rice and lentils in Peliyagoda",
@@ -11025,6 +11010,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-31T11:16:21.641932+05:30",
       "card_headline": "ස්මස් සංචාරයක් සඳහා MS Europa 2 නෞකාව ගාල්ල වරායට සේන්දු වේ"
+    },
+    {
+      "url_hash": "ad97d61cc684d9b9",
+      "url": "https://hiru.lk/cLNVg3",
+      "title": "ෂාරුක් ඛාන්ගේ King චිත්‍රපටය දින හතක් තුළ ඉන්දීය රුපියල් කෝටි 410ක් උපයයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T11:30:43.574852+05:30"
+    },
+    {
+      "url_hash": "9597dce709c6c78f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aU1BLYThmdnZXTXlVSk5IQVp1VE41Ul9oZlJSa3dCWEZ1UFBKVGJ2ekJ3YU10c1c0bkFCYXZ1TndIUTBYMEQ0",
+      "title": "Man arrested with 251g of ‘ICE’ in Borella",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T11:31:04.489294+05:30",
+      "card_headline": "බොරැල්ල ප්‍රදේශයේදී ICE මත්ද්‍රව්‍ය ග්‍රෑම් 251ක් සමඟ සැකකරුවෙකු අත්අඩංගුවට"
     }
   ]
 }
