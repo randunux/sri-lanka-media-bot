@@ -1,80 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dd890b3a773a709f",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T11:15:54.759651+05:30"
-    },
-    {
-      "url_hash": "0c157e748c2899f2",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo",
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T11:15:54.780985+05:30"
-    },
-    {
-      "url_hash": "5bc2c3f2f2401b6b",
-      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko",
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T11:15:54.794776+05:30"
-    },
-    {
-      "url_hash": "3213835ce3b1cda1",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T11:15:54.808463+05:30"
-    },
-    {
-      "url_hash": "6bc6d42875c91ba7",
-      "url": "https://www.newswire.lk/2026/12/23/rs-80-million-navinna-public-sports-ground-opened-to-the-public",
-      "title": "Rs. 80 million Navinna Public Sports Ground opened to the public",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T11:16:10.627338+05:30",
-      "card_headline": "කසළ කන්දක් වූ මහරගම නාවින්න භූමිය රුපියල් මිලියන 80ක ක්‍රීඩා පිටියක් ලෙස විවෘත කෙරේ"
-    },
-    {
-      "url_hash": "bdba94081f3f52cc",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T11:16:21.919612+05:30",
-      "card_headline": "නත්තල් යුද විරාමයට පෙර රුසියානු ගුවන් ප්‍රහාරවලින් යුක්රේනයේ 7ක් මරුට"
-    },
-    {
-      "url_hash": "9afc3624746a19a9",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T11:16:32.291355+05:30",
-      "card_headline": "පළා ඒමට ශීලා හසීනා සූදානම් වීමත් සමඟ බංග්ලාදේශ-ඉන්දීය දේශසීමාවේ දැඩි උණුසුමක්"
-    },
-    {
-      "url_hash": "86d8fe666272641a",
-      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o",
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T11:16:43.598467+05:30",
-      "card_headline": "වාණිජ කුලී මව් සේවය ජෝර්ජියාවේ මුළුමනින්ම තහනම් වීමෙන් මව්පියන් දැඩි අර්බුදයක"
-    },
-    {
-      "url_hash": "c1494dbf4d37d3eb",
-      "url": "https://www.newswire.lk/2026/12/23/7-failed-repair-visits-caa-orders-service-centre-to-pay-motorist-rs-85000",
-      "title": "7 failed repair visits: CAA orders service centre to pay motorist Rs. 85,000",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T11:31:14.334325+05:30"
-    },
-    {
-      "url_hash": "036b0c821f34b1f9",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzBMUlNMcFhDQ1FNOEJDQ3MwSVlZSWJYY1drdHlwdG9JOUZKS1NSTVdhdG1yR2tVXzVMdWRPNktqeHR6TlZ3MkJFS3laT2tjelZIck50dTdEbTJVMkNSRHNsQ2ItSXFsbDVSV2ZSSmFmaDFNNzZuR2hzdXpiMEs2RGxuZFlQd1ZkdTRjZFd5bllwY2ozYWQ0U3JZR3k",
-      "title": "District Results - Mannar",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-23T17:56:44.944458+05:30"
-    },
-    {
       "url_hash": "75be183de404a75b",
       "url": "https://dailynews.lk/2026/12/23/breaking-news/1058931/dr-anil-jasinghe-brings-sri-lankas-public-health-legacy-to-who-regional-leadership-bid",
       "title": "Dr. Anil Jasinghe brings Sri Lanka’s public health legacy to WHO regional leadership bid",
@@ -11018,6 +10944,79 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-31T06:07:57.289682+05:30",
       "card_headline": "මුල්ලයිවාහය රෝහලේ වකුගඩු රෝගීන් සඳහා රුපියල් මිලියන 56ක නව ව්‍යාපෘතියක් විවෘත කෙරේ"
+    },
+    {
+      "url_hash": "e24df71bf1e776c6",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5PUGJJLTQ5ZGU1Q0kxNFRRMUplM3JzZzI0dERsaFMwYVRBUGx5ak1PUGRZcG5MZmYxMUdBSHJITFdQalBfV2xv",
+      "title": "Govt allocates additional funds for 2027 to continue Cyclone Ditwah reconstruction projects",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T06:15:52.826854+05:30"
+    },
+    {
+      "url_hash": "1328082fde57e60d",
+      "url": "https://dailynews.lk/2026/12/31/breaking-news/1060298/sri-lankans-in-cuba-safe-says-ambassador",
+      "title": "Sri Lankans in Cuba safe, says ambassador",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2026-12-31T06:15:52.844690+05:30"
+    },
+    {
+      "url_hash": "a77e256cb285ecce",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeUNtV0gwQy1PY3VHM0psTjRudHRIWDBhMDN6aHFad1F4V280UzZmbGxrWnpVeVVCUFJpbENMZkU0Q1FUS041a0haaHRNNzZRM0dfWTFpbHhvMGlVdC1McjVSZWZFTU9MN2JsSHhwQTNvYXdMRm1iU2FVejBrMEVvNmpxWk8zRTdMbGtYeTZ2ZkhqTlhRb1FaSnA3WGdWWWtqR1lKU1B4RWF2Z08yaGVfWEdfQjRtaXVtTEM3YmdDTUF2bEFxMzA1ZEhaQ2ptQkQyMnU4OTVlTWYxdw",
+      "title": "Sri Lanka, Netherlands celebrate 75 years of formal diplomatic ties with “A Taste of Heritage” | Daily FT - newspaper",
+      "source_name": "Magzter",
+      "seen_at": "2026-12-31T06:15:52.862153+05:30"
+    },
+    {
+      "url_hash": "567e434d8ac5bc1d",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EMno3NzdYQkdCV3FpemdWRjNqUVhzZzhwMnl3QUs3WXdNMmt2U0dIaDR6RzkwRVdXSWZ5cFc2VlZRbGN1d3pFYnJiQnNnS0NZNkFqR29tN3NYM3lKMHBPSDM0NzlleG9wWG94V1JZb3A2dWxwR2c",
+      "title": "Sri Lanka Aims to Be First in the World to Open Unmanned Air Taxi Tours by June 2027",
+      "source_name": "finance.biggo.com",
+      "seen_at": "2026-12-31T06:15:52.879686+05:30"
+    },
+    {
+      "url_hash": "5902d5779e24e11d",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE16enBrSjZRS25KVU5pOW5rdHZVelVBeC1lUHJFNllrTWhvTExFdW9BZnBUUWNSYm5MZzRQWlZFMG5BYXdZeUVB",
+      "title": "Sri Lankan youth delegation holds talks with Cuban envoy, pledges solidarity",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T06:15:52.896942+05:30"
+    },
+    {
+      "url_hash": "212956c0b826c021",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZV9MaTBrWW9OdlQ0Q20tVUgzUjZYaHA1X0tfQXZrWUZEenduQjQwUkdmMEFGUE1uS0w2OENmRmJGUDc1V2ZCNU5qRWJsNTVpQmk0bXEzRV8zQzBhSlFsekhFOTI2bkowbV81SVk1MnZMaUtVekQ0Nlg5ZXZhZll2MEhfMXZuSlhtUktEN2g4TEZNZlIwemxuWVh5d3hVVEFlLVl6LUVn",
+      "title": "Sri Lanka Clears EHang’s Pilotless Air Taxis for Paid Flights",
+      "source_name": "The Defiant",
+      "seen_at": "2026-12-31T06:15:52.913846+05:30"
+    },
+    {
+      "url_hash": "def7bef5c8d61d33",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45aERKS1RMWUR2RHJ2ajFUNGg0NTVSOEpMUjlVbnpOTElMZFZ6a2diV3dxSTcyTlkxcWlvQXd0dVR3MThIVkUw",
+      "title": "Oil prices fall despite fresh Houthi strikes on Saudi energy facilities",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T06:15:52.931026+05:30"
+    },
+    {
+      "url_hash": "459eb634936f0ee7",
+      "url": "http://island.lk/rtic-in-turmoil-dg-suspended-treasury-approval-sought-for-replacement",
+      "title": "RTIC in turmoil: DG suspended, Treasury approval sought for replacement",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-31T06:16:27.883767+05:30",
+      "card_headline": "තොරතුරු කොමිෂන් සභාවේ වැඩබලන DGගේ වැඩ තහනම්: අමාත්‍යාංශ බලපෑම් ගැනත් චෝදනා"
+    },
+    {
+      "url_hash": "8186c67b740a0ec0",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlT3ZENnVlSTVZZGFmQnptNTlYb1oyOUlxVkwwaUVCQnhhY2lpWnQzTFpIcVEtTUxmN1NQMktxX1NrcnNWLUxB",
+      "title": "Kusal Mendis to lead Sri Lanka's 15-member ODI squad for New Zealand tour",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T06:17:09.619371+05:30",
+      "card_headline": "නවසීලන්ත ODI තරගාවලියට කුසල් මෙන්ඩිස්ගේ නායකත්වයෙන් ක්‍රීඩකයින් 15 දෙනෙකු නම් කෙරේ"
+    },
+    {
+      "url_hash": "adc478c5aaa7ee2e",
+      "url": "http://island.lk/sinharaja-knuckles-land-acquisition-plans-revived-after-years-of-delays",
+      "title": "Sinharaja, Knuckles land acquisition plans revived after years of delays",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-31T06:18:09.096276+05:30",
+      "card_headline": "සිංහරාජය සහ නකල්ස් සුරැකීමට LRC ඉඩම් පවරාගැනීමේ සැලසුම් යළි පණගන්වයි"
     }
   ]
 }
