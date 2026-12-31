@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b2801fb9814244c3",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFpmNzJrUWpNaDFsQXF3ZHdpUG5lRHJ0bEtpU3JLbEc1U0hTWUdSQ0lDN012VUREQjk1eU5qRm4wSHBleHg4aEhlUE1udTBoWlF1b2owc0VGOW44dzRxVE45VmI1UUFsYnFYMlFacUhZSVpVcnVYQWhSTXdPSVRyRGc3Z3JFajBHZWZqb2xaejBmZGYwMXlV",
-      "title": "Corn Prices Steady in Europe and Black Sea, 23 Dec 2026",
-      "source_name": "CMB News",
-      "seen_at": "2026-12-23T18:29:56.845825+05:30"
-    },
-    {
       "url_hash": "5ff2244509aaa68d",
       "url": "https://www.newswire.lk/2026/12/23/canadian-high-commissioner-meets-tilvin-silva-at-jvp-headquarters",
       "title": "Canadian High Commissioner meets Tilvin Silva at JVP headquarters",
@@ -11024,6 +11017,14 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-31T09:18:44.990185+05:30",
       "card_headline": "නිවිතිගල නීතිවිරෝධී ලෙස සැකසූ ලොරියක් විකිණූ තැනැත්තා වාලන ප්‍රහාරක බළකායට කොටුවෙයි"
+    },
+    {
+      "url_hash": "8462afa29b57f207",
+      "url": "https://www.newswire.lk/2026/12/31/showers-and-strong-winds-expected-in-sea-areas-around-sri-lanka-today",
+      "title": "Showers and strong winds expected in sea areas around Sri Lanka today",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T09:35:29.359723+05:30",
+      "card_headline": "දිවයින වටා මුහුදු ප්‍රදේශවල සුළඟේ වේගය පැයට කිලෝමීටර් 50 දක්වා ඉහළට"
     }
   ]
 }
