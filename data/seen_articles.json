@@ -1,42 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "589457c849811079",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEdCOUo2Si1FY0NpX2lhOUdWZS1TUDFyYTRUMDNoODRkVndibEg0RUVrU0tqUnZvSTdfUWlRdmI4aFd2eVR3ay1Oek0ybXRBcV9jdlNtMWs2TUtiZ2FxWUE2M1NUQXNmNkhJc3oyaFBrNmhLSGtGMDNLSFJXMUJnbGtNVF9mcG5jR25oeXlSQkhGeDVkdHBaUUhaaW9xLVJ2SXplOUpKMGVDOXgwQ19sWlhaZmw2YkNiWnc",
-      "title": "UNICEF Deputy Executive Director Urges Greater Investment in Children at Rotary Institute '26",
-      "source_name": "Unicef",
-      "seen_at": "2026-12-24T11:30:51.143376+05:30"
-    },
-    {
-      "url_hash": "4f112a06f79adbf2",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T11:30:51.160231+05:30"
-    },
-    {
-      "url_hash": "624e6fb4ff2f3663",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3lzelBvMFRJTGw2WkdCNmpCLVJMd1JaUjdGV1duOGRaa3RHOHVpZjRiUWc2RTI0Q0IyMWlwbjhaaDk0VEQzUHdDdHdXNzNBejZ3YVpHVTh5aUlzbENFd3pLWU9ZMjNCc2tMTG1Dc1pCRVFuU0c4T3IzeWx6OE5HekJYZEY0Z3ZCbm56dHAyQW5TY2NWTmgxeC1wd3c3NjFxbFJPb196RWFYdw",
-      "title": "ITAK raises concerns over lack of progress on Tamil issues in UK talks",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-24T11:31:07.804999+05:30",
-      "card_headline": "දෙමළ ජනතා ගැටලු සම්බන්ධයෙන් බ්‍රිතාන්‍ය සාකච්ඡාවලදී ප්‍රගතියක් නැති බවට ITAK චෝදනා කරයි"
-    },
-    {
-      "url_hash": "de431b479808a2f2",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YNzVtd2VnbjZKWnBWRmt2ZXRGaGw0VjB0dlgwNzVUTTl4blpzcDlLeUZLdm5HSjY2OWtDNHluOVNJODZVeTVJ",
-      "title": "Litro Gas to release 90,000 domestic gas cylinders daily amid market shortage",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T11:46:22.947240+05:30"
-    },
-    {
-      "url_hash": "8929980dd6c28bc3",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUnBJY19MY3FrVlh0RGgtT05LeWZWSTFPVFcxS2M4dTJNbGZPdzBheEhiTmItek5SMjhxYkNTWUtxNExub0tWOTQ2MXNhdWc1MmxWUVVGcWxNa2drV2tnV0JyLU04UUs5WU9PWFJYbDhpRnBQMmVyZVpMR0RfYWh0clFVN3JQQQ",
-      "title": "Japan Expands Role in South Asian Airport Modernization Projects",
-      "source_name": "JAPAN Forward",
-      "seen_at": "2026-12-24T11:46:22.958443+05:30"
-    },
-    {
       "url_hash": "a075b65dcf54688b",
       "url": "https://hiru.lk/9MycMD",
       "title": "නත්තල් සමයේ රථවාහන පාලනයට පොලිස් නිලධාරීන් 8,000ක් - කොළඹ විශේෂ රථවාහන සැලැස්මක්",
@@ -11032,6 +10996,45 @@
       "title": "Plantation company accused of illegally accepting deposits and cheating depositors - Daily Mirror",
       "source_name": "Sri Lanka",
       "seen_at": "2026-12-31T22:31:15.915092+05:30"
+    },
+    {
+      "url_hash": "6cf04d0d4d59efd6",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXdTczZ6R1drdmtha0txODVfTFdwYm5LS05STjlwYzUxX1lxaDhMbWRWLWp5QXROT0U3c2ZtcjE5M3ZrMlo0Y0tXUnhPNmxqRjExRGthVVRhc3Q2SVUtTGVIMW9mSVpyTk14NlBJRFJjQmtiTG0xdUtfdUY1R2wwX2o3ckVxNmdPMWtJendfRWtlTUZBV3VwNmZmRUxnOHBvLU4zRXpkNA",
+      "title": "Port of Colombo surpasses 9 million TEU mark in 2026 - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-31T22:45:49.077581+05:30"
+    },
+    {
+      "url_hash": "63557b874062d341",
+      "url": "https://www.newswire.lk/2026/12/31/police-sent-to-homes-of-striking-airline-staff-union-complains-to-hrcsl",
+      "title": "Police sent to homes of striking airline staff, union complains to HRCSL",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T22:46:04.153309+05:30",
+      "card_headline": "වර්ජනයක නිරත වූ ශ්‍රී ලංකා ගුවන් සේවයේ කාර්ය මණ්ඩල නිවෙස්වලට පොලිසිය යෑමෙන් විරෝධය"
+    },
+    {
+      "url_hash": "552cbc604b435f46",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGNQOWFROXB0NmcxSEpMWkxOLV9XMEVNRFBGWl91Mm1pUGU1Rk5nSGtTenZHVFB4dGExS1NDMnlJTUh6QUhXSTZ2UEZiSm5BbnRKV1hoNV9PdWp3LXI1VXFhb1BtdUNSUEFSVWk0MndHRXl6OVNjaXVrdHp4RkQxVjZTa2V6ZkdPdkg3alFMbVNodnJOdW51S2lxU2NNYzluSk1WQ2Nn",
+      "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition Plantation firm faces allegations of deposit fraud - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-31T22:46:16.151889+05:30",
+      "card_headline": "මහජන මුදල් අවභාවිතය: වතු සමාගමකට තැන්පතු වංචා චෝදනා එල්ල වෙයි"
+    },
+    {
+      "url_hash": "3cb1433758be9a93",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XbUxvTWNCN2E0U2ZLa1YwaTB1MnFqZEZydDQ3bEtMclpPdVpYYzRsTTFMLVpBQ3d5RDlScmtobXp3Z196dVow",
+      "title": "CEYPETCO keeps fuel prices unchanged for January 2027",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T22:46:26.785851+05:30",
+      "card_headline": "ජනවාරි මාසය සඳහා CEYPETCO ඉන්ධන මිල කිසිදු වෙනසකින් තොරව පවත්වා ගනියි"
+    },
+    {
+      "url_hash": "3a11b9954fa73809",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlhJTWNlN0ZMNEw4b3IxckxRX0JCMFZ5a2hCRXJzdW5rc1loaEVPVzExYktIYlp3cUV1ZmR2VWN6dDJMd0Z2MHJJZlVibEJPel9hbXl4WWlpYVR4TXU2RGYteW1yQm5YNk1JTTJoWTVyM1ljejI1VDAyMWZtVzJES09SZzJTU20xX2gxWEFFTWh2Um9EUHBtU2ZwdmdOYmx2bHp4YlFJeDVuMFhfNkQzcXJtM01yV1h6dWtZdWNpTFMtX2J6b1dj",
+      "title": "Can Sri Lanka achieve smoke-free future without generational ban – Experts ask - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-31T22:46:36.182251+05:30",
+      "card_headline": "දුම්කොළ රහ අනාගතයක් සඳහා පරම්පරාගත තහනමක් අවශ්‍යදැයි විශේෂඥයන් ප්‍රශ්න කරයි"
     }
   ]
 }
