@@ -1443,15 +1443,13 @@
       "text_message_id": 3509
     },
     "ec3c919d": {
+      "draft_id": "ec3c919d",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122122003929558064",
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "source_name": "BBC World News",
       "category": "world_news",
-      "color_preset": "business",
-      "card_headline": "ඇමරිකාවෙන් චීන මෝටර් රථ සම්පූර්ණයෙන් තහනම්: **නව නීතියක්** 2042 දක්වා බලාත්මකයි",
-      "facebook_post": "ඇමරිකානු වෙළෙඳපොළට චීන මෝටර් රථ ඇතුළුවීම අවම වශයෙන් 2042 වසර දක්වා සම්පූර්ණයෙන්ම තහනම් කරමින් ජනාධිපති Donald Trump විසින් නව නීති සම්පාදනයකට අත්සන් තබා තිබේ. ජාතික ආරක්ෂාව සහ දේශීය රැකියා සුරක්ෂිත කිරීමේ අරමුණින් Connected Vehicle Security Act නමින් හැඳින්වෙන මෙම පනත රිපබ්ලිකන් සහ ඩොමොක්‍රටික් පක්ෂ දෙකෙහිම පූර්ණ සහයෝගයෙන් පසුගියදා සම්මත කරගනු ලැබීය.\n\nමෙම දැඩි නීතිය යටතේ චීන මෝටර් රථ, බර වාහන මෙන්ම අදාළ තාක්ෂණය ආනයනය කිරීම, නිෂ්පාදනය කිරීම සහ අලෙවි කිරීම සම්පූර්ණයෙන්ම තහනම් වන අතර, උතුරු කොරියාව, ඉරානය සහ රුසියාව යන රටවල වාහන සඳහාද මෙම නීතිය ක්‍රියාත්මක වේ. කෙසේ වෙතත්, මෙම පියවර සාධාරණ තරගකාරීත්වයට බාධාවක් වන ආර්ථික බලපෑම්කාරී ක්‍රියාවක් බව පවසමින් චීන තානාපති කාර්යාලය දැඩි විරෝධය පළ කර ඇත.",
-      "caption": "ඇමරිකානු වෙළෙඳපොළට චීන මෝටර් රථ ඇතුළුවීම අවම වශයෙන් 2042 වසර දක්වා සම්පූර්ණයෙන්ම තහනම් කරමින් ජනාධිපති Donald Trump විසින් නව නීති සම්පාදනයකට අත්සන් තබා තිබේ. ජාතික ආරක්ෂාව සහ දේශීය රැකියා සුරක්ෂිත කිරීමේ අරමුණින් Connected Vehicle Security Act නමින් හැඳින්වෙන මෙම පනත රිපබ්ලිකන් සහ ඩොමොක්‍රටික් පක්ෂ දෙකෙහිම පූර්ණ සහයෝගයෙන් පසුගියදා සම්මත කරගනු ලැබීය.\n\nමෙම දැඩි නීතිය යටතේ චීන මෝටර් රථ, බර වාහන මෙන්ම අදාළ තාක්ෂණය ආනයනය කිරීම, නිෂ්පාදනය කිරීම සහ අලෙවි කිරීම සම්පූර්ණයෙන්ම තහනම් වන අතර, උතුරු කොරියාව, ඉරානය සහ රුසියාව යන රටවල වාහන සඳහාද මෙම නීතිය ක්‍රියාත්මක වේ. කෙසේ වෙතත්, මෙම පියවර සාධාරණ තරගකාරීත්වයට බාධාවක් වන ආර්ථික බලපෑම්කාරී ක්‍රියාවක් බව පවසමින් චීන තානාපති කාර්යාලය දැඩි විරෝධය පළ කර ඇත.\n\n#USChinaRelations #DonaldTrump #AutoIndustry #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1459,15 +1457,7 @@
       ],
       "person_query": "Donald Trump",
       "topic_query": "White House Washington",
-      "unsplash_query": "cargo ship port",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "ec3c919d",
-      "created_at": "2026-12-31T10:50:43.015013+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 3510,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDbZrNeYtKcflwgABk2RZGgPkld9840YAAsoTaxuo57FV00-xpkvAfPYBAAMCAAN3AAM9BA",
-      "text_message_id": 3511
+      "unsplash_query": "cargo ship port"
     },
     "b835389a": {
       "draft_id": "b835389a",
