@@ -1,224 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ca7fa17bc481ac63",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONkJGX3dieEotRVc0NkR5UmZpM0V0YTg2b1AwZTFhNkhkU3UxRHBCd1o5RWFLS0p6YnlHb2JJMU5faWY0NzB4d1pmRFhiU2xLWkxfR1FtMnVnVHdlTkZjYV9kZ2tSU1VzQi11bWd4d2lYLXY4bXhtWWExVkRoR1I1bUpnRFdiNnE4OEE",
-      "title": "Salt stored in coconut shells had about 73% fewer microplastics in Sri Lanka lab tests",
-      "source_name": "The Cool Down",
-      "seen_at": "2026-12-24T05:00:49.921412+05:30"
-    },
-    {
-      "url_hash": "40e0a83dc941418a",
-      "url": "http://island.lk/champika-decries-govt-s-misguided-policies-aggravating-energy-crisis",
-      "title": "Champika decries govt.’s ‘misguided policies’ aggravating energy crisis",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-24T05:00:49.932889+05:30"
-    },
-    {
-      "url_hash": "7a8626f11a43c947",
-      "url": "https://dailynews.lk/2026/12/24/local/1059100/special-security-measures-for-sri-pada-season",
-      "title": "Special security measures for Sri Pada season",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-24T05:00:49.944384+05:30"
-    },
-    {
-      "url_hash": "f5e94ed6392ee9e3",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM3pLTHE1cURpOXNSdTRQTERJdUdTS21YY3lZZTRTVUVVY0ZsdXcxaG1UZHRvV3FTSXBTT19oc2ctZy1sSGdQeTU2c1RKc0s3clB0YmNtMTlSRUpyWGowOVpUdkZZME1HcS14YUpsVGxqNzBmUUNIcXdwV2J4alRrWnJSX2R4UzZxNzdlNHBzSF9qTTFRMy1aZ3BBelZYV1VhY3BIOW9wOUhPb0Y4Q0FPVQ",
-      "title": "Cabinet approves three-year drive to revive Ceylon Cinnamon’s global edge",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T05:00:49.955620+05:30"
-    },
-    {
-      "url_hash": "9c68e13e7bd63faf",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3cxV19vcUJLay03Vm8tbVBWbGhfb2xlUVB3RkVKNFVOenpZSlBOWlNWWV9faFZHZk5hak1Td1BTRjA4NVYzQm5SUnJmUnlSX3ZNeFlDNENUMFBTaXFVVU5RLUdBTVVHbkpvNV9kX1ZlZWpUWkN1Zldfc2ZOZlVPcGRfS3MzVGlMR0FNWlNaUnp6RXFDelBiR0tvcVBVSHl4RUE",
-      "title": "Sri Lanka thanks Pakistan for defence support as security ties deepen",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-24T05:00:49.966573+05:30"
-    },
-    {
-      "url_hash": "c0208a2fa3e5b674",
-      "url": "http://island.lk/french-airline-launches-services-to-sl",
-      "title": "French airline launches services to SL",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-24T05:00:49.978927+05:30"
-    },
-    {
-      "url_hash": "73561aa590df874f",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkh2dm1BV2UzRmFzVE1NS2liMTdXY1E0ZUVkcVJaU3BWa1oxQXU1ZUFzcjBBeE1DNnQ4WVA1NnZWbkV1UFdtUjNhN196bDVDSVRyNlpZYjdZQnhmWXg2Vm10bThsUmc4VFZxS2hoQmFyNGpVaTZzUWN6eE8xS192cEw5QS11Sms",
-      "title": "LAUGFS Gas confirms sufficient LPG supplies",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T05:00:49.990201+05:30"
-    },
-    {
-      "url_hash": "c732c3725225088e",
-      "url": "http://island.lk/oil-inflation-and-rising-living-costs",
-      "title": "Oil, inflation and rising living costs",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-24T05:00:50.001541+05:30"
-    },
-    {
-      "url_hash": "3a867270d6958a97",
-      "url": "http://island.lk/international-human-rights-day-meets-with-near-global-silence",
-      "title": "International Human Rights Day meets with near global silence",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-24T05:00:50.013495+05:30"
-    },
-    {
-      "url_hash": "4a6ff03b81436d2a",
-      "url": "http://island.lk/opportunity-and-a-language-to-share-it-in",
-      "title": "Opportunity, and a language to share it in",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-24T05:00:50.024898+05:30"
-    },
-    {
-      "url_hash": "fc9baaeb02d0cefa",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmVlV2pmbk9UbTV1Znk2RE9CMnEydW1USm9KMTVnaHczS2NEOS0tT2doeHNrX1haNW1CZ3hyeTlZa0FkWFRORkxqd2hoOEpma2hCN29Fa2dkX240RF80S3Nvb1ZOUEVnNEZud2ZhNENpblI1Yjk5S05XV2hnYWZwMVZlTkxBaUNBZE11VERzMnF4LWhETkNLQ0EtUS1oYTF4LVhJZnNyYThiSm8zTEhtdTdZMA",
-      "title": "BlackRock’s chief billionaire Larry Fink enjoys Sri Lanka in private visit",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T06:00:40.734708+05:30"
-    },
-    {
-      "url_hash": "8337105d813014d3",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T06:00:40.744469+05:30"
-    },
-    {
-      "url_hash": "9c14ef61be98ec59",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ0RQX1FDWFVWSmI3ZE5jNEFYdGoyLXFsZ2lqSXNWMUVhZmZDWGo0Rzh1UW5xc3o4eTJKWWFyS21YbnM0RnY1d0h0RC1RTjNZSG02N0tBbnh4UjFLTTU3enQtWkxJNHVXT3N2djFpbWhaY1RrbWVTbjFpRkd3bnFtcHN5UnE1VUk",
-      "title": "U20 Women’s Rugby: Sarasavi Uyana girls champs",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T06:00:40.754191+05:30"
-    },
-    {
-      "url_hash": "a0694dee39179052",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbV93NHR0bGtyVjVyTzdJYkJLLWFUbVJEMVhZU2VzZVAwSVFhYmFoVGc2SHJ0Tms2cExTWl9sQ0RndUNpRUdyTXZhOFoyOElneWRCdFBjaGlGclY2T2FBNjV0cVhoQjJpaXprNEh5enZORVgxeFNkeDVMUFdFQ3U2b2ZmNmZWMHhoTzBOY0I5dEJVTjhaZWw3cTJOcmNOUXlkNjM2eHJuVExyUVVocFNXam5NVTVoVE0tWlRDcGstTW92NE01MUJqdQ",
-      "title": "Alpha Fire seeks shareholder nod for Rs. 260 m share swap to buy HVAC firm Icon Engineering",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T06:00:40.763721+05:30"
-    },
-    {
-      "url_hash": "182ee340c5af40b4",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVFVWWd2RFF2SFEyNlJMekgzSkhWcXJmRU53TWJKLWdfdUwxbElpVDVrVVZwWU5ydzRXRnV1d05ZUkdWNnp4cXBmUlA1SkFNVlFyYk1mOG9pYlJSY1pMTnZ3UDBwd2J0WWdDSDEtbmhnd21SZmp5MWdqaWg3UFpyWXZ6TVVaM3NfWDJiWW54OFBmWFpmcFYxUWxvdzBwVjQ5ZFBOdjNyUDRGSXB2TEFmVE4zTndOUQ",
-      "title": "Industrial Asphalts takeover moves forward after SEC approves share transfer",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T06:00:40.773142+05:30"
-    },
-    {
-      "url_hash": "d6a057943dac43f5",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWItc1hpWVYwNVZfcjR1bGVsNUdoVVdGT1VKdTJ0cW50WUNORlB4SjdSbHN6ZjVFWFk2TTlPUzJNRHRURXpsYm9USnZMYXVhNVBsRGdFdHRaUGI2NEFxaGNEeEZRcFhGSUpKQUpFS3N1dTR0cFNib0tBc3JTQ21oZHJ3",
-      "title": "Lankem buys Lanka Paints for Rs. 825 m",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T06:00:40.782587+05:30"
-    },
-    {
-      "url_hash": "853212cb61ca5ec1",
-      "url": "http://island.lk/ppd-thondamannar-road-opened-after-30-years",
-      "title": "PPD-Thondamannar road opened after 30 years",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-24T06:07:25.556047+05:30",
-      "card_headline": "වසර 30කට පසු පේදුරුතුඩුව තොණ්ඩමන්නාරු මාර්ගයේ බස් ධාවනය යළි ඇරඹෙයි"
-    },
-    {
-      "url_hash": "8b60467112a43a3f",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjl4alFnRkNlQ1MxN0p4Z0dVNnI5VW9ScGlRekhiWUI3YXAtbUlkVUlkQmI1S3pJRENlRl9rU1NPTDNDTmtvR2JqbVNLNHkxRFd1dU92RFljTTRhVGdSaDEzNTEya2JONE9EeDR2MUR1UU16SEdtWTMyTUhlbG5pMUlnOHE5eS0wY3dMWkxGTldMNlJXNTFwYw",
-      "title": "Sri Lanka’s Inflation Climbs to 9.8 Per Cent, Highest Since June 2023",
-      "source_name": "DD News",
-      "seen_at": "2026-12-24T06:07:39.918251+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ උද්ධමනය 9.8% දක්වා ඉහළට: ජුනි 2023යින් පසු ඉහළම අගය"
-    },
-    {
-      "url_hash": "d08df16ac481f3e0",
-      "url": "http://island.lk/npp-went-against-own-committees-advice-in-abolishing-ex-presidents-and-mps-pensions",
-      "title": "NPP went against own committee’s advice in abolishing ex-Presidents’ and MPs’ pensions",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-24T06:07:49.665130+05:30",
-      "card_headline": "හිටපු මන්ත්‍රී විශ්‍රාම වැටුප් කප්පාදුව: කමිටු නිර්දේශ ප්‍රතික්ෂේප කළ බව තේමිය හුරුලු කියයි"
-    },
-    {
-      "url_hash": "d2f9f7e6d6ba38e1",
-      "url": "http://island.lk/western-province-extends-economic-lead-as-nominal-gdp-reaches-rs-32-75-trillion",
-      "title": "Western Province extends economic lead as nominal GDP reaches Rs. 32.75 trillion",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-24T06:08:06.689692+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ දළ දේශීය නිෂ්පාදිතය රුපියල් ට්‍රිලියන 32.75ක් දක්වා ඉහළට"
-    },
-    {
-      "url_hash": "4c1b97913112c5ac",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDR2a3kzWU4tTDNkYmhwWmp4a0txdm1RdEJIampHdWRSZi1MMlhJYnUxS0JZUmJtdHF6SHhXd096UThLekJOTl9sdlZnU3Mza1Q2eWZ0NVg4ZUVmY3BySW1BanRFLXFXOEw5VDRfY1dyS0g3UW50MXVUMmhXTXhSNGRVZElPamhMNl9TYVRjNUFIVHNpeWl6WUFiczBfYjN3RlZSMjExS3NNN0U5Q1E",
-      "title": "AASL issues public apology to Japan over JICA financing ‘trap’ remarks",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T06:08:15.602131+05:30",
-      "card_headline": "ජයිකා මූල්‍ය උගුලක් බවට කළ ප්‍රකාශයට ජපානයෙන් සමාව ඉල්ලයි AASL"
-    },
-    {
-      "url_hash": "1245cf1eb12c78fe",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWEtQZF9DaUJOdGliLXgxdEJ6dHNwRnRRLVFyV0JCVUlkdEEtMTRmaGI4RF8yTkMwWWF1MnluNFpRNGpCam4xdTFoYlJDaWJ5UU9DeTU2Uzl5OFJKSWF5djFUZzQtX3VpaXVjRnVRUlVGRU91Unp1VllId0JsYWxwcFU2bUlGemVYR0JENEZRNmYyZm13MmVHSTBoa3pkdw",
-      "title": "BOC to automate lending in Rs. 1 b digital overhaul",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T06:15:54.687812+05:30"
-    },
-    {
-      "url_hash": "df3a5d8f389091d7",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVJoR2dWT0tYaXFDYTRzcjdVNjFwYXVoR0h5YWxGMnVpMHVVc291bUduS2JvcFJiNzczY2p2c3lHVnF0NVhaNV81V1NlNXpHaTNMOVl2MHJJVXZwWVZldFF6ZnhaeWpWRE51VGFmaEJXWExieGs4SFZ0UDM1SXhhUFBESno4X3FTVUVN",
-      "title": "CFMOTO and ZEEHO expand dealer network to over 50",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T06:15:54.702438+05:30"
-    },
-    {
-      "url_hash": "89ca4a48f7bcf35f",
-      "url": "https://hiru.lk/nH1ga6",
-      "title": "බස්නාහිර, සබරගමුව සහ වයඹ පළාත්වලත් මහනුවර, නුවරඑළිය, ගාල්ල සහ මාතර දිස්ත්‍රික්කවලටත් අද දිනයේ වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-24T06:45:48.364156+05:30"
-    },
-    {
-      "url_hash": "7ba56915c556a54e",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
-      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T06:45:48.378028+05:30"
-    },
-    {
-      "url_hash": "f99aebdee47e2f33",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-      "title": "US-China trade truce extended by six months",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T06:46:09.684431+05:30",
-      "card_headline": "ඇමෙරිකාව සහ චීනය අතර වෙළඳ යුද්ධය තවත් මාස 06කට දීර්ඝ කෙරේ"
-    },
-    {
-      "url_hash": "d206c228185cffd2",
-      "url": "https://hiru.lk/TfxSB9",
-      "title": "සෞදි අරාබිය දෙසට හූතිවරුන් එල්ල කළ ඩ්‍රෝන යානා 4ක් විනාශ කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-24T07:00:53.349676+05:30"
-    },
-    {
-      "url_hash": "cc0773aa7156def7",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVNubm5hdTlFZFIycURycUN5WGVpSGQ4eVdjMHhGb0p6eUpEZVpSdWVnX0Jad21DaDF2enB3RW9iekc5Y1pIWkdPSHJZeGZFN2kyTVVfQmNCLWh3RURQS29YRjA3WjB3MmlLbEdJT3BGS3dGcVo3QS1TbC1DdFJkYWVoVXM",
-      "title": "Sri Lanka Visa Crackdown Disruption After 1,000 Arrests",
-      "source_name": "https://deeparrival.com/",
-      "seen_at": "2026-12-24T07:16:41.592513+05:30",
-      "card_headline": "වීසා බලපත්‍ර නීති කඩකළ විදේශිකයන් 1,000කට වැඩි පිරිසක් අත්අඩංගුවට ගනී"
-    },
-    {
-      "url_hash": "687ce8278af0f2f6",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPamRRbklTbklINVg1OXVJcEFFakFxVXFPM3Z6cVR1bk9JUXNmMTlvaWhUV1dTbWRuU2xwdGhqQzM4anRIT3ZPeGdnNVdsdjBKMWQyYjZDWXJNSXJoWWV5aXFhWmhPUkFybms0TTVoTURKTDRMbTJVVUM2c1VfaTNjcmpFZkgwXzZzelJFUGJsRkdPUXpzTTlUV21oTGNyMUZQNVVseHpidjV3bVFjblZ4ZjYyWHdfQm81YTM1X3JkUVJ4OU5E",
-      "title": "Cabinet approves Central Bank-led committee to drive digital financial services",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T07:16:52.912112+05:30",
-      "card_headline": "ඩිජිටල් මූල්‍ය සේවා නගන්න මහ බැංකු කමිටුවක් කැබිනට් අනුමැතිය ලැබෙයි"
-    },
-    {
-      "url_hash": "34fb3e96fc1e7ef8",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTHRaSUVyS0kyVjRleTZvU3ZibUx3SWNGVHhCaFUtM3BWZTN6djhCNTB6cEMzYm9FSWU0Z0VBejlyRm5fRnY5c1A0Yi1La2hEOHh6NTM1YmxQZTFHTy1zc192eDFnXzMwUldFSGtNa3o3WGtlYl9ZSXFYVk1EQ09DdENTVnpSQm91UEVnU0xaVFRpLVBrc2c0Ul9DVUtRVG16M3hQZGNjR190UjJZMnpBSU1JdTJIU2haMU1ZTmNIUHprNm1URk5XeFllNHZHdw",
-      "title": "XPENG showcases AI and robotics innovations as Evolution Auto represents Sri Lanka at Global Summit",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T07:30:55.711603+05:30"
-    },
-    {
       "url_hash": "199c21e2827f84c3",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa01nWXFud0pYS1JuR2FwRFFIZXA4MnlQMEQ3Z25UMGFQVHBId2FiTFYtd0dIcE1aaW45Z1pnbXRnb2RwRW9xVW10M3FXN2FIM0V5VlRDZlJOOGdLUUs0cVhtVkd0eTR5UzFNdzViZkpTd3Yzai1DRmdjNmR1M0NFbS1seDlYcTZUeERGdlQwcWVEWW14U0FYU0Q3ajR5bnlDc1Z6UFRIRHV2am1qVzNfTUtZMHlQVnFFWEh2Ujk2TV9LcFhyY2FydkxObjlkUS1LUEFaUUZVLThaeGhqZ2hEdGhwNTNNajJFdkk3ZGtQU2JkbXlrQ25R",
       "title": "GoBikes Is Now GoWheelo: Bike and Car Rental Platform Takes Its 700-Dealer Model to Sri Lanka and Bali",
@@ -11038,6 +10820,224 @@
       "title": "Sri Lanka’s Printcare raises Rs700mn in rights issue",
       "source_name": "EconomyNext (Business)",
       "seen_at": "2026-12-31T15:31:05.172738+05:30"
+    },
+    {
+      "url_hash": "ac46b8b6b4b21b87",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xeFlqNjI5ZDhVQWtYcURaYXRyQVhOaWwwZFgxU2ZwRWlJSlhTQVlRWVRxSFlzNzM1QlR6U212TjgzSjhXZno0",
+      "title": "MP D.V. Chanaka’s brother and another remanded",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T21:46:56.850793+05:30"
+    },
+    {
+      "url_hash": "06e43019bac10936",
+      "url": "https://www.newswire.lk/2026/12/31/sri-lanka-to-battle-7-teams-for-final-olympic-cricket-spot",
+      "title": "Sri Lanka to battle 7 teams for final Olympic cricket spot",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T21:46:56.863885+05:30"
+    },
+    {
+      "url_hash": "05f557fdef4b72e9",
+      "url": "http://island.lk/at-least-28-people-dead-as-avalanche-hits-india-administered-kashmir",
+      "title": "At least 28 people dead as avalanche hits India-administered Kashmir",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-31T21:46:56.876514+05:30"
+    },
+    {
+      "url_hash": "8f3b5b7af58fc43a",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOW02b000MXhQbFpxbUlOVXlHWUZjUEl2TGRvS1hYa1RyS2VqNDJHMUZaa2FseDBTdVdNb1gzcmdVdndoRVJIX3N6SURZRjB6YkFKVUdhemp6anpScW9ZeFg4c1hEX0hzd3FpRkhVd1ZxQkNXYkdKUm84c0VnRkpRSllXZW1vOGc4azduQnY2Ull3MFZKZ3EwY1h5T1NYNmNNaXlaTmlJUnh3blBXMHpvYw",
+      "title": "EHang granted air operator certificate for passenger flights in Sri Lanka (EH)",
+      "source_name": "Seeking Alpha",
+      "seen_at": "2026-12-31T21:46:56.889493+05:30"
+    },
+    {
+      "url_hash": "009bc4fd96e7171b",
+      "url": "https://hiru.lk/DmD5Xm",
+      "title": "ගෝලීය සාමය, ආරක්ෂාව සහ සංවර්ධනය වෙනුවෙන් චීනය අඛණ්ඩව කැපවන බව පවසමින් චීන ජනපති සිය නව අවුරුදු සුබපැතුම් පණිවුඩය නිකුත් කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T21:46:56.902296+05:30"
+    },
+    {
+      "url_hash": "a0839a1e3ceb8598",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JRG9MbE90VVE0YTdISXFmZUd3RUNZUVVmNU55ekxUbXFlcVJMSmZfcGVFVDMwX2JQNjNYbVpKZ0RZUWg1d0ZR",
+      "title": "Easter attack suspect seeks court approval to make confidential statement",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T21:46:56.914890+05:30"
+    },
+    {
+      "url_hash": "709aa13b735c36fe",
+      "url": "http://island.lk/sekhukhune-wolvaardt-and-luus-lead-south-africa-to-victory-in-decider-against-india",
+      "title": "Sekhukhune, Wolvaardt and Luus lead South Africa to victory in decider against India",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-31T21:46:56.928301+05:30"
+    },
+    {
+      "url_hash": "eec10c1a4e3d9bde",
+      "url": "https://economynext.com/sri-lanka-removes-50-pct-surcharge-on-vehicle-import-raises-customs-duty-by-10-pct-294300",
+      "title": "Sri Lanka removes 50-pct surcharge on vehicle import, raises customs duty by 10-pct",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T21:46:56.940633+05:30"
+    },
+    {
+      "url_hash": "4586bbef2bbfa92b",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T21:46:56.952906+05:30"
+    },
+    {
+      "url_hash": "ad39adb59e7f2053",
+      "url": "https://hiru.lk/L3sQbc",
+      "title": "2027 පාසල් ලිපිද්‍රව්‍ය වැඩසටහනේ ප්‍රතිලාභීන් අනුමත කිරීම ජනවාරි 20 දක්වාත්, QR කේත මගින් ලිපිද්‍රව්‍ය මිලදී ගැනීම ජනවාරි 31 දක්වාත් දීර්ඝ කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T21:46:56.965200+05:30"
+    },
+    {
+      "url_hash": "3690c1c8d259679f",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdjdlWU15RjN3dy1QRGJqMFRXTHNFSUctS0JRUG9lQWExOFF3dFpoeWFBTnI4aVJUakdZeU5GZG92QWJxV1ltN3Zia21YY2Eya040UmVmbDItMGczbHFNc2QzaVVMbjBTNFM3OHFxSTJmYWVIbHdyejdYYXdRbXBldnM5dDZBRDhhNEp5Z0c3b1Utb1RROXNtYmdEeXlQM1FZeG5SY3htOTFuU28xblFSYzRjNlhZZkN5ejNONGJmcWdvMG5RQ2wxOXR6QzJhbUpn",
+      "title": "MP questions whether Ranjan Jayalal’s resignation reflects JVP–President’s office rift - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-31T21:46:56.977855+05:30"
+    },
+    {
+      "url_hash": "b819008e11c66832",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pZllhZEQ2SXdOemFxWVNSQjdqV3NYOEJKYldaUUlTbmNhWlNGbkk3WVhuTlFJZDNzbzlMamp2cjFJZmNnbkow",
+      "title": "Oil prices up 6% after report that US is weighing new Iran strikes",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T21:46:56.990577+05:30"
+    },
+    {
+      "url_hash": "4ffd562830bda6d0",
+      "url": "https://www.newswire.lk/2026/12/31/deadline-extended-for-2027-school-stationery-programme-approvals-and-purchases",
+      "title": "Deadline extended for 2027 school stationery programme approvals and purchases",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T21:46:57.003394+05:30"
+    },
+    {
+      "url_hash": "d60f6076efbc9b74",
+      "url": "https://economynext.com/sri-lanka-inflation-slows-from-41-month-high-in-december-index-at-record-high-294283",
+      "title": "Sri Lanka inflation slows from 41-month high in December; Index at record high",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T21:46:57.015807+05:30"
+    },
+    {
+      "url_hash": "1db68c6412a9a702",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVG0zRVYxWEY2QTJpZkdPbDFTQzJXbUhFT2ZmTVlBUFRQREZGVVJZa05qUmZGNEwwb2NPazV2ZDB3Q2pwcWVHSVY4N2tTWGc4WktBVjVRS1dUQjhEWkJRczhxLUVRclBZbjNmLWFqOGllRGRiWGxuaUlTMVFaMVZHdGZmbXlMUUhpY0NmeWpmYjVLZEU",
+      "title": "Sri Lanka c;lears EHang’s pilotless air taxis for commercial sightseeing flights",
+      "source_name": "Aerospace Global News",
+      "seen_at": "2026-12-31T21:46:57.028076+05:30"
+    },
+    {
+      "url_hash": "df5e9f4d1fed7395",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T21:46:57.040901+05:30"
+    },
+    {
+      "url_hash": "25bea665978b66e3",
+      "url": "https://hiru.lk/pZN0yR",
+      "title": "2027 කාන්තා 19න් පහළ විස්සයි විස්ස ලෝක කුසලානයට ශ්‍රී ලංකා සංචිතය නම් කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T21:46:57.053592+05:30"
+    },
+    {
+      "url_hash": "dbb20c03f6048ce0",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbzRPTUtrRmtROFI1UExjRGlGTURLWklXRU5Zb1dDUDdfdHhqSnozN1VfRE9uX1ZkMWtsLVNRbnZMVEt2T1gxZWhRbEd4cmhtRjBDYi1ocHhmVkljblJNZlZTQk9lajd3YmliU3RST1pKeURnMEFncnVmS2pjMDRHSGRaUjhRUjVmRk9XTnhJR0hpNTJFZkF1Nw",
+      "title": "Treasury issues circular on expenditure under 2027 Budget",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-31T21:46:57.065818+05:30"
+    },
+    {
+      "url_hash": "6c3fa14a131d6c51",
+      "url": "https://economynext.com/sri-lanka-stocks-gain-on-final-trading-day-end-2026-down-8-17-pct-294236",
+      "title": "Sri Lanka stocks gain on final trading day, end 2026 down 8.17-pct",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T21:46:57.078140+05:30"
+    },
+    {
+      "url_hash": "5354916759703c90",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrSV83NnJfenJ4QXpNajY1eEZ2VHYxNWZXcm9BVHZYM2E4Y2UxRXZEY0hMUzI3N0JSRG5lelpzaHptaTJEOFR2OHFlclBTVFNDSTFFTUpvek1zSm54eW5DM19hMlNyN05hVEFzcGxtWmtSOTdoaS04",
+      "title": "Sri Lanka: Agenda for AKD in 2027",
+      "source_name": "Security Risks Asia",
+      "seen_at": "2026-12-31T21:46:57.090503+05:30"
+    },
+    {
+      "url_hash": "913079b3f593639e",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGh3d1hvY3RKM3o3TFo0U2xYNU5rX2RNWHNsdXJJclZ4aVZ3ZDhpUk1SV3J5eUZJSWNJNGZDMU5uWHFKZmdwWVR2WHBrNEZ6eXo4T01qNURpeDNKLUpyR0lGMUk2ZEI4VDN0MjFGWk1OSXN2WkltV3M0Z01xZ2QzWkswcEg3emNIWjNTcWZRUXpfYXdDQ2RqU20xWDMwdXFtdWNHeTJmSV9tdw",
+      "title": "Construction begins on renewable energy training centre in Sooriyawewa",
+      "source_name": "Newswire",
+      "seen_at": "2026-12-31T21:46:57.106203+05:30"
+    },
+    {
+      "url_hash": "c10c203a7ab9eca8",
+      "url": "https://www.newswire.lk/2026/12/31/sri-lanka-and-india-emphasise-paralympic-sports-ties-in-new-delhi",
+      "title": "Sri Lanka and India emphasise Paralympic sports ties in New Delhi",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T21:46:57.118635+05:30"
+    },
+    {
+      "url_hash": "73600afe9e8827c1",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81Q2hfMllBTnlzQUZuUU80OTlxWlVhSEJPMlhWVldmcTlaTzhPVTlQLXNCVFFxbHZNZ1U5eVh4eVVRQk9ERnVMN01Mbw",
+      "title": "Hamilton Reserve Bank Wins US$370 Million New York Court Summary Judgment Against Sri Lanka",
+      "source_name": "AFP.com",
+      "seen_at": "2026-12-31T21:47:26.341627+05:30",
+      "card_headline": "ශ්‍රී ලංකාවට එරෙහි ඩොලර් මිලියන 370ක නඩුවෙන් Hamilton Reserve Bank ජය ලබයි"
+    },
+    {
+      "url_hash": "2e0674d22bb6f651",
+      "url": "https://www.newswire.lk/2026/12/31/sri-lankas-foreign-reserves-rise-to-us7-3-billion-further-increase-expected",
+      "title": "Sri Lanka’s foreign reserves rise to US$7.3 billion, further increase expected",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T21:49:16.711435+05:30",
+      "card_headline": "ලංකාවේ නිල විදේශ සංචිතය US$ බිලියන 7.3ක් දක්වා ඉහළ ගිය බව CBSL කියයි"
+    },
+    {
+      "url_hash": "f2314cae4095c2b3",
+      "url": "https://www.newswire.lk/2026/12/31/small-vehicle-prices-reduced-from-january-1-following-tax-changes-ali-global",
+      "title": "Small vehicle prices reduced from January 1 following tax changes – Ali Global",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T21:51:00.748968+05:30",
+      "card_headline": "බදු සංශෝධනයෙන් කුඩා වාහන මිල රුපියල් ලක්ෂ 2 සිට 4 දක්වා පහළට"
+    },
+    {
+      "url_hash": "44d9ffd4b2633e61",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HUWJHWl95d3N5QWxNT1RjaE9qQ3VzR0FTS3VoeGltQjE5WWQtS1ZWaTAzS3kzME94X0x5Z1VGNHZFY0Z1ZkVz",
+      "title": "Litro to distribute 300,000 domestic gas cylinders over next three days",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T21:51:22.083989+05:30",
+      "card_headline": "ඉදිරි දින 3කදී ගෘහස්ථ ගෑස් සිලින්ඩර ලක්ෂ 3ක් බෙදාහැරීමට Litro සූදානම්"
+    },
+    {
+      "url_hash": "0adb75f12e1a0c3a",
+      "url": "https://hiru.lk/3F0f9J",
+      "title": "මේ වසරේ දී මත් උවදුර ගිලගත් යෞවනය -  වයස 21ට අඩු 13,590ක් අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T21:51:47.425381+05:30",
+      "card_headline": "මත්ද්‍රව්‍ය වැරදි සම්බන්ධයෙන් වයස 21ට අඩු 13,590ක් මේ වසරේදී අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "b48f3ed7528358db",
+      "url": "https://economynext.com/dont-chase-quick-money-sri-lanka-regulator-warns-294304",
+      "title": "‘Don’t chase quick money’ Sri Lanka regulator warns",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T21:52:02.347689+05:30",
+      "card_headline": "ඉගැන්වීමක් කළ SEC අනතුරු අඟවයි: ඉකුත් වසරේ වංචාවලින් පාඩම් ඉගෙන ගන්න"
+    },
+    {
+      "url_hash": "69226be59e236101",
+      "url": "https://economynext.com/sri-lankas-singer-buys-browns-developments-for-rs4-29bn-securing-head-office-property-294268",
+      "title": "Sri Lanka’s Singer buys Browns Developments for Rs4.29bn, securing head office property",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T21:52:15.009350+05:30",
+      "card_headline": "ප්‍රධාන කාර්යාලය සුරකිමින් Singer සමාගම බ්‍රවුන්ස් ඩිෙලොප්මන්ට්ස් කෝටි 429 කට මිලදී ගනියයි"
+    },
+    {
+      "url_hash": "2e1d5bd27bfe0d72",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T21:52:27.214435+05:30",
+      "card_headline": "නව ප්‍රහාරවලට සූදානම් යැයි ඉරානය කියයි: එක්සත් ජනපද ප්‍රහාර ගැන ට්‍රම්ප් සලකා බලයි"
     }
   ]
 }
