@@ -1136,15 +1136,13 @@
       "text_message_id": 3485
     },
     "f8e835e6": {
+      "draft_id": "f8e835e6",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122122005399558064",
       "title": "No tsunami threat to Sri Lanka following 6.8 magnitude earthquake off Indonesia",
       "summary": "By Newswire Editorial The Disaster Management Centre (DMC) says there is no tsunami threat to Sri Lanka following a magnitude Continue Reading The post No tsunami threat to Sri Lanka following 6.8 magnitude earthquake off Indonesia appeared first on Newswire .",
       "source_name": "NewsWire (Local)",
       "category": "weather",
-      "color_preset": "breaking",
-      "card_headline": "ඉන්දුනීසියානු භූ කම්පනයෙන් ශ්‍රී ලංකාවට **සුනාමි අවදානමක් නැතැයි** DMC තහවුරු කරයි",
-      "facebook_post": "ඉන්දුනීසියාවේ ජාවා දූපත්වලට දකුණින් පිහිටි ඉන්දියානු සාගර ප්‍රදේශයේ හටගත් රිච්ටර් පරිමාණයේ 6.8ක ප්‍රබල භූ කම්පනයක් හේතුවෙන් ශ්‍රී ලංකාවට සුනාමි අවදානමක් නොමැති බව ආපදා කළමනාකරණ මධ්‍යස්ථානය (DMC) නිල වශයෙන් තහවුරු කර තිබේ. අද (31) උදෑසන සිදුවූ මෙම භූ කම්පනයත් සමඟ නිකුත් කෙරුණු ථමික සුනාමි අනතුරු ඇඟවීමේ නිවේදනය පසුව ඉවත් කරගත් බව එම මධ්‍යස්ථානයේ අධ්‍යක්ෂ ප්‍රදීප් කොඩිප්පිලි මහතා පැවසීය.\n\nකිලෝමීටර් 10ක ගැඹුරකදී සිදුවූ මෙම කම්පනය මුල් අදියරේදී සුනාමි අවදානමක් ඇති විය හැකි බවට ඇඟවුම් කළද, කාලගුණ විද්‍යා දෙපාර්තමේන්තුව සහ ජාත්‍යන්තර සුනාමි තොරතුරු මධ්‍යස්ථාන සමඟ සිදුකළ පරීක්ෂාවලින් පසු ශ්‍රී ලංකාවට කිසිදු බලපෑමක් නොවන බව තහවුරු වී ඇත. ජනතාව අනියම් බීතියකට පත් නොවන ලෙස DMC බලධාරීන් දැඩිව ඉල්සා සිටී.",
-      "caption": "ඉන්දුනීසියාවේ ජාවා දූපත්වලට දකුණින් පිහිටි ඉන්දියානු සාගර ප්‍රදේශයේ හටගත් රිච්ටර් පරිමාණයේ 6.8ක ප්‍රබල භූ කම්පනයක් හේතුවෙන් ශ්‍රී ලංකාවට සුනාමි අවදානමක් නොමැති බව ආපදා කළමනාකරණ මධ්‍යස්ථානය (DMC) නිල වශයෙන් තහවුරු කර තිබේ. අද (31) උදෑසන සිදුවූ මෙම භූ කම්පනයත් සමඟ නිකුත් කෙරුණු ථමික සුනාමි අනතුරු ඇඟවීමේ නිවේදනය පසුව ඉවත් කරගත් බව එම මධ්‍යස්ථානයේ අධ්‍යක්ෂ ප්‍රදීප් කොඩිප්පිලි මහතා පැවසීය.\n\nකිලෝමීටර් 10ක ගැඹුරකදී සිදුවූ මෙම කම්පනය මුල් අදියරේදී සුනාමි අවදානමක් ඇති විය හැකි බවට ඇඟවුම් කළද, කාලගුණ විද්‍යා දෙපාර්තමේන්තුව සහ ජාත්‍යන්තර සුනාමි තොරතුරු මධ්‍යස්ථාන සමඟ සිදුකළ පරීක්ෂාවලින් පසු ශ්‍රී ලංකාවට කිසිදු බලපෑමක් නොවන බව තහවුරු වී ඇත. ජනතාව අනියම් බීතියකට පත් නොවන ලෙස DMC බලධාරීන් දැඩිව ඉල්සා සිටී.\n\n#TsunamiAlert #DMC #SriLankaWeather #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://www.newswire.lk/wp-content/uploads/2026/12/Earthquake-Indonesia.jpg",
         "https://pixabay.com/get/gba301125eeeae6422a24e347414d6e5af68ecccfff236267afa080bc073986c14fab1322fb303f3af03139fbe21881974dfc27e0e075fc13e73339ac8f1ada3f_1280.jpg",
@@ -1152,15 +1150,7 @@
       ],
       "person_query": "Pradeep Kodippili",
       "topic_query": "Disaster Management Centre Sri Lanka",
-      "unsplash_query": "ocean waves stormy sea",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "f8e835e6",
-      "created_at": "2026-12-31T08:46:10.549321+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 3486,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDZ5rNcj8NOqOA7MrjgEMSrQ0lMURQwACNhNrG6jnsVUXWK1zBz0FSQEAAwIAA3cAAz0E",
-      "text_message_id": 3487
+      "unsplash_query": "ocean waves stormy sea"
     },
     "26dc5038": {
       "draft_id": "26dc5038",
