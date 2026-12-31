@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b50e9b187710b3b3",
-      "url": "https://www.newswire.lk/2026/12/23/caa-seizes-over-80-tonnes-of-unfit-rice-and-lentils-in-peliyagoda",
-      "title": "CAA seizes over 80 tonnes of unfit rice and lentils in Peliyagoda",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T19:34:21.834519+05:30",
-      "card_headline": "පෑලියගොඩ ගබඩාවක් වටලා අපවිත්‍ර ධාන්‍ය ටොන් 80ක් CAA භාරයට"
-    },
-    {
-      "url_hash": "659779d77ebe0346",
-      "url": "https://hiru.lk/0T82r3",
-      "title": "නත්තල සහ 2027 නව වසර උදාව නිමිත්තෙන් කොළඹ නගරයේ සහ ගාලු මුවදොර අවට විශේෂ රථවාහන සැලැස්මක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T19:34:40.981838+05:30",
-      "card_headline": "නත්තල සහ නව වසර වෙනුවෙන් කොළඹ විශේෂ රථවාහන සැලැස්මක් ක්‍රියාත්මකයි"
-    },
-    {
       "url_hash": "56c29a057e8d5cfd",
       "url": "https://www.newswire.lk/2026/12/23/laugfs-gas-says-supplies-secured-until-end-of-january-2027",
       "title": "Laugfs Gas says supplies secured until end of January 2027",
@@ -11025,6 +11009,21 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-31T11:31:04.489294+05:30",
       "card_headline": "බොරැල්ල ප්‍රදේශයේදී ICE මත්ද්‍රව්‍ය ග්‍රෑම් 251ක් සමඟ සැකකරුවෙකු අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "70eb0966e48a656e",
+      "url": "https://hiru.lk/6M8svT",
+      "title": "BTS සංගීත කණ්ඩායමෙන් දැවැන්ත වාර්තාවක් – රටවල් රැසක පැවැත්වූ ප්‍රසංග 77කට මිලියන 4.83ක රසික පිරිසක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T11:45:52.222552+05:30"
+    },
+    {
+      "url_hash": "de8c3468858ba02f",
+      "url": "http://island.lk/navy-seizes-02-indian-fishing-trawlers-with-16-indian-fishermen-for-illegal-fishing-in-sri-lankan-waters-off-delft-island",
+      "title": "Navy seize two Indian fishing trawlers with 16 Indian fishermen for illegal fishing in Sri Lankan waters off Delft Island",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-31T11:46:14.135462+05:30",
+      "card_headline": "ළමා ආරක්ෂණ චෝදනා මත Snapchat සමාගම ඩොලර් මිලියන 500ක දැවැන්ත වන්දි ගෙවීමට එකඟ වෙයි"
     }
   ]
 }
