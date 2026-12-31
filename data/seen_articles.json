@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "fefb12ce81e2a9ae",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3VZTlF2NDRMTW0ydlc0VmNBNkZUcjUzTElqZUFNZmtWc0pRXy0ta2JHZXJDTlRJcU02WGJWMmFEaWJyaG95c0dSTzIwdHVDcFB4eUEyemRCbC1wb09wc2dWd1dPazdoQzVSWXozYWc0ZnFOWTh3UWhLRlJ2clRjME9vZWlsaTdTeXFBZWZPeHhIYldRdzIzMURScw",
-      "title": "Historic Clifford Cup knock-out rugby to kick off on 27 Dec.",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-23T17:56:44.986526+05:30"
-    },
-    {
-      "url_hash": "260e26ce092f0634",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMTJscTFONGJkRmtxdG1VaDE4UFdPVWNwSTh6UzVjb3ZoYzgzT1VMX1pQR2doS1ZMbzVLTlRQR2lxTHpqdW9aaGN1STk1dHg1U1UzYnNjMUV0ZmYzWEtYb1J0VTU4YWRFS19xSnV2bS1vUjRvNDJUV2tFWEFpMEJ4S2hhWk94ZW5wN011TC1RNXJueVp5cHF1S0k3czQ1SWpsWHZjNDNEQlpYcnU4Um1hYmxBMHBZdG8",
-      "title": "From Grassroot Forums to the Parliament: Dialogue carries community concerns forward in Sri Lanka",
-      "source_name": "UNESCO",
-      "seen_at": "2026-12-23T17:56:45.000365+05:30"
-    },
-    {
-      "url_hash": "5df9d61c4aea2b75",
-      "url": "https://www.cricinfo.com/ci/content/story/1568108.html",
-      "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-23T17:56:45.014119+05:30"
-    },
-    {
-      "url_hash": "b59deb6a086bca53",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-23T17:56:45.027934+05:30"
-    },
-    {
       "url_hash": "2ac904e76cd17af2",
       "url": "https://hiru.lk/9HWtcq",
       "title": "ශ්‍රී ලංකා සහ එංගලන්ත වේල්ස නීතිඥ සංගම් අතර හමුවක්",
@@ -11018,6 +10990,35 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-31T07:01:14.029813+05:30",
       "card_headline": "නැගෙනහිර සහ ඌවට විටින් විට වැසි, මාතලේ හා පොළොන්නරුවටත් වැසි වැටෙන බවට කාලගුණයෙන් නිවේදනයක්"
+    },
+    {
+      "url_hash": "3242990a0400a588",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yWE5ES25hMzVGZTNxcGtjY093RTFRV1VtR2hMd0dMWGZNRW4wS20xMUJBSjJZaG9BZ04tMGluMV9jQWpidDBhSjlfWEc",
+      "title": "The ‘m-ticketing’ and ‘m-couponing’ potential in Sri Lanka",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-31T07:15:47.941314+05:30"
+    },
+    {
+      "url_hash": "10778a3bd4ad812d",
+      "url": "https://hiru.lk/d4JHNG",
+      "title": "බෝට්ටු අනතුරකින් බ්‍රසීල පාපන්දු ක්‍රීඩකයෙකු සහ ඔහුගේ පුතු ජීවිතක්ෂයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T07:15:47.955190+05:30"
+    },
+    {
+      "url_hash": "22e05005a63f266c",
+      "url": "https://hiru.lk/tfAzX8",
+      "title": "ලෝක වෙළෙඳපොළේ බොරතෙල් මිල පහළට බ්‍රෙන්ට් වර්ගයේ බොරතෙල් බැරලයක මිල අමෙරිකානු ඩොලර් 85.30 WTI වර්ගයේ බොරතෙල් බැරලයක මිල ද අමෙරිකානු ඩොලර් 77.24",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T07:15:47.969071+05:30"
+    },
+    {
+      "url_hash": "eaaaebb13e0336fc",
+      "url": "https://hiru.lk/cN104D",
+      "title": "සංචාරක සේවා සපයන්නන්ට සුරාබදු බලපත්‍ර ලබාගැනීමට අමතර මාසයක සහන කාලයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T07:16:07.259190+05:30",
+      "card_headline": "සංචාරක සේවා සපයන්නන්ට සුරාබදු බලපත්‍ර ලබාගැනීමට අමතර මාසයක සහන කාලයක් ලබාදේ"
     }
   ]
 }
