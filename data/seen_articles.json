@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "945fc4c368e0c2a4",
-      "url": "https://www.newswire.lk/2026/12/23/safety-study-warns-anthropic-may-struggle-to-control-rogue-ai-agents",
-      "title": "Safety study warns Anthropic may struggle to control rogue AI agents",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T20:02:19.859428+05:30",
-      "card_headline": "Anthropic සමාගමේ AI පද්ධතිවල පාලනය ගිලිහීයාමේ අවදානමක් ඇති බවට අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "8b0233fe1116af62",
-      "url": "https://www.newswire.lk/2026/12/23/pm-launches-housing-project-as-159-ditwah-hit-families-get-deeds-in-kegalle",
-      "title": "PM launches housing project as 159 Ditwah hit families get deeds in Kegalle",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T20:17:01.989885+05:30",
-      "card_headline": "Ditwah කුණාටුවෙන් අවතැන් පවුල් 159කට ඉඩම් ඔප්පු සහ නිවාස ආධාර පිරිනැමේ"
-    },
-    {
       "url_hash": "4b44870a09e2f09f",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -11024,6 +11008,22 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-31T12:01:21.674815+05:30",
       "card_headline": "මහ බැංකුව 2027 වසර සඳහා පොලී අනුපාත 12.67%ක් දක්වා ඉහළ දමයි"
+    },
+    {
+      "url_hash": "6062e1390be7919e",
+      "url": "https://hiru.lk/TZJbj1",
+      "title": "ගලෙන්බිඳුණුවැව- මහ රඹෑව වැවේ අසාධ්‍ය තත්ත්වයේ සිටි වන අලියෙකු බේරා ගැනීමට විශේෂ මෙහෙයුමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T12:16:07.157412+05:30",
+      "card_headline": "මහ රඹෑව වැවෙහි අසාධ්‍ය තත්ත්වයේ සිටි වන අලියෙකු බේරා ගැනීමට විශේෂ මෙහෙයුමක්"
+    },
+    {
+      "url_hash": "4bd3a86be514a66c",
+      "url": "https://www.newswire.lk/2026/12/31/water-bills-in-2027-nwsdb-announces-key-decision",
+      "title": "Water bills in 2027: NWSDB announces key decision",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T12:16:21.390928+05:30",
+      "card_headline": "ජල ගාස්තු ඉහළ දැමීම 2027 මුල් මාස 6ට තාවකාලිකව අත්හිටුවයි"
     }
   ]
 }
