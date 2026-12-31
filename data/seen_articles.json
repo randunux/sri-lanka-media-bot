@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2ac904e76cd17af2",
-      "url": "https://hiru.lk/9HWtcq",
-      "title": "ශ්‍රී ලංකා සහ එංගලන්ත වේල්ස නීතිඥ සංගම් අතර හමුවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T17:56:45.041596+05:30"
-    },
-    {
-      "url_hash": "ec0d84f4f33f1d91",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5NcDdfSmQ1cUJ0M19oeEdyYTZNZkhmZE5hSnRNY2x5Mks3c3FKQkxBaXJQeHFzMUp1WTk2SEx5ZFNSQ1ZremZn",
-      "title": "Sajith raises concerns over Sri Lanka’s tusker population",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-23T17:56:45.055943+05:30"
-    },
-    {
-      "url_hash": "e7c162797ea259ce",
-      "url": "https://www.newswire.lk/2026/12/23/sri-lanka-set-for-rare-supermoon-tonight",
-      "title": "Sri Lanka set for rare Supermoon tonight",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T17:56:45.069667+05:30"
-    },
-    {
       "url_hash": "bf0c644bf7e1433c",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OM20zSS14bk9WUnZ1aVh2RUczLUk4SF9wMXJsajJwSEYycjZDU2JaMURZd2dVUkEyb2VyMVh4amV0V3h5RVhPYXN4cmQ",
       "title": "Business",
@@ -11019,6 +10998,27 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-31T07:16:07.259190+05:30",
       "card_headline": "සංචාරක සේවා සපයන්නන්ට සුරාබදු බලපත්‍ර ලබාගැනීමට අමතර මාසයක සහන කාලයක් ලබාදේ"
+    },
+    {
+      "url_hash": "79f43cea8ff2f4a7",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakVaVXI0UHhlVzlEaXFsamNxZzljRHEtS1lLM1AtZEpqN2xwYmNHSGV6TDE4SF9qSDBIblkwQXBCZHBCb1A0VkkwcU96TjlrZzY3QmZieHNNY1hhUXFEWGo0cVN0MnQ4MzNtUjFPZzBRLUJWRzU5S1FocVhtWk92LWd5Tmd0VFVEREszeEJrRVZzM3FlZHhJQ0hB",
+      "title": "Sports Diary for this week - December 31-January 7",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2026-12-31T07:30:48.048979+05:30"
+    },
+    {
+      "url_hash": "4ebad33480a484dc",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV1dhTzFhWmhWdUUyY3VodUdQclVFcExNS0JMMnpDOHV2V1g0UXJqNDBIRXhXNXRXdVI4bkEwYWh0alV1VXNjbVJEcllCbUt5OEs5YjVoc3RBaHM0a3Fvazd0SkIxelRCeDRUb1c1RlpZWG5xMHlOS1RadHBKTmVKd0pDSUlIVDQ0VEoxcXRRZmk",
+      "title": "Ditching Hasaranga, Theekshana: A sign of the times?",
+      "source_name": "Daily FT",
+      "seen_at": "2026-12-31T07:30:48.063027+05:30"
+    },
+    {
+      "url_hash": "5df9d61c4aea2b75",
+      "url": "https://www.cricinfo.com/ci/content/story/1568108.html",
+      "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2026-12-31T07:30:48.076408+05:30"
     }
   ]
 }
