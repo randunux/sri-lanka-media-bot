@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "56c29a057e8d5cfd",
-      "url": "https://www.newswire.lk/2026/12/23/laugfs-gas-says-supplies-secured-until-end-of-january-2027",
-      "title": "Laugfs Gas says supplies secured until end of January 2027",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T19:35:01.086213+05:30",
-      "card_headline": "ජනවාරි අග දක්වා ගෑස් සැපයුම සුරක්ෂිතයි — Laugfs Gas සමාගමෙන් ප්‍රකාශයක්"
-    },
-    {
-      "url_hash": "876a93a5091ad0e8",
-      "url": "https://hiru.lk/MzYJm5",
-      "title": "ගෑස් හිඟයක් නැහැ - ලාෆ්ස් ගෑස් සමාගමෙන් නිවේදනයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T19:45:56.303127+05:30"
-    },
-    {
       "url_hash": "945fc4c368e0c2a4",
       "url": "https://www.newswire.lk/2026/12/23/safety-study-warns-anthropic-may-struggle-to-control-rogue-ai-agents",
       "title": "Safety study warns Anthropic may struggle to control rogue AI agents",
@@ -11024,6 +11009,21 @@
       "source_name": "The Island (Local)",
       "seen_at": "2026-12-31T11:46:14.135462+05:30",
       "card_headline": "ළමා ආරක්ෂණ චෝදනා මත Snapchat සමාගම ඩොලර් මිලියන 500ක දැවැන්ත වන්දි ගෙවීමට එකඟ වෙයි"
+    },
+    {
+      "url_hash": "9f56977c62e3399d",
+      "url": "https://hiru.lk/6zrBBh",
+      "title": "ඓතිහාසික මිනිපේ සෙල්ලිපිය සංචාරක නෙතින් සැඟවෙයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T12:01:06.739807+05:30"
+    },
+    {
+      "url_hash": "9affd4df97a752b0",
+      "url": "https://hiru.lk/2kq7mW",
+      "title": "ශ්‍රී ලංකා මහ බැංකුව 2027 වසර සඳහා නෛතික සහ වෙළෙඳපොළ පොලී අනුපාත 12.67% දක්වා ඉහළ දමයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T12:01:21.674815+05:30",
+      "card_headline": "මහ බැංකුව 2027 වසර සඳහා පොලී අනුපාත 12.67%ක් දක්වා ඉහළ දමයි"
     }
   ]
 }
