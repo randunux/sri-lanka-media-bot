@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "6c0cb2ac0552c223",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHFrVFJaYXBZVGo2MTRJcVVHMFJINllpNjFPUkM0SUF2OU51TWVYU3lXS0FIUHRjdjdlUGpZNzR5Ri1obWUxWU8ybEJDczhTT1VuMkQ1UTVIdzNHMS1pQVBlYkNqM0U0OGFJNG51Z0ZaVjJ0N0tUS01aLXQtaV96a3VTWERlT3FPdExHM0QwXzFoYVRTNmZwN0tmY3pROVdQcmJ3ZDJ5T1BHUFB0TFpKSlN1OVN4RW5WVXc",
-      "title": "China’s Shenyang Mint firm wins € 6.4 m contract to supply 425 m coins",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-23T18:51:32.248061+05:30"
-    },
-    {
-      "url_hash": "f89600c0f5bae9cf",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXo0Mjl5TEg4N0dRbE13X2JvN014TTZqN19WYzVDVWhzSWFnWG1tRDlaRk54SWQtSUN4dG1DajUzQW80UGwwSHNHc240TzVkanJwR3dhUVdtU3Rhd0M1NHlicVBQSjNMN1BSTEo4dXFPdkcwc0FsX0FwWGZHdmdsVnVKR0V6WWlLRE53ZXg0dVJnTzhWOUJqVlZQUDlfdw",
-      "title": "Sri Lanka stock market closed on December 23",
-      "source_name": "marketscreener.com",
-      "seen_at": "2026-12-23T18:51:32.263398+05:30"
-    },
-    {
-      "url_hash": "3188931fe8ce3df8",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZnlEOFp0eWN6UTlnR3RGOHZNNkg4akxJM3pKNmZjMHdUYUJUMU9hRU1MVENUWXpsaWNaMGZaOXg2Y0FLaklZNGs2TmhyYUxxX0Q5NzdyQXpBelV5VzFjMW9YYkdrVEo0ZWFKMkNlRnBrT043NkpoNjNwQUtIdmFPUFVhcWVCZTQ3RFZSVlBWbzJJUXNkWHVfSGJiNkFvRk5yOXlN",
-      "title": "Russel’s Mind Vitalize Tea shines at SIAL Paris 2026",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-23T18:51:32.278008+05:30"
-    },
-    {
-      "url_hash": "003894e7fe2c604a",
-      "url": "https://www.newswire.lk/2026/12/23/police-raid-uncovers-421-forged-seals-and-fake-ids-in-negombo",
-      "title": "Police raid uncovers 421 forged seals and fake IDs in Negombo",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T19:01:44.770793+05:30",
-      "card_headline": "මීගමුවේ කූට ලේඛන ජාලයක් වටලයි: ව්‍යාජ නිල මුද්‍රා 421ක් පොලිස් භාරයට"
-    },
-    {
       "url_hash": "be80d275aa2cb992",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3YmRqLVZPaU05a2c5R2ctN21YTXJoNWZIOWhBYVZLUkFrR0hKMHBSNUtRVW45QTZJRWs0",
       "title": "India-Sri Lanka 'Ram Setu' Plan Revived: 30-Km Bridge in Focus",
@@ -11024,6 +10995,36 @@
       "source_name": "BBC World News",
       "seen_at": "2026-12-31T10:50:46.087059+05:30",
       "card_headline": "ඇමරිකාවෙන් චීන මෝටර් රථ සම්පූර්ණයෙන් තහනම්: නව නීතියක් 2042 දක්වා බලාත්මකයි"
+    },
+    {
+      "url_hash": "e6d53093c12b6286",
+      "url": "https://hiru.lk/hK394B",
+      "title": "වසර 137ක ඉතිහාසයේ පළමු වරට කැලිෆෝනියාවේ Rose Parade කල් දැමේ",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T11:00:49.434164+05:30"
+    },
+    {
+      "url_hash": "c2fed1e433dbe293",
+      "url": "https://hiru.lk/w1DHcf",
+      "title": "රාජසන්තක ලොරියක් විකිණූ  මහාධිකරණ සේවකයෙකු අල්ලයි",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T11:00:49.451720+05:30"
+    },
+    {
+      "url_hash": "62f95534787ca89b",
+      "url": "https://www.newswire.lk/2026/12/31/retired-police-sergeant-and-wife-abducted-and-murdered-in-medawachchiya",
+      "title": "Retired Police Sergeant and wife abducted and murdered in Medawachchiya",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T11:05:55.590312+05:30",
+      "card_headline": "මැදවච්චියේදී පැහැරගත් විශ්‍රාමික පොලිස් සැරයන් සහ බිරිඳ ඝාතනය කර වැව් ඉවුරට දමයි"
+    },
+    {
+      "url_hash": "210b2035260b6335",
+      "url": "https://hiru.lk/Sg2qn9",
+      "title": "හෝමාගම නිවසකින්  මත්ද්‍රව්‍ය කිලෝ 189ක් සොයාගනී - සැකකරුවෙකු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T11:06:10.284918+05:30",
+      "card_headline": "හෝමාගම නිවසක තිබී මත්ද්‍රව්‍ය කිලෝ 189ක් සොයාගනී: සැකකරු පොලිස් භාරයට"
     }
   ]
 }
