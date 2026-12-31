@@ -1163,15 +1163,13 @@
       "text_message_id": 3487
     },
     "26dc5038": {
+      "draft_id": "26dc5038",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122122005315558064",
       "title": "Showery conditions in Sri Lanka expected to ease from tomorrow",
       "summary": "By Newswire Editorial The Department of Meteorology says the prevailing showery conditions over Sri Lanka are expected to ease to Continue Reading The post Showery conditions in Sri Lanka expected to ease from tomorrow appeared first on Newswire .",
       "source_name": "NewsWire (Local)",
       "category": "weather",
-      "color_preset": "default",
-      "card_headline": "දිවයින පුරා පවතින වැසි සහිත කාලගුණය **හෙට සිට අඩුවන බවට** කාලගුණයෙන් අනාවැකියක්",
-      "facebook_post": "දිවයින පුරා මේ දිනවල පවතින වැසි සහ ගිගුරුම් සහිත කාලගුණ තත්ත්වය ජනවාරි මස 01 සහ 02 යන දිනවල සිට යම් මට්ටමකින් අඩුවනු ඇති බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි. කෙසේ වෙතත්, අද දිනයේදී ද නැගෙනහිර සහ ඌව පළාත්වලත් මාතලේ, නුවරඑළිය සහ පොළොන්නරුව දිස්ත්‍රික්කවලත් විටින් විට වැසි හෝ ගිගුරුම් සහිත වැසි ඇති විය හැකි බව එම දෙපාර්තමේන්තුව සඳහන් කරයි.\n\nමීට අමතරව, බස්නාහිර සහ සබරගමුව පළාත්වල මෙන්ම ගාල්ල සහ මාතර දිස්ත්‍රික්කවල ද දහවල් 1.00න් පමණ පසු ස්ථාන ස්වල්පයක වැසි හෝ ගිගුරුම් සහිත වැසි අපේක්ෂා කෙරේ. සබරගමුව, මධ්‍යම සහ ඌව පළාත්වල උදෑසන කාලයේදී මීදුම් සහිත තත්ත්වයක් පැවතිය හැකි අතර, ගිගුරුම් සහිත වැසි සමඟ ඇතිවිය හැකි තාවකාලික තද සුළං සහ අකුණු මඟින් සිදුවිය හැකි අවම හානි සඳහා අවශ්‍ය පියවර ගන්නා ලෙස මහජනතාවගෙන් ඉල්ලා සිටියි.",
-      "caption": "දිවයින පුරා මේ දිනවල පවතින වැසි සහ ගිගුරුම් සහිත කාලගුණ තත්ත්වය ජනවාරි මස 01 සහ 02 යන දිනවල සිට යම් මට්ටමකින් අඩුවනු ඇති බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි. කෙසේ වෙතත්, අද දිනයේදී ද නැගෙනහිර සහ ඌව පළාත්වලත් මාතලේ, නුවරඑළිය සහ පොළොන්නරුව දිස්ත්‍රික්කවලත් විටින් විට වැසි හෝ ගිගුරුම් සහිත වැසි ඇති විය හැකි බව එම දෙපාර්තමේන්තුව සඳහන් කරයි.\n\nමීට අමතරව, බස්නාහිර සහ සබරගමුව පළාත්වල මෙන්ම ගාල්ල සහ මාතර දිස්ත්‍රික්කවල ද දහවල් 1.00න් පමණ පසු ස්ථාන ස්වල්පයක වැසි හෝ ගිගුරුම් සහිත වැසි අපේක්ෂා කෙරේ. සබරගමුව, මධ්‍යම සහ ඌව පළාත්වල උදෑසන කාලයේදී මීදුම් සහිත තත්ත්වයක් පැවතිය හැකි අතර, ගිගුරුම් සහිත වැසි සමඟ ඇතිවිය හැකි තාවකාලික තද සුළං සහ අකුණු මඟින් සිදුවිය හැකි අවම හානි සඳහා අවශ්‍ය පියවර ගන්නා ලෙස මහජනතාවගෙන් ඉල්ලා සිටියි.\n\n#SriLankaWeather #MetDepartmentLK #RainUpdate #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://www.newswire.lk/wp-content/uploads/2026/12/Weather-rain-1.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Kaani_2026-12-10_0833Z.jpg/1280px-Kaani_2026-12-10_0833Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1179,15 +1177,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka weather forecast",
-      "unsplash_query": "sri lanka rain monsoon",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "26dc5038",
-      "created_at": "2026-12-31T08:46:27.387003+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 3488,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDaBrNckMmGzBhiKSptdrEx2rlMDU2AACNxNrG6jnsVXc5vrCdY8UdgEAAwIAA3cAAz0E",
-      "text_message_id": 3489
+      "unsplash_query": "sri lanka rain monsoon"
     },
     "2ea353a6": {
       "draft_id": "2ea353a6",
