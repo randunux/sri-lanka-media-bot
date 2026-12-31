@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "853506a8c7b89ca8",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjR2WnctTjAtZ3RaXzdEZ2Yyend2a1cwRjZzRlBwMmxSRUVfRjZKWGI4c054WEZfME9DZF9KWUw2MGpKNThvTF8tRnpRUWJJdkk3RDJZSDV3aG9mcmM3SnA5c2F1UkprMmR0N1pXS2lIV0ZLT2tWcTlLbHNKWmhmSDk4aS1HeWtOUGlHenVvSjFtanBnWnExczk4TVdmYldyTng5RjNLZEFHYXhDUlE",
-      "title": "2026 A/L exam certificates to be issued exclusively through online system",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-24T12:15:52.543404+05:30"
-    },
-    {
-      "url_hash": "23c10e9a50701ab3",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40aTZ6Y1VQZTJuOGh0OTF6bmhiZGh5SER6aW9icHZkVGY4M2JkT255QmxoQUtqa3IxS1cwOWFkbC12WlFrZDUw",
-      "title": "Root, Robinson make it rare double for England in ICC men’s test player rankings",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T12:15:52.559679+05:30"
-    },
-    {
-      "url_hash": "33451b47e76bbe2a",
-      "url": "https://www.newswire.lk/2026/12/24/passenger-films-suspected-luggage-thief-aboard-vietnam-bound-flight",
-      "title": "Passenger films suspected luggage thief aboard Vietnam-bound flight",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T12:15:52.575575+05:30"
-    },
-    {
-      "url_hash": "78f27e92aa3dbdd9",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzZhT29uRzhmNS1hWWNicDlQSlhlUFdvaG1XZkw4d1pEMFVHZ3VoeFNFTVJZNC02d2hxSTNvYkJ0Q1NGVDZnUXY5cmhfQUZsMVFlcHhFeFByVkJlaVlPMVlGT2Z1OVYxN0IxUExwZjBITkd1VzgyUzU3WEVWVjVhREVOREVwbFFSekh5ZzBMOU5OQmhDTDczWFl3VWdBQ1NsRVlqaWlrcDNiQkVvbnpka3dRTmJnZF8yR1E",
-      "title": "Sri Lanka and Nepal deepen ties with strategic business partnership | Daily FT - newspaper",
-      "source_name": "Magzter",
-      "seen_at": "2026-12-24T12:15:52.591050+05:30"
-    },
-    {
-      "url_hash": "f478b6ddd6c4b83d",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T12:15:52.606862+05:30"
-    },
-    {
       "url_hash": "3a4afad474551b9b",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUFiODltSGJqSkRYVXpNNmRVTUQxWUdkUmt0cl9ydVN6WTFENzdEck9pZmkyRURodUhKa19heE1qa1ZoYVdDckJ5RnlBb3hOd3M2LWwwdU0yUVotak5JaDVDTWhXLVczcFppT0FlcXlLWWs2ODlORi16ZXF4Mk8tMDZ1cTYxa29KcDBKMXJrbnFGNHRJTjI4ZEh4bkQ",
       "title": "India Seizes Rs. 1 BN Worth of Cocaine Destined for Sri Lanka",
@@ -11034,6 +10999,41 @@
       "title": "Sri Lanka OKs Ehang Autonomous Air Taxis",
       "source_name": "Briefs Finance",
       "seen_at": "2027-01-01T00:00:52.743942+05:30"
+    },
+    {
+      "url_hash": "476085e6b7a9ffc3",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRElKSjljWVJUOVV5WEJHaVhKQUdRYzZ5OXRWUDJrRVZKM1kxdVpzOGRHSzVDYWZxWkR1U3ZmSGJZM1g2M1IwQ3J6UEpFenQ5cF85Y1A0MHV6T2VMTnh6ZVEwOE9zSWZjNHNJTUVLbk0yeS12SExkeGtid3dvSzBUVG56RTlmYm1OVU1fRGZheFJQTEozU09TeUZSTQ",
+      "title": "District Results - Kandy",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T01:00:59.316556+05:30"
+    },
+    {
+      "url_hash": "778abe87619586fa",
+      "url": "https://www.newswire.lk/2027/01/01/opposition-leader-calls-for-people-centred-development-and-accountable-governance-in-new-year-message",
+      "title": "Opposition Leader calls for people-centred development and accountable governance in New Year message",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T01:00:59.331482+05:30"
+    },
+    {
+      "url_hash": "ef169598df02c1b7",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-01T01:00:59.346131+05:30"
+    },
+    {
+      "url_hash": "5a4fb385c3203c83",
+      "url": "https://www.newswire.lk/2027/01/01/pms-new-year-message-education-reforms-and-national-unity-in-focus-for-2027",
+      "title": "PM’s New Year message: Education reforms and national unity in focus for 2027",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T01:00:59.360532+05:30"
+    },
+    {
+      "url_hash": "bf58c88203ac23a5",
+      "url": "https://www.newswire.lk/2027/01/01/economic-expansion-a-key-priority-for-2027-says-president-in-new-year-message",
+      "title": "Economic expansion a key priority for 2027, says President in New Year message",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T01:00:59.375059+05:30"
     }
   ]
 }
