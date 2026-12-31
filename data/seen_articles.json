@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "abef04bc0713ff58",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQXZuWG42NHpkTmszMEVJc3NtTS1NamVaN1Y4R3FFbnhST25fTUw4THRwaW01U0h6VFVZR0d3V2pyVlpMU01yVDA5NVI1aUFlVmpLWTZSSG5XalBtVGVpSlFZdXc5ODFMblU5LU42QlRoeG1pZTFfV3JiR255dmpSTGt2X1VPTWlfaFN4OVppZURuLVVCbFBhUFZ4MTRrR2VXV253a2hlbnNMY0QzUnJKSw",
-      "title": "Sri Lanka services growth slows in November, financial services support activity",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-24T13:16:03.132890+05:30",
-      "card_headline": "නොවැම්බර් මාසයේ සේවා අංශයේ වර්ධනය මන්දගාමී වෙද්දී මූල්‍ය සේවා ක්‍රියාකාරකම් දායකත්වයක්"
-    },
-    {
       "url_hash": "74153039f5d84bf4",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFNpSU5lcDl1a2hQNmtTVXRDbW82aml5R3NDamF4RWxCTlB2b3RoTjNIWnhleS1zei1VVk90d0x2dlF6RXk3Y3g2TXYwWWxDcVpROE1wQlkzaXN0WUtQaGtLaUQzajc1SDBDSzQ5ZENwdHhMT0VBckQ2WkVyMS1mbHNsdlpnNDN0NEVYZGlKbzl5ZEhmUllJUU1SUmJoQ3JTc3VyRi1wODZEbnlLMUhDdmV5QjdJbUJuMkVrczNfRHpxSXc",
       "title": "Sri Lanka's reconciliation chief asked us to drop Thaiyiddy vihara protest, says Ponnambalam",
@@ -11028,6 +11020,13 @@
       "title": "Colombo Port makes history by surpassing 9 Mn TEUs in 2026",
       "source_name": "Daily News (Local)",
       "seen_at": "2027-01-01T03:00:53.517919+05:30"
+    },
+    {
+      "url_hash": "24a5af370e917374",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-01T04:01:14.448733+05:30"
     }
   ]
 }
