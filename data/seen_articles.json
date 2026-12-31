@@ -1,42 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c4ca81c94b8c8b6e",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUFlZ2x4ZlJ0clVUbEVuTkl5U3dTdXBmZ2lVZnVZVXJaNG03MURNb3RjZEJMMWdSSU45QlhhQ3B5MzZKMlhIMUkwU3lxZjhpZURRcmtlLTRFdG5VNWhvRjQyd0pXZ2M3NXNwU0RyalFDa1doanY4WURhU1U4V21rR01rWkx1ZjJKcHpsT0Y5aFJWSkRFbGFIcGhCbDk0aDh4dUFnUGo5a0VUR1U",
-      "title": "Low-pressure area: Amber advisory issued for strong winds and rough seas",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-23T23:03:19.251738+05:30",
-      "card_headline": "අඩු පීඩන කලාපයක් හමුවේ තද සුළං සහ රළු මුහුද ගැන Amber නිවේදනයක්"
-    },
-    {
-      "url_hash": "aa88cae4d931cbaf",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWJGckNvS3FBaUwzYlVJT3dzMTA1S1dUQkxpbW5wVjNZSXZzVTk4eC1FbTR3TXFLeUI3Z3FIbzIyUDdtb2Rkcl9IT1NyRGdJS3BPM2FhbUxIVjBLRHh2c0lhNzBMMUtKdVhHT1ZVbmRGbklFek12bFRDOHdPaFdsd3Q5RW9tU1NMNG9HUVhKMm5iSzQ",
-      "title": "19 Iranian Tankers Still Lying Empty off Sri Lanka",
-      "source_name": "The Maritime Executive",
-      "seen_at": "2026-12-24T00:00:52.532370+05:30"
-    },
-    {
-      "url_hash": "8eaa8d12d159ed09",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T00:00:52.544101+05:30"
-    },
-    {
-      "url_hash": "9056b446f2a3a7fa",
-      "url": "https://hiru.lk/NCfP5G",
-      "title": "අට වසරකට පසු පායන සුපිරි සඳ රෑ අහසේ දිලෙන හැටි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-24T00:00:52.555627+05:30"
-    },
-    {
-      "url_hash": "41b34af17a95e649",
-      "url": "https://hiru.lk/qyHW80",
-      "title": "කොහුවල, සරණංකර පාරේ වෙඩි තැබීමක්: තුවාලකරුවෙක් රෝහලට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-24T00:00:52.567184+05:30"
-    },
-    {
       "url_hash": "2c6c9d727caeb228",
       "url": "https://www.newswire.lk/2026/12/23/three-wheeler-driver-shot-in-kohuwala",
       "title": "Three-wheeler driver shot in Kohuwala",
@@ -11029,6 +10993,43 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-31T14:07:26.701651+05:30",
       "card_headline": "ජාවා මුහුදේ රික්ටර් 6.8ක ප්‍රබල භූමිකම්පාවක්: වෙරළබඩ ජනතාවට විමසිලිමත් වන්නැයි දැනුම්දෙයි"
+    },
+    {
+      "url_hash": "c11bd50352e5038f",
+      "url": "https://www.newswire.lk/2026/12/31/sri-lanka-moves-to-strengthen-banking-cybersecurity-amid-global-cyber-threats",
+      "title": "Sri Lanka moves to strengthen banking cybersecurity amid global cyber threats",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T14:15:55.796669+05:30"
+    },
+    {
+      "url_hash": "810f0f15376eef01",
+      "url": "http://island.lk/navy-boxers-dominate-at-basl-clifford-cup-2026",
+      "title": "Navy Boxers dominate at BASL Clifford Cup 2026",
+      "source_name": "The Island (Local)",
+      "seen_at": "2026-12-31T14:15:55.813986+05:30"
+    },
+    {
+      "url_hash": "da08ee6e448bd1d3",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T14:15:55.830944+05:30"
+    },
+    {
+      "url_hash": "34c66f7a7982a792",
+      "url": "https://hiru.lk/4064zA",
+      "title": "කෝට්ටේ දී වැටලූ මත්පෙති නිෂ්පාදනාගාරයේදී අත්අඩංගුවට ගත් 13 දෙනාගෙන් 11 දෙනෙකුට රැඳවුම් නියෝග",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T14:18:19.114509+05:30",
+      "card_headline": "කෝට්ටේ මත්පෙති නිෂ්පාදනාගාර වැටලීමේ සැකකරුවන් 11 දෙනෙකුට රැඳවුම් නියෝග"
+    },
+    {
+      "url_hash": "100359845d0f9463",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1BaEg5bVJBLXRfZngxMnNiYldRSHY4ZTlUcThrcmNITUxkQW8zYzUydXN2VnhTTDBFZ0dTWlBORjRBR1FXZWxN",
+      "title": "Two Kazakhstani nationals rescued from drowning at Hikkaduwa Beach",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T14:18:55.062099+05:30",
+      "card_headline": "හික්කඩුව වෙරළේ ගිලෙමින් සිටි කසකස්තාන ජාතිකයන් දෙදෙනෙකු බේරා ගැනෙයි"
     }
   ]
 }
