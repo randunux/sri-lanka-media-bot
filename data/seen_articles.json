@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d0f7453d49c6c542",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObmZYbzRZdUhhMkpDZVZ6WFBrVzJwX0RocXEwYk9vakVQVzZteVV5eGxCVTZsMnNkZGdMOVotX3FHNFk0ZTRjY3B4R2pnWW0zWWtXcGhJcVNvbGVHaElVOURYZVhlTEg0Z25Ka0xSNUxwNElFcW1WZks1Tm05R2NZS1ZSSFBsTkV1VkZnNUFBWmhhLUxvSV9Dc3VQS1hyRVU0LWVBRUZXR0NLQjJpUW5MV2ZOeWx2akRwcEZaMHBDUW5mOW91UDFn",
-      "title": "Local Authority -",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T11:30:51.126429+05:30"
-    },
-    {
       "url_hash": "589457c849811079",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEdCOUo2Si1FY0NpX2lhOUdWZS1TUDFyYTRUMDNoODRkVndibEg0RUVrU0tqUnZvSTdfUWlRdmI4aFd2eVR3ay1Oek0ybXRBcV9jdlNtMWs2TUtiZ2FxWUE2M1NUQXNmNkhJc3oyaFBrNmhLSGtGMDNLSFJXMUJnbGtNVF9mcG5jR25oeXlSQkhGeDVkdHBaUUhaaW9xLVJ2SXplOUpKMGVDOXgwQ19sWlhaZmw2YkNiWnc",
       "title": "UNICEF Deputy Executive Director Urges Greater Investment in Children at Rotary Institute '26",
@@ -11032,6 +11025,13 @@
       "title": "EH Wins Sri Lanka eVTOL Commercial Flight Approval",
       "source_name": "GuruFocus",
       "seen_at": "2026-12-31T22:21:26.066605+05:30"
+    },
+    {
+      "url_hash": "19c77e7962463a05",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZlhOSlRlcDRWRlZKLXdiYmN1T01TcU8xYm4wOEQyaG5hS0dYekx2c2d5WmxMb2t0Z0UwZ0NfMXBmZEt5Um9tUUxnNzFQc2ozT08wUTV4eXBTYVd6WGhmZWx6dWcxdFctNUNqYUlyQVo1VmxaSjFvZTBhZGlwbnlKbFZrODA4aU9nNmpjWkRUbVp2LWNBQWVxV0VmXzVyYWNuOTZrWXdjcmRmXzVXSXBNS0FnV1JLTm9DbG95T0hwOENCWmtpZWpBLTBvWXZ2R01CMnQ0Z1JmRQ",
+      "title": "Plantation company accused of illegally accepting deposits and cheating depositors - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2026-12-31T22:31:15.915092+05:30"
     }
   ]
 }
