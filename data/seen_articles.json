@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5ff2244509aaa68d",
-      "url": "https://www.newswire.lk/2026/12/23/canadian-high-commissioner-meets-tilvin-silva-at-jvp-headquarters",
-      "title": "Canadian High Commissioner meets Tilvin Silva at JVP headquarters",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T18:29:56.859252+05:30"
-    },
-    {
-      "url_hash": "71802f38b5138a05",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZFc5TnYtM1loeWQwSm9WWkJaYWxoRENYWEpMR2dfd2RpYzREUTcxNUdFTWYybjE0R3BfSERDMmVtZVRvcTJJMzJEcWtWVlRhQ2VLVHg3Mm5lXy1iM0xrTjN5MkU0ZUJQdHp6UkVwbS1BLUpKazhSRElQSjU4cG92dDkzbjdWUjA2Z2VCdzZFNlNDWFdPYzgySFNVQW1NYVhZeTJUYU1lR1Y3M2hpMzZTYjFQU21TV2wyWUEwSlFIR1prLVAwdmdqNUhpeE5IT0lG",
-      "title": "India look to seal series, but bowling concerns linger as Sri Lanka face must-win challenge",
-      "source_name": "Press Trust of India",
-      "seen_at": "2026-12-23T18:29:56.872492+05:30"
-    },
-    {
-      "url_hash": "7d276e2620acdfab",
-      "url": "https://hiru.lk/tDGx2d",
-      "title": "කැබිතිගොල්ලෑවේ පිපුරුණු අත් බෝම්බය ගැන අධිකරණය වාර්තාවක් ඉල්ලයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T18:29:56.885371+05:30"
-    },
-    {
-      "url_hash": "6205d56608fd6f22",
-      "url": "https://hiru.lk/jdg8VP",
-      "title": "\"ඉන්දු - ශ්‍රී ලංකා සබඳතා ශක්තිමත් කිරීමට ලබාදුන් සහයට ස්තුතියි\" - සමුගන්නා ඉන්දීය මහ කොමසාරිස් සන්තෝෂ් ජා ගෙන් හිටපු ජනාධිපතිවරුන්ට සටහනක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T18:29:56.898657+05:30"
-    },
-    {
-      "url_hash": "aaa9ad7faa475443",
-      "url": "https://www.newswire.lk/2026/12/23/sri-lankan-leopard-cubs-born-in-uk-grow-more-active",
-      "title": "Sri Lankan leopard cubs born in UK grow more active",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T18:29:56.911778+05:30"
-    },
-    {
       "url_hash": "c9837f068d38a75c",
       "url": "https://hiru.lk/JCyf5k",
       "title": "බිත්තර මිල ගැන රතු එළි",
@@ -11025,6 +10990,42 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-31T09:35:29.359723+05:30",
       "card_headline": "දිවයින වටා මුහුදු ප්‍රදේශවල සුළඟේ වේගය පැයට කිලෝමීටර් 50 දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "26309833f9a43261",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xTldpbGJEbUZmbHZId2swYW1vSFJTQ1locjFULTdaMmh6anI2dkFJaWhQOVNGRHNSaWNUcmY4TzYyU3cyTHNF",
+      "title": "Kamal Haasan calls for India–Sri Lanka fisheries agreement amid continued arrest of Tamil Nadu fishermen",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T09:45:58.661526+05:30"
+    },
+    {
+      "url_hash": "0cada6d8f7ad5b86",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EQjRuTjhBUVNVOWVUMVRlY0lISXVXNVhlNzZHNUM1TVhiaDhZZHAzdVh4RGpERHFSR1NuazF2MjZYaGdUNUVV",
+      "title": "No tsunami threat to Sri Lanka following 6.8 magnitude earthquake south of Java",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T09:45:58.675874+05:30"
+    },
+    {
+      "url_hash": "ce296f73515685d3",
+      "url": "https://www.newswire.lk/2026/12/31/sri-lanka-looks-to-strengthen-presence-in-middle-eastern-tourism-market",
+      "title": "Sri Lanka looks to strengthen presence in Middle Eastern tourism market",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T09:45:58.690102+05:30"
+    },
+    {
+      "url_hash": "0924788a02c450f7",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T09:45:58.704363+05:30"
+    },
+    {
+      "url_hash": "e49ec602dfcc2ac2",
+      "url": "https://hiru.lk/p4t3Pm",
+      "title": "රුපියල් ලක්ෂ 40කට අධික මුදලක් වැය කර ඇරඹු නාලන්ද ජලාශයේ සංචාරක බෝට්ටු සේවාව දෙමසක් යන්නත් පෙර නවතී",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T09:46:14.504336+05:30",
+      "card_headline": "රුපියල් ලක්ෂ 40ක් වැය කළ නාලන්ද ජලාශයේ බෝට්ටු සේවය දෙමසක් යන්නට මත්තෙන් අත්හිටුවයි"
     }
   ]
 }
