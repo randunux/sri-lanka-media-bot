@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d242ba7c22c3503e",
-      "url": "https://www.cricinfo.com/ci/content/story/1567361.html",
-      "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-23T18:29:56.816873+05:30"
-    },
-    {
-      "url_hash": "cc506772a9ff9f7a",
-      "url": "https://hiru.lk/3dKZvL",
-      "title": "‘Dunesday’ ප්‍රේක්ෂක උන්මාදයෙන් හොලිවුඩය යළි නැගිටියි – බොක්ස් ඔෆිස් ආදායම ඩොලර් බිලියන 10 පනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T18:29:56.832575+05:30"
-    },
-    {
       "url_hash": "b2801fb9814244c3",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFpmNzJrUWpNaDFsQXF3ZHdpUG5lRHJ0bEtpU3JLbEc1U0hTWUdSQ0lDN012VUREQjk1eU5qRm4wSHBleHg4aEhlUE1udTBoWlF1b2owc0VGOW44dzRxVE45VmI1UUFsYnFYMlFacUhZSVpVcnVYQWhSTXdPSVRyRGc3Z3JFajBHZWZqb2xaejBmZGYwMXlV",
       "title": "Corn Prices Steady in Europe and Black Sea, 23 Dec 2026",
@@ -11023,6 +11009,21 @@
       "source_name": "Shanghai Metals Market",
       "seen_at": "2026-12-31T09:04:47.521871+05:30",
       "card_headline": "ශ්‍රී ලංකාව ට්‍රක් බැටරි බදු ශුන්‍යයට බස්සයි: චීන අපනයනකරුවන්ට වාසි"
+    },
+    {
+      "url_hash": "8b316a4b360e37c7",
+      "url": "https://hiru.lk/GHv3vT",
+      "title": "මිරිහාන ප්‍රදේශයේ මත්පෙති නිෂ්පාදනය කරන ස්ථානයක් වටලා මත්පෙති 2,607ක් සහ මත්ද්‍රව්‍ය ග්‍රෑම් 402කට අධික ප්‍රමාණයක් සමග 11ක් අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T09:16:06.367810+05:30"
+    },
+    {
+      "url_hash": "6081771cac857392",
+      "url": "https://www.newswire.lk/2026/12/31/man-arrested-for-selling-illegally-assembled-lorry-in-nivithigala",
+      "title": "Man arrested for selling illegally assembled lorry in Nivithigala",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T09:18:44.990185+05:30",
+      "card_headline": "නිවිතිගල නීතිවිරෝධී ලෙස සැකසූ ලොරියක් විකිණූ තැනැත්තා වාලන ප්‍රහාරක බළකායට කොටුවෙයි"
     }
   ]
 }
