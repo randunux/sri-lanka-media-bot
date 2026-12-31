@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2c6c9d727caeb228",
-      "url": "https://www.newswire.lk/2026/12/23/three-wheeler-driver-shot-in-kohuwala",
-      "title": "Three-wheeler driver shot in Kohuwala",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T00:03:02.293093+05:30",
-      "card_headline": "කොහුවල සරණංකර පාරේදී ත්‍රිරෝද රථ රියදුරෙකුට වෙඩි තබා ඝාතන තැත්කිරීමක්"
-    },
-    {
-      "url_hash": "f3c1c2555c311f19",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IS2VfbXhaSWtEV3JaTDVmMnBKYlA4Sjg0S0RBSW1rNEFFN3UzTVAzNHhfQ3BmYURKY01CWlFqc0ZtZXA1dWpR",
-      "title": "Iran wakes up to third national shutdown in a month",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T01:01:04.755094+05:30"
-    },
-    {
-      "url_hash": "836c6e63ee67f503",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ2g3S1djeF9yMk52UDBLRXNINmxId0Fua2RVRDdzS3EzcHluVlc4NWRPOTYwM001RzZkVHFHVGhCcTNZTzJVT2xUMTRFWV9OeTA1Y3JMdmhuOE1PWnVTMmN5WFlQczZwbEFMOTEtMnR1QTZBcHV0VmZJbmdjNDRpMjVoUV9NcVBvcVJzV0t3",
-      "title": "Indian MPs call for New Delhi to equip Sri Lanka's military",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-24T01:01:04.769117+05:30"
-    },
-    {
-      "url_hash": "de0ab19c4e1e261b",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5qZG9mME04V2NkOHZYekhFYmdEWWQ0UXRRdW5ydWtVWFNqcWdTSmQwTzRmbUNfVVFjaUdHMWMwbw",
-      "title": "Daily FT",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T01:01:04.783121+05:30"
-    },
-    {
       "url_hash": "f8780a2eb8c3f5fa",
       "url": "https://www.newswire.lk/2026/12/23/toyota-and-nissan-joining-hands-to-take-on-chinese-carmakers",
       "title": "Toyota and Nissan joining hands to take on Chinese carmakers?",
@@ -11030,6 +11001,37 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-31T14:18:55.062099+05:30",
       "card_headline": "හික්කඩුව වෙරළේ ගිලෙමින් සිටි කසකස්තාන ජාතිකයන් දෙදෙනෙකු බේරා ගැනෙයි"
+    },
+    {
+      "url_hash": "705d637f518a0235",
+      "url": "https://hiru.lk/vJK572",
+      "title": "කාශ්මීරයේ හිම කඳු කඩාවැටීමකින් 60කට වැඩි පිරිසක් අතුරුදන්",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T14:31:18.449984+05:30"
+    },
+    {
+      "url_hash": "a08fc77b25e88c19",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T14:34:07.770413+05:30",
+      "card_headline": "කාශ්මීරයේ ගම්මානයක් හිම කන්දකට යටවී පුද්ගලයින් 60ක් පමණ මියගිය බවට සැකයක්"
+    },
+    {
+      "url_hash": "eb09628fbf537a37",
+      "url": "https://www.newswire.lk/2026/12/31/shortcomings-party-intervention-minister-reveals-why-kaduwela-mayor-resigned",
+      "title": "Shortcomings & party intervention: Minister reveals why Kaduwela Mayor resigned",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T14:36:51.245101+05:30",
+      "card_headline": "කඩුවෙල නගරාධිපති ධුරයෙන් රන්ජන් ජයලාල් ඉල්ලා අස්වෙයි: අඩුපාඩු හදාගන්නා බව ඇමති කියයි"
+    },
+    {
+      "url_hash": "94b2a39cb3914411",
+      "url": "https://hiru.lk/9dJLBw",
+      "title": "පරිසර බලපත්‍ර නිකුත් කිරීම හෙට සිට  මාර්ගගත ක්‍රමයට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T14:38:20.086083+05:30",
+      "card_headline": "පරිසර බලපත්‍ර නිකුත් කිරීම හෙට සිට Online ක්‍රමයට සිදු කෙරේ"
     }
   ]
 }
