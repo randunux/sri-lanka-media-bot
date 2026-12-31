@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f8423919c6e92644",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcU1Qd0Q5OFh2cjFpa2NNbzZnY3hPYVYwX01EeHpmX08wODlxZGsxQTlKbzVrZEVoQm03aVMwQV81MjgxcW5rRHBmVTkwWlo1VFlqVmRUamhkSVVVZzE2b0FHNTNtY1lNQXFYNTV0eHVYNGRGcXpjSExKNG9tX3g4NU5LWThubEJpSlVnSTRxajZRVEVJbVpIc0NiODBnakZvaV91bDZKdkl5QUd4QXJhYWs3R2lDOVB6QlE",
-      "title": "India–Sri Lanka bridge could boost Sri Lanka’s economy: Opposition MP - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-24T13:01:36.395768+05:30",
-      "card_headline": "ඉන්දීය - ශ්‍රී ලංකා පාලම ආර්ථිකයට විශාල ශක්තියක් වන බව විපක්ෂ මන්ත්‍රීවරයෙක් කියයි"
-    },
-    {
-      "url_hash": "151d0bc9edcc3abe",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaalJWMmZqMFljUmIzRXRaT1d4SHpQbDZqVnFjZjVqbUlPTjJfQnZXMzg2aEpMNWF3RmxMc1JKa2kwU2hRRkRaQ2ota215TjB2aE1meWt5dmJoaXpNdEpBZ0oyTk1iSjQ2VmhqcXpMbS1fYzhabVF5T2pVSExLZw",
-      "title": "This family-friendly beach resort in Sri Lanka was designed by the country’s most famous architect",
-      "source_name": "Yahoo News New Zealand",
-      "seen_at": "2026-12-24T13:15:50.958186+05:30"
-    },
-    {
       "url_hash": "abef04bc0713ff58",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQXZuWG42NHpkTmszMEVJc3NtTS1NamVaN1Y4R3FFbnhST25fTUw4THRwaW01U0h6VFVZR0d3V2pyVlpMU01yVDA5NVI1aUFlVmpLWTZSSG5XalBtVGVpSlFZdXc5ODFMblU5LU42QlRoeG1pZTFfV3JiR255dmpSTGt2X1VPTWlfaFN4OVppZURuLVVCbFBhUFZ4MTRrR2VXV253a2hlbnNMY0QzUnJKSw",
       "title": "Sri Lanka services growth slows in November, financial services support activity",
@@ -11029,6 +11014,20 @@
       "title": "DFCC-backed Faldo Junior Golf tees off tomorrow",
       "source_name": "Daily News (Local)",
       "seen_at": "2027-01-01T02:00:59.082968+05:30"
+    },
+    {
+      "url_hash": "62e08e14acb98f3c",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-01T03:00:53.500410+05:30"
+    },
+    {
+      "url_hash": "06345a91d1032044",
+      "url": "https://dailynews.lk/2027/01/01/business/1060337/colombo-port-makes-history-by-surpassing-9-mn-teus-in-2026",
+      "title": "Colombo Port makes history by surpassing 9 Mn TEUs in 2026",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T03:00:53.517919+05:30"
     }
   ]
 }
