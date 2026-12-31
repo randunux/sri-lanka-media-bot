@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "11df6b9f41664f96",
-      "url": "https://www.newswire.lk/2026/12/23/igps-public-relief-day-will-not-be-held-on-christmas-day",
-      "title": "IGP’s Public Relief Day will not be held on Christmas Day",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T18:29:56.967383+05:30"
-    },
-    {
-      "url_hash": "1a6397acb1b9165e",
-      "url": "https://www.newswire.lk/business/beira-promenade-and-itc-ratnadipa-champion-sri-lankan-creativity-with-a-new-christmas-marketplace",
-      "title": "Beira Promenade and ITC Ratnadipa Champion Sri Lankan Creativity with a New Christmas Marketplace",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T18:29:56.981363+05:30"
-    },
-    {
-      "url_hash": "cd1bcdfa83454919",
-      "url": "https://hiru.lk/4qgFbT",
-      "title": "මිණිපේ, වැල්ගහවාඩිය නායයෑමේ අවදානමක: පවුල් 21ක් ඉවත් කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-23T18:32:58.867372+05:30",
-      "card_headline": "මිණිපේ වැල්ගහවාඩිය නායයෑමේ දැඩි අවදානමකින් පවුල් 21ක් කඩිනමින් ඉවත් කෙරේ"
-    },
-    {
       "url_hash": "a90ecbd86a7f0ac1",
       "url": "https://www.newswire.lk/2026/12/23/easter-attacks-prove-police-seize-15-phones-from-arrested-lt-colonels-home",
       "title": "Easter attacks prove: Police seize 15 phones from arrested Lt Colonel’s home",
@@ -11026,6 +11004,28 @@
       "title": "නවසීලන්ත හිටපු ක්‍රිකට් නායක කේන් විලියම්සන්ට නයිට් පදවියක්",
       "source_name": "Hiru News",
       "seen_at": "2026-12-31T10:00:57.912437+05:30"
+    },
+    {
+      "url_hash": "b9cb580108b5b5b9",
+      "url": "https://www.newswire.lk/2026/12/31/tourism-service-providers-granted-one-month-grace-period-to-obtain-excise-licences",
+      "title": "Tourism service providers granted one-month grace period to obtain Excise licences",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T10:15:48.130863+05:30"
+    },
+    {
+      "url_hash": "00f929e61f071941",
+      "url": "https://www.newswire.lk/2026/12/31/hyundai-kia-agree-to-80-million-settlement-over-engine-failures-and-fire-risks",
+      "title": "Hyundai, Kia agree to $80 million settlement over engine failures and fire risks",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T10:15:48.145119+05:30"
+    },
+    {
+      "url_hash": "da499b073d84a3a9",
+      "url": "https://www.newswire.lk/2026/12/31/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh",
+      "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T10:16:11.225855+05:30",
+      "card_headline": "රියාද් නගරයට එල්ල වූ හුදි ප්‍රහාර හමුවේ ගෝලීය බොරතෙල් මිල 2% කින් ඉහළට"
     }
   ]
 }
