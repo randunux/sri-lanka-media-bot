@@ -1348,15 +1348,13 @@
       "text_message_id": 3527
     },
     "80409fcb": {
+      "draft_id": "80409fcb",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122122014195558064",
       "title": "අද සිට දින තුනක් තුළ ලිට්‍රෝ ගෑස් සිලින්ඩර ලක්ෂ 3ක් වෙළෙඳපොළට",
       "summary": "අද සිට දින තුනක් තුළ ලිට්‍රෝ ගෑස් සිලින්ඩර ලක්ෂ 3ක් වෙළෙඳපොළට Read more>> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
       "source_name": "Hiru News",
       "category": "business",
-      "color_preset": "business",
-      "card_headline": "ඉදිරි දින 3 තුළ Litro **ගෑස් සිලින්ඩර ලක්ෂ 3ක්** වෙළෙඳපොළට නිකුත් කෙරේ",
-      "facebook_post": "දිවයින පුරා පවතින LP Gas ඉල්ලුමට සහනයක් ලබා දෙමින්, අද සිට ඉදිරි දින තුන ඇතුළත Litro Gas සිලින්ඩර ලක්ෂ 3ක් වෙළෙඳපොළ වෙත නිකුත් කිරීමට Litro Gas සමාගම පියවර ගෙන තිබේ. පාරිභෝගිකයින් වෙත හිඟයකින් තොරව ගෑස් සැපයුම ලබා දීමේ අරමුණින් මෙම තොග නිකුත් කිරීම සැලසුම් කර ඇත.\n\nඒ අනුව දිවයින පුරා පිහිටි Litro Gas නියෝජිතයින් සහ අලෙවි නියෝජිත ජාලය හරහා අදාළ සිලින්ඩර බෙදාහැරීමේ කටයුතු අඛණ්ඩව සිදු කිරීමට පියවර ගෙන ඇති අතර, වෙළෙඳපොළේ පැවති පාරිභෝගික ඉල්ලුම සපයා ලීමට මෙමඟින් හැකියාව ලැබෙනු ඇතැයි අපේක්ෂා කෙරේ.",
-      "caption": "දිවයින පුරා පවතින LP Gas ඉල්ලුමට සහනයක් ලබා දෙමින්, අද සිට ඉදිරි දින තුන ඇතුළත Litro Gas සිලින්ඩර ලක්ෂ 3ක් වෙළෙඳපොළ වෙත නිකුත් කිරීමට Litro Gas සමාගම පියවර ගෙන තිබේ. පාරිභෝගිකයින් වෙත හිඟයකින් තොරව ගෑස් සැපයුම ලබා දීමේ අරමුණින් මෙම තොග නිකුත් කිරීම සැලසුම් කර ඇත.\n\nඒ අනුව දිවයින පුරා පිහිටි Litro Gas නියෝජිතයින් සහ අලෙවි නියෝජිත ජාලය හරහා අදාළ සිලින්ඩර බෙදාහැරීමේ කටයුතු අඛණ්ඩව සිදු කිරීමට පියවර ගෙන ඇති අතර, වෙළෙඳපොළේ පැවති පාරිභෝගික ඉල්ලුම සපයා ලීමට මෙමඟින් හැකියාව ලැබෙනු ඇතැයි අපේක්ෂා කෙරේ.\n\n#LitroGas #GasSupplyLK #SriLankaNews #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://upload.wikimedia.org/wikipedia/commons/8/86/Litro_Gas_Lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "https://pixabay.com/get/g808d66db3fb94cfad1057e603fe733aacdb84c68884d6e904effc444e0114d4de3e71030bc183363783422197b9300b8e488d3e70c930670fd0b5db3214d6132_1280.jpg",
@@ -1364,15 +1362,7 @@
       ],
       "person_query": "",
       "topic_query": "Litro Gas Sri Lanka",
-      "unsplash_query": "gas cylinder supply",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "80409fcb",
-      "created_at": "2026-12-31T12:32:46.215076+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 3528,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDchrNf4XAtIYEeUnLQVx4NL6aYHHuQACzRhrG_cXsVUwbik4VV9YXAEAAwIAA3cAAz0E",
-      "text_message_id": 3529
+      "unsplash_query": "gas cylinder supply"
     }
   }
 }
