@@ -1,55 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b165a8bb9ddadf66",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8wbGRYblBSazhBZC12QzJFcVF0Mmt1dGppLVVhVnVPODc4MkxteGFpU21XS1RTMmR3NnpBRVNzeG8xM0hVQi1n",
-      "title": "Heavy showers above 50mm expected in several areas tomorrow",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T04:00:56.680771+05:30"
-    },
-    {
-      "url_hash": "efc1cd37d7499f21",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGM3Y0NlUFhqRlljRHVFTkJDNjlZbU1LeGxPSW56TmdyYTJ1QXZRMjFBUjBXT3pCNXdSUWxjZkJNZHFOQkp1X3Z3YVZiaVV3T0hWY1IzY3N4cWJ3Y2o1aHF2dFRzNkhqeFRscTlsSHVFTkNxaEU3UTI1Q3VpQ1NpQW1tZENUM1pxOXNnRnMxbkpac3l2WEk3TlFuS2k3UQ",
-      "title": "Clean hands are not enough! 2027 – AKD Presidency at its midpoint",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T04:00:56.697027+05:30"
-    },
-    {
-      "url_hash": "1fee593813a424b6",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T04:00:56.712280+05:30"
-    },
-    {
-      "url_hash": "88c58c03ef14fac0",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeGZ5OFVGdXpuTlIyS2F3bi1fbnhGQ0p0eF83MzFmcURXZ1JXYy1RYXdhX3JqR2tyNGxqQ0V5d3hSOU0zZDZla2tXZ2M3Vml1dnI3Zm5mMGlsYm5iNFlqR2hvX0ZPd3NWX3lCQXdsVTljTnBuNkx6U3Zxak42SlNiRk55VlJHalFONW1r",
-      "title": "Govt. must stop stifling with RTI Act",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T04:00:56.727998+05:30"
-    },
-    {
-      "url_hash": "77b5b0ebbd003b80",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNGNTN2tIT1c5QVVUaGdfZ2c1ZEw5QTBrTFhlSWtIYUcyVFZIWi1vVU92Wk9tVnlwQXdLYUI4XzJvbVRFSWdFMXQ4YVhaTUx6Q0JmTFBJU2IwUlA0bnNtSW80dFN2Zm9oMElZWFQwZWVDblJjNFB5OHRxWnA1MVJncQ",
-      "title": "Sri Lanka Telecom Plc Market Cap – CSELK:SLTL.N0000",
-      "source_name": "TradingView",
-      "seen_at": "2026-12-24T04:00:56.743656+05:30"
-    },
-    {
-      "url_hash": "e57da4f6be30570b",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRC1aTGliTWlSeWlxYm1kN2x5Mkw2c2pQRWRsWFJnQUk4SUszWXNzOHpLWUdRWmsyaklDczA4bzZ6cWZWOU1OcWRkYkYxQWVLeUx0M1pvSmo0dVl0OTh2Q1FTRWQxc2t6UUNiMWFwSkJITXNhd2lCeVRIbFE5SU15b3N3d2NaYjZINDdfOFA2UEVCZw",
-      "title": "Our Elephant in the room – Why we depart after learning",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-24T04:00:56.759389+05:30"
-    },
-    {
-      "url_hash": "54d7965d0820d454",
-      "url": "https://dailynews.lk/2026/12/24/breaking-news/1059093/boi-to-expedite-investment-approvals",
-      "title": "BOI to expedite investment approvals",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-24T05:00:49.909591+05:30"
-    },
-    {
       "url_hash": "ca7fa17bc481ac63",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONkJGX3dieEotRVc0NkR5UmZpM0V0YTg2b1AwZTFhNkhkU3UxRHBCd1o5RWFLS0p6YnlHb2JJMU5faWY0NzB4d1pmRFhiU2xLWkxfR1FtMnVnVHdlTkZjYV9kZ2tSU1VzQi11bWd4d2lYLXY4bXhtWWExVkRoR1I1bUpnRFdiNnE4OEE",
       "title": "Salt stored in coconut shells had about 73% fewer microplastics in Sri Lanka lab tests",
@@ -11038,6 +10989,55 @@
       "source_name": "Ada Derana",
       "seen_at": "2026-12-31T15:21:33.334579+05:30",
       "card_headline": "ප්‍රවීණ මානව හිමිකම් ක්‍රියාකාරික නීතිඥ කල්‍යානන්ද තිරාණගම අභාවප්‍රාප්ත වෙයි"
+    },
+    {
+      "url_hash": "6729c42d5e6c98e0",
+      "url": "https://economynext.com/sri-lankas-nations-trust-bank-raises-rs13-87bn-in-rights-issue-294224",
+      "title": "Sri Lanka’s Nations Trust Bank raises Rs13.87bn in rights issue",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T15:31:05.105152+05:30"
+    },
+    {
+      "url_hash": "37068285320dd8f7",
+      "url": "https://hiru.lk/s2XzJq",
+      "title": "දෙසැම්බර් මාසයේ උද්ධමනය සියයට 9 දක්වා පහළට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T15:31:05.116852+05:30"
+    },
+    {
+      "url_hash": "aefb31ce1bf32212",
+      "url": "https://economynext.com/sri-lanka-stocks-trend-higher-in-early-trade-aspi-gains-43-points-294217",
+      "title": "Sri Lanka stocks trend higher in early trade, ASPI gains 43 points",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T15:31:05.128392+05:30"
+    },
+    {
+      "url_hash": "440a64104c6893f1",
+      "url": "https://hiru.lk/6SL3tm",
+      "title": "ICC පිතිකරණ ශ්‍රේණිගත කිරීම්වලින් සූර්යවංශි 14 වැනි තැනට - බවුමා ටෙස්ට් ශ්‍රේණිගත කිරීම්වල දෙවැනි තැනට",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T15:31:05.139517+05:30"
+    },
+    {
+      "url_hash": "01932e31c28e2497",
+      "url": "https://economynext.com/sampath-bank-backs-pickleball-amid-games-rising-popularity-in-sri-lanka-294170",
+      "title": "Sampath Bank backs pickleball amid game’s rising popularity in Sri Lanka",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T15:31:05.150578+05:30"
+    },
+    {
+      "url_hash": "adc554a76585f075",
+      "url": "https://economynext.com/sri-lanka-stocks-close-higher-aspi-gains-38-points-294162",
+      "title": "Sri Lanka stocks close higher, ASPI gains 38 points",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T15:31:05.161647+05:30"
+    },
+    {
+      "url_hash": "2f44102c648b923c",
+      "url": "https://economynext.com/sri-lankas-printcare-raises-rs700mn-in-rights-issue-294140",
+      "title": "Sri Lanka’s Printcare raises Rs700mn in rights issue",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2026-12-31T15:31:05.172738+05:30"
     }
   ]
 }
