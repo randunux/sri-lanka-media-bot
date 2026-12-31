@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "74153039f5d84bf4",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFNpSU5lcDl1a2hQNmtTVXRDbW82aml5R3NDamF4RWxCTlB2b3RoTjNIWnhleS1zei1VVk90d0x2dlF6RXk3Y3g2TXYwWWxDcVpROE1wQlkzaXN0WUtQaGtLaUQzajc1SDBDSzQ5ZENwdHhMT0VBckQ2WkVyMS1mbHNsdlpnNDN0NEVYZGlKbzl5ZEhmUllJUU1SUmJoQ3JTc3VyRi1wODZEbnlLMUhDdmV5QjdJbUJuMkVrczNfRHpxSXc",
-      "title": "Sri Lanka's reconciliation chief asked us to drop Thaiyiddy vihara protest, says Ponnambalam",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-24T13:32:56.116875+05:30",
-      "card_headline": "තයියිට්ටි විහාර විරෝධතාව අතහැර දමන්නැයි ප්‍රතිසංධාන ප්‍රධානියා පැවසූ බව පොන්නම්බලම් කියයි"
-    },
-    {
-      "url_hash": "a126d4bfff6f2f68",
-      "url": "https://www.newswire.lk/2026/12/24/india-sri-lanka-bridge-ranil-was-a-strong-advocate-says-shashi-tharoor",
-      "title": "India-Sri Lanka bridge: Ranil was a strong advocate, says Shashi Tharoor",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T13:46:27.837623+05:30"
-    },
-    {
-      "url_hash": "2a8339a39e1de055",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXI1Z3NodUE4bUE1WXVHNWs5RURENjd4QlFBLXoyOUcwck9Danlodjd5dE04alJFVmhpRWRzb0dmOWpuMWMwVHpETzlNY1BLU1kxLVozWE9vblg3Z2J3SzBRb3NXS0tqQkVMVlNTeHpWVlFCZ0wwZC1saTI0MTliai1HSGNNUEJINDBXSmNYZzBUamVmMURXNlBKWkREM2VQOFBIOWdmRFRZclVpVnc",
-      "title": "Sri Lanka Cabinet approves 6.4mn euro coin contract with China’s Shenyang Mint",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-24T13:47:18.683192+05:30",
-      "card_headline": "චීනයේ Shenyang Mint වෙත යුරෝ මිලියන 6.4ක  ගිවිසුමක් කැබිනට් අනුමැතිය"
-    },
-    {
       "url_hash": "944bf6cb45691012",
       "url": "https://www.newswire.lk/2026/12/24/sri-lanka-and-rwanda-sign-two-mous-agree-on-visa-exemptions-for-officials",
       "title": "Sri Lanka and Rwanda sign two MoUs, agree on visa exemptions for officials",
@@ -11027,6 +11004,27 @@
       "title": "Trump says US working to get stranded Americans out of Cuba",
       "source_name": "BBC World News",
       "seen_at": "2027-01-01T04:01:14.448733+05:30"
+    },
+    {
+      "url_hash": "ebc2819a9552d71d",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjQ3pWUFMxVGtTSG1uSEZMSW03SjQxaENGVU9wWWx3dDBFWm1UZ2x4VFpvckhFVUhDd2ZsWklpTG9UWjNnREFPSG1n",
+      "title": "Local News | Sri Lanka | News 1st | Top stories | Breaking News | Latest News",
+      "source_name": "Newsfirst",
+      "seen_at": "2027-01-01T05:00:39.550265+05:30"
+    },
+    {
+      "url_hash": "baef8a0072313ed4",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9GSmZKeUlfMFJTYi1XTlVkb2FkSHRjOU56Uk1KNERfSkhaMV9GRlBJUHJLRXVoN2hOeTlKMEdoOV83MmxBQmc",
+      "title": "Storm in Sri Lanka’s teacup: A more pragmatic approach is key",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T05:00:39.559948+05:30"
+    },
+    {
+      "url_hash": "6b68004cc3af767d",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-01T05:00:39.569672+05:30"
     }
   ]
 }
