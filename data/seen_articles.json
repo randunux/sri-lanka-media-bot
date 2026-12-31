@@ -1,67 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3a4afad474551b9b",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUFiODltSGJqSkRYVXpNNmRVTUQxWUdkUmt0cl9ydVN6WTFENzdEck9pZmkyRURodUhKa19heE1qa1ZoYVdDckJ5RnlBb3hOd3M2LWwwdU0yUVotak5JaDVDTWhXLVczcFppT0FlcXlLWWs2ODlORi16ZXF4Mk8tMDZ1cTYxa29KcDBKMXJrbnFGNHRJTjI4ZEh4bkQ",
-      "title": "India Seizes Rs. 1 BN Worth of Cocaine Destined for Sri Lanka",
-      "source_name": "Newsfirst",
-      "seen_at": "2026-12-24T12:16:09.074678+05:30",
-      "card_headline": "ශ්‍රී ලංකාවට එවීමට සූදානම් කළ රුපියල් බිලියනයක කො ඉන්දියාවේදී අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "f5316011b5e945bf",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDJTcGc1TUR2RmYyM0pnUWdZeHppQ3NteVhuQzlqVFlERnNUSHFSbmp0bFhmcjg4N0gyblZUc1RjVldrWmFpMWF6ZXNDYWRMdzVjanhtWFNvYkhmZ2Q1NHVxMzFMZDI5TTVCX1ZNejVqNWh1ZzBKNnF4U091UG56blZkWFVCeEhIQWVHSlNHSzBybUF4emhVcUZWX2tqTS1fWXhwRFJrSENPQ0pqVmN0VU9VTE1vOVhWaHBIag",
-      "title": "7 students hospitalized following clash at Labuduwa Advanced Technological Institute",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-24T12:16:25.131490+05:30",
-      "card_headline": "ලබුදුව තාක්ෂණික ආයතනයේ ඇති වූ ගැටුමකින් සිසුන් 7 දෙනෙකු රෝහල්ගත කෙරේ"
-    },
-    {
-      "url_hash": "117dd486cee83907",
-      "url": "https://www.newswire.lk/2026/12/24/acaa-cracks-down-on-unfair-pricing-at-long-distance-bus-stopsfestive-season-caa-launches-raids-targeting-traders-exploiting-bus-passengers",
-      "title": "CAA cracks down on unfair pricing at long-distance bus stops",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T12:31:24.215269+05:30",
-      "card_headline": "උත්සව සමයේ අසාධාරණ ලෙස මිල ඉහළ නංවන වෙළෙඳසැල් මරණ පරීක්ෂණ CAA වැටලීම් අරඹයි"
-    },
-    {
-      "url_hash": "7f648b3f852d3cb0",
-      "url": "https://hiru.lk/bA88Pq",
-      "title": "අමෙරිකාවට දරුණු හිම කුණාටු - ගුවන් ගමන් 9,000කට අධික සංඛ්‍යාවකට බාධා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-24T12:45:53.439254+05:30"
-    },
-    {
-      "url_hash": "ecdcd6cf2f94dfe5",
-      "url": "https://www.newswire.lk/2026/12/24/weather-alert-amber-warning-issued-for-severe-lightning-in-13-districts",
-      "title": "Weather Alert : Amber warning issued for severe lightning in 13 districts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T12:46:12.069089+05:30",
-      "card_headline": "දිස්ත්‍රික්ක 13කට අකුණු අනතුරු ඇඟවීමේ Red Alert නිවේදනයක් නිකුත් කෙරේ"
-    },
-    {
-      "url_hash": "fcc57a572c8ed9b2",
-      "url": "https://www.newswire.lk/2026/12/24/sri-lanka-bound-cocaine-worth-inr-100-crore-seized-in-tamil-nadu-one-arrested",
-      "title": "Sri Lanka-bound cocaine worth INR 100 crore seized in Tamil Nadu, one arrested",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T12:46:17.613792+05:30"
-    },
-    {
-      "url_hash": "12a39ce1600ffaa9",
-      "url": "https://hiru.lk/Sxfby4",
-      "title": "ගාලු මුවදොර ආශ්‍රිතව විශේෂ රථවාහන මෙහෙයුමක් - බීමත් රියදුරන් 11ක් හඳුනා ගැනේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-24T13:00:59.366042+05:30"
-    },
-    {
-      "url_hash": "ecf9dce85b0ef36b",
-      "url": "https://www.newswire.lk/2026/12/24/11-drivers-test-positive-for-narcotics-during-surprise-checks-at-galle-face",
-      "title": "11 drivers test positive for narcotics during surprise checks at Galle Face",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T13:01:20.329617+05:30",
-      "card_headline": "ගාලු මුවදොර හදිසි පරීක්ෂාවකදී මත්ද්‍රව්‍ය භාවිත කළ රියදුරන් 11ක් අසුවෙයි"
-    },
-    {
       "url_hash": "f8423919c6e92644",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcU1Qd0Q5OFh2cjFpa2NNbzZnY3hPYVYwX01EeHpmX08wODlxZGsxQTlKbzVrZEVoQm03aVMwQV81MjgxcW5rRHBmVTkwWlo1VFlqVmRUamhkSVVVZzE2b0FHNTNtY1lNQXFYNTV0eHVYNGRGcXpjSExKNG9tX3g4NU5LWThubEJpSlVnSTRxajZRVEVJbVpIc0NiODBnakZvaV91bDZKdkl5QUd4QXJhYWs3R2lDOVB6QlE",
       "title": "India–Sri Lanka bridge could boost Sri Lanka’s economy: Opposition MP - Daily Mirror",
@@ -11034,6 +10973,62 @@
       "title": "Economic expansion a key priority for 2027, says President in New Year message",
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-01T01:00:59.375059+05:30"
+    },
+    {
+      "url_hash": "1a84b1e2456ce39b",
+      "url": "https://www.newswire.lk/2027/01/01/sri-lanka-china-joint-cybercrime-raid-fresh-details-emerge-on-arrests-of-213-chinese-nationals",
+      "title": "Over 200 Chinese nationals arrested in Sri Lanka: US women targeted in sex blackmail scheme",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T02:00:58.983152+05:30"
+    },
+    {
+      "url_hash": "5b09025a60b3e232",
+      "url": "https://dailynews.lk/2027/01/01/general-opinion/1060384/npp-govt-in-2026-the-way-we-were",
+      "title": "NPP Gov’t in 2026: The way we were",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T02:00:58.997041+05:30"
+    },
+    {
+      "url_hash": "76063653c2d92de2",
+      "url": "https://dailynews.lk/2027/01/01/sports/1060445/sri-lanka-u-19-women-prepare-for-the-world-cup",
+      "title": "Sri Lanka U-19 Women prepare for the World Cup",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T02:00:59.011017+05:30"
+    },
+    {
+      "url_hash": "2231825a02bbaeec",
+      "url": "https://dailynews.lk/2027/01/01/local/1060393/digitruck-mobile-learning-project-launched",
+      "title": "‘DigiTruck’ mobile learning project launched",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T02:00:59.024717+05:30"
+    },
+    {
+      "url_hash": "5ed0edc31ef60eca",
+      "url": "https://dailynews.lk/2027/01/01/features/1060373/bangladesh-at-a-dangerous-crossroads",
+      "title": "Bangladesh at a dangerous crossroads",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T02:00:59.038655+05:30"
+    },
+    {
+      "url_hash": "ed4daf9cbf14798f",
+      "url": "https://dailynews.lk/2027/01/01/breaking-news/1060390/avalanche-in-kashmir-region-buries-village-killing-at-least-65",
+      "title": "Avalanche in Kashmir region buries village, killing at least 65",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T02:00:59.054805+05:30"
+    },
+    {
+      "url_hash": "563d550888b98d15",
+      "url": "https://dailynews.lk/2027/01/01/sports/1060455/vidura-and-komasaru-send-chilaw-marians-flying-high",
+      "title": "Vidura and Komasaru send Chilaw Marians flying high",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T02:00:59.069004+05:30"
+    },
+    {
+      "url_hash": "6c7036e82c180893",
+      "url": "https://dailynews.lk/2027/01/01/sports/1060456/dfcc-backed-faldo-junior-golf-tees-off-tomorrow",
+      "title": "DFCC-backed Faldo Junior Golf tees off tomorrow",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T02:00:59.082968+05:30"
     }
   ]
 }
