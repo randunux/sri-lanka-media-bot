@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "30f9856548d7f9ae",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50enFoUjRnSWp3dGhnSVA0WGFIaGgxOTF1c0tTRTZIT3VOQzlELUNqaXNObjF4aXZTczhzVzZiRl9QOE56WVhj",
-      "title": "Philippines confirms ex-comedian Vicente Sotto as new Vice President",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-23T21:04:27.889125+05:30"
-    },
-    {
-      "url_hash": "9f76e83e74644311",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hVVU0b0pGZ2lUOTZocHNzTG5QLVJpSGQ4YTEtdU5iS2ZVZ2FGQVpvMElvR3dHT3VEVE9aVHdjQXFBZjJ0R2J1UUNieDUwMG1pN2UxeFU0NlJ1V0hrSE9KVkkyd1lkRUtXVnpaREFXcWw0UQ",
-      "title": "Over-the-Board · K R V R Subasinghe – FIDE rating, tournaments and results",
-      "source_name": "World Chess",
-      "seen_at": "2026-12-23T21:04:27.902995+05:30"
-    },
-    {
       "url_hash": "c1ae372a84003195",
       "url": "https://www.newswire.lk/2026/12/23/dr-anil-jasinghe-contests-who-south-east-asia-top-role",
       "title": "Dr. Anil Jasinghe contests WHO South-East Asia top role",
@@ -11024,6 +11010,21 @@
       "source_name": "Hiru News",
       "seen_at": "2026-12-31T12:32:48.789219+05:30",
       "card_headline": "ඉදිරි දින 3 තුළ Litro ගෑස් සිලින්ඩර ලක්ෂ 3ක් වෙළෙඳපොළට නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "921f0e7a8f5328c6",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnVvaktPNmpLSHN3VmZBSUZlS3BxdlBTT1lDaUhLXy05TWhZbHBvTlRfRExDdHJjeEU5dUx2ZlFoX2kyVG81QlhkbWdYQVNyMXpfQTRLYWhmWWQ1NExNd01XY0N1Z1BUU1J0bk5sZXFST3czRFJYRi1IdkxsWTFlMVFMQTRTUVVMclFqNUhqc25YN0xHVlROM3pPTlRQUQ",
+      "title": "District Results - Gampaha",
+      "source_name": "Ada Derana",
+      "seen_at": "2026-12-31T12:48:06.992272+05:30"
+    },
+    {
+      "url_hash": "8075d7d173ef9923",
+      "url": "https://www.newswire.lk/2026/12/31/ratama-ekata-over-19000-kg-of-narcotics-seized-353040-suspects-arrested",
+      "title": "Ratama Ekata: Over 19,000 kg of narcotics seized, 353,040 suspects arrested",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2026-12-31T12:48:22.240249+05:30",
+      "card_headline": "‘රටම එකට’ මෙහෙයුමෙන් මත්ද්‍රව්‍ය කිලෝ 19,000කට අධිකයි: සැකකරුවන් 353,040ක් අත්අඩංගුවේ"
     }
   ]
 }
