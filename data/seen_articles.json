@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "18563e5112529b19",
-      "url": "https://www.newswire.lk/2026/12/23/hollywood-legend-clint-eastwood-dies-at-96",
-      "title": "Hollywood legend Clint Eastwood dies at 96",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-23T18:34:48.338856+05:30",
-      "card_headline": "හොලිවුඩයේ සදාස්ීය දැවැන්තයෙක් වන Clint Eastwood වයස අවුරුදු 96කදී ජීවිතක්ෂයට"
-    },
-    {
-      "url_hash": "a7257c59dd4cef25",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQXzVDT0lITnFsRFZoUlVrTE9wQUdQSTNub1dSR3JqUDJGMXB0RnRFeG1maExjdGFPRlNNaXlacmhqSjhpSjQ3N05ob01uUF9SamFzWnlWOGItRlhDYW1VOXpOdTUtOEdxMDMzSWhfTEZPWkUzR2VOTkd2Nlo3RGhZdGhEYXNveXJaZUViTmZhakpfSFV2QngtRXdIUV9ZUlJ5RzMzc3NDYWp5d2FqR1R2Wk5INDlyMFB5SllYVy1rVW1EOFU1Q3c",
-      "title": "Udayanath Perera named Outstanding Entrepreneur of Sabaragamuwa Province 2026",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-23T18:51:32.232453+05:30"
-    },
-    {
       "url_hash": "6c0cb2ac0552c223",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHFrVFJaYXBZVGo2MTRJcVVHMFJINllpNjFPUkM0SUF2OU51TWVYU3lXS0FIUHRjdjdlUGpZNzR5Ri1obWUxWU8ybEJDczhTT1VuMkQ1UTVIdzNHMS1pQVBlYkNqM0U0OGFJNG51Z0ZaVjJ0N0tUS01aLXQtaV96a3VTWERlT3FPdExHM0QwXzFoYVRTNmZwN0tmY3pROVdQcmJ3ZDJ5T1BHUFB0TFpKSlN1OVN4RW5WVXc",
       "title": "China’s Shenyang Mint firm wins € 6.4 m contract to supply 425 m coins",
@@ -11024,6 +11009,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2026-12-31T10:34:57.802451+05:30",
       "card_headline": "පොලිස් පුහුණු වැඩසටහනකට ශ්‍රී ලංකා පොලිස් ජ්‍යෙෂ්ඨ නිලධාරීන් පිරිසක් ඉන්දියාවට"
+    },
+    {
+      "url_hash": "5622f9edee2d75ed",
+      "url": "https://hiru.lk/zQhjF8",
+      "title": "ඉන්දියානු බැංකුවකට සයිබර් ප්‍රහාරයක් : ගිණුම් 67කින් ඉන්දීය රුපියල් කෝටි 5කට අධික මුදලක් සොරාගෙන",
+      "source_name": "Hiru News",
+      "seen_at": "2026-12-31T10:50:30.329172+05:30"
+    },
+    {
+      "url_hash": "45d8dcee1d33def2",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "source_name": "BBC World News",
+      "seen_at": "2026-12-31T10:50:46.087059+05:30",
+      "card_headline": "ඇමරිකාවෙන් චීන මෝටර් රථ සම්පූර්ණයෙන් තහනම්: නව නීතියක් 2042 දක්වා බලාත්මකයි"
     }
   ]
 }
