@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "c69868e45f1b2ed5",
-      "url": "https://hiru.lk/jgS4za",
-      "title": "වයස අවුරුදු 16ට අඩු දරුවන්ට සමාජ මාධ්‍ය ගිණුම් විවෘත කිරීම තහනම් කිරීමට මැලේසියාවෙන් තීරණයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T12:45:56.684700+05:30"
-    },
-    {
       "url_hash": "a7bf367aad207cc0",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdWE3ZkdpeHFpNUZBaTZad3UwSnNISHBIOWlVYmhjYm5zQzhTZUJFOVRzd2g5OUVKYXo5WGRVcFQwRGFaQXdVXzVqaWctbzRhSUVDYWhEeDljYkJTMlpJU2E4V281VGktd3o0a01iVmMyRko1YjM1MHRQYU5VRTQ1cXhyaUY3TmtuS2VKVksyMk5Dc2FkcTBkNXJPVFlFemN4WDhrU3BjUG9oblNCSmVVMGVBOTN2eU14ZzRsdlAtc1JXTl9HWmhCamNR",
       "title": "Bribery Commission complaint over alleged GMOA office at Health Ministry - Daily Mirror",
@@ -11019,6 +11012,13 @@
       "source_name": "EconomyNext (Business)",
       "seen_at": "2027-01-01T17:46:14.152739+05:30",
       "card_headline": "ශ්‍රී ලංකාවට සංචාරකයන් මිලියන 2.4ක්: ඉලක්කය මගහැරුණත් වාර්තාගත වර්ධනයක්"
+    },
+    {
+      "url_hash": "376f49cbf0fb3ff2",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1dzWmdSYTJBUUsxVVpHQnBtTE5JSGFxMzBiOG53NFgxRFJNWXRIZGFITEs4aXg2UjZLcTMyV0NGN3dkYVN2akoyV1NySUJmcDFrWGV4TUZkRWwwdEFwaGp5T2NCRU1aNDR4OVJLU0s5bnlidlBoMVlpRFFWOTRheTFxRk50OEN0R0FrMS0tcWI",
+      "title": "Srina Palace Nugegoda opens premium cosmetics wing",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T18:00:43.736367+05:30"
     }
   ]
 }
