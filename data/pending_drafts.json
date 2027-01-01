@@ -1432,15 +1432,13 @@
       "created_at": "2027-01-01T10:31:21.840182+05:30"
     },
     "4a297f2f": {
+      "draft_id": "4a297f2f",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122122459389558064",
       "title": "50% surcharge on vehicle imports removed, excise duty increased by 10%",
       "summary": "50% surcharge on vehicle imports removed, excise duty increased by 10% Ada Derana",
       "source_name": "Ada Derana",
       "category": "business",
-      "color_preset": "business",
-      "card_headline": "වාහන ආනයනයේ 50%ක අධිභාරය ඉවත් කෙරේ: **excise duty** 10%කින් ඉහළට",
-      "facebook_post": "වාහන ආනයනයන් සඳහා පනවා තිබූ 50%ක අධිභාරය (Surcharge) සම්පූර්ණයෙන්ම ඉවත් කිරීමට රජය පියවර ගෙන තිබේ. කෙසේ වෙතත්, එම සංශෝධනයට සමාන්තරව වාහන ආනයනික බද්ද වන excise duty (වාහනයක් ආනයනයේදී එන්ජින් ධාරිතාව සහ වටිනාකම අනුව රේගුවෙන් අය කරන ප්‍රධාන බද්ද) 10%කින් ඉහළ නැංවීමට කටයුතු කර ඇත.\n\nමෙම නව බදු සංශෝධනය මඟින් මෙරට වාහන වෙළඳපොළේ මිල ගණන් කෙරෙහි බලපෑමක් ඇති විය හැකි අතර, ආනයනකරුවන් සහ පාරිභෝගිකයන් මේ වන විට ඒ පිළිබඳ දැඩි අවධානයකින් පසුවෙයි. ආර්ථික ස්ථායීකරණ වැඩපිළිවෙළ යටතේ වාහන ආනයන නියාමනය විධිමත් කිරීම මෙහි මූලික අරමුණ වී තිබේ.",
-      "caption": "වාහන ආනයනයන් සඳහා පනවා තිබූ 50%ක අධිභාරය (Surcharge) සම්පූර්ණයෙන්ම ඉවත් කිරීමට රජය පියවර ගෙන තිබේ. කෙසේ වෙතත්, එම සංශෝධනයට සමාන්තරව වාහන ආනයනික බද්ද වන excise duty (වාහනයක් ආනයනයේදී එන්ජින් ධාරිතාව සහ වටිනාකම අනුව රේගුවෙන් අය කරන ප්‍රධාන බද්ද) 10%කින් ඉහළ නැංවීමට කටයුතු කර ඇත.\n\nමෙම නව බදු සංශෝධනය මඟින් මෙරට වාහන වෙළඳපොළේ මිල ගණන් කෙරෙහි බලපෑමක් ඇති විය හැකි අතර, ආනයනකරුවන් සහ පාරිභෝගිකයන් මේ වන විට ඒ පිළිබඳ දැඩි අවධානයකින් පසුවෙයි. ආර්ථික ස්ථායීකරණ වැඩපිළිවෙළ යටතේ වාහන ආනයන නියාමනය විධිමත් කිරීම මෙහි මූලික අරමුණ වී තිබේ.\n\n#VehicleImports #ExciseDuty #SriLankaEconomy #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Honda_Step_WGN_front.JPG/1280px-Honda_Step_WGN_front.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://pixabay.com/get/gaa1633ec791962c19d8f8662dafd0b67ed05d3f060dcfbd3ea4aa5a58f8aab967b0a2c315971d59637bda40b266e4dfdada5a81de92a7fc69aa5593523922f85_1280.jpg",
@@ -1448,15 +1446,7 @@
       ],
       "person_query": "",
       "topic_query": "Sri Lanka customs vehicle imports",
-      "unsplash_query": "cars port shipping",
-      "aththa_katha_recommended": true,
-      "aththa_katha_reason": "වාහන ආනයන බදු වෙනස්වීම සාමාන්‍ය ජනතාවගේ වාහන මිලදී ගැනීමේ සිහිනයට සහ සමස්ත වෙළඳපොළට සෘජුවම බලපාන තීරණයකි.",
-      "draft_id": "4a297f2f",
-      "created_at": "2027-01-01T10:46:02.491314+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 3688,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDmhrNzaVwSmEskiR9463qjVZw_-zdwACahprG_cXwVUuYdJDHJjEpgEAAwIAA3cAAz0E",
-      "text_message_id": 3689
+      "unsplash_query": "cars port shipping"
     },
     "fd52d11f": {
       "draft_id": "fd52d11f",
