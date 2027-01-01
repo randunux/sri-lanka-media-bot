@@ -1,32 +1,5 @@
 {
   "drafts": {
-    "31842bc2": {
-      "page": "voj",
-      "title": "Dozens feared dead after avalanche buries Kashmir village",
-      "summary": "Rescue operations are still under way and the death toll has not yet been confirmed.",
-      "source_name": "BBC World News",
-      "category": "world_news",
-      "color_preset": "breaking",
-      "card_headline": "කාශ්මීරයේ ගම්මානයක් හිම කන්දකට යටවී **පුද්ගලයින් 60ක් පමණ** මියගිය බවට සැකයක්",
-      "facebook_post": "ඉන්දීය පාලනය යටතේ පවතින කාශ්මීරයේ දුරස්ථ ගම්මානයක් මතට දැවැන්ත හිම කන්දක් කඩා වැටීම හේතුවෙන් පුද්ගලයින් 60 දෙනෙකු පමණ ජීවිතක්ෂයට පත්ව ඇති බවට සැක කෙරෙන බව කලාපීය ප්‍රධාන අමාත්‍ය Omar Abdullah ප්‍රකාශ කර තිබේ. අධික හිමපතනය හමුවේ Gurez නිම්නයේ GG Sheikh ගම්මානයේ පිහිටි නිවාස රැසක් සම්පූර්ණයෙන්ම හිම තට්ටුවලට යටවී ඇති බව විදෙස් මාධ්‍ය වාර්තා කරයි.\n\nවිපතට පත් ජනතාව මුදාගැනීම සඳහා ඉන්දියාවේ National Disaster Response Force (NDRF) කණ්ඩායම් කඩිනමින් පිටත් කර යවා ඇති නමුත් අයහපත් කාලගුණය හමුවේ එම ප්‍රදේශයට ළඟාවීම දැඩි අභියෝගයක් වී තිබේ. හිමාලයානු කලාපයට බලපා ඇති අයහපත් කාලගුණය හේතුවෙන් පසුගිය දින කිහිපය තුළ කාශ්මීරයේ 25 දෙනෙකු මියගොස් ඇති අතර, Sonamarg සංචාරක නිකේතනයේ සිරවී සිටි සංචාරකයින් 1,000කට වැඩි පිරිසක් මේ වන විට ආරක්ෂිත ස්ථාන කරා ඉවත් කර ඇත.",
-      "caption": "ඉන්දීය පාලනය යටතේ පවතින කාශ්මීරයේ දුරස්ථ ගම්මානයක් මතට දැවැන්ත හිම කන්දක් කඩා වැටීම හේතුවෙන් පුද්ගලයින් 60 දෙනෙකු පමණ ජීවිතක්ෂයට පත්ව ඇති බවට සැක කෙරෙන බව කලාපීය ප්‍රධාන අමාත්‍ය Omar Abdullah ප්‍රකාශ කර තිබේ. අධික හිමපතනය හමුවේ Gurez නිම්නයේ GG Sheikh ගම්මානයේ පිහිටි නිවාස රැසක් සම්පූර්ණයෙන්ම හිම තට්ටුවලට යටවී ඇති බව විදෙස් මාධ්‍ය වාර්තා කරයි.\n\nවිපතට පත් ජනතාව මුදාගැනීම සඳහා ඉන්දියාවේ National Disaster Response Force (NDRF) කණ්ඩායම් කඩිනමින් පිටත් කර යවා ඇති නමුත් අයහපත් කාලගුණය හමුවේ එම ප්‍රදේශයට ළඟාවීම දැඩි අභියෝගයක් වී තිබේ. හිමාලයානු කලාපයට බලපා ඇති අයහපත් කාලගුණය හේතුවෙන් පසුගිය දින කිහිපය තුළ කාශ්මීරයේ 25 දෙනෙකු මියගොස් ඇති අතර, Sonamarg සංචාරක නිකේතනයේ සිරවී සිටි සංචාරකයින් 1,000කට වැඩි පිරිසක් මේ වන විට ආරක්ෂිත ස්ථාන කරා ඉවත් කර ඇත.\n\n#KashmirAvalanche #KashmirNews #GurezValley #voiceofjustice #voj #news",
-      "photo_candidates": [
-        "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/8/80/Omar_Abdullah_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://pixabay.com/get/gc57f2bea84a89ea6223f089a17b3107830a0aa312a1e3561e3d872b88d588366deb2d44fb5cfa08884e3243c9332186fe05cd1e6ce9101ed19c278ac04c6815f_1280.jpg"
-      ],
-      "person_query": "Omar Abdullah",
-      "topic_query": "Kashmir Avalanche",
-      "unsplash_query": "snow avalanche mountain",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "31842bc2",
-      "created_at": "2026-12-31T14:34:03.877851+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 3550,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDd5rNhqG_R_OGP0tPduoNH3K_okQ1wACAxRrG_cXuVVJPqEs7LN2HQEAAwIAA3cAAz0E",
-      "text_message_id": 3551
-    },
     "1cbf3ac7": {
       "page": "voj",
       "title": "Shortcomings & party intervention: Minister reveals why Kaduwela Mayor resigned",
@@ -1589,6 +1562,29 @@
       "photo_message_id": 3686,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDmZrNy-lVDVdmzNgtJwhpCwBmCFnhgACOBprG_cXwVUy95V3m3_gUgEAAwIAA3cAAz0E",
       "text_message_id": 3687
+    },
+    "0b5f658c": {
+      "page": "voj",
+      "title": "New amendments to Sri Lanka Cricket Act gazetted: What’s changing?",
+      "summary": "By Newswire Editorial The government has gazetted a Bill to amend the Sri Lanka Cricket Act, No. 30 of 2026, Continue Reading The post New amendments to Sri Lanka Cricket Act gazetted: What’s changing? appeared first on Newswire .",
+      "source_name": "NewsWire (Local)",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "ශ්‍රී ලංකා ක්‍රිකට් පනතට නව සංශෝධන: **අධ්‍යක්ෂ මණ්ඩලයේ සුදුසුකම්** සහ බලතල වෙනස් වෙයි",
+      "facebook_post": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ (SLC) අධ්‍යක්ෂ මණ්ඩල සාමාජිකයින්ගේ සුදුසුකම්, අනිවාර්ය සිසිලන කාලසීමාවන් (Cooling-off periods) සහ අමාත්‍යවරයාගේ අධීක්ෂණ බලතල පුළුල් කරමින් නව පනත් කෙටුම්පතක් ගැසට් කර තිබේ. තරුණ කටයුතු හා ක්‍රීඩා අමාත්‍යවරයාගේ නියෝග මත මෙම ගැසට් නිවේදනය නිකුත් කර ඇත.\n\nමෙම නව සංශෝධන යටතේ ක්‍රිකට් ආයතනයේ ස්වාධීන අධ්‍යක්ෂවරුන් පත් කිරීම සඳහා දැඩි කොන්දේසි පනවා ඇති අතර, හිටපු නිලධාරීන්ට සිව් අවුරුදු සිසිලන කාලයකින් පසුව පමණක් ඊට සුදුසුකම් ලැබිය හැකිය. එමෙන්ම, අමාත්‍යවරයාට ශ්‍රී ලංකා ක්‍රිකට් ආයතනයෙන් ප්‍රගති වාර්තා කැඳවීමට සහ අතිරේක පැහැදිලි කිරීම් ලබා ගැනීමට පුළුල් බලතල හිමිවන බව ක්‍රීඩා අමාත්‍යාංශය පවසයි.",
+      "caption": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ (SLC) අධ්‍යක්ෂ මණ්ඩල සාමාජිකයින්ගේ සුදුසුකම්, අනිවාර්ය සිසිලන කාලසීමාවන් (Cooling-off periods) සහ අමාත්‍යවරයාගේ අධීක්ෂණ බලතල පුළුල් කරමින් නව පනත් කෙටුම්පතක් ගැසට් කර තිබේ. තරුණ කටයුතු හා ක්‍රීඩා අමාත්‍යවරයාගේ නියෝග මත මෙම ගැසට් නිවේදනය නිකුත් කර ඇත.\n\nමෙම නව සංශෝධන යටතේ ක්‍රිකට් ආයතනයේ ස්වාධීන අධ්‍යක්ෂවරුන් පත් කිරීම සඳහා දැඩි කොන්දේසි පනවා ඇති අතර, හිටපු නිලධාරීන්ට සිව් අවුරුදු සිසිලන කාලයකින් පසුව පමණක් ඊට සුදුසුකම් ලැබිය හැකිය. එමෙන්ම, අමාත්‍යවරයාට ශ්‍රී ලංකා ක්‍රිකට් ආයතනයෙන් ප්‍රගති වාර්තා කැඳවීමට සහ අතිරේක පැහැදිලි කිරීම් ලබා ගැනීමට පුළුල් බලතල හිමිවන බව ක්‍රීඩා අමාත්‍යාංශය පවසයි.\n\n#SriLankaCricket #SLC #SportsAct #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://www.newswire.lk/wp-content/uploads/2027/01/Sri-Lanka-Cricket-Act-1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Flag_of_Sri_Lanka_Cricket.svg/1280px-Flag_of_Sri_Lanka_Cricket.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/The_clouds_roll_in.jpg/1280px-The_clouds_roll_in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      ],
+      "person_query": "",
+      "topic_query": "Sri Lanka Cricket",
+      "unsplash_query": "cricket stadium sri lanka",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "0b5f658c",
+      "created_at": "2027-01-01T10:31:21.840182+05:30"
     }
   }
 }
