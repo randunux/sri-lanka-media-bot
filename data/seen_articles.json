@@ -1,29 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "75717bc33960ea78",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYdnotTFRoWDMwQUhCSElFZDh4V3N2eHA2UHR5TEN6NGxTV19BVlJVaXdqWGg3ZjBMYnhqeEMzOXRtMkRyMUx3",
-      "title": "Five Sri Lankans arrested at Mumbai Airport over train jewellery thefts",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T15:16:24.442085+05:30",
-      "card_headline": "දුම්රියවල ස්වර්ණාභරණ සොරාගත් ශ්‍රී ලාංකිකයින් 5 දෙනෙකු Mumbai Airport හිදී අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "1a180e0e8f9f2316",
-      "url": "https://www.newswire.lk/2026/12/24/last-warning-dmt-to-destroy-unclaimed-vehicle-number-plates-after-january-31",
-      "title": "Last warning: DMT to destroy unclaimed vehicle number plates after January 31",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T15:16:56.202900+05:30",
-      "card_headline": "DMT පරිශ්‍රයේ නොගත් වාහන අංක තහඩු 100,000ක් විනාශ කිරීමට අවසන් නිවේදනයක්"
-    },
-    {
-      "url_hash": "290ba4ad8ee8208a",
-      "url": "https://www.newswire.lk/2026/12/24/lpg-shipment-arrives-today-litro-assures-adequate-supplies-for-january",
-      "title": "LPG shipment arrives today; Litro assures adequate supplies for January",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T15:31:19.754866+05:30"
-    },
-    {
       "url_hash": "fc9dbc04b19987a5",
       "url": "https://www.newswire.lk/2026/12/24/special-prayers-offered-on-pitch-ahead-of-india-sri-lanka-2nd-t20i-video",
       "title": "Special prayers offered on pitch ahead of India-Sri Lanka 2nd T20I (Video)",
@@ -11025,6 +11002,28 @@
       "source_name": "Daily FT",
       "seen_at": "2027-01-01T06:01:42.924945+05:30",
       "card_headline": "පසුගිය වසර තුළ රුපියලේ අගය 7.2කින් අවප්‍රමාණය වී ඇතැයි වාර්තා වේ"
+    },
+    {
+      "url_hash": "874f11276fea9dfa",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53a0xCWlpsd25JLU5aaGM3bmpuTUdqTGlvX3hwZUc5aVE1ZjZNYWYzM0VnaHRKN05yUGNvNG1aWGJOWXpZMkJYMA",
+      "title": "Sri Lanka Business News & Financial Updates",
+      "source_name": "Ada Derana Biz",
+      "seen_at": "2027-01-01T06:45:46.210902+05:30"
+    },
+    {
+      "url_hash": "54d0bb1d53008028",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-01T06:45:46.223907+05:30"
+    },
+    {
+      "url_hash": "fe0ab5ae2db43d8b",
+      "url": "https://hiru.lk/5JYfky",
+      "title": "සබරගමුව පළාතෙත්, ගාල්ල, මාතර සහ කළුතර දිස්ත්‍රික්කවලත් අද පස්වරුවේ වැසි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T06:46:45.165220+05:30",
+      "card_headline": "සබරගමුව ඇතුළු දිස්ත්‍රික්ක කිහිපයකට අද පස්වරුවේ වැසි ඇතිවන බවට කාලගුණ නිවේදනයක්"
     }
   ]
 }
