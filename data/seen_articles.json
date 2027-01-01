@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "f4f34fb40fd37eff",
-      "url": "http://island.lk/the-empty-chair-at-christmas",
-      "title": "The empty chair at Christmas",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T06:01:04.349035+05:30"
-    },
-    {
-      "url_hash": "ddea19ac2b276ee1",
-      "url": "http://island.lk/fishers-protest-outside-tmannar-navy-base-demanding-action-against-tn-trawlers",
-      "title": "Fishers protest outside T’mannar Navy base demanding action against TN trawlers",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T06:01:32.516469+05:30",
-      "card_headline": "ඉන්දීය ඩ්‍රෝලර් යාත්‍රා පාලනය කරන්නැයි ඉල්ලා තලෙයිමන්නාරමේ ධීවරයන්ගෙන් ප්‍රබල විරෝධතාවක්"
-    },
-    {
       "url_hash": "14826fe8f2a2a091",
       "url": "http://island.lk/once-opposed-now-under-study-sri-lanka-government-faces-political-test-over-india-bridge",
       "title": "Once opposed, now under study: Sri Lanka government faces political test over India bridge",
@@ -11028,6 +11013,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-01T12:31:01.208802+05:30",
       "card_headline": "ප්‍රමුඛ පෙළේ ව්‍යාපාරිකයන් දෙදෙනෙක් අතර රුපියල් බිලියන 4.28ක දේපළ ගනුදෙනුවක්"
+    },
+    {
+      "url_hash": "e1bdaaf3b76da0d4",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPN2JKZWpyUnNUeTN6YkE0VkQtS1VhOUFxUVZaRFYyMWZrZ3pLRHBPWjFkeTJqRGY2NkdHMFJuMGxvSE1neGZRc2tyaTZFYXpBV0UyX2tYWjlITHVfYkdEc3N1SUdpQ0M1VVQwSnV6cmFfM3pncmdQR29sNVRlLVh4dXZiVDZSTmNlYmVlX0ptZzNIUXdoSTJYa1JOLWZ5bHJ1OVJab1dSSHZMcWxjU2tNOTA1a0YwUGx1OVZQMFJ6d0FzM1ZYQWR6bHpQenBXRGNMMHMxemtVc25VeWNwLXVobjBLVWRkUE9YX3BFck5tenROY1dpSGJaUHJkNVU4SnZJenRWMXZvYTRZRTRSYjZaeGxjRFo5RkJ0U0dleWZuQkRfVmt3aDNMM0tpeldwNlVGQTNveWdKZFB0RkU2ZTRTLWlkM3pUMGNmRVFqekYxb3puNFp5RlNJMmFFWjh2QmZWZWJTTUk1cWl1V3Itcnd4WXZobE5iekI2V3pVeGRGZTVsdFVyMzE1aUpJRGlQcTEwNzNSSmtn",
+      "title": "Christell first to launch DUTEXOME hair restoration therapy in Sri LankaIn yet another landmark development for Sri Lanka’s aesthetic and wellness industry, Christell—leading biohacking and longevity hub, introduced DUTEXOME therapy to the country f",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T12:45:50.674646+05:30"
+    },
+    {
+      "url_hash": "72cce816ff521f85",
+      "url": "https://www.newswire.lk/2027/01/01/cbsl-names-37-entities-individuals-in-unauthorized-finance-business-crackdown",
+      "title": "CBSL names 37 entities, individuals in unauthorized finance business crackdown",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T12:46:03.848791+05:30",
+      "card_headline": "නීතිවිරෝධී මූල්‍ය ව්‍යාපාරිකයන්ට එරෙහිව දැඩි පියවර: ආයතන සහ පුද්ගලයන් 37ක් නම් කරයි"
     }
   ]
 }
