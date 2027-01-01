@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "11743ca2251d0b3b",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pNXdYNE1odGNpUDRlbENuV3ZaeWNWaGw2aW5XemxaQWU4ZzF6TlliUW5ET0FRM184VWt2U3U1b1R0eFdISFlF",
-      "title": "England to tour Pakistan instead of Sri Lanka in next WTC cycle",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T20:15:55.012235+05:30"
-    },
-    {
       "url_hash": "8763110b33dca219",
       "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
@@ -11020,6 +11013,13 @@
       "source_name": "ESPNcricinfo - Sri Lanka Cricket",
       "seen_at": "2027-01-01T09:01:04.585602+05:30",
       "card_headline": "ඉන්දියාවට එරෙහි තරගයේදී ශ්‍රී ලංකා පිල වෙනස්කම් තුනක් සිදු කරයි"
+    },
+    {
+      "url_hash": "a726a2a35d155169",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYVko1eHlUSUJKU3NhNU9EeHludHRwUHllS201S1hQRkRBaXU1WWhuYWdqeF9CWWhiNU5heWU0OW1GdE55Q1FUNXhObEdHaUJISnd0aVRzMXZQVmVmRUtDZFA2OGY4RFFpUmk0OWMyd0pkcGpGMnRnWi1teUw5Zw",
+      "title": "Protest in support of Cuba in Colombo….",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T09:15:44.980388+05:30"
     }
   ]
 }
