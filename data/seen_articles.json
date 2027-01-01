@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8a3c389823192a1b",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iMVRSbWYyMFVyMWExZDVPQVZrckduLWVudGpaTXZYV05LREIxbWUwczNIbXN3b2NZNGFhYW1wNG1xV09velJR",
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T14:00:48.621719+05:30"
-    },
-    {
-      "url_hash": "1abd87b6c53c7b95",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLSm9abUJIaG0xVm9ranlhcUZuMS1IR2ZuQUV1dFplRWNqQnpGY1l3YWRsV0FoWjFWYmhibTNQUFI0S3VMQ1dj",
-      "title": "No ongoing talks on bridge linking Sri Lanka and India – Minister Nalinda",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T14:01:20.621135+05:30",
-      "card_headline": "ඉන්දියාව සහ ලංකාව යා කෙරෙන පාලමක් ඉදිකිරීමට කිසිදු සාකච්ඡාවක් නෑ — ඇමති නලින්ද"
-    },
-    {
-      "url_hash": "396f1108f8540240",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcE9YSk5NdXlBLVFZbWVLSmhIUTJJRy1mSG1za091NnJNT0NMM3g1RVJ1OE1IYlVOY1pFTmhqNHpsVjVpYnN4Z3ZOenhHVHM4cXNWZHR5bTZOTDZ5UTZodUQ2czlvck42OGgxc3BFUzJMVDZ1MWl5VGZobnAzLTEyN2xSTjAwSGJCc1Fjbw",
-      "title": "Sri Lanka Celebrates Christmas Across the Island",
-      "source_name": "Newsfirst.",
-      "seen_at": "2026-12-25T14:15:44.209705+05:30"
-    },
-    {
-      "url_hash": "056532f55b86e569",
-      "url": "https://hiru.lk/c6y3C1",
-      "title": "වසර තුනකට පසු ෂාරුක් ඛාන් යළි සිනමා තිරයට – ‘King’ වෙනුවෙන් ලොව පුරා රසික සැණකෙළි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T14:15:44.220449+05:30"
-    },
-    {
       "url_hash": "3293f53646414771",
       "url": "https://dailynews.lk/2026/12/25/breaking-news/1059331/fitch-upgrades-sri-lanka-insurance-life-to-aa-lka-national-ifs-rating-with-a-stable-outlook",
       "title": "Fitch upgrades Sri Lanka Insurance Life to ‘AA-(lka)’ National IFS Rating with a Stable Outlook",
@@ -11015,6 +10986,37 @@
       "source_name": "Hiru News",
       "seen_at": "2027-01-01T19:17:21.243826+05:30",
       "card_headline": "දුම්රිය මාර්ගය හරහා ගිය සිසුන් තිදෙනෙකු දුම්රියක ගැටී එක් අයෙකුට තුවාල"
+    },
+    {
+      "url_hash": "130c7b62025763e8",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3JhTVQzYWI3UUNBRGswelN2dWtVLV9DQmpjOEJONGQ5Y2lqWlhDLTBfVnJOUXJ4N3FaZkVUemItb0p2WE9reDVFSmxWUXlSUXhGMmpYVzk2Q1ZuT0M4NHpZLURmZk1HY3hoNnhBTWJYR243d3V2MXA5d0VnUm9lR2N2Yl9TUkh5R003RzVXOXF0dnRGNG1rZXNQZmxGYUUzaW9uaDhR",
+      "title": "Platned innovating for the future with AI focus",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2027-01-01T19:30:36.347619+05:30"
+    },
+    {
+      "url_hash": "1d7d55fcdca778cc",
+      "url": "https://hiru.lk/L1t4gV",
+      "title": "කොහුවල රතිඤ්ඤා අලෙවි කරමින් සිටි පුද්ගලයා ඝාතනය කළ වෙඩික්කරු කුලියාපිටියේදී අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T19:33:54.782197+05:30",
+      "card_headline": "කොහුවල වෙඩි තබා පුද්ගලයා ඝාතනය කළ ප්‍රධාන වෙඩික්කරු කුලියාපිටියේදී පොලිස් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "7e5cb1a0778bc9b4",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2k5ZHRMU2daVUp3akl3Y0ozNlQ4b0QzZlJmWDlxcFliNVFXMFdPZTFvYVdOUHBKMEpmeTNiaDhOcWcxMUQxZmdoQi1rNkl2VW1wRF9XdlQzRzVYUi05SGtENnlzSW5FSXUwdGNHS25meUt5XzBSeGZ0YTZMa1pZSzI3dWpNNS11NjN1eWdWMFRwS1FqOWRDTlkwSkJ5VWJyeXRWUlNJSmM5Zw",
+      "title": "Sri Lanka: Foundation Stones Laid For 124 Houses Under Indian Housing Project",
+      "source_name": "MenaFN",
+      "seen_at": "2027-01-01T19:34:04.586234+05:30",
+      "card_headline": "ඉන්දීය ආධාර යටතේ ක්‍රියාත්මක නිවාස ව්‍යාපෘතියට නව නිවාස 124ක් සඳහා මුල්ගල් තැබේ"
+    },
+    {
+      "url_hash": "8544cb6876f3a779",
+      "url": "https://www.newswire.lk/2027/01/01/first-school-term-of-2027-to-begin-on-january-4",
+      "title": "First school term of 2027 to begin on January 4",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T19:34:13.880080+05:30",
+      "card_headline": "2027 පාසල් පළමු වාරය ජනවාරි 4 වැනිදා ආරම්භ වන බව අධ්‍යාපන අමාත්‍යාංශය දන්වයි"
     }
   ]
 }
