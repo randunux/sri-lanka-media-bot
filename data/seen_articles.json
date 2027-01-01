@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a7bf367aad207cc0",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdWE3ZkdpeHFpNUZBaTZad3UwSnNISHBIOWlVYmhjYm5zQzhTZUJFOVRzd2g5OUVKYXo5WGRVcFQwRGFaQXdVXzVqaWctbzRhSUVDYWhEeDljYkJTMlpJU2E4V281VGktd3o0a01iVmMyRko1YjM1MHRQYU5VRTQ1cXhyaUY3TmtuS2VKVksyMk5Dc2FkcTBkNXJPVFlFemN4WDhrU3BjUG9oblNCSmVVMGVBOTN2eU14ZzRsdlAtc1JXTl9HWmhCamNR",
-      "title": "Bribery Commission complaint over alleged GMOA office at Health Ministry - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-25T12:46:07.657197+05:30",
-      "card_headline": "සෞඛ්‍ය අමාත්‍යාංශයේ GMOA කාර්යාලයක් පවත්වාගෙන යාම ගැන අල්ලස් කොමිසමට පැමිණිල්ලක්"
-    },
-    {
-      "url_hash": "9a8d85afef376332",
-      "url": "https://www.newswire.lk/2026/12/25/ird-surpasses-2026-revenue-target-collects-rs-2645-5-billion",
-      "title": "IRD surpasses 2026 revenue target, collects Rs. 2,645.5 billion",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T12:46:20.517359+05:30",
-      "card_headline": "ඉලක්ක ඉක්මවූ දේශීය ආදායම් දෙපාර්තමේන්තුව රුපියල් බිලියන 2,645ක් අය කර ගනියි"
-    },
-    {
-      "url_hash": "49495f3e637ef2b4",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnoyNHZRZWYzdnIxcW9YLUNtMEJTUG5oc3lXeW81YW4zOFhUakRxbEN2ekhGYkFsbW9wUWc4V2xXTEV3b0VLd0IyZ1k4Z3M5TDRSdWM5ZFpQN0NreHJxbzdDcmJYVlRxNlJWbTYyYVIyb3JIeGxmZFpqVUVZOVNldUlkSG15b1FocTZsVUZvLXhoOVZMUE5vOFVuMFBwSDlobzItdW9yVENDQXJUMEhnODV3",
-      "title": "Deep Depression Threatens Sri Lanka, Maldives; Heavy Rains, Flood Warnings Issued",
-      "source_name": "DD News",
-      "seen_at": "2026-12-25T13:02:31.316430+05:30",
-      "card_headline": "ශ්‍රී ලංකාවට සහ මාලදිවයිනට ප්‍රබල පීඩන අවපාතයකින් දැඩි ගංවතුර අවදානමක්"
-    },
-    {
       "url_hash": "684a14e89d80d512",
       "url": "https://www.newswire.lk/2026/12/25/slpp-calls-for-former-bangladesh-pm-sheikh-hasinas-safe-return-and-fair-trial",
       "title": "SLPP calls for former Bangladesh PM Sheikh Hasina’s safe return and fair trial",
@@ -11019,6 +10995,27 @@
       "title": "Srina Palace Nugegoda opens premium cosmetics wing",
       "source_name": "Daily FT",
       "seen_at": "2027-01-01T18:00:43.736367+05:30"
+    },
+    {
+      "url_hash": "c72b8bc2764c350a",
+      "url": "https://www.newswire.lk/2027/01/01/india-and-pakistan-exchange-lists-of-nuclear-installations-for-36th-consecutive-year",
+      "title": "India and Pakistan exchange lists of nuclear installations for 36th consecutive year",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T18:15:46.481197+05:30"
+    },
+    {
+      "url_hash": "b126a1694d5eafe0",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQandPektGdERBUEVWX2daUzljd2xNVEhpeTRXS2dDUV9od1c2aDhkRUprUDk2aDF4Vjd4UGM0V1RVTUNCX2V4MTdYOEdiaEtQSndydkcxcTFDcXFEWFVlQ3Nnb2hOdG16ZDZ4UENraWZEM09HTEJJNThCZ2RpeHpENXozelgzTzhKZDVITEJMRmhDclhabW96RHk1VQ",
+      "title": "Sri Lanka stock market closed on January 1",
+      "source_name": "marketscreener.com",
+      "seen_at": "2027-01-01T18:15:46.497362+05:30"
+    },
+    {
+      "url_hash": "df22ed56a47db542",
+      "url": "https://www.cricinfo.com/ci/content/story/1570029.html",
+      "title": "Ashley de Silva steps down as SLC CEO after 14 years",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2027-01-01T18:16:36.100067+05:30"
     }
   ]
 }
