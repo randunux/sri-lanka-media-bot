@@ -1,35 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "396f6aa65325f11f",
-      "url": "https://www.newswire.lk/2026/12/25/who-reviews-chinas-first-mers-cases-since-2015",
-      "title": "WHO reviews China’s first MERS cases since 2015",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T13:31:17.131329+05:30"
-    },
-    {
-      "url_hash": "8caead6b3c5e664a",
-      "url": "https://hiru.lk/H8mHXb",
-      "title": "බංග්ලාදේශ අගමැති ජනවාරියේ ඉන්දියාවට – මතභේදාත්මක කරුණු රැසක් ගැන සාකච්ඡා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T13:31:17.142851+05:30"
-    },
-    {
-      "url_hash": "7fb5b415a37ea86f",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6ZWRYMjl1R0ZMdlNIOHlZRDFWWmpzME04OU9RNjJKYkhUMy1TWjZxbUJEUHFXOEx5TlJ5aDM5d0lEaDNEdFRV",
-      "title": "Sri Lanka's Foreign Minister Vijitha Herath meets Rwandan Prime Minister",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T13:31:56.644372+05:30",
-      "card_headline": "විදේශ අමාත්‍ය විජිත හේරත් රුආන්ඩා අග්‍රාමාත්‍යවරයා හමුවෙයි: ද්විපාර්ශ්වික සබඳතා ගැන සාකච්ඡා"
-    },
-    {
-      "url_hash": "23b5cf5491c9c283",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEppUXlJWDhOa0E3UWc3NWtVSUtWT3JJNVAwbS1RMGJRQnBpdjlJZXNGQlNuXzZlWXVzeVBfZmJrUXlGeVJ4MHk0WHEyaUZ5eExaMExxNGxBbWdIWXhpM0x4WE9vVFFSdWlqa1dDUERjaUtrT3BDY3lWcXY4eTFWa05xeUZhRF82cnZ3MDFHOTlxLWJOSFVHZThNUENVQQ",
-      "title": "District Results - Kegalle",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T13:46:11.250800+05:30"
-    },
-    {
       "url_hash": "8b61f10ea5e8e88c",
       "url": "https://hiru.lk/K0ktP5",
       "title": "පේරු රාජ්‍යයේ නායයෑමෙන් මියගිය සංඛ්‍යාව 64 දක්වා ඉහළට",
@@ -11014,6 +10985,36 @@
       "source_name": "EconomyNext (Business)",
       "seen_at": "2027-01-01T18:46:56.428707+05:30",
       "card_headline": "පරිසර ආරක්ෂණ බලපත්‍ර ලබා ගැනීමට මාර්ගගත ක්‍රමවේදයක් CEA හඳුන්වා දෙයි"
+    },
+    {
+      "url_hash": "b320c466bd0e49e3",
+      "url": "https://www.newswire.lk/2027/01/01/sajith-provides-financial-aid-laptop-to-student-who-developed-ecg-machine-prototype",
+      "title": "Sajith provides financial aid & laptop to student who developed ECG machine prototype",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T19:01:10.874463+05:30"
+    },
+    {
+      "url_hash": "6d98d6bf869ee6a7",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-01T19:01:10.886116+05:30"
+    },
+    {
+      "url_hash": "002fb87b38f51c81",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41UHFsWXQ4VVZlUWpBLXRtUmJOaUpFcUNFQkdTR3pUbndlWmZQSkdUUEF6ZXlPUlZLWUlxTlpfWlRMcGViVWRR",
+      "title": "Gang rivalry suspected as inmate hospitalised after attack at Welikada Prison",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T19:01:34.215798+05:30",
+      "card_headline": "වැඩිකාරයින් අතර ගැටුමකින් වැලිකඩ සිරකරුවෙක් රෝහලට: ප්‍රහාරයට හේතුව කල්ලීන්ගේ කෝන්තරයක්?"
+    },
+    {
+      "url_hash": "45f07e64e1434a88",
+      "url": "https://hiru.lk/C5bGzH",
+      "title": "පොලිස් නිලධාරියෙකුට පහර දුන් 'තනි ඇටයා' රිමාන්ඩ්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T19:06:59.796326+05:30",
+      "card_headline": "පොලිස් නිලධාරියෙකුට පහර දුන් 'තනි ඇටයා' රක්ෂිත බන්ධනාගාරගත කෙරේ"
     }
   ]
 }
