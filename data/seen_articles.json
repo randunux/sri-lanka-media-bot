@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1f314a8d30441c38",
-      "url": "https://hiru.lk/yNwtr0",
-      "title": "ගාල්ලේ ප්‍රධාන නත්තල් දේව මෙහෙයට විදෙස් සංචාරකයින් ද එක්වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T11:31:34.128151+05:30"
-    },
-    {
-      "url_hash": "ed321a9162d243d2",
-      "url": "https://hiru.lk/8JJsK6",
-      "title": "සුක්කානමක් සහ පැඩල් නොමැති ටෙස්ලා Cybercab පළමු වරට පාරිභෝගිකයෙකුට අලෙවි කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T11:31:49.097472+05:30",
-      "card_headline": "සුක්කානමක් සහ පැඩල් නොමැති Tesla Cybercab පළමු වරට පාරිභෝගිකයෙකුට අලෙවි කරයි"
-    },
-    {
       "url_hash": "d3985c700c3ef015",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Xb28xbTlEZW44NFFkUWJ5S25VOHdORnN6WkZQTktqTGtZMmdxb1BVX2s5RXlkcm80clJlcGg1NXNlLXVLTFk4",
       "title": "Dilith Jayaweera emphasises unity, peace and vision of a ‘Happy Nation’ in Christmas message",
@@ -11019,6 +11004,20 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-01T16:46:17.763763+05:30",
       "card_headline": "ගොවි අර්බුදය විසඳන්න ජනාධිපතිට ඩඩ්ලි සිරිසේනගෙන් හදිසි ඉල්ලීමක්"
+    },
+    {
+      "url_hash": "851e3058aa1d1564",
+      "url": "https://hiru.lk/5Vk040",
+      "title": "ශ්‍රී ලාංකිකයින් බවට සැක කෙරෙන පිරිසක් ඇතුළු 93ක් මැලේසියාවේදී අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T17:00:52.908470+05:30"
+    },
+    {
+      "url_hash": "16e2b32beb207914",
+      "url": "https://www.newswire.lk/2027/01/01/sri-lanka-confirms-malaysia-arrests-nationality-of-detainees-being-verified",
+      "title": "Sri Lanka confirms Malaysia arrests, nationality of detainees being verified",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T17:01:54.179214+05:30"
     }
   ]
 }
