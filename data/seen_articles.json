@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b2330f57dfa03494",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHBHQkFTM2hSTk1DTjdILWVoUkhJcy1sMFFfdkR3c3JJZWpsNy1pTkthRjlIMEVRbzMtZlZNWTEwcTVvRTdzU2RFOUFGNGNvZ1VmWFJOMk9rMk9mY1l3N0FvWG1xNkR1THA1UEVqTEFxVXI3SVNwbTg4XzNVRTViQ0h1WGoyOEdCVmlDN19SbVdiR3ZSWExFQU56QUM5dVBHaTlfOA",
-      "title": "Secondary Bond market remains quiet; yields consolidate",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T06:01:04.235866+05:30"
-    },
-    {
-      "url_hash": "17d55a163fc635dc",
-      "url": "http://island.lk/sakiths-stellar-feat-and-others-dream",
-      "title": "Sakith’s stellar feat and others’ dream",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T06:01:04.247454+05:30"
-    },
-    {
       "url_hash": "493b658d9d381a0f",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTWYtdXp5SEZMQTZZTXl2VWpiWldfSE5MSEtZUmIxeXdTLVBGU1BqOXRQNGwyU0pkV3o2STVlbEo3TUxaV3h0eTJGRmY3c1d6d2VneEc1c05nOW81X0RZVXR3TDY3d0t1Zjl0aC02WG9WMG5FMEJ1aTdpUmRMUnU3YnhCdFhaS2Q1R2NmTWRTR3JQSzl2RlkyTXNzM3hRZVNX",
       "title": "India may reduce appetite for FTA upgrade, warns FICCI Chief",
@@ -11026,6 +11012,21 @@
       "source_name": "Ada Derana",
       "seen_at": "2027-01-01T11:48:01.563249+05:30",
       "card_headline": "ජනවාරි මාසයේදී ඉන්ධන මිල වෙනසක් නොවන බව CPC සභාපති නිවේදනය කරයි"
+    },
+    {
+      "url_hash": "0cfc33c97cb34352",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HT3VIbTNiRlUyeFJtblEzWncwbjBOSUlWVEVrUzFtRFV5RlJiREJ2MFFYYXJIVG5RZnczNmQtd2xvN2wxN0JJ",
+      "title": "Loud audio equipment banned on all SLTB buses from today",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T12:00:44.994744+05:30"
+    },
+    {
+      "url_hash": "0d6667332a442f0e",
+      "url": "https://www.lankabusinessonline.com/2027/01/01/video-optimus-gen-3-tesla",
+      "title": "VIDEO: Optimus Gen 3 | Tesla",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2027-01-01T12:01:00.092860+05:30",
+      "card_headline": "කිසිදු මානව පාලනයකින් තොරව ක්‍රියාත්මක වන Tesla Optimus Gen 3 රොබෝවරු එළිදක්වයි"
     }
   ]
 }
