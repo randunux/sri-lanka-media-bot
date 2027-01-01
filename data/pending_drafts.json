@@ -1540,15 +1540,13 @@
       "text_message_id": 3675
     },
     "3f7d46fd": {
+      "draft_id": "3f7d46fd",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122122450407558064",
       "title": "400 Coca-Cola cans illegally imported from Vietnam seized in Sri Lanka",
       "summary": "By Newswire Editorial A total of 400 Coca-Cola beverage cans illegally imported from Vietnam have been seized and produced before Continue Reading The post 400 Coca-Cola cans illegally imported from Vietnam seized in Sri Lanka appeared first on Newswire .",
       "source_name": "NewsWire (Local)",
       "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "වියට්නාමයේ සිට නීතිවිරෝධී ලෙස ගෙන වූ **Coca-Cola කෑන් 400ක්** අධිකරණයට",
-      "facebook_post": "ශ්‍රී ලංකාවේ පවතින නීතිමය ලේබල් කිරීමේ රෙගුලාසි උල්ලංඝනය කරමින් වියට්නාමයේ සිට නීතිවිරෝධී ලෙස මෙරටට ආනයනය කරන ලද Coca-Cola බීම කෑන් 400ක් මහජන සෞඛ්‍ය පරීක්ෂකවරුන්ගේ සංගමය (PHIU) විසින් අත්අඩංගුවට ගෙන අධිකරණයට ඉදිරිපත් කර තිබේ. මෙම බීම වර්ගය වියට්නාමය තුළ පමණක් අලෙවි කිරීමට අවසර දී තිබුණද, කිසිදු නිසි අනුමැතියකින් තොරව මෙරට වෙළඳපොළට නිකුත් කර ඇති බව පරීක්ෂණවලදී අනාවරණය වී ඇත.\n\nඅදාළ බීම කෑන් මත වන සියලුම තොරතුරු වියට්නාම භාෂාවෙන් පමණක් මුද්‍රණය කර ඇති අතර, එය වියට්නාමය තුළ පමණක් අලෙවි කළ යුතු බවට විශේෂ සඳහනක්ද එහි අඩංගු වේ. බීම වර්ගවල ගුණාත්මකභාවය කෙසේ වෙතත්, ව්‍යාපාරිකයන් රටේ නීතිය නොසලකා හරිමින් අධික ලාභ අපේක්ෂාවෙන් මෙවැනි නීතිවිරෝධී ජාවාරම්වල නිරත වන බව PHIU සංගමය දැඩි ලෙස පෙන්වා දෙයි. ප්‍රමිතීන්ට අනුකූල Coca-Cola නිෂ්පාදන වෙළඳපොළේ ඕනෑ තරම් තිබියදී මෙම නීති උල්ලංඝනය කිරීම බරපතල තත්ත්වයක් බව බලධාරීහු අවධාරණය කරති.",
-      "caption": "ශ්‍රී ලංකාවේ පවතින නීතිමය ලේබල් කිරීමේ රෙගුලාසි උල්ලංඝනය කරමින් වියට්නාමයේ සිට නීතිවිරෝධී ලෙස මෙරටට ආනයනය කරන ලද Coca-Cola බීම කෑන් 400ක් මහජන සෞඛ්‍ය පරීක්ෂකවරුන්ගේ සංගමය (PHIU) විසින් අත්අඩංගුවට ගෙන අධිකරණයට ඉදිරිපත් කර තිබේ. මෙම බීම වර්ගය වියට්නාමය තුළ පමණක් අලෙවි කිරීමට අවසර දී තිබුණද, කිසිදු නිසි අනුමැතියකින් තොරව මෙරට වෙළඳපොළට නිකුත් කර ඇති බව පරීක්ෂණවලදී අනාවරණය වී ඇත.\n\nඅදාළ බීම කෑන් මත වන සියලුම තොරතුරු වියට්නාම භාෂාවෙන් පමණක් මුද්‍රණය කර ඇති අතර, එය වියට්නාමය තුළ පමණක් අලෙවි කළ යුතු බවට විශේෂ සඳහනක්ද එහි අඩංගු වේ. බීම වර්ගවල ගුණාත්මකභාවය කෙසේ වෙතත්, ව්‍යාපාරිකයන් රටේ නීතිය නොසලකා හරිමින් අධික ලාභ අපේක්ෂාවෙන් මෙවැනි නීතිවිරෝධී ජාවාරම්වල නිරත වන බව PHIU සංගමය දැඩි ලෙස පෙන්වා දෙයි. ප්‍රමිතීන්ට අනුකූල Coca-Cola නිෂ්පාදන වෙළඳපොළේ ඕනෑ තරම් තිබියදී මෙම නීති උල්ලංඝනය කිරීම බරපතල තත්ත්වයක් බව බලධාරීහු අවධාරණය කරති.\n\n#CocaCola #PHIU #SriLankaNews #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://www.newswire.lk/wp-content/uploads/2027/01/Coke-Vietnam-PHI.jpg",
         "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/The_Kingsbury_Hotel.JPG/1280px-The_Kingsbury_Hotel.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1556,15 +1554,7 @@
       ],
       "person_query": "",
       "topic_query": "Public Health Inspectors Sri Lanka",
-      "unsplash_query": "coca cola cans",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "3f7d46fd",
-      "created_at": "2027-01-01T09:47:23.204936+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 3676,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDlxrNyjUdgVm7aWW_U8zeVrZIiZ0dAACpRlrG_cXwVUHBrjXHJJOyAEAAwIAA3cAAz0E",
-      "text_message_id": 3677
+      "unsplash_query": "coca cola cans"
     },
     "0965d58c": {
       "draft_id": "0965d58c",
