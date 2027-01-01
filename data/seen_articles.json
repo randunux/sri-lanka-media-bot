@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "243f9e09c556cfc0",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-25T04:00:43.779740+05:30"
-    },
-    {
-      "url_hash": "fad42259d60e3f1e",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-25T04:00:43.789337+05:30"
-    },
-    {
-      "url_hash": "94646b45f2aca900",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-25T04:00:43.799066+05:30"
-    },
-    {
-      "url_hash": "247155a3f60e0823",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVlLUnUzWmtxWEtoWlBQbTFENFM4VVBpMThzUENmUDRUajhpaEJ2aG04LXFGc3gxSDJWUEJ3WF9mODF6WElYTHg5WG9uY3NGZmRmSGhDemxyNUpqcHhvaUNyNVVYWGc3cFNneGpQR0RCUDJqSFFCNi0xbXhEWVlDU2Q3b1J0Z1AybDFhX3FhdXJiSUVJeWtaT2EySnFhUG8ycXI4TkNELW1kRU14NWMzaUFjQ0pyME5lTWhCdlhR",
-      "title": "RR Construction gets Rs. 669 m contract for restoration of selected road sections",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T05:00:44.818875+05:30"
-    },
-    {
-      "url_hash": "88a0b8036a243720",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3RtcEktNG9SSV9BSGNibXFNRkRXNU5UcE13NFRRQ0V3bWRDR3J3YVRRYkNjM005UW9feWNUZWJwajJpdkY2TndobkhqLTdfb0NMMkZKVGNPTDF2anZKYnFmbktEbklfQ1N2TE5VS0QzZzN5SEhsQWJJcVVjZWxQM045ZnJzNnlYRlRQc3pLd21QaXQwdWVxVTlTX0lCR0VXMS1rdldjSDFMOTllVEE1NE41TjFpVlFuM1dGbWt6TXrSAcYBQVVfeXFMTXlhZl81QjFueVdHR3dIbVg3ZkduY1BNbXBIazFJMktUREJrd1hWWTY5aDFVUTBQLVRpSElhamtuUjMxZEZDZ0JMT1lwOHhfYWR5NmZpMXNBeEJQdG1QaWNIVFBGR01qR2lfRzhONU1KVHBoX05Xc0phdDc4S1NfQWNKX2VtYml4cUpEVTVmTnJMV1YtY0stdEN4OEV2elh6RTZCV1AyVERicXhIejZteHl5UXNQUXd6YVAwbkRsaHd0NFo3anJB",
-      "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
-      "source_name": "Mongabay",
-      "seen_at": "2026-12-25T05:00:44.830210+05:30"
-    },
-    {
-      "url_hash": "50e3046af7635b6f",
-      "url": "http://island.lk/misinformation-in-public-health-a-growing-challenge-in-digital-age",
-      "title": "Misinformation in public health: A growing challenge in digital age",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T06:01:04.224084+05:30"
-    },
-    {
       "url_hash": "b2330f57dfa03494",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHBHQkFTM2hSTk1DTjdILWVoUkhJcy1sMFFfdkR3c3JJZWpsNy1pTkthRjlIMEVRbzMtZlZNWTEwcTVvRTdzU2RFOUFGNGNvZ1VmWFJOMk9rMk9mY1l3N0FvWG1xNkR1THA1UEVqTEFxVXI3SVNwbTg4XzNVRTViQ0h1WGoyOEdCVmlDN19SbVdiR3ZSWExFQU56QUM5dVBHaTlfOA",
       "title": "Secondary Bond market remains quiet; yields consolidate",
@@ -11025,6 +10983,49 @@
       "title": "අතීත අත්දැකීම්වලින් පාඩම් ඉගෙනගෙන අධිෂ්ඨානයෙන් ඉදිරියට යමු - පා. මන්ත්‍රී නාමල්ගෙන් නව වසරේ පණිවුඩයක්",
       "source_name": "Hiru News",
       "seen_at": "2027-01-01T11:01:22.185162+05:30"
+    },
+    {
+      "url_hash": "1fd75ba7816131ca",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNjkyenBSWE1sZEtUSS1Eblc3dlQ0b3NhS09NSmdkRVFtTk41QkRmQ1ZKNmFGTUtUVkUxaFdNZVVXZklTUE5zei1PUkJ4Z19uVmNDNVJNN191NVEwR1Y0WnI0VnhEWDVRRUNXSi1mdG94Nmg2YW0zSERpUkgxc19zRWNSNTUxdW80WDBybFFrQjXSAZYBQVVfeXFMT0ZtbjZuMVRBN01tQVBubnNydlp4d3VLV2oxRld6Ri1ZbWhTZzRZQ0ZzOEJpQ09Ockdic2F6VGJFQ0NmcUVCZU5BUldQbnVSMHVmTFd3ZVYzNXA0NWtQaWRnNUVZSXdkeWN3M2FxeTNJbzUta0NmUUJfNmYzcXJBTTdRWnlmWDg5NU5iREY0SzBQVjFDSFZ3",
+      "title": "Sri Lanka needs India. This moment must not be lost",
+      "source_name": "ThePrint",
+      "seen_at": "2027-01-01T11:47:47.052571+05:30"
+    },
+    {
+      "url_hash": "7e93939857197b89",
+      "url": "https://hiru.lk/2Zt2J0",
+      "title": "ජනපති දළදා සමිඳුන් වැඳ පුදාගෙන නව වසරට ආශීර්වාද ලබා ගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T11:47:47.062485+05:30"
+    },
+    {
+      "url_hash": "0e1cc4cf7eeb43df",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE16U2hDcWdCeWRnV3N5N0hJSzlrS3ptVlhKa0VmeW1xYkNmWTdhQVN3NDVsdVJNRVd5WWlnMUxQczA2amdaTm1n",
+      "title": "Several spells of showers expected in parts of the island today",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T11:47:47.071875+05:30"
+    },
+    {
+      "url_hash": "26ea27482941981c",
+      "url": "https://hiru.lk/p1L6FW",
+      "title": "නව අවුරුදු සැමරුම් අතරතුර කැලිෆෝනියාවට ප්‍රබල කුණාටුවක් – ලොස් ඇන්ජලීස් නුවරට ටෝනේඩෝවක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T11:47:47.081720+05:30"
+    },
+    {
+      "url_hash": "f6246f3517133997",
+      "url": "https://hiru.lk/CnB3Yp",
+      "title": "RDMNS පද්ධතියට සයිබර් ප්‍රහාරයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T11:47:50.142196+05:30"
+    },
+    {
+      "url_hash": "577627f3d39c2bc3",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PdDJ5dlM5TlZKamw2T0hYNGRrNHU1VVlRM3otU2VpNzJETXI2VTNPWXNuekx6dERZYWRweV9sVG44LVc3Rmg0",
+      "title": "Fuel prices to remain unchanged in January – CPC Chairman",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T11:48:01.563249+05:30",
+      "card_headline": "ජනවාරි මාසයේදී ඉන්ධන මිල වෙනසක් නොවන බව CPC සභාපති නිවේදනය කරයි"
     }
   ]
 }
