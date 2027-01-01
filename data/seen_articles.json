@@ -1,96 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ca6d4edb351d3190",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-25T19:49:11.997330+05:30",
-      "card_headline": "නත්තල් දිනයේ දැඩි ශීත කුණාටු නිසා අමෙරිකාවේ ලක්ෂ දෙකකට විදුලිය ඇනහිටියි"
-    },
-    {
-      "url_hash": "997b4981fa7807c0",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-      "title": "China warns of global economic chaos over US chip law",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-25T19:49:43.769020+05:30",
-      "card_headline": "නව US chip law නිසා ගෝලීය සැපයුම් දාම දැඩි අවදානමක: චීනයෙන් දැඩි අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "c3e52b78650e67a6",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-25T19:54:28.009379+05:30",
-      "card_headline": "කොංගෝවේ අගනුවර හදිසි ගංවතුරින් පුද්ගලයින් 115කට වැඩි පිරිසක් ජීවිතක්ෂයට"
-    },
-    {
-      "url_hash": "8dc2237e6399ec9c",
-      "url": "https://hiru.lk/Cas0Mr",
-      "title": "ජාතික සුරක්ෂිත දින ප්‍රධාන සැමරුම හෙට පැරෑලියදී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T20:01:24.217115+05:30",
-      "card_headline": "ජාතික සුරක්ෂිත දින ප්‍රධාන සැමරුම පැරෑලියේදී අද පැවැත්වේ"
-    },
-    {
-      "url_hash": "d8f3d794fe37f0d5",
-      "url": "https://hiru.lk/cRvK0m",
-      "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව යා කරන පාලමක් ගැන භාරතයෙන් බලාපොරොත්තුවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T20:01:44.414183+05:30",
-      "card_headline": "ඉන්දියාව සහ ශ්‍රී ලංකාව යා කරමින් භූගත පාලමක් ඉදිකිරීමට නව අපේක්ෂාවක්"
-    },
-    {
-      "url_hash": "a4eae2a8d1b656b0",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1dDR2dyYVFvMUV6TEVfWmpzLWQtZWhjUVBjVGlERUpyUF9FOFA2RmtNOUhrVEJ5anBHS3VmbFpyVjVwMVQxTVhYZzNQNU1BWHo0bkd5SERKQ09sS1otSnVaaTMtSXZ4TGlqWlJoQlFEZk9jdURtb0ZQUGljSVRVeg",
-      "title": "Distilleries Company of Sri Lanka Plc Market Cap – CSELK:DIST.N0000",
-      "source_name": "TradingView",
-      "seen_at": "2026-12-25T20:31:05.931549+05:30"
-    },
-    {
-      "url_hash": "41313dbd80049fb3",
-      "url": "https://hiru.lk/9XbV8m",
-      "title": "රුදුරු සුනාමි ව්‍යසනයෙන් අහිමි වූ ජීවිත සිහිපත් කිරීම සඳහා හෙට පෙ:ව: 9.25 සිට පෙ:ව: 9.27 දක්වා මිනිත්තු 2ක නිහැඬියාවක් ආරක්ෂා කරන ලෙස ඉල්ලීමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T20:31:05.944951+05:30"
-    },
-    {
-      "url_hash": "b003a171a9c2b997",
-      "url": "https://www.newswire.lk/2026/12/25/ukraine-russia-christmas-truce-nears-expiry-amid-breaches",
-      "title": "Ukraine-Russia Christmas truce nears expiry amid breaches",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T20:31:05.957951+05:30"
-    },
-    {
-      "url_hash": "8f57aed6ca81b34f",
-      "url": "https://www.newswire.lk/2026/12/25/public-urged-to-observe-two-minute-silence-in-memory-of-2004-tsunami-victims",
-      "title": "Public urged to observe two-minute silence in memory of 2004 tsunami victims",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T20:31:26.082054+05:30",
-      "card_headline": "ජාතික සුරක්ෂිත දිනය වෙනුවෙන් හෙට මිනිත්තු දෙකක නිහඬතාවක් රැකීමට ජනතාවට ඇරයුම්"
-    },
-    {
-      "url_hash": "3d81b54b02666cc2",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnVwakpCRlRBWklZelpIOVhFY0tTSUVlTF93eW9aWk1WV0NtZWtoR2ZjREwta043MzdxaWxuYWgzNFNiMzJ0S1FUZ1dhVE1YZk5PZFFRZ2djTk5wcVE4aVJjM0x5eEVRUUJfWEVXWldmT0JNVElrTmtEM3NBaEtIOVRGUF8xSFBCUEFRRW5wRnZMOFZ0Sy1yYTVlNGw1ZkV6SEIw",
-      "title": "District Results - NuwaraEliya",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T03:01:17.124718+05:30"
-    },
-    {
-      "url_hash": "04dbb16c90e8cf45",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-26T03:01:17.168013+05:30"
-    },
-    {
-      "url_hash": "2130e0e9af2e394d",
-      "url": "https://hiru.lk/yPW6kS",
-      "title": "සියවසේ දික්කසාදය - හිටපු බිරිඳට ඩොලර් මිලියන 706ක් ගෙවීමට දකුණු කොරියානු ප්‍රකෝටිපතියෙකුට නියෝග",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.211822+05:30"
-    },
-    {
       "url_hash": "fb6d3ff0da93f343",
       "url": "https://www.newswire.lk/2026/12/25/phis-take-legal-action-against-over-5000-businesses-during-festive-season",
       "title": "PHIs take legal action against over 5,000 businesses during festive season",
@@ -11001,6 +10911,90 @@
       "title": "Truck explosion in New York City injures eight people",
       "source_name": "BBC World News",
       "seen_at": "2027-01-02T01:00:52.707735+05:30"
+    },
+    {
+      "url_hash": "b40405e11479073c",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1INFJjcVpqLXFMWEZ2b1BGQWY0azFBUHFNVXJLTS1QS3Mzb190a1lvN1l6U2lIRm1nRVhmb0hUblVuMDZFWGc",
+      "title": "Sri Lanka has to do a lot to improve its fiduciary risk management",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T02:00:53.149742+05:30"
+    },
+    {
+      "url_hash": "d431bb9937ef4d50",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-02T02:00:53.168212+05:30"
+    },
+    {
+      "url_hash": "04900975e8dda5b7",
+      "url": "https://www.newswire.lk/2027/01/01/police-warn-of-a4-road-delays-for-jan-2-cycling-event",
+      "title": "Police warn of A4 road delays for Jan. 2 cycling event",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T02:00:53.186703+05:30"
+    },
+    {
+      "url_hash": "599ea41e097d7d7b",
+      "url": "https://dailynews.lk/2027/01/02/breaking-news/1060596/theories-of-failed-politicians-no-use-again-dudley",
+      "title": "Theories of failed politicians no use again – Dudley",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T02:00:53.204924+05:30"
+    },
+    {
+      "url_hash": "8dc48efc4d4f1dbc",
+      "url": "https://www.newswire.lk/2027/01/01/mahaiyawa-twin-tunnel-to-feature-architecture-reflecting-kandys-identity",
+      "title": "Mahaiyawa twin tunnel to feature architecture reflecting Kandy’s identity",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T02:00:53.223131+05:30"
+    },
+    {
+      "url_hash": "291087b37d213711",
+      "url": "https://dailynews.lk/2027/01/02/breaking-news/1060606/muizzu-accuses-neighbour-of-seeking-control-over-maldives",
+      "title": "Muizzu accuses ‘neighbour’ of seeking control over Maldives",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T02:00:53.241010+05:30"
+    },
+    {
+      "url_hash": "3d340e76b2a102a3",
+      "url": "https://dailynews.lk/2027/01/02/breaking-news/1060608/sjb-unp-will-unite-this-year",
+      "title": "SJB, UNP will unite this year",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T02:00:53.258937+05:30"
+    },
+    {
+      "url_hash": "4032d49837e9ac97",
+      "url": "https://dailynews.lk/2027/01/02/features/1060559/avoid-another-world-war",
+      "title": "Avoid another world war",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T02:00:53.277755+05:30"
+    },
+    {
+      "url_hash": "31d21b1b040470d7",
+      "url": "https://dailynews.lk/2027/01/02/world/1060514/president-trump-threatens-mccarthy-style-crackdown-amid-fierce-backlash-to-cuba-attack",
+      "title": "President Trump threatens McCarthy-style crackdown amid fierce backlash to Cuba attack",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T02:00:53.295792+05:30"
+    },
+    {
+      "url_hash": "7b57f772271f573a",
+      "url": "https://dailynews.lk/2027/01/02/sports/1060495/kusal-pathum-and-kamindu-may-be-rested-for-nz-t20-series",
+      "title": "Kusal, Pathum and Kamindu may be rested for NZ T20 series",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T02:00:53.313650+05:30"
+    },
+    {
+      "url_hash": "272b582f47e9c551",
+      "url": "https://dailynews.lk/2027/01/02/sports/1060504/eastern-province-athlete-devamathumithan-sets-new-hammer-throw-record",
+      "title": "Eastern Province athlete Devamathumithan sets new Hammer Throw record",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T02:00:53.331260+05:30"
+    },
+    {
+      "url_hash": "e9e1882ed57c1b3a",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwaldQeHgtV2FYRlM2dExQMTlWbXVFVzZGcThVc192ZElPc2tVZTgwcWNiZHpMekMxd1ZBdVZKU2dSdjYtdS13",
+      "title": "Badulla-Mahiyangana Road closed near Thaldena over active landslide",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T02:01:03.679728+05:30"
     }
   ]
 }
