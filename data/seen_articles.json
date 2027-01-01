@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1106581a76b11155",
-      "url": "https://www.newswire.lk/2026/12/24/free-spectacles-programme-for-university-students-to-continue-in-2027",
-      "title": "Free spectacles programme for university students to continue in 2027",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T19:33:34.077587+05:30",
-      "card_headline": "විශ්වවිද්‍යාල සිසුන් වෙනුවෙන් ක්‍රියාත්මක නොමිලේ කණ්නාඩි බෙදාදීමේ වැඩසටහන 2027 වසරේද ක්‍රියාත්මකයි"
-    },
-    {
-      "url_hash": "50d395e1b4a4363f",
-      "url": "https://www.newswire.lk/2026/12/24/at-least-19-killed-in-suspected-suicide-bombing-at-funeral-in-pakistan",
-      "title": "At least 19 killed in suspected suicide bombing at funeral in Pakistan",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T20:01:39.097997+05:30",
-      "card_headline": "පාකිස්තානයේ අවමංගල්‍ය උත්සවයකදී සිදුවූ මරාගෙන මැරෙන ප්‍රහාරයකින් පුද්ගලයින් 19ක් මරුට"
-    },
-    {
-      "url_hash": "817b7a263319cd14",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6N0ZnRm9hcTQyZVJKRC1Oenc2VWZiYmZ6TUlIMV9TYVFKMEhkclAzbnhnNGxrRUdfNmxadGQxU2JLZU5FR1ZV",
-      "title": "Special circular issued for state employees to mark commencement of duties in 2027",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T20:15:54.977704+05:30"
-    },
-    {
-      "url_hash": "5fdf17f0004e0ae3",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T20:15:54.995121+05:30"
-    },
-    {
       "url_hash": "11743ca2251d0b3b",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pNXdYNE1odGNpUDRlbENuV3ZaeWNWaGw2aW5XemxaQWU4ZzF6TlliUW5ET0FRM184VWt2U3U1b1R0eFdISFlF",
       "title": "England to tour Pakistan instead of Sri Lanka in next WTC cycle",
@@ -11020,6 +10990,36 @@
       "source_name": "The Island (Local)",
       "seen_at": "2027-01-01T08:46:19.003916+05:30",
       "card_headline": "මූල්‍ය ක්ෂේත්‍රයේ සයිබර් ආරක්ෂාව තහවුරු කිරීමට ජනාධිපති ලේකම් කාර්යාලයෙන් විශේෂ සාකච්ඡාවක්"
+    },
+    {
+      "url_hash": "f0fbddcc189f882f",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WFBTcUs3TS11SGxNbXlrN2NTM1l3RldfZlA4MXF3REtHSEJQNVFmRkRxZ0h6NHpFZk1LdklxaU1hOWRIUUFR",
+      "title": "Ex-President Mahinda extends New Year wishes, calls for national unity in 2027",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T09:00:40.775037+05:30"
+    },
+    {
+      "url_hash": "d74e836915371f69",
+      "url": "https://www.newswire.lk/2027/01/01/four-rescued-from-drowning-at-negombo-beach",
+      "title": "Four rescued from drowning at Negombo beach",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T09:00:40.785325+05:30"
+    },
+    {
+      "url_hash": "86368a3fe07971da",
+      "url": "https://www.newswire.lk/2027/01/01/rough-seas-and-strong-winds-expected-off-sri-lanka-today",
+      "title": "Rough seas and strong winds expected off Sri Lanka today",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T09:00:54.805763+05:30",
+      "card_headline": "ශ්‍රී ලංකාව වටා මුහුදු ප්‍රදේශ දැඩි රළු වෙයි: පැයට කිලෝමීටර් 55ක ප්‍රබල සුළං අපේක්ෂාවෙන්"
+    },
+    {
+      "url_hash": "4029af36e9fea54d",
+      "url": "https://www.cricinfo.com/ci/content/story/1568233.html",
+      "title": "Sri Lanka bowl, make three changes against unchanged India",
+      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
+      "seen_at": "2027-01-01T09:01:04.585602+05:30",
+      "card_headline": "ඉන්දියාවට එරෙහි තරගයේදී ශ්‍රී ලංකා පිල වෙනස්කම් තුනක් සිදු කරයි"
     }
   ]
 }
