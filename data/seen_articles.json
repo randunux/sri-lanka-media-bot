@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "256d38d1c89b5abe",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T18:16:21.464397+05:30"
-    },
-    {
-      "url_hash": "6e89ac856046409e",
-      "url": "https://www.newswire.lk/2026/12/24/body-of-41-year-old-man-found-in-well-near-aluthgama-mathugama-road",
-      "title": "Body of 41-year-old man found in well near Aluthgama–Mathugama Road",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T18:17:00.415193+05:30",
-      "card_headline": "අලුත්ගම-මතුගම පාරේ ළිඳකින් දෙදරු පියෙකුගේ සිරුරක් හමුවී වැලිපැන්න පොලිසියෙන් විමර්ශන"
-    },
-    {
-      "url_hash": "f6c41a54dad9de16",
-      "url": "https://www.newswire.lk/2026/12/24/apple-warns-iphone-users-of-security-flaw-exploited-in-sophisticated-attack",
-      "title": "Apple warns iPhone users of security flaw exploited in sophisticated attack",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T18:30:54.268041+05:30"
-    },
-    {
       "url_hash": "cd5e29d7b6682fd9",
       "url": "https://www.newswire.lk/2026/12/24/france-enacts-law-ending-marital-obligation-to-have-sex",
       "title": "France enacts law ending marital obligation to have sex",
@@ -11023,6 +11001,28 @@
       "title": "Ex-Panama president sentenced to 10 years for money laundering",
       "source_name": "Ada Derana",
       "seen_at": "2027-01-01T08:15:54.913982+05:30"
+    },
+    {
+      "url_hash": "4dc60b23c982852c",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-01T08:30:47.194409+05:30"
+    },
+    {
+      "url_hash": "74e1eb55de2cfd6f",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3VhbHZlUkcwV2ZXc194S3ZWdlNNQjVMS0djdzFJdG5fQUZQaEViQ084WEZkSUVLM0djNlljY05mLTFOTUxqeGx5eWpNTjhiSGdPWTd6c1ZDb2xIQWx2cGt5YXVHVUE1WHRRVEptTElqQlU0a3YtY2tscnlRaXUwVEwwRXVidU1nb0JrbnB5bWpCLVV6bkxrcmlZeGV2aHlKVmdyaUU0eno",
+      "title": "Big draw for CPM Sri Lanka’s Best Management Practices Company Awards 2027",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T08:30:47.211514+05:30"
+    },
+    {
+      "url_hash": "48a21a884bd7e4f9",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXFyWHAyOVVLVnhSTnh5UXNEZ0w5ejdxakZCWngtNFM3MXpfdUJxanpSWXJYTWwtOXRUbnhDTmtqNDJGOTk1YWhTcEpMOWxQandUc0FzWk1UOWkzU3JXSHYyOS03ZkRnUmV5RVVXamFkWkVLaHBKMGRxYUUwbzhmNk1YNlRxUk5VQWNFOU43ejdXek8tTF83cUg5VHVYUEdCU1RSdERKWmQteW9KbFFvOFdja1VkWmtv",
+      "title": "Legal Rate of Interest raised for first time in three years to 12.67% for 2027",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T08:31:04.478981+05:30",
+      "card_headline": "වසර තුනකට පසු නීතිමය පොලී අනුපාතිකය 12.67% දක්වා ඉහළට"
     }
   ]
 }

@@ -1,22 +1,5 @@
 {
   "drafts": {
-    "179adba4": {
-      "draft_id": "179adba4",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122122003197558064",
-      "title": "Navy seize two Indian fishing trawlers with 16 Indian fishermen for illegal fishing in Sri Lankan waters off Delft Island",
-      "summary": "The Sri Lanka Navy seized two Indian fishing trawlers and apprehended 16 Indian fishermen for illegal fishing in Sri Lankan waters off Delft Island in Jaffna, during a naval patrol conducted on the night of 30 December 2026. During the patrol, the Northern Naval Command detected that two Indian fishing trawlers had crossed the International […]",
-      "source_name": "The Island (Local)",
-      "category": "world_news",
-      "photo_candidates": [
-        "http://island.lk/wp-content/uploads/2026/12/IMG-20261231-WA0000-1000x600.jpg",
-        "https://pixabay.com/get/gda210c5d8a0f2ce84d1d3b9c9f15895814d4965a2498e456b4f8548440015096de6c6b344a449db90b35057c046b9fd296d8094e0efd5095f2928d5da01098a9_1280.jpg",
-        "https://pixabay.com/get/gc9043d37702c55cbb0497cb8aefefee5b5be4f290757f838320b20ae5820db6d5d7f1bf54ad5327520066d42295642f2c857b6a010c8721dd7c6a371ed805fc8_1280.jpg"
-      ],
-      "person_query": "Zachary Briers",
-      "topic_query": "Snapchat US settlement",
-      "unsplash_query": "Snapchat app smartphone"
-    },
     "7de54a51": {
       "draft_id": "7de54a51",
       "page": "voj",
@@ -1549,6 +1532,33 @@
       "photo_message_id": 3656,
       "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDkhrNw_pJFua_hPhJo3nfAdBfC_EKwACTBRrG_cXwVVxpTAODLhIJwEAAwIAA3cAAz0E",
       "text_message_id": 3657
+    },
+    "675b6c05": {
+      "page": "voj",
+      "title": "Legal Rate of Interest raised for first time in three years to 12.67% for 2027",
+      "summary": "Legal Rate of Interest raised for first time in three years to 12.67% for 2027 Daily FT",
+      "source_name": "Daily FT",
+      "category": "business",
+      "color_preset": "business",
+      "card_headline": "වසර තුනකට පසු නීතිමය පොලී අනුපාතිකය **12.67% දක්වා** ඉහළට",
+      "facebook_post": "වසර තුනක කාලයකට පසු මෙරට නීතිමය පොලී අනුපාතිකය 12.67% දක්වා ඉහළ නංවා ඇති බව Daily FT වාර්තා කරයි. 2027 වසර සඳහා අදාළ වන පරිදි මෙම සංශෝධනය සිදු කර තිබේ.\n\nමූල්‍ය හා අධිකරණ ක්ෂේත්‍රයේ ගනුදෙනු සහ ආරවුල් සඳහා දැඩි ලෙස බලපාන මෙම තීරණය හරහා ණය සහ මූල්‍ය වගකීම්වල වටිනාකම තවදුරටත් විධිමත් වනු ඇතැයි අපේක්ෂා කෙරේ. ආර්ථිකයේ උච්චාවචනයන් මධ්‍යයේ මූල්‍ය අංශයේ ස්ථාවරත්වය පවත්වා ගැනීමට මෙම පියවර රුකුලක් වනු ඇත.",
+      "caption": "වසර තුනක කාලයකට පසු මෙරට නීතිමය පොලී අනුපාතිකය 12.67% දක්වා ඉහළ නංවා ඇති බව Daily FT වාර්තා කරයි. 2027 වසර සඳහා අදාළ වන පරිදි මෙම සංශෝධනය සිදු කර තිබේ.\n\nමූල්‍ය හා අධිකරණ ක්ෂේත්‍රයේ ගනුදෙනු සහ ආරවුල් සඳහා දැඩි ලෙස බලපාන මෙම තීරණය හරහා ණය සහ මූල්‍ය වගකීම්වල වටිනාකම තවදුරටත් විධිමත් වනු ඇතැයි අපේක්ෂා කෙරේ. ආර්ථිකයේ උච්චාවචනයන් මධ්‍යයේ මූල්‍ය අංශයේ ස්ථාවරත්වය පවත්වා ගැනීමට මෙම පියවර රුකුලක් වනු ඇත.\n\n#LegalInterestRate #SriLankaEconomy #BusinessLK #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/25/Sri_lanka2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://pixabay.com/get/g47998e170d60dee191c5554ff6a7c220da6c1f04e75c19a5b90134b983aa5fd3667541620fc9ab6cfb04925fcfb5714e26184761ed76a4165b6cae20631107a9_1280.jpg",
+        "https://pixabay.com/get/g1f137f4587ee6842955873bb04343886b1d48c07b28b3fe3673bf30f7d53ef0bee19616f11be03e907457babc2e7cba99e001498c62b1019afc63ff6a7909ede_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "Central Bank Sri Lanka",
+      "unsplash_query": "financial interest rate",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "675b6c05",
+      "created_at": "2027-01-01T08:30:55.572950+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 3658,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDkprNxbvZ2AdUbMzJfx-LK3QzbueIAACcxRrG_cXwVUnmOKoP5OzCAEAAwIAA3cAAz0E",
+      "text_message_id": 3659
     }
   }
 }
