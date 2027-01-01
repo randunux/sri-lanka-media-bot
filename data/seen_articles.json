@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "78e93aeed93b7e9d",
-      "url": "https://www.newswire.lk/2026/12/25/kusal-pathum-opening-pair-dilruwan-highlights-what-sri-lanka-is-missing",
-      "title": "Kusal-Pathum opening pair: Dilruwan highlights what Sri Lanka is missing",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T03:01:17.429659+05:30"
-    },
-    {
       "url_hash": "e7f1c91318f2a867",
       "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -10995,6 +10988,13 @@
       "title": "Sri Lanka appoints wartime attack helicopter pilot as air force commander",
       "source_name": "Tamil Guardian",
       "seen_at": "2027-01-02T03:00:55.185621+05:30"
+    },
+    {
+      "url_hash": "e5e45c09c0f69cef",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVpuNTlUb3B2UzYzZjNtNWpKQkdwX3hMUDVFNEdQUERVQXZXZ0xmZE1ZVmt0S05yY2ZlZG9rUnp6R0Q3SkVmOFpFRFY4U2EzX0I5eUdUMnROQjRNUHlCaGhHZE4tUzcwMHBxeEhnRHlUZTEteHZ5al9kM1J0ci1NLVhkeXlRT3JBY3RydERMRkZJSVBieXYxYjZFNER2NnJENVJiakVnZUw",
+      "title": "Over 90 Sri Lankans arrested in Malaysian Police raid - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2027-01-02T04:00:37.680412+05:30"
     }
   ]
 }
