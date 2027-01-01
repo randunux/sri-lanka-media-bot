@@ -1,67 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "cd5e29d7b6682fd9",
-      "url": "https://www.newswire.lk/2026/12/24/france-enacts-law-ending-marital-obligation-to-have-sex",
-      "title": "France enacts law ending marital obligation to have sex",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T18:30:54.285381+05:30"
-    },
-    {
-      "url_hash": "798ea5e8cfc6eb9c",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1dIRElTLWZzMUt2MU9WVkRGNllia29ZM1h5UnVMSU5abWlPLXNVcXZ1VzhfYzhncTI1dVhzeU92a0dCRjBCT3JYS05sNllHd1NIMTduc2k0ZVlpeTl3bHQteGJRYkRGU1VGVGhrMVh4XzJHa0dwSW1kS1dFeUY5aHlfT0tBakZJbzRIdkkxMkp3cXlD",
-      "title": "Suspected Sri Lanka-bound cocaine seized in Thoothukudi",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-24T18:31:49.972691+05:30",
-      "card_headline": "ඉන්දියාවේ Thoothukudi හිදී ශ්‍රී ලංකාවට යැවීමට සූදානම් කළ සැකකටයුතු කොකේන් තොගයක් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "7033478063944493",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWERoRE9mSmdGTmJOQ1lxYlJLV3FuN0IzT0g2cXI3b1M3XzA0TnpjTy1MTTlZdWhKbWlhNW1xYjAyQllCSWdjd0owVGtlQmRhbFd2bkpXWnV6S3c0RFVMT0t2ZWNoSlE3ZjJsNW9Ldmx3aFZjVzVCMTB2QkRvUldCNHJfd21vd3FzQnVRQ1ZKZDVZREJiOEcxaA",
-      "title": "Christmas celebrations across the country",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-24T18:45:50.977604+05:30"
-    },
-    {
-      "url_hash": "834e5dfdd6b19afd",
-      "url": "https://www.newswire.lk/2026/12/24/western-province-accounts-for-42-5-of-sri-lankas-gdp-in-2025",
-      "title": "Western Province accounts for 42.5% of Sri Lanka’s GDP in 2025",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T18:46:31.891096+05:30",
-      "card_headline": "2025 දී ශ්‍රී ලංකාවේ සමස්ත GDP ආදායමෙන් 42.5%ක්ම බස්නාහිර පළාතෙන්"
-    },
-    {
-      "url_hash": "fee7fa52f3c3eb50",
-      "url": "https://www.newswire.lk/2026/12/24/watch-caa-inspects-eateries-near-fort-railway-station-ahead-of-christmas",
-      "title": "Watch: CAA inspects eateries near Fort Railway Station ahead of Christmas",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T18:46:55.593097+05:30",
-      "card_headline": "නත්තලට පෙර කොළඹ කොටුව අවට ආපනශාලා හදිසියේ වටලයි: මිල ලැයිස්තු නොපෙන්වූ ස්ථානවලට නීතිමය පියවර"
-    },
-    {
-      "url_hash": "4029af36e9fea54d",
-      "url": "https://www.cricinfo.com/ci/content/story/1568233.html",
-      "title": "Sri Lanka bowl, make three changes against unchanged India",
-      "source_name": "ESPNcricinfo - Sri Lanka Cricket",
-      "seen_at": "2026-12-24T19:01:05.839299+05:30",
-      "card_headline": "ඉන්දියාවට එරෙහි දෙවන තරගයේදී ශ්‍රී ලංකා සංචිතයට වෙනස්කම් තුනක් එක්වෙයි"
-    },
-    {
-      "url_hash": "cedd360ca706395a",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcmh0aXpUdTl3VWRRaXk2X2tlRWw2THlsYlkzVEdFWXVfYUU5cVNJbFZRazl1RGk3VTg5VU9HUUl2c3VUMnZhTnU2bmxOSk0wRklpcHNDcWJkNy1ZSkpaVTNQTE1CUjQyU2JwSlR5cUVDYm9mZUVfZWNrRU1CTy1JeHZOYUhKdS1qanVvOVppTzk0Vlg3",
-      "title": "Thunder showers expected, Met Dep warns",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-24T19:31:00.446346+05:30"
-    },
-    {
-      "url_hash": "1dfb38a78cec9869",
-      "url": "https://hiru.lk/yY8WBF",
-      "title": "නත්තල් දිනය නිමිත්තෙන් හෙට දිවයින පුරා සුරාසැල් වැසේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-24T19:33:14.561690+05:30",
-      "card_headline": "නත්තල් දිනය සමරමින් හෙට දිවයින පුරා සුරාසැල් වසා දැමීමට සුරාබදු දෙපාර්තමේන්තුවෙන් නියෝගයක්"
-    },
-    {
       "url_hash": "1106581a76b11155",
       "url": "https://www.newswire.lk/2026/12/24/free-spectacles-programme-for-university-students-to-continue-in-2027",
       "title": "Free spectacles programme for university students to continue in 2027",
@@ -11023,6 +10962,64 @@
       "source_name": "Daily FT",
       "seen_at": "2027-01-01T08:31:04.478981+05:30",
       "card_headline": "වසර තුනකට පසු නීතිමය පොලී අනුපාතිකය 12.67% දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "3c5e0037ec58855d",
+      "url": "http://island.lk/new-year-message-from-the-prime-minister",
+      "title": "New Year message from the Prime Minister",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T08:45:53.422108+05:30"
+    },
+    {
+      "url_hash": "c3eb5cfd6adc642d",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbnZCNDZpQXo2YWx6Vy1McUdmeFZDXzh2V0VkR25UR1ZnVEpackVmZEZvZVk5dzFwY1l1a24tSkZTYXMyVnQyUkg0WkNUTUlfbll2WThsWUxUTkZicXNvZ1I1M0xpQnNWVFlUT0p2elZOaUJQdmpjRXVMS3JHYm1MUw",
+      "title": "2027 New Year Message of H.E. the President of Sri Lanka - Ministry of Foreign Affairs, Foreign Employment & Tourism",
+      "source_name": "Google News - Sri Lanka",
+      "seen_at": "2027-01-01T08:45:53.436182+05:30"
+    },
+    {
+      "url_hash": "d8bc41efe703ee60",
+      "url": "http://island.lk/i-extend-my-heartfelt-wishes-to-everyone-for-a-happy-new-year-filled-with-peace-happiness-prosperity-and-renewed-hope-president",
+      "title": "I extend my heartfelt wishes to everyone for a Happy New Year filled with peace, happiness, prosperity and renewed hope – President",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T08:45:53.450703+05:30"
+    },
+    {
+      "url_hash": "5a193ea4ee76333b",
+      "url": "https://hiru.lk/aWy9Yg",
+      "title": "කියුබාවේ සිටින අමෙරිකානුවන් මුදාගන්නා බව ට්‍රම්ප් කියයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T08:45:53.465078+05:30"
+    },
+    {
+      "url_hash": "33f0a34b53d1b828",
+      "url": "https://hiru.lk/MksQK3",
+      "title": "තුර්කියේ සංචාරක බස් රථයක් ප්‍රපාතයකට පෙරළීමෙන් 23ක් මරුට",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T08:45:53.479712+05:30"
+    },
+    {
+      "url_hash": "8a9ad24d43f77ed1",
+      "url": "http://island.lk/igp-cracks-down-on-cops-gift-culture",
+      "title": "IGP cracks down on cops’ gift culture",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T08:45:53.495470+05:30"
+    },
+    {
+      "url_hash": "774ae859d8f28dc4",
+      "url": "https://hiru.lk/2vSmCY",
+      "title": "පෞද්ගලික දත්ත ආරක්ෂණ පනතේ අදාළ විධිවිධාන අද සිට ක්‍රියාත්මකයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T08:46:08.160555+05:30",
+      "card_headline": "පුද්ගලික දත්ත ආරක්ෂණ පනතේ ප්‍රධාන විධිවිධාන අද සිට ක්‍රියාත්මකයි"
+    },
+    {
+      "url_hash": "dd66eca1ddd593f3",
+      "url": "http://island.lk/cyber-threats-spur-financial-sector-security-drive",
+      "title": "Cyber threats spur financial sector security drive",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T08:46:19.003916+05:30",
+      "card_headline": "මූල්‍ය ක්ෂේත්‍රයේ සයිබර් ආරක්ෂාව තහවුරු කිරීමට ජනාධිපති ලේකම් කාර්යාලයෙන් විශේෂ සාකච්ඡාවක්"
     }
   ]
 }
