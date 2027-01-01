@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1b6b630925912d2f",
-      "url": "https://www.newswire.lk/2026/12/25/father-killed-daughter-injured-after-tipper-truck-hits-bicycle",
-      "title": "Father killed, daughter injured after tipper truck hits bicycle",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T10:17:08.693932+05:30",
-      "card_headline": "අත්තනකඩවලදී ටිපර් රථයක ගැටී 55 හැවිරිදි පියා මියයයි: දියණිය රෝහලට"
-    },
-    {
-      "url_hash": "55cc4a56913b81d5",
-      "url": "https://hiru.lk/0p0XyN",
-      "title": "සනී ලියෝන්ගෙන් කෝටි 10ක කප්පම් ඉල්ලයි! බිෂ්නෝයි කල්ලියේ නමත් ගෑවෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T10:46:21.750314+05:30"
-    },
-    {
-      "url_hash": "576716aa05837b79",
-      "url": "https://hiru.lk/mDHx4g",
-      "title": "අරිසිමලේ අනවසර වැටක් අධිකරණ නියෝගයෙන් ඉවත් කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T10:46:21.761877+05:30"
-    },
-    {
       "url_hash": "894bc4eff9fee954",
       "url": "https://www.newswire.lk/2026/12/25/arisimale-land-dispute-fence-removed-following-court-intervention",
       "title": "Arisimale land dispute: Fence removed following court intervention",
@@ -11022,6 +11000,28 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-01T16:09:14.526284+05:30",
       "card_headline": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ වැඩබලන CEO ලෙස චින්තක එදිරිමාන්න පත් කෙරේ"
+    },
+    {
+      "url_hash": "6998fbd5bcd80792",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hRjVpanMyQU5iZ2tXV0JZVF9ra2JOYmhzZnl0dW0zTnRWc0VxeVFjcy10ZUFpX2F3Xy1tVTctV0RvR3c3cV9MbVREbw",
+      "title": "Sri Lanka plans to digitize collections of all 11 national museums",
+      "source_name": "www.nampa.org",
+      "seen_at": "2027-01-01T16:15:40.913357+05:30"
+    },
+    {
+      "url_hash": "a0cd236bd719c09b",
+      "url": "https://hiru.lk/XaMkK9",
+      "title": "රට තුළ පරිවර්තනීය වෙනසක් ඇති කිරීමට නම් දේශපාලන සංස්කෘතිය මෙන්ම රාජ්‍ය සේවයත් වෙනස් විය යුතුයි - අගමැතිනිය",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T16:15:40.930428+05:30"
+    },
+    {
+      "url_hash": "5015d21712e5cfb2",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXdYTW52bGl1ckpMdDkzcHhCWEFQU0U2UHk4STV5Vlpnb0RBVDl0RVpqMWVja200b0lfdzd0RzVrRzdkVzRrdzNHRmxuZWd5TjB0SVNJX1VKVXJ2dGNnZng1SUFPOTJSM19iczB3UHd6VmM0dms0WkVhemE2dURDd2J4RjRGRVZVYXRGRGw4djFQekhNWVlBSGtDbjMxdm12M2M5S3ZvYWNhdG1Obl9xeGN6QWNDNjNqNzBmXw",
+      "title": "10% additional charge imposed on vehicle excise duties from January 1 - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2027-01-01T16:16:16.397319+05:30",
+      "card_headline": "ලබන ජනවාරි 1 සිට Vehicle Excise Duty සඳහා 10%ක අතිරේක ගාස්තුවක්"
     }
   ]
 }
