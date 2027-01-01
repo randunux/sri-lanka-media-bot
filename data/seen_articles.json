@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e83b5594526d9852",
-      "url": "https://hiru.lk/9AkS6G",
-      "title": "විවාහක යුවළ කායික සබඳතා පැවැත්වීමට බැඳී නැහැ – ප්‍රංශයෙන් නව නීතියක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-24T17:15:49.289122+05:30"
-    },
-    {
-      "url_hash": "2da649ad55dc417e",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T17:16:24.332227+05:30",
-      "card_headline": "වසර 20කට පසු ඕස්ට්‍රේලියාවට ග්‍රීෂ්ම ඍතුවේ නත්තලට හිම පතනයක් සිදුවීමේ ලකුණු"
-    },
-    {
-      "url_hash": "3bbe4ec4573865bc",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1paG9oZkpWV3RGMm1DNlFaWVRYemlMeG1NaW85SjJpbzFUQWVnMWJORlJjVUpySV9fYnNtdTFmS3NEeTY3WlFn",
-      "title": "Low-pressure area over Southwest Bay of Bengal expected to weaken gradually – Met. Dept.",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T17:45:59.185119+05:30"
-    },
-    {
-      "url_hash": "dfc603b85ea4cea3",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ORkp6VEZaUlcwUERlcU93b0Etcmc5a3Z6VTMwM29Gd3U2TjJ5c0RVYVh6OTQ4dlZuRHhHaTd5N1IzSmwzbmt3",
-      "title": "11 drunk drivers caught during special operation in Colombo",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T17:49:14.317519+05:30",
-      "card_headline": "කොළඹ නගරයේ ක්‍රියාත්මක කළ විශේෂ මෙහෙයුමකදී බීමත් රියදුරන් 11ක් අත්අඩංගුවට"
-    },
-    {
       "url_hash": "f087a04ec5978506",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFNVN0d0R3I2S25kWWZsdGNILUNONm5UZVdwTjBKekVYVVBZcUJEeVBxY3g3LXRqN1QtRktUenVKcEU4clZnUWVXQkQ4QktXb1NGcnZwZjUzLUNZUGxlUEowRVcxVHlqV3JaNFVhdzJYZmk0aVFZbDNpbl9pWGczYXJBQVk4WEgxd1hibFlTVVdqZEVoaFlFbTNMdXF6MzdXcnctTg",
       "title": "Sri Lanka's Tourism Clean-Up Targets Unlicensed Businesses: What Travellers Should Know",
@@ -11025,6 +10995,35 @@
       "source_name": "Daily FT",
       "seen_at": "2027-01-01T07:48:04.480045+05:30",
       "card_headline": "2026 වසරේ Online Scams සහ රිය අනතුරු පිළිබඳ තොරතුරු පොලිසියෙන් හෙළිවෙයි"
+    },
+    {
+      "url_hash": "74057af9374aec0b",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YTjc0YjYzTEFtVW04bVgxbjMxSmFSY2d4Mkh0Q2J3bWhuSjJoVEZUcVAwVUZVcHBScXVrU1lDWEhHRFBBLWtn",
+      "title": "Dilith Jayaweera calls for wealth-creating mindset in 2027 New Year message",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T08:00:47.479902+05:30"
+    },
+    {
+      "url_hash": "7344d03b220c6828",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaVBGdVdDajVJUE85ZWZYTDRvTzdKdUZNaFRfblJWQTJXbFAxcGx0bVF6MHMzMzAwYW9vZnVkMkZrOTA5TjFLWlpnUXBkbEVWY2FEUWZ3",
+      "title": "Commercial Bank emerges as the most awarded Bank at Best Corporate Citizen Sustainability Awards 2026",
+      "source_name": "Ada Derana Biz English",
+      "seen_at": "2027-01-01T08:00:47.491561+05:30"
+    },
+    {
+      "url_hash": "d3f8765a5f0d16b3",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9uTUVUXzlHdmQ3ZnN6TkcyenZNUFhRVkI4dVNqS3FDUk0xZS04R3hZaDJldDItZURqN05IZFJxbUdJNEl3cXc",
+      "title": "Boosting business with Bangladesh",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T08:00:47.503386+05:30"
+    },
+    {
+      "url_hash": "a8ba381fc7a85dc9",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHFoaG1GbVN0LXdKVjZNX2R1eDBERUJJZHBLV1dSbmxma0E4bGEzVG9BaWRIVFpIUFRXZ2xNRHBsTkJRZkZPRklwSGM5b1QtSGx1RzB6STdjamplTVZycjBZR3VnUEhPSldhUDdBRTgwWDlwNFEwOUZQbHU0Z1Q2NmZ0QmNnZGtQdnNNUl9uaVNPUHluTXlLalk0VQ",
+      "title": "Dhammika buys Ishara’s Browns Developments for Rs. 4.3 b",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T08:01:06.506283+05:30",
+      "card_headline": "ප්‍රකට ව්‍යාපාරික ධම්මික පෙරේරා බ්‍රවුන්ස් ඩෙවලොප්මන්ට්ස් සමාගම රුපියල් බිලියන 4.3 කට මිලදී ගනී"
     }
   ]
 }
