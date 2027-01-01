@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e3287e1eb9e70afa",
-      "url": "https://www.newswire.lk/2026/12/25/amber-landslide-alerts-issued-for-parts-of-kandy-and-nuwara-eliya",
-      "title": "Amber landslide alerts issued for parts of Kandy and Nuwara Eliya",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T15:01:30.285045+05:30",
-      "card_headline": "මහනුවර සහ නුවරඑළිය ප්‍රදේශ කිහිපයකට Amber නායයෑමේ නිවේදන නිකුත් කෙරේ"
-    },
-    {
-      "url_hash": "5c3538dfa4706cda",
-      "url": "https://www.newswire.lk/2026/12/25/presidential-pardon-granted-to-85-inmates-for-christmas",
-      "title": "Presidential pardon granted to 85 inmates for Christmas",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T15:01:55.851456+05:30",
-      "card_headline": "නත්තල් උත්සවය වෙනුවෙන් සිරකරුවන් 85 දෙනෙකුට ජනාධිපති සමාව හිමිවෙයි"
-    },
-    {
-      "url_hash": "3661e6733894e619",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcHZhN2VONXhXaGNpNTliRFdtd1pXcTQwQ1RCa1k4bm9FQUNPSi11N21EWmtSVVRtenhWMkRxMHlRSXg4SzZCaHlsNVVvS3NYODZ3VUVaa1hCU2dQMld2ZEd2eTVQWlBheXBIcjdOVjRQbFZJVUtrWkQwNHcxZmNtb01aa1NLMkhsT3hKWWtaejRJVXM",
-      "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition Free the Country from IMF’s Grip! - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-25T15:30:50.256344+05:30"
-    },
-    {
-      "url_hash": "e11a6e8f370e9188",
-      "url": "https://www.newswire.lk/2026/12/25/navy-stf-seize-1200-illegal-tablets-in-pulmoddai",
-      "title": "Navy, STF seize 1,200 illegal tablets in Pulmoddai",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T15:31:08.494359+05:30"
-    },
-    {
       "url_hash": "86792a2621fec583",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamVseFlZY1pZS1VndkZZNUlodDVvdlV3TXM3RkRfUElWa2dvekVXTy1BNVJfZHhGZjVObjRHdWpNbDFiWjZtQjFKMEFWZzk0NVd6R0kyNWEzU002SHdZNTdZWktNbzczdEZUZWhjMXlmb2R3Q0hibjVlekxGYVhkXzdSZXpob2kxLUpSRkYyMGl0NnpDdS10VEpvTDFkcTB0MHo3QmxiWGpUWkhTUG1jWkh5SXNHSVYwVVdXSF83NzdUTEpleEF2Qw",
       "title": "Costly global borrowing to persist in 2027 as Govt. weighs Bond market return: Fitch",
@@ -11016,6 +10986,36 @@
       "title": "World welcomes 2027 with fireworks and hopes for peace",
       "source_name": "Ada Derana",
       "seen_at": "2027-01-01T19:45:45.144695+05:30"
+    },
+    {
+      "url_hash": "fa29185766ff1fdf",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlR1JwREdXNVhXUU1PN0lCU1VEMTZKbEhXR0dFY3RvWVBZYjQ3QzYzcjVjMVhyNUZkMEV6VGlxblNNRHM0dmpqZkl4ZmtNUXBGeU9oY1FpQW9QZGZRV2dmVml6VEVmaWxOYmE0dlVOanlxX3NxaUE",
+      "title": "Adverse Weather in Sri Lanka",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T20:00:47.253672+05:30"
+    },
+    {
+      "url_hash": "8676008939435b0e",
+      "url": "https://www.newswire.lk/2027/01/01/new-captain-major-changes-sri-lanka-announce-t20i-squad-for-new-zealand",
+      "title": "New captain, major changes: Sri Lanka announce T20I squad for New Zealand",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T20:00:47.270971+05:30"
+    },
+    {
+      "url_hash": "49f8e9a6dc921c6b",
+      "url": "https://www.newswire.lk/2027/01/01/rdmns-railway-information-website-hit-by-cyberattack",
+      "title": "RDMNS Railway Information Website hit by cyberattack",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T20:01:02.695445+05:30",
+      "card_headline": "ශ්‍රී ලංකා දුම්රිය මගී තොරතුරු ජාලයට බර් ප්‍රහාරයක්: RDMNS පද්ධතිය ආරක්ෂා කරගත් බව ඔපරේටර්වරු කියති"
+    },
+    {
+      "url_hash": "370fb762e06baf7e",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03MTdFak5CdndTd25qcndYMnl2bmxCUER2b0RraThkUEJOTWNRanprUk90aFYtQWFEb18wRDlXUk1jaDRkN29z",
+      "title": "Sri Lanka’s CAA clears Chinese firm’s pilotless air taxis, first commercial flights this year",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T20:01:17.011513+05:30",
+      "card_headline": "චීන සමාගමක නියමුවෙකු රහිත ගුවන් ටැක්සි සේවාවට සිවිල් ගුවන් සේවා අනුමැතිය"
     }
   ]
 }
