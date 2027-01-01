@@ -1,45 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "108f102dcbd76872",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNME91UEVFRzFSYjRVTndSTER0dTdMcTlneXE2eHFXUUdMUjh6ZjVyZktJX2ZTR0FrSmRWMnJsQmQyeTBpeVdJcERudWRJWWZxX3d4YnMtaDI5V05TUXJ1UEp5M3RucFJzUzJWTWtBVGd5aUhiNURKQkU5T05UREdmM1BGRzhhX3lmT2tWSWpjNElzcC1LNFZPd0VhaXF1Q1I3TWYzLUJrNXBsQQ",
-      "title": "President reshuffles responsibilities of 13 ministries - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-25T09:01:06.836295+05:30",
-      "card_headline": "ජනාධිපතිවරයා විසින් අමාත්‍යාංශ 13ක වගකීම් සහ විෂය පථයන් යළි බෙදා හරියි"
-    },
-    {
-      "url_hash": "0431b405d2c0ebf5",
-      "url": "https://www.newswire.lk/2026/12/25/22-yr-old-suspect-arrested-over-murder-inside-sahaspura-warehouse",
-      "title": "22 yr old suspect arrested over murder inside Sahaspura warehouse",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T09:01:17.723150+05:30",
-      "card_headline": "සහස්පුර ගුදමකදී පුද්ගලයෙකු මරා දැමීමේ සිද්ධියට 22 හැවිරිදි සැකකරුවෙක් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "a1691ef01c00425e",
-      "url": "http://island.lk/pm-launches-pinnawala-diriya-uyana-housing-project-for-families-displaced-by-cyclone-ditwah-in-kegalle",
-      "title": "PM launches ‘Pinnawala Diriya Uyana’ housing project for families displaced by cyclone Ditwah in Kegalle",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T09:01:28.017660+05:30",
-      "card_headline": "කෑගල්ලේ අවතැන් වූ පවුල් සඳහා පින්වෙන්න දිරිය උයන නිවාස ව්‍යාපෘතිය අගමැති අරඹයි"
-    },
-    {
-      "url_hash": "bcb4b61c66af65fe",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQWdoSURIcDBhUG9DS3lSTVQtYlQtOFZDaHZFYWpGLTNZTlBxNmdHamxSOFZKM1lRNXFuamJZZzN4WnhkSWVYQVpRRmRIQzJ5c01DcVpqdm1SSmxnQldpRHdIWmhpcjVadng1WUZ3NmRWZmEySXhuejhUWlZRQVh2VVZ1bXBhcUNsSzB6WnVHSEdpcTBHaFlZNnk4NkxTVWkxOHlmV1QxY043UQ",
-      "title": "Sri Lanka must drive aid agenda, not donor capitals: ODI Global CEO",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T09:01:37.603760+05:30",
-      "card_headline": "මූල්‍ය ආධාර න්‍යාය පත්‍රය ශ්‍රී ලංකාවම මෙහෙයවිය යුතුයි — ODI Global CEO"
-    },
-    {
-      "url_hash": "bb1e4bc0e6ea5a2c",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5NVy1FNW5KWHQySTJKalNZQnhSSkx4eTBJMlpqYXRpOUJsY3RPTnFIa3B3ZDV0STBtcTJrdW1yYUNTdWk0OUVv",
-      "title": "Opposition Leader calls for unity, reconciliation and trust in Christmas message",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T09:15:59.055668+05:30"
-    },
-    {
       "url_hash": "e5017692a1de7a59",
       "url": "https://www.newswire.lk/2026/12/25/president-calls-for-unity-to-rebuild-lives-and-revitalize-economy-in-christmas-message",
       "title": "President calls for unity to rebuild lives and revitalize economy in Christmas message",
@@ -11024,6 +10985,43 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-01T14:35:41.293588+05:30",
       "card_headline": "චීනය සහ ශ්‍රී ලංකාව අතර වසර 70ක සබඳතාව සැමරීමට චීනයෙන් පූර්ණ සහයක්"
+    },
+    {
+      "url_hash": "1d0b9c1041f518f9",
+      "url": "http://island.lk/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T14:45:44.612763+05:30"
+    },
+    {
+      "url_hash": "03bd8ee7c5a23b46",
+      "url": "http://island.lk/world-welcomes-2027-with-fireworks-music-and-riots",
+      "title": "World welcomes 2027 with fireworks, music and riots",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T14:45:44.625478+05:30"
+    },
+    {
+      "url_hash": "4d37c881b1210d39",
+      "url": "http://island.lk/india-australia-south-africa-great-britain-usa-secure-direct-qualification-for-mens-2028-la-olympics",
+      "title": "India, Australia, South Africa, Great Britain, USA secure direct qualification for men’s 2028 LA Olympics",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T14:45:44.637753+05:30"
+    },
+    {
+      "url_hash": "4f72708f21b903b3",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOW45bjRyTVByN0xuMXpDRW1nYTRCcC11dlRod3FMa3BZYk9jSzFVWGJZRHhfNFVwem5XbUxNaWlYZU1LcmRUakdaU0FMUW9jcTMwWFJULVFQdkZ3ODdsaUI4NXJydVFxVUs5djhUTkNyYlFjZ3g5Yjg3ekNMV2dmeWo1bnlOSzJXUGx4MlYtYzRIb05JU2Nqd29SMjF5aVY0WnVXc05BZ1FVRHJF",
+      "title": "Passports of directors of cos’ probed by the CB impounded",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2027-01-01T14:46:17.088606+05:30",
+      "card_headline": "මහ බැංකු පරීක්ෂණ නිසා සැකයට ලක්වූ සමාගම් අධ්‍යක්ෂවරුන්ගේ විදේශ ගමන් තහනම්"
+    },
+    {
+      "url_hash": "a150433761917c95",
+      "url": "https://hiru.lk/vFpLF7",
+      "title": "මාතර සමූපකාර මූල්‍ය වංචාවට අදාල නඩුවට හිටපු මන්ත්‍රී බුද්ධික පතිරණ සහ වරුණි බෝගහවත්ත 11 වැනිදා දක්වා යළි රිමාන්ඩ්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T14:46:32.261611+05:30",
+      "card_headline": "මාතර සමූපකාර මූල්‍ය වංචා නඩුව: හිටපු මන්ත්‍රී බුද්ධික පතිරණ දෙසැම්බර් 11 දක්වා යළි රිමාන්ඩ්"
     }
   ]
 }
