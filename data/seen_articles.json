@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e7f1c91318f2a867",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-26T03:01:17.472931+05:30"
-    },
-    {
-      "url_hash": "64d9b940acd793a4",
-      "url": "https://hiru.lk/4v6N2R",
-      "title": "ලොව පුරා ජනප්‍රිය වූ පොපීට නත්තලට පුංචි මල්ලියෙක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.515983+05:30"
-    },
-    {
-      "url_hash": "7dc0e4ee6a3e75c1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93MVZkelJHV3FiOGhReHR6eHcyMjhrSTRpRlI3aUxfWWFWdUFsUHl3UEdrY1ZDdWxNSjgwNk05X3lJbTh1WmR3",
-      "title": "Heavy rainfall expected in parts of the country tonight",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T03:01:17.559247+05:30"
-    },
-    {
       "url_hash": "8ee6eb949d2c8413",
       "url": "https://hiru.lk/Dzh9XX",
       "title": "වසරේ මේ දක්වා මෙරටට පැමිණි සංචාරකයින් සංඛ්‍යාව ලක්ෂ 23 ඉක්මවයි",
@@ -10995,6 +10974,27 @@
       "title": "Over 90 Sri Lankans arrested in Malaysian Police raid - Daily Mirror",
       "source_name": "Sri Lanka",
       "seen_at": "2027-01-02T04:00:37.680412+05:30"
+    },
+    {
+      "url_hash": "a13b52531a3b8b09",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zSW5RUmFMSWxtbm92dUxfVXZWWmFSNWhsWnJCLU0tbVd6Zk1aYjhOSm5zZ25LQ3ZuOUdWa0lNMzVfNmFFRUhCZ25WSnlzY2Eyb3lObDVzVG5kUHlRaEk0TjNnWjJzdGR0OUh6U3hXV3M0bXctNHVPS1NfQW9EQQ",
+      "title": "A world of tea in one cup",
+      "source_name": "China Daily",
+      "seen_at": "2027-01-02T05:00:40.519393+05:30"
+    },
+    {
+      "url_hash": "c526c3906c26d6ec",
+      "url": "https://dailynews.lk/2027/01/02/breaking-news/1060589/sri-lankans-among-93-detained-in-malaysian-operation",
+      "title": "Sri Lankans among 93 detained in Malaysian operation",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T05:00:40.530241+05:30"
+    },
+    {
+      "url_hash": "65a9c53e9fea1403",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZMF90cXFBRWhxTkpzVU13ajhNMGZNZjZHcXFFWnZHV2NRc2lfejZmOURsaTFQNWRIQlJVeWlxZXRiczlEck52dmxYN0QtdEtNaGVWODdYbTZna1YwWFAwWjZDeU9WN09BOEtWa1ExdXhoOWRPMmFsclNwTkFOZw",
+      "title": "Shared heritage connects nations",
+      "source_name": "China Daily",
+      "seen_at": "2027-01-02T05:00:40.540546+05:30"
     }
   ]
 }
