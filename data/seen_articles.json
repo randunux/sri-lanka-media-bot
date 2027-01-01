@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "7de0c7b9cb4f4e5f",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-      "title": "Ukraine and European allies call for 48-hour truce to be extended",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T16:30:55.909106+05:30"
-    },
-    {
-      "url_hash": "958313ec3c4ceafa",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3JYTkROelpvZW1CY2tBVW9uVWpzeFF4UDV2cVN4RWFCZU1BcUVnMmNwNGVfWC1ZUHJpNWtXek1PY0pZWHgwTjZfLXp4S1lTZ0l2NGxoX2lSOHgzendodmpVYUNrZHhCdzZTUHFjcXJ4b1ZscGlCaXIxR3BabjJ5NGZLRUxjZ2dPWGRCdXJxU0JJOXY5bU5aUGwzbFljMmtTclpPUnBjeVRPUQ",
-      "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition Let’s have positive hope rather than doubt: Sajith - Daily Mirror",
-      "source_name": "Sri Lanka",
-      "seen_at": "2026-12-24T16:31:59.354847+05:30",
-      "card_headline": "සැකය වෙනුවට ධනාත්මක බලාපොරොත්තු තබාගනිමු — විපක්ෂ නායක සජිත්ගෙන් ඉල්ලීමක්"
-    },
-    {
       "url_hash": "20fe19f74aea3ea2",
       "url": "https://www.newswire.lk/business/kiu-university-and-the-republic-of-maldives-mark-a-historic-milestone-in-bilateral-higher-education-cooperation-through-landmark-mou",
       "title": "KIU University and the Republic of Maldives Mark a Historic Milestone in Bilateral Higher Education Cooperation Through Landmark MoU",
@@ -11027,6 +11012,22 @@
       "source_name": "The Island (Local)",
       "seen_at": "2027-01-01T07:17:48.517963+05:30",
       "card_headline": "ප්‍රවීණ නීතිඥ සහ මානව හිමිකම් ක්‍රියාකාරී ක න්ද තිරාගම අභාවප්‍රාප්ත වෙයි"
+    },
+    {
+      "url_hash": "1331b6bf1ea62cd8",
+      "url": "https://hiru.lk/G21Cy6",
+      "title": "කොළඹ නගරයේ රථ වාහන ගාල්කිරීමේදී අය කරන ගාස්තු සංශෝධනය අද සිට ක්‍රියාත්මකයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T07:33:08.879992+05:30",
+      "card_headline": "කොළඹ නගරයේ රථ වාහන ගාල්කිරීමේ ගාස්තු අද සිට සංශෝධනය කෙරේ"
+    },
+    {
+      "url_hash": "416693ad0ee2e54a",
+      "url": "https://hiru.lk/8bKY9G",
+      "title": "මීගමුවේ මුහුදේ ගසාගෙන ගිය සිව්දෙනෙකුගේ දිවි බේරා ගැනේ",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T07:33:46.973012+05:30",
+      "card_headline": "මීගමුව මුහුදු තීරයේ ගසාගෙන ගිය පුද්ගලයින් 4 දෙනෙකුගේ දිවි බේරා ගැනේ"
     }
   ]
 }
