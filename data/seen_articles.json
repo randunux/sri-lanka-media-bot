@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "eaca27952e151f98",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-25T04:00:43.770010+05:30"
-    },
-    {
       "url_hash": "243f9e09c556cfc0",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
       "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
@@ -11025,6 +11018,13 @@
       "source_name": "Hiru News",
       "seen_at": "2027-01-01T10:46:51.265587+05:30",
       "card_headline": "මහවැලි ගංඟා ද්‍රෝණියේ ගංවතුර බැම්මේ ප්‍රතිසංස්කරණ කටයුතු තුනෙන් දෙකක් අවසන්"
+    },
+    {
+      "url_hash": "fd9eb35e3e38ad97",
+      "url": "https://hiru.lk/D7xzXR",
+      "title": "අතීත අත්දැකීම්වලින් පාඩම් ඉගෙනගෙන අධිෂ්ඨානයෙන් ඉදිරියට යමු - පා. මන්ත්‍රී නාමල්ගෙන් නව වසරේ පණිවුඩයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T11:01:22.185162+05:30"
     }
   ]
 }
