@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "493b658d9d381a0f",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTWYtdXp5SEZMQTZZTXl2VWpiWldfSE5MSEtZUmIxeXdTLVBGU1BqOXRQNGwyU0pkV3o2STVlbEo3TUxaV3h0eTJGRmY3c1d6d2VneEc1c05nOW81X0RZVXR3TDY3d0t1Zjl0aC02WG9WMG5FMEJ1aTdpUmRMUnU3YnhCdFhaS2Q1R2NmTWRTR3JQSzl2RlkyTXNzM3hRZVNX",
-      "title": "India may reduce appetite for FTA upgrade, warns FICCI Chief",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T06:01:04.258692+05:30"
-    },
-    {
-      "url_hash": "f32b79f9b6bbc409",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREVlLVJsWkVJNFZUQmZwQlVVdzduYjYtTnI2R2J0VFZoVThJS1JNQTRMRUhGXzloc0hicVhHQWRYU3ZNMHcwbkJJd0N5eDZhVktsUUw4OGMzUERWVWpGd3NGd001SU5RUkZCOW1QOTdpZmRUR1BVcDFhWjJER1czaXFvMVpmZzVpWmRpR2F5M1VEUzNoeVFDWUh6Mm54UFA0RHlOYkY1ODJmOUl4OFpFRm9SOWdiems",
-      "title": "Maldives orders legal action against Christmas festivities, including resorts",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T06:01:04.269917+05:30"
-    },
-    {
-      "url_hash": "2e893dc638cbcc76",
-      "url": "http://island.lk/myth-mystery-and-message",
-      "title": "Myth, Mystery and Message",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T06:01:04.281212+05:30"
-    },
-    {
-      "url_hash": "9638d1742c81a0ca",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHaVFlX2E2ck5HWTBORlJwbTd1NE1tUzEtRFNnb09sTTRQSjF1Z0lEUHJwblBrbWVSZGdVYlpLQkIwYVlMcGt3d19Pa1ZiT1lrRThvbElxakg",
-      "title": "Seylan Mpay expands to 15,000 mPOS machines across Sri Lanka",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T06:01:04.292353+05:30"
-    },
-    {
-      "url_hash": "13e362761c0ded4c",
-      "url": "http://island.lk/india-lanka-seek-deeper-economic-ties-amid-etca-talks",
-      "title": "India, Lanka seek deeper economic ties amid ETCA talks",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T06:01:04.303698+05:30"
-    },
-    {
-      "url_hash": "4da9eb9be3eb2eed",
-      "url": "http://island.lk/emirates-skycargo-and-dubai-humanitarian-renew-strategic-partnership",
-      "title": "Emirates SkyCargo and Dubai Humanitarian renew strategic partnership",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T06:01:04.315397+05:30"
-    },
-    {
       "url_hash": "23a018f2f0b4446f",
       "url": "http://island.lk/lanka-pakistan-step-up-security-cooperation",
       "title": "Lanka, Pakistan step up security cooperation",
@@ -11027,6 +10985,48 @@
       "source_name": "Lanka Business Online (Business)",
       "seen_at": "2027-01-01T12:01:00.092860+05:30",
       "card_headline": "කිසිදු මානව පාලනයකින් තොරව ක්‍රියාත්මක වන Tesla Optimus Gen 3 රොබෝවරු එළිදක්වයි"
+    },
+    {
+      "url_hash": "df0e6a2f8aa6d4f6",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYdFp3UnU3eS1LWm1Dd2syaDFIM3NBOGN4dlBRMktrdlJmNnNybjQyVHN5RE5udHNqeENaejA0alpYSkNFbDhB",
+      "title": "Sajith Premadasa calls for people-centred politics in 2027 New Year message",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T12:15:44.468344+05:30"
+    },
+    {
+      "url_hash": "a0da4f00014837fe",
+      "url": "https://dailynews.lk/2027/01/01/local/1060472/president-receives-new-year-blessings-at-sri-dalada-maligawa",
+      "title": "President receives New Year blessings at Sri Dalada Maligawa",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T12:15:44.486429+05:30"
+    },
+    {
+      "url_hash": "e7767cc582098ec5",
+      "url": "https://hiru.lk/fmsG98",
+      "title": "රේගු අධිභාරය ඉවත් කළත් වාහන මිල අඩු නොවෙයි : කුඩා වාහනවල මිලත් ලක්ෂ 3කින් ඉහළ යා හැකියි - ආනයනකරුවන්ගේ සංගමය කියයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T12:15:44.504326+05:30"
+    },
+    {
+      "url_hash": "a634cdd7857c8e5b",
+      "url": "https://www.newswire.lk/2027/01/01/guccis-luxury-pricing-scandal-ceos-milking-cows-remarks-spark-backlash",
+      "title": "Gucci’s luxury pricing scandal: CEO’s ‘milking cows’ remarks spark backlash",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T12:15:44.522054+05:30"
+    },
+    {
+      "url_hash": "0c8ca78097569feb",
+      "url": "https://www.newswire.lk/2027/01/01/us-state-declares-emergency-as-ai-assisted-cyberattacks-escalate",
+      "title": "US state declares emergency as AI-assisted cyberattacks escalate",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T12:15:44.539803+05:30"
+    },
+    {
+      "url_hash": "5ff155b5c10925a7",
+      "url": "https://www.newswire.lk/2027/01/01/president-pays-homage-to-sacred-tooth-relic-receives-new-year-blessings",
+      "title": "President pays homage to Sacred Tooth Relic, receives New Year blessings",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T12:16:03.312918+05:30"
     }
   ]
 }
