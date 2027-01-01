@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "e5017692a1de7a59",
-      "url": "https://www.newswire.lk/2026/12/25/president-calls-for-unity-to-rebuild-lives-and-revitalize-economy-in-christmas-message",
-      "title": "President calls for unity to rebuild lives and revitalize economy in Christmas message",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T09:15:59.070925+05:30"
-    },
-    {
-      "url_hash": "7a8c6f52135498be",
-      "url": "https://www.newswire.lk/2026/12/25/global-central-banks-warn-of-digital-payment-disruptions-amid-growing-cyber-threats",
-      "title": "Global central banks warn of digital payment disruptions amid growing cyber threats",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T09:15:59.085855+05:30"
-    },
-    {
-      "url_hash": "938bd23d42cec24c",
-      "url": "https://www.newswire.lk/2026/12/25/four-arrested-with-cocaine-ice-and-heroin-in-separate-drug-raids",
-      "title": "Four arrested with cocaine, ICE and heroin in separate drug raids",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T09:16:19.541029+05:30",
-      "card_headline": "කොටහැඩ, කොල්ලුපිටිය සහ කුලියාපිටිය ප්‍රදේශවල සිදුකළ වැටලීම්වලින් කොකේන් හා හෙරොයින් සමඟ සැකකරුවන් 4ක් අත්අඩංගුවට"
-    },
-    {
       "url_hash": "24097b9b6bac141f",
       "url": "https://www.newswire.lk/2026/12/25/man-arrested-with-100-bottles-of-illicit-liquor-in-mount-lavinia",
       "title": "Man arrested with 100 bottles of illicit liquor in Mount Lavinia",
@@ -11022,6 +11000,28 @@
       "source_name": "Hiru News",
       "seen_at": "2027-01-01T14:46:32.261611+05:30",
       "card_headline": "මාතර සමූපකාර මූල්‍ය වංචා නඩුව: හිටපු මන්ත්‍රී බුද්ධික පතිරණ දෙසැම්බර් 11 දක්වා යළි රිමාන්ඩ්"
+    },
+    {
+      "url_hash": "897e9ad6e146e4ac",
+      "url": "https://www.newswire.lk/2027/01/01/british-high-commissioner-discusses-psta-cybersecurity-with-tilvin",
+      "title": "British High Commissioner discusses PSTA, cybersecurity with Tilvin",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T15:16:17.473033+05:30"
+    },
+    {
+      "url_hash": "135be6405cdded7a",
+      "url": "https://hiru.lk/KrCW2T",
+      "title": "අමෙරිකාවට සයිබර් ප්‍රහාර රැල්ලක් – ප්‍රාන්ත පහක හදිසි තත්ත්වයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T15:16:17.484577+05:30"
+    },
+    {
+      "url_hash": "c108e123cc6dd0f7",
+      "url": "https://hiru.lk/40Q2My",
+      "title": "විශ්‍රාමික මහාධිකරණ විනිසුරු T. J. තෙන්නකෝන්, අල්ලස් හෝ දූෂණ විමර්ශන කොමිෂන් සභාවේ නව තෙවන කොමසාරිස්වරයා ලෙස වැඩ භාර ගනී",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T15:18:19.623772+05:30",
+      "card_headline": "විශ්‍රාමික විනිසුරු T. J. තෙන්නකෝන් CIABOC තෙවන කොමසාරිස් ධුරයේ වැඩ අරඹයි"
     }
   ]
 }
