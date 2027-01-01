@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "fb6d3ff0da93f343",
-      "url": "https://www.newswire.lk/2026/12/25/phis-take-legal-action-against-over-5000-businesses-during-festive-season",
-      "title": "PHIs take legal action against over 5,000 businesses during festive season",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T03:01:17.255503+05:30"
-    },
-    {
-      "url_hash": "953a47d455f0b672",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-26T03:01:17.299332+05:30"
-    },
-    {
-      "url_hash": "3b5cce0fc3394f59",
-      "url": "https://hiru.lk/DgRg6Q",
-      "title": "රොබෝවරු 50ක් රාජකාරි අරඹන චීනයේ අපූරු සාප්පු සංකීර්ණය",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.342786+05:30"
-    },
-    {
-      "url_hash": "abf0f2ba932182aa",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5UdFFsc2hHbXNhSTJ1NlQ4Wko3VG9wNFlmT0VUaXFyU1NuMkNWZ2F3bVVvaDA4ZTdMbmZkTnpJV0hpSlNYM1Vj",
-      "title": "Suspect arrested with cocaine worth over Rs. 30 million in Kotahena",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T03:01:17.386324+05:30"
-    },
-    {
       "url_hash": "78e93aeed93b7e9d",
       "url": "https://www.newswire.lk/2026/12/25/kusal-pathum-opening-pair-dilruwan-highlights-what-sri-lanka-is-missing",
       "title": "Kusal-Pathum opening pair: Dilruwan highlights what Sri Lanka is missing",
@@ -10995,6 +10967,34 @@
       "title": "Badulla-Mahiyangana Road closed near Thaldena over active landslide",
       "source_name": "Ada Derana",
       "seen_at": "2027-01-02T02:01:03.679728+05:30"
+    },
+    {
+      "url_hash": "8037f69fb701e262",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZmc2bnNaa2ZzOWc0RjNQZTN6NXh1R0w2ZHJYblpNUktEN2Y3cmt5dUhtUlg0U2JiYXBDd1oySnJTblRjN3pINFYyUmZQQmFHVlg4V2RYUlRpS19GTjMwUmNWalRDVDU1RllaaVFDRlhZVC1XRDU2M2RVSkMxaGRuVU1JUG5aWl9Ra0MwSnVzTFlSYUpqUl9iLTFKRnZMMFMyckFYMUtSaFZWc2NxOGh6bk1KbjMydw",
+      "title": "Sajith Premadasa begins new year’s work at opposition leader’s office - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2027-01-02T03:00:55.042596+05:30"
+    },
+    {
+      "url_hash": "1f88df573720ef00",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRlE1Um1nVmlLZHMyU0g1TlRSUnFJTWxzWldZdXBSYktlb2NaZXFaT0dvUXpSdFNCcERYMmxUTTR2Y1otb0lLNEFLcS12bm1jTVBTVl84dE9IZkJlaEMzOHl2R3h1d05kdFpfeFdNZUlkR0xSOUhkaFVKS3pFWDVjQXp0NWk1ai1BdHcxeTZkQ05palhROVE",
+      "title": "Dehiwala Zoo’s only Sea Lion passes away",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2027-01-02T03:00:55.056734+05:30"
+    },
+    {
+      "url_hash": "5b865e4ad66533a4",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmVEeGNlZGgyay1iWWNlWm9Lc0hiTU1sSk1Sc2dYZ0xMQU5lSmYzUENFZzN3TVZ5bXdQV2EtR1ZsZlZMR2FIaWZ1cldETXk2aVFDdVlIRkViLUZ2djEzTzlGVWdMVlBSQ0thWjJEMC1FNmVrYjU0VHJuSFZXZkdzeHJoNjNQSlA2bkFJMjk0OUpuVmZWMExtcXBYQThJMXlyRjc4",
+      "title": "India main contributor to Sri Lanka’s Tourism sector with 27.5% tourist share",
+      "source_name": "News On AIR",
+      "seen_at": "2027-01-02T03:00:55.171311+05:30"
+    },
+    {
+      "url_hash": "4b4f5b1265a9744d",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUZOdDVNWnIwTUxXdWtfd2x2dklvdHo2U1c2M3hacWNIbUhXc21VSEFySEJSYXFOTVFRbGZWTzVDVlp1SWVmTS1ONE1kMXVHcjdsZldpYUVSeEFIQ3AwNEcycjI2aF9kNHBmRFNJbDVHbjVzVFJuRDZuNzkyc054eEZPeUFydkRVeWhHSHZaWnBQTTJaYU55WXdiM1ZOWkxLY3ZwUE9mT01MTmRN",
+      "title": "Sri Lanka appoints wartime attack helicopter pilot as air force commander",
+      "source_name": "Tamil Guardian",
+      "seen_at": "2027-01-02T03:00:55.185621+05:30"
     }
   ]
 }
