@@ -1,60 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8763110b33dca219",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-24T20:15:55.029330+05:30"
-    },
-    {
-      "url_hash": "ed3a514e7c5f6b8a",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm9fWEt4WlVSQnlaMWNOTHE5MGxjdDZ2TFRXN1E4emhINGRmNEdEejFRaEtCSW9HS0ZRLTJfX1QzZVRVdjJWMGp6dVRYZTE0aGhYemhhY01zRldDVU8xT3k1WHdxOC1RT2xQV2RYTjlzdFMzNzJvQWVIRzZWRDhHSXFQTXRZc0tvQklBaHV0bw",
-      "title": "Sri Lanka picks GovTech for public sector staff system",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-24T20:16:45.045094+05:30",
-      "card_headline": "රාජ්‍ය සේවක කළමනාකරණය සඳහා GovTech පද්ධතියක් ශ්‍රී ලංකාව තෝරාගනියි"
-    },
-    {
-      "url_hash": "9bf75a73afdbde3f",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGUwNFRIbWQ5T0ZjM1BIZ2d1LW00cnViVWUwWFkxSGJFcHNuaTNVUVBpVjJvTXhscTk5WXFjWUZrd2ZNMFN1TkxNdFlERXJvMWZHSUdwRnFSTThsWHJrNGQxWDQxNjFTV3B1aXMxc3RKV3o4UjVsb3JmZzlvS3lTXzEwS1BxcmEtdmNndU9CVzBtUG1tTkVLa2lnZ2VCUmg4YU1kSGxFbw",
-      "title": "How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s? - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "source_name": "Google News - Sri Lanka",
-      "seen_at": "2026-12-24T21:19:39.638564+05:30",
-      "card_headline": "ජනාධිපති අනුර කුමාර ශ්‍රී ලංකා ආර්ථිකය ඉන්දියාවට සමීප කරන්නේ කෙසේද?"
-    },
-    {
-      "url_hash": "9fce1ea7b46602dc",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTBsd3Fpc3BteDV1LVZpWkdpb1Z0bk1RTWVqclZxblNGQldYbWpiRmJLN1dic3ljb1MxdDBWdV9OMG1yRFBOeE5NQmhDVGJlVjJiYnJoNm5hMmVRSS1ySkVpNGdRY1Bvc1B5bjVkTjhvVi1fT1RrUUtObGFvZXBEV0w3SGFnejAxVHZTajg4U2FqOXVHY25DR0xPX0tac3A1WkFkR20yYm5jbHZaX3RLWUZXQkkyQU5lN1ZSemFrWWtkVFA4YjlRN0lGZzI",
-      "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
-      "source_name": "Mongabay",
-      "seen_at": "2026-12-24T21:19:58.701989+05:30",
-      "card_headline": "ආරක්ෂිත නොවන කෘමීන් සහ අපෘෂ්ඨවංශීන් ජාවාරම් කිරීම ශ්‍රී ලංකාවෙන් හෙළිවෙයි"
-    },
-    {
-      "url_hash": "8b877fddcdfce820",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wR1hBOGZLdC1QNURUbXp1YnotbVVERk9zNlJCVUFxa2dYTkJzS0ZjMVN4U05nYWRJaC1JQVhzVmFmVnh3Sms0",
-      "title": "Special traffic arrangements in Colombo from today",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T21:31:06.232064+05:30"
-    },
-    {
-      "url_hash": "f729203636f73f48",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14c3VCbHZ1QkY2NHFxcU9DTGhJTEYzWVlGS0NsVi12UGVOWWhjekhQYmFMS2o1djJQMHI5WEw2OUJteDk4MHFj",
-      "title": "Litro gas shipment arrives; stocks to be released this evening - Litro Chairman",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-24T21:31:24.890552+05:30",
-      "card_headline": "කොළඹට ගැස් රැගත් නෞකාවක් පැමිණේ: අද සවස සිට නව තොග බෙදා හරින බව ලිට සභාපති කියයි"
-    },
-    {
-      "url_hash": "6fe3886d08deeeb4",
-      "url": "https://www.newswire.lk/2026/12/24/air-astana-arrives-in-sri-lanka-strengthening-international-connectivity",
-      "title": "Air Astana arrives in Sri Lanka, strengthening international connectivity",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T21:31:36.051113+05:30",
-      "card_headline": "කටුනායක ගුවන්තොටුපළට ගොඩබැස්ස Air Astana ගුවන් සේවය සංචාරක ක්ෂේත්‍රයට නව ශක්තියක්"
-    },
-    {
       "url_hash": "bb9884affdd027ed",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5iT1liR1JKdWx2bEowMUdZOUZjdU9pMlktNFNZYkxsRUJXaF9VamQ2R2preU1nUU1NLWV5SEVrQWpsSk5CQ3lV",
       "title": "Sri Lankan Public Security Minister meets Pakistani PM; vows to further strengthen bilateral ties",
@@ -11020,6 +10966,58 @@
       "title": "Protest in support of Cuba in Colombo….",
       "source_name": "Ada Derana",
       "seen_at": "2027-01-01T09:15:44.980388+05:30"
+    },
+    {
+      "url_hash": "18f0da84151a9214",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYVZyMC1QV0psWTN4QmpoUDFrZzhyLU5JTXZlbVA0YmdNU250eENLZXZQZ0VVXzEtb2JoNnY4TE5KTXpvOTBpdEdCVE1zTTRZSGZzd0lBRk5ka3UzSUR4TWpJZXFwMm96UFhGRXMzeGRzZXpsQ2FaaFIwQW53elI1ZWVqX0JCTVlkdWxnSDRqLTJNRW8",
+      "title": "Astron wins historic Gold at National Quality Awards",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T09:30:47.077648+05:30"
+    },
+    {
+      "url_hash": "6dacd77e51a89196",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlFkc0tGVDdGdnVERHIwajBRcUdnVDZmM2FSOS1FRFVyY3ZTZ19ud0x2U21NcWxrQU5iMWpZdmdISTlDVHFXRUh4V1F5UnVibWxFbTNWNjgyTXo5QUVNWnNHMF9GWmo4ZmtCRGlnVWdZUDJkeFgwSUpDLWxDU2RxUHVfRENUTmlwVTI4QlVuMEZVa3BkN3l1Q2U3ZGVRMm0xSWlJdEE3WkZEWG5sMFp0QWdMZFdDbktSSDhWNFNyZ0RFa1lVMlFINmRsUjljaHRn0gHPAUFVX3lxTE9oYjN0Y3RSdTdpWTZwdy1vOXI1NG1LRkRhS3NqTFAxSWd6NDR0ZVk3VWNUWEJfSTgzSXZrNDZmZ1NFMVl4UTc2SDFSZ3JDQ3NRd0FmdEdhWGk0OS0tbmF2QXM1SzZRWU5pNElxd3FXd2RzOXpHVlE1UUV5SGQ3SjljSU04YjU0clFrNHNnQnFlYUtub05yUUotcy1oV2FiX2dTVEUtVk5Qc19PQWxJU2hNZUw1NmZxUXZNYTd6MzRIdjJiN1VmNWxnYXZqbjVKcw",
+      "title": "Ukraine sold Sri Lanka dozens of pieces of military equipment but gained no strategic advantages – Defense Express",
+      "source_name": "Українські Національні Новини (УНН)",
+      "seen_at": "2027-01-01T09:30:47.089187+05:30"
+    },
+    {
+      "url_hash": "7259458f12cd7cf0",
+      "url": "https://hiru.lk/60S9sk",
+      "title": "බ්‍රිතාන්‍යය කැළඹූ කුප්‍රකට ඝාතක මේරි බෙල් ජීවිතක්ෂයට",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T09:30:47.100333+05:30"
+    },
+    {
+      "url_hash": "f79310616a8bc6a8",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS3B5R3dpWlFuRUIzMHNWRlU2Zk5pdXdrZVFZWUNXd1VtUG5xRWd3TkxydEt2MFFldzh6Z1ZfZTExWlVDeldsUEN0YTdhWG00T0ZTX3N6Sm50Z0RZTjB4bEN1LV9FYWdEbmJ0Uk43aUxOUzE2el9ueXpUQmwweUM0MQ",
+      "title": "CAHM students shine at CAFE 2026",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T09:30:47.111352+05:30"
+    },
+    {
+      "url_hash": "b4ae6c234d35e8bd",
+      "url": "https://www.newswire.lk/2027/01/01/sltb-bans-loud-music-on-buses-introduces-books-for-passengers",
+      "title": "SLTB bans loud music on buses, introduces books for passengers",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T09:31:27.367921+05:30",
+      "card_headline": "ප්‍රවාහන සේවය සුවපහසු කිරීමට බස් රථවල සංගීතය තහනම් කරමින් පොත් ලබාදෙයි"
+    },
+    {
+      "url_hash": "47597892dea4e621",
+      "url": "https://www.newswire.lk/2027/01/01/vehicle-prices-to-rise-within-weeks-importers-association-speaks-out",
+      "title": "Vehicle prices to rise within weeks? Importers’ Association speaks out",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T09:31:44.152542+05:30",
+      "card_headline": "මෝටර් රථ ආනයන බදු සංශෝධනයෙන් පසු වාහන මිල ඉහළට යෑමේ අවදානමක්"
+    },
+    {
+      "url_hash": "5026199ad8a0f1d5",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnJhd1JrU2xtaFpqWnZfcnBPT2VXa1ZkZG9xMTZMSFdCNEVPQXdBeHlXU0lGbnVVN21mNTFOQ2Vzb2Q0ZjEtUWVReVBtZXVTa1V5T2lHS28tVUNUdHY3U2pXcGxQcThSZmkxcWhaVkJwOWozcEtiNEFvWkswdjBOdENUeWdSNW9DYzVGMHdvc0tKcEdfMzAwS2lfTnFEY091aWtvY19R",
+      "title": "Sri Lanka and Gujarat explore new avenues for economic partnership",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T09:31:58.265016+05:30",
+      "card_headline": "ශ්‍රී ලංකාව සහ ගුජරාටය අතර ආර්ථික හවුල්කාරීත්වය පුළුල් කිරීමට නව සාකච්ඡා"
     }
   ]
 }
