@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3fdaed49419aa607",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTmJSZ2M1UlBWMWRJTlJZZXVxQTE3cWZ5cUhFeEc2M3dFMWF6R0pRcjRXU1V6MUkzbGpxaWNNYTZwVUlWM01ReE4yNEozUWtDR3k2QmVNQmo2WEFzZi00OUNEQlhCbGNraTFKaXZBQjJOWlpUdFlHYXBpWmtKX01jcWs4Q3hveElvd19ZZThsZEFEdVBSRldWRVJsX2VJV3VrTU1J",
-      "title": "District Results - Kilinochchi",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T11:15:49.147255+05:30"
-    },
-    {
-      "url_hash": "34e33e9d3ebcd20e",
-      "url": "https://www.newswire.lk/2026/12/25/slbfe-employees-receive-highest-ever-annual-bonus",
-      "title": "SLBFE employees receive highest-ever annual bonus",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T11:15:49.162983+05:30"
-    },
-    {
-      "url_hash": "92b0c413276a3be8",
-      "url": "https://www.newswire.lk/2026/12/25/low-clay-content-behind-sri-lankas-slow-pitches-slc-seeks-university-of-ruhunas-help",
-      "title": "Low clay content behind Sri Lanka’s slow pitches: SLC seeks University of Ruhuna’s help",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T11:22:56.760900+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ ක්‍රිකට් තණතීරු වේගවත් කිරීමට රුහුණු සරසවියේ සහය පතයි"
-    },
-    {
       "url_hash": "1f314a8d30441c38",
       "url": "https://hiru.lk/yNwtr0",
       "title": "ගාල්ලේ ප්‍රධාන නත්තල් දේව මෙහෙයට විදෙස් සංචාරකයින් ද එක්වෙයි",
@@ -11018,6 +10996,29 @@
       "title": "Sri Lanka Cricket appoints Chinthaka Edirimanne as Acting Chief Executive Officer",
       "source_name": "Sri Lanka Cricket (Official)",
       "seen_at": "2027-01-01T16:31:21.782376+05:30"
+    },
+    {
+      "url_hash": "30789ef60e534f7c",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-01T16:45:52.889062+05:30"
+    },
+    {
+      "url_hash": "54c8587c730ad247",
+      "url": "https://www.newswire.lk/2027/01/01/air-marshal-lasitha-sumanaweera-assumes-duties-as-new-slaf-commander",
+      "title": "Air Marshal Lasitha Sumanaweera assumes duties as new SLAF Commander",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T16:46:07.219967+05:30",
+      "card_headline": "ශ්‍රී ලංකා ගුවන් හමුදාවේ 21 වැනි නව Commander ලෙස එයාර් මාර්ෂල් ලසිත සුමනේවීර වැඩ අරඹයි"
+    },
+    {
+      "url_hash": "4af6733b735477fd",
+      "url": "https://www.newswire.lk/2027/01/01/dudley-sirisena-urges-president-to-address-agricultural-crisis-slams-negative-politics",
+      "title": "Dudley Sirisena urges President to address agricultural crisis, slams negative politics",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T16:46:17.763763+05:30",
+      "card_headline": "ගොවි අර්බුදය විසඳන්න ජනාධිපතිට ඩඩ්ලි සිරිසේනගෙන් හදිසි ඉල්ලීමක්"
     }
   ]
 }
