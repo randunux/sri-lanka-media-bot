@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "74ea485f379460ad",
-      "url": "https://www.newswire.lk/2026/12/24/south-korea-jobs-140-more-depart-as-2026-total-reaches-2962",
-      "title": "South Korea jobs: 140 more depart as 2026 total reaches 2,962",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-24T16:02:06.798007+05:30",
-      "card_headline": "දකුණු කොරියා රැකියා සඳහා ගිය ශ්‍රී ලාංකිකයින් 2,962 දක්වා ඉහළට"
-    },
-    {
-      "url_hash": "b1adfadb9b7a7d28",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZSQWhjcVdYUUg0YUszX2Q3bGljVEM4NGU0R2NOUlNqTGdZTmdOV2dHR1VISE02b25uUTVFNDlDTHdFZWFMaDBRQWUxTUxaMGJuNl9NYjQyWUk0UHJSVlRpSVM0dGRDbmVsLU0tWm41THZiVFBhOFQ4S3A3THh4c21EZVNUeHJ4eUZrR0ZlS2JSLWJmTWM1WGZFZzNzSlJKX0MyZ1l3SGxhZw",
-      "title": "This family-friendly beach resort in Sri Lanka was designed by Geoffrey Bawa",
-      "source_name": "The Independent",
-      "seen_at": "2026-12-24T16:15:53.268566+05:30"
-    },
-    {
-      "url_hash": "8359361b191ab0a1",
-      "url": "https://hiru.lk/n7B4wV",
-      "title": "එට්කා නොව නව වෙළෙඳ ගිවිසුමකට ඉන්දියාව සමඟ සාකච්ඡා - දෙරට යා කරන පාලමක් ගැන සාකච්ඡා කර නැහැ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-24T16:16:37.887194+05:30"
-    },
-    {
-      "url_hash": "ba8eaad8dfa81d6c",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSjEtcmU5Rm5qb2RVOGVuMEdUZzFrQjZaa19HLXZTTG9iekxOVGthQ2llS2RrVXBTZnBJTzVOT0xfdGpYV0h1cHV6dFJQeEx1cHZOZENSdnZhSTFEbDhRNGJ6OWNlOEgzaVJnMHVnX0tLalhxWFR1RGZjSV90OUx5M3BHN3hWNkY0LXpzSUVDT19GS19oQ0M0WGZyQWEyRXBzQ2FibGpyNk1IWWdQdko4azluOHVXbk1xVWEtaGxYWGM",
-      "title": "Sri Lanka Launches Dignified Resettlement Village for Cyclone-Displaced Families in Kegalle",
-      "source_name": "teleSUR English",
-      "seen_at": "2026-12-24T16:17:12.886768+05:30",
-      "card_headline": "කෑගල්ලේ සුළි කුණාටුවෙන් අවතැන් වූවන් වෙනුවෙන් නැවත පදිංචිකිරීමේ නව ගම්මානයක් විවෘත කෙරේ"
-    },
-    {
       "url_hash": "7de0c7b9cb4f4e5f",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
       "title": "Ukraine and European allies call for 48-hour truce to be extended",
@@ -11025,6 +10995,38 @@
       "source_name": "Daily FT",
       "seen_at": "2027-01-01T07:03:00.477001+05:30",
       "card_headline": "Ditwah පුනරුත්ථාපන කටයුතු කඩිනම් කිරීමට 2027 වසරේදී අවසන් කිරීමට මහා භාණ්ඩාගාරයේ දැඩි අපේක්ෂාව"
+    },
+    {
+      "url_hash": "bd6841623734d3d7",
+      "url": "http://island.lk/police-seek-extradition-of-dubai-based-underworld-figure-uragaha-dinu",
+      "title": "Police seek extradition of Dubai-based underworld figure Uragaha Dinu",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T07:16:43.756493+05:30",
+      "card_headline": "Dubai හි සැඟවුණු 'උරගහ දිනූ' මෙරටට ගෙන්වා ගැනීමට ලේඛන සූදානම්"
+    },
+    {
+      "url_hash": "68afb7706434a134",
+      "url": "http://island.lk/dematagoda-ruwans-property-frozen",
+      "title": "Dematagoda Ruwan’s property frozen",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T07:17:26.197044+05:30",
+      "card_headline": "මහා පරිමාණ මත්ද්‍රව්‍ය ජාවාරම්කරු 'දෙමටගොඩ රුවන්'ගේ රුපියල් මිලියන 100ක දේපළක් තහනමට"
+    },
+    {
+      "url_hash": "6e44698bd2a330e5",
+      "url": "http://island.lk/vehicle-excise-duties-set-to-change",
+      "title": "Vehicle excise duties set to change",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T07:17:37.428268+05:30",
+      "card_headline": "මෝටර් රථ ගැනුම්කරුවන්ට තීරණාත්මක බලපෑමක්: 2027 ජනවාරි සිට වාහන සුරාබදු ව්‍යුහය වෙනස් වෙයි"
+    },
+    {
+      "url_hash": "e7877b8f39c896af",
+      "url": "http://island.lk/thiranagama-dies-at-87",
+      "title": "Thiranagama dies at 87",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-01T07:17:48.517963+05:30",
+      "card_headline": "ප්‍රවීණ නීතිඥ සහ මානව හිමිකම් ක්‍රියාකාරී ක න්ද තිරාගම අභාවප්‍රාප්ත වෙයි"
     }
   ]
 }
