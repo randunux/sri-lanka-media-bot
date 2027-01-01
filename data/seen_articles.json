@@ -1,42 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "156c7052652ed30a",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnkteXhkckdpTWwtTDFXTnc5UFVXcWRDblYzSTU3TDlPTUlMaGt3dHl6TWM0ZWIwanBrbzl1U3ZqN1kyS2RGZ1dfY1l5cTQ0MnVESUpKaWFsMm1NMHF4MzI2R2R0aEk2Y0VXNmQ3RFF6Rlp5d3d4YnhnazBIV3hyZEtwV1lFclFCbDA1UW9INEl6SGRnZXFva3lsQ3VSR2hrbC1UU1JkSTQ",
-      "title": "Evergreen emerges as largest tea producing private group yet again",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T06:15:52.118196+05:30"
-    },
-    {
-      "url_hash": "ac5fdab89f984495",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9teXRlU0lnOFFXWjJ3eXJ4OEJZeEZMOXFSc3pfbk1iX3hBUzZCOU9WbFZUYk0td0pkTmVoQkV3YnZWbTByOENoZUFFaUF0bzBPdWt4dEJ1YzZuVEFSWWdENzRmaTVzV00zckNlcnpXRnRFZw",
-      "title": "No Christmas cheer at CSE",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T06:30:50.473652+05:30"
-    },
-    {
-      "url_hash": "a6a6c5f4e23b0b96",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS182RGR6bmJCYVU1YUV3TzMya0dXdjRaUXlxczhlOXRicmVRMlFOVkhEQ194ck9NUnp0Z3NKcXJOQTV3cTBLYTBlYmVxU0ZSRXE2NWUxVFBOMl9ZdUdsZXg5dVdrVWpyd0dHdHplNDFzc0x2b3k0Z2JLUXRqWE1UbHBOUzBLdWw1QlFWYVdhOGNIS0hsajg4MTIyUW1sd1ZOZEIyRk8wRi1pRXZZa1QyRllfX3ZLNTZNMlk0MHo3VkpKQQ",
-      "title": "Central Bank raises bank licence fees by over 10% for 2027, smaller lenders hit hardest",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T06:43:34.361667+05:30",
-      "card_headline": "මහ බැංකුව 2027 සඳහා බැංකු බලපත්‍ර ගාස්තු 10% කට වඩා ඉහළ දමයි"
-    },
-    {
-      "url_hash": "499be1f30127d349",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtWWdxNUtabTA1SFlNODJyMGJmbENRMlpDWFREUEhqdkNxQVlKZzdGdUsxQk55VkJ6bnVLdTJxOFI5aWNaN0xZ",
-      "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T06:45:42.809726+05:30"
-    },
-    {
-      "url_hash": "12652bd014a2ae78",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UY0FhazFvQlQwcGdzMUNqMkgyMWFlaHR0d1Jab1FJNFkxdV8yb2ZWNlhDZm84NDQtcndwTVlZMzhEbkw3cl9ySF85UU5KVjlieFdpLU1BVUlJMVZwdTdTSzlwNldybW5wSmU2blBQMGo",
-      "title": "A bridge too far",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T06:45:42.819474+05:30"
-    },
-    {
       "url_hash": "8b5f97f989e7043d",
       "url": "https://www.newswire.lk/2026/12/25/pakistan-pm-renews-invitation-to-president-akd-for-official-visit",
       "title": "Pakistan PM renews invitation to President AKD for official visit",
@@ -11024,6 +10988,44 @@
       "title": "CBSL Notice to the Public on Unauthorized Deposit-Taking & Finance Business Activities",
       "source_name": "Lanka Business Online (Business)",
       "seen_at": "2027-01-01T13:01:06.373955+05:30"
+    },
+    {
+      "url_hash": "68005015cf45c698",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUGZRM0ViNXRkYmx5ZkNhQ3lRQkUwZ0Q4UkZIX2sxdDdYenpYZi10R0x4Z203cVVVTTRhOFJTYWRGc1RsUzU2bGJuc3NoSm9TLXhLWGxkUWk4c3l0ekpkbVhzajU5T2FLODVWM2JsZm1LcGFncnVYbEF2N29jTVRzYWprYTlmZXVsanFxOTBxc01rX3BnWnpoYmp0bDlaV3JHTVJ0MGx3N0NHbDNBZFZoZnF6RzN0YzFhNjg5bkFRTFBvTVhOeEh3VHhOanBuTzF2bjdmbnJRVEpiZ2UtbUpOZnVqbEx5V1Vyb2tfY3gtdlUybXRBczRjVU1B",
+      "title": "A Cross-Sectional Study on Health-Related Quality of Life (HRQoL) in Haemodialysis Patients in the Northern Province of Sri Lanka",
+      "source_name": "Cureus",
+      "seen_at": "2027-01-01T13:15:48.010728+05:30"
+    },
+    {
+      "url_hash": "e1744b13fb90f2f4",
+      "url": "https://hiru.lk/cW5FgZ",
+      "title": "2027 සංචාරක ඉලක්කය මිලියන 3.5ක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T13:15:48.028021+05:30"
+    },
+    {
+      "url_hash": "bc0ad6cfdcb54cc3",
+      "url": "https://dailynews.lk/2027/01/01/local/1060478/cbsl-names-37-entities-in-unauthorised-finance-business-notice",
+      "title": "CBSL names 37 entities in unauthorised finance business notice",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-01T13:16:01.199739+05:30",
+      "card_headline": "නියාමනයකින් තොරව මූල්‍ය ව්‍යාපාර පවත්වාගෙන ගිය ආයතන සහ පුද්ගලයන් 37ක් CBSL නම් කරයි"
+    },
+    {
+      "url_hash": "8ddd2c0fa8a80709",
+      "url": "https://www.newswire.lk/2027/01/01/sri-lanka-sets-two-historic-tourism-records-in-2026",
+      "title": "Sri Lanka sets two historic tourism records in 2026",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T13:16:14.112591+05:30",
+      "card_headline": "ශ්‍රී ලංකා සංචාරක ඉතිහාසයේ නව සන්ධිස්ථානයක්: සංචාරකයන් 2,400,755ක් පැමිණ වාර්තා අලුත් කරයි"
+    },
+    {
+      "url_hash": "105376fedcc2c77c",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZGZwZlZzdTdzU2VoaU1FNk4wOVpJMG92bko4LXNna3VCYUZUZ29neWxRWFVrcDBOSEdjNkxrLXZHd2ZJM3o1Z0RwWEp0Ty1xWHFjNlY3Rkh3NUdCRzJURDNqNzlpSnlvdUZZd3BsNmZZMnZsX2ZFWHJkVkZqOUpOd2VxRUpNXzJoR1hPdTdLQ3MxWVRSVFp2aXBvRG5PQlhBc3I3dG5Vb0xhejg0NzVTTVdrbVJPRzkwZGdYTW11VThrdw",
+      "title": "Budget capital spending could lift bank credit growth by up to 3.5 points: SSB",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T13:16:24.704578+05:30",
+      "card_headline": "මහජන බැංකු ණය වර්ධනය ඉහළට: අයවැය ප්‍රාග්ධන වියදම සියයට 3.5කින් ඉහළ නංවන බවට SSB පවසයි"
     }
   ]
 }
