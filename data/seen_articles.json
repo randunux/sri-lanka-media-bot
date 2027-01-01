@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2a29916107e3b0b9",
-      "url": "https://hiru.lk/tV0j9w",
-      "title": "ලිබියාවේ ට්‍රිපොලි ගුවන්තොටුපළ වාණිජ ගුවන් ගමන් සඳහා යළි විවෘතයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T09:45:37.224016+05:30"
-    },
-    {
       "url_hash": "d83825ffa5b17fa3",
       "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -11023,6 +11016,13 @@
       "source_name": "Ada Derana",
       "seen_at": "2027-01-01T15:36:02.445329+05:30",
       "card_headline": "ජාතික AI විශිෂ්ටතා මධ්‍යස්ථානයේ ප්‍රතිසංස්කරණ කටයුතු ආරක්ෂක අමාත්‍යාංශය යටතට"
+    },
+    {
+      "url_hash": "7187785b403a482d",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Gb29xanVRbGloc2FjYzloLVI5MnJBOUxGMXhFM2NRWjhxZGI5WDd4Mmw3Y3pvdWFXbEwyMFNGd3g2R25xaEtN",
+      "title": "Former MP Buddhika Pathirana and 10 others further remanded",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T15:45:43.330196+05:30"
     }
   ]
 }
