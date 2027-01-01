@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "d3985c700c3ef015",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Xb28xbTlEZW44NFFkUWJ5S25VOHdORnN6WkZQTktqTGtZMmdxb1BVX2s5RXlkcm80clJlcGg1NXNlLXVLTFk4",
-      "title": "Dilith Jayaweera emphasises unity, peace and vision of a ‘Happy Nation’ in Christmas message",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T11:46:15.239006+05:30"
-    },
-    {
       "url_hash": "4bb686b78370add0",
       "url": "https://www.newswire.lk/2026/12/25/police-tighten-security-at-churches-islandwide-for-christmas",
       "title": "Police tighten security at churches islandwide for Christmas",
@@ -11018,6 +11011,14 @@
       "title": "Sri Lanka confirms Malaysia arrests, nationality of detainees being verified",
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-01T17:01:54.179214+05:30"
+    },
+    {
+      "url_hash": "f46192dcf63e533d",
+      "url": "https://hiru.lk/kSQ7JT",
+      "title": "පිළියන්දල කොහු මෙට්ට කර්මාන්තශාලාවක ඇති වූ ගින්නකින් දැඩි හානි - පැයක මෙහෙයුමකින් ගින්න නිවා දමයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T17:16:32.136442+05:30",
+      "card_headline": "පිළියන්දල කොහු මෙට්ට කර්මාන්තශාලාවක හදිසි ගින්නකින් දැඩි හානි: පැයකින් ගින්න නිවා දමයි"
     }
   ]
 }
