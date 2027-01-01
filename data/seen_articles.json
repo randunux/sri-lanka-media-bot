@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3293f53646414771",
-      "url": "https://dailynews.lk/2026/12/25/breaking-news/1059331/fitch-upgrades-sri-lanka-insurance-life-to-aa-lka-national-ifs-rating-with-a-stable-outlook",
-      "title": "Fitch upgrades Sri Lanka Insurance Life to ‘AA-(lka)’ National IFS Rating with a Stable Outlook",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-25T14:16:31.247128+05:30",
-      "card_headline": "Sri Lanka Insurance Life ශ්‍රේණිගත කිරීම 'AA-(lka)' දක්වා Fitch Ratings ඉහළට"
-    },
-    {
-      "url_hash": "5199b318b72a197a",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1FQMVhKVHpib1M0UFVWRWNBcWxUMXFXMXFrS3h1UlN1V2puRUtIRWZaZE5KMjFQY1VTQXpUVFFlMUNucFp5aDhQNXFQeUpBSndRbTE0MXVrVjVyZFRWTDE0RjRmRFpBNEFRUThwenFjeUdqejFJUlhzWTlvVWxSRXV0YUJOSXpnUXEzTTVn",
-      "title": "CCF appoints Supul Wijesinghe to Board",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-25T14:30:57.155442+05:30"
-    },
-    {
-      "url_hash": "fa29185766ff1fdf",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlR1JwREdXNVhXUU1PN0lCU1VEMTZKbEhXR0dFY3RvWVBZYjQ3QzYzcjVjMVhyNUZkMEV6VGlxblNNRHM0dmpqZkl4ZmtNUXBGeU9oY1FpQW9QZGZRV2dmVml6VEVmaWxOYmE0dlVOanlxX3NxaUE",
-      "title": "Adverse Weather in Sri Lanka",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T14:46:00.530089+05:30"
-    },
-    {
       "url_hash": "e3287e1eb9e70afa",
       "url": "https://www.newswire.lk/2026/12/25/amber-landslide-alerts-issued-for-parts-of-kandy-and-nuwara-eliya",
       "title": "Amber landslide alerts issued for parts of Kandy and Nuwara Eliya",
@@ -11017,6 +10995,27 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-01T19:34:13.880080+05:30",
       "card_headline": "2027 පාසල් පළමු වාරය ජනවාරි 4 වැනිදා ආරම්භ වන බව අධ්‍යාපන අමාත්‍යාංශය දන්වයි"
+    },
+    {
+      "url_hash": "426d2b22d6c690c6",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qallnUm4yYUxLT0x4d0dxUktlNWNfTF9mckFoZDlsVmlHVTZMNjJ1R0JHdGI0VzNjMW1aLXZOZ2lvZGwtM3Yw",
+      "title": "US women's team miss out on home Olympics in LA",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T19:45:45.117186+05:30"
+    },
+    {
+      "url_hash": "739005ecd01a5eb7",
+      "url": "https://hiru.lk/7Gj9fJ",
+      "title": "වසර 125ක් පැරණි කොම්පඤ්ඤවීදියේ දුම්රිය පාලම වෙනුවට නව පාලමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T19:45:45.131003+05:30"
+    },
+    {
+      "url_hash": "4508f6d886d12513",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wSnpkdnB0V0Z0bUpEZklUX1ZkZHc2RFVkZTAwc3JZZXZYVlJGYkJTbFhwSm5jaW42cXJKdmRsSGpRRnNVbWs0",
+      "title": "World welcomes 2027 with fireworks and hopes for peace",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T19:45:45.144695+05:30"
     }
   ]
 }
