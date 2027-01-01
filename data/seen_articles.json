@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "285e09431f3be9b3",
-      "url": "https://hiru.lk/VL42sT",
-      "title": "මාලදිවයින පුරා නත්තල් සැමරුම්වලට තහනමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-25T16:00:48.459663+05:30"
-    },
-    {
-      "url_hash": "4ccceb5f1bb06017",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jZVNQY1BLOFFsWnpDSHhkV2EwelR4SlNtT0lmVVZoVVBUY2x1SHM0UG11YWpGZE1XbHBkMWxxcmY5Z0tmLTJn",
-      "title": "Accident involving container truck disrupts traffic on Colombo–Kandy road",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-25T16:01:16.660084+05:30",
-      "card_headline": "කොළඹ - මහනුවර පාරේ කන්ටේනර් රථයක් අනතුරට ලක්වීමෙන් දැඩි වාහන තදබදයක්"
-    },
-    {
-      "url_hash": "3093b46f35b3ad60",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pTURvdGI3YnZhWGE0SUxlZW9yNF9id01KQlhuVmFWZG9lTFpwajAyVE5iWURLeHp4elh3S0NjazU2NGVaaF96WnZvN2VxYnc",
-      "title": "News Archives",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-25T16:15:40.823896+05:30"
-    },
-    {
       "url_hash": "a0cb5a651ff70ee1",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUaUl5RHhXUUtiaGpXU3B3ZldVeHA5LXp0SUUyd0s0VmIzd0RVS1o5U3ZCMy1TdU5xN3RBQXRrSnFZQXlDRFBN",
       "title": "Pope Leo calls for global peace as Bethlehem celebrates Christmas",
@@ -11016,6 +10994,27 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-01T20:31:26.919080+05:30",
       "card_headline": "බැමණුකොටුවේදී රාජකාරියේ නියුතු පොලිස් නිලධාරියාට පහර දුන් 24 හැවිරිදි සැකකරු රක්ෂිත බන්ධනාගාරගත කෙරේ"
+    },
+    {
+      "url_hash": "5d13ecb3964faf97",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SYnlpMkJIRVNKMnNYaEhEaWRnN0ZpZzFYZU9XWUpjMHUybUpqamhIcDhsM3NYUUpCZXFYVHpNdWtpTDJrN3lR",
+      "title": "President calls for collective efforts to build a transformed Sri Lanka in 2027",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T20:45:43.878546+05:30"
+    },
+    {
+      "url_hash": "af1ec9a0c4f7a216",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQWcxemVNUl84aEpRRVY3VE90RkEyWEhKLWdITVZwU2tFVEE4VHNzUG12dFRZcEVlZDJSNEkxcWlxZjRNaTlrR1NQdGhDcjA3ZVZjblZzdzg1X3kzb3RhRzFDTmgwV2FDbUJuMnNrZThSR0h6d3JqbFdnSUNGUGVfZUNPVWVSV25mYS0zYjBJYmhKaUNqYks3MXExUU9mcVE",
+      "title": "U.S. program supports Sri Lanka’s disaster response capabilities",
+      "source_name": "Indo-Pacific Defense FORUM",
+      "seen_at": "2027-01-01T20:45:43.893883+05:30"
+    },
+    {
+      "url_hash": "354fa3f25482f363",
+      "url": "https://www.newswire.lk/2027/01/01/badulla-mahiyanganaya-road-closed-at-thaldena-due-to-landslide",
+      "title": "Badulla–Mahiyanganaya road closed at Thaldena due to landslide",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T20:48:15.458114+05:30"
     }
   ]
 }
