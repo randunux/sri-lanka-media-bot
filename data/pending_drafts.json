@@ -1540,15 +1540,13 @@
       "text_message_id": 3695
     },
     "a0393632": {
+      "draft_id": "a0393632",
       "page": "voj",
+      "fb_post_id": "1537866026068260_122122458855558064",
       "title": "මහවැලි ගංඟා ද්‍රෝණියේ ගංවතුර ආරක්ෂිත බැම්මේ ප්‍රතිසංස්කරණ කටයුතු තුනෙන් දෙකක් අවසන්",
       "summary": "මහවැලි ගංඟා ද්‍රෝණියේ ගංවතුර ආරක්ෂිත බැම්මේ ප්‍රතිසංස්කරණ කටයුතු තුනෙන් දෙකක් අවසන් Read more >> F𝗢𝗟𝗟𝗢𝗪 𝗨𝗦 𝗢𝗡 YouTube Facebook TikTok",
       "source_name": "Hiru News",
       "category": "local_news",
-      "color_preset": "default",
-      "card_headline": "මහවැලි ගංඟා ද්‍රෝණියේ ගංවතුර බැම්මේ **ප්‍රතිසංස්කරණ කටයුතු** තුනෙන් දෙකක් අවසන්",
-      "facebook_post": "මහවැලි ගංඟා ද්‍රෝණියේ ගංවතුර ආරක්ෂිත බැම්මේ ප්‍රතිසංස්කරණ කටයුතුවලින් තුනෙන් දෙකක ප්‍රමාණයක් මේ වන විට සාර්ථකව අවසන් කර ඇති බව වාරිමාර්ග අංශ පවසයි. වැසි සමයත් සමඟ ඇති විය හැකි ගංවතුර අවදානම අවම කිරීමේ අරමුණින් මෙම කඩිනම් සංවර්ධන ව්‍යාපෘතිය ක්‍රියාත්මක කරනු ලබයි.",
-      "caption": "මහවැලි ගංඟා ද්‍රෝණියේ ගංවතුර ආරක්ෂිත බැම්මේ ප්‍රතිසංස්කරණ කටයුතුවලින් තුනෙන් දෙකක ප්‍රමාණයක් මේ වන විට සාර්ථකව අවසන් කර ඇති බව වාරිමාර්ග අංශ පවසයි. වැසි සමයත් සමඟ ඇති විය හැකි ගංවතුර අවදානම අවම කිරීමේ අරමුණින් මෙම කඩිනම් සංවර්ධන ව්‍යාපෘතිය ක්‍රියාත්මක කරනු ලබයි.\n\n#MahaweliRiver #FloodProtection #SriLankaNews #voiceofjustice #voj #news",
       "photo_candidates": [
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mahaweli_River_flowing_through_Thennakumbura.jpg/1280px-Mahaweli_River_flowing_through_Thennakumbura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/VictoriaDam-SriLanka-April2011-1.jpg/1280px-VictoriaDam-SriLanka-April2011-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1556,15 +1554,7 @@
       ],
       "person_query": "",
       "topic_query": "Mahaweli River Sri Lanka",
-      "unsplash_query": "river flood embankment",
-      "aththa_katha_recommended": false,
-      "aththa_katha_reason": "",
-      "draft_id": "a0393632",
-      "created_at": "2027-01-01T10:46:48.036974+05:30",
-      "chat_id": "-1006032738807",
-      "photo_message_id": 3696,
-      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDnBrNzbBcpI6lfVQIXTwaqJoK_7lywACbxprG_cXwVUPKDFnZ8gsGgEAAwIAA3cAAz0E",
-      "text_message_id": 3697
+      "unsplash_query": "river flood embankment"
     }
   }
 }
