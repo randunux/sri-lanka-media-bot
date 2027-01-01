@@ -1,45 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "894bc4eff9fee954",
-      "url": "https://www.newswire.lk/2026/12/25/arisimale-land-dispute-fence-removed-following-court-intervention",
-      "title": "Arisimale land dispute: Fence removed following court intervention",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T10:46:40.154392+05:30",
-      "card_headline": "අරිසිමලේ ඉඩම් ආරවුල: අධිකරණ නියෝගයක් මත කටුකම්බි වැට ඉවත් කෙරේ"
-    },
-    {
-      "url_hash": "3c1c9f2e1b022f06",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNelBlRXUzSW9WbGNfOFlFWG9iR2p3aERic2J6WldjSktYdFVXQWd0RzBpU1gwd3NDTmNHMnI2OWNEN1hTcnJva1Q1cDVpVm1RUVYyQjRhQUtuS3RrU1FCaEhieXJiRE9MZDliZ05BNFo5WlJ2Vm5JU0ZselFMYndXSkdSWEQ5OGVfOG5sTU1FcXg0WEtCRjl0VjZnUU1WbzBrbThUdHFGTE0zcEk1WVp3QVpxNnV0UlZpckNSd1Q0QzRFNy02OHc",
-      "title": "MAS shuts down one factory in Sri Lanka, reduces Jordan and India operations",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-25T10:46:52.890538+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ කර්මාන්තශාලාවක් වසා දමයි: ජෝර්දාන් සහ ඉන්දියා මෙහෙයුම් ද අඩු කරයි MAS"
-    },
-    {
-      "url_hash": "8e7c0d89f1bac910",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX3dlczRuZlE5a090SUtUeDNvdjlaVEtxc0ttUy10c1V0cUVSN0lCQWtpdzJmaHRUSExSclFSbTdpRWQzSEZDeUJqdU03TC0wOHQ5QUdlMGF3Vndrdkh1a3dHWGlWeGo2WFd5bm5MY21janpwTEJYZ21KN1dPN2cwZDRLZjNRTmJY",
-      "title": "Sri Lanka’s Galadari Hotel reopens as Radisson Blu",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-25T10:47:04.742555+05:30",
-      "card_headline": "කොළඹ ගැලපිට හෝටලය Radisson Blu ලෙස යළි විවෘත කෙරේ"
-    },
-    {
-      "url_hash": "ab473f0385b4b18a",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3dOUnh5aTNBRDF6c3g4MS1DRGxFSTkzd2RLZmZ4NmI1WURLYWtpem13WVp5d0dGVWg2X0tUa25RS1BMVkFjRlVaUUhqTjE1eTUtNU9SX2QydnhOZkZ0aF9ZQ3B1X2RYOGp6blU2XzRYSHg3Zmx6MGlmVVpFTjhTVzNiLUlpaHJTeVctLWRtTWIzdmJINTFmRWdRSkdiTl9z",
-      "title": "Sri Lanka’s Softlogic Life gets court approval for subsidiary merger",
-      "source_name": "EconomyNext",
-      "seen_at": "2026-12-25T11:00:53.501965+05:30"
-    },
-    {
-      "url_hash": "f33334c08ef920b5",
-      "url": "https://www.newswire.lk/2026/12/25/stranded-sri-lankan-workers-in-mauritius-brought-back-home-following-govt-intervention",
-      "title": "Stranded Sri Lankan workers in Mauritius brought back home following Govt. intervention",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-25T11:01:10.070288+05:30",
-      "card_headline": "මොරිෂස්හි අතරමං වූ ශ්‍රී ලංකා සේවකයින් රුපියල් මිලියන 1.2ක බාධක මැද යළි දිවයිනට"
-    },
-    {
       "url_hash": "3fdaed49419aa607",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTmJSZ2M1UlBWMWRJTlJZZXVxQTE3cWZ5cUhFeEc2M3dFMWF6R0pRcjRXU1V6MUkzbGpxaWNNYTZwVUlWM01ReE4yNEozUWtDR3k2QmVNQmo2WEFzZi00OUNEQlhCbGNraTFKaXZBQjJOWlpUdFlHYXBpWmtKX01jcWs4Q3hveElvd19ZZThsZEFEdVBSRldWRVJsX2VJV3VrTU1J",
       "title": "District Results - Kilinochchi",
@@ -11022,6 +10983,41 @@
       "source_name": "Sri Lanka",
       "seen_at": "2027-01-01T16:16:16.397319+05:30",
       "card_headline": "ලබන ජනවාරි 1 සිට Vehicle Excise Duty සඳහා 10%ක අතිරේක ගාස්තුවක්"
+    },
+    {
+      "url_hash": "f48650b593a402b1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VN3NtbXhJTFdwb1F6ZExrMF8ydzBXZzMzakp5cmZvc1BDaUNubGg1dFhpeEF5NE9nM1BOd0Z6V0ZleEFYWE9v",
+      "title": "Alicia Keys to return to host Grammy Awards",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T16:30:46.101543+05:30"
+    },
+    {
+      "url_hash": "b7fad6b8580efe8f",
+      "url": "https://www.newswire.lk/2027/01/01/two-children-among-10-killed-in-israeli-new-year-attacks-on-gaza",
+      "title": "Two children among 10 killed in Israeli New Year attacks on Gaza",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T16:30:46.112152+05:30"
+    },
+    {
+      "url_hash": "c75432dd2911d584",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0V6ZmdPQmFGQ21lMWppb2haZE1TdVc0V1YyX09haWZhT0RGSnZIalNTUi1rOEF1NDZMd2ZVWXBMcDRVcEdjX05kcUExa1N2RG9JaWRPN3dEeFZqd1VDcGpZMjF5NDhfcGt3OU1nSkxDNE01a3lkenVqTEFuM1E3bHVwT25hTS0wNXhHdFBDdDNOWjVRV3NwdGlrd1FQNjdjbG9sb3o4NVBDbnFvNzE3enRqRm9tRV9PeW9r",
+      "title": "DPGC-MCA Contenders League T20 Cricket Tournament 2027: Knockout stage from tomorrow",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-01T16:30:46.122599+05:30"
+    },
+    {
+      "url_hash": "e3fa071b3bfd89cc",
+      "url": "https://hiru.lk/WV7t9n",
+      "title": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ වැඩබලන ප්‍රධාන විධායක නිලධාරී ලෙස චින්තක එදිරිමාන්න පත් කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-01T16:30:46.132999+05:30"
+    },
+    {
+      "url_hash": "3a9ed238f952979e",
+      "url": "https://srilankacricket.lk/2027/01/sri-lanka-cricket-appoints-chinthaka-edirimanne-as-acting-chief-executive-officer",
+      "title": "Sri Lanka Cricket appoints Chinthaka Edirimanne as Acting Chief Executive Officer",
+      "source_name": "Sri Lanka Cricket (Official)",
+      "seen_at": "2027-01-01T16:31:21.782376+05:30"
     }
   ]
 }
