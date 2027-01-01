@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "23a018f2f0b4446f",
-      "url": "http://island.lk/lanka-pakistan-step-up-security-cooperation",
-      "title": "Lanka, Pakistan step up security cooperation",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T06:01:04.326630+05:30"
-    },
-    {
-      "url_hash": "2b5d5f5eae43dfb8",
-      "url": "http://island.lk/sixteen-year-old-ranks-first-in-a-l-biological-science-stream-in-moneragala",
-      "title": "Sixteen-year-old ranks first in A/L Biological Science stream in Moneragala",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-25T06:01:04.337811+05:30"
-    },
-    {
       "url_hash": "f4f34fb40fd37eff",
       "url": "http://island.lk/the-empty-chair-at-christmas",
       "title": "The empty chair at Christmas",
@@ -11027,6 +11013,21 @@
       "title": "President pays homage to Sacred Tooth Relic, receives New Year blessings",
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-01T12:16:03.312918+05:30"
+    },
+    {
+      "url_hash": "8e5cbb09915deac6",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0VrR0M2LWlVTERabzd0NFFVWE5tMThBRS04S3Q5cWg2X3huVklUMXR6OE1rdjZnTUY2Q25GQ2xKRkpWN3drR25KQW1zSHowWUpCT0liRUhDZm53TlNNaFI2VTNEcHVsUklsaDZHSEJ3M0Fsd19oU1lrNUNIbGktVUd3UHVXdWxrVE9vVi1XUnl0QkEtbVdBd2lhVkE",
+      "title": "District Results - Matale",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-01T12:30:45.570831+05:30"
+    },
+    {
+      "url_hash": "7e5a0284ba412e20",
+      "url": "https://www.newswire.lk/2027/01/01/two-sri-lankan-business-tycoons-strike-rs-4-28-billion-deal",
+      "title": "Two Sri Lankan business tycoons strike Rs. 4.28 billion deal",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-01T12:31:01.208802+05:30",
+      "card_headline": "ප්‍රමුඛ පෙළේ ව්‍යාපාරිකයන් දෙදෙනෙක් අතර රුපියල් බිලියන 4.28ක දේපළ ගනුදෙනුවක්"
     }
   ]
 }
