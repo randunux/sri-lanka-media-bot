@@ -1,22 +1,5 @@
 {
   "drafts": {
-    "78e79434": {
-      "draft_id": "78e79434",
-      "page": "voj",
-      "fb_post_id": "1537866026068260_122122458723558064",
-      "title": "CCPI-based headline inflation decelerated in December 2026",
-      "summary": "The Colombo Consumer Price Index (CCPI, 2021=100) based headline inflation (year-on-year, Y-o-Y) decelerated to 9.0% in December 2026 from 9.4% in November 2026. Accordingly, annual average inflation was recorded at 6.2% in 2026. Food inflation (Y-o-Y) decreased to 9.9% in December 2026 from 11.4% in November 2026, while Non-food inflation (Y-o-Y) remained unchanged at 8.5%. […]",
-      "source_name": "Lanka Business Online (Business)",
-      "category": "business",
-      "photo_candidates": [
-        "https://upload.wikimedia.org/wikipedia/commons/2/25/Sri_lanka2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/20160122_Sri_Lanka_3618_Colombo_sRGB_%2825470234540%29.jpg/1280px-20160122_Sri_Lanka_3618_Colombo_sRGB_%2825470234540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg/1280px-20160122_Sri_Lanka_3623_Colombo_sRGB_%2825675827091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ],
-      "person_query": "",
-      "topic_query": "Central Bank Sri Lanka",
-      "unsplash_query": "inflation price increase grocery"
-    },
     "132e9117": {
       "draft_id": "132e9117",
       "page": "voj",
@@ -1513,6 +1496,33 @@
       "aththa_katha_reason": "",
       "draft_id": "a1106233",
       "created_at": "2027-01-02T07:20:01.184984+05:30"
+    },
+    "8247c181": {
+      "page": "voj",
+      "title": "No power cuts in first quarter despite 3,350 MW peak demand: NSO",
+      "summary": "By Ifham Nizam Sri Lanka is not expected to experience power cuts during the first quarter of 2027, despite night-time electricity demand projected to reach a peak of 3,350 MW, the National System Operator (NSO) said. The NSO, a fully State-owned company, under the Ministry of Energy, said generation and operational plans were being put […]",
+      "source_name": "The Island (Local)",
+      "category": "local_news",
+      "color_preset": "default",
+      "card_headline": "විදුලි ඉල්ලුම මෙගාවොට් 3,350ක් වුවත් **විදුලි කප්පාදුවක් නැති බව** NSO තහවුරු කරයි",
+      "facebook_post": "එළඹෙන වියළි කාලගුණික සමයේදී රාත්‍රී කාලයේ විදුලි ඉල්ලුම මෙගාවොට් 3,350ක උපරිම අගයක් දක්වා ඉහළ යා හැකි වුවද, පළමු කාර්තුව තුළ කිසිදු සැලසුම් සහගත විදුලි කප්පාදුවක් සිදු නොවන බව ජාතික පද්ධති මෙහෙයුම්කරු (NSO) ප්‍රකාශ කරයි. ජල විදුලි උත්පාදනය පහළ වැටීම හමුවේ තාප විදුලි බලාගාර මත යැපීම ඉහළ ගිය ද, බාධාවකින් තොරව පාරිභෝගිකයින් වෙත විදුලිය සැපයීමට අවශ්‍ය මෙහෙයුම් සැලසුම් මේ වන විටත් සකස් කර ඇති බව බලශක්ති අමාත්‍යාංශය යටතේ ක්‍රියාත්මක වන NSO සමාගම පෙන්වා දෙයි.\n\nදහවල් කාලයේ නිපදවෙන සූර්ය බලශක්තිය ගබඩා කර රාත්‍රී කාලයේ මුදාහැරීම සඳහා Battery Energy Storage Systems (BESS) කඩිනමින් ජාතික පද්ධතියට එක් කිරීමට පියවර ගනිමින් සිටින අතර, ඒ යටතේ දැනටමත් මෙගාවොට් 160ක ධාරිතාවක් ගිවිසුම්ගත කර තිබේ. මේ අතර, වියළි කාලගුණය හේතුවෙන් විදුලි ගාස්තු අනිවාර්යයෙන්ම වැඩි විය යුතු බවට සමාජය තුළ පවතින උපකල්පන නිවැරදි නොවන බව පෙන්වා දෙන NSO, ලෝක වෙළෙඳපොළේ ඉන්ධන මිල පහළ යාමේ ප්‍රවණතාව සැළකිල්ලට ගනිමින් මාස 12ක කාලසීමාවක් සඳහා විදුලි ගාස්තු තීරණය කරන ලෙස මහජන උපයෝගිතා කොමිසමෙන් (PUCSL) ඉල්ලා ඇත.",
+      "caption": "එළඹෙන වියළි කාලගුණික සමයේදී රාත්‍රී කාලයේ විදුලි ඉල්ලුම මෙගාවොට් 3,350ක උපරිම අගයක් දක්වා ඉහළ යා හැකි වුවද, පළමු කාර්තුව තුළ කිසිදු සැලසුම් සහගත විදුලි කප්පාදුවක් සිදු නොවන බව ජාතික පද්ධති මෙහෙයුම්කරු (NSO) ප්‍රකාශ කරයි. ජල විදුලි උත්පාදනය පහළ වැටීම හමුවේ තාප විදුලි බලාගාර මත යැපීම ඉහළ ගිය ද, බාධාවකින් තොරව පාරිභෝගිකයින් වෙත විදුලිය සැපයීමට අවශ්‍ය මෙහෙයුම් සැලසුම් මේ වන විටත් සකස් කර ඇති බව බලශක්ති අමාත්‍යාංශය යටතේ ක්‍රියාත්මක වන NSO සමාගම පෙන්වා දෙයි.\n\nදහවල් කාලයේ නිපදවෙන සූර්ය බලශක්තිය ගබඩා කර රාත්‍රී කාලයේ මුදාහැරීම සඳහා Battery Energy Storage Systems (BESS) කඩිනමින් ජාතික පද්ධතියට එක් කිරීමට පියවර ගනිමින් සිටින අතර, ඒ යටතේ දැනටමත් මෙගාවොට් 160ක ධාරිතාවක් ගිවිසුම්ගත කර තිබේ. මේ අතර, වියළි කාලගුණය හේතුවෙන් විදුලි ගාස්තු අනිවාර්යයෙන්ම වැඩි විය යුතු බවට සමාජය තුළ පවතින උපකල්පන නිවැරදි නොවන බව පෙන්වා දෙන NSO, ලෝක වෙළෙඳපොළේ ඉන්ධන මිල පහළ යාමේ ප්‍රවණතාව සැළකිල්ලට ගනිමින් මාස 12ක කාලසීමාවක් සඳහා විදුලි ගාස්තු තීරණය කරන ලෙස මහජන උපයෝගිතා කොමිසමෙන් (PUCSL) ඉල්ලා ඇත.\n\n#ElectricityLK #PowerSupply #SriLankaEnergy #voiceofjustice #voj #news",
+      "photo_candidates": [
+        "http://island.lk/wp-content/uploads/2027/01/No-power-cuts-in-first-quarter.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/b/b8/Electricity_sector_in_Sri_Lanka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "https://pixabay.com/get/g68f4dfb67bb0ce29b1079e0726076ac695c5205473440a0fbd1c6744ef0598d403231e974dca366a988828dd5a82ccef99f5cfc908f8faddb68e5413df18bc11_1280.jpg"
+      ],
+      "person_query": "",
+      "topic_query": "Ceylon Electricity Board",
+      "unsplash_query": "power grid lines",
+      "aththa_katha_recommended": false,
+      "aththa_katha_reason": "",
+      "draft_id": "8247c181",
+      "created_at": "2027-01-02T07:32:28.623749+05:30",
+      "chat_id": "-1006032738807",
+      "photo_message_id": 3818,
+      "telegram_file_id": "AgACAgUAAyEGAAMBZ5RJ9wACDuprOFq2dTD_Ai0uQPBLexGzeOVIxwACZhRrG7vdwVV6gXKZCrITJAEAAwIAA3cAAz0E",
+      "text_message_id": 3819
     }
   }
 }

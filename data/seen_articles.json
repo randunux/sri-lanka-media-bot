@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "118ba47c2abca8ba",
-      "url": "http://island.lk/us-backs-lankas-super-intelligence-rollout",
-      "title": "US backs Lanka’s Super Intelligence rollout",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T06:00:43.228554+05:30"
-    },
-    {
-      "url_hash": "87f47dc2ff9186fd",
-      "url": "http://island.lk/nce-honours-sri-lankas-export-champions-at-34th-export-awards-2026",
-      "title": "NCE honours Sri Lanka’s export champions at 34th Export Awards 2026",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T06:00:43.241004+05:30"
-    },
-    {
-      "url_hash": "86fddb21b8491401",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GZVBfanpVc0JpYnYwbmRxT3ZGa0Q4dVJmaEw0ZWtLOF9qRXB0UWY2UFVlbEV0ZTc2ZWNIM3AzTlE5TDhNbktn",
-      "title": "Advisory issued as heavy rainfall of around 100 mm expected in several areas",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T06:01:32.513053+05:30",
-      "card_headline": "දිවයිනේ ප්‍රදේශ කිහිපයකට මිලිමීටර් 100ක තද වැසි: කාලගුණ දෙපාර්තමේන්තුවෙන් අවවාදාත්මක නිවේදනයක්"
-    },
-    {
       "url_hash": "1f4f246c2c099fc9",
       "url": "http://island.lk/sri-lanka-awards-e6-418-million-coin-minting-contract-to-chinese-firm",
       "title": "Sri Lanka awards €6.418 million coin minting contract to Chinese firm",
@@ -11004,6 +10982,28 @@
       "source_name": "The Island (Local)",
       "seen_at": "2027-01-02T07:19:49.295375+05:30",
       "card_headline": "චීනයෙන් ලැබුණු පාසල් ද්‍රව්‍ය බෙදාහැරීම ප්‍රමාද වීම දෙමාපියන්ට තදබල බරක් වී ඇති බවට ගුරු සංගම් චෝදනා"
+    },
+    {
+      "url_hash": "0273809eecf85fcb",
+      "url": "https://hiru.lk/td2Djy",
+      "title": "ඉරානයේ උත්තරීතර නායකයා ඉලක්ක කර ඊශ්‍රායලයෙන් ප්‍රහාරයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T07:30:43.063405+05:30"
+    },
+    {
+      "url_hash": "385dccde366199d0",
+      "url": "https://hiru.lk/7VwNJd",
+      "title": "අදත් ප්‍රදේශ රැසකට වැසි – උතුරු සහ උතුරු මැද පළාත්වලට තරමක් තද සුළං",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T07:30:43.073792+05:30"
+    },
+    {
+      "url_hash": "80046e59dc7a673f",
+      "url": "http://island.lk/no-power-cuts-in-first-quarter-despite-3350-mw-peak-demand-nso",
+      "title": "No power cuts in first quarter despite 3,350 MW peak demand: NSO",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T07:32:31.985057+05:30",
+      "card_headline": "විදුලි ඉල්ලුම මෙගාවොට් 3,350ක් වුවත් විදුලි කප්පාදුවක් නැති බව NSO තහවුරු කරයි"
     }
   ]
 }
