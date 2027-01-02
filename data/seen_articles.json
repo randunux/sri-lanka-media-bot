@@ -1,28 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "b198ada12fa6fa00",
-      "url": "https://hiru.lk/gAQtr8",
-      "title": "ශ්‍රී ලංකා ක්‍රිකට් කණ්ඩායම ලබන මස නවසීලන්තයට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T08:00:56.127002+05:30"
-    },
-    {
-      "url_hash": "82fd9b7f6c51de49",
-      "url": "https://hiru.lk/QMCq8Q",
-      "title": "වසර 22කට පසු පැරෑලියේ නතර වූ ඒ අමතක නොවන ගමන: අංක 591 විශේෂ අනුස්මරණ දුම්රිය කොටුවෙන් පිටත් වෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T08:16:25.026365+05:30",
-      "card_headline": "සුනාමි 22 වසර අනුස්මරණයට අංක 591 විශේෂ දුම්රිය කොටුවෙන් පැරෑලියට පිටත් වෙයි"
-    },
-    {
-      "url_hash": "620afc2dd938f3aa",
-      "url": "https://www.newswire.lk/2026/12/26/maldives-christmas-restrictions-spark-controversy-resorts-continue-celebrations",
-      "title": "Maldives Christmas restrictions spark controversy, resorts continue celebrations",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T08:30:52.035571+05:30"
-    },
-    {
       "url_hash": "baec917a862bbbe2",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXRnV0dzX1dGS3I5UVNpN283VjYyWXF2ZHFVLWExckJaOTd1cmliMzBPQUpod0JtaHI2N3Y3bWREb1diM1lZZUx1NHp6OUVOZHdRS044djZSRS1fNVY2SUUyOEV0NDRvZFNHMEEwa09aT1ZPcEVuUFBOczYySVpMa3JIdXQzeEJNUmRJbndUMkxZdzgweGtB",
       "title": "M&M’S festive fun brings Christmas cheer and excitement",
@@ -11000,6 +10978,29 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-02T10:16:34.506859+05:30",
       "card_headline": "හික්කඩුව මුහුදේ ගිලෙමින් සිටි රුසියානු සංචාරකයින් දෙදෙනෙකු පොලිස් ජීවිතාරක්ෂක ඒකකය විසින් බේරා ගනී"
+    },
+    {
+      "url_hash": "1ca8f87ff8425578",
+      "url": "https://hiru.lk/3j87B6",
+      "title": "ඉරාකය, ඉරානය සහ ඊශ්‍රායලය සිය ගුවන් සීමා වසා දමයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T10:30:37.401728+05:30"
+    },
+    {
+      "url_hash": "971d75485a9a13f2",
+      "url": "https://www.newswire.lk/2027/01/02/middle-east-crisis-flights-cancellation-notice-from-srilankan",
+      "title": "Middle East Crisis : Flights cancellation notice from SriLankan",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T10:30:53.133562+05:30",
+      "card_headline": "මැදපෙරදිග උණුසුම ඉහළට: ශ්‍රී ලංකන් ගුවන් සේවය මැදපෙරදිග ගුවන් ගමන් සියල්ල අත්හිටුවයි"
+    },
+    {
+      "url_hash": "9fcf320c23f51c80",
+      "url": "https://www.newswire.lk/2027/01/02/man-arrested-with-105-bottles-of-illicit-liquor-in-kalutara",
+      "title": "Man arrested with 105 bottles of illicit liquor in Kalutara",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T10:31:07.329803+05:30",
+      "card_headline": "කළුතර වැටලීමකදී නාගොඩ ප්‍රදේශයෙන් බෝතල් 105ක නීතිවිරෝධී මත්පැන් සමඟ පුද්ගලයෙක් අත්අඩංගුවට"
     }
   ]
 }
