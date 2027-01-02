@@ -1,42 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "a25892ce471b36c6",
-      "url": "https://hiru.lk/wMYQA5",
-      "title": "මී මැස්සාටත් හිතක් පපුවක් තියෙනවා - ඉතාලිය නීති ගෙනෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T11:45:52.502103+05:30"
-    },
-    {
-      "url_hash": "4fd73ff5e311070c",
-      "url": "https://www.newswire.lk/2026/12/26/sri-lanka-marks-22nd-anniversary-of-tsunami-and-disaster-victims-on-national-safety-day",
-      "title": "Sri Lanka marks 22nd anniversary of tsunami and disaster victims on National Safety Day",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T12:00:55.263727+05:30"
-    },
-    {
-      "url_hash": "0f2946d2d6e50433",
-      "url": "https://hiru.lk/653bpQ",
-      "title": "ලබන 28 වැනිදා ෂෙයික් හසීනා බංග්ලාදේශයට - නොසන්සුන්කාරී තත්ත්වය හමුවේ 10 දෙනෙකු මරුට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T12:00:55.281608+05:30"
-    },
-    {
-      "url_hash": "ddd0addf83c59bd9",
-      "url": "https://hiru.lk/B98p2p",
-      "title": "මාලදිවයිනේ ප්‍රසිද්ධ නත්තල් සැමරුම්වලට පැනවූ සීමා ගැන අමෙරිකාවෙන් දැඩි ප්‍රතිචාරයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T12:00:55.299049+05:30"
-    },
-    {
-      "url_hash": "fd2707c099dcd464",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHdEYURsVTFCcFRWQ1RvZHZScWFVMEtLX01PWnVKTXFCY1FoYXhGRGdJeHN5MXVodThCZ2dZaFRnVldQOW16Qkp4YkxtMXBsN3hmWDdBdUFDNkpZd0pJWHFLZEQ0Znp2WjBkZWVRLTU5Z1ZKb0ExajVyVGx1NkFjSkM3dC0xZE1wOFpuelVEUnZ0Q1JLYUZDUDQ4WTZUZ3VsNGo1Zw",
-      "title": "Ratmalana Airport runway requires urgent Rs. 6 billion renovation",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T12:01:14.681703+05:30",
-      "card_headline": "රත්මලාන ගුවන්තොටුපළ ධාවන පථය අලුත්වැඩියාවට රුපියල් බිලියන 6ක දැවැන්ත ප්‍රතිපාදන අවශ්‍යයි"
-    },
-    {
       "url_hash": "3421cddf3819ba01",
       "url": "https://www.newswire.lk/2026/12/26/sri-lanka-navy-rescues-elephant-struggling-at-sea-off-kirinda",
       "title": "Sri Lanka Navy rescues elephant struggling at sea off Kirinda",
@@ -10999,6 +10963,41 @@
       "source_name": "Hiru News",
       "seen_at": "2027-01-02T13:49:04.067113+05:30",
       "card_headline": "බහරේනයේ සහ UAE වෙසෙන ශ්‍රී ලාංකිකයින්ට හදිසි දැනුම්දීමක් නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "9dfa950dc1d60e8b",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91dmdFcmRqMGFyOFcyM0RXbnptWGdtbGFXcnJyOFRsWjhwUFc0U19KdmdvVW5zbDc3b25naGM1anVJVnFtU1p1dlFYbmdNdw",
+      "title": "About Us | Sri Lanka News | Ada Derana | Truth First",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T14:01:19.421246+05:30"
+    },
+    {
+      "url_hash": "3b0817371d768495",
+      "url": "https://dailynews.lk/2027/01/02/local/1060644/national-museum-marks-150-years",
+      "title": "National Museum marks 150 years",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T14:01:19.433315+05:30"
+    },
+    {
+      "url_hash": "6ff83cd72ba70374",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43aERqUGFOdTNpd1hneFp2WGhMQW9jby1yaG4way1pRzFCa3lRelNqNUQ4bExwVVN1X3hmNXo5NkVWVkhyNWlsWg",
+      "title": "Miss Intercontinental Sri Lanka crowned",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T14:01:19.445206+05:30"
+    },
+    {
+      "url_hash": "28b9cbc6baaf74aa",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1pJM0pZakFHcVUxbDFCb3dFZ2MwcVluRV9iRW5McS1XMGc5WGlXaG5fUWdYRmlyUWI1c09DdDVjWm9hWldjamV2WUNGTEllbXlKZjR4d2R3dW5kX01POG9FN3cxdWlzYmJXeVE0U1FlRk9naFIwQUtzc0VTbHZFZWZySFhGLVlwbEZURE9QNUhuQQ",
+      "title": "Trademark Coexistence Sri Lanka: A Founder's Playbook for Deals That Work",
+      "source_name": "Global Advisory Experts",
+      "seen_at": "2027-01-02T14:01:19.457391+05:30"
+    },
+    {
+      "url_hash": "cf8219046d8eb489",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQjQ2UVBGQXBOdGhIbDBndFhBcVVzRXBvdGozSUtOOVlhRWx0Z1hEZnNDRnBleU9NMDZ3VVkzakNDSzZZa2xmNTJSbW9PNTVKSnBDeFhDdWR5Nm9XeGl4NjhCVkJQYTVWdHpvSzRVN3h3cXJRUU4tYmE4TUstRXpJcDN4RWI3SEFaSGF5dUxEM3cyYy1Q",
+      "title": "Sri Lanka receives loan for Port development project",
+      "source_name": "Projects Today",
+      "seen_at": "2027-01-02T14:01:19.468755+05:30"
     }
   ]
 }
