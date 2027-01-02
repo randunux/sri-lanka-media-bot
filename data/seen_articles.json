@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "cc1fb9709b86d55a",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmF3VkZLWUl6QlJIUEx3RVNBOTVxNzRnLUcxcEs1VXRDbmdZLW40M21lNV9wOVRkZ1dZTlBSc3UwOFRRWlZsckhIejN0UmVaUFhwcnR4dWFOb2ZSN19tcUVBbGJqMDU4UnRWYlB4RmJuQlBYUEdBY0J5bDdPQzhLbkRVbzlwem5FeTlMUExFWXZGSUh2RVEwUFJXLW5yOVV0MTA4",
-      "title": "Cardinal Ranjith condemns calls to legalise abortion in Sri Lanka",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-26T06:00:43.177453+05:30"
-    },
-    {
-      "url_hash": "cf04ab60d56cba2f",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1hmc1dQZFZLeUhSaFJJRTZuMXVCNHBTRFpGT2MyNHFubXVNQnlfaERkZTdZbnZhSVl4a1pyRmxTcm9KOWw5UC1KY1FNWjBHem1MRGFpcW4wNG9pYk9iYjgtdGZSamphSG1JMlNqYzZYOWVDVXA3QlVyeENGTTRnbFBKZXpiS2M4alpnMktPNEZrQlR6anQxLXVzLTUtWGJoUUlpTXp3",
-      "title": "724 graduates recruited to strengthen government hospital services",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T06:00:43.190689+05:30"
-    },
-    {
-      "url_hash": "cb6252f1ee13ef12",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUV9aZTZua3JtWXp6XzNmU1VKUFNaZWd6YXhobUJLSHZHTmJDUVB4RGVZU2VGY1VLMmpublREb2NUN2UwbUlLRzBZN29kYjdoVzdyQnFWUEtjSF9aQkNJbkpPbzd3TzlYdV9iV0FuYTBXLS1RWWZpajZYNklIeW44a0x2N2xqMTMtNW9GdlFTeFlpNHZOc0JnT2pIT2R6MjlFSTZjZHRWWlZZZEpWR1dFY0lQTTU5R0w2dzJCRWVIWU51UQ",
-      "title": "Which religions are most closely associated with Sri Lanka’s Sinhalese and Tamil communities?",
-      "source_name": "Britannica",
-      "seen_at": "2026-12-26T06:00:43.203012+05:30"
-    },
-    {
-      "url_hash": "ae69010830f3fec7",
-      "url": "http://island.lk/cpsl-condemns-us-threats-against-cuba-calls-for-action",
-      "title": "CPSL condemns US threats against Cuba, calls for action",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T06:00:43.215730+05:30"
-    },
-    {
       "url_hash": "118ba47c2abca8ba",
       "url": "http://island.lk/us-backs-lankas-super-intelligence-rollout",
       "title": "US backs Lanka’s Super Intelligence rollout",
@@ -11002,6 +10974,36 @@
       "title": "Sri Lanka inaugurates Museum",
       "source_name": "Projects Today",
       "seen_at": "2027-01-02T06:45:40.113240+05:30"
+    },
+    {
+      "url_hash": "9b7bb227c0f6f9d8",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQmdvYXFsZUhnWW8yUE5iMGNnVFN2ekE2UUhYTUZmVWdLcFl4dmRwZzkzS1lUektyTnI3SFFyTzdmVnpiY1pzQWJRMGxoQzVabWhjOU5feGQyMXMzV1dLcy04Y0RSRkVKUk9iazVUZXQ5aWZYZ09QUjYyUGNEamZOc1FOM1V4QWxuVW8zbG9PT0pNWFl2eXdiS2I1R0Q5cS1OaHJPYXh6Q1lHYlFlYTNTVXhxeU1CZTNlZUxldmZSd2o1Z9IBzwFBVV95cUxQT0YxMHdnbGc4V2plM1VBc0x3aXEtYW02QUsxMEUwNVJDb3hUeEQxMURlUVJsd2JkbC0xeU5US1VXZFpRanJwOFJUc1lIbm9GakpaSEZxaTFxSll1VnRuMDVISEo3dW9qZjZ1SmxnTWNlWEo3UV84ZUZVUVFBeE5Xbm9ISFFHcmFfQ2RYelhsYkIwOEFUaEtZZWNuVEx3NlJIOVRYZ2MyNXdyOV9BWkdVX2tmNEJRUTFnMjdTQVI3d3EwcjhOZ1NXSXJfQVhMQ0U",
+      "title": "Decades-old Wayanad temple with Sri Lankan roots drawing visitors",
+      "source_name": "The New Indian Express",
+      "seen_at": "2027-01-02T07:16:19.352082+05:30"
+    },
+    {
+      "url_hash": "0b13858da69b7c4e",
+      "url": "http://island.lk/china-backs-sri-lankas-development-path",
+      "title": "China backs Sri Lanka’s development path",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T07:16:19.363932+05:30"
+    },
+    {
+      "url_hash": "55e184d9378e3aaf",
+      "url": "http://island.lk/prison-gang-clash-leaves-inmate-injured",
+      "title": "Prison gang clash leaves inmate injured",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T07:18:28.005413+05:30",
+      "card_headline": "වැලිකඩ බන්ධනාගාරයේ පාතාල කල්ලි ගැටුමකින් රැඳවියෙකුට කැපුම් තුවාල: ජාතික රෝහලට ඇතුළත්"
+    },
+    {
+      "url_hash": "e11bf6b94d339669",
+      "url": "http://island.lk/union-distribution-of-chinese-donated-school-uniform-material-delayed",
+      "title": "Union: Distribution of Chinese-donated school uniform material delayed",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T07:19:49.295375+05:30",
+      "card_headline": "චීනයෙන් ලැබුණු පාසල් ද්‍රව්‍ය බෙදාහැරීම ප්‍රමාද වීම දෙමාපියන්ට තදබල බරක් වී ඇති බවට ගුරු සංගම් චෝදනා"
     }
   ]
 }
