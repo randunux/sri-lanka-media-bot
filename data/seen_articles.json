@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "dd3b4acd20ba97f0",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmp2c3kzMWNmWkozY0hUSzRVQ1hRM092Vm1ZT181N1l1NmJ6VmREY2NuZ3VZVW5WMjFmVVdjamVDOHpsNXFELW12RzdJaU14RGdDUXlyVG5TWnJDWkhIendEOGVNLWRBRzd6NDYySTFyUVJ6ZnpzZHIyeGFFR2U2MFRxMHpLb1pPMGR3X21uNnU5TEVCUGhIS0pOQ19jZkFBRlVrb2VEcw",
-      "title": "India says there is 'no provision' for Eelam Tamil refugees to become citizens",
-      "source_name": "Tamil Guardian",
-      "seen_at": "2026-12-26T05:00:51.842632+05:30"
-    },
-    {
       "url_hash": "cc1fb9709b86d55a",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmF3VkZLWUl6QlJIUEx3RVNBOTVxNzRnLUcxcEs1VXRDbmdZLW40M21lNV9wOVRkZ1dZTlBSc3UwOFRRWlZsckhIejN0UmVaUFhwcnR4dWFOb2ZSN19tcUVBbGJqMDU4UnRWYlB4RmJuQlBYUEdBY0J5bDdPQzhLbkRVbzlwem5FeTlMUExFWXZGSUh2RVEwUFJXLW5yOVV0MTA4",
       "title": "Cardinal Ranjith condemns calls to legalise abortion in Sri Lanka",
@@ -11002,6 +10995,13 @@
       "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes - Daily Mirror",
       "source_name": "Sri Lanka",
       "seen_at": "2027-01-02T06:15:52.140662+05:30"
+    },
+    {
+      "url_hash": "63e0f285c7c9d007",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00UmJocDlxcmQ4TDRhZjl1MGloSm4wazBpblZMeXd4RkxNVDFPWm5Qd2hjazZhbVF5SzJocG4ya3lObXNlam5VcEltb2J4a0N0UnplZUJ0TVNMZldxb2dEQWpZR1JVQ0loNC1qaEh0MnplU2U4",
+      "title": "Sri Lanka inaugurates Museum",
+      "source_name": "Projects Today",
+      "seen_at": "2027-01-02T06:45:40.113240+05:30"
     }
   ]
 }
