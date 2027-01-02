@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "53919cef1d1f2d1c",
-      "url": "https://www.newswire.lk/2026/12/26/tsunami-train-returns-to-tracks-to-mark-22-years-since-tragedy",
-      "title": "‘Tsunami train’ returns to tracks to mark 22 years since tragedy",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T10:30:55.030058+05:30"
-    },
-    {
-      "url_hash": "436380b832692d9c",
-      "url": "https://hiru.lk/t6Q9tV",
-      "title": "දකුණු අප්‍රිකාවේ ජනප්‍රිය සමාජ මාධ්‍ය තාරකාවක් නත්තලට පෙර දින ඝාතනය කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T10:30:55.050723+05:30"
-    },
-    {
       "url_hash": "bee58b037d92a829",
       "url": "https://www.newswire.lk/2026/12/26/accidents-claim-two-lives-in-negombo-and-thalawa",
       "title": "Two killed in separate road accidents in Negombo and Thalawa",
@@ -10999,6 +10985,21 @@
       "source_name": "BBC World News",
       "seen_at": "2027-01-02T12:16:11.665510+05:30",
       "card_headline": "මියන්මාර කුමන්ත්‍රණයෙන් පසු ප්‍රසංගය පැවැත්වූ ප්‍රසිද්ධ K-pop තරගකරු Rain හමුවේ දැඩි විරෝධතා"
+    },
+    {
+      "url_hash": "c0638b4a44bd8050",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-02T12:30:48.535861+05:30"
+    },
+    {
+      "url_hash": "4cbb60bbdf518445",
+      "url": "https://www.newswire.lk/2027/01/02/national-museum-must-preserve-heritage-and-inspire-future-generations-pm-says",
+      "title": "National Museum must preserve heritage and inspire future generations, PM says",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T12:31:02.798920+05:30",
+      "card_headline": "කොළඹ ජාතික කෞතුකාගාරයේ 150 වැනි සංවත්සරයේදී  උරුමය සුරකින ලෙස අගමැතිනියගෙන් ඉල්ලීමක්"
     }
   ]
 }
