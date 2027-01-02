@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "272a73fdf96c201c",
-      "url": "http://island.lk/foreign-appetite-for-sri-lankas-rupee-debt-cools-sharply-even-as-yields-creep-higher",
-      "title": "Foreign appetite for Sri Lanka’s rupee debt cools sharply even as yields creep higher",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T06:05:42.059633+05:30",
-      "card_headline": "ලංකාවේ රාජ්‍ය සුරැකුම්පත්වලට ලැබුණු විදෙස් ආයෝජන 66%කින් තියුණු ලෙස පහළට"
-    },
-    {
-      "url_hash": "6ddc5abdb83dc679",
-      "url": "http://island.lk/cea-to-raid-banned-polythene-sales-during-sri-pada-season",
-      "title": "CEA to raid banned polythene sales during Sri Pada season",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T06:06:04.051612+05:30",
-      "card_headline": "ශ්‍රී පාද වන්දනා සමයේ තහනම් පොලිතින් අලෙවි කරන වෙළෙඳසල් වැටලීමට CEA සැරසෙයි"
-    },
-    {
       "url_hash": "ae13026def94f2cc",
       "url": "http://island.lk/new-premises-opened-to-strengthen-sri-lankas-hydrographic-capabilities",
       "title": "New premises opened to strengthen Sri Lanka’s hydrographic capabilities",
@@ -11002,6 +10986,21 @@
       "source_name": "Ada Derana",
       "seen_at": "2027-01-02T08:00:54.097480+05:30",
       "card_headline": "ඉරාන නායක Mojtaba Khamenei ගේ බංකරය ඉලක්ක කර ඊශ්‍රායලයෙන් ප්‍රබල ප්‍රහාරයක්"
+    },
+    {
+      "url_hash": "c2765e4c4b0d343a",
+      "url": "https://hiru.lk/W9xaNr",
+      "title": "ඉරාන උත්තරීතර නායකයාගේ ජ්‍යෙෂ්ඨ උපදේශක සයීඩ් ජලීලි අමෙරිකානු - ඊශ්‍රායල ප්‍රහාරයකින් ජීවිතක්ෂයට",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T08:15:58.304211+05:30"
+    },
+    {
+      "url_hash": "e4b542cb98ce1db7",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdl8zelRDcHJLMFlaYWJTOUNSQy0wOUhCb19abnZORi10S2l3Ym96M2pvRnh0R2RQOGEzNjhLUnZZaEtSLTF0eG5hQjBVUEp4dl9hM0ozUElyc1A4cmNJTFBGdmNIamg3bGRNZ21jZmVfQVRzUWkzQkNRTlNQSjk5ZTBjNDhTVUNnZ2RkcVN4NU1vbUlkNlZiOS1ObkNPb05NbUpiSEFTRQ",
+      "title": "Political drama behind my brother’s arrest: MP Chanaka - Daily Mirror",
+      "source_name": "Sri Lanka",
+      "seen_at": "2027-01-02T08:16:10.428361+05:30",
+      "card_headline": "මගේ සහෝදරයාගේ අත්අඩංගුවට ගැනීම දේශපාලන කුමන්ත්‍රණයක්: පාර්ලිමේන්තු මන්ත්‍රී චානක හෙළි කරයි"
     }
   ]
 }
