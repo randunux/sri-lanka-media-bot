@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "28c847d0809d0ee1",
-      "url": "http://island.lk/sl-marks-national-safety-day-today-22-years-after-tsunami",
-      "title": "SL marks National Safety Day today, 22 years after tsunami",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T07:17:33.751043+05:30",
-      "card_headline": "ඉන්දියා-ලංකා පාලම් ව්‍යාපෘතියෙන් රටේ ස්වෛරීභාවයට තර්ජනයක්: පෙරටුගාමීන්ගෙන් දැඩි අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "e4e297b7bf532ca7",
-      "url": "http://island.lk/advocata-country-needs-6-7-growth-to-escape-debt-crisis",
-      "title": "Advocata: Country needs 6-7% growth to escape debt crisis",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T07:18:04.591569+05:30",
-      "card_headline": "ණය අර්බුදයෙන් ගැලවීමට වාර්ෂිකව 6%ත් 7%ක ආර්ථික වර්ධනයක් අත්‍යවශ්‍ය බව Advocata කියයි"
-    },
-    {
       "url_hash": "cd01b0ab1e099d87",
       "url": "http://island.lk/fsp-warns-india-lanka-bridge-could-deepen-indian-footprint",
       "title": "FSP warns India-Lanka bridge could deepen Indian footprint",
@@ -11003,6 +10987,20 @@
       "source_name": "Sri Lanka",
       "seen_at": "2027-01-02T09:31:30.092730+05:30",
       "card_headline": "නවසීලන්ත T20 තරගාවලියට ශ්‍රී ලංකා කණ්ඩායමේ නායකත්වය පවන් රත්නායකට"
+    },
+    {
+      "url_hash": "d9da1f3c68baa2c4",
+      "url": "https://www.newswire.lk/2027/01/02/weather-forecast-showers-afternoon-thunderstorms-and-rough-seas-today",
+      "title": "Weather Forecast: Showers, afternoon thunderstorms and rough seas today",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T09:45:52.914588+05:30"
+    },
+    {
+      "url_hash": "fc8305f4a1050d2e",
+      "url": "https://hiru.lk/Q28JvT",
+      "title": "ඉරානය සමග රාජ්‍ය තාන්ත්‍රික විසඳුම් සෙවීමේ අවස්ථාව අවසන් – ඊශ්‍රායල අගමැති කියයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T09:45:54.511015+05:30"
     }
   ]
 }
