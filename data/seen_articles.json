@@ -1,56 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "353815edc2d81f71",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWlBdUZoZ1RiVUtNZ2RwbnEyOGlDeXN4aXpRTUh0X09LMU1qd2VJSXQxeVRBNXJrOFlSU2EtSTctUFk1QTFCdFBJTk5LOUk5VFlMQWI3OVVlMC1Za0VCckVNN3pEb3o1SHFhUk1UbkdJOU8tRlNmdTBCUzhDUnRoWkFsbHdVYVhocUdmUnZqOGtuc1RzSG8wc0ZFUWdma2xRRVRia0FlQUVtd1gxdTZ0Rw",
-      "title": "SLT-Mobitel 2026 Senior National Netball Championships conclude on high note",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T07:00:42.386244+05:30"
-    },
-    {
-      "url_hash": "534991942156acd5",
-      "url": "https://hiru.lk/218NbC",
-      "title": "අදත් දිවයිනේ ප්‍රදේශ රැසකට වැසි – ඇතැම් ස්ථානවලට මිලිමීටර් 50 ඉක්මවූ වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T07:01:25.402465+05:30",
-      "card_headline": "දිවයිනේ ප්‍රදේශ රැසකට අදත් වැසි: ස්ථාන කිහිපයකට 50mm ඉක්මවයි"
-    },
-    {
-      "url_hash": "69aa4220232bffe9",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc0hySnJXZzZHZmZLSW9ZQS0weFpCNnpwSTYwaG1RZ1pEZUVfLXVYSHlkUFUyVmp2ckE1cHdyX2dGQVIzN01pbGZfQW5xdnZETkRWVVRUT3hiQV8zemRlbWROeUg1M0RhV3VzalZmbjZNNmhtRktwbVpucEpmWEVUUGFoUlpLT3RyZnZhc3cyMGJyTXFfZVkyQzhEOWNXX2p5bW5CUkN3MHM0TGpfbExWbWE0YTNfbFYxZ1R2NE9jUU9WR250bVJ0VUdRbw",
-      "title": "Union Assurance recognises exceptional talent at Centre Functions Annual Awards 2025",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T07:16:08.640897+05:30"
-    },
-    {
-      "url_hash": "55146aa0cce0403e",
-      "url": "https://hiru.lk/zPk1AQ",
-      "title": "තලාතුඔයදී සිදුවූ මාරක අනතුරකින් දැරියක් දිවියෙන් සමුගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T07:16:08.652732+05:30"
-    },
-    {
-      "url_hash": "178829fec3014534",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLTJ4eVZsWC1Cc0FJUXIzNmV3SVNRT1JPTUN0Smg5NnNacnBGajc4alRYTnNyYnN1ejctZEt3TEFzdzlXRmNwdzBESy10d1hlaFZTckFzUXNTS2VDU3MtX3F4Ujd5WGxnSG82aUM0cmp3eVEwSl9ralpYcFRSSE54TC12RFMtOGstWmVabUtURkg1ellNVmpCNEk2RjFMT3hXNmNxYVJGV1pUUWJT",
-      "title": "MeadowLea brings “Wild Christmas” to Havelock City Mall",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T07:16:08.664100+05:30"
-    },
-    {
-      "url_hash": "216827e711fb51df",
-      "url": "http://island.lk/cardinal-urges-sri-lankans-to-cherish-every-child-this-christmas",
-      "title": "Cardinal urges Sri Lankans to cherish every child this Christmas",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T07:16:08.675204+05:30"
-    },
-    {
-      "url_hash": "0452a0cd629ddba2",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3liR2hLaDBSVy02cU1vNUs5Y3hBU0oxY2taanN5M1h1NVE5aFYzNjlpWmpyeUNxcnp2X2hIdWtqOHZzazNZcDhnVTlnMHZ4LUFKUnU3Ym1BV1BGQk56b0VLSkFXRFlBT1FyREtTMUlUenBxOGFsbU82aTdEWkxyWi1QQVZjSXhVWDFIaHNYSmE",
-      "title": "Robinson nearly retired - now he tops bowling rankings",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T07:16:08.686198+05:30"
-    },
-    {
       "url_hash": "05b8bf2c8d16951f",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0lLWGE2Ujh2LWFIaDE2enFXSVBxdzVZSl9JMGFqa0ZnX2Q3NjI3RWEyMlM4US12VWd0bTJTbFpRNlEyTm5iY05CcGdqempQZXNNTWFQdXZaZnhRLThpWTBIaTNVMld1Mlljb0lQUDl3ZkJhVjFXZV9UT1ljckNKSTZRUU1kOFljelMxcTVn",
       "title": "McIlroy wins BBC NI Sports Personality of the Year",
@@ -11001,6 +10951,57 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-02T09:01:09.171871+05:30",
       "card_headline": "මැදපෙරදිග යුධ උණුසුම ඉහළට: ඩුබායි ගුවන් තොටුපළෙන් Emirates ගුවන් ගමන් තාවකාලිකව අත්හිටුවයි"
+    },
+    {
+      "url_hash": "6b1e6eeaff7d9793",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkF2QW5wRXEwYmhlQTNIRmNVMDdNTDI3N085Z0ZNQ0MtVHpyY0MwbDJadHBKZ0xpVnZvY21xTFozaUJFclllbFFzbXVNZXpUN2xja0lDUm1ueXNfZHhJS1hOQzRvQm55UkZuSTZlSXlSSW40cWtOa2xfWHZxbHphM2k0Y1E2UjRHQndVWFVTcWo0WHoxYTlwS1JHT0xxQkJVU1JycmFn",
+      "title": "Local Authority - Point Pedro Urban Council",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T09:15:41.411499+05:30"
+    },
+    {
+      "url_hash": "a8ec18fc9ac1fd91",
+      "url": "https://www.newswire.lk/2027/01/02/explosions-reported-in-uae-qatar-saudi-arabia-bahrain-and-kuwait",
+      "title": "Explosions reported in UAE, Qatar, Saudi Arabia, Bahrain and Kuwait.",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T09:15:41.426641+05:30"
+    },
+    {
+      "url_hash": "bfca03d817750761",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tbFlvQjEzOWd2WEFqa2RHWVBiR0hjSER1SHB3Vi1LdFUxQUZRdVQ0WnlOdVI1bVNHVXpacE9XOTZ2aDZ5N29z",
+      "title": "US, Israel launch fresh air strikes in Iran",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T09:15:41.440729+05:30"
+    },
+    {
+      "url_hash": "113b5b0638c9352f",
+      "url": "https://dailynews.lk/2027/01/02/world/1060637/iran-fires-missiles-towards-central-and-northern-israel",
+      "title": "Iran fires missiles towards Central and Northern Israel",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T09:15:42.994961+05:30"
+    },
+    {
+      "url_hash": "3a599d751cca096e",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oZGNsRU1jNlhGZ0xZZ3kyZFE1MGxPUXFEcGxyWE5FX0QzektKX00yOUtLSHUxenpxVFAzYWJXbnNpaTl3TEd3",
+      "title": "Iran says Fordow nuclear facility targeted in US-Israeli attack",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T09:15:53.753090+05:30",
+      "card_headline": "මැදපෙරදිග යුධ උණුසුම ඉහළ නංවමින් ෆෝඩෝ න්‍යෂ්ටික මධ්‍යස්ථානයට අමෙරිකානු-ඊශ්‍රායල ප්‍රහාරයක්"
+    },
+    {
+      "url_hash": "a0ebfc73d9de037d",
+      "url": "https://hiru.lk/J2pF6K",
+      "title": "දීඝවාපිය ගැන තීරණ ගන්න පුරාවිද්‍යා උපදේශන සභාව ලබන සතියේදී රැස්වේ",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T09:16:04.728010+05:30",
+      "card_headline": "දීඝවාපිය සංවර්ධන කටයුතු පිළිබඳ තීරණ ගැනීමට පුරාවිද්‍යා උපදේශන සභාව ලබන සතියේදී රැස්වේ"
+    },
+    {
+      "url_hash": "32e82264356db455",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OcWJPWXRNeEt2dGlLS1ZqNjZPT2Q2emNzTWR4anlneV9nak1SUHJnQUVRTGRSODR6eDhPbjUtNy00WU9weWdv",
+      "title": "Sri Lanka name 15-member squad for New Zealand T20I series",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T09:16:05.826563+05:30"
     }
   ]
 }
