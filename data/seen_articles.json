@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "90e69b45a61820b9",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02UTNrRVpveDZqSU81MVJoYjZkaXB1ZTc5b0o5elBMaE9vN2dsS0F0QzdsXy1XbklMQVZSbDd6eFRCU3FWNHlB",
-      "title": "Sri Lanka to observe two-minute silence today to mark 22 years since devastating tsunami",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T09:00:44.741531+05:30"
-    },
-    {
-      "url_hash": "d1a26fa64754c945",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PTjRUUGp3VVlLbjNoTHhBSGpTUktNX1BETWxtYTNDMmJxWHBMVkRKOGl1dUJKLUxDc015UzQ2Qjg5U3dUQWgtOE5Ydi1aUklDQmhaS1BkdWN0bHg2Ukc1WFhwMjNLTVN6T2RHeVZrMA",
-      "title": "Local Authorities Election 2025",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T09:15:47.070156+05:30"
-    },
-    {
-      "url_hash": "ed255aeac86e9128",
-      "url": "https://www.newswire.lk/2026/12/26/christmas-day-tragedy-three-year-old-girl-killed-in-road-accident",
-      "title": "Christmas Day tragedy: Three-year-old girl killed in road accident",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T09:15:47.087523+05:30"
-    },
-    {
-      "url_hash": "70e238691fa00ee4",
-      "url": "https://hiru.lk/Rvn6xp",
-      "title": "ඉන්දුනීසියාවේ රික්ටර් මාපකයේ ඒකක 5.5ක භූ කම්පනයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T09:15:47.104808+05:30"
-    },
-    {
       "url_hash": "34eb6829e71097a3",
       "url": "https://www.newswire.lk/2026/12/26/fairly-rough-seas-and-winds-up-to-50-kmph-expected-off-sri-lankas-coast",
       "title": "Fairly rough seas and winds up to 50 kmph expected off Sri Lanka’s coast",
@@ -11002,6 +10974,36 @@
       "source_name": "Magzter",
       "seen_at": "2027-01-02T11:15:55.179027+05:30",
       "card_headline": "ඉන්දියාවේ වයනාඞ් හි ඉදිවූ ශ්‍රී ලංකා දෙමළ සංක්‍රමණිකයන්ගේ දේවාලය"
+    },
+    {
+      "url_hash": "c77fad8ee5cc2c56",
+      "url": "https://www.newswire.lk/2027/01/02/us-issues-do-not-travel-warnings-for-7-countries",
+      "title": "US issues ‘Do Not Travel’ warnings for 7 countries",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T11:30:43.459956+05:30"
+    },
+    {
+      "url_hash": "190e2513dc14c417",
+      "url": "https://www.newswire.lk/2027/01/02/all-flights-from-colombo-to-middle-east-cancelled-new-update",
+      "title": "All flights from Colombo to Middle East cancelled : New update",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T11:30:48.879595+05:30"
+    },
+    {
+      "url_hash": "7d423c249822f8e0",
+      "url": "https://www.newswire.lk/2027/01/02/global-oil-prices-expected-to-surge-after-fresh-us-israeli-strikes-on-iran",
+      "title": "Global oil prices expected to surge after fresh US-Israeli strikes on Iran",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T11:31:04.061656+05:30",
+      "card_headline": "මැදපෙරදිග යුධ උණුසුම සමඟ ගෝලීය බොරතෙල් මිල ඩොලර් 100 ඉක්මවීමේ අවදානමක්"
+    },
+    {
+      "url_hash": "7de5cccbcc2a65c9",
+      "url": "https://www.lankabusinessonline.com/2027/01/02/central-bank-of-sri-lanka-introduces-usd-lkr-spot-reference-exchange-rate",
+      "title": "Central Bank of Sri Lanka introduces USD/LKR Spot Reference Exchange Rate",
+      "source_name": "Lanka Business Online (Business)",
+      "seen_at": "2027-01-02T11:31:16.714885+05:30",
+      "card_headline": "මූල්‍ය වෙළෙඳපොළ විනිවිදභාවය ඉහළ නැංවීමට CBSL විසින් USD/LKR Spot Reference අනුපාතය හඳුන්වා දෙයි"
     }
   ]
 }
