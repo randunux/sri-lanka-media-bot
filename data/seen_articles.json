@@ -1,226 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "3421cddf3819ba01",
-      "url": "https://www.newswire.lk/2026/12/26/sri-lanka-navy-rescues-elephant-struggling-at-sea-off-kirinda",
-      "title": "Sri Lanka Navy rescues elephant struggling at sea off Kirinda",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T12:15:48.184386+05:30"
-    },
-    {
-      "url_hash": "3dfa3e16c41dc5cd",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aRkZQTmhlLUNFN2ZBLXNwdW53VHlPM09GekZMdktXc0pfMnp3MjhwOW5IeXhjdnlnd3MwRF9xZUZwb3dHQkJUV2V3",
-      "title": "Leo Burnett awarded ‘Sri Lanka’s Creative Agency of the Year for 2020’ by Campaign Brief Asia",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T12:15:48.194963+05:30"
-    },
-    {
-      "url_hash": "8a3c2d4d2d288954",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE52UXdFb2pIQkE4YkM3R2h3M1IzTm5mdGlWZmNIZDNPLUNoM2NwdzJyZjh6OG9sZjdqb01Zd1Npa2xmYXh5Unpn",
-      "title": "Navy personnel rescue elephant from drowning in Kirinda",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T12:15:48.205433+05:30"
-    },
-    {
-      "url_hash": "705bb006a637a276",
-      "url": "https://hiru.lk/dNsxm2",
-      "title": "ඉහළ කොත්මලේ සහ මොරගහකන්ද ජලාශවල වාන් දොරටු විවෘත කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T12:16:02.883545+05:30",
-      "card_headline": "ජල මට්ටම ඉහළ යාම නිසා ඉහළ කොත්මලේ සහ මොරගහකන්ද ජලාශවල වාන් දොරටු විවෘත කෙරේ"
-    },
-    {
-      "url_hash": "d057d621367d76cb",
-      "url": "https://hiru.lk/1zhDWt",
-      "title": "පාකිස්තානයේ අල් ජසීරා කාර්යාලය වසා දැමීමට පියවරක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T12:30:54.560150+05:30"
-    },
-    {
-      "url_hash": "4da9378720288308",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwd1R5VmU3QWt1U0Y2YkU5ME9iNURZWU9LbW9NeEtkV3RWUnEycFhLZkgwOWcxdC1fbS04aXplU1lnbGhSd2lR",
-      "title": "Navy seizes 1,200 illegally possessed medicinal tablets in Pulmudai",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T12:36:44.731136+05:30",
-      "card_headline": "පුල්මුඩේ නාවික හමුදා මෙහෙයුමකින් නීතිවිරෝධී ඖෂධ පෙති 1,200ක් භාරයට"
-    },
-    {
-      "url_hash": "f6bf7f2272b83ad6",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-26T12:46:06.973361+05:30"
-    },
-    {
-      "url_hash": "600da7d07911289d",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04TXlsbzU3bDF6WFBVd1B4M1REcmR1dm1aMV9May1SeXJOcVVhUW0zMEtuUEVkbzhKV2VZZzllZ1dDLXBiU1JjYmFMQk9Edw",
-      "title": "Sri Lanka’s tourism campaign on CNN goes live",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T13:00:43.713893+05:30"
-    },
-    {
-      "url_hash": "3dbc4f108085c9e6",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZUlDWTFFREpVUUZ6MjRycEw3YkR4djVjZTFaX2NDbmpfN2IxaXdEZ2ZNRjNRXzRGN0pCMnZYTHg1aHBUOHlMMWVaaURBdEFLWlk1YW5kTzVURE9UTjdjSVQ2VGtNTUN1ZGtwVHEzenpTN0pCckZFYjY2NkpSTG85ODN3N2JGbllDVkc3SVZ1WVJpcjBQVEE",
-      "title": "Sri Lanka Marks 22 Years Since Devastating 2004 Tsunami",
-      "source_name": "Newsfirst",
-      "seen_at": "2026-12-26T13:00:43.724043+05:30"
-    },
-    {
-      "url_hash": "cd1d5b5ac11ab426",
-      "url": "https://hiru.lk/P5Dmkp",
-      "title": "දකුණු අප්‍රිකාවේ මීටර් 200 ජාතික වාර්තාවට හිමිකම් කියූ ක්ලැරන්ස් දිවියෙන් සමුගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T13:00:43.734330+05:30"
-    },
-    {
-      "url_hash": "426edbb81ec85931",
-      "url": "https://www.newswire.lk/2026/12/26/level-2-landslide-warnings-issued-for-areas-in-two-districts",
-      "title": "Level 2 landslide warnings issued for areas in two districts",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T13:08:10.144500+05:30",
-      "card_headline": "මහනුවර සහ නුවරඑළිය ඇතුළු දිස්ත්‍රික්ක 4කට Level 2 අනතුරු ඇඟවීම් නිකුත් කෙරේ"
-    },
-    {
-      "url_hash": "3c326a6cccc89995",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYUZ4SjFPTmxiVkdTdjltWXdtYS1ZZDIydGxjX3JnWHY4OXhJSmQ1WmVROE96QzByYnBYMXBUYTd5WHVfZjlYbWM4MVREeDNjYVFxcDhLM01FMlJ3Y0tJSjVJSDdldHZFQ2QwQU9XY1AxYlNvR0RGd09qeUdyc0V5M2VJWVYweFlWWGw5M3lQWklCTzhkcDVyUW5ZZkQ",
-      "title": "Sajith accuses government of mismanagement over LPG shortage",
-      "source_name": "Newswire",
-      "seen_at": "2026-12-26T13:08:27.214742+05:30",
-      "card_headline": "ගෑස් හිඟය හමුවේ ආණ්ඩුවේ අදූරදර්ශී  අසාර්ථකත්වය දැඩි ලෙස විවේචනය කරන බව සජිත් කියයි"
-    },
-    {
-      "url_hash": "a17a2b131438b023",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEdLWTNfaS1rNXZxT2F6MTAyamZDV3h6NjVBZjhRZC1yT0pWWnRpdHpNSVNockVHOHRaakVYbDI5YUVKdldOWXNKMFVuc1FSY005SVVVZlFQUmhBNWxiTUw0TlhteXZNSkFlRGlGd3lSdllWNmhBeUFSdnBfX0dUUXFfOTdUbk1N",
-      "title": "Tsunami Remembrance Ceremony Held at Peraliya",
-      "source_name": "Newsfirst",
-      "seen_at": "2026-12-26T13:16:15.576112+05:30"
-    },
-    {
-      "url_hash": "108212574202ac87",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uTFpSRHF5ZjNGWDF5LWFqTkxuQ3ItM1RiQjBlTkhvaEc0TlluVWZaZHN2dmRxOFZjMlFVMUZCV0VMbVdaMFp3",
-      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T13:16:15.587840+05:30"
-    },
-    {
-      "url_hash": "a1c8c72281d2e775",
-      "url": "https://hiru.lk/sKvy9m",
-      "title": "බලා ඉද්දීම පිළිකාව පැතිරෙනවා - එංගලන්තයේ රෝගීන් ලක්ෂයක් පෝලිමේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T13:16:15.599465+05:30"
-    },
-    {
-      "url_hash": "ee26b272e2b80e98",
-      "url": "https://hiru.lk/1SnJVp",
-      "title": "මාලදිවයිනේ නත්තල් සැමරුම් තහනම ගැන විශේෂ නිවේදනයක් – චක්‍රලේඛය නිකුත් කිරීම ගැන විමර්ශනයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T13:31:22.015943+05:30",
-      "card_headline": "මාලදිවයිනේ නත්තල් සැමරුම් තහනම ගැන විශේෂ විමර්ශනයක් ඇරඹෙයි"
-    },
-    {
-      "url_hash": "268bf9a93f0f5ab3",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE51NkRkcHpkUlNkTGkwMlZYVncweFItMVpBa3RCcUgwOHF4eFBrY1lDdGVEMGtVV0ZPYjdyUVVtSVJTSmMx",
-      "title": "Sri Lankan Night 2019 organised by Sri Lankan Students Union at Kursk State Medical University",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T13:49:59.016894+05:30"
-    },
-    {
-      "url_hash": "ecfd89a34ba37d08",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdWlSRlF2TXM5TWN2LWswVWYwZmlqdjFHTjlNTHh1ODFLU0YwVHBubngxOTFrNUVXakhJTjFZaVc0azB0ZmdRNHN1bmtkMThZbDZoQmtDR3FvYmdnalp6TGlUcnFGLWhhS2FWMkh0RDFqOWRJR2sxWHVBUnc1N1ljQ3VCQzJxbXk0bWw4V1ZaYVZZUmhNMU9OS2l4OFY3b0dsRHNGcmhBU3A0dTM0dkpYRGFwM25CbDFlcU5Dc2dKVkdaRUpsY3c",
-      "title": "Dialog Axiata, Sri Lanka National Hospital pilot 5G-based Connected Ambulance service",
-      "source_name": "Telecompaper",
-      "seen_at": "2026-12-26T13:49:59.034452+05:30"
-    },
-    {
-      "url_hash": "330d1d5b6bf2f0c4",
-      "url": "https://hiru.lk/kRvH9v",
-      "title": "එමීර් රාජ්‍යයේ සංචාරකයින් අතර ශ්‍රී ලංකාවට ඉහළ ඉල්ලුමක් – සංචාර වෙන් කිරීම් 250%කින් ඉහළට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T13:49:59.051633+05:30"
-    },
-    {
-      "url_hash": "aeb67f07e73da920",
-      "url": "https://hiru.lk/Kz1d8d",
-      "title": "පාස්කු ප්‍රහාරයට ඇල්ලූ කර්නල්ගේ දුරකථන සබඳතා ගැන විමර්ශන",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T13:51:16.061282+05:30",
-      "card_headline": "පාස්කු ප්‍රහාරයේ සැකකාර කර්නල්ගේ දුරකථන සබඳතා ගැන පුළුල් විමර්ශනයක්"
-    },
-    {
-      "url_hash": "bed5f2c11e4cfa06",
-      "url": "https://hiru.lk/ZpX3yB",
-      "title": "\"Vitz කාර් එකක් දෙන්න බැරි නිසා අපි දෙනවා විල්බැරෝවක් - ඕකෙන් යන්න තියෙන්නේ\" - මාතර මාලිමා මන්ත්‍රී ලාල්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T14:01:30.504776+05:30",
-      "card_headline": "\"Vitz කාර් නොදී දෙන්නේ විල්බැරෝවක්\" — මාලිමා මන්ත්‍රී ලාල් කියයි"
-    },
-    {
-      "url_hash": "57682c4e08483e8c",
-      "url": "https://www.newswire.lk/2026/12/26/sheikh-hasina-plans-to-return-to-bangladesh-on-monday-report",
-      "title": "Sheikh Hasina plans to return to Bangladesh on Monday – Report",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T14:15:46.229291+05:30"
-    },
-    {
-      "url_hash": "14ecabd5c187d8e7",
-      "url": "https://hiru.lk/c3G4Dv",
-      "title": "ඉන්දියාව සහ ලංකාව අතර පාලම ගැන මනෝ අපේක්ෂාවෙන්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T14:15:46.243333+05:30"
-    },
-    {
-      "url_hash": "852bf8111c1c068f",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-26T14:16:34.061582+05:30",
-      "card_headline": "Boko Haram ත්‍රස්ත ප්‍රහාරයකින් Niger සීමාවේදී Chad සෙබළුන් 56ක් මරුට"
-    },
-    {
-      "url_hash": "0f594494ee12f143",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPazk3a0pfZHpoclpjNktDUEtKYWlSY1l0RDR0bkxhM0J5aXlNWnhBcXRxNlFmd2h3RUpaSl9nc0ZzY0xyN0xVWTZrR2k5dHc2TkIxek9Na2M5a25iLTBySUF2MGhxQm42WkM5QTJNaEJMTm9vbkY2RzVWTUM4aFlQWVVnc0FXajRQTzEzMG5KUjdvUy1KSmhwdXgtUV9BVllpelE",
-      "title": "District Results - Batticaloa",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T14:30:51.149615+05:30"
-    },
-    {
-      "url_hash": "c1e9ce92fc20b637",
-      "url": "https://hiru.lk/wQQKg3",
-      "title": "හිටපු ජනපති මහින්දසුනාමි ව්‍යසනය සිහිපත් කරයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T14:30:51.163729+05:30"
-    },
-    {
-      "url_hash": "da1fbfc2ba7c959c",
-      "url": "https://www.newswire.lk/2026/12/26/basl-and-uk-bar-council-agree-to-expand-professional-cooperation",
-      "title": "BASL and UK Bar Council agree to expand professional cooperation",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T14:31:27.657762+05:30",
-      "card_headline": "ශ්‍රී ලංකා නීතිඥ සංගමය සහ බ්‍රිතාන්‍ය බැර් කවුන්සිලය අතර වෘත්තීය සහයෝගීතාව පුළුල් කිරීමට එකඟතාව"
-    },
-    {
-      "url_hash": "83d4fa96499af6d4",
-      "url": "https://hiru.lk/xY7rs2",
-      "title": "නුගේගොඩ සුවඳ විලවුන් වෙළෙඳසලකට නඩු – උත්සව සමයේ ‘සේල්’ ගැනත් දැඩි අවධානයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T14:32:10.870954+05:30",
-      "card_headline": "නුගේගොඩ සුවඳ විලවුන් හලකට නඩු: උත්සව සමයේ Sale ගැන දැඩි අවධානයක්"
-    },
-    {
-      "url_hash": "a1aaecc73fa3c2a6",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEVSdURha25tZ2VoTFJkeDFFZVlkMDhWTzFFenlzUURlTVJPTlRnTnZSQkV5UGxLXy1zT1YtMmN2Z0N2LVVaMUhrT0RSMnZMYnNWRUdyMEFkZkJWRkZ3XzNqTmUxaXRlbnprZXgwazdHRGF5MUVGUnRVc20wWVpwUHJnTDU1YmVqWVVDRkxvWG02cTRWT3VIZzZuUktQY2wx",
-      "title": "District Results - Ratnapura",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T14:45:56.479404+05:30"
-    },
-    {
-      "url_hash": "a00dfcfb97195d3d",
-      "url": "https://www.newswire.lk/2026/12/26/a-season-of-celebration-awaits-on-sri-lankas-southern-coast-with-yazu-at-the-beachs-festive-lineup",
-      "title": "A Season of Celebration Awaits on Sri Lanka’s Southern Coast with Yazu at the Beach’s Festive Lineup",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T14:45:56.496579+05:30"
-    },
-    {
       "url_hash": "fe12a025b59b8d9b",
       "url": "https://hiru.lk/5x5zkP",
       "title": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ ඉහළ තනතුරු රැසක වෙනස්කම් සිදු කිරීමට පරිවර්තන කමිටුවේ අවධානය",
@@ -10998,6 +10778,219 @@
       "title": "Sri Lanka receives loan for Port development project",
       "source_name": "Projects Today",
       "seen_at": "2027-01-02T14:01:19.468755+05:30"
+    },
+    {
+      "url_hash": "675d05f82fbaf58e",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PbzNwcV91SmlyT3FqMXA0SzY5cVB3QUJrdU1aQ0tiMGowVW5xUkRlZkJiRXlsc3dwd2hPY25jOENhOHloYkNR",
+      "title": "US embassy in Iraq's Baghdad 'attacked by drones'",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T20:15:54.945256+05:30"
+    },
+    {
+      "url_hash": "45a3d2e6f6012a93",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GUnZKY21sOXpUdUV3SjRCVmo5LW5aemxkYlVjVktvcm51VWNTOFFwMzdEaHY3QU9jT1JDMVlaWF9RX3ZIVUpJ",
+      "title": "Sri Lankan Embassy in Bahrain urges citizens to remain vigilant amid regional situation",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T20:15:54.959592+05:30"
+    },
+    {
+      "url_hash": "180a6b414ae8a5b1",
+      "url": "https://dailynews.lk/2027/01/02/breaking-news/1060650/trump-shares-map-of-reported-strikes-across-iran",
+      "title": "Trump shares map of reported strikes across Iran",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T20:15:54.974353+05:30"
+    },
+    {
+      "url_hash": "0de4654f0a47f346",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcmRLT1VJY2pUOUtydnNpUG9mZWJLcmN5ejQ0Yjg5UjNucTd4UGdWYWtCTUd6TFg4UWNDQ290N1JvMEFBMWd1VHh0UHpFQV9DRm9GbG5QSmxwdDJFbUw1bjJQbXhfYU1ONEQ3LXNqS1hncmRHd0dyLWxmYjdpaE04QXdIdHRseEZIMWRCeVRPS2xFcVotNV9iSGktNDZEZw",
+      "title": "Emirates suspends flights outbound from Dubai",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2027-01-02T20:15:54.988187+05:30"
+    },
+    {
+      "url_hash": "7d6554d842a17e20",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTExBZ21vM243dlp3XzNEb19TVjhTTUpNZEZQWVZQcWE3SGtrYUVVX1hxMHdiMnZNZjM5dXp6Z2V6aHVTSjZROGR1YzVsek1palg3QnFvVTJqRDl2V3dfWS02YWhZamp1MnhmemFOd05jU2JPalhrWi1UblVKVVBySndrbGxpd3hvVVU5OGN2bExnQ25CREZ5M0J5dy03MHdrVHU0WWxoUDdJTTlzMktFUlh6SQ",
+      "title": "Sri Lanka launches DigiTruck project to expand digital skills in rural areas",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T20:15:55.001964+05:30"
+    },
+    {
+      "url_hash": "0374ae1a134c14c4",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlkyNG0wb1ItOUF3dHRmdHg3ZFB4VzBPNTF5clJwMHRTYlZwT09jdEFJaG1IT0tzdUpCN0kyMGUwU1E0bWVJTmwtWlcyVC1QUHNRaGRwRkJ5bkZZU3c4Y3JxUzhmMUhwU2dNVUdfN1JlYzV0VGdtcnlyenB5WWlmYmhoMmdBSHlwMm1FNHVYSnhNb2NlakE",
+      "title": "In Sri Lanka, wild elephants increasingly clash with humans",
+      "source_name": "DW.com",
+      "seen_at": "2027-01-02T20:15:55.015644+05:30"
+    },
+    {
+      "url_hash": "fe5a9a9afe6c2b11",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-02T20:15:55.028862+05:30"
+    },
+    {
+      "url_hash": "cfeeaeeff8bc9cf4",
+      "url": "https://hiru.lk/Kx3S4X",
+      "title": "යලටත් මහටත් පැළ මැක්කා එයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:15:55.043215+05:30"
+    },
+    {
+      "url_hash": "d1f44f9de7d17985",
+      "url": "https://www.newswire.lk/2027/01/02/161-killed-765-injured-in-iran-as-foreign-minister-addresses-supreme-leaders-safety",
+      "title": "161 killed, 765 injured in Iran as Foreign Minister addresses Supreme Leader’s safety",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:15:55.086391+05:30"
+    },
+    {
+      "url_hash": "2bc6df2aa636b104",
+      "url": "https://dailynews.lk/2027/01/02/local/1060647/labour-ministry-sets-five-priorities-for-2027",
+      "title": "Labour Ministry sets Five priorities for 2027",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T20:15:55.100203+05:30"
+    },
+    {
+      "url_hash": "e5b6cf855d7a7d6b",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaE9MUklzVFN5WXN6U2RRM2JLSmFmc0JGemF6aE53R1RXallGVDBURS11U3Q4ZG1JbjdOQmhUdHc3ckEtelZkMDkyM1hpeTFwVXpDRnFHeEFDSGtMU2daYVRady1uLXNmdTd1NldHbFNpRXBfa2REZTVsNXoxV2dpaHVOUVdQald2Z0xnWWstczlVaDFvUXlYQzNfaWFKUzZIOG5UcU4zUFNPc25jU2VBYmlmdGdNTDlIUl80ckItWmlLb2NkRDNueGFGUDNUOW41M0E",
+      "title": "Tragic plight of Sri Lanka's waste mountain elephants left to roam through millions of tonnes of rubbish",
+      "source_name": "Daily Mail",
+      "seen_at": "2027-01-02T20:15:55.113902+05:30"
+    },
+    {
+      "url_hash": "4be8c364c8d3eac1",
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo",
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-02T20:15:55.323774+05:30"
+    },
+    {
+      "url_hash": "59072fd4ec1d6889",
+      "url": "https://hiru.lk/tvv0Kw",
+      "title": "දූෂිත දේශපාලනයේ පෙර පාසල වූ පළාත් පාලන ආයතනවල දේශපාලන සංස්කෘතිය වෙනස් වෙමින් පවතිනවා - අගමැතිනිය",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:15:55.337696+05:30"
+    },
+    {
+      "url_hash": "cc1b10850c88dd58",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUU5Sd09CVVNfVzhXd3JzN1QyYWNZYWtkMXo4WUJmaXAwUTBpU2RDV1hFSUszWlNkRWxzVU5WM2RwQXhlSnlUc2xjRWczdzRlNExIOGQ2NnNCZG1WN1FYNWJDMkx1X2wwUWlFMmE3WjROT1ZQSC1BN3ZCTm45TzBjc2pycGVnQWllZWZXMXRqeW5pdGYzMXdYTW1n0gGfAUFVX3lxTFBCZ21ScFBZTk4wUVIzZmNyNWhkRUlTeFZ0Q0toZVR0M3VVUTZOdEh5a2d0NmFMS1RlNFdZV1lZQ3JfaUY5MGdRWTRiT01fVHNCYnhXMjdvT0ltSE5PNG9jZjNYLW41OG5qQkhrQVMwS0cxZVp4Mnc5bmpqVnBTSmQ1aDZrRFBINzZwLUtPWDNDcjBXSnk1bXNXcDRIMEhBOA",
+      "title": "US sub sinks Iranian ship by torpedo in Indian Ocean, 1st such attack since WWII - ABC News",
+      "source_name": "Breaking News, Latest News and Videos",
+      "seen_at": "2027-01-02T20:15:55.351442+05:30"
+    },
+    {
+      "url_hash": "eab6745713fccff7",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-02T20:15:55.365236+05:30"
+    },
+    {
+      "url_hash": "3ed392f004804330",
+      "url": "https://hiru.lk/nrq4Yb",
+      "title": "බහරේනයේ ජනතාවට හදිසි අනතුරු ඇඟවීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:15:55.379062+05:30"
+    },
+    {
+      "url_hash": "046c084b1e8ce37d",
+      "url": "https://www.newswire.lk/2027/01/02/12-killed-13-injured-in-saudi-arabia-as-iran-conflict-escalates",
+      "title": "12 killed, 13 injured in Saudi Arabia as Iran conflict escalates",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:15:55.393131+05:30"
+    },
+    {
+      "url_hash": "8a91814c5bf7277a",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DeHc5a0ZuM0U0bmpQMXpvejlyXzRGMExLa2phSkZCLWV1dnp3QUdOdDczdUhjSzZEOXFWQlNLVXhBUVdNMGFaV1Z2bWhGWXlEVjBhVk5Gem1ZSkpVeXFQYm5vSTNCY0pKWTFZVzhmMGF5Nm8",
+      "title": "Sri Lanka Approves Commercial Operations of EHang Electric Air Taxis; Six Aircraft Planned Near Sigiriya by June 2027",
+      "source_name": "Avi-Go",
+      "seen_at": "2027-01-02T20:15:55.406879+05:30"
+    },
+    {
+      "url_hash": "72e8faea1662bad3",
+      "url": "https://hiru.lk/1vxY2H",
+      "title": "එක් ගෑස් අලෙවිකරුවෙකුට ලබාදිය හැක්කේ ගෑස් සිලින්ඩර 5ක් පමණයි - විපක්ෂ නායක සජිත්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:15:55.420600+05:30"
+    },
+    {
+      "url_hash": "f207f36282ec91b9",
+      "url": "https://www.newswire.lk/2027/01/02/us-iran-war-nearly-100-killed-as-conflict-escalates-7-latest-developments",
+      "title": "US-Iran war : Nearly 100 killed as conflict escalates – 7 latest developments",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:15:55.434367+05:30"
+    },
+    {
+      "url_hash": "16574809a35a4146",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVl0Z2FRaDJDNnlyd3hhVzRjWDVucVB6NWVSelB3eTZHX1hEQVFJUVRiaXo5N2N6M2k4NkM5eklxaEtnSVdCUk8xOFk3Q0ZWRjhBbUQydEFydkh2QVd0b0JYMkdXVEpldG5VN2hHcnVPMHZROWhkdVZEMUl3R1lNTVozd1Y2TGlNTFAtNmV2Um9sbE9sc3ZITmFyRGxod29Ud01oZ2k1RGItTnJZVnFMc2FPNXhrUV9oOUE",
+      "title": "Sri Lanka President expected as chief guest for Republic Day 2027 - CNBC TV18",
+      "source_name": "LinkedIn",
+      "seen_at": "2027-01-02T20:15:55.448134+05:30"
+    },
+    {
+      "url_hash": "40c3ee1d85fa1b24",
+      "url": "https://hiru.lk/32wDaq",
+      "title": "සෞදි අරාබියේ සහ එක්සත් අරාබි එමීර් රාජ්‍යයේ තෙල් පිරිපහදුවලට ඉරානයෙන් ප්‍රහාර",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:15:55.461905+05:30"
+    },
+    {
+      "url_hash": "e664d8188ee68373",
+      "url": "https://www.newswire.lk/2027/01/02/sri-lanka-central-bank-introduces-new-us-dollar-exchange-rate-benchmark",
+      "title": "CBSL introduces new US dollar exchange rate benchmark: What you need to know",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:15:55.475738+05:30"
+    },
+    {
+      "url_hash": "1262784b25760499",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV3VPZXp2RzdEU1JTR1N2ZHBQbWZMcDA1ajU5b25fbXZrZnFuYkFWMnVqbWFEMm12Wm1vbDk1NUNTOU9fWUR4Y05uVUtFS2ZLd2RNOUt1eEU4YkNndFNRM0VoOXNYM20tNFFIMVp2Q2VXb3BMSGtUb3ZfVUNZcFpWUkItZ2U2OVplc0R0R3YybTVienJfa25OMGFaMk5TWkZJOEoyZmx0RldzRmtrWjNsaHh2QVRjU2pMUUdGRHVFWENoZw",
+      "title": "The 2021 Sinking of the X-Press Pearl Spread Plastic Pellets Along Sri Lanka’s Coast",
+      "source_name": "Shockya",
+      "seen_at": "2027-01-02T20:15:55.489768+05:30"
+    },
+    {
+      "url_hash": "0a943af1c96f8858",
+      "url": "https://hiru.lk/Vv92HR",
+      "title": "\"භාණ්ඩ 58කට අලුතෙන් බදු ගහලා නෑ.. තිබුණ බද්ද තව වසරකට දීර්ඝ කළා විතරයි\"",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:15:55.503608+05:30"
+    },
+    {
+      "url_hash": "28cd22949e03fc00",
+      "url": "https://www.newswire.lk/business/choosing-a-master-of-education-in-sri-lanka-why-global-university-rankings-matter",
+      "title": "Choosing a Master of Education in Sri Lanka: Why Global University Rankings Matter",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:15:55.517508+05:30"
+    },
+    {
+      "url_hash": "ee388a3322a00b12",
+      "url": "https://hiru.lk/As0JpJ",
+      "title": "ගුවන් ගමන් අවලංගු වීමෙන් පීඩාවට පත් මෙරට සිටින විදෙස් සංචාරකයින්ට සහන",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:15:55.531302+05:30"
+    },
+    {
+      "url_hash": "c76fa2a1d654ef79",
+      "url": "https://www.newswire.lk/2027/01/02/middle-east-crisis-sri-lanka-announces-hotline-for-affected-tourists",
+      "title": "Middle East crisis: Sri Lanka announces hotline for affected tourists",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:16:40.077604+05:30",
+      "card_headline": "මැදපෙරදිග අර්බුදයෙන් ගුවන්ගමන් ඇනහිටි සංචාරකයින්ට 1912 හදිසි ඇමතුම් අංකය හඳුන්වා දෙයි"
+    },
+    {
+      "url_hash": "1f56e9923b4c0359",
+      "url": "https://www.newswire.lk/2027/01/02/72-year-old-man-shot-dead-in-kohuwala",
+      "title": "72-year-old man shot dead in Kohuwala",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:17:07.254810+05:30",
+      "card_headline": "කොහුවලදී සංවිධානාත්මක අපරාධකරුවෙකුගේ 72 හැවිරිදි සීයා වෙඩි තබා ඝාතනය කෙරේ"
+    },
+    {
+      "url_hash": "92963c30d7e45b95",
+      "url": "https://economynext.com/no-room-left-to-raise-vehicle-price-sri-lanka-deputy-finmin-294442",
+      "title": "No “room left” to raise vehicle price: Sri Lanka Deputy FinMin",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2027-01-02T20:19:37.151554+05:30",
+      "card_headline": "වාහන මිල ඉහළ නැංවීමට ඉඩක් නෑ: නියෝජ්‍ය මුදල් ඇමති අනිල් ජයන්ත කියයි"
     }
   ]
 }
