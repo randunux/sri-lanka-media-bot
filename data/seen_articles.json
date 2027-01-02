@@ -1,49 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "669a14f2822884bc",
-      "url": "https://hiru.lk/3s5jJf",
-      "title": "කැන්සාස් ප්‍රාන්තයේදී පියාට සහ සහෝදරයින් දෙදෙනාට වෙඩි තැබූ 21 හැවිරිදි තරුණියක් අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T11:19:54.177535+05:30"
-    },
-    {
-      "url_hash": "a91a8519d11b20c9",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
-      "title": "Japan's defence minister admits communication failures in soldier's death",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-26T11:19:54.196051+05:30"
-    },
-    {
-      "url_hash": "921f69a6096fe8dd",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
-      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-26T11:20:05.730674+05:30",
-      "card_headline": "බ්‍රසීලයේ වැඩිහිටි නිවාසයක හදිසි ගින්නකින් මුපසන් වැඩිහිටියන් 14ක් මරුට"
-    },
-    {
-      "url_hash": "b05e408b3494e41d",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5URkd6ZlhnQnRJVjhsVmNiNEk2VFJYbW9XbDRBdWcyQWxSYnNrdmpfZHV6VV9YazdDd1dVZmp4T1VURmVObjQySVFpcjY",
-      "title": "Archive | Sri Lanka News | Ada Derana | Truth First",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T11:30:50.153578+05:30"
-    },
-    {
-      "url_hash": "d72b13ac8da90a48",
-      "url": "https://dailynews.lk/2026/12/26/local/1059340/50-lady-ridgeway-hospital-staff-honoured-at-suwa-abhiman-awards-2026",
-      "title": "50 Lady Ridgeway Hospital staff honoured at Suwa Abhiman Awards 2026",
-      "source_name": "Daily News (Local)",
-      "seen_at": "2026-12-26T11:45:52.478362+05:30"
-    },
-    {
-      "url_hash": "24a872c0d5f63a46",
-      "url": "https://hiru.lk/8Z8CpS",
-      "title": "සේනානායක සමුද්‍රයේ වාන් දොරටු පහක් විවෘත කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T11:45:52.489983+05:30"
-    },
-    {
       "url_hash": "a25892ce471b36c6",
       "url": "https://hiru.lk/wMYQA5",
       "title": "මී මැස්සාටත් හිතක් පපුවක් තියෙනවා - ඉතාලිය නීති ගෙනෙයි",
@@ -10999,6 +10956,49 @@
       "source_name": "Hiru News",
       "seen_at": "2027-01-02T13:31:26.842647+05:30",
       "card_headline": "ශ්‍රී ලංකාවේ ප්‍රථම පුනර්ජනනීය බලශක්ති පුහුණු මධ්‍යස්ථානය සූරියවැව ප්‍රදේශයෙන් නිල වශයෙන් ඇරඹේ"
+    },
+    {
+      "url_hash": "753751d928f0c6e3",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HYjVDdTk3VDNKdWtjRGtHVFY5Y3JqaVJvZlhMQ0tveWd5YllNTlo4Y3MwbFBOUVpWSW92dDhsb0haUWxIUHBj",
+      "title": "Iran’s deputy national security chief Ali Bagheri Kani killed in strikes",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T13:45:44.648242+05:30"
+    },
+    {
+      "url_hash": "c787f3f4809d8b54",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnc4aGFybW5LdGlhYVB4NmdXc0VhRE1YN3dEVVpySlFQcGtiMDJhR1hVTEhsNUg5ZnhETm84d0FSMmw5cXZhUmZheDh1TDhuT0Y3VlZjLVVGT2hzWjhzTVllX0wycTBnamVGQXU0eFR0LVhCU3o3YzNkTWZONEU1U3N4WnAtWDRWdzl2eEsxQTkxaTV3RTBfS3JrZnVZeUJjdzM2dEdn",
+      "title": "Local Authority - Uva-Paranagama Pradeshiya Sabha",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T13:45:44.664998+05:30"
+    },
+    {
+      "url_hash": "06b385cd74947430",
+      "url": "https://www.newswire.lk/2027/01/02/middle-east-conflict-modi-warns-of-risks-to-global-energy-security",
+      "title": "Middle East conflict: Indian PM Modi warns of risks to global energy security",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T13:45:44.681285+05:30"
+    },
+    {
+      "url_hash": "75fd3ec0837f44cc",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaV9Ra1htLTNQR0FfNmJvdC1FLWc4VGZGVmMwaDc1c0l6QVlOTkRSdy1aQV93UlZJZW1ONC1nVlV2Q1YzZnV0bFBkQm5TTERWUmtOY1F4R2lNRkhoUWJjMnNGMEVxT29vempEUVp3TmZPT1lzdG41TUhrWUpidFFmRTA3X0luTXd5TC01SDRNZ09HWk5PQThsckJzdUNMcUk",
+      "title": "Sri Lanka men’s, women’s teams to qualify for a place in cricket",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T13:45:44.697495+05:30"
+    },
+    {
+      "url_hash": "db0bf537c35ff7a1",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUkJmWnBUTHNNZ0pjenBZUjlMcTZTRkFDek9OQnVlbFRyUjdZMThvQmlmeTFraUE5ZHVRSFUxMGF6aHFrR2xYdWFPd2RCUHdGcjNRT0NlR3VzUW5uZkxoeU9MQlhCZFMwRjlYX0ZyVlFBWXJWLUxka2ZSV29JdHNwWmd6bmxFVk80U0d4OUU5YkhiT2NTZzNLZDY2OVg0SFA1cVFac29YRk5uVmhxUUlYb2UtR0RueW5JLUlIWGdmMXNld3BvVHpyUUFjb3BUVTRiZVdUZkJoRV9NVUVPeTE0",
+      "title": "Strong.lk celebrates 1Oth anniversary with push-up challenge in aid of Animal Welfare Protection Association",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T13:45:44.713830+05:30"
+    },
+    {
+      "url_hash": "1ce77b079f51e61d",
+      "url": "https://hiru.lk/r5CGK3",
+      "title": "බහරේනයේ සහ එක්සත් අරාබි එමීර් රාජ්‍යයේ වෙසෙන ශ්‍රී ලාංකිකයින්ට විශේෂ දැනුම්දීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T13:49:04.067113+05:30",
+      "card_headline": "බහරේනයේ සහ UAE වෙසෙන ශ්‍රී ලාංකිකයින්ට හදිසි දැනුම්දීමක් නිකුත් කෙරේ"
     }
   ]
 }
