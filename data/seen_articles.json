@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "1f4f246c2c099fc9",
-      "url": "http://island.lk/sri-lanka-awards-e6-418-million-coin-minting-contract-to-chinese-firm",
-      "title": "Sri Lanka awards €6.418 million coin minting contract to Chinese firm",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T06:02:08.392076+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ කාසි මිලියන 425ක් සෑදීමට චීන සමාගමකට මිලියන 6.4ක කොන්ත්‍රාත්තුවක්"
-    },
-    {
-      "url_hash": "feb0bf8cd6151883",
-      "url": "http://island.lk/unclaimed-vehicle-number-plates-face-destruction-after-jan-31",
-      "title": "Unclaimed vehicle number plates face destruction after Jan. 31",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T06:02:56.186446+05:30",
-      "card_headline": "වාහන අංක තහඩු ලක්ෂයක් ජනවාරි 31න් පසු විනාශ කිරීමට DMT සැරසෙයි"
-    },
-    {
       "url_hash": "2bbef734789a6365",
       "url": "http://island.lk/resumed-etca-talks-mark-inflection-point-in-india-sri-lanka-economic-ties-santosh-jha",
       "title": "Resumed ETCA talks mark inflection point in India-Sri Lanka economic ties: Santosh Jha",
@@ -11004,6 +10988,21 @@
       "source_name": "The Island (Local)",
       "seen_at": "2027-01-02T07:32:31.985057+05:30",
       "card_headline": "විදුලි ඉල්ලුම මෙගාවොට් 3,350ක් වුවත් විදුලි කප්පාදුවක් නැති බව NSO තහවුරු කරයි"
+    },
+    {
+      "url_hash": "1222847de7626140",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45TDM3a1RkeHpkTW9ZWXNlWGZyc0QyZG04V3lWT2ZwUWJwaVJhcFNWM19XX3NjWkRYUGtKbHo2X0xXS1dOSEtj",
+      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T07:46:17.372123+05:30"
+    },
+    {
+      "url_hash": "8c2eabd909b3bef5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTkVvV0VxNVNyZ01wMFhuRkUwY2RLOFYyc1pJU3RfdjVjWmRRcUplZzRJWHJWOWNPWDRIU0VrS1drVkVYSjJyWGtOWmJwODkzSXAyMWtTemNtQWhVVk1BMkdhaFBqNVBzdmJvTHhTUFdBZTRxMTNjQWdHVk1qcFRrRnNsblJYNmRIalo0dUFTcXFkYkJuZU9rdHY1QXZZQkl1VFRwR3pYeUt0Ry1ieFVUT0FFLXhObkhkS3Qyc3hn",
+      "title": "Sri Lanka Customs Records Highest-Ever Annual Revenue of Rs. 2,802 Billion in 2026",
+      "source_name": "Newsfirst",
+      "seen_at": "2027-01-02T07:46:28.786396+05:30",
+      "card_headline": "ශ්‍රී ලංකා රේගුවෙන් මෙතෙක් ඉතිහාසයේ වැඩිම වාර්ෂික ආදායම රුපියල් බිලියන 2,802ක් වාර්තා වෙයි"
     }
   ]
 }
