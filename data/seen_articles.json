@@ -1,30 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "cd01b0ab1e099d87",
-      "url": "http://island.lk/fsp-warns-india-lanka-bridge-could-deepen-indian-footprint",
-      "title": "FSP warns India-Lanka bridge could deepen Indian footprint",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T07:18:17.377074+05:30",
-      "card_headline": "ඉන්දියා-ලංකා පාලම් ව්‍යාපෘතියෙන් රටේ ස්වෛරීභාවයට තර්ජනයක්: පෙරටුගාමීන්ගෙන් දැඩි අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "221bb4a7dbaf9cba",
-      "url": "http://island.lk/over-12000-social-media-accounts-accessed-without-authorisation-this-year",
-      "title": "Over 12,000 social media accounts accessed without authorisation this year",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T07:18:27.757844+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ සමාජ මාධ්‍ය ගිණුම් 12,000කට වැඩි සංඛ්‍යාවකට අනවසර ප්‍රවේශයන්"
-    },
-    {
-      "url_hash": "212701747006e399",
-      "url": "http://island.lk/caution-urged-for-festive-season-travel-to-central-highlands",
-      "title": "Caution urged for festive-season travel to Central Highlands",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T07:18:39.925994+05:30",
-      "card_headline": "නුවරඑළියට සහ මධ්‍යම කඳුකරයට යන සංචාරකයින්ට මීදුම සහ වැසි ගැන කාලගුණ දෙපාර්තමේන්තුවෙන් විශේෂ අවවාදයක්"
-    },
-    {
       "url_hash": "aedff1bdd5efe564",
       "url": "http://island.lk/showers-will-occur-at-times-in-the-northern-north-central-eastern-uva-and-central-provinces-and-in-hambantota-district",
       "title": "Showers will occur at times in the Northern, North-central, Eastern, Uva and Central provinces and in Hambantota district",
@@ -11001,6 +10977,28 @@
       "title": "ඉරානය සමග රාජ්‍ය තාන්ත්‍රික විසඳුම් සෙවීමේ අවස්ථාව අවසන් – ඊශ්‍රායල අගමැති කියයි",
       "source_name": "Hiru News",
       "seen_at": "2027-01-02T09:45:54.511015+05:30"
+    },
+    {
+      "url_hash": "9b7d439d5b0fe57a",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwNDRYT1JwcHRVbEk3MWhCdUZnMkUxN3BDTGp0cW91TEhZcVNxMTM5Zmh0NlNMRmc2QzNDa3FLWlhKeWtRY1Vj",
+      "title": "Two suspects arrested over Kohuwala shooting",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T10:00:47.969851+05:30"
+    },
+    {
+      "url_hash": "49cd27ce16a36fe8",
+      "url": "https://hiru.lk/SKx3ph",
+      "title": "ඉරානය රසායනික අවියක් නිපදවීමට ආසන්නව සිටි බවට අමෙරිකානු බුද්ධි වාර්තාවකින් හෙළිදරව්වක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T10:00:47.980096+05:30"
+    },
+    {
+      "url_hash": "71f7e4a711984316",
+      "url": "https://www.newswire.lk/2027/01/02/kohuwala-shooting-gunman-and-firearm-supplier-arrested",
+      "title": "Kohuwala shooting: Gunman and firearm supplier arrested",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T10:01:05.565888+05:30",
+      "card_headline": "කොහුවල වෙඩි තැබීමේ සිද්ධිය: වෙඩික්කරු ඇතුළු දෙදෙනෙකු කුලියාපිටියෙන් සහ රත්මලානෙන් අත්අඩංගුවට"
     }
   ]
 }
