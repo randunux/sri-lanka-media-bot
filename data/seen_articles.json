@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "baec917a862bbbe2",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXRnV0dzX1dGS3I5UVNpN283VjYyWXF2ZHFVLWExckJaOTd1cmliMzBPQUpod0JtaHI2N3Y3bWREb1diM1lZZUx1NHp6OUVOZHdRS044djZSRS1fNVY2SUUyOEV0NDRvZFNHMEEwa09aT1ZPcEVuUFBOczYySVpMa3JIdXQzeEJNUmRJbndUMkxZdzgweGtB",
-      "title": "M&M’S festive fun brings Christmas cheer and excitement",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T08:30:52.052675+05:30"
-    },
-    {
-      "url_hash": "9fef1cd0c0a40d92",
-      "url": "https://hiru.lk/2c3rqA",
-      "title": "මාලදිවයිනේ මරණ දඬුවම යළි හඳුන්වා දීමට ගත් තීරණයට යුරෝපා සංගමය ඇතුළු රටවල් රැසක විරෝධය",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T08:30:52.069636+05:30"
-    },
-    {
       "url_hash": "2549847b5162c8b6",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZm9PVWNrVnc2d1RGQ3pjR0szSGxnSk4tbUprVjFJM3FfVV9EQXJWb3hMVk95dGY5cmNBN1lOMHEtdlMwZ08zTUpkWnVMLW5VeEh2ek5FUGFOeXM1U2dPQ1hWX0lpZWFVNWVSbS1vLWllLUUtWk82WU9ickMyN3g3TVZwWHB3alRMdXhjdWx2dl9hWkQ0OGZuVG1YSDNxZzIySER5LTRB",
       "title": "City of Dreams Sri Lanka sets stage for spectacular New Year’s Eve",
@@ -11001,6 +10987,20 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-02T10:31:07.329803+05:30",
       "card_headline": "කළුතර වැටලීමකදී නාගොඩ ප්‍රදේශයෙන් බෝතල් 105ක නීතිවිරෝධී මත්පැන් සමඟ පුද්ගලයෙක් අත්අඩංගුවට"
+    },
+    {
+      "url_hash": "47a14cce36e4bab5",
+      "url": "https://hiru.lk/hw9WAh",
+      "title": "අමෙරිකානු - ඊශ්‍රායල ප්‍රහාරවලින් ඉරානයේ හිටපු වැඩබලන විදේශ අමාත්‍යවරයෙකු ජීවිතක්ෂයට",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T10:45:38.606548+05:30"
+    },
+    {
+      "url_hash": "9abf2315d0d16df9",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXUlV2WlUwUXp6TWhZSmE5YVBueHZsUjVVYV9PcHFHaEd3NDRiRk9ucTJ5RE41NTh3WEpKc2h5WUdWZnhRYTFF",
+      "title": "SriLankan Airlines cancels all Middle East flights amid escalating regional tensions",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T10:45:48.112367+05:30"
     }
   ]
 }
