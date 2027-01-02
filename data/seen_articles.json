@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2bbef734789a6365",
-      "url": "http://island.lk/resumed-etca-talks-mark-inflection-point-in-india-sri-lanka-economic-ties-santosh-jha",
-      "title": "Resumed ETCA talks mark inflection point in India-Sri Lanka economic ties: Santosh Jha",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T06:04:09.451601+05:30",
-      "card_headline": "වසර දෙකහමාරකට පසු ETCA නිල සාකච්ඡා යළි ඇරඹීමට ඉන්දියාවත් ලංකාවත් එකඟවෙයි"
-    },
-    {
-      "url_hash": "ca406e61aec3cae7",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IYXlESy1acEtRaTJRdFVEZklHRGgyYWtJWEwwbXJ4LWhGSlVTMmtITVB3Y1J0NjhXZ0E4eU9IcllCSmZTdXNr",
-      "title": "85 prison inmates to receive presidential pardons for Christmas",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T06:05:21.057895+05:30",
-      "card_headline": "නත්තල් උත්සවය වෙනුවෙන් සිරකරුවන් 85 දෙනෙකුට ජනාධිපති පොදු සමාව"
-    },
-    {
       "url_hash": "272a73fdf96c201c",
       "url": "http://island.lk/foreign-appetite-for-sri-lankas-rupee-debt-cools-sharply-even-as-yields-creep-higher",
       "title": "Foreign appetite for Sri Lanka’s rupee debt cools sharply even as yields creep higher",
@@ -11003,6 +10987,21 @@
       "source_name": "Newsfirst",
       "seen_at": "2027-01-02T07:46:28.786396+05:30",
       "card_headline": "ශ්‍රී ලංකා රේගුවෙන් මෙතෙක් ඉතිහාසයේ වැඩිම වාර්ෂික ආදායම රුපියල් බිලියන 2,802ක් වාර්තා වෙයි"
+    },
+    {
+      "url_hash": "66af58a8c98d8689",
+      "url": "https://hiru.lk/Bj6GLQ",
+      "title": "ඉරානයෙන් මිසයිල තර්ජන හමුවේ කුවේටය ඇතුළු මැදපෙරදිග රටවල ගුවන් ආරක්ෂාව තර කෙරේ",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T08:00:41.347389+05:30"
+    },
+    {
+      "url_hash": "3d150ffbfca6fac3",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYWXlobEdLZThabzZEa3JTVW16ZzNWLU1ITDAxd2xSLXBVeHNMNEFUWDU4TE9xMUNIQWdhUGE1Wm96WDNfRHFB",
+      "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T08:00:54.097480+05:30",
+      "card_headline": "ඉරාන නායක Mojtaba Khamenei ගේ බංකරය ඉලක්ක කර ඊශ්‍රායලයෙන් ප්‍රබල ප්‍රහාරයක්"
     }
   ]
 }
