@@ -1,43 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "34eb6829e71097a3",
-      "url": "https://www.newswire.lk/2026/12/26/fairly-rough-seas-and-winds-up-to-50-kmph-expected-off-sri-lankas-coast",
-      "title": "Fairly rough seas and winds up to 50 kmph expected off Sri Lanka’s coast",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T09:15:59.401483+05:30",
-      "card_headline": "ශ්‍රී ලංකාව වටා මුහුදු ප්‍රදේශවලට පැයට කිලෝමීටර 50ක තද සුළං සහ රළු කාලගුණයක්"
-    },
-    {
-      "url_hash": "a13bf0fbd7792de2",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LbWdWMXdfaG9oRG9SYjRIWVVWaDh3TTFDbVJsbUZmQjVGRlQtRFZyMVc1eGhtdFZJU3pySmxCZko5OWdiVVE4",
-      "title": "5.5 magnitude earthquake strikes Indonesia's Sulawesi island",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T09:31:28.395863+05:30"
-    },
-    {
-      "url_hash": "2b99b9cb8c65292c",
-      "url": "https://www.newswire.lk/2026/12/26/south-africas-200m-record-holder-clarence-munyai-dies-aged-28",
-      "title": "South Africa’s 200m record holder Clarence Munyai dies aged 28",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T09:31:28.407525+05:30"
-    },
-    {
-      "url_hash": "f667710d9a4883d2",
-      "url": "https://hiru.lk/Qq5fSg",
-      "title": "සුනාමියෙන් අහිමි වූ ජීවිත සිහිපත් කරමින් අද පෙ.ව. 9.25 සිට 9.27 දක්වා විනාඩි දෙකක නිහඬතාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T09:31:28.418850+05:30"
-    },
-    {
-      "url_hash": "cea488fc18ebbc59",
-      "url": "https://www.newswire.lk/2026/12/26/two-arrested-with-elephant-pearl-intended-for-sale",
-      "title": "Two arrested with elephant pearl intended for sale",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T09:34:58.131083+05:30",
-      "card_headline": "විකිණීමට සූදානම් කළ ගජමුතු මැණිකක් සමඟ සැකකරුවන් දෙදෙනෙකු නවාගමුවේදී අත්අඩංගුවට"
-    },
-    {
       "url_hash": "5dd3f250159c9b91",
       "url": "https://www.newswire.lk/2026/12/26/man-arrested-with-over-900-grams-of-heroin-and-ice-in-mulleriyawa",
       "title": "Man arrested with over 900 grams of heroin and Ice in Mulleriyawa",
@@ -11004,6 +10967,42 @@
       "source_name": "Lanka Business Online (Business)",
       "seen_at": "2027-01-02T11:31:16.714885+05:30",
       "card_headline": "මූල්‍ය වෙළෙඳපොළ විනිවිදභාවය ඉහළ නැංවීමට CBSL විසින් USD/LKR Spot Reference අනුපාතය හඳුන්වා දෙයි"
+    },
+    {
+      "url_hash": "d6997767caccf0fd",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGRtWEVIS2xuVzZWQk9FX2pXdWltdk44ZGpKVzl0MUc5SUtFVHRWd2RVNGEtS3VuTEVlcGJSUHFFRXJxZ0k3Skx6dVUtelFwenlCd0lLSHdOVENRci1JU09LclRWRXpveFBtY3dSMlVjd1YtbmlMallSTFkxZUpWQjZscGlZOHlDWER4UGw2ellVTTBsODhMbVFWdDF2QXBqYmVZVA",
+      "title": "Local Authority - Bope-Poddala Pradeshiya Sabha",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T11:46:16.800920+05:30"
+    },
+    {
+      "url_hash": "e38bc40f154eabb9",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RZkRnWWlhUVBIdXJFS29HN2lSQVNPMkl2VkQ5SUhUWlo4eFlIYTQ4emtsS2Q3a3RNdHlZZFpWdEhIb0Y2akdLSXI1dw",
+      "title": "Sri Lanka’s Sampath Ama D Amarasekaralage",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T11:46:16.812231+05:30"
+    },
+    {
+      "url_hash": "4dede3d6cf961793",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVEhQTTlSYWVjQlhoYTZSRkdzVldhSWVwZ0prcHFwRXlpZVhfRTJLYjJyaFNDYWp0M24zRm9sMzR0dXdKX1liN2ZSYXNnOXpuYWw1ZWc2QWZabzNoSl80cl9oeGdXUGItVC1kNVlOZ25XNUJkc3BPZUt5S2RtRUlqeGllTE9sYy1XNkF1aGxoRjZaRGprZUl0RF9reU5iUVBNdnpia2RIcWdkM2pkTDNCckFvUGkwUHFMU2dWcG5wNzUyUzFoODl3WkhJaw",
+      "title": "Sri Lanka showcases culinary heritage at Global Affairs Canada International Food Fair in Ottawa",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T11:46:16.823400+05:30"
+    },
+    {
+      "url_hash": "aa22badf1e2d0dbf",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcy1ybU5OWnNXVDlxYVBBaEpXemJlc28wWVJEQmQtMVc3a1NZQWpYN0ItTXRYeTAxTEFzbmlBZGNrNEx6YnQwSmxEbUw5LVVmY1VEa1hkS2NaQkoydXh0RWR5Rzh1MjBCaTlwQTEtQWxFa0JuazhRLVlxSTZHQVpyempCYXoyQmJVM29uNVVmY0VneGROcVdaMzdNZ2hROFQ2eGE5eVNjV2M3Qjd0LVhtTTZ2OU92blRVSGY1dVJNWmliWTZEcXE2NGNSejJhdW5mX3E3ZTd4cm1ybU5VWGxVS0kxNGI2QQ",
+      "title": "“It takes women five years to ask for help”: Sri Lanka’s experts call for a united front against gender-based violence",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T11:47:08.858412+05:30",
+      "card_headline": "ස්ත්‍රී හිංසනයට එරෙහි සටන: කාන්තාවන්ට පිහිට පැතීමට වසර පහක් ගතවන බව විශේෂඥයෝ කියති"
+    },
+    {
+      "url_hash": "ff633e446b9a334f",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtUlVvemRwM0xPQldtUVk4RF9Dd3pZM21RWEdsWDZiZ3BCU0h1dmlxRVNZNV9FQTJtY01LVDBEOXJRQ0kwTUs2d25IcXk1YzZRVmRnYURmR2NKTVhPTWxv",
+      "title": "Local Authorities Election 2025",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T11:47:10.698812+05:30"
     }
   ]
 }
