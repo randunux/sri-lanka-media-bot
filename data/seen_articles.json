@@ -1,38 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "5dd3f250159c9b91",
-      "url": "https://www.newswire.lk/2026/12/26/man-arrested-with-over-900-grams-of-heroin-and-ice-in-mulleriyawa",
-      "title": "Man arrested with over 900 grams of heroin and Ice in Mulleriyawa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T09:46:00.006934+05:30",
-      "card_headline": "මුල්ලේගාව වැටලීමෙන් හෙරොයින් සහ අයිස් ග්‍රෑම් 900කට අධික ප්‍රමාණයක් සමඟ 47 හැවිරිදි පුද්ගලයෙකු අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "d0dd15ab31d98467",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmNWSk05alF1blN0eEhmT0VKLVM0ZGZBY0h5YWwzQWphRjFOSWdkMHBDVWRpWDZOV1Y3cDhUYXYybHFpN2JPQzZCZEttVENyZW5PQW43R21VeFJqaE9ZTTVqZmRDamlfUUJsb3d0WVV1SWRvQlBVa3VUVWhLSkRPaEdR",
-      "title": "Kazakhstan-Sri Lanka Direct Flights launched",
-      "source_name": "Myanmar International TV",
-      "seen_at": "2026-12-26T09:46:15.619259+05:30",
-      "card_headline": "කසකස්තානය සහ ශ්‍රී ලංකාව අතර  ගුවන් ගමන් ආරම්භ කෙරේ"
-    },
-    {
-      "url_hash": "1bb83fc1c1544ffb",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jd1hwNzdMdEtHUVcySTdqX0VIWWtiaUlVZms0aHN0RmlUZFM1bkN0UlNZeHlVemFnNVoxOEF2NlhhWlNnYWJR",
-      "title": "Five spill gates of Senanayake Samudraya to be opened today",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T10:01:55.220778+05:30",
-      "card_headline": "ජල මට්ටම ඉහළ යාම නිසා සෙනරත් සමුද්‍රයේ වාන් දොරටු 5ක් අද විවෘත කෙරේ"
-    },
-    {
-      "url_hash": "c26001334dd1a9a3",
-      "url": "https://www.newswire.lk/2026/12/26/christmas-day-accidents-claim-two-lives-in-negombo-and-thalawa",
-      "title": "Christmas Day accidents claim two lives in Negombo and Thalawa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T10:03:24.138486+05:30",
-      "card_headline": "මීගමුව සහ තලාවේ මාරක අනතුරුවලින් පුද්ගලයින් දෙදෙනෙකු ජීවිතක්ෂයට"
-    },
-    {
       "url_hash": "5895ed93d26a360c",
       "url": "https://dailynews.lk/2026/12/26/local/1059336/india-remains-top-source-market-as-sri-lanka-surpasses-2-3-million-tourist-arrivals",
       "title": "India remains top source market as Sri Lanka surpasses 2.3 million tourist arrivals",
@@ -11003,6 +10971,34 @@
       "title": "Local Authorities Election 2025",
       "source_name": "Ada Derana",
       "seen_at": "2027-01-02T11:47:10.698812+05:30"
+    },
+    {
+      "url_hash": "d442c78e23cdb137",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1lnQWNHam45cEdKUkxiUDQ4YkVxMmVKVVBOVGw5c01BMFFWYjg0VFotNWdxaHgyTmVvRU42NDhvNnJTRW9KNm9ac0VpRWZwU1VabmtMZ1Q0MzQ2XzNYMTBySU5kVnpNUU1rR1I5U1E0TVJCaE11S0hUWlFMc2ZtbXhXVERCV29NTE1ZaWZpbzd6NUtHNkVxZkZIUVh2QQ",
+      "title": "District Results - Badulla",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T12:00:42.986029+05:30"
+    },
+    {
+      "url_hash": "25f8e73e00d37cae",
+      "url": "https://www.newswire.lk/2027/01/02/sri-lanka-expo-2027-to-attract-750-exhibitors-1500-international-participants",
+      "title": "Sri Lanka Expo 2027 to attract 750 exhibitors, 1,500 international participants",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T12:00:43.003290+05:30"
+    },
+    {
+      "url_hash": "587d8c9d9d48a7bd",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "source_name": "BBC World News",
+      "seen_at": "2027-01-02T12:00:43.020455+05:30"
+    },
+    {
+      "url_hash": "5b2f3d46610fbdd1",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkFuOGJiVmFMc3JoRnhDN2dmTXluNG10S3lYajBQRVZfLXlud3RiUkhlbVVnaEFxS3lJRGFvbTlVX2tRMlQwZGszZkVqYVNXME9BUnJpTF9FcGJGY2NEVG4ySG9BWU9wcGk1c3RwdG1zekRpSm52MGxyb0VNdmpESkdza0hsdE9kTmlzdmluMU5uU0ZVZWhxbV9vUmd4c3N2d1FVMjNCRWctUS1jTThRQW5Uak16QWRYeUFV",
+      "title": "US attacks on Iran curtail SriLankan Airlines’ West Asian operations",
+      "source_name": "The Sunday Times, Sri Lanka",
+      "seen_at": "2027-01-02T12:00:44.755979+05:30"
     }
   ]
 }
