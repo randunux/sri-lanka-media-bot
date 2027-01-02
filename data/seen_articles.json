@@ -1,91 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "8ee6eb949d2c8413",
-      "url": "https://hiru.lk/Dzh9XX",
-      "title": "වසරේ මේ දක්වා මෙරටට පැමිණි සංචාරකයින් සංඛ්‍යාව ලක්ෂ 23 ඉක්මවයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.602600+05:30"
-    },
-    {
-      "url_hash": "91c7bb2f1aee11ff",
-      "url": "https://hiru.lk/YGP1nT",
-      "title": "රුසියානු ගෑස්වලට යුරෝපයේ දොර වැසෙද්දී අමෙරිකාවට නව අවස්ථාවක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.645670+05:30"
-    },
-    {
-      "url_hash": "ee2da6858b4f9bb6",
-      "url": "https://hiru.lk/WNp10r",
-      "title": "විභාගයට පෙනී සිටීමට සිසුවියන්ගේ ඇහිපිහාටු කැපූ චීනයේ විභාග නිලධාරීන්ට දැඩි විරෝධයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.689202+05:30"
-    },
-    {
-      "url_hash": "0e1b6d81be78ee2f",
-      "url": "https://hiru.lk/wqD7aP",
-      "title": "මහවැලි ද්‍රෝණියේ කින්නියා, මුතූර්, සේරුවිල, වැලිකන්ද, ලංකාපුර, තමන්කඩුව, දිඹුලාගල, ගල්ලෑල්ල ප්‍රදේශය සහ සෝමාවතී මාර්ග පහත් බිම්වලට ඉදිරි පැය 48 තුළ සුළු ගංවතුර අවදානමක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.732176+05:30"
-    },
-    {
-      "url_hash": "bfe88f62b6647d89",
-      "url": "https://hiru.lk/6TTqgS",
-      "title": "මව්කුස සම්පූර්ණයෙන් අඳුරු නැහැ - සඳ එළියට සමාන ආලෝකයක් පවතින බව නව පර්යේෂණයකින් හෙළිවෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.775551+05:30"
-    },
-    {
-      "url_hash": "522612d57e7d3921",
-      "url": "https://hiru.lk/NQ75Vf",
-      "title": "ඊජිප්තුවේ තෙමහල් ගොඩනැගිල්ලක් කඩා වැටී දෙදෙනෙකු මරුට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.818686+05:30"
-    },
-    {
-      "url_hash": "476aeda0c0530e08",
-      "url": "https://hiru.lk/Q82cLQ",
-      "title": "ජපානයෙන් වාර්තාගත ආරක්ෂක අයවැයක් - අමෙරිකානු ඩොලර් බිලියන 82.8ක් වෙන් කෙරේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.861953+05:30"
-    },
-    {
-      "url_hash": "0ff0c4f872af1008",
-      "url": "https://hiru.lk/pAG5G8",
-      "title": "අමෙරිකාවට 'බෝම්බ සුළි කුණාටු' අවදානමක් : ගංවතුර ගැනත් අනතුරු ඇඟවීම්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.905062+05:30"
-    },
-    {
-      "url_hash": "34b6d039a4e9f073",
-      "url": "https://hiru.lk/4Jk11y",
-      "title": "දේශසීමා ඉක්මවා යන කලාවට ඇගයීමක්: අමාත්‍ය හිනිදුම සුනිල් සෙනෙවි ශ්‍රී ලංකා - ජපාන කලා ප්‍රදර්ශනය නැරඹීමට එක්වෙයි!",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T03:01:17.948178+05:30"
-    },
-    {
-      "url_hash": "a6418bcc168f84bf",
-      "url": "https://www.newswire.lk/2026/12/25/minor-flood-alert-issued-for-low-lying-areas-along-mahaweli-river",
-      "title": "Minor flood alert issued for low-lying areas along Mahaweli River",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T03:02:03.354240+05:30",
-      "card_headline": "මහවැලි ගඟ ආශ්‍රිත පහත්බිම්වලට සුළු ගංවතුර අවදානමක්: ප්‍රාදේශීය කොට්ඨාස 7කට අනතුරු ඇඟවීමක්"
-    },
-    {
-      "url_hash": "00c1667bd22bbe8c",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYWZZaDA1YzJHUHlHRWVmTG1sbUxSaXhlY1Z3SnJsaXdQNS1qSmk5b0RTYWh1MjRhV1lRRHhJWldLS2szdktKOHI0OGpxWER4V3lSVmJ1NUlCM2pOZmRKd19VVm12UTRRR1RDUnZxZkxrem95YmtXNHc5RUlHd3BGZE55VzF1VE9wUkdDVXdBTmFSdHFrd1BINlMtTElTbzJyUXg0S1VjR3k2YUFUcFZfenB2Q2lCMFHSAbwBQVVfeXFMTV9wUXkwRDZxaldkN2tReTJQYk1UMGx0OXVSWGt5N1I3NTk2X1h1Vlg0RWFaNzVqSHluaDFLV2tXQ1c5RElzMlB6UUowOWExeGk1R2tvOTI4NWU0ODFLUEc2NXNQcC0wd3I3X0NBVEFzTEZDLTdnTXZkcWc4MHlNd0pvWDRVR1dxeEpnQk16aGZ5cjJKUU9zMVhGNGdYNVZOVWhqbHpXdExwZWx1WE1ERFMzQUdvMzFjTFNOU0w",
-      "title": "Sri Lanka’s traditional salt pot, made from coconut shell, could reduce microplastics",
-      "source_name": "Scroll.in",
-      "seen_at": "2026-12-26T04:01:17.423119+05:30"
-    },
-    {
-      "url_hash": "a890cb1e03b48b0b",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeU1XdXlTMHRIMVdickhrZDN0cnVOSnAxd3dmZ050R2ZIaGViRjRoVmkxX3dmaFYxUXlaTDlOVDYyWFNncWVPeTNvSTVrc3l2MFY5bFd6bi1MaXotN05RcEpuSVNOTXMtQVkxVEM5QWRtY0Y3SjBQNkVGQ21BNXN3cEtjYmRZV3A4VFpMTDZtaXlrZzJV0gGaAUFVX3lxTE9jNnY2a19PcXlTMmM3NG84Z0FuM29vVEkxWGxEUUJLVU4tdzZzUTJZZ1FKWW1ZbkVkbk5jYW9mVlJUNTYtOXdjX3ZiSlN0aHJDcGY3RkZMeEpVTTJXREhGcFB4TUhiNEhqX29kN1h6cWpoTktTY0YxSW5uV3JnXzlWNXp2X3YtelhuMGdwYWIyTjI3ZnF6dEFlbGc",
-      "title": "Indonesia, Sri Lanka seek stronger museum cooperation",
-      "source_name": "ANTARA News",
-      "seen_at": "2026-12-26T04:01:17.435814+05:30"
-    },
-    {
       "url_hash": "cd94bb34932f66a0",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMU9wT2FObHpqN2FaZGhzLVAzX0VoVE5xTVloVG9nWU1HU2V2alpya2JIc2luRVAtMHlxbkFsMnJFVjRBeWtqa3V3TlZWRkhMd0cySjU4YXpEdXlYRFZ2Ylo3XzI0MnRmdkV4WTV0enFMS05mNlpSTlZaOVBra1ZGNUp6WEFaNFJmQTJZekpIMHAzeWxNNGMzdFBVaw",
       "title": "India and Sri Lanka call for mutually beneficial economic partnership",
@@ -10995,6 +10910,98 @@
       "title": "Shared heritage connects nations",
       "source_name": "China Daily",
       "seen_at": "2027-01-02T05:00:40.540546+05:30"
+    },
+    {
+      "url_hash": "7278f8f425568a4b",
+      "url": "http://island.lk/double-gold-for-john-keells-consumer-foods-sector-at-tags-awards-2026",
+      "title": "Double Gold for John Keells Consumer Foods Sector at TAGS Awards 2026",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T06:00:43.933050+05:30"
+    },
+    {
+      "url_hash": "b664614c96602d48",
+      "url": "http://island.lk/kottu-after-darksoup-in-the-hills",
+      "title": "‘Kottu after dark,soup in the hills’",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T06:00:43.950211+05:30"
+    },
+    {
+      "url_hash": "390bad1d6b4a2455",
+      "url": "http://island.lk/maliban-brings-global-rugby-expertise-to-develop-sri-lankas-next-generation-of-referees",
+      "title": "Maliban brings global rugby expertise to develop Sri Lanka’s next generation of referees",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T06:00:43.967330+05:30"
+    },
+    {
+      "url_hash": "8b3b9f1a4f0ef512",
+      "url": "http://island.lk/fems-wins-sustainable-brand-of-the-year-gold-for-the-fourth-consecutive-year-at-slim-brand-excellence-2026",
+      "title": "Fems wins Sustainable Brand of the Year Gold for the fourth consecutive year at SLIM Brand Excellence 2026",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T06:00:43.984663+05:30"
+    },
+    {
+      "url_hash": "571dfe40a951f89a",
+      "url": "https://dailynews.lk/2027/01/02/local/1060587/central-bank-cracks-down-on-unauthorised-financial-entities",
+      "title": "Central Bank cracks down on unauthorised financial entities",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T06:01:38.906546+05:30",
+      "card_headline": "අනවසර මූල්‍ය ආයතන 20ක අධ්‍යක්ෂවරුන්ගේ ගමන් බලපත්‍ර අධිකරණ නියෝගයෙන් අත්හිටුවයි"
+    },
+    {
+      "url_hash": "1ff01cd911776dc1",
+      "url": "https://economynext.com/sri-lanka-central-bank-introduces-new-dollar-exchange-rate-benchmark-294435",
+      "title": "Sri Lanka central bank introduces new dollar exchange rate benchmark",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2027-01-02T06:01:49.859646+05:30",
+      "card_headline": "මහ බැංකුවෙන් නව ඩොලර් විනිමය අනුපාතයක්: USD/LKR Spot යොමු අගය දිනපතා වෙබ් අඩවියට"
+    },
+    {
+      "url_hash": "7286c2818e363d5b",
+      "url": "https://dailynews.lk/2027/01/02/breaking-news/1060599/sri-lanka-cricket-act-to-be-amended",
+      "title": "Sri Lanka Cricket Act to be amended",
+      "source_name": "Daily News (Local)",
+      "seen_at": "2027-01-02T06:02:03.157381+05:30",
+      "card_headline": "ශ්‍රී ලංකා ක්‍රිකට් පනත සංශෝධනය කිරීම සඳහා නව ගැසට් පත්‍රයක් නිකුත් කෙරේ"
+    },
+    {
+      "url_hash": "8e1ae7c8a87e721c",
+      "url": "https://www.newswire.lk/2027/01/01/sri-lankas-new-personal-data-protection-rules-come-into-effect-from-january-1",
+      "title": "Sri Lanka’s new personal data protection rules come into effect from January 1",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T06:02:14.713375+05:30",
+      "card_headline": "පෞද්ගලික දත්ත ආරක්ෂණ පනත ක්‍රියාත්මකයි: PDPA නීතිරීති බැංකු සහ ආයතන වෙත දැඩි කෙරේ"
+    },
+    {
+      "url_hash": "e722399b5421f667",
+      "url": "http://island.lk/firearm-licence-renewal-deadline-extended-to-january-31",
+      "title": "Firearm licence renewal deadline extended to January 31",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T06:02:25.551834+05:30",
+      "card_headline": "ගිනි අවි බලපත්‍ර අලුත් කිරීමේ කාලය ජනවාරි 31 දක්වා දීර්ඝ කෙරේ"
+    },
+    {
+      "url_hash": "667d678cb8ad86a4",
+      "url": "http://island.lk/sltda-unveils-13-point-governance-plan-to-formalize-sri-lankas-tourism-industry",
+      "title": "SLTDA unveils 13-point governance plan to formalize Sri Lanka’s tourism industry",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T06:02:36.521939+05:30",
+      "card_headline": "සංචාරක ක්ෂේත්‍රය නියාමනය කිරීමට SLTDA වෙතින් නව පියවරක්"
+    },
+    {
+      "url_hash": "f8792233d863726a",
+      "url": "http://island.lk/external-sector-performance-summary-november-2026",
+      "title": "External sector performance summary November 2026",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T06:02:47.291740+05:30",
+      "card_headline": "ප්‍රති අපනයන හා සංචාරක වර්ධනය: නොවැම්බර් මාසයේ බාහිර ණය ගනුදෙනු හිඟය US$ මිලියන 138ක් දක්වා ඉහළට"
+    },
+    {
+      "url_hash": "de62bcbe2b8a689b",
+      "url": "http://island.lk/peace-council-urges-action-on-reconciliation",
+      "title": "Peace Council urges action on reconciliation",
+      "source_name": "The Island (Local)",
+      "seen_at": "2027-01-02T06:02:57.914022+05:30",
+      "card_headline": "ජාතික සංහිඳියාව වෙනුවෙන් ඉඩම් සහ ආගමික ගැටලු විසඳීමට රජයට ජාතික සාම මණ්ඩලයෙන් බලපෑම්"
     }
   ]
 }
