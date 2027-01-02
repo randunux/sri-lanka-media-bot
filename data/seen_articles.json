@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "2549847b5162c8b6",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZm9PVWNrVnc2d1RGQ3pjR0szSGxnSk4tbUprVjFJM3FfVV9EQXJWb3hMVk95dGY5cmNBN1lOMHEtdlMwZ08zTUpkWnVMLW5VeEh2ek5FUGFOeXM1U2dPQ1hWX0lpZWFVNWVSbS1vLWllLUUtWk82WU9ickMyN3g3TVZwWHB3alRMdXhjdWx2dl9hWkQ0OGZuVG1YSDNxZzIySER5LTRB",
-      "title": "City of Dreams Sri Lanka sets stage for spectacular New Year’s Eve",
-      "source_name": "Daily FT",
-      "seen_at": "2026-12-26T08:30:52.087383+05:30"
-    },
-    {
-      "url_hash": "506d445d7647c1ad",
-      "url": "https://hiru.lk/LzAk30",
-      "title": "ගම්බිම් බලා ගිය ජනතාවට කොළඹ එන්න අද සිට විශේෂ බස් සහ දුම්රිය සේවා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T08:31:04.318138+05:30",
-      "card_headline": "ගම්බිම් ගිය ජනතාවට කොළඹ ඒම සඳහා විශේෂ බස් සහ දුම්රිය සේවා අද සිට ක්‍රියාත්මකයි"
-    },
-    {
       "url_hash": "e3f124cd4ce59984",
       "url": "https://hiru.lk/ht67J7",
       "title": "නත්තලට පෙර දින හවායි මුහුදෙන් දුර්ලභ සුදු තල්මසෙකු හමුවෙයි",
@@ -11001,6 +10986,21 @@
       "title": "SriLankan Airlines cancels all Middle East flights amid escalating regional tensions",
       "source_name": "Ada Derana",
       "seen_at": "2027-01-02T10:45:48.112367+05:30"
+    },
+    {
+      "url_hash": "9657e32592a62edb",
+      "url": "https://hiru.lk/31SbWs",
+      "title": "එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලය හදිසියේ කැඳවන්නැයි ඉරානයෙන් ඉල්ලීමක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T11:04:41.005770+05:30"
+    },
+    {
+      "url_hash": "bc8928ec14319d49",
+      "url": "https://www.newswire.lk/2027/01/02/sri-lanka-customs-records-historic-rs-2-8t-revenue-collection-in-2026",
+      "title": "Sri Lanka Customs records historic Rs. 2.8T revenue collection in 2026",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T11:04:59.251074+05:30",
+      "card_headline": "ඉතිහාසයේ වැඩිම ආදායම වාර්තා කරමින් රුපියල් ට්‍රිලියන 2.8ක බදු අයකරගත් බව ශ්‍රී ලංකා රේගුව කියයි"
     }
   ]
 }
