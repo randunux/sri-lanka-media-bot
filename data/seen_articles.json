@@ -1,127 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "fe12a025b59b8d9b",
-      "url": "https://hiru.lk/5x5zkP",
-      "title": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ ඉහළ තනතුරු රැසක වෙනස්කම් සිදු කිරීමට පරිවර්තන කමිටුවේ අවධානය",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T14:47:03.043335+05:30",
-      "card_headline": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ ඉහළ තනතුරු රැසක් වෙනස් කිරීමට පරිවර්තන කමිටුව සැරසෙයි"
-    },
-    {
-      "url_hash": "3479406163f48155",
-      "url": "https://hiru.lk/GkQ2hG",
-      "title": "බ්‍රසීලයේ වැඩිහිටි නිවාසයක ගින්නකින් 14 දෙනෙකු ජීවිතක්ෂයට – දින හතක ශෝක කාලයක්",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T15:00:55.701998+05:30"
-    },
-    {
-      "url_hash": "c8e1c58e50b5e904",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTi12UDl0NVJFVWxVbldvYXo3cEhBeFFhSEtVcTRFNHZQS09LaHJ1cV9nZ2NFVlFuYVRPN0ZEbzNPZks4RjdtTTlmWGxaTjJJWlVUYkJmYzJhUno4dTRDUHdFc09OMUdrLXJwTjNubWtWWkNTVV93Sm1aTy0zZ2Z1VXk4d1dKVzExd0RFRS15X2NHVW9OOUkxcVZrN0pQdDdG",
-      "title": "Sri Lanka and Rwanda sign two Memoranda of Understanding",
-      "source_name": "Sri Lanka Mirror",
-      "seen_at": "2026-12-26T15:01:28.476476+05:30",
-      "card_headline": "ශ්‍රී ලංකාව සහ Rwanda අතර අවබෝධතා ගිවිසුම් දෙකකට අත්සන් තැබෙයි"
-    },
-    {
-      "url_hash": "8246e070bca9a6c1",
-      "url": "https://hiru.lk/g2jxBF",
-      "title": "උඩුහාවරදී බස් රථයක් පෙරළෙයි – මගීන්ගේ ජීවිත අනූනවයෙන් බේරෙයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T15:02:24.019249+05:30",
-      "card_headline": "උඩුහාවරදී මගීන් රැගත් බස් රථයක් පෙරළෙයි: පිරිසකගේ ජීවිත අනූනවයෙන් බේරෙයි"
-    },
-    {
-      "url_hash": "30c03b7fed333457",
-      "url": "https://www.newswire.lk/2026/12/26/mano-ganesan-says-sri-lanka-india-bridge-will-be-built-one-day",
-      "title": "Mano Ganesan says Sri Lanka-India bridge will be built one day",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T15:15:55.834100+05:30"
-    },
-    {
-      "url_hash": "30bf4ebb6b1a4701",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Xb3RYWU9Sd1h6dlJKSUk2b2l5TFp6RjVMY241WmIwVTJ4aEhtNl9sbUtxdHFLWE5WaFNPUHFNeFpiTWEtM1Aw",
-      "title": "Ousted PM Sheikh Hasina plans to return to Bangladeshi on Monday despite risks",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T15:15:55.851323+05:30"
-    },
-    {
-      "url_hash": "7925a6a2801cb941",
-      "url": "https://hiru.lk/8XhCq4",
-      "title": "දිවයිනේ ප්‍රදේශ කිහිපයකට අද ප.ව. 2.00න් පසු ගිගුරුම් සහිත වැසි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T15:15:55.868247+05:30"
-    },
-    {
-      "url_hash": "d3cf64139de653ba",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0WW8zLVBDWkZWTlQyMkViTmFFNDAwNnJ2d3BQYkFrM0lzYlpIQ2ZvbHlDbnZBVmpFNDRBMGpHeUc3SmVqWF9v",
-      "title": "Three-year-old girl dies in van and three-wheeler collision in Thalathuoya",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T15:16:53.457027+05:30",
-      "card_headline": "තලතුඔයේදී වෑන් රථයක් සහ ත්‍රිරෝද රථයක් ගැටී තුන් හැවිරිදි දැරියක් ජීවිතක්ෂයට"
-    },
-    {
-      "url_hash": "a264bcd755ebf818",
-      "url": "https://hiru.lk/HV96Kx",
-      "title": "මන්ත්‍රී කවුසලියා නරේන්ද්‍රන් ජනවාරි 05 වරප්‍රසාද කමිටුවට කැඳවයි",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T15:17:22.588741+05:30",
-      "card_headline": "මන්ත්‍රී කවුසලියා නරේන්ද්‍රන් පාර්ලිමේන්තු වරප්‍රසාද කමිටුව හමුවට ජනවාරි 05 වනදා කැඳවයි"
-    },
-    {
-      "url_hash": "e2bebadc7c0dbffc",
-      "url": "https://hiru.lk/T51QjA",
-      "title": "නත්තල් සීතලට සූර් වෙලා..බීමත්ව රිය පැදවූ 278ක් පොලිස් දැලේ",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T15:31:36.971113+05:30",
-      "card_headline": "නත්තල් උත්සව සමයේ බීමත්ව රිය පැදවූ රියදුරන් 278ක් පොලිස් අත්අඩංගුවට"
-    },
-    {
-      "url_hash": "4eedeea362e42021",
-      "url": "https://www.newswire.lk/2026/12/26/5-teams-secure-olympic-cricket-berths-sri-lanka-faces-qualifier",
-      "title": "5 teams secure Olympic cricket berths, Sri Lanka faces qualifier",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T15:45:58.428391+05:30"
-    },
-    {
-      "url_hash": "52e8020d21b5175f",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXBZMTNzMVh5a01DanJwbE84bnY0QmJYR1RRWWxNNVFockwzN3ZSUkRwTlV2VEFvVlR3RlpDV3hiSUMtdmEzZFllbC1qY3Rqc0c2a00ycVNfb1lUTWNuVnk1UG15ZDQ5Ymw2SjRvSk5FcEtnRktmZGx1eUQ1NzVWN1BHdnRFcGFCdWk0MEVlbGFnRlRaVGVyd3Y2NWh4UHhRczVyS1dwSUx0bE02VmhpbklNeFFJck9qa1FTQ2tzQWh5UnRkZUN5U0xxNmtMUQ",
-      "title": "Sri Lanka’s Raiqa and Nicola shine at world youth leadership summit in Malaysia",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-26T15:45:58.444256+05:30"
-    },
-    {
-      "url_hash": "c57325554b284dd5",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11MlhKMUtqa3dLV2RmQWhxQy1BRjhxbTFzSzdXOEtzV1ZGLUc4bDN1TWRNVHFwVXg2VTVkSEJxSlcwelItQlNaR0pIR1ZiNHVzM0J2cDVn",
-      "title": "Editorial",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-26T15:45:58.459482+05:30"
-    },
-    {
-      "url_hash": "47764a81bbda52b5",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbWRpQ3VxbVlxU0g4MnE4ZWZ6eDBxXzVCSkVnS1lJZ3h2SV92d3dvSGpVY291STlBWHFXSUVaZnhvMVB4ajNHX1BUMkNXNDItbjRwemlOQUtUR1dTeFk4Qmk3T25HM2N3VDVjZk4weThpNndNZ3NUaXdDdFNpYTNwcU9iZ0lQUGVzWGpMdzJybVdOckR3REhkS0NfNGpqQzJMcnZUVUdkT3J4R09BSW1UUzZDS1FUWTNSVk1Lemx3",
-      "title": "What are we eating? Consumer Affairs Authority’s alarming revelations",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-26T15:46:27.247610+05:30",
-      "card_headline": "වෙළෙඳපොළේ ආහාරවල ප්‍රමිතිය ගැන පාරිභෝගික කටයුතු අධිකාරියෙන් බරපතළ හෙළිදරව්වක්"
-    },
-    {
-      "url_hash": "3dcbd4f3e5ea0442",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOVZTLXNIcGhLdFNraTBSSEs3dmZ1RFRkNEktOU52bXJyQzZwTkFVYllnTnZQdDdjQXNQazJjUk1MN1IwNWk2UDZoNEtMMEV3VGNiMWpSd0J0SmdxbGd2UEtFcTlmTkN5Ymg5TnBDZjBxZWhwLTFtY2FmVjdpZWd0aEdwQWoxbF9CV0xfeF9nN2pPaXNtQVA2Smt2US0tclRwaUJLRVdVU1JRcTJ6SGVRajZVSW81THZhTXpYVWFVX0oxdzJR",
-      "title": "RTIC to hold crisis meeting on Monday over standoff with Media Ministry sec.",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-26T15:46:46.959532+05:30",
-      "card_headline": "මාධ්‍ය අමාත්‍යාංශ ලේකම් සමඟ මතභේදීය තත්ත්වයක්: RTIC හදිසි රැස්වීමක් සඳුදා කැඳවයි"
-    },
-    {
-      "url_hash": "092ed143ee38517a",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2ZKaG10V0J5bFdKSWxwVzlHQ2t5M3VKVHRZc05KWGRFRTl4THgxYjFWSXVadlF3NkpmSnRUQXprSUFkVWEwZXI4cDd1TmdaV1NJN0Z2RmxTM05GWk1mSnNEV3BncU1fOFJPbFhsV2hzRUxkM3JqcHZYTy1NQk5wN0c0amNjRkl5OS1BcEtWRVNLbFdQNVJseFM1VkZ0Uk9NVzhJX1BNU2RQTVRzb0ZfdENLZlJTNlJYMHd0VTBDQ0huUlhEQ1M1SkxabWpnUHFm",
-      "title": "From investments to defence, Indian report notes qualitative shift in ties with Lanka",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-26T15:47:55.088057+05:30",
-      "card_headline": "ආයෝජන සහ ආරක්ෂක ක්ෂේත්‍රවල ඉන්දු-ලංකා සබඳතාවල ප්‍රබල ගුණාත්මක වෙනසක් ඇති බව ඉන්දීය වාර්තාවක් කියයි"
-    },
-    {
       "url_hash": "5f9b014054bcb1ff",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
       "title": "Bruce Willis' wife calls for US dementia registry",
@@ -10991,6 +10870,122 @@
       "source_name": "EconomyNext (Business)",
       "seen_at": "2027-01-02T20:19:37.151554+05:30",
       "card_headline": "වාහන මිල ඉහළ නැංවීමට ඉඩක් නෑ: නියෝජ්‍ය මුදල් ඇමති අනිල් ජයන්ත කියයි"
+    },
+    {
+      "url_hash": "ac5b541f6a8e17ec",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mWC1oRE5XenptcHcwSUp6X1R4c1pxa3RPRjZHU0pNY3Fyc0pDY2pINkl4Q0NmOVRndndVS2hMNFhNYWUtblUw",
+      "title": "Eight killed and 68 injured in Iranian city of Mashhad, state media reports",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T20:30:49.425497+05:30"
+    },
+    {
+      "url_hash": "d049bf5a150746eb",
+      "url": "https://www.newswire.lk/2027/01/02/middle-east-crisis-important-notice-for-sri-lankans",
+      "title": "Middle East crisis: Important notice for Sri Lankans",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:30:49.440628+05:30"
+    },
+    {
+      "url_hash": "c6e20edac2000dbe",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1mcUhsZXJNbUpxcW8zNEZxUnkyUFYxY0lYanRaaGFFVERJb0hkd1lPNmFWUlNySTZfOTk2TjVVZnFIT0txcGVn",
+      "title": "China pledges continued support for Sri Lanka’s sovereignty and sustainable development",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T20:30:49.455893+05:30"
+    },
+    {
+      "url_hash": "315497d114a71075",
+      "url": "https://hiru.lk/nLt3Sr",
+      "title": "“තමාට එරෙහි දෝෂාභියෝගය ඉරාන පාලන තන්ත්‍රයට බලාපොරොත්තුවක්” - ඉරානයේ රසායනික හා ජීව විද්‍යාත්මක තර්ජන ගැන ට්‍රම්ප්ගෙන් හෙළිදරව්වක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:30:49.471317+05:30"
+    },
+    {
+      "url_hash": "5573257e7067eb28",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qZXVzOXJhZm15R1laUGpXeGZ0WHN2Qm16MTRiMHYwVC1QdDJDdERHaVNlR0QtbWxZQ2Z6aUJQeW9XV1B1ak5r",
+      "title": "UAE says detected 'missile threat' targeting its territory",
+      "source_name": "Ada Derana",
+      "seen_at": "2027-01-02T20:30:49.486181+05:30"
+    },
+    {
+      "url_hash": "c9e56400f75607d8",
+      "url": "https://hiru.lk/7d8Z9v",
+      "title": "කොහුවල වෙඩි තැබීමකින් සංවිධානාත්මක අපරාධකරුවෙකු බවට සැක කෙරෙන පුද්ගලයෙකුගේ සීයා ජීවිතක්ෂයට",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:30:49.500719+05:30"
+    },
+    {
+      "url_hash": "96a0652ad16d62db",
+      "url": "https://www.newswire.lk/2027/01/02/buying-a-vehicle-government-clarifies-impact-of-new-10-tax",
+      "title": "Buying a vehicle? Government clarifies impact of new 10% tax",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:30:49.515614+05:30"
+    },
+    {
+      "url_hash": "fc9914a9314e50e4",
+      "url": "https://hiru.lk/Tn2KH0",
+      "title": "දෝහාහි විශේෂ අවශ්‍යතා සහිත සිසුන්ගේ පාසලකට ඉරානයෙන් ඩ්‍රෝන ප්‍රහාරයක් : කටාර් රාජ්‍යයෙන් දැඩි විරෝධයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:30:49.532173+05:30"
+    },
+    {
+      "url_hash": "4f6b85f94d51e482",
+      "url": "https://www.newswire.lk/2027/01/02/5-tests-away-from-100-dhammika-prasad-urges-fair-call-on-chandimal",
+      "title": "5 Tests away from 100: Dhammika Prasad urges fair call on Chandimal",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:30:49.547368+05:30"
+    },
+    {
+      "url_hash": "6f489ad3477d0246",
+      "url": "https://hiru.lk/Z9hNcB",
+      "title": "පලා ගිය යතුරුපැදිකරුවෙකු හඹා ගිය පොලිස් නිලධාරීන් දෙදෙනා මෝටර් රථයක ගැටෙයි - පිස්තෝලයත් අතුරුදන්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:30:49.562638+05:30"
+    },
+    {
+      "url_hash": "1a51e1fab9da4965",
+      "url": "https://hiru.lk/YS6nvV",
+      "title": "ඕමාන බොක්කේදී තෙල් ප්‍රවාහන නෞකාවකට ප්‍රහාරයක්",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T20:30:49.577549+05:30"
+    },
+    {
+      "url_hash": "ffad3af28570074d",
+      "url": "https://www.newswire.lk/2027/01/02/democrats-move-to-impeach-trump-over-iran-and-cuba-strikes",
+      "title": "Democrats move to impeach Trump over Iran and Cuba strikes",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:30:49.592656+05:30"
+    },
+    {
+      "url_hash": "7da6558584475e89",
+      "url": "https://economynext.com/srilankan-cancels-flight-to-middle-east-after-iran-retaliation-294446",
+      "title": "SriLankan cancels flight to Middle East after Iran retaliation",
+      "source_name": "EconomyNext (Business)",
+      "seen_at": "2027-01-02T20:31:08.609554+05:30",
+      "card_headline": "මැදපෙරදිග අර්බුදය හමුවේ SriLankan Airlines සියලු ගමන් වාර අවලංගු කරයි"
+    },
+    {
+      "url_hash": "c9135bc17d6d72cb",
+      "url": "https://www.newswire.lk/2027/01/02/sri-lanka-mentioned-in-newly-declassified-us-intelligence-report-on-iran",
+      "title": "Sri Lanka mentioned in newly declassified US intelligence report on Iran",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:35:36.408380+05:30",
+      "card_headline": "ඇමෙරිකානු බුද්ධි වාර්තාවකින් ඉරාන මෙහෙයුම් ඉලක්කයක් ලෙස ශ්‍රී ලංකාව නම් කෙරේ"
+    },
+    {
+      "url_hash": "ea97f78c97089737",
+      "url": "https://www.newswire.lk/2027/01/02/rda-begins-road-projects-worth-rs-4-66b-across-the-country",
+      "title": "RDA begins road projects worth Rs. 4.66B across the country",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:43:12.191469+05:30",
+      "card_headline": "දිවයින පුරා මාර්ග ව්‍යාපෘති 64ක් RDA මගින් රුපියල් බිලියන 4.66කින් ඇරඹෙයි"
+    },
+    {
+      "url_hash": "35ebf589a6388187",
+      "url": "https://www.newswire.lk/2027/01/02/npps-k-chandrasena-appointed-as-new-mayor-of-kaduwela",
+      "title": "NPP’s K. Chandrasena appointed as new Mayor of Kaduwela",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T20:44:13.104663+05:30",
+      "card_headline": "කඩුවෙල නගර සභාවේ නව නගරාධිපති ලෙස NPP හි කේ. චන්ද්‍රසේන පත් කෙරේ"
     }
   ]
 }
