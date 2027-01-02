@@ -1,66 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "287852416b7a3ee9",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZQlpaSE13aVZNbFFncFNrSmhuNnlpZWpLdmYzVjAwWjVWNjgtSTVqR3pzZk02RGNPdXVFQmYwX3YtcGJzYld3",
-      "title": "J.K. Rowling praises new Harry Potter series and its cast",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T10:45:54.690358+05:30"
-    },
-    {
-      "url_hash": "277538f872d20996",
-      "url": "https://hiru.lk/1XCPvm",
-      "title": "මහ මුහුද මැද ජීවිතය ඉල්ලා සටන් කළ වන අලියෙකු නාවික හමුදාව බේරා ගනී",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T10:46:32.990610+05:30"
-    },
-    {
-      "url_hash": "291b9003a3031809",
-      "url": "https://www.newswire.lk/2026/12/26/mp-kowsalya-narenthiran-postpones-appearance-before-ethics-committee-for-second-time",
-      "title": "MP Kowsalya Narenthiran postpones appearance before ethics committee for second time",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T10:48:05.146797+05:30",
-      "card_headline": "වරප්‍රසාද කමිටුව හමුවේ පෙනී සිටීම මන්ත්‍රීනි කෞෂල්‍යා නරේන්ද්‍රන් දෙවැනි වරටත් කල් දමයි"
-    },
-    {
-      "url_hash": "27a833b4fc63f05e",
-      "url": "https://hiru.lk/m5VNND",
-      "title": "කන්තලේ ගවයන්ට වෙඩි තබා මස් පිණිස රැගෙන යන බවට ගව පාලකයින්ගෙන් චෝදනා",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T10:48:17.543028+05:30",
-      "card_headline": "කන්තලේ ගවයන්ට වෙඩි තබා මස් පිණිස රැගෙන යන බවට ගව පාලකයින්ගෙන් චෝදනා"
-    },
-    {
-      "url_hash": "5f18bbb354f80bba",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaG5NRG92eDQwcTNWMDJKUWNWT29MNlltRElTdEJpeV9PZ2ZpVS04X0NuZ09uVUZCYkVicTk4Z3c0YlA3aG1SWWxSOGJOR200ZHpHNHpTcUZZZ2k1TEpxaExRcEZKUkFZVW1reXVjWXFaTEF5MHlfTkhuYXliSnEwYlhNUExnaWp0a3hoaTJFZjY5allnbDdwdVJsSC1UaTBudUdlc2gzcHc5NzVKMmJVS2dB",
-      "title": "Sri Lanka seeks easier access to India’s $800 million untapped export opportunity",
-      "source_name": "Maritime Gateway",
-      "seen_at": "2026-12-26T11:06:41.932892+05:30"
-    },
-    {
-      "url_hash": "6422a1e5e01d1e63",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSVE4UnRhV05laFA1V3dEanVMZnp1M0dITmhLLXRRZlFlYjkxY2tBTDQ4NGQ5eE9PMTV1a2drSVIycmVkNFJzZXdvLVVwM2thbTZKSU1yMUR4THJxelE3dW5mUE1EbV9JbGVadE9CVV9QdGlxVDNPZFVpbXd6aFJVcmNPN1ptMzY4TGZkazg1T1V4V0Q5dnE4Y3JmNUl3TUNqeUtJVi0zODBpSENKckdacE9kOWtWanotQVZvMGhTeHFOeW0yTHhOUm5rQkZCLXlHbVQ0X2dhLVZRMGpqdkZTRA",
-      "title": "Update Dematagoda Shooting: One individual succumbs to injuries; Arjuna escorted out in STF uniform by STF",
-      "source_name": "The Sunday Times, Sri Lanka",
-      "seen_at": "2026-12-26T11:06:54.881061+05:30",
-      "card_headline": "දෙමටගොඩ වෙඩි තැබීමේ සිද්ධියෙන් පුද්ගලයෙකු ජීවිතක්ෂයට: STF නිල ඇඳුමෙන් ඉවත් කළ අර්ජුන ආරක්ෂාව යටතේ"
-    },
-    {
-      "url_hash": "2a1d6fe48dad248c",
-      "url": "https://hiru.lk/L6qtz4",
-      "title": "යුද සමයෙන් පසු අතහැර දැමූ කුරින්චාතිව් ලුණු ලේවායට යළි ජීවය",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T11:07:06.822969+05:30",
-      "card_headline": "යුද සමයෙන් පසු අතහැර දැමූ කුරින්චාතිව් ලුණු ලේවායට යළි ජීවය"
-    },
-    {
-      "url_hash": "4df087419b8d5de6",
-      "url": "https://www.newswire.lk/2026/12/26/global-influencer-younes-zarou-with-over-120-million-followers-currently-in-sri-lanka",
-      "title": "Global influencer Younes Zarou with over 120 million followers currently in Sri Lanka",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T11:19:54.121852+05:30"
-    },
-    {
       "url_hash": "35d367a4718e8050",
       "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
       "title": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -11000,6 +10940,64 @@
       "title": "Jaliya meets members of Congress to update Lanka’s progress",
       "source_name": "Daily FT",
       "seen_at": "2027-01-02T13:00:52.404758+05:30"
+    },
+    {
+      "url_hash": "b23e4199de130306",
+      "url": "https://www.newswire.lk/2027/01/02/sri-lanka-to-take-a-call-on-dinesh-chandimals-test-future",
+      "title": "Sri Lanka to take a call on Dinesh Chandimal’s Test future",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T13:16:15.979548+05:30"
+    },
+    {
+      "url_hash": "9080d026173ca371",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS3llZTFBdzFQYkpib1ZSa18wczhSQWw5Y2NuUWZoeGJSdTZCWjRWaWtCM0VmZGxLbjMyMlZoc1ZyeXpWc2x1My1uc25kb3FvT1U5NWVGeXdlRGFjU2xXV3dRWG8tRVZkOGxvblR6bEh1cmFNQS1ieHZyQWhFb01rUTZRY3N0WklDbkE",
+      "title": "Pavan to lead Sri Lanka T20 side to New Zealand",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T13:16:15.991373+05:30"
+    },
+    {
+      "url_hash": "7ab11e7a6330509f",
+      "url": "https://hiru.lk/K3a9dV",
+      "title": "හසීනාගේ ඥාතීන් ඇතුළු අවාමි ලීග් ක්‍රියාකාරීන් 28 දෙනෙකු අත්අඩංගුවට",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T13:16:16.002989+05:30"
+    },
+    {
+      "url_hash": "c72e2e02335e0eb0",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlY0bnRDTUNTd1V4dW00YkVTa2ZTS1BxMnVpTEFmX3pnRWdTMC16MzJVTEJqMVlBMjBhTVlsTFpSRHoxSVBoVV9TREYxRHhPTzQxUlg1bDBvaFdkMTRYaE5LZXZhUERyX3ZQZVdJMXJFcjBnR05CRHlVdEp0czNkZWhFTGpJRTYxS1pzbFRmbUxvOE15bEYwM04xNXBadHBkSk52blRrZms",
+      "title": "Every kitchen has a story: Why New Anthoney’s backs MasterChef",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T13:16:16.014215+05:30"
+    },
+    {
+      "url_hash": "492ccbd9edb4c78d",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZlR5WEJEVHVTODM4SkZkalJjZUM2aHNIUEFaUF95dlBNQTdvdlE0dUJUNkgyanotc0ttS0NfNUx6SUFqX2VPNkFXQzVicjRIb2g0bC1iUGVrNE5PTXdKSWRHUWpCQUZmNVFpelVlOEU3empRVG5SVUo1a2JzWjlwYkdjVTdDNXk1U3NwOGNJS0hwTWVZRVFnSnVfNVlxRTFjQVpfT2Vn",
+      "title": "Sri Lanka to receive funds from China for infrastructure projects",
+      "source_name": "Projects Today",
+      "seen_at": "2027-01-02T13:16:16.025472+05:30"
+    },
+    {
+      "url_hash": "981fe7182a1ff181",
+      "url": "https://hiru.lk/sN9ZF5",
+      "title": "ChatGPT නිර්මාතෘ සෑම් ඇල්ට්මන් තෙවැනි වරටත් පිය පදවියට",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T13:16:16.037394+05:30"
+    },
+    {
+      "url_hash": "7b94cdc52d63255f",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVE1XbEpKUzRRMUxVTDctN01PZnBIR29ZTEtxekxhcmNFN0JFb2l5X3VYangxTU5RZG9ybllzY3FKUnRzLVQ5M3ZES3dyY2dOV1NHS3FvOFEzWWttZmtQdUxhMEd4Ty1RTlJLYVpkZWxZUS1uTUR5bDNZRklWbGFKdTNmcy1pYlQ4NGE1SUdDYTBUV0Uw",
+      "title": "Sri Lanka nabs 26 Indian fishermen in two-night trawler swoop",
+      "source_name": "IntelliNews",
+      "seen_at": "2027-01-02T13:17:29.485287+05:30",
+      "card_headline": "මෙරට මුහුදු සීමාව උල්ලංඝනය කළ ඉන්දීය ධීවරයින් 26ක් යාත්‍රා සමඟ නාවික හමුදාවට"
+    },
+    {
+      "url_hash": "c385b6974610702f",
+      "url": "https://www.newswire.lk/2027/01/02/bimal-pays-tribute-to-s-c-chandrahasan-recalls-citizenship-battle-for-28500-sri-lankan-refugees",
+      "title": "Bimal pays tribute to S.C. Chandrahasan, recalls citizenship battle for 28,500 Sri Lankan refugees",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T13:17:55.828555+05:30",
+      "card_headline": "ඉන්දියාවේ සරණාගතයන් 28,500කට පෞරත්වය ලබා දුන් එස්. සී. චන්ද්‍රහාසන් අභාවප්‍රාප්ත වෙයි"
     }
   ]
 }
