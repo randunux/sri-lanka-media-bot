@@ -1,21 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bee58b037d92a829",
-      "url": "https://www.newswire.lk/2026/12/26/accidents-claim-two-lives-in-negombo-and-thalawa",
-      "title": "Two killed in separate road accidents in Negombo and Thalawa",
-      "source_name": "NewsWire (Local)",
-      "seen_at": "2026-12-26T10:31:10.540597+05:30",
-      "card_headline": "මීගමුව සහ තලාව ප්‍රදේශවල සිදුවූ මාරක රිය අනතුරුවලින් පුද්ගලයින් දෙදෙනෙකු මරුට"
-    },
-    {
-      "url_hash": "be1d54459d5e4672",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTZkdqRFg5dzNVbFhzRng3ZVh0REZDVGcyNW52SzdtNlBOV1pkNk80c1REM2Z1REtzWlQxdmpuc25IMFhlaE9j",
-      "title": "Sunlight reaches unborn babies through mother's body, researchers find",
-      "source_name": "Ada Derana",
-      "seen_at": "2026-12-26T10:45:54.656697+05:30"
-    },
-    {
       "url_hash": "bc9f41e6c204536a",
       "url": "https://www.lankabusinessonline.com/2026/12/26/forget-the-imf-after-march-2027-but-never-forget-the-lessons-learned",
       "title": "Forget the IMF After March 2027, but Never Forget the Lessons Learned",
@@ -11000,6 +10985,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-02T12:31:02.798920+05:30",
       "card_headline": "කොළඹ ජාතික කෞතුකාගාරයේ 150 වැනි සංවත්සරයේදී  උරුමය සුරකින ලෙස අගමැතිනියගෙන් ඉල්ලීමක්"
+    },
+    {
+      "url_hash": "560c5757b85263e5",
+      "url": "https://hiru.lk/4S12jb",
+      "title": "ඉරාන උත්තරීතර නායක කමේනි ප්‍රහාරවලින් මියගොස් ඇති බවට සැකයක් – ඊශ්‍රායල මාධ්‍ය වාර්තා කරයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T12:46:18.779652+05:30"
+    },
+    {
+      "url_hash": "0d47d468eafec56c",
+      "url": "https://hiru.lk/MYdpY6",
+      "title": "කතරගම ගමනෙන් මුහුදේ ගිලී අතුරුදන් වූ තරුණයාගේ සිරුර සොයා ගැනේ",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T12:46:41.895404+05:30",
+      "card_headline": "කතරගම සංචාරයකදී මුහුදේ ගිලී අතුරුදන් වූ තරුණයෙකුගේ සිරුර සොයා ගැනේ"
     }
   ]
 }
