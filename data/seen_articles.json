@@ -1,14 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "ae13026def94f2cc",
-      "url": "http://island.lk/new-premises-opened-to-strengthen-sri-lankas-hydrographic-capabilities",
-      "title": "New premises opened to strengthen Sri Lanka’s hydrographic capabilities",
-      "source_name": "The Island (Local)",
-      "seen_at": "2026-12-26T06:07:15.361257+05:30",
-      "card_headline": "ශ්‍රී ලංකාවේ සමුද්‍රීය ආරක්ෂාවට නාවික හමුදා ජලමාපන මූලස්ථානය කොළඹදී විවෘත කෙරේ"
-    },
-    {
       "url_hash": "a826be8f214a8a53",
       "url": "https://www.newswire.lk/2026/12/26/al-jazeera-condemns-pakistans-decision-to-shut-down-islamabad-bureau",
       "title": "Al Jazeera condemns Pakistan’s decision to shut down Islamabad bureau",
@@ -11001,6 +10993,14 @@
       "source_name": "Sri Lanka",
       "seen_at": "2027-01-02T08:16:10.428361+05:30",
       "card_headline": "මගේ සහෝදරයාගේ අත්අඩංගුවට ගැනීම දේශපාලන කුමන්ත්‍රණයක්: පාර්ලිමේන්තු මන්ත්‍රී චානක හෙළි කරයි"
+    },
+    {
+      "url_hash": "2bc2cd6948c2cfaf",
+      "url": "https://hiru.lk/hH8ZdV",
+      "title": "අමෙරිකාව පළමුවරට ඉරානයට අතිප්‍රබල න්‍යෂ්ටික නොවන බෝම්බයක් හෙළයි",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T08:31:52.980165+05:30",
+      "card_headline": "මැදපෙරදිග උණුසුම ඉහළ නංවමින් අමෙරිකාව පළමුවරට ඉරානයට න්‍යෂ්ටික නොවන ප්‍රබල බෝම්බයක් හෙළයි"
     }
   ]
 }
