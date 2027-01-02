@@ -1,13 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "bc9f41e6c204536a",
-      "url": "https://www.lankabusinessonline.com/2026/12/26/forget-the-imf-after-march-2027-but-never-forget-the-lessons-learned",
-      "title": "Forget the IMF After March 2027, but Never Forget the Lessons Learned",
-      "source_name": "Lanka Business Online (Business)",
-      "seen_at": "2026-12-26T10:45:54.673620+05:30"
-    },
-    {
       "url_hash": "287852416b7a3ee9",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZQlpaSE13aVZNbFFncFNrSmhuNnlpZWpLdmYzVjAwWjVWNjgtSTVqR3pzZk02RGNPdXVFQmYwX3YtcGJzYld3",
       "title": "J.K. Rowling praises new Harry Potter series and its cast",
@@ -11000,6 +10993,13 @@
       "source_name": "Hiru News",
       "seen_at": "2027-01-02T12:46:41.895404+05:30",
       "card_headline": "කතරගම සංචාරයකදී මුහුදේ ගිලී අතුරුදන් වූ තරුණයෙකුගේ සිරුර සොයා ගැනේ"
+    },
+    {
+      "url_hash": "4496e85dea02e85a",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fck54YWNoY0tyR20tc3dTWmtNeVFxeHk5dDQ0T2pLd1JpT1d2eUwzYzVXMU80MkZSN0cwQVpKX3NoY3dvOUE",
+      "title": "Jaliya meets members of Congress to update Lanka’s progress",
+      "source_name": "Daily FT",
+      "seen_at": "2027-01-02T13:00:52.404758+05:30"
     }
   ]
 }
