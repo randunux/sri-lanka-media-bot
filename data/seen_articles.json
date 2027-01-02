@@ -1,20 +1,6 @@
 {
   "articles": [
     {
-      "url_hash": "35d367a4718e8050",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "source_name": "BBC World News",
-      "seen_at": "2026-12-26T11:19:54.140361+05:30"
-    },
-    {
-      "url_hash": "508f76fb23d8b142",
-      "url": "https://hiru.lk/23yWrQ",
-      "title": "ගමේ පාර කෑ පිරිසක් මොනරාගලදී අත්අඩංගුවට",
-      "source_name": "Hiru News",
-      "seen_at": "2026-12-26T11:19:54.158934+05:30"
-    },
-    {
       "url_hash": "669a14f2822884bc",
       "url": "https://hiru.lk/3s5jJf",
       "title": "කැන්සාස් ප්‍රාන්තයේදී පියාට සහ සහෝදරයින් දෙදෙනාට වෙඩි තැබූ 21 හැවිරිදි තරුණියක් අත්අඩංගුවට",
@@ -10998,6 +10984,21 @@
       "source_name": "NewsWire (Local)",
       "seen_at": "2027-01-02T13:17:55.828555+05:30",
       "card_headline": "ඉන්දියාවේ සරණාගතයන් 28,500කට පෞරත්වය ලබා දුන් එස්. සී. චන්ද්‍රහාසන් අභාවප්‍රාප්ත වෙයි"
+    },
+    {
+      "url_hash": "7e7c028db5336b7c",
+      "url": "https://www.newswire.lk/2027/01/02/kottu-after-dark-10-surprising-findings-on-what-sri-lankans-ordered-most-in-2026",
+      "title": "Kottu after dark: 10 surprising findings on what Sri Lankans ordered most in 2026",
+      "source_name": "NewsWire (Local)",
+      "seen_at": "2027-01-02T13:30:44.193489+05:30"
+    },
+    {
+      "url_hash": "7673edcdcc8ad635",
+      "url": "https://hiru.lk/c15aHh",
+      "title": "ශ්‍රී ලංකාවේ ප්‍රථම පුනර්ජනනීය බලශක්ති පුහුණු මධ්‍යස්ථානය සූරියවැවින් ඇරඹේ",
+      "source_name": "Hiru News",
+      "seen_at": "2027-01-02T13:31:26.842647+05:30",
+      "card_headline": "ශ්‍රී ලංකාවේ ප්‍රථම පුනර්ජනනීය බලශක්ති පුහුණු මධ්‍යස්ථානය සූරියවැව ප්‍රදේශයෙන් නිල වශයෙන් ඇරඹේ"
     }
   ]
 }
